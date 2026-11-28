@@ -1,35 +1,35 @@
-# News Hub report - Sun 29 Nov, 03:24 AM PKT
+# News Hub report - Sun 29 Nov, 04:15 AM PKT
 
 ## Collection
-- New items this run: 11 | items in rolling pool: 358
-- Unique story clusters: 318 (duplicates merged: 40)
-- Clusters dropped as already published/queued: 31; unchanged since last analysis: 12
-- Items per outlet: Al Jazeera 3, Engadget 3, The News International 1, Geo News 1, Wired 1, The Jerusalem Post 1, upi 1
+- New items this run: 12 | items in rolling pool: 295
+- Unique story clusters: 259 (duplicates merged: 36)
+- Clusters dropped as already published/queued: 33; unchanged since last analysis: 10
+- Items per outlet: Engadget 3, The Express Tribune 2, TechCrunch 2, Dawn Latest 1, Geo News 1, Al Jazeera 1, BBC Health 1, cwibc.co.id 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
 - Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
@@ -40,106 +40,34 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition'  [NORMAL]
-- Poster: فلسطینیوں کی زندگی پر طنزیہ جی ٹی اے سکیٹ جاری / GTA West Bank Skit Mocks Israeli Minister | category politics
-- Alternative headline: Palestinians' Reality Highlighted Through Satirical GTA West Bank Skit
+### El Nino Floods Leave At Least 34 Dead Across Ecuador  [NORMAL]
+- Poster: ایکواڈور میں طوفانی بارشوں اور سیلاب سے کم از کم 34 افراد ہلاک / El Nino Floods Kill 34 In Ecuador | category disaster
+- Alternative headline: Severe El Nino Floods Force Rescues And Evacuations In Ecuador
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss
 - Supporting coverage: Al Jazeera
-- Keywords: GTA West Bank Edition, Itamar Ben-Gvir, Palestine, Satire, West Bank, Al Jazeera | hashtags: #GTAPalestine #WestBank #ItamarBenGvir #Palestine #AlJazeera
-- Scheduled: Sun 29 Nov, 03:24 AM PKT
+- Keywords: El Nino floods, Ecuador floods, natural disaster, heavy rain, Al Jazeera | hashtags: #ElNino #EcuadorFloods #Disaster #AlJazeera
+- Scheduled: Sun 29 Nov, 04:15 AM PKT
 - Caption:
 ```
-A satirical skit is mocking Israeli National Security Minister Itamar Ben-Gvir by depicting him playing a fictional video game titled 'GTA: West Bank Edition'.
+Severe El Nino floods have claimed at least 34 lives in Ecuador since August, with forecasters warning that heavy rains will continue.
 
-A satirical sketch has emerged mocking Israeli National Security Minister Itamar Ben-Gvir by portraying him playing 'Grand Theft Auto: West Bank Edition'. The video highlights the grim reality of life and ongoing hardships faced by Palestinians under occupation in the West Bank.
+Devastating floods linked to El Nino have killed at least 34 people in Ecuador since August. Authorities and rescue teams are engaged in ongoing evacuations, while forecasters warn that heavy downpours will persist in the affected regions, exacerbating the humanitarian crisis.
 
-ایک طنزیہ ویڈیو سامنے آئی ہے جس میں اسرائیلی وزیر برائے قومی سلامتی اتامر بن گویر کا مذاق اڑایا گیا ہے کہ وہ 'GTA: West Bank Edition' نامی فکشنل ویڈیو گیم کھیل رہے ہیں۔ یہ ویڈیو مغربی کنارے میں فلسطینیوں کو درپیش زندگی کی تلخ حقیقت اور مشکلات کو اجاگر کرتی ہے۔
+اگست سے ایکواڈور میں ایل نینو سے جڑے تباہ کن سیلاب کے نتیجے میں کم از کم 34 افراد ہلاک ہو چکے ہیں۔ حکام اور امدادی ٹیمیں نکاسی آب اور امدادی سرگرمیوں میں مصروف ہیں، جبکہ ماہرینِ موسمیات نے خبردار کیا ہے کہ متاثرہ علاقوں میں مزید شدید بارشوں کا سلسلہ جاری رہے گا۔
 
-First reported by Al Jazeera
+First reported by Al Jazeera.
 
-#GTAPalestine #WestBank #ItamarBenGvir #Palestine #AlJazeera
-```
-
-### No Elevated Lead Levels Found in Iowa Water After Military Blast  [NORMAL]
-- Poster: آئیووا دھماکے کے بعد پینے کے پانی میں سیسہ نہیں پایا گیا / No Lead in Iowa Water After Blast | category other
-- Alternative headline: EPA Confirms Safe Drinking Water Following Massive Iowa Military Explosion
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC Science
-- Keywords: Iowa explosion, EPA, lead levels, drinking water, US military, explosives | hashtags: #IowaExplosion #EPA #DrinkingWater #USNews #BBC
-- Scheduled: Sun 29 Nov, 03:34 AM PKT
-- Caption:
-```
-Days after the US military detonated toxic explosives in Iowa, the EPA reported no elevated lead levels in local drinking water supplies.
-
-Following the US military's detonation of nearly five tonnes of toxic explosives in Iowa, the Environmental Protection Agency reported no elevated lead levels in local drinking water. Officials tested numerous water samples and confirmed safety as lab results for thousands of samples continue to return.
-
-امریکی فوج کی جانب سے آئیووا میں تقریباً پانچ ٹن زہریلے دھماکہ خیز مواد کے دھماکے کے بعد، انوائرنمنٹل پروٹیکشن ایجنسی نے اطلاع دی ہے کہ مقامی پینے کے پانی میں سیسے کی سطح میں کوئی اضافہ نہیں ہوا۔ حکام نے پانی کے متعدد نمونوں کا تجربہ کیا اور حفاظت کی تصدیق کی۔
-
-First reported by BBC Science
-
-#IowaExplosion #EPA #DrinkingWater #USNews #BBC
-```
-
-### Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours  [NORMAL]
-- Poster: یونانی جزائر پر مہاجرین کی آمد، دو افراد جاں بحق / Two Dead as Migrants Reach Greece | category other
-- Alternative headline: Greek Coastguard Rescues Hundreds of Migrants Amid Two Deaths
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Greek islands migrants, migrant deaths, Crete, Gavdos, Greek coastguard, Al Jazeera | hashtags: #GreeceMigrants #RefugeeCrisis #GreekCoastguard #AlJazeera #Migration
-- Scheduled: Sun 29 Nov, 03:44 AM PKT
-- Caption:
-```
-Two people have died as hundreds of migrants reached Greek islands in less than 48 hours, according to coastguard figures.
-
-Two people have lost their lives as hundreds of migrants arrived at Greek islands, including Crete and Gavdos, within a 48-hour window. According to Greek coastguard figures, hundreds of individuals were rescued at sea during these perilous crossing attempts.
-
-48 گھنٹوں سے بھی کم وقت میں سینکڑوں تارکین وطن کے یونانی جزائر (کریٹ اور گاودوس سمیت) پہنچنے پر دو افراد جاں بحق ہو گئے۔ یونانی کوسٹ گارڈ کے اعداد و شمار کے مطابق، اس دوران سمندر میں سینکڑوں افراد کو ریسکیو کیا گیا۔
-
-First reported by Al Jazeera
-
-#GreeceMigrants #RefugeeCrisis #GreekCoastguard #AlJazeera #Migration
-```
-
-### CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal  [NORMAL]
-- Poster: مریم نواز نے چکوال میں کارڈیک کیتھ لیب کا افتتاح کر دیا / CM Punjab Opens Cath Lab in Chakwal | category other
-- Alternative headline: Chakwal DHQ Hospital Gets New Cardiac Catheterisation Lab From CM Punjab
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/cm-punjab-inaugurates-cardiac-catheterisation-lab-at-chakwal-dhq-hospital | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/cm-punjab-inaugurates-cardiac-catheterisation-lab-at-chakwal-dhq-hospital
-- Supporting coverage: ARY News
-- Keywords: CM Punjab Cath Lab Chakwal, Maryam Nawaz, Chakwal DHQ Hospital, cardiac lab, angioplasty, ARY News | hashtags: #CMPunjab #MaryamNawaz #Chakwal #Healthcare #ARYNews
-- Scheduled: Sun 29 Nov, 03:54 AM PKT
-- Caption:
-```
-Punjab Chief Minister Maryam Nawaz Sharif inaugurated a cardiac catheterisation laboratory at the DHQ Hospital in Chakwal.
-
-Punjab Chief Minister Maryam Nawaz Sharif inaugurated a new cardiac catheterisation laboratory at the District Headquarters Hospital in Chakwal. During her visit, she inspected medical supplies, observed an angioplasty procedure, and interacted with patients and local residents.
-
-وزیر اعلیٰ پنجاب مریم نواز شریف نے چکوال کے ڈسٹرکٹ ہیڈ کوارٹر اسپتال میں کارڈیک کیتھ لیب کا افتتاح کیا۔ اپنے دورے کے دوران انہوں نے ادویات کا معائنہ کیا، اینجیو پلاسٹی کے عمل کا جائزہ لیا اور مریضوں اور مقامی شہریوں سے ملاقات کی۔
-
-First reported by ARY News
-
-#CMPunjab #MaryamNawaz #Chakwal #Healthcare #ARYNews
+#ElNino #EcuadorFloods #Disaster #AlJazeera
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 6 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
@@ -152,7 +80,6 @@ First reported by ARY News
 - [needs_review] normal | Ukraine says five Russian military jets hit in airfield strike | Thu 26 Nov, 03:39 AM PKT
 - [needs_review] normal | US Education Department probes Virginia schools after abuse scandal | Thu 26 Nov, 03:49 AM PKT
 - [needs_review] normal | What is really driving the wave of protests across Europe? | Thu 26 Nov, 03:59 AM PKT
-- [published] normal | Netanyahu says corruption trial must end as court suggests dropping ca | Thu 26 Nov, 04:09 AM PKT
 - [needs_review] normal | Saudi-led coalition reports Houthi projectile strike on Jazan port | Thu 26 Nov, 04:25 AM PKT
 - [needs_review] normal | Malen and Roma hold injury-hit PSG to 2-2 draw | Thu 26 Nov, 04:35 AM PKT
 - [needs_review] normal | Deadly truck fire is latest of Egypt’s transport disasters | Thu 26 Nov, 04:45 AM PKT
@@ -405,7 +332,7 @@ First reported by ARY News
 - [needs_review] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
 - [needs_review] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
 - [published] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
-- [queued] normal | Myanmar military airstrike on village school kills at least 30 people | Sat 28 Nov, 10:20 PM PKT
+- [published] normal | Myanmar military airstrike on village school kills at least 30 people | Sat 28 Nov, 10:20 PM PKT
 - [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
 - [queued] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
 - [queued] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
@@ -433,16 +360,19 @@ First reported by ARY News
 - [queued] normal | No Elevated Lead Levels Found in Iowa Water After Military Blast | Sun 29 Nov, 03:34 AM PKT
 - [queued] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
 - [queued] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
+- [queued] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
 
 ## Publishing this run
-- Published 'Two injured in Karachi building collapse due to suspected gas explosion'.
+- Published 'Myanmar military airstrike on village school kills at least 30 people'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 8168 | output tokens: 4458
-- Errors: 3
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 429 {
+- Calls: 3 | prompt tokens: 2111 | output tokens: 556
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 57 column 7 (char 2820)
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
