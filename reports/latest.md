@@ -1,145 +1,97 @@
-# News Hub report - Sat 28 Nov, 08:26 PM PKT
+# News Hub report - Sat 28 Nov, 09:23 PM PKT
 
 ## Collection
-- New items this run: 78 | items in rolling pool: 709
-- Unique story clusters: 595 (duplicates merged: 114)
-- Clusters dropped as already published/queued: 32; unchanged since last analysis: 8
-- Items per outlet: UrduPoint 45, ARY News 7, Engadget 4, samaa tv 3, ProPakistani 3, Geo News 2, Al Jazeera 2, TechJuice 2, Dawn 1, The News International 1, Dawn Pakistan 1, The Express Tribune 1
+- New items this run: 92 | items in rolling pool: 708
+- Unique story clusters: 585 (duplicates merged: 123)
+- Clusters dropped as already published/queued: 33; unchanged since last analysis: 9
+- Items per outlet: UrduPoint 54, Geo News 7, ARY News 5, Al Jazeera 4, Engadget 4, Dawn 2, The Express Tribune 2, Pakistan Today 2, samaa tv 1, The News International 1, Dawn Pakistan 1, Aaj English TV 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Bangladesh's Mushfiqur Rahim to retire in February: board | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Iran points to Europe’s war role after Italians killed in Kuwait strike | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Violence erupts at anti-government protests in Albania | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Albania police, protesters clash as thousands rally against the government | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Bangladesh's Mushfiqur Rahim to retire in February: board | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Iran points to Europe’s war role after Italians killed in Kuwait strike | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Violence erupts at anti-government protests in Albania | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Albania police, protesters clash as thousands rally against the government | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Bangladesh's Mushfiqur Rahim to retire in February: board | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Iran points to Europe’s war role after Italians killed in Kuwait strike | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Violence erupts at anti-government protests in Albania | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Albania police, protesters clash as thousands rally against the government | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Violence erupts at anti-government protests in Albania  [NORMAL]
-- Poster: البانیا میں حکومت مخالف مظاہروں کے دوران تشدد پھوٹ پڑا / Violence erupts at anti-government protests in Albania | category politics
-- Alternative headline: Clashes break out during anti-government demonstrations in Albania
+### Swinney insists Scotland's NHS is safe despite hospital scandal  [NORMAL]
+- Poster: اسکاٹ لینڈ کا این ایچ ایس محفوظ ہے، جان سوینی کا دعویٰ / Scotland's NHS is safe, insists John Swinney | category politics
+- Alternative headline: Scottish NHS fundamentally safe despite avoidable deaths scandal, says Swinney
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Albania protests, Albania, protests, violence, anti-government, Al Jazeera | hashtags: #Albania #Protests #BreakingNews #WorldNews
-- Scheduled: Sat 28 Nov, 08:26 PM PKT
+- Original source: published_report - BBC Health https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC Health https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC Health
+- Keywords: NHS Scotland, John Swinney, Aberdeen Royal Infirmary, health scandal, avoidable deaths, Scottish government | hashtags: #NHSScotland #JohnSwinney #Aberdeen #Healthcare #BBC
+- Scheduled: Sat 28 Nov, 09:23 PM PKT
 - Caption:
 ```
-Violence has erupted during anti-government protests in Albania as demonstrators took to the streets.
+First Minister John Swinney insists Scotland's NHS is fundamentally safe despite scrutiny over avoidable deaths at Aberdeen Royal Infirmary.
 
-Violence erupted at anti-government protests in Albania, according to reports from Al Jazeera. Demonstrators gathered to voice their opposition, leading to clashes and heightened tensions in the region.
+First Minister John Swinney has defended Scotland's health service, insisting it remains fundamentally safe despite mounting scrutiny over avoidable deaths at Aberdeen Royal Infirmary. A leaked report revealed 19 avoidable deaths in liver and pancreatic surgery, prompting an independent review by the Scottish government.
 
-الجزیرہ کی رپورٹ کے مطابق البانیا میں حکومت مخالف مظاہروں کے دوران تشدد پھوٹ پڑا۔ مظاہرین نے اپنے مطالبات کے حق میں احتجاج کیا جس سے علاقے میں کشیدگی پھیل گئی۔
+فرسٹ منسٹر جان سوینی نے اسکاٹ لینڈ کے صحت کے نظام کا دفاع کرتے ہوئے کہا ہے کہ ایبرڈین رائل انفارمری میں اموات کے تنازع کے باوجود این ایچ ایس بنیادی طور پر محفوظ ہے۔ ایک رپورٹ میں جگر اور لبلبے کی سرجری میں اموات کا انکشاف ہوا تھا، جس پر حکومت نے انکوائری کا اعلان کیا ہے۔
 
-First reported by Al Jazeera.
+First reported by BBC Health
 
-#Albania #Protests #BreakingNews #WorldNews
+#NHSScotland #JohnSwinney #Aberdeen #Healthcare #BBC
 ```
 
-### Bangladesh's Mushfiqur Rahim to retire in February, board announces  [NORMAL]
-- Poster: بنگلہ دیش کے مشفق الرحیم فروری میں ریٹائر ہو جائیں گے / Mushfiqur Rahim to retire in February | category sports
-- Alternative headline: Bangladesh batsman Mushfiqur Rahim set to retire in February
+### Two injured in Karachi building collapse due to suspected gas explosion  [NORMAL]
+- Poster: کراچی میں گیس سلنڈر دھماکے سے عمارت منہدم، دو افراد زخمی / Two injured in Karachi building collapse from gas blast | category disaster
+- Alternative headline: Gas cylinder blast triggers residential building collapse in Karachi, injuring two
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWExSlF2emRxMzJXU2JoWnp6cGZ3Sy1aeGFzSU5vYkdndkxaaHlQcG44M1V1SUlKQndrUUZzNzlqQ3Y4eTBNMGZjVTBhWkw3OTcxSG93cjRRdzlWRFlFT2FKdFkwaGF0NVVhYkV4M3dITzlhTW53RzlOT19SMkdLZW53Zzl1c3JwYlZORW1aWWU4QQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWExSlF2emRxMzJXU2JoWnp6cGZ3Sy1aeGFzSU5vYkdndkxaaHlQcG44M1V1SUlKQndrUUZzNzlqQ3Y4eTBNMGZjVTBhWkw3OTcxSG93cjRRdzlWRFlFT2FKdFkwaGF0NVVhYkV4M3dITzlhTW53RzlOT19SMkdLZW53Zzl1c3JwYlZORW1aWWU4QQ?oc=5
-- Supporting coverage: Geo News, Geo News, ARY News
-- Keywords: Mushfiqur Rahim retirement, Mushfiqur Rahim, Bangladesh, cricket, retirement, Geo News | hashtags: #MushfiqurRahim #BangladeshCricket #CricketNews #Sports
-- Scheduled: Sat 28 Nov, 08:36 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: building collapse, Karachi, gas explosion, Rescue 1122, Mehmoodabad, Civil Hospital | hashtags: #Karachi #BuildingCollapse #Rescue1122 #GasExplosion #BreakingNews
+- Scheduled: Sat 28 Nov, 09:33 PM PKT
 - Caption:
 ```
-Bangladesh batsman Mushfiqur Rahim is set to retire from international cricket in February, according to the cricket board.
+Two people sustained burn injuries when a two-storey residential building collapsed following an alleged gas cylinder explosion in Karachi.
 
-Bangladesh cricket board announced that veteran batsman Mushfiqur Rahim will retire in February. The decision marks the end of a significant chapter for Bangladesh cricket, with the player stepping away from the international format.
+Two people were injured with burns when a two-storey building collapsed near Mehmoodabad in Karachi, allegedly due to a gas cylinder explosion. Rescue 1122 and Edhi teams successfully pulled five trapped family members from the rubble, transferring the injured to the Burns Centre at Civil Hospital Karachi.
 
-بنگلہ دیشی کرکٹ بورڈ نے اعلان کیا ہے کہ تجربہ کار بلے باز مشفق الرحیم فروری میں ریٹائرمنٹ لے لیں گے۔ اس فیصلے کے ساتھ بنگلہ دیشی کرکٹ کے ایک اہم باب کا اختتام ہو رہا ہے۔
+کراچی میں محمود آباد کے قریب گیس سلنڈر کے مبینہ دھماکے سے دو منزلہ عمارت منہدم ہونے کے نتیجے میں دو افراد جھلس کر زخمی ہو گئے۔ ریسکیو 1122 اور ایدھی کی ٹیموں نے ملبے تلے دبے پانچ افراد کو نکال کر سول اسپتال کے برنس سینٹر منتقل کر دیا۔
 
-First reported by Geo News; also reported by ARY News.
+First reported by Dawn Pakistan
 
-#MushfiqurRahim #BangladeshCricket #CricketNews #Sports
+#Karachi #BuildingCollapse #Rescue1122 #GasExplosion #BreakingNews
 ```
 
-### Iran points to Europe’s war role after Italians killed in Kuwait strike  [NORMAL]
-- Poster: کویت حملے میں اطالوی شہریوں کی ہلاکت پر ایران کا ردعمل / Iran points to Europe's war role | category war
-- Alternative headline: Tehran blames US and Israel for escalation after Kuwait strike kills Italians
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss
-- Supporting coverage: Al Jazeera, Al Jazeera
-- Keywords: Iran Kuwait strike, Iran, Kuwait, Italy, drone strike, Al Jazeera | hashtags: #Iran #Kuwait #Italy #MiddleEast #BreakingNews
-- Scheduled: Sat 28 Nov, 08:46 PM PKT
-- Caption:
-```
-Iran has pointed to Europe's war role after Italians were killed in a Kuwait strike, while Tehran claims the US and Israel are escalating tensions.
-
-Following a strike in Kuwait that killed Italian nationals, Italy and Kuwait stated an Iranian drone was involved. Tehran countered by suggesting the US and Israel may be looking to escalate the war, highlighting Europe's role.
-
-کویت میں ایک حملے میں اطالوی شہریوں کی ہلاکت کے بعد اٹلی اور کویت نے دعویٰ کیا ہے کہ اس میں ایرانی ڈرون ملوث تھا۔ تہران کا کہنا ہے کہ امریکہ اور اسرائیل جنگ کو بڑھانا چاہتے ہیں۔
-
-First reported by Al Jazeera.
-
-#Iran #Kuwait #Italy #MiddleEast #BreakingNews
-```
-
-### Albania police and protesters clash as thousands rally against government  [NORMAL]
-- Poster: البانیا میں حکومت کے خلاف احتجاج، پولیس اور مظاہرین میں جھڑپیں / Albania police and protesters clash | category politics
-- Alternative headline: Thousands rally in Albania demanding Prime Minister Edi Rama's resignation
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Albania anti-government protests, Albania, protests, Edi Rama, clashes, Al Jazeera | hashtags: #Albania #Protests #EdiRama #WorldNews
-- Scheduled: Sat 28 Nov, 08:56 PM PKT
-- Caption:
-```
-Clashes broke out between police and protesters in Albania as thousands rallied to demand the resignation of Prime Minister Edi Rama.
-
-Thousands of protesters clashed with police in Albania during anti-government demonstrations. The rallies are part of a long series of protests demanding the resignation of Prime Minister Edi Rama.
-
-البانیا میں حکومت مخالف مظاہروں کے دوران ہزاروں مظاہرین اور پولیس کے درمیان جھڑپیں ہوئیں۔ یہ مظاہرے وزیر اعظم ایڈی راما کے استعفیٰ کا مطالبہ کرنے والی مہم کا حصہ ہیں۔
-
-First reported by Al Jazeera.
-
-#Albania #Protests #EdiRama #WorldNews
-```
-
-- Indian outlets blocked this run: 0 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 21 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 22 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | FBR seals Karachi superstore over Rs 3.27 billion tax irregularities | Wed 25 Nov, 05:03 PM PKT
@@ -389,9 +341,9 @@ First reported by Al Jazeera.
 - [needs_review] normal | Trump officials move to military bases amid mounting security threats | Sat 28 Nov, 02:07 PM PKT
 - [needs_review] normal | Students killed and injured in school explosion in Afghanistan's Kunar | Sat 28 Nov, 02:17 PM PKT
 - [published] normal | Uganda launches Africa's first mRNA Ebola vaccine trial | Sat 28 Nov, 02:27 PM PKT
-- [queued] normal | Yemen Forces Strike Houthi Positions Amid Dire UN Hunger Warning | Sat 28 Nov, 02:53 PM PKT
+- [needs_review] normal | Yemen Forces Strike Houthi Positions Amid Dire UN Hunger Warning | Sat 28 Nov, 02:53 PM PKT
 - [published] promo | [YouTube] SYSTEM CHANGE IN PAKISTAN? ZARDARI, SHARIF & MAULANA DRAMA | Sat 28 Nov, 03:49 PM PKT
-- [queued] normal | Spain faces major political shift as far-right gains ground | Sat 28 Nov, 03:49 PM PKT
+- [published] normal | Spain faces major political shift as far-right gains ground | Sat 28 Nov, 03:49 PM PKT
 - [queued] normal | PTA confirms submarine cable fault fixed, internet services restored | Sat 28 Nov, 03:59 PM PKT
 - [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 04:09 PM PKT
 - [queued] normal | Gaza’s chess players survive conflict and rebuild their community | Sat 28 Nov, 04:19 PM PKT
@@ -417,15 +369,17 @@ First reported by Al Jazeera.
 - [queued] normal | Bangladesh's Mushfiqur Rahim to retire in February, board announces | Sat 28 Nov, 08:36 PM PKT
 - [queued] normal | Iran points to Europe’s war role after Italians killed in Kuwait strik | Sat 28 Nov, 08:46 PM PKT
 - [queued] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
+- [queued] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
+- [queued] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
 
 ## Publishing this run
-- Published 'Uganda launches Africa's first mRNA Ebola vaccine trial'.
+- Published 'Spain faces major political shift as far-right gains ground'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 4114 | output tokens: 1994
+- Calls: 3 | prompt tokens: 3222 | output tokens: 1186
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an

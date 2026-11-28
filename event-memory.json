@@ -195698,7 +195698,413 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6631d9a39b2cc5b41a4afa55",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T08:28:46+00:00",
+      "last_update": "2026-11-28T15:27:44+00:00",
+      "event": "Arthur reveals Babar stopped speaking to him after criticism",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arthur",
+        "babar",
+        "criticism",
+        "express",
+        "him",
+        "reveals",
+        "speaking",
+        "stopped",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Arthur reveals Babar stopped speaking to him after criticism The Express Tribune",
+      "sources": [
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/mickey-arthur-reveals-babar-azam-stopped-talking-to-him-for-a-week-after-being-told-he-played-for-his-century/",
+          "published_at": "2026-11-28T08:28:46+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0V4a0NvRkFVTmFqUFZMX1NQekpFcldyYjV3Wk44TElNdGZORVo2aTByWFoxNWRZcElocVA5a2tjSl9kQUlPLVVVbjVZMTVLU2RhSlNIZ0s1WlR5bWdmcDZqZkxIUDVfbEpSWGpxM0EtZU9CN1l0RlRUX3BpTnNTdUR5NGRGeDAyb0FrcjlmMndoM2VaVTRCR3dNUkMyd9IBpgFBVV95cUxPREZpa19ZMmZNTjdWb1l5eHA3TFM2SlM5RmNEYVBucUk3RU1tWkRvYW84RHVtS2xSejZvbHVuTnM2TFBTMGZ3dVp6Z2ZjMnBvWUZXM2hlVHRLWnlIcy1MWFI2TV9CNWkyRF9IRmtIcUFmejBEZ1F5bGQxeVd3cE9pRHE5Z0dteGM1S3htSFJRQ1VUWFhFODlZUWcwVWsyZTUzdWRBeldR?oc=5",
+          "published_at": "2026-11-28T15:27:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0V4a0NvRkFVTmFqUFZMX1NQekpFcldyYjV3Wk44TElNdGZORVo2aTByWFoxNWRZcElocVA5a2tjSl9kQUlPLVVVbjVZMTVLU2RhSlNIZ0s1WlR5bWdmcDZqZkxIUDVfbEpSWGpxM0EtZU9CN1l0RlRUX3BpTnNTdUR5NGRGeDAyb0FrcjlmMndoM2VaVTRCR3dNUkMyd9IBpgFBVV95cUxPREZpa19ZMmZNTjdWb1l5eHA3TFM2SlM5RmNEYVBucUk3RU1tWkRvYW84RHVtS2xSejZvbHVuTnM2TFBTMGZ3dVp6Z2ZjMnBvWUZXM2hlVHRLWnlIcy1MWFI2TV9CNWkyRF9IRmtIcUFmejBEZ1F5bGQxeVd3cE9pRHE5Z0dteGM1S3htSFJRQ1VUWFhFODlZUWcwVWsyZTUzdWRBeldR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f0ce87803254aa2c169ed355",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T15:59:08+00:00",
+      "last_update": "2026-11-28T15:59:08+00:00",
+      "event": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "aftermath",
+        "air",
+        "been",
+        "deadly",
+        "group",
+        "have",
+        "killed",
+        "least",
+        "military",
+        "myanmar",
+        "people",
+        "rights",
+        "says",
+        "shows",
+        "strike",
+        "struck",
+        "that",
+        "venue",
+        "video",
+        "wedding"
+      ],
+      "source_excerpt": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+          "published_at": "2026-11-28T15:59:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "323b706973c2ad0d56e9c802",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T15:47:31+00:00",
+      "last_update": "2026-11-28T15:47:31+00:00",
+      "event": "Mo Salah’s red bus blunder leaves players amused",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accidentally",
+        "after",
+        "amused",
+        "beating",
+        "blunder",
+        "boarded",
+        "bulgaria",
+        "bus",
+        "cska",
+        "leaves",
+        "mohamed",
+        "players",
+        "red",
+        "salah",
+        "sofia",
+        "team",
+        "the",
+        "trabzonspor",
+        "winger",
+        "wrong"
+      ],
+      "source_excerpt": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+          "published_at": "2026-11-28T15:47:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ac7a3b879a28918471672f4",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T15:22:35+00:00",
+      "last_update": "2026-11-28T15:22:35+00:00",
+      "event": "US environmental agency says no rise in contamination after Iowa detonation",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "agency",
+        "army",
+        "azide",
+        "blew",
+        "contamination",
+        "dangerous",
+        "detonation",
+        "environmental",
+        "five",
+        "iowa",
+        "lead",
+        "make",
+        "munitions",
+        "outdated",
+        "rise",
+        "says",
+        "tonnes",
+        "used"
+      ],
+      "source_excerpt": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+          "published_at": "2026-11-28T15:22:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5da27d6e3b93bf32ac12b5f8",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T16:12:29+00:00",
+      "last_update": "2026-11-28T16:12:29+00:00",
+      "event": "New Swedish clinic offers autism and ADHD reassessments",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adhd",
+        "and",
+        "autism",
+        "autistic",
+        "bbc",
+        "been",
+        "clinic",
+        "diagnosis",
+        "didn",
+        "happy",
+        "has",
+        "herself",
+        "new",
+        "offers",
+        "reassessments",
+        "recognise",
+        "removed",
+        "says",
+        "she",
+        "speaks",
+        "swedish",
+        "the",
+        "vilda",
+        "who"
+      ],
+      "source_excerpt": "The BBC speaks to Vilda, who says she ''didn't recognise herself'' as autistic and is happy the diagnosis has been removed.",
+      "sources": [
+        {
+          "name": "BBC Health",
+          "url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T16:12:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC Health",
+        "url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6bae9f40008acb7eed5a6037",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T15:26:35+00:00",
+      "last_update": "2026-11-28T15:49:46+00:00",
+      "event": "Govt, PPP discuss upcoming Parliament session and 'potential legislatives agendas'",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agendas",
+        "and",
+        "dawn",
+        "discuss",
+        "govt",
+        "legislatives",
+        "parliament",
+        "potential",
+        "ppp",
+        "session",
+        "upcoming"
+      ],
+      "source_excerpt": "Govt, PPP discuss upcoming Parliament session and 'potential legislatives agendas' Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5",
+          "published_at": "2026-11-28T15:26:35+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047689/govt-ppp-discuss-upcoming-parliament-session-and-potential-legislatives-agendas",
+          "published_at": "2026-11-28T15:49:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3b58313b563efab9b79928d4",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T14:30:26+00:00",
+      "last_update": "2026-11-28T14:30:26+00:00",
+      "event": "Marseille coach condemns violence after Europa League crowd trouble",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "coach",
+        "condemns",
+        "crowd",
+        "europa",
+        "league",
+        "marseille",
+        "trouble",
+        "violence"
+      ],
+      "source_excerpt": "Marseille coach condemns violence after Europa League crowd trouble",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/marseille-coach-condemns-violence-after-europa-league-crowd-trouble",
+          "published_at": "2026-11-28T14:30:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/marseille-coach-condemns-violence-after-europa-league-crowd-trouble",
+        "publisher_url": "https://arynews.tv/marseille-coach-condemns-violence-after-europa-league-crowd-trouble",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "55a0ea52d295d1a373783e83",
+      "remembered_at": "2026-11-28T16:23:28.416367+00:00",
+      "event_date": "2026-11-28T15:20:50+00:00",
+      "last_update": "2026-11-28T15:21:51+00:00",
+      "event": "Shah Rukh Khan and Kareena Kapoor reunite for 'Daddy Cool' in 'King'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "cool",
+        "daddy",
+        "for",
+        "kapoor",
+        "kareena",
+        "khan",
+        "king",
+        "reunite",
+        "rukh",
+        "samaa",
+        "shah"
+      ],
+      "source_excerpt": "Shah Rukh Khan and Kareena Kapoor reunite for 'Daddy Cool' in 'King' samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUpmRHFSZTZuc0RLNkwzaVZOajB4ekJyb2Z1dnBfXzd4dGs3VjlacUhTNkJlRzJMeTJFRzVxbU9Oak12d1dwTURjdVBMSjNKUDZYMEJfWk9MMG8wZjFEUTNxc0ZJc3hVcFpqLURDVFk4QXhvTDRLLWlTSDI4cV91dFNPZVBPZ0tsX2Z4R01OTTZIdDc4Z21sZ242RkM?oc=5",
+          "published_at": "2026-11-28T15:20:50+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV050Q1JqNmx4LXBKX1NGRmdibk9Fbzkzbk96T0ljN3AzWk9uQ0FhT2psUi0tcUk2SDNzTUdWNEMxcVVWeFp1c1lnSVlRX1I3ZEdsbHVzbDBvQ0U2WWFrQ0lpdzdCTGxCNzRqRTVMZXBONk03eVFhWmhwTDlWSmVSMXhLY2s4bS1DVGtTai15cTlMRFg4NTBZ?oc=5",
+          "published_at": "2026-11-28T15:21:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUpmRHFSZTZuc0RLNkwzaVZOajB4ekJyb2Z1dnBfXzd4dGs3VjlacUhTNkJlRzJMeTJFRzVxbU9Oak12d1dwTURjdVBMSjNKUDZYMEJfWk9MMG8wZjFEUTNxc0ZJc3hVcFpqLURDVFk4QXhvTDRLLWlTSDI4cV91dFNPZVBPZ0tsX2Z4R01OTTZIdDc4Z21sZ242RkM?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-28T15:26:47.587448+00:00"
+  "updated_at": "2026-11-28T16:23:28.416367+00:00"
 }
