@@ -1,35 +1,35 @@
-# News Hub report - Sun 29 Nov, 12:58 AM PKT
+# News Hub report - Sun 29 Nov, 01:48 AM PKT
 
 ## Collection
-- New items this run: 21 | items in rolling pool: 520
-- Unique story clusters: 453 (duplicates merged: 67)
-- Clusters dropped as already published/queued: 34; unchanged since last analysis: 7
-- Items per outlet: Geo News 3, samaa tv 2, Engadget 2, ProPakistani 2, Pakistan Today 2, BBC 2, Dawn 1, ARY News 1, Al Jazeera 1, The Express Tribune 1, Iran International 1, The Verge 1
+- New items this run: 18 | items in rolling pool: 445
+- Unique story clusters: 393 (duplicates merged: 52)
+- Clusters dropped as already published/queued: 29; unchanged since last analysis: 8
+- Items per outlet: Geo News 5, Engadget 3, Wired 3, The Verge 2, Pakistan Today 2, Reuters 1, TechCrunch 1, The Kyiv Independent 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
 - Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
@@ -40,58 +40,130 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Former economy minister detained over Paraguay's collapsed Ueno Bank failure  [NORMAL]
-- Poster: پیراگوئے میں سابق وزیر بینک اسکینڈل میں گرفتار / Former minister arrested in Paraguay bank scandal | category politics
-- Alternative headline: Paraguay detains former minister amid fallout from Ueno Bank financial crimes
+### Karachi Traffic Plan Issued Ahead of Sunday Political Rally  [NORMAL]
+- Poster: کراچی میں سیاسی جلسے کے پیش نظر ٹریفک پلان جاری / Karachi Traffic Plan Issued for Rally | category politics
+- Alternative headline: Traffic Police Announce Diversion Plan for Karachi Political Rally
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/karachi-traffic-plan-issued-ahead-of-political-rally-on-sunday | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/karachi-traffic-plan-issued-ahead-of-political-rally-on-sunday
+- Supporting coverage: ARY News
+- Keywords: Karachi traffic plan, political rally, traffic diversions, Fawara Chowk, Karachi police, Sunday rally | hashtags: #Karachi #TrafficAlert #KarachiTraffic #PoliticalRally
+- Scheduled: Sun 29 Nov, 01:48 AM PKT
+- Caption:
+```
+Commuters beware! Karachi traffic police have issued a special diversion plan ahead of a political party's rally on Sunday.
+
+The Karachi traffic police have issued a diversion plan ahead of a political party's rally scheduled for Sunday, November 29, 2026. The rally will pass through several routes before reaching Fawara Chowk on Abdullah Haroon Road, causing expected traffic congestion on PIDC Road, Abdullah Haroon Road, and surrounding streets. Motorists are advised to use alternative routes to avoid delays.
+
+کراچی ٹریفک پولیس نے 29 نومبر 2026 بروز اتوار کو سیاسی جماعت کے جلسے کے پیش نظر ٹریفک متبادل پلان جاری کر دیا۔ یہ ریلی مختلف راستوں سے ہوتی ہوئی عبداللہ ہارون روڈ پر فوارہ چوک پہنچے گی، جس سے پی آئی ڈی سی روڈ اور ملحقہ سڑکوں پر ٹریفک دباؤ متوقع ہے۔ شہریوں کو متبادل راستے استعمال کرنے کی ہدایت کی گئی ہے۔
+
+First reported by ARY News
+
+#Karachi #TrafficAlert #KarachiTraffic #PoliticalRally
+```
+
+### US Civil Rights Group Challenges ICE Subpoenas as Free Speech Attack  [NORMAL]
+- Poster: امریکی سول رائٹس گروپ کا آئی سی ای سمن کے خلاف مقدمہ / US Rights Group Challenges ICE Subpoenas | category world
+- Alternative headline: ACLU Lawsuit Targets ICE Subpoenas Over First Amendment Violations
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss
 - Supporting coverage: Al Jazeera
-- Keywords: Ueno Bank, Paraguay, former minister, financial crimes, economy minister, bank failure | hashtags: #Paraguay #UenoBank #WorldNews #Politics
-- Scheduled: Sun 29 Nov, 01:05 AM PKT
+- Keywords: ICE subpoenas, ACLU, civil rights, First Amendment, US lawsuit, free speech | hashtags: #US #CivilRights #ACLU #FreeSpeech
+- Scheduled: Sun 29 Nov, 01:58 AM PKT
 - Caption:
 ```
-A former economy minister has been detained in Paraguay over financial crimes linked to the collapse of Ueno Bank.
+A major legal challenge is underway in the US as civil rights defenders target ICE subpoenas as a direct threat to free speech.
 
-A former economy minister in Paraguay has been detained on accusations of financial crimes. The arrest comes amid the ongoing fallout from the collapse of Ueno Bank, which has triggered investigations into high-profile figures involved in the financial crisis.
+The American Civil Liberties Union (ACLU) has filed a lawsuit challenging ICE subpoenas, arguing that they violate First Amendment rights by targeting anonymous dissenters of immigration enforcement policies.
 
-پیراگوئے میں مالیاتی جرائم کے الزام میں سابق وزیرِ معیشت کو حراست میں لے لیا گیا ہے۔ یہ گرفتاری یینو بینک کے بیٹھ جانے کے بعد سامنے آنے والے اسکینڈل کے سلسلے میں عمل میں آئی ہے، جس کی وجہ سے تحقیقات کا دائرہ وسیع ہو گیا ہے۔
+امریکی سول رائٹس گروپ اے سی ایل یو نے امیگریشن انفورسمنٹ پالیسیوں پر تنقید کرنے والوں کو نشانہ بنانے والے آئی سی ای سمن کے خلاف مقدمہ دائر کر دیا ہے، جس میں انہیں پہلی آئینی ترمیم کی خلاف ورزی قرار دیا گیا ہے۔
 
 First reported by Al Jazeera
 
-#Paraguay #UenoBank #WorldNews #Politics
+#US #CivilRights #ACLU #FreeSpeech
 ```
 
-### Macy's Thanksgiving Day Parade returns for 100th year after weather delay  [NORMAL]
-- Poster: میسیز پریڈ طوفان کے باعث مؤخر ہونے کے بعد منعقد / Macy's parade held after weather delay | category world
-- Alternative headline: New York holds 100th Macy's Thanksgiving Day Parade on Saturday after postponement
+### Russia and Ukraine Strike Energy Grid as Attacks Kill 10  [NORMAL]
+- Poster: روس اور یوکرین کے حملوں میں توانائی کا ڈھانچہ تباہ، 10 ہلاک / Russia-Ukraine Energy Strikes Kill 10 | category war
+- Alternative headline: Energy Infrastructure Targeted as Russia-Ukraine Death Toll Reaches 10
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC Science, BBC
-- Keywords: Macys Thanksgiving Day Parade, New York City, Zohran Mamdani, weather delay, 100th parade, thanksgiving | hashtags: #MacysParade #NewYork #Thanksgiving #WorldNews
-- Scheduled: Sun 29 Nov, 01:15 AM PKT
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss
+- Supporting coverage: Al Jazeera, Al Jazeera
+- Keywords: Russia Ukraine war, energy infrastructure, attacks, fatalities, hybrid attacks | hashtags: #Russia #Ukraine #UkraineWar #EnergyInfrastructure
+- Scheduled: Sun 29 Nov, 02:08 AM PKT
 - Caption:
 ```
-The 100th Macy's Thanksgiving Day Parade successfully kicked off on Saturday in New York after being delayed due to severe weather forecasts.
+As the conflict nears its fifth year, intense cross-border strikes between Russia and Ukraine have hit energy infrastructure and left 10 dead.
 
-The 100th Macy's Thanksgiving Day Parade kicked off in New York City on Saturday after a historic weather-related postponement. Originally scheduled for Thursday, Mayor Zohran Mamdani delayed the event due to gale-force winds. The rescheduled parade featured celebrities, giant balloons, and marching bands without incident.
+Russia and Ukraine have exchanged intensive and increasingly hybrid attacks targeting critical energy infrastructure, leaving at least 10 people dead as the conflict approaches its fifth anniversary of the invasion.
 
-نیویارک میں میسیز تھینکس گیونگ ڈے پریڈ خراب موسم کے باعث تاریخی تاخیر کے بعد ہفتے کے روز منعقد ہوئی۔ طوفان کے خدشات کی وجہ سے اسے جمعرات سے مؤخر کیا گیا تھا، جس میں مشہور شخصیات اور غباروں نے شرکت کی۔
+روس اور یوکرین کے درمیان توانائی کے بنیادی ڈھانچے کو نشانہ بنانے والے حملوں میں شدت آگئی ہے، اور حملوں کے نتیجے میں 10 افراد ہلاک ہو گئے ہیں۔ تنازعہ اپنی پانچویں برسی کے قریب تر ہو رہا ہے۔
 
-First reported by BBC Science
+First reported by Al Jazeera
 
-#MacysParade #NewYork #Thanksgiving #WorldNews
+#Russia #Ukraine #UkraineWar #EnergyInfrastructure
+```
+
+### France, UK and Six Allies Call for Palestinian Elections in 2027  [NORMAL]
+- Poster: فرانس، برطانیہ اور دیگر ممالک کا 2027 کے آغاز میں فلسطینی انتخابات کا مطالبہ / Countries Call for Palestinian Elections | category world
+- Alternative headline: Eight Countries Push for Postponed Palestinian Elections by Early 2027
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027
+- Supporting coverage: Dawn Latest, The Express Tribune
+- Keywords: Palestinian elections, France, UK, joint statement, Mahmoud Abbas, two-state solution | hashtags: #Palestine #Elections #France #UK #MiddleEast
+- Scheduled: Sun 29 Nov, 02:18 AM PKT
+- Caption:
+```
+France, Britain and six other nations have issued a joint call for postponed Palestinian legislative elections to be held by early 2027.
+
+France, Britain, and six other countries have issued a joint statement demanding that postponed Palestinian legislative elections take place in the first three months of 2027. The nations stressed that transparent elections are essential for democratic renewal and preserving the two-state solution.
+
+فرانس، برطانیہ اور چھ دیگر ممالک نے ایک مشترکہ بیان جاری کرتے ہوئے مؤخر ہونے والے فلسطینی پارلیمانی انتخابات 2027 کے پہلے تین مہینوں میں کرانے کا مطالبہ کیا ہے۔ ممالک نے زور دیا کہ شفاف انتخابات جمہوری تجدید کے لیے ضروری ہیں۔
+
+First reported by Dawn Latest
+
+#Palestine #Elections #France #UK #MiddleEast
+```
+
+### Historic Sikh Gurdwara Reopens in Punjab After 80 Years  [NORMAL]
+- Poster: پنجاب میں 80 سال بعد تاریخی سکھ گوردوارہ دوبارہ کھل گیا / Historic Sikh Gurdwara Reopens in Punjab | category other
+- Alternative headline: Punjab's Historic Sikh Gurdwara Reopens After Eight Decades
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmJUa0FPMnJCTTg1MWJpUXNnMzB2WE1FaEJTczlOVVM0WFZBMUNPcVZWdXNUUDBQMFQwN0dlLXJHeWNVYXJNNEZCUlZTLS15UGFuamdtLWVOV2k3aHkxb0NraGtCRkI3ekFWcjNQQzVqQzRVbF9qWS1TLVRrVXpiQ0xNRU1sQ3RFLU80Mm5UZnQyMFZZa1JZVDhhajg4aG9zMzJ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmJUa0FPMnJCTTg1MWJpUXNnMzB2WE1FaEJTczlOVVM0WFZBMUNPcVZWdXNUUDBQMFQwN0dlLXJHeWNVYXJNNEZCUlZTLS15UGFuamdtLWVOV2k3aHkxb0NraGtCRkI3ekFWcjNQQzVqQzRVbF9qWS1TLVRrVXpiQ0xNRU1sQ3RFLU80Mm5UZnQyMFZZa1JZVDhhajg4aG9zMzJ3?oc=5
+- Supporting coverage: samaa tv, samaa tv
+- Keywords: Sikh Gurdwara, reopens, Punjab, historic site, 80 years | hashtags: #Punjab #SikhGurdwara #Heritage #History
+- Scheduled: Sun 29 Nov, 02:28 AM PKT
+- Caption:
+```
+In a historic milestone, a centuries-old Sikh gurdwara in Punjab has officially reopened its doors after being closed for 80 years.
+
+A historic Sikh gurdwara located in Punjab has officially reopened after remaining closed for 80 years, according to media reports.
+
+میڈیا رپورٹس کے مطابق پنجاب میں واقع ایک تاریخی سکھ گوردوارہ 80 سال بند رہنے کے بعد باضابطہ طور پر دوبارہ کھول دیا گیا ہے۔
+
+First reported by samaa tv
+
+#Punjab #SikhGurdwara #Heritage #History
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
@@ -349,11 +421,11 @@ First reported by BBC Science
 - [published] normal | MQM-P cancels Karachi rally over security concerns, alleges PPP patron | Sat 28 Nov, 06:46 PM PKT
 - [needs_review] normal | Iran expresses readiness for US talks while warning against any fresh  | Sat 28 Nov, 06:56 PM PKT
 - [published] normal | Commercial ship hijacked off southern coast of Yemen, maritime agency  | Sat 28 Nov, 07:06 PM PKT
-- [queued] normal | Government slashes prices of jet fuel, kerosene, and light diesel oil | Sat 28 Nov, 07:16 PM PKT
-- [queued] normal | Renowned Irish comedian and broadcaster PJ Gallagher passes away at 51 | Sat 28 Nov, 07:26 PM PKT
-- [queued] normal | Taiwan Opposition Party Secures Victory in Taipei Mayoral Re-Election | Sat 28 Nov, 07:36 PM PKT
-- [queued] normal | Star Fast Bowler Naseem Shah Ruled Out of ILT20 Due to Knee Injury | Sat 28 Nov, 07:46 PM PKT
-- [queued] normal | Pakistani Envoy to Kuwait Visits National Injured in Drone Attack | Sat 28 Nov, 07:56 PM PKT
+- [needs_review] normal | Government slashes prices of jet fuel, kerosene, and light diesel oil | Sat 28 Nov, 07:16 PM PKT
+- [needs_review] normal | Renowned Irish comedian and broadcaster PJ Gallagher passes away at 51 | Sat 28 Nov, 07:26 PM PKT
+- [needs_review] normal | Taiwan Opposition Party Secures Victory in Taipei Mayoral Re-Election | Sat 28 Nov, 07:36 PM PKT
+- [needs_review] normal | Star Fast Bowler Naseem Shah Ruled Out of ILT20 Due to Knee Injury | Sat 28 Nov, 07:46 PM PKT
+- [published] normal | Pakistani Envoy to Kuwait Visits National Injured in Drone Attack | Sat 28 Nov, 07:56 PM PKT
 - [queued] normal | Violence erupts at anti-government protests in Albania | Sat 28 Nov, 08:26 PM PKT
 - [queued] normal | Bangladesh's Mushfiqur Rahim to retire in February, board announces | Sat 28 Nov, 08:36 PM PKT
 - [queued] normal | Iran points to Europe’s war role after Italians killed in Kuwait strik | Sat 28 Nov, 08:46 PM PKT
@@ -377,16 +449,19 @@ First reported by BBC Science
 - [queued] normal | Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Serious | Sun 29 Nov, 12:55 AM PKT
 - [queued] normal | Former economy minister detained over Paraguay's collapsed Ueno Bank f | Sun 29 Nov, 01:05 AM PKT
 - [queued] normal | Macy's Thanksgiving Day Parade returns for 100th year after weather de | Sun 29 Nov, 01:15 AM PKT
+- [queued] normal | Karachi Traffic Plan Issued Ahead of Sunday Political Rally | Sun 29 Nov, 01:48 AM PKT
+- [queued] normal | US Civil Rights Group Challenges ICE Subpoenas as Free Speech Attack | Sun 29 Nov, 01:58 AM PKT
+- [queued] normal | Russia and Ukraine Strike Energy Grid as Attacks Kill 10 | Sun 29 Nov, 02:08 AM PKT
+- [queued] normal | France, UK and Six Allies Call for Palestinian Elections in 2027 | Sun 29 Nov, 02:18 AM PKT
+- [queued] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
 
 ## Publishing this run
-- Published 'Commercial ship hijacked off southern coast of Yemen, maritime agency reports'.
+- Published 'Pakistani Envoy to Kuwait Visits National Injured in Drone Attack'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 5996 | output tokens: 2437
-- Errors: 3
-  - Gemini gemini-3.8-flash: HTTP 503 {
+- Calls: 2 | prompt tokens: 7487 | output tokens: 2842
+- Errors: 1
+  - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 64 column 7 (char 3199)
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
