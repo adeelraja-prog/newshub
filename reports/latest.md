@@ -1,145 +1,148 @@
-# News Hub report - Sat 28 Nov, 10:20 PM PKT
+# News Hub report - Sat 28 Nov, 11:09 PM PKT
 
 ## Collection
-- New items this run: 39 | items in rolling pool: 667
-- Unique story clusters: 565 (duplicates merged: 102)
-- Clusters dropped as already published/queued: 30; unchanged since last analysis: 9
-- Items per outlet: Pakistan Today 7, Dawn 4, samaa tv 3, Geo News 3, Al Jazeera 3, Engadget 3, Dawn Latest 2, TechJuice 2, The News International 1, Jang Urdu 1, Journalism Pakistan 1, The Express Tribune 1
+- New items this run: 40 | items in rolling pool: 644
+- Unique story clusters: 547 (duplicates merged: 97)
+- Clusters dropped as already published/queued: 30; unchanged since last analysis: 8
+- Items per outlet: Pakistan Today 11, Engadget 6, Geo News 4, Dawn Latest 2, ARY News 2, Jang Urdu 2, Al Jazeera 2, TechJuice 2, samaa tv 1, Dunya News 1, UrduPoint 1, TechCrunch 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
+- Feed entries checked: 30 | new uploads queued: 1 | first-run seeded: 0
+- Adeel Raja: MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI EXPOSED | https://www.youtube.com/watch?v=y3kHCQcwnN0
 
 ## Top 5 most important
-- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 1 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Myanmar military airstrike on village school kills at least 30 people  [NORMAL]
-- Poster: میانمار میں فضائی حملہ، اسکول پر بمباری سے 30 افراد جاں بحق / Myanmar airstrike on school kills 30 | category politics
-- Alternative headline: Opposition reports at least 30 killed in Myanmar school airstrike
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: Myanmar airstrike, Myanmar military, school attack, casualty, opposition | hashtags: #Myanmar #Airstrike #BreakingNews
-- Scheduled: Sat 28 Nov, 10:20 PM PKT
-- Caption:
-```
-At least 30 people have been killed in a military airstrike on a village school in Myanmar, according to the opposition.
-
-According to The Express Tribune, an airstrike by the Myanmar military on a village school has resulted in the deaths of at least 30 people, as reported by the opposition.
-
-دی ایکسپریس ٹریبیون کے مطابق میانمار کی فوج کے ایک گاؤں کے اسکول پر فضائی حملے میں کم از کم 30 افراد ہلاک ہو گئے ہیں، جس کی اطلاع اپوزیشن نے دی ہے۔
-
-First reported by The Express Tribune.
-
-#Myanmar #Airstrike #BreakingNews
-```
-
-### PM Shehbaz and CDF Munir speak with Pakistani astronaut in space  [NORMAL]
-- Poster: وزیراعظم شہباز اور آرمی چیف کی خلاء میں پاکستانی خلاء باز سے گفتگو / PM, CDF speak to Pakistani astronaut in space | category other
-- Alternative headline: PM Shehbaz, CDF Munir call Pakistani astronaut aboard Tiangong station
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhCVDN1bWlUbVE2eFZzajNUbmV3OWVPNm5BNks1Y1pQUW1PZEJzZGk5ZTkwTUhSdU4yQXpUVE9xUWtLQVpFd1Nvck8yZEIyQmQtUnR1QlFKVHVnZnYtQmFOWEFaSlZxSTRtTFZkTEwzMHNPVkh2ajFmMUh1SWFjMUNqb1czVFFESDZEUUZiSGJjQ0xIZzZpRG5kbmxWa0xIbFdzeDR2UE16NkdSekl5MEhmTXRsQk9iZ3ZDZFBjNjFoNUZfZTJaelZHRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhCVDN1bWlUbVE2eFZzajNUbmV3OWVPNm5BNks1Y1pQUW1PZEJzZGk5ZTkwTUhSdU4yQXpUVE9xUWtLQVpFd1Nvck8yZEIyQmQtUnR1QlFKVHVnZnYtQmFOWEFaSlZxSTRtTFZkTEwzMHNPVkh2ajFmMUh1SWFjMUNqb1czVFFESDZEUUZiSGJjQ0xIZzZpRG5kbmxWa0xIbFdzeDR2UE16NkdSekl5MEhmTXRsQk9iZ3ZDZFBjNjFoNUZfZTJaelZHRQ?oc=5
-- Supporting coverage: Dawn, The Express Tribune, Dawn Latest, Geo News, Geo News, samaa tv
-- Keywords: Pakistani astronaut, PM Shehbaz, CDF Munir, Tiangong space station, Zeeshan Ali | hashtags: #PakistanInSpace #ZeeshanAli #Tiangong #PMShehbaz
-- Scheduled: Sat 28 Nov, 10:30 PM PKT
-- Caption:
-```
-Prime Minister Shehbaz Sharif and Chief of Defence Forces Gen. Munir spoke on the phone with Pakistan's astronaut aboard China's Tiangong space station.
-
-Prime Minister Shehbaz Sharif and CDF Gen. Munir spoke on the phone with Pakistani astronaut Zeeshan Ali aboard China’s Tiangong space station, hailing the historic achievement as a beacon of light for the nation.
-
-وزیر اعظم شہباز شریف اور سی ڈی ایف جنرل منیر نے چین کے تیانگونگ خلائی اسٹیشن پر موجود پاکستانی خلاء باز ذیشان علی سے فون پر گفتگو کی اور اس تاریخی کامیابی کو سراہا۔
-
-First reported by Dawn; also reported by Geo News and The Express Tribune.
-
-#PakistanInSpace #ZeeshanAli #Tiangong #PMShehbaz
-```
-
-### Alcaraz leads Spain into Davis Cup final showdown with Italy  [NORMAL]
-- Poster: کارلوس الکاراز نے اسپین کو ڈیوس کپ کے فائنل میں پہنچا دیا / Alcaraz leads Spain to Davis Cup final | category sports
-- Alternative headline: Carlos Alcaraz seals Spain's place in Davis Cup final against Italy
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy
-- Supporting coverage: ARY News, Dawn, Dawn Latest
-- Keywords: Davis Cup, Carlos Alcaraz, Spain tennis, Italy, Bologna | hashtags: #DavisCup #CarlosAlcaraz #Tennis #SpainVsItaly
-- Scheduled: Sat 28 Nov, 10:40 PM PKT
-- Caption:
-```
-Carlos Alcaraz and Rafael Jodar secured victories against Great Britain to send Spain into a consecutive Davis Cup final.
-
-According to ARY News, Carlos Alcaraz and Rafael Jodar led Spain to a second consecutive Davis Cup final with victories against Great Britain in Bologna. Spain will now face defending champions Italy in the title decider.
-
-اے آر وائی نیوز کے مطابق کارلوس الکاراز اور رافیل جودار نے بولونیا میں برطانیہ کے خلاف فتح حاصل کر کے اسپین کو مسلسل دوسری بار ڈیوس کپ کے فائنل میں پہنچا دیا۔ اب فائنل میں اسپین کا مقابلہ اٹلی سے ہوگا۔
-
-First reported by ARY News; also reported by Dawn.
-
-#DavisCup #CarlosAlcaraz #Tennis #SpainVsItaly
-```
-
-### Video reveals aftermath of deadly airstrike at Myanmar wedding venue  [NORMAL]
-- Poster: میانمار میں شادی کی تقریب پر فضائی حملہ، کم از کم 21 افراد جاں بحق / Airstrike on Myanmar wedding kills 21 | category disaster
-- Alternative headline: Rights group reports at least 21 killed in Myanmar wedding strike
+### Dozens killed as Myanmar military air strikes hit wedding and school  [NORMAL]
+- Poster: میانمار میں فوجی فضائی حملے، شادی کی تقریب اور اسکول تباہ، دسیوں ہلاک / Dozens killed in Myanmar military air strikes on wedding and school | category war
+- Alternative headline: Myanmar military air strikes leave dozens dead at wedding and school
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Myanmar wedding airstrike, Myanmar military, wedding venue, casualties, rights group | hashtags: #Myanmar #Airstrike #HumanRights
-- Scheduled: Sat 28 Nov, 10:50 PM PKT
+- Original source: published_report - BBC World https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC World https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC World
+- Keywords: Myanmar air strikes, military strikes, wedding venue, school bombing, Shan state, Magway region | hashtags: #Myanmar #AirStrikes #WorldNews #Conflict #BBC
+- Scheduled: Sat 28 Nov, 11:09 PM PKT
 - Caption:
 ```
-A new video shows the devastating aftermath of a military airstrike that hit a wedding venue in Myanmar.
+Dozens of people have been killed across Myanmar after military air strikes targeted a wedding venue and a school.
 
-According to Al Jazeera, a rights group has reported that at least 21 people were killed after Myanmar’s military carried out an airstrike targeting a wedding venue.
+Dozens of people have been killed across Myanmar in recent military air strikes, including at a wedding venue in Shan state and a school in the Magway region. At least 21 people died at the wedding site, while 20 civilians were killed at the school. The military also bombed a residential area in Rakhine state.
 
-الجزیرہ کے مطابق ایک حقوق انسانی تنظیم نے بتایا ہے کہ میانمار کی فوج کی جانب سے شادی کی تقریب پر کیے گئے فضائی حملے میں کم از کم 21 افراد ہلاک ہو گئے ہیں۔
+میانمار میں فوج کے فضائی حملوں کے نتیجے میں شادی کی تقریب اور اسکول سمیت مختلف مقامات پر دسیوں افراد ہلاک ہو گئے۔ شان ریاست میں شادی کے مقام پر کم از کم 21 افراد جاں بحق ہوئے جبکہ ماگوے کے اسکول میں 20 شہری مارے گئے۔
 
-First reported by Al Jazeera.
+First reported by BBC World.
 
-#Myanmar #Airstrike #HumanRights
+#Myanmar #AirStrikes #WorldNews #Conflict #BBC
 ```
 
-- Indian outlets blocked this run: 2 items
+### Israeli strike kills two Doctors Without Borders staff in Gaza  [NORMAL]
+- Poster: غزہ میں اسرائیلی فضائی حملہ، ڈاکٹرز ود آؤٹ بارڈرز کے دو کارکن جاں بحق / Israeli strike kills two Doctors Without Borders staff in Gaza | category war
+- Alternative headline: Two Doctors Without Borders workers killed in Israeli strike on Gaza clinic
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5
+- Supporting coverage: The Express Tribune, The New York Times, Pakistan Today
+- Keywords: Doctors Without Borders, Israeli strike, Gaza clinic, MSF staff, aid workers, Gaza conflict | hashtags: #Gaza #MSF #DoctorsWithoutBorders #Israel #WorldNews
+- Scheduled: Sat 28 Nov, 11:19 PM PKT
+- Caption:
+```
+Two staff members of the medical charity Doctors Without Borders have been killed in an Israeli strike in Gaza.
+
+An Israeli strike in Gaza has resulted in the deaths of two staff members working with the international medical humanitarian organisation Doctors Without Borders. The incident highlights the ongoing dangers faced by aid workers and medical personnel operating in the conflict zone.
+
+غزہ میں ہونے والے ایک اسرائیلی حملے میں بین الاقوامی طبی تنظیم 'ڈاکٹرز ود آؤٹ بارڈرز' کے دو عملہ ارکان جاں بحق ہو گئے۔ اس واقعے سے جنگ زدہ علاقے میں امدادی کارکنوں کو درپیش شدید خطرات اجاگر ہوتے ہیں۔
+
+First reported by The Express Tribune.
+
+#Gaza #MSF #DoctorsWithoutBorders #Israel #WorldNews
+```
+
+### Alert taxi driver foils murder bid, helps police arrest suspects in Lahore  [NORMAL]
+- Poster: لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی سے قتل میں ملوث مرد و خاتون گرفتار / Lahore taxi driver's alertness helps police arrest murder suspects | category crime
+- Alternative headline: Online taxi driver's alertness leads to arrest of murder suspects in Lahore
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1637521 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1637521
+- Supporting coverage: UrduPoint, UrduPoint, Jang Urdu
+- Keywords: Lahore taxi driver, murder suspects arrested, DIG Operations Lahore, police helpline 15, Shan Bhatti Chowk, crime prevention | hashtags: #Lahore #Police #CrimeNews #Pakistan #AlertCitizen
+- Scheduled: Sat 28 Nov, 11:29 PM PKT
+- Caption:
+```
+An online taxi driver in Lahore showed remarkable alertness by informing police after discovering his passengers were carrying a body.
+
+An online taxi driver in Lahore helped police arrest a man and a woman involved in a murder. The suspects had booked a taxi to transport what they claimed was an unconscious person, but the driver grew suspicious, dropped them near Shan Bhatti Chowk, and alerted helpline 15. Police arrived to find it was a dead body.
+
+لاہور میں آن لائن ٹیکسی ڈرائیور کی حاضر دماغی نے قتل کے ایک مبندانہ واقعے کا پردہ فاش کر دیا۔ ملزمان نے بے ہوش شخص کو اسپتال لے جانے کے بہانے ٹیکسی بک کی تھی، لیکن ڈرائیور کے شک کرنے اور پولیس کو اطلاع دینے پر معلوم ہوا کہ وہ شخص مردہ تھا۔
+
+First reported by Jang Urdu.
+
+#Lahore #Police #CrimeNews #Pakistan #AlertCitizen
+```
+
+### Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2663 votes  [NORMAL]
+- Poster: سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب / Haq Nawaz Talpur elected Sindh High Court Bar Association president | category courts
+- Alternative headline: Sindh High Court Bar Association elects Haq Nawaz Talpur as president
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1637523 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1637523
+- Supporting coverage: UrduPoint, Jang Urdu
+- Keywords: Sindh High Court Bar Association, Haq Nawaz Talpur, bar election, Karachi news, lawyers election, presidential candidate | hashtags: #SindhHighCourt #BarAssociation #Lawyers #Karachi #Elections
+- Scheduled: Sat 28 Nov, 11:39 PM PKT
+- Caption:
+```
+Haq Nawaz Talpur has been elected as the president of the Sindh High Court Bar Association in the annual elections.
+
+The final results of the Sindh High Court Bar Association annual elections have been announced, with Haq Nawaz Talpur securing victory for the presidency by obtaining 2663 votes. Runner-up عامر نواز وڑائچ secured 1697 votes according to the official results released from Karachi.
+
+سندھ ہائیکورٹ بار ایسوسی ایشن کے سالانہ انتخابات کے حتمی نتائج جاری کر دیے گئے ہیں۔ حق نواز تالپور 2663 ووٹ لے کر صدر منتخب ہو گئے ہیں جبکہ عامر نواز وڑائچ 1697 ووٹوں کے ساتھ دوسرے نمبر پر رہے۔
+
+First reported by Jang Urdu.
+
+#SindhHighCourt #BarAssociation #Lawyers #Karachi #Elections
+```
+
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 23 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 24 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 28
 
 ## Queue status
 - [needs_review] normal | FBR seals Karachi superstore over Rs 3.27 billion tax irregularities | Wed 25 Nov, 05:03 PM PKT
@@ -396,9 +399,9 @@ First reported by Al Jazeera.
 - [needs_review] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 04:09 PM PKT
 - [needs_review] normal | Gaza’s chess players survive conflict and rebuild their community | Sat 28 Nov, 04:19 PM PKT
 - [published] normal | New Sussex project offers free mental health and recovery courses | Sat 28 Nov, 04:29 PM PKT
-- [queued] normal | Several students killed and injured in blast near Afghan school | Sat 28 Nov, 04:39 PM PKT
-- [queued] normal | Why is Trump backing Iraq’s anti-smuggling campaign? | Sat 28 Nov, 04:49 PM PKT
-- [queued] normal | Israeli strike on Gaza medical clinic kills two MSF staff | Sat 28 Nov, 04:59 PM PKT
+- [needs_review] normal | Several students killed and injured in blast near Afghan school | Sat 28 Nov, 04:39 PM PKT
+- [needs_review] normal | Why is Trump backing Iraq’s anti-smuggling campaign? | Sat 28 Nov, 04:49 PM PKT
+- [needs_review] normal | Israeli strike on Gaza medical clinic kills two MSF staff | Sat 28 Nov, 04:59 PM PKT
 - [queued] normal | MQM-P cancels Karachi rally and public gathering | Sat 28 Nov, 05:09 PM PKT
 - [queued] normal | Tributes poured in for late Irish actor PJ Gallagher | Sat 28 Nov, 05:19 PM PKT
 - [queued] normal | Israel Unity Government Talks Stall Amid Rotation Row | Sat 28 Nov, 05:35 PM PKT
@@ -423,18 +426,28 @@ First reported by Al Jazeera.
 - [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
 - [queued] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
 - [queued] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
+- [published] promo | [YouTube] MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI E | Sat 28 Nov, 11:09 PM PKT
+- [queued] normal | Dozens killed as Myanmar military air strikes hit wedding and school | Sat 28 Nov, 11:09 PM PKT
+- [queued] normal | Israeli strike kills two Doctors Without Borders staff in Gaza | Sat 28 Nov, 11:19 PM PKT
+- [queued] normal | Alert taxi driver foils murder bid, helps police arrest suspects in La | Sat 28 Nov, 11:29 PM PKT
+- [queued] normal | Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2 | Sat 28 Nov, 11:39 PM PKT
 
 ## Publishing this run
-- Published 'New Sussex project offers free mental health and recovery courses'.
+- Published '[YouTube] MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI EXPOSED'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6679 | output tokens: 2248
-- Errors: 2
+- Calls: 6 | prompt tokens: 5428 | output tokens: 2358
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an

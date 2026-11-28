@@ -196538,7 +196538,693 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "80a1f414a70fe659ac118401",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T10:38:36+00:00",
+      "last_update": "2026-11-28T17:23:22+00:00",
+      "event": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "borders",
+        "doctors",
+        "express",
+        "gaza",
+        "israeli",
+        "kills",
+        "staff",
+        "strike",
+        "the",
+        "tribune",
+        "two",
+        "without"
+      ],
+      "source_excerpt": "Israeli strike kills two Doctors Without Borders staff in Gaza The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5",
+          "published_at": "2026-11-28T10:38:36+00:00"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk9TQmhIeENCZ2NTNVRVMzZiRWplQ3l0X0UxQmdER1U4UDUySFNuTmJRam5XUUxZZXhTbi1SLWZhbzJKODdlQ1ROcW9MUWR6YWZBdWtCbUptQ1ctS3owYjhqTW11S3d4ZndYUXprYS1McUEwTVpEYmgyYWgtUlZmMGlxM1FRcHBIenp2dk5pV2xXdTRsbmZjVk8wNHMwWnc1bkhVekh5QQ?oc=5",
+          "published_at": "2026-11-28T15:18:21+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTRNT2IxSkNBZ0dDc2c2c3kwVmZiSmRGZFYydlZ1UXpfblFya09LOGo2eVlzcm9ZNDQ5bkIteE9VVjNyX0dsYjdOcmJtX3dtZTZYd0NPRDllWUlQM19LSERlSXNZd0RnQy16YXBIN1h5ZldrX0V3dU5JUG41VkhJa0hsVGRJZmdpSHR3bTg1VUVqQlEtRUx5a3pxckdDY0dYdm9iajJNZENTQQ?oc=5",
+          "published_at": "2026-11-28T17:23:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0cea4f8e2a0f1b8d8b0ae63",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T13:55:16+00:00",
+      "last_update": "2026-11-28T17:11:12+00:00",
+      "event": "لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "تصویر۔لاہور",
+        "حاضر",
+        "خاتون",
+        "دماغی",
+        "دماغی،",
+        "علامتی",
+        "قتل",
+        "لائن",
+        "لاہور",
+        "مبینہ",
+        "مرد",
+        "مرد،",
+        "ملوث",
+        "میں",
+        "وجہ",
+        "ٹیکسی",
+        "پولیس",
+        "ڈرائیور",
+        "کرلیے",
+        "گئے۔",
+        "گرفتار"
+      ],
+      "source_excerpt": "علامتی تصویر۔لاہور میں آن لائن ٹیکسی ڈرائیور کی حاضر دماغی کی وجہ سے مبینہ قتل میں ملوث مرد اور خاتون گرفتار کرلیے گئے۔ پولیس کے...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5026357",
+          "published_at": "2026-11-28T13:55:16+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5026514",
+          "published_at": "2026-11-28T15:30:21+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1637521",
+          "published_at": "2026-11-28T17:11:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1637521",
+        "publisher_url": "https://jang.com.pk/news/1637521",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "546cab7e9729ff96dc7505da",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T15:35:24+00:00",
+      "last_update": "2026-11-28T17:11:13+00:00",
+      "event": "سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2663",
+        "الیکشن",
+        "انتخابات",
+        "ایسوسی",
+        "ایشن",
+        "بار",
+        "تالپور",
+        "جاری",
+        "حتمی",
+        "دیے",
+        "سالانہ",
+        "سندھ",
+        "صدر",
+        "مطابق",
+        "منتخب",
+        "نتائج",
+        "نواز",
+        "ووٹ",
+        "کراچی",
+        "گئے۔",
+        "ہائیکورٹ"
+      ],
+      "source_excerpt": "سندھ ہائیکورٹ بار ایسوسی ایشن کے سالانہ انتخابات کے حتمی نتائج جاری کر دیے گئے۔ کراچی سے جاری نتائج کے مطابق سندھ ہائیکورٹ بار...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5026523",
+          "published_at": "2026-11-28T15:35:24+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1637523",
+          "published_at": "2026-11-28T17:11:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1637523",
+        "publisher_url": "https://jang.com.pk/news/1637523",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3cc391a6c0d85015b1176819",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T17:29:28+00:00",
+      "last_update": "2026-11-28T17:29:28+00:00",
+      "event": "Dozens reported killed in series of Myanmar air attacks",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "and",
+        "attacks",
+        "bombed",
+        "camp",
+        "displaced",
+        "dozens",
+        "for",
+        "killed",
+        "market",
+        "monastery",
+        "myanmar",
+        "party",
+        "people",
+        "reported",
+        "school",
+        "series",
+        "wedding",
+        "were"
+      ],
+      "source_excerpt": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+          "published_at": "2026-11-28T17:29:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ef865852f87f48cc189a884",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T17:30:49+00:00",
+      "last_update": "2026-11-28T17:30:49+00:00",
+      "event": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "campaigning",
+        "child",
+        "comics",
+        "companies",
+        "girl",
+        "just",
+        "magazines",
+        "need",
+        "neville",
+        "plastic",
+        "says",
+        "she",
+        "shouldn",
+        "single",
+        "skye",
+        "started",
+        "tell",
+        "them",
+        "they",
+        "toys",
+        "use",
+        "was",
+        "when",
+        "wrong"
+      ],
+      "source_excerpt": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T17:30:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC Science",
+        "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5353cad7144fcfe112de18ee",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T10:34:58+00:00",
+      "last_update": "2026-11-28T12:20:00+00:00",
+      "event": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "been",
+        "clinic",
+        "condemned",
+        "gaza",
+        "hamas",
+        "has",
+        "health",
+        "israeli",
+        "killed",
+        "medical",
+        "military",
+        "msf",
+        "organization",
+        "says",
+        "staff",
+        "strike",
+        "targeted",
+        "terrorists",
+        "the",
+        "two",
+        "which",
+        "world"
+      ],
+      "source_excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T10:34:58+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHZLSmsyQzBrQUZfLVNadEM1MGZBbUVwSUFuZ0ZkQUY3c29CSTFERWtKbnpUQkpxOE9JLV93TTNmMXBqZ01mUTVFei16aGtSSnhIMUplUEs4YlpVSHBNVk14blVqWlB4clhleEhfZGU1TW5udktoNWtZMFRvVTdaNEhFR1gzS051WENYQ1MydGkyUllERFp3alJaTnc1djVqV2E5YUhB?oc=5",
+          "published_at": "2026-11-28T12:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6c16334693e7c5448f89630",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T17:09:18+00:00",
+      "last_update": "2026-11-28T17:09:18+00:00",
+      "event": "Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTXRTNTZqY2VhbExvLTdobmVMUWgwZGVhT3FSR0tzY2JWVjEtQVg5aWtUVXo2d0hOcm9pOU5Wa1FmazdkeF9MU0s2eDVWcWVS?oc=5",
+          "published_at": "2026-11-28T17:09:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTXRTNTZqY2VhbExvLTdobmVMUWgwZGVhT3FSR0tzY2JWVjEtQVg5aWtUVXo2d0hOcm9pOU5Wa1FmazdkeF9MU0s2eDVWcWVS?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aac309a79d9c196c7ff5855a",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T18:03:09+00:00",
+      "last_update": "2026-11-28T18:03:09+00:00",
+      "event": "Gas cylinder explosion destroys two-storey building, 4 injures in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "building",
+        "cylinder",
+        "destroys",
+        "explosion",
+        "gas",
+        "injures",
+        "karachi",
+        "storey",
+        "two"
+      ],
+      "source_excerpt": "Gas cylinder explosion destroys two-storey building, 4 injures in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gas-cylinder-explosion-destroys-two-storey-building-4-injures-in-karachi",
+          "published_at": "2026-11-28T18:03:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gas-cylinder-explosion-destroys-two-storey-building-4-injures-in-karachi",
+        "publisher_url": "https://arynews.tv/gas-cylinder-explosion-destroys-two-storey-building-4-injures-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c1534a3e206580202ef72025",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T16:13:00+00:00",
+      "last_update": "2026-11-28T16:13:00+00:00",
+      "event": "Canada ends remote border crossing permits for Americans: What changes December 1",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "affect",
+        "american",
+        "americans",
+        "area",
+        "areas",
+        "border",
+        "canada",
+        "change",
+        "changes",
+        "cross",
+        "crossing",
+        "december",
+        "ends",
+        "for",
+        "from",
+        "into",
+        "its",
+        "permits",
+        "program",
+        "remote",
+        "scrapping",
+        "that",
+        "the",
+        "thousands",
+        "through",
+        "travellers",
+        "what",
+        "who",
+        "will"
+      ],
+      "source_excerpt": "Canada ends remote border crossing permits for Americans: What changes December 1 Canada is scrapping its Remote Area Border Crossing program from December 1, 2026, a change that will affect thousands of American travellers who cross into Canada through remote border areas. The...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693042-canada-ends-remote-border-crossing-permits-for-americans-what-changes-december-1",
+          "published_at": "2026-11-28T16:13:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693042-canada-ends-remote-border-crossing-permits-for-americans-what-changes-december-1",
+        "publisher_url": "https://www.geo.tv/latest/693042-canada-ends-remote-border-crossing-permits-for-americans-what-changes-december-1",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c13cb7ff0c199470762be1a8",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T16:10:00+00:00",
+      "last_update": "2026-11-28T16:10:00+00:00",
+      "event": "Blast near Afghan school kills 10 pupils, injures dozens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "accidental",
+        "afghan",
+        "afghanistan",
+        "afp110",
+        "asadabad",
+        "blast",
+        "carelessness",
+        "depot",
+        "dozens",
+        "explosion",
+        "firm",
+        "gather",
+        "incident",
+        "injured",
+        "injures",
+        "interior",
+        "kills",
+        "kunar",
+        "men",
+        "mining",
+        "ministry",
+        "near",
+        "negligence",
+        "november",
+        "occurred",
+        "official",
+        "others",
+        "province",
+        "pupils",
+        "result",
+        "says",
+        "school",
+        "site",
+        "the"
+      ],
+      "source_excerpt": "Afghan men gather at the site of an explosion at Asadabad in Afghanistan's Kunar province on November 28, 2026.— AFP110 others injured in incident: interior ministry.Official says blast occurred at mining firm depot.Says blast result of \"negligence, carelessness\". An accidental...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693036-blast-near-afghan-school-kills-10-pupils-injures-dozens",
+          "published_at": "2026-11-28T16:10:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693036-blast-near-afghan-school-kills-10-pupils-injures-dozens",
+        "publisher_url": "https://www.geo.tv/latest/693036-blast-near-afghan-school-kills-10-pupils-injures-dozens",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "527b71b3768aa228447332b0",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T16:14:44+00:00",
+      "last_update": "2026-11-28T16:14:44+00:00",
+      "event": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capacity",
+        "computing",
+        "from",
+        "google",
+        "interested",
+        "more",
+        "musk",
+        "renting",
+        "says",
+        "spacex"
+      ],
+      "source_excerpt": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+          "published_at": "2026-11-28T16:14:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+        "publisher_url": "https://arynews.tv/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a02394d9dd40de3ce1888c73",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T16:09:38+00:00",
+      "last_update": "2026-11-28T16:09:38+00:00",
+      "event": "Sophie Cunningham makes big mark on eBay search rankings",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "big",
+        "cunningham",
+        "ebay",
+        "makes",
+        "mark",
+        "rankings",
+        "search",
+        "sophie"
+      ],
+      "source_excerpt": "Sophie Cunningham makes big mark on eBay search rankings",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sophie-cunningham-makes-big-mark-on-ebay-search-rankings",
+          "published_at": "2026-11-28T16:09:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sophie-cunningham-makes-big-mark-on-ebay-search-rankings",
+        "publisher_url": "https://arynews.tv/sophie-cunningham-makes-big-mark-on-ebay-search-rankings",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60fc45ce436af5a57ee7392f",
+      "remembered_at": "2026-11-28T18:09:20.147417+00:00",
+      "event_date": "2026-11-28T16:32:09+00:00",
+      "last_update": "2026-11-28T16:32:09+00:00",
+      "event": "'Dar-e-Nijaat' finale to be screened in cinemas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cinemas",
+        "dar",
+        "finale",
+        "nijaat",
+        "samaa",
+        "screened"
+      ],
+      "source_excerpt": "'Dar-e-Nijaat' finale to be screened in cinemas samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWE4OVhiMHFaMTNSMlB1Y3hCNF9RTTd3dTBSZFpuMlo3RUxTMm1yYjdoa3FacEhBbFd1VktYSERHTWhnVWF2QUJzX21UTTdiUmNuS21tOHpza3BkS19LOG1TX2p6Q2JHOUZrWjgxemdmSHhFZERSS0E2dS1tOXRqN3EyZHFDTGJsQjU2QTk0M2l2Szk0UGc?oc=5",
+          "published_at": "2026-11-28T16:32:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWE4OVhiMHFaMTNSMlB1Y3hCNF9RTTd3dTBSZFpuMlo3RUxTMm1yYjdoa3FacEhBbFd1VktYSERHTWhnVWF2QUJzX21UTTdiUmNuS21tOHpza3BkS19LOG1TX2p6Q2JHOUZrWjgxemdmSHhFZERSS0E2dS1tOXRqN3EyZHFDTGJsQjU2QTk0M2l2Szk0UGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-28T17:20:13.476553+00:00"
+  "updated_at": "2026-11-28T18:09:20.147417+00:00"
 }
