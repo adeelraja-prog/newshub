@@ -1,41 +1,39 @@
-# News Hub report - Sat 28 Nov, 11:09 PM PKT
+# News Hub report - Sun 29 Nov, 12:05 AM PKT
 
 ## Collection
-- New items this run: 40 | items in rolling pool: 644
-- Unique story clusters: 547 (duplicates merged: 97)
-- Clusters dropped as already published/queued: 30; unchanged since last analysis: 8
-- Items per outlet: Pakistan Today 11, Engadget 6, Geo News 4, Dawn Latest 2, ARY News 2, Jang Urdu 2, Al Jazeera 2, TechJuice 2, samaa tv 1, Dunya News 1, UrduPoint 1, TechCrunch 1
+- New items this run: 34 | items in rolling pool: 590
+- Unique story clusters: 506 (duplicates merged: 84)
+- Clusters dropped as already published/queued: 29; unchanged since last analysis: 9
+- Items per outlet: Geo News 7, Al Jazeera 4, Engadget 4, ARY News 3, samaa tv 2, The News International 2, Dawn Latest 2, The Verge 2, Wired 2, Pakistan Today 2, Jang Urdu 1, GSMArena 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 30 | new uploads queued: 1 | first-run seeded: 0
-- Adeel Raja: MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI EXPOSED | https://www.youtube.com/watch?v=y3kHCQcwnN0
+- Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Israeli strike kills two Doctors Without Borders staff in Gaza | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی، مبینہ قتل میں ملوث مرد، خاتون گرفتار | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- New Swedish clinic offers autism and ADHD reassessments | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 4 | failed: 1 | malformed/partial: 3
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
@@ -43,110 +41,156 @@
 - ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Dozens killed as Myanmar military air strikes hit wedding and school  [NORMAL]
-- Poster: میانمار میں فوجی فضائی حملے، شادی کی تقریب اور اسکول تباہ، دسیوں ہلاک / Dozens killed in Myanmar military air strikes on wedding and school | category war
-- Alternative headline: Myanmar military air strikes leave dozens dead at wedding and school
+### Facing Ouster, Netanyahu Offers Unity Government Role to Rival Eisenkot  [NORMAL]
+- Poster: عہدہ بچانے کی کوشش: نیتن یاھو کی گادی آئزن کوٹ کو اتحاد کی پیشکش / Netanyahu offers unity deal to rival Eisenkot | category politics
+- Alternative headline: Netanyahu Willing to Yield Top Post in Rotation Deal with Eisenkot
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot
+- Supporting coverage: Dawn Latest, Geo News
+- Keywords: Netanyahu unity government, Gadi Eisenkot, Israel politics, coalition government, Benjamin Netanyahu, Israel election | hashtags: #Netanyahu #Israel #Eisenkot #MiddleEastPolitics #WorldNews
+- Scheduled: Sun 29 Nov, 12:05 AM PKT
+- Caption:
+```
+Israeli Prime Minister Benjamin Netanyahu has offered to relinquish his leading role in a potential unity government to rival Gadi Eisenkot.
+
+Israeli Prime Minister Benjamin Netanyahu stated he is willing to take the secondary role in a rotation agreement with former military chief Gadi Eisenkot. This move comes as Eisenkot secures support from political partners, bringing him closer to forming a coalition and threatening Netanyahu's long tenure.
+
+اسرائیلی وزیر اعظم بنجمن نیتن یاھو نے کہا ہے کہ وہ سابق فوجی سربراہ گادی آئزن کوٹ کے ساتھ روٹیشن معاہدے میں دوسرا عہدہ سنبھالنے کو تیار ہیں۔ یہ پیشرفت ایسے وقت میں سامنے آئی ہے جب آئزن کوٹ نے اتحادیوں کی حمایت حاصل کر کے حکومت سازی کی طرف قدم بڑھایا ہے۔
+
+First reported by Dawn Latest; also reported by Geo News.
+
+#Netanyahu #Israel #Eisenkot #MiddleEastPolitics #WorldNews
+```
+
+### Brentford Humbles Manchester United 4-0 as Pochettino Suffers Nightmare Home Debut  [NORMAL]
+- Poster: برینٹفورڈ نے مانچسٹر یونائیٹڈ کو 4-0 سے شکست دے دی / Brentford thrashes Manchester United 4-0 | category sports
+- Alternative headline: Manchester United Plunges into Relegation Zone After 4-0 Defeat to Brentford
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - BBC World https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC World https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC World
-- Keywords: Myanmar air strikes, military strikes, wedding venue, school bombing, Shan state, Magway region | hashtags: #Myanmar #AirStrikes #WorldNews #Conflict #BBC
-- Scheduled: Sat 28 Nov, 11:09 PM PKT
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss
+- Supporting coverage: Al Jazeera, Dawn Latest
+- Keywords: Manchester United Brentford, Mauricio Pochettino, Premier League, Old Trafford, Brentford, football | hashtags: #MUFC #Brentford #PremierLeague #Pochettino #Football
+- Scheduled: Sun 29 Nov, 12:15 AM PKT
 - Caption:
 ```
-Dozens of people have been killed across Myanmar after military air strikes targeted a wedding venue and a school.
+Mauricio Pochettino endured a disastrous Old Trafford debut as Brentford handed Manchester United a crushing 4-0 defeat.
 
-Dozens of people have been killed across Myanmar in recent military air strikes, including at a wedding venue in Shan state and a school in the Magway region. At least 21 people died at the wedding site, while 20 civilians were killed at the school. The military also bombed a residential area in Rakhine state.
+Mauricio Pochettino experienced a nightmarish start to his home managerial tenure at Manchester United as Brentford secured a dominant 4-0 victory. The heavy defeat leaves United struggling in the Premier League relegation zone following a dismal performance at Old Trafford.
 
-میانمار میں فوج کے فضائی حملوں کے نتیجے میں شادی کی تقریب اور اسکول سمیت مختلف مقامات پر دسیوں افراد ہلاک ہو گئے۔ شان ریاست میں شادی کے مقام پر کم از کم 21 افراد جاں بحق ہوئے جبکہ ماگوے کے اسکول میں 20 شہری مارے گئے۔
+مورسیسیو پوچیٹینو کے اولڈ ٹریفورڈ میں بطور مینیجر پہلے ہی میچ میں برینٹفورڈ نے مانچسٹر یونائیٹڈ کو 4-0 سے شکست دے کر خوابناک آغاز کو ڈراؤنے خواب میں بدل دیا۔ اس شکست کے بعد یونائیٹڈ کی ٹیم پریمئر لیگ کے ریلیگیشن زون میں چلی گئی ہے۔
 
-First reported by BBC World.
+First reported by Al Jazeera; also reported by Dawn Latest.
 
-#Myanmar #AirStrikes #WorldNews #Conflict #BBC
+#MUFC #Brentford #PremierLeague #Pochettino #Football
 ```
 
-### Israeli strike kills two Doctors Without Borders staff in Gaza  [NORMAL]
-- Poster: غزہ میں اسرائیلی فضائی حملہ، ڈاکٹرز ود آؤٹ بارڈرز کے دو کارکن جاں بحق / Israeli strike kills two Doctors Without Borders staff in Gaza | category war
-- Alternative headline: Two Doctors Without Borders workers killed in Israeli strike on Gaza clinic
+### Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps In  [NORMAL]
+- Poster: این بی اے میچ کے دوران مداح نے لُکا ڈونچک کو دھکا دے دیا / Fan shoves Luka Doncic during NBA match | category sports
+- Alternative headline: Security Intervenes After Fan Shoves Luka Doncic and Tosses Wristband
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JBSFdyZUE5YUpoRUZndHFxTjU4bTJpdHQtb1Y3elhKbS1jSEFxd25lMk9pNGZKWE5qcDlXdUJUY1l2YVB2XzBZOG1vVm9ramJ0NF94QkJsV0xhVUdnVnNrSi1Za0RoaVZhYjdsZ2VZNllKTW9DaWE5bE1waEFlVHlSeHh0T0FMN05MYjlOMTBkZjkybThLbDVONmhaZ2Qw?oc=5
-- Supporting coverage: The Express Tribune, The New York Times, Pakistan Today
-- Keywords: Doctors Without Borders, Israeli strike, Gaza clinic, MSF staff, aid workers, Gaza conflict | hashtags: #Gaza #MSF #DoctorsWithoutBorders #Israel #WorldNews
-- Scheduled: Sat 28 Nov, 11:19 PM PKT
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Luka Doncic fan shove, Spurs vs Lakers, NBA security, basketball incident, Luka Doncic, LA Lakers | hashtags: #LukaDoncic #NBA #Lakers #Spurs #Basketball
+- Scheduled: Sun 29 Nov, 12:25 AM PKT
 - Caption:
 ```
-Two staff members of the medical charity Doctors Without Borders have been killed in an Israeli strike in Gaza.
+Security guards quickly intervened after a fan shoved NBA star Luka Doncic following a game between the San Antonio Spurs and LA Lakers.
 
-An Israeli strike in Gaza has resulted in the deaths of two staff members working with the international medical humanitarian organisation Doctors Without Borders. The incident highlights the ongoing dangers faced by aid workers and medical personnel operating in the conflict zone.
+Tensions flared following a game between the San Antonio Spurs and LA Lakers when a fan shoved Luka Doncic and tossed a wristband. Security personnel swiftly intervened to control the situation and manage the unruly spectator.
 
-غزہ میں ہونے والے ایک اسرائیلی حملے میں بین الاقوامی طبی تنظیم 'ڈاکٹرز ود آؤٹ بارڈرز' کے دو عملہ ارکان جاں بحق ہو گئے۔ اس واقعے سے جنگ زدہ علاقے میں امدادی کارکنوں کو درپیش شدید خطرات اجاگر ہوتے ہیں۔
+سان انتونیو اسپرز اور ایل اے لیکرز کے درمیان میچ کے اختتام پر ایک مداح نے لُکا ڈونچک کو دھکا دیا اور رسٹ بینڈ پھینکا۔ سیکیورٹی اہلکاروں نے فوری طور پر مداخلت کر کے صورتحال کو قابو میں کیا۔
 
-First reported by The Express Tribune.
+First reported by Al Jazeera.
 
-#Gaza #MSF #DoctorsWithoutBorders #Israel #WorldNews
+#LukaDoncic #NBA #Lakers #Spurs #Basketball
 ```
 
-### Alert taxi driver foils murder bid, helps police arrest suspects in Lahore  [NORMAL]
-- Poster: لاہور: آن لائن ٹیکسی ڈرائیور کی حاضر دماغی سے قتل میں ملوث مرد و خاتون گرفتار / Lahore taxi driver's alertness helps police arrest murder suspects | category crime
-- Alternative headline: Online taxi driver's alertness leads to arrest of murder suspects in Lahore
+### Dozens Killed in Devastating Series of Airstrikes Across Myanmar  [NORMAL]
+- Poster: میانمار میں فضائی حملوں کی لہر، درجنوں افراد ہلاک / Dozens killed in Myanmar airstrikes | category disaster
+- Alternative headline: Myanmar Airstrikes Target Wedding, Schools, and Displaced Camps
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1637521 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1637521
-- Supporting coverage: UrduPoint, UrduPoint, Jang Urdu
-- Keywords: Lahore taxi driver, murder suspects arrested, DIG Operations Lahore, police helpline 15, Shan Bhatti Chowk, crime prevention | hashtags: #Lahore #Police #CrimeNews #Pakistan #AlertCitizen
-- Scheduled: Sat 28 Nov, 11:29 PM PKT
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Myanmar airstrikes, Myanmar military attacks, civilian casualties, Myanmar violence, airstrike targets, displaced camp bombing | hashtags: #Myanmar #Airstrikes #BreakingNews #Conflict #HumanitarianCrisis
+- Scheduled: Sun 29 Nov, 12:35 AM PKT
 - Caption:
 ```
-An online taxi driver in Lahore showed remarkable alertness by informing police after discovering his passengers were carrying a body.
+A wave of airstrikes in Myanmar has left dozens of people dead after targeting civilian areas including a wedding party and a school.
 
-An online taxi driver in Lahore helped police arrest a man and a woman involved in a murder. The suspects had booked a taxi to transport what they claimed was an unconscious person, but the driver grew suspicious, dropped them near Shan Bhatti Chowk, and alerted helpline 15. Police arrived to find it was a dead body.
+Dozens of people have been reported killed following a series of brutal airstrikes in Myanmar. The military attacks targeted civilian locations including a wedding party, a school, a monastery, a local market, and a camp for displaced individuals.
 
-لاہور میں آن لائن ٹیکسی ڈرائیور کی حاضر دماغی نے قتل کے ایک مبندانہ واقعے کا پردہ فاش کر دیا۔ ملزمان نے بے ہوش شخص کو اسپتال لے جانے کے بہانے ٹیکسی بک کی تھی، لیکن ڈرائیور کے شک کرنے اور پولیس کو اطلاع دینے پر معلوم ہوا کہ وہ شخص مردہ تھا۔
+میانمار میں فضائی حملوں کے پے در پے واقعات میں درجنوں افراد کی ہلاکت کی اطلاعات ہیں۔ ان حملوں میں شادی کی تقریب، اسکول، خانقاہ، مارکیٹ اور مہاجرین کے کیمپ سمیت کئی سویلین مقامات کو نشانہ بنایا گیا۔
 
-First reported by Jang Urdu.
+First reported by Al Jazeera.
 
-#Lahore #Police #CrimeNews #Pakistan #AlertCitizen
+#Myanmar #Airstrikes #BreakingNews #Conflict #HumanitarianCrisis
 ```
 
-### Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2663 votes  [NORMAL]
-- Poster: سندھ ہائیکورٹ بار ایسوسی ایشن الیکشن: حق نواز تالپور 2663 ووٹ لے کر صدر منتخب / Haq Nawaz Talpur elected Sindh High Court Bar Association president | category courts
-- Alternative headline: Sindh High Court Bar Association elects Haq Nawaz Talpur as president
+### Teen Campaigner Fights Plastic Toys in Magazines: 'Companies Shouldn't Need a Child'  [NORMAL]
+- Poster: کمپنیاں بچوں کی محتاج کیوں ہوں؟ پلاسٹک کھلونوں کیخلاف کم عمر مہم جو / Teen fights magazine plastic toys | category science
+- Alternative headline: Six-Year Plastic Toy Campaign Earns Teen Spot on BBC Climate Documentary
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1637523 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1637523
-- Supporting coverage: UrduPoint, Jang Urdu
-- Keywords: Sindh High Court Bar Association, Haq Nawaz Talpur, bar election, Karachi news, lawyers election, presidential candidate | hashtags: #SindhHighCourt #BarAssociation #Lawyers #Karachi #Elections
-- Scheduled: Sat 28 Nov, 11:39 PM PKT
+- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC Science
+- Keywords: Skye Neville plastic toys, plastic pollution, BBC climate documentary, youth climate activist, single-use plastic, environmental campaign | hashtags: #ClimateChange #PlasticPollution #YouthActivism #Environment #BBC
+- Scheduled: Sun 29 Nov, 12:45 AM PKT
 - Caption:
 ```
-Haq Nawaz Talpur has been elected as the president of the Sindh High Court Bar Association in the annual elections.
+Sixteen-year-old campaigner Skye Neville argues that major companies should not rely on children to point out environmental harms.
 
-The final results of the Sindh High Court Bar Association annual elections have been announced, with Haq Nawaz Talpur securing victory for the presidency by obtaining 2663 votes. Runner-up عامر نواز وڑائچ secured 1697 votes according to the official results released from Karachi.
+Sixteen-year-old Skye Neville, who has spent six years campaigning against single-use plastic toys in magazines, asserts that companies should not require children to correct their environmentally harmful practices. Skye was selected for a new BBC documentary highlighting young environmental leaders.
 
-سندھ ہائیکورٹ بار ایسوسی ایشن کے سالانہ انتخابات کے حتمی نتائج جاری کر دیے گئے ہیں۔ حق نواز تالپور 2663 ووٹ لے کر صدر منتخب ہو گئے ہیں جبکہ عامر نواز وڑائچ 1697 ووٹوں کے ساتھ دوسرے نمبر پر رہے۔
+سولہ سالہ اسکائی نیویل، جو گزشتہ چھ سالوں سے رسالوں میں یکبارگی استعمال ہونے والے پلاسٹک کے کھلونوں کے خلاف مہم چلا رہی ہیں، کہتی ہیں کہ کمپنیوں کو ماحول دشمن رویوں کے لیے بچوں کی تنقید کا انتظار نہیں کرنا چاہیے۔
 
-First reported by Jang Urdu.
+First reported by BBC Science.
 
-#SindhHighCourt #BarAssociation #Lawyers #Karachi #Elections
+#ClimateChange #PlasticPollution #YouthActivism #Environment #BBC
 ```
 
-- Indian outlets blocked this run: 1 items
+### Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Seriousness  [NORMAL]
+- Poster: اسرائیل: آئزن کوٹ کا نیتن یاھو کی پیشکش پر فوری مذاکرات کا مطالبہ / Eisenkot offers talks to Netanyahu | category politics
+- Alternative headline: Eisenkot Invites Netanyahu to Talks Following Prime Ministerial Rotation Offer
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Eisenkot Netanyahu talks, Gadi Eisenkot, Benjamin Netanyahu, Israel unity talks, prime minister rotation, Israeli politics | hashtags: #Eisenkot #Netanyahu #IsraelPolitics #UnityGovernment #MiddleEast
+- Scheduled: Sun 29 Nov, 12:55 AM PKT
+- Caption:
+```
+Gadi Eisenkot has offered immediate talks with Benjamin Netanyahu to test the seriousness of the proposed power-sharing rotation.
+
+Following Benjamin Netanyahu's proposal to rotate the prime minister's office, rival Gadi Eisenkot responded by offering immediate talks. The meeting aims to test the true seriousness of Netanyahu's unity government overture.
+
+بنجمن نیتن یاھو کی جانب سے وزارت عظمیٰ کے منصب کی روٹیشن کی پیشکش کے بعد، گادی آئزن کوٹ نے اس کی سنجیدگی جانچنے کے لیے فوری مذاکرات کی پیشکش کی ہے۔
+
+First reported by Al Jazeera.
+
+#Eisenkot #Netanyahu #IsraelPolitics #UnityGovernment #MiddleEast
+```
+
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 24 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 28
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
-- [needs_review] normal | FBR seals Karachi superstore over Rs 3.27 billion tax irregularities | Wed 25 Nov, 05:03 PM PKT
-- [needs_review] normal | PM Shehbaz orders NCCIA restructuring, proposes Pakistan Cyber Police | Wed 25 Nov, 05:13 PM PKT
 - [needs_review] normal | Veteran Nigerian Nollywood Actor Pete Edochie Dies Aged 79 | Wed 25 Nov, 05:44 PM PKT
 - [needs_review] normal | Israeli Strike Kills Hamas Official Along With Wife and Children | Wed 25 Nov, 05:54 PM PKT
 - [needs_review] normal | Two Libyan Soldiers Die From Injuries in Attack on Russian Vessels | Wed 25 Nov, 06:04 PM PKT
@@ -402,13 +446,13 @@ First reported by Jang Urdu.
 - [needs_review] normal | Several students killed and injured in blast near Afghan school | Sat 28 Nov, 04:39 PM PKT
 - [needs_review] normal | Why is Trump backing Iraq’s anti-smuggling campaign? | Sat 28 Nov, 04:49 PM PKT
 - [needs_review] normal | Israeli strike on Gaza medical clinic kills two MSF staff | Sat 28 Nov, 04:59 PM PKT
-- [queued] normal | MQM-P cancels Karachi rally and public gathering | Sat 28 Nov, 05:09 PM PKT
-- [queued] normal | Tributes poured in for late Irish actor PJ Gallagher | Sat 28 Nov, 05:19 PM PKT
-- [queued] normal | Israel Unity Government Talks Stall Amid Rotation Row | Sat 28 Nov, 05:35 PM PKT
-- [queued] normal | Afghanistan School Blast Kills 7 Students, Injures 99 | Sat 28 Nov, 05:45 PM PKT
-- [queued] normal | Tarantulas and Scorpions Seized from Luggage at Peru Airport | Sat 28 Nov, 05:55 PM PKT
-- [queued] normal | Manchester United vs Brentford LIVE: Premier League Action | Sat 28 Nov, 06:05 PM PKT
-- [queued] normal | MQM-P cancels Karachi rally over security concerns, alleges PPP patron | Sat 28 Nov, 06:46 PM PKT
+- [needs_review] normal | MQM-P cancels Karachi rally and public gathering | Sat 28 Nov, 05:09 PM PKT
+- [needs_review] normal | Tributes poured in for late Irish actor PJ Gallagher | Sat 28 Nov, 05:19 PM PKT
+- [needs_review] normal | Israel Unity Government Talks Stall Amid Rotation Row | Sat 28 Nov, 05:35 PM PKT
+- [needs_review] normal | Afghanistan School Blast Kills 7 Students, Injures 99 | Sat 28 Nov, 05:45 PM PKT
+- [needs_review] normal | Tarantulas and Scorpions Seized from Luggage at Peru Airport | Sat 28 Nov, 05:55 PM PKT
+- [needs_review] normal | Manchester United vs Brentford LIVE: Premier League Action | Sat 28 Nov, 06:05 PM PKT
+- [published] normal | MQM-P cancels Karachi rally over security concerns, alleges PPP patron | Sat 28 Nov, 06:46 PM PKT
 - [queued] normal | Iran expresses readiness for US talks while warning against any fresh  | Sat 28 Nov, 06:56 PM PKT
 - [queued] normal | Commercial ship hijacked off southern coast of Yemen, maritime agency  | Sat 28 Nov, 07:06 PM PKT
 - [queued] normal | Government slashes prices of jet fuel, kerosene, and light diesel oil | Sat 28 Nov, 07:16 PM PKT
@@ -431,23 +475,21 @@ First reported by Jang Urdu.
 - [queued] normal | Israeli strike kills two Doctors Without Borders staff in Gaza | Sat 28 Nov, 11:19 PM PKT
 - [queued] normal | Alert taxi driver foils murder bid, helps police arrest suspects in La | Sat 28 Nov, 11:29 PM PKT
 - [queued] normal | Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2 | Sat 28 Nov, 11:39 PM PKT
+- [queued] normal | Facing Ouster, Netanyahu Offers Unity Government Role to Rival Eisenko | Sun 29 Nov, 12:05 AM PKT
+- [queued] normal | Brentford Humbles Manchester United 4-0 as Pochettino Suffers Nightmar | Sun 29 Nov, 12:15 AM PKT
+- [queued] normal | Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps  | Sun 29 Nov, 12:25 AM PKT
+- [queued] normal | Dozens Killed in Devastating Series of Airstrikes Across Myanmar | Sun 29 Nov, 12:35 AM PKT
+- [queued] normal | Teen Campaigner Fights Plastic Toys in Magazines: 'Companies Shouldn't | Sun 29 Nov, 12:45 AM PKT
+- [queued] normal | Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Serious | Sun 29 Nov, 12:55 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI EXPOSED'.
+- Published 'MQM-P cancels Karachi rally over security concerns, alleges PPP patronizing nationalists'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 5428 | output tokens: 2358
-- Errors: 4
+- Calls: 3 | prompt tokens: 5851 | output tokens: 3277
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
