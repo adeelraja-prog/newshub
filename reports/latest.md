@@ -1,205 +1,99 @@
-# News Hub report - Sun 29 Nov, 12:05 AM PKT
+# News Hub report - Sun 29 Nov, 12:58 AM PKT
 
 ## Collection
-- New items this run: 34 | items in rolling pool: 590
-- Unique story clusters: 506 (duplicates merged: 84)
-- Clusters dropped as already published/queued: 29; unchanged since last analysis: 9
-- Items per outlet: Geo News 7, Al Jazeera 4, Engadget 4, ARY News 3, samaa tv 2, The News International 2, Dawn Latest 2, The Verge 2, Wired 2, Pakistan Today 2, Jang Urdu 1, GSMArena 1
+- New items this run: 21 | items in rolling pool: 520
+- Unique story clusters: 453 (duplicates merged: 67)
+- Clusters dropped as already published/queued: 34; unchanged since last analysis: 7
+- Items per outlet: Geo News 3, samaa tv 2, Engadget 2, ProPakistani 2, Pakistan Today 2, BBC 2, Dawn 1, ARY News 1, Al Jazeera 1, The Express Tribune 1, Iran International 1, The Verge 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Brentford thrash Manchester United 4-0 as Pochettino has horror home debut | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Dozens reported killed in series of Myanmar air attacks | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Former minister arrested in Paraguay’s latest Ueno Bank failure fallout | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Facing Ouster, Netanyahu Offers Unity Government Role to Rival Eisenkot  [NORMAL]
-- Poster: عہدہ بچانے کی کوشش: نیتن یاھو کی گادی آئزن کوٹ کو اتحاد کی پیشکش / Netanyahu offers unity deal to rival Eisenkot | category politics
-- Alternative headline: Netanyahu Willing to Yield Top Post in Rotation Deal with Eisenkot
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot
-- Supporting coverage: Dawn Latest, Geo News
-- Keywords: Netanyahu unity government, Gadi Eisenkot, Israel politics, coalition government, Benjamin Netanyahu, Israel election | hashtags: #Netanyahu #Israel #Eisenkot #MiddleEastPolitics #WorldNews
-- Scheduled: Sun 29 Nov, 12:05 AM PKT
-- Caption:
-```
-Israeli Prime Minister Benjamin Netanyahu has offered to relinquish his leading role in a potential unity government to rival Gadi Eisenkot.
-
-Israeli Prime Minister Benjamin Netanyahu stated he is willing to take the secondary role in a rotation agreement with former military chief Gadi Eisenkot. This move comes as Eisenkot secures support from political partners, bringing him closer to forming a coalition and threatening Netanyahu's long tenure.
-
-اسرائیلی وزیر اعظم بنجمن نیتن یاھو نے کہا ہے کہ وہ سابق فوجی سربراہ گادی آئزن کوٹ کے ساتھ روٹیشن معاہدے میں دوسرا عہدہ سنبھالنے کو تیار ہیں۔ یہ پیشرفت ایسے وقت میں سامنے آئی ہے جب آئزن کوٹ نے اتحادیوں کی حمایت حاصل کر کے حکومت سازی کی طرف قدم بڑھایا ہے۔
-
-First reported by Dawn Latest; also reported by Geo News.
-
-#Netanyahu #Israel #Eisenkot #MiddleEastPolitics #WorldNews
-```
-
-### Brentford Humbles Manchester United 4-0 as Pochettino Suffers Nightmare Home Debut  [NORMAL]
-- Poster: برینٹفورڈ نے مانچسٹر یونائیٹڈ کو 4-0 سے شکست دے دی / Brentford thrashes Manchester United 4-0 | category sports
-- Alternative headline: Manchester United Plunges into Relegation Zone After 4-0 Defeat to Brentford
+### Former economy minister detained over Paraguay's collapsed Ueno Bank failure  [NORMAL]
+- Poster: پیراگوئے میں سابق وزیر بینک اسکینڈل میں گرفتار / Former minister arrested in Paraguay bank scandal | category politics
+- Alternative headline: Paraguay detains former minister amid fallout from Ueno Bank financial crimes
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss
-- Supporting coverage: Al Jazeera, Dawn Latest
-- Keywords: Manchester United Brentford, Mauricio Pochettino, Premier League, Old Trafford, Brentford, football | hashtags: #MUFC #Brentford #PremierLeague #Pochettino #Football
-- Scheduled: Sun 29 Nov, 12:15 AM PKT
-- Caption:
-```
-Mauricio Pochettino endured a disastrous Old Trafford debut as Brentford handed Manchester United a crushing 4-0 defeat.
-
-Mauricio Pochettino experienced a nightmarish start to his home managerial tenure at Manchester United as Brentford secured a dominant 4-0 victory. The heavy defeat leaves United struggling in the Premier League relegation zone following a dismal performance at Old Trafford.
-
-مورسیسیو پوچیٹینو کے اولڈ ٹریفورڈ میں بطور مینیجر پہلے ہی میچ میں برینٹفورڈ نے مانچسٹر یونائیٹڈ کو 4-0 سے شکست دے کر خوابناک آغاز کو ڈراؤنے خواب میں بدل دیا۔ اس شکست کے بعد یونائیٹڈ کی ٹیم پریمئر لیگ کے ریلیگیشن زون میں چلی گئی ہے۔
-
-First reported by Al Jazeera; also reported by Dawn Latest.
-
-#MUFC #Brentford #PremierLeague #Pochettino #Football
-```
-
-### Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps In  [NORMAL]
-- Poster: این بی اے میچ کے دوران مداح نے لُکا ڈونچک کو دھکا دے دیا / Fan shoves Luka Doncic during NBA match | category sports
-- Alternative headline: Security Intervenes After Fan Shoves Luka Doncic and Tosses Wristband
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss
 - Supporting coverage: Al Jazeera
-- Keywords: Luka Doncic fan shove, Spurs vs Lakers, NBA security, basketball incident, Luka Doncic, LA Lakers | hashtags: #LukaDoncic #NBA #Lakers #Spurs #Basketball
-- Scheduled: Sun 29 Nov, 12:25 AM PKT
+- Keywords: Ueno Bank, Paraguay, former minister, financial crimes, economy minister, bank failure | hashtags: #Paraguay #UenoBank #WorldNews #Politics
+- Scheduled: Sun 29 Nov, 01:05 AM PKT
 - Caption:
 ```
-Security guards quickly intervened after a fan shoved NBA star Luka Doncic following a game between the San Antonio Spurs and LA Lakers.
+A former economy minister has been detained in Paraguay over financial crimes linked to the collapse of Ueno Bank.
 
-Tensions flared following a game between the San Antonio Spurs and LA Lakers when a fan shoved Luka Doncic and tossed a wristband. Security personnel swiftly intervened to control the situation and manage the unruly spectator.
+A former economy minister in Paraguay has been detained on accusations of financial crimes. The arrest comes amid the ongoing fallout from the collapse of Ueno Bank, which has triggered investigations into high-profile figures involved in the financial crisis.
 
-سان انتونیو اسپرز اور ایل اے لیکرز کے درمیان میچ کے اختتام پر ایک مداح نے لُکا ڈونچک کو دھکا دیا اور رسٹ بینڈ پھینکا۔ سیکیورٹی اہلکاروں نے فوری طور پر مداخلت کر کے صورتحال کو قابو میں کیا۔
+پیراگوئے میں مالیاتی جرائم کے الزام میں سابق وزیرِ معیشت کو حراست میں لے لیا گیا ہے۔ یہ گرفتاری یینو بینک کے بیٹھ جانے کے بعد سامنے آنے والے اسکینڈل کے سلسلے میں عمل میں آئی ہے، جس کی وجہ سے تحقیقات کا دائرہ وسیع ہو گیا ہے۔
 
-First reported by Al Jazeera.
+First reported by Al Jazeera
 
-#LukaDoncic #NBA #Lakers #Spurs #Basketball
+#Paraguay #UenoBank #WorldNews #Politics
 ```
 
-### Dozens Killed in Devastating Series of Airstrikes Across Myanmar  [NORMAL]
-- Poster: میانمار میں فضائی حملوں کی لہر، درجنوں افراد ہلاک / Dozens killed in Myanmar airstrikes | category disaster
-- Alternative headline: Myanmar Airstrikes Target Wedding, Schools, and Displaced Camps
+### Macy's Thanksgiving Day Parade returns for 100th year after weather delay  [NORMAL]
+- Poster: میسیز پریڈ طوفان کے باعث مؤخر ہونے کے بعد منعقد / Macy's parade held after weather delay | category world
+- Alternative headline: New York holds 100th Macy's Thanksgiving Day Parade on Saturday after postponement
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Myanmar airstrikes, Myanmar military attacks, civilian casualties, Myanmar violence, airstrike targets, displaced camp bombing | hashtags: #Myanmar #Airstrikes #BreakingNews #Conflict #HumanitarianCrisis
-- Scheduled: Sun 29 Nov, 12:35 AM PKT
+- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC Science, BBC
+- Keywords: Macys Thanksgiving Day Parade, New York City, Zohran Mamdani, weather delay, 100th parade, thanksgiving | hashtags: #MacysParade #NewYork #Thanksgiving #WorldNews
+- Scheduled: Sun 29 Nov, 01:15 AM PKT
 - Caption:
 ```
-A wave of airstrikes in Myanmar has left dozens of people dead after targeting civilian areas including a wedding party and a school.
+The 100th Macy's Thanksgiving Day Parade successfully kicked off on Saturday in New York after being delayed due to severe weather forecasts.
 
-Dozens of people have been reported killed following a series of brutal airstrikes in Myanmar. The military attacks targeted civilian locations including a wedding party, a school, a monastery, a local market, and a camp for displaced individuals.
+The 100th Macy's Thanksgiving Day Parade kicked off in New York City on Saturday after a historic weather-related postponement. Originally scheduled for Thursday, Mayor Zohran Mamdani delayed the event due to gale-force winds. The rescheduled parade featured celebrities, giant balloons, and marching bands without incident.
 
-میانمار میں فضائی حملوں کے پے در پے واقعات میں درجنوں افراد کی ہلاکت کی اطلاعات ہیں۔ ان حملوں میں شادی کی تقریب، اسکول، خانقاہ، مارکیٹ اور مہاجرین کے کیمپ سمیت کئی سویلین مقامات کو نشانہ بنایا گیا۔
+نیویارک میں میسیز تھینکس گیونگ ڈے پریڈ خراب موسم کے باعث تاریخی تاخیر کے بعد ہفتے کے روز منعقد ہوئی۔ طوفان کے خدشات کی وجہ سے اسے جمعرات سے مؤخر کیا گیا تھا، جس میں مشہور شخصیات اور غباروں نے شرکت کی۔
 
-First reported by Al Jazeera.
+First reported by BBC Science
 
-#Myanmar #Airstrikes #BreakingNews #Conflict #HumanitarianCrisis
-```
-
-### Teen Campaigner Fights Plastic Toys in Magazines: 'Companies Shouldn't Need a Child'  [NORMAL]
-- Poster: کمپنیاں بچوں کی محتاج کیوں ہوں؟ پلاسٹک کھلونوں کیخلاف کم عمر مہم جو / Teen fights magazine plastic toys | category science
-- Alternative headline: Six-Year Plastic Toy Campaign Earns Teen Spot on BBC Climate Documentary
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC Science
-- Keywords: Skye Neville plastic toys, plastic pollution, BBC climate documentary, youth climate activist, single-use plastic, environmental campaign | hashtags: #ClimateChange #PlasticPollution #YouthActivism #Environment #BBC
-- Scheduled: Sun 29 Nov, 12:45 AM PKT
-- Caption:
-```
-Sixteen-year-old campaigner Skye Neville argues that major companies should not rely on children to point out environmental harms.
-
-Sixteen-year-old Skye Neville, who has spent six years campaigning against single-use plastic toys in magazines, asserts that companies should not require children to correct their environmentally harmful practices. Skye was selected for a new BBC documentary highlighting young environmental leaders.
-
-سولہ سالہ اسکائی نیویل، جو گزشتہ چھ سالوں سے رسالوں میں یکبارگی استعمال ہونے والے پلاسٹک کے کھلونوں کے خلاف مہم چلا رہی ہیں، کہتی ہیں کہ کمپنیوں کو ماحول دشمن رویوں کے لیے بچوں کی تنقید کا انتظار نہیں کرنا چاہیے۔
-
-First reported by BBC Science.
-
-#ClimateChange #PlasticPollution #YouthActivism #Environment #BBC
-```
-
-### Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Seriousness  [NORMAL]
-- Poster: اسرائیل: آئزن کوٹ کا نیتن یاھو کی پیشکش پر فوری مذاکرات کا مطالبہ / Eisenkot offers talks to Netanyahu | category politics
-- Alternative headline: Eisenkot Invites Netanyahu to Talks Following Prime Ministerial Rotation Offer
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Eisenkot Netanyahu talks, Gadi Eisenkot, Benjamin Netanyahu, Israel unity talks, prime minister rotation, Israeli politics | hashtags: #Eisenkot #Netanyahu #IsraelPolitics #UnityGovernment #MiddleEast
-- Scheduled: Sun 29 Nov, 12:55 AM PKT
-- Caption:
-```
-Gadi Eisenkot has offered immediate talks with Benjamin Netanyahu to test the seriousness of the proposed power-sharing rotation.
-
-Following Benjamin Netanyahu's proposal to rotate the prime minister's office, rival Gadi Eisenkot responded by offering immediate talks. The meeting aims to test the true seriousness of Netanyahu's unity government overture.
-
-بنجمن نیتن یاھو کی جانب سے وزارت عظمیٰ کے منصب کی روٹیشن کی پیشکش کے بعد، گادی آئزن کوٹ نے اس کی سنجیدگی جانچنے کے لیے فوری مذاکرات کی پیشکش کی ہے۔
-
-First reported by Al Jazeera.
-
-#Eisenkot #Netanyahu #IsraelPolitics #UnityGovernment #MiddleEast
+#MacysParade #NewYork #Thanksgiving #WorldNews
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
-- [needs_review] normal | Veteran Nigerian Nollywood Actor Pete Edochie Dies Aged 79 | Wed 25 Nov, 05:44 PM PKT
-- [needs_review] normal | Israeli Strike Kills Hamas Official Along With Wife and Children | Wed 25 Nov, 05:54 PM PKT
-- [needs_review] normal | Two Libyan Soldiers Die From Injuries in Attack on Russian Vessels | Wed 25 Nov, 06:04 PM PKT
-- [needs_review] normal | Bangladesh Garment Workers Win 36 Percent Minimum Wage Rise | Wed 25 Nov, 06:14 PM PKT
-- [published] normal | Trump to meet Abdul El-Sayed over universal healthcare | Thu 26 Nov, 12:20 AM PKT
-- [published] normal | China urges US to avoid new tariffs as trade tensions rise | Thu 26 Nov, 12:30 AM PKT
-- [published] normal | Pakistan records 10th polio case of 2026 after KP report | Thu 26 Nov, 12:40 AM PKT
-- [published] normal | Pakistan and Russia target $5 billion trade by 2030 | Thu 26 Nov, 12:50 AM PKT
-- [published] normal | Tarar urges social media companies to establish offices in Pakistan | Thu 26 Nov, 01:00 AM PKT
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
 - [published] promo | [YouTube] Latif Khosa’s Upcoming Adiala Visit & New Provinces Game | Thu 26 Nov, 02:29 AM PKT
 - [published] promo | [YouTube] AL-QADIR TRUST CASE: WHAT HAPPENED IN TODAY’S HEARING? | Thu 26 Nov, 02:29 AM PKT
@@ -453,8 +347,8 @@ First reported by Al Jazeera.
 - [needs_review] normal | Tarantulas and Scorpions Seized from Luggage at Peru Airport | Sat 28 Nov, 05:55 PM PKT
 - [needs_review] normal | Manchester United vs Brentford LIVE: Premier League Action | Sat 28 Nov, 06:05 PM PKT
 - [published] normal | MQM-P cancels Karachi rally over security concerns, alleges PPP patron | Sat 28 Nov, 06:46 PM PKT
-- [queued] normal | Iran expresses readiness for US talks while warning against any fresh  | Sat 28 Nov, 06:56 PM PKT
-- [queued] normal | Commercial ship hijacked off southern coast of Yemen, maritime agency  | Sat 28 Nov, 07:06 PM PKT
+- [needs_review] normal | Iran expresses readiness for US talks while warning against any fresh  | Sat 28 Nov, 06:56 PM PKT
+- [published] normal | Commercial ship hijacked off southern coast of Yemen, maritime agency  | Sat 28 Nov, 07:06 PM PKT
 - [queued] normal | Government slashes prices of jet fuel, kerosene, and light diesel oil | Sat 28 Nov, 07:16 PM PKT
 - [queued] normal | Renowned Irish comedian and broadcaster PJ Gallagher passes away at 51 | Sat 28 Nov, 07:26 PM PKT
 - [queued] normal | Taiwan Opposition Party Secures Victory in Taipei Mayoral Re-Election | Sat 28 Nov, 07:36 PM PKT
@@ -481,15 +375,18 @@ First reported by Al Jazeera.
 - [queued] normal | Dozens Killed in Devastating Series of Airstrikes Across Myanmar | Sun 29 Nov, 12:35 AM PKT
 - [queued] normal | Teen Campaigner Fights Plastic Toys in Magazines: 'Companies Shouldn't | Sun 29 Nov, 12:45 AM PKT
 - [queued] normal | Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Serious | Sun 29 Nov, 12:55 AM PKT
+- [queued] normal | Former economy minister detained over Paraguay's collapsed Ueno Bank f | Sun 29 Nov, 01:05 AM PKT
+- [queued] normal | Macy's Thanksgiving Day Parade returns for 100th year after weather de | Sun 29 Nov, 01:15 AM PKT
 
 ## Publishing this run
-- Published 'MQM-P cancels Karachi rally over security concerns, alleges PPP patronizing nationalists'.
+- Published 'Commercial ship hijacked off southern coast of Yemen, maritime agency reports'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 5851 | output tokens: 3277
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 4 | prompt tokens: 5996 | output tokens: 2437
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 64 column 7 (char 3199)
