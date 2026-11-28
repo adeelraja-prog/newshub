@@ -196104,7 +196104,441 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b18d489ff0877ad37d49923",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T15:30:27+00:00",
+      "last_update": "2026-11-28T16:38:13+00:00",
+      "event": "Alcaraz leads Spain into Davis Cup final showdown with Italy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alcaraz",
+        "cup",
+        "davis",
+        "final",
+        "into",
+        "italy",
+        "leads",
+        "showdown",
+        "spain",
+        "with"
+      ],
+      "source_excerpt": "Alcaraz leads Spain into Davis Cup final showdown with Italy",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy",
+          "published_at": "2026-11-28T15:30:27+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWh1VTNsenJocmFkZ0o0LXhoYi1mVDBndGx2VC1LeTZyMWRGYWQyZllqQnVhR1JGVmFLaDVvaHN4Vm0yTEhlbnYzZ0dmVl80emlTY1l5b2NlaEkxbjZUTUxvc0huMElzVmRpbGd5b2hiZ0dWSjZkR21FSjBvZVdSVFM0QXQwd0FodVh4ZmV1SG0zQzY5MWxOQ2hn?oc=5",
+          "published_at": "2026-11-28T16:38:13+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047695/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy",
+          "published_at": "2026-11-28T16:38:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy",
+        "publisher_url": "https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5ba676f34920ffc258dd4e4",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T15:17:44+00:00",
+      "last_update": "2026-11-28T17:06:09+00:00",
+      "event": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airstrike",
+        "express",
+        "kills",
+        "least",
+        "military",
+        "myanmar",
+        "opposition",
+        "people",
+        "says",
+        "school",
+        "the",
+        "tribune",
+        "village"
+      ],
+      "source_excerpt": "Myanmar military airstrike on village school kills at least 30 people, opposition says The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5",
+          "published_at": "2026-11-28T15:17:44+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3JrYllUeV9iUzg5aTVyX3hKY3d5UGNyUkpqQWU3SDQ3ellxdTE2ckJtUG1RT3hkV3VvX09zVV9ybWswOTFlSTlZeXNqNlBxaUlCNFJZSXd5WGRhel80WmRiOUp0enMzOUN1VGtXUTR3U181WDVvV0dOc3hGaGFOdjhLSEdxSnEzRWEzVnp2WlU2SE1aNUZNQUhDNWdsajM0S3dlX2N5VU9wVzZjMjE0b2dBQ2pjX0FoeUphcWU2VTZaVW5iSEQtQQ?oc=5",
+          "published_at": "2026-11-28T17:06:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9036406fdc4f059d5c78c02",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T17:05:47+00:00",
+      "last_update": "2026-11-28T17:05:47+00:00",
+      "event": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "antonio",
+        "doncic",
+        "fan",
+        "following",
+        "game",
+        "intervenes",
+        "lakers",
+        "luka",
+        "san",
+        "security",
+        "shoved",
+        "spurs",
+        "toss",
+        "tossed",
+        "with",
+        "wristband"
+      ],
+      "source_excerpt": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+          "published_at": "2026-11-28T17:05:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ec580c1251436e398edf491",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T17:00:58+00:00",
+      "last_update": "2026-11-28T17:00:58+00:00",
+      "event": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brentford",
+        "debut",
+        "endures",
+        "has",
+        "home",
+        "horror",
+        "league",
+        "leave",
+        "manchester",
+        "mauricio",
+        "nightmare",
+        "old",
+        "pochettino",
+        "premier",
+        "relegation",
+        "thrash",
+        "trafford",
+        "united",
+        "zone"
+      ],
+      "source_excerpt": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+          "published_at": "2026-11-28T17:00:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0deb451f5e5eb0faacabeb4",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T16:43:01+00:00",
+      "last_update": "2026-11-28T16:43:01+00:00",
+      "event": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advertisement",
+        "after",
+        "again",
+        "aid",
+        "air",
+        "dropped",
+        "end",
+        "from",
+        "had",
+        "hear",
+        "imeu",
+        "israel",
+        "jazeera",
+        "military",
+        "nbc",
+        "not",
+        "policy",
+        "project",
+        "reports",
+        "the",
+        "told",
+        "urging",
+        "would",
+        "yet"
+      ],
+      "source_excerpt": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+          "published_at": "2026-11-28T16:43:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ffcc7296353a7b8a724f4655",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T16:53:20+00:00",
+      "last_update": "2026-11-28T16:53:20+00:00",
+      "event": "Dozens killed as Myanmar military strikes hit wedding venue and school",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "air",
+        "and",
+        "asian",
+        "civilians",
+        "days",
+        "dozens",
+        "east",
+        "government",
+        "have",
+        "hit",
+        "killed",
+        "military",
+        "myanmar",
+        "nation",
+        "recent",
+        "school",
+        "south",
+        "strikes",
+        "the",
+        "venue",
+        "wedding"
+      ],
+      "source_excerpt": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T16:53:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "debd83c25017ada610e05c35",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T16:49:11+00:00",
+      "last_update": "2026-11-28T16:49:11+00:00",
+      "event": "Trump-backed World Liberty crypto token falls around 50pc overnight",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "50pc",
+        "around",
+        "backed",
+        "crypto",
+        "dawn",
+        "falls",
+        "liberty",
+        "overnight",
+        "token",
+        "trump",
+        "world"
+      ],
+      "source_excerpt": "Trump-backed World Liberty crypto token falls around 50pc overnight Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM194RFJveWk4TnZXUXlpa2M3Z2M3ZjhicXZRZGVFRUI3Y01WSVk0NGJ4TVBYNHhVLW1DRmtqYXFQa0dPa1RMRDFvUlRXa3k3aTEwS1dXSW5Bc3dlVV9sN0tad2h4VGFBWDRpdm5ocUN2emdUbEk2bk1CY1hxaWMyNTBCekd1N3gxUnFtN1VaTXJ0NXJ1WGRNTnVLQXlmN2hkUXV3?oc=5",
+          "published_at": "2026-11-28T16:49:11+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047697/trump-backed-world-liberty-crypto-token-falls-around-50pc-overnight",
+          "published_at": "2026-11-28T16:49:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM194RFJveWk4TnZXUXlpa2M3Z2M3ZjhicXZRZGVFRUI3Y01WSVk0NGJ4TVBYNHhVLW1DRmtqYXFQa0dPa1RMRDFvUlRXa3k3aTEwS1dXSW5Bc3dlVV9sN0tad2h4VGFBWDRpdm5ocUN2emdUbEk2bk1CY1hxaWMyNTBCekd1N3gxUnFtN1VaTXJ0NXJ1WGRNTnVLQXlmN2hkUXV3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "652f29199de5fdeed3aff0d9",
+      "remembered_at": "2026-11-28T17:20:13.476553+00:00",
+      "event_date": "2026-11-28T15:22:00+00:00",
+      "last_update": "2026-11-28T15:22:00+00:00",
+      "event": "Nancy Guthrie update: Experts fear Savannah's mother case could take a dark turn",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alarm",
+        "and",
+        "case",
+        "continued",
+        "could",
+        "dark",
+        "enforcement",
+        "experts",
+        "fear",
+        "former",
+        "gone",
+        "guthrie",
+        "has",
+        "have",
+        "her",
+        "host",
+        "law",
+        "missing",
+        "mother",
+        "nancy",
+        "nbc",
+        "officials",
+        "over",
+        "raise",
+        "remained",
+        "savannah",
+        "show",
+        "take",
+        "the",
+        "today",
+        "turn",
+        "unsolved",
+        "update",
+        "who"
+      ],
+      "source_excerpt": "Nancy Guthrie update: Experts fear Savannah’s mother case could take a dark turn Nancy Guthrie, who is the mother of NBC Today show co-host Savannah Guthrie, has gone missing, and her case has remained unsolved. Former law enforcement officials have continued to raise alarm over the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693037-nancy-guthrie-update-experts-fear-savannahs-mother-case-could-take-a-dark-turn",
+          "published_at": "2026-11-28T15:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693037-nancy-guthrie-update-experts-fear-savannahs-mother-case-could-take-a-dark-turn",
+        "publisher_url": "https://www.geo.tv/latest/693037-nancy-guthrie-update-experts-fear-savannahs-mother-case-could-take-a-dark-turn",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-28T16:23:28.416367+00:00"
+  "updated_at": "2026-11-28T17:20:13.476553+00:00"
 }

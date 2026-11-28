@@ -1,35 +1,35 @@
-# News Hub report - Sat 28 Nov, 09:23 PM PKT
+# News Hub report - Sat 28 Nov, 10:20 PM PKT
 
 ## Collection
-- New items this run: 92 | items in rolling pool: 708
-- Unique story clusters: 585 (duplicates merged: 123)
-- Clusters dropped as already published/queued: 33; unchanged since last analysis: 9
-- Items per outlet: UrduPoint 54, Geo News 7, ARY News 5, Al Jazeera 4, Engadget 4, Dawn 2, The Express Tribune 2, Pakistan Today 2, samaa tv 1, The News International 1, Dawn Pakistan 1, Aaj English TV 1
+- New items this run: 39 | items in rolling pool: 667
+- Unique story clusters: 565 (duplicates merged: 102)
+- Clusters dropped as already published/queued: 30; unchanged since last analysis: 9
+- Items per outlet: Pakistan Today 7, Dawn 4, samaa tv 3, Geo News 3, Al Jazeera 3, Engadget 3, Dawn Latest 2, TechJuice 2, The News International 1, Jang Urdu 1, Journalism Pakistan 1, The Express Tribune 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- 2 injured as building collapses in Karachi due to ‘gas explosion’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Arthur reveals Babar stopped speaking to him after criticism | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Swinney insists Scotland's NHS is safe despite hospital scandal | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Being scammed is 'such a challenge to overcome' | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PM Shehbaz, CDF Munir speak on phone with Pakistani astronaut aboard China’s Tiangong space station | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Alcaraz leads Spain into Davis Cup final showdown with Italy | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Myanmar military airstrike on village school kills at least 30 people, opposition says | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Video shows aftermath of deadly air strike at Myanmar wedding venue | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Mo Salah’s red bus blunder leaves players amused | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
 - Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
@@ -40,58 +40,106 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Swinney insists Scotland's NHS is safe despite hospital scandal  [NORMAL]
-- Poster: اسکاٹ لینڈ کا این ایچ ایس محفوظ ہے، جان سوینی کا دعویٰ / Scotland's NHS is safe, insists John Swinney | category politics
-- Alternative headline: Scottish NHS fundamentally safe despite avoidable deaths scandal, says Swinney
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - BBC Health https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC Health https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC Health
-- Keywords: NHS Scotland, John Swinney, Aberdeen Royal Infirmary, health scandal, avoidable deaths, Scottish government | hashtags: #NHSScotland #JohnSwinney #Aberdeen #Healthcare #BBC
-- Scheduled: Sat 28 Nov, 09:23 PM PKT
-- Caption:
-```
-First Minister John Swinney insists Scotland's NHS is fundamentally safe despite scrutiny over avoidable deaths at Aberdeen Royal Infirmary.
-
-First Minister John Swinney has defended Scotland's health service, insisting it remains fundamentally safe despite mounting scrutiny over avoidable deaths at Aberdeen Royal Infirmary. A leaked report revealed 19 avoidable deaths in liver and pancreatic surgery, prompting an independent review by the Scottish government.
-
-فرسٹ منسٹر جان سوینی نے اسکاٹ لینڈ کے صحت کے نظام کا دفاع کرتے ہوئے کہا ہے کہ ایبرڈین رائل انفارمری میں اموات کے تنازع کے باوجود این ایچ ایس بنیادی طور پر محفوظ ہے۔ ایک رپورٹ میں جگر اور لبلبے کی سرجری میں اموات کا انکشاف ہوا تھا، جس پر حکومت نے انکوائری کا اعلان کیا ہے۔
-
-First reported by BBC Health
-
-#NHSScotland #JohnSwinney #Aberdeen #Healthcare #BBC
-```
-
-### Two injured in Karachi building collapse due to suspected gas explosion  [NORMAL]
-- Poster: کراچی میں گیس سلنڈر دھماکے سے عمارت منہدم، دو افراد زخمی / Two injured in Karachi building collapse from gas blast | category disaster
-- Alternative headline: Gas cylinder blast triggers residential building collapse in Karachi, injuring two
+### Myanmar military airstrike on village school kills at least 30 people  [NORMAL]
+- Poster: میانمار میں فضائی حملہ، اسکول پر بمباری سے 30 افراد جاں بحق / Myanmar airstrike on school kills 30 | category politics
+- Alternative headline: Opposition reports at least 30 killed in Myanmar school airstrike
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: building collapse, Karachi, gas explosion, Rescue 1122, Mehmoodabad, Civil Hospital | hashtags: #Karachi #BuildingCollapse #Rescue1122 #GasExplosion #BreakingNews
-- Scheduled: Sat 28 Nov, 09:33 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5
+- Supporting coverage: The Express Tribune, Pakistan Today
+- Keywords: Myanmar airstrike, Myanmar military, school attack, casualty, opposition | hashtags: #Myanmar #Airstrike #BreakingNews
+- Scheduled: Sat 28 Nov, 10:20 PM PKT
 - Caption:
 ```
-Two people sustained burn injuries when a two-storey residential building collapsed following an alleged gas cylinder explosion in Karachi.
+At least 30 people have been killed in a military airstrike on a village school in Myanmar, according to the opposition.
 
-Two people were injured with burns when a two-storey building collapsed near Mehmoodabad in Karachi, allegedly due to a gas cylinder explosion. Rescue 1122 and Edhi teams successfully pulled five trapped family members from the rubble, transferring the injured to the Burns Centre at Civil Hospital Karachi.
+According to The Express Tribune, an airstrike by the Myanmar military on a village school has resulted in the deaths of at least 30 people, as reported by the opposition.
 
-کراچی میں محمود آباد کے قریب گیس سلنڈر کے مبینہ دھماکے سے دو منزلہ عمارت منہدم ہونے کے نتیجے میں دو افراد جھلس کر زخمی ہو گئے۔ ریسکیو 1122 اور ایدھی کی ٹیموں نے ملبے تلے دبے پانچ افراد کو نکال کر سول اسپتال کے برنس سینٹر منتقل کر دیا۔
+دی ایکسپریس ٹریبیون کے مطابق میانمار کی فوج کے ایک گاؤں کے اسکول پر فضائی حملے میں کم از کم 30 افراد ہلاک ہو گئے ہیں، جس کی اطلاع اپوزیشن نے دی ہے۔
 
-First reported by Dawn Pakistan
+First reported by The Express Tribune.
 
-#Karachi #BuildingCollapse #Rescue1122 #GasExplosion #BreakingNews
+#Myanmar #Airstrike #BreakingNews
+```
+
+### PM Shehbaz and CDF Munir speak with Pakistani astronaut in space  [NORMAL]
+- Poster: وزیراعظم شہباز اور آرمی چیف کی خلاء میں پاکستانی خلاء باز سے گفتگو / PM, CDF speak to Pakistani astronaut in space | category other
+- Alternative headline: PM Shehbaz, CDF Munir call Pakistani astronaut aboard Tiangong station
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhCVDN1bWlUbVE2eFZzajNUbmV3OWVPNm5BNks1Y1pQUW1PZEJzZGk5ZTkwTUhSdU4yQXpUVE9xUWtLQVpFd1Nvck8yZEIyQmQtUnR1QlFKVHVnZnYtQmFOWEFaSlZxSTRtTFZkTEwzMHNPVkh2ajFmMUh1SWFjMUNqb1czVFFESDZEUUZiSGJjQ0xIZzZpRG5kbmxWa0xIbFdzeDR2UE16NkdSekl5MEhmTXRsQk9iZ3ZDZFBjNjFoNUZfZTJaelZHRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhCVDN1bWlUbVE2eFZzajNUbmV3OWVPNm5BNks1Y1pQUW1PZEJzZGk5ZTkwTUhSdU4yQXpUVE9xUWtLQVpFd1Nvck8yZEIyQmQtUnR1QlFKVHVnZnYtQmFOWEFaSlZxSTRtTFZkTEwzMHNPVkh2ajFmMUh1SWFjMUNqb1czVFFESDZEUUZiSGJjQ0xIZzZpRG5kbmxWa0xIbFdzeDR2UE16NkdSekl5MEhmTXRsQk9iZ3ZDZFBjNjFoNUZfZTJaelZHRQ?oc=5
+- Supporting coverage: Dawn, The Express Tribune, Dawn Latest, Geo News, Geo News, samaa tv
+- Keywords: Pakistani astronaut, PM Shehbaz, CDF Munir, Tiangong space station, Zeeshan Ali | hashtags: #PakistanInSpace #ZeeshanAli #Tiangong #PMShehbaz
+- Scheduled: Sat 28 Nov, 10:30 PM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif and Chief of Defence Forces Gen. Munir spoke on the phone with Pakistan's astronaut aboard China's Tiangong space station.
+
+Prime Minister Shehbaz Sharif and CDF Gen. Munir spoke on the phone with Pakistani astronaut Zeeshan Ali aboard China’s Tiangong space station, hailing the historic achievement as a beacon of light for the nation.
+
+وزیر اعظم شہباز شریف اور سی ڈی ایف جنرل منیر نے چین کے تیانگونگ خلائی اسٹیشن پر موجود پاکستانی خلاء باز ذیشان علی سے فون پر گفتگو کی اور اس تاریخی کامیابی کو سراہا۔
+
+First reported by Dawn; also reported by Geo News and The Express Tribune.
+
+#PakistanInSpace #ZeeshanAli #Tiangong #PMShehbaz
+```
+
+### Alcaraz leads Spain into Davis Cup final showdown with Italy  [NORMAL]
+- Poster: کارلوس الکاراز نے اسپین کو ڈیوس کپ کے فائنل میں پہنچا دیا / Alcaraz leads Spain to Davis Cup final | category sports
+- Alternative headline: Carlos Alcaraz seals Spain's place in Davis Cup final against Italy
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy
+- Supporting coverage: ARY News, Dawn, Dawn Latest
+- Keywords: Davis Cup, Carlos Alcaraz, Spain tennis, Italy, Bologna | hashtags: #DavisCup #CarlosAlcaraz #Tennis #SpainVsItaly
+- Scheduled: Sat 28 Nov, 10:40 PM PKT
+- Caption:
+```
+Carlos Alcaraz and Rafael Jodar secured victories against Great Britain to send Spain into a consecutive Davis Cup final.
+
+According to ARY News, Carlos Alcaraz and Rafael Jodar led Spain to a second consecutive Davis Cup final with victories against Great Britain in Bologna. Spain will now face defending champions Italy in the title decider.
+
+اے آر وائی نیوز کے مطابق کارلوس الکاراز اور رافیل جودار نے بولونیا میں برطانیہ کے خلاف فتح حاصل کر کے اسپین کو مسلسل دوسری بار ڈیوس کپ کے فائنل میں پہنچا دیا۔ اب فائنل میں اسپین کا مقابلہ اٹلی سے ہوگا۔
+
+First reported by ARY News; also reported by Dawn.
+
+#DavisCup #CarlosAlcaraz #Tennis #SpainVsItaly
+```
+
+### Video reveals aftermath of deadly airstrike at Myanmar wedding venue  [NORMAL]
+- Poster: میانمار میں شادی کی تقریب پر فضائی حملہ، کم از کم 21 افراد جاں بحق / Airstrike on Myanmar wedding kills 21 | category disaster
+- Alternative headline: Rights group reports at least 21 killed in Myanmar wedding strike
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Myanmar wedding airstrike, Myanmar military, wedding venue, casualties, rights group | hashtags: #Myanmar #Airstrike #HumanRights
+- Scheduled: Sat 28 Nov, 10:50 PM PKT
+- Caption:
+```
+A new video shows the devastating aftermath of a military airstrike that hit a wedding venue in Myanmar.
+
+According to Al Jazeera, a rights group has reported that at least 21 people were killed after Myanmar’s military carried out an airstrike targeting a wedding venue.
+
+الجزیرہ کے مطابق ایک حقوق انسانی تنظیم نے بتایا ہے کہ میانمار کی فوج کی جانب سے شادی کی تقریب پر کیے گئے فضائی حملے میں کم از کم 21 افراد ہلاک ہو گئے ہیں۔
+
+First reported by Al Jazeera.
+
+#Myanmar #Airstrike #HumanRights
 ```
 
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 22 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 23 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | FBR seals Karachi superstore over Rs 3.27 billion tax irregularities | Wed 25 Nov, 05:03 PM PKT
@@ -344,10 +392,10 @@ First reported by Dawn Pakistan
 - [needs_review] normal | Yemen Forces Strike Houthi Positions Amid Dire UN Hunger Warning | Sat 28 Nov, 02:53 PM PKT
 - [published] promo | [YouTube] SYSTEM CHANGE IN PAKISTAN? ZARDARI, SHARIF & MAULANA DRAMA | Sat 28 Nov, 03:49 PM PKT
 - [published] normal | Spain faces major political shift as far-right gains ground | Sat 28 Nov, 03:49 PM PKT
-- [queued] normal | PTA confirms submarine cable fault fixed, internet services restored | Sat 28 Nov, 03:59 PM PKT
-- [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 04:09 PM PKT
-- [queued] normal | Gaza’s chess players survive conflict and rebuild their community | Sat 28 Nov, 04:19 PM PKT
-- [queued] normal | New Sussex project offers free mental health and recovery courses | Sat 28 Nov, 04:29 PM PKT
+- [needs_review] normal | PTA confirms submarine cable fault fixed, internet services restored | Sat 28 Nov, 03:59 PM PKT
+- [needs_review] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 04:09 PM PKT
+- [needs_review] normal | Gaza’s chess players survive conflict and rebuild their community | Sat 28 Nov, 04:19 PM PKT
+- [published] normal | New Sussex project offers free mental health and recovery courses | Sat 28 Nov, 04:29 PM PKT
 - [queued] normal | Several students killed and injured in blast near Afghan school | Sat 28 Nov, 04:39 PM PKT
 - [queued] normal | Why is Trump backing Iraq’s anti-smuggling campaign? | Sat 28 Nov, 04:49 PM PKT
 - [queued] normal | Israeli strike on Gaza medical clinic kills two MSF staff | Sat 28 Nov, 04:59 PM PKT
@@ -371,15 +419,22 @@ First reported by Dawn Pakistan
 - [queued] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
 - [queued] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
 - [queued] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
+- [queued] normal | Myanmar military airstrike on village school kills at least 30 people | Sat 28 Nov, 10:20 PM PKT
+- [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
+- [queued] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
+- [queued] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
 
 ## Publishing this run
-- Published 'Spain faces major political shift as far-right gains ground'.
+- Published 'New Sussex project offers free mental health and recovery courses'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 3222 | output tokens: 1186
+- Calls: 3 | prompt tokens: 6679 | output tokens: 2248
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 429 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
