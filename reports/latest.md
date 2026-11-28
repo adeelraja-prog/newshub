@@ -1,175 +1,104 @@
-# News Hub report - Sun 29 Nov, 01:48 AM PKT
+# News Hub report - Sun 29 Nov, 02:30 AM PKT
 
 ## Collection
-- New items this run: 18 | items in rolling pool: 445
-- Unique story clusters: 393 (duplicates merged: 52)
-- Clusters dropped as already published/queued: 29; unchanged since last analysis: 8
-- Items per outlet: Geo News 5, Engadget 3, Wired 3, The Verge 2, Pakistan Today 2, Reuters 1, TechCrunch 1, The Kyiv Independent 1
+- New items this run: 23 | items in rolling pool: 424
+- Unique story clusters: 376 (duplicates merged: 48)
+- Clusters dropped as already published/queued: 32; unchanged since last analysis: 8
+- Items per outlet: Pakistan Today 5, The Express Tribune 3, Geo News 3, Engadget 3, Al Jazeera 2, Wired 2, The News International 1, The Verge 1, GSMArena 1, BBC Science 1, The Washington Post 1, Samaa TV 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- US civil rights group challenges ICE subpoenas as attack on speech | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Russia and Ukraine strike energy infrastructure, as attacks kill 10 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- France, UK, six other countries call for Palestinian elections in early 2027 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Karachi traffic plan issued ahead of political rally on Sunday | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Historic Sikh Gurdwara reopens in Punjab after 80 years | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 112/120 | empty: 3 | failed: 4 | malformed/partial: 5
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Samaa TV | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: The Guardian | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Karachi Traffic Plan Issued Ahead of Sunday Political Rally  [NORMAL]
-- Poster: کراچی میں سیاسی جلسے کے پیش نظر ٹریفک پلان جاری / Karachi Traffic Plan Issued for Rally | category politics
-- Alternative headline: Traffic Police Announce Diversion Plan for Karachi Political Rally
+### Govt and PPP discuss upcoming Parliament session and potential legislative agendas  [NORMAL]
+- Poster: حکومت اور پیپلز پارٹی کی پارلیمنٹ کے آئندہ اجلاس پر مشاورت / Govt and PPP discuss upcoming Parliament session | category politics
+- Alternative headline: Government and PPP leadership hold talks on upcoming parliamentary session
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/karachi-traffic-plan-issued-ahead-of-political-rally-on-sunday | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/karachi-traffic-plan-issued-ahead-of-political-rally-on-sunday
-- Supporting coverage: ARY News
-- Keywords: Karachi traffic plan, political rally, traffic diversions, Fawara Chowk, Karachi police, Sunday rally | hashtags: #Karachi #TrafficAlert #KarachiTraffic #PoliticalRally
-- Scheduled: Sun 29 Nov, 01:48 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Parliament session, Government, PPP, legislation, political talks, Pakistan | hashtags: #Pakistan #PPP #Parliament #Govt #News
+- Scheduled: Sun 29 Nov, 02:38 AM PKT
 - Caption:
 ```
-Commuters beware! Karachi traffic police have issued a special diversion plan ahead of a political party's rally on Sunday.
+Government and PPP leaders have met to discuss the upcoming session of Parliament and potential legislative agendas.
 
-The Karachi traffic police have issued a diversion plan ahead of a political party's rally scheduled for Sunday, November 29, 2026. The rally will pass through several routes before reaching Fawara Chowk on Abdullah Haroon Road, causing expected traffic congestion on PIDC Road, Abdullah Haroon Road, and surrounding streets. Motorists are advised to use alternative routes to avoid delays.
+The government and the Pakistan Peoples Party (PPP) held discussions regarding the upcoming session of Parliament and potential legislative agendas, according to a report by Dawn.
 
-کراچی ٹریفک پولیس نے 29 نومبر 2026 بروز اتوار کو سیاسی جماعت کے جلسے کے پیش نظر ٹریفک متبادل پلان جاری کر دیا۔ یہ ریلی مختلف راستوں سے ہوتی ہوئی عبداللہ ہارون روڈ پر فوارہ چوک پہنچے گی، جس سے پی آئی ڈی سی روڈ اور ملحقہ سڑکوں پر ٹریفک دباؤ متوقع ہے۔ شہریوں کو متبادل راستے استعمال کرنے کی ہدایت کی گئی ہے۔
+ڈان کی رپورٹ کے مطابق حکومت اور پاکستان پیپلز پارٹی (پی پی پی) نے پارلیمنٹ کے آئندہ اجلاس اور مجوزہ قانون سازی کے ایجنڈے پر تبادلہ خیال کیا ہے۔
 
-First reported by ARY News
+First reported by Dawn
 
-#Karachi #TrafficAlert #KarachiTraffic #PoliticalRally
+#Pakistan #PPP #Parliament #Govt #News
 ```
 
-### US Civil Rights Group Challenges ICE Subpoenas as Free Speech Attack  [NORMAL]
-- Poster: امریکی سول رائٹس گروپ کا آئی سی ای سمن کے خلاف مقدمہ / US Rights Group Challenges ICE Subpoenas | category world
-- Alternative headline: ACLU Lawsuit Targets ICE Subpoenas Over First Amendment Violations
+### Will Spain vote in the right wing for the first time in 50 years?  [NORMAL]
+- Poster: کیا اسپین پچاس سال بعد دائیں بازو کی حکومت منتخب کرے گا؟ / Will Spain vote right-wing after 50 years? | category world
+- Alternative headline: Snap elections in Spain raise questions over right-wing return
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss
 - Supporting coverage: Al Jazeera
-- Keywords: ICE subpoenas, ACLU, civil rights, First Amendment, US lawsuit, free speech | hashtags: #US #CivilRights #ACLU #FreeSpeech
-- Scheduled: Sun 29 Nov, 01:58 AM PKT
+- Keywords: Spain elections, right wing, left-wing politics, Europe, snap elections, Al Jazeera | hashtags: #SpainElections #Europe #WorldNews #Politics #AlJazeera
+- Scheduled: Sun 29 Nov, 02:48 AM PKT
 - Caption:
 ```
-A major legal challenge is underway in the US as civil rights defenders target ICE subpoenas as a direct threat to free speech.
+Snap elections are being held in one of the last bastions of left-wing politics in Europe, raising major political questions.
 
-The American Civil Liberties Union (ACLU) has filed a lawsuit challenging ICE subpoenas, arguing that they violate First Amendment rights by targeting anonymous dissenters of immigration enforcement policies.
+Snap elections have been held in Spain, marking a crucial test for one of the last bastions of left-wing politics in Europe, as observers question if the right wing will return to power for the first time in 50 years, according to Al Jazeera.
 
-امریکی سول رائٹس گروپ اے سی ایل یو نے امیگریشن انفورسمنٹ پالیسیوں پر تنقید کرنے والوں کو نشانہ بنانے والے آئی سی ای سمن کے خلاف مقدمہ دائر کر دیا ہے، جس میں انہیں پہلی آئینی ترمیم کی خلاف ورزی قرار دیا گیا ہے۔
+الجزیرہ کے مطابق اسپین میں قبل از وقت انتخابات کا انعقاد کیا گیا ہے جو یورپ میں بائیں بازو کی سیاست کے آخری گڑھ میں ایک اہم امتحان کی حیثیت رکھتے ہیں۔
 
 First reported by Al Jazeera
 
-#US #CivilRights #ACLU #FreeSpeech
-```
-
-### Russia and Ukraine Strike Energy Grid as Attacks Kill 10  [NORMAL]
-- Poster: روس اور یوکرین کے حملوں میں توانائی کا ڈھانچہ تباہ، 10 ہلاک / Russia-Ukraine Energy Strikes Kill 10 | category war
-- Alternative headline: Energy Infrastructure Targeted as Russia-Ukraine Death Toll Reaches 10
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss
-- Supporting coverage: Al Jazeera, Al Jazeera
-- Keywords: Russia Ukraine war, energy infrastructure, attacks, fatalities, hybrid attacks | hashtags: #Russia #Ukraine #UkraineWar #EnergyInfrastructure
-- Scheduled: Sun 29 Nov, 02:08 AM PKT
-- Caption:
-```
-As the conflict nears its fifth year, intense cross-border strikes between Russia and Ukraine have hit energy infrastructure and left 10 dead.
-
-Russia and Ukraine have exchanged intensive and increasingly hybrid attacks targeting critical energy infrastructure, leaving at least 10 people dead as the conflict approaches its fifth anniversary of the invasion.
-
-روس اور یوکرین کے درمیان توانائی کے بنیادی ڈھانچے کو نشانہ بنانے والے حملوں میں شدت آگئی ہے، اور حملوں کے نتیجے میں 10 افراد ہلاک ہو گئے ہیں۔ تنازعہ اپنی پانچویں برسی کے قریب تر ہو رہا ہے۔
-
-First reported by Al Jazeera
-
-#Russia #Ukraine #UkraineWar #EnergyInfrastructure
-```
-
-### France, UK and Six Allies Call for Palestinian Elections in 2027  [NORMAL]
-- Poster: فرانس، برطانیہ اور دیگر ممالک کا 2027 کے آغاز میں فلسطینی انتخابات کا مطالبہ / Countries Call for Palestinian Elections | category world
-- Alternative headline: Eight Countries Push for Postponed Palestinian Elections by Early 2027
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027
-- Supporting coverage: Dawn Latest, The Express Tribune
-- Keywords: Palestinian elections, France, UK, joint statement, Mahmoud Abbas, two-state solution | hashtags: #Palestine #Elections #France #UK #MiddleEast
-- Scheduled: Sun 29 Nov, 02:18 AM PKT
-- Caption:
-```
-France, Britain and six other nations have issued a joint call for postponed Palestinian legislative elections to be held by early 2027.
-
-France, Britain, and six other countries have issued a joint statement demanding that postponed Palestinian legislative elections take place in the first three months of 2027. The nations stressed that transparent elections are essential for democratic renewal and preserving the two-state solution.
-
-فرانس، برطانیہ اور چھ دیگر ممالک نے ایک مشترکہ بیان جاری کرتے ہوئے مؤخر ہونے والے فلسطینی پارلیمانی انتخابات 2027 کے پہلے تین مہینوں میں کرانے کا مطالبہ کیا ہے۔ ممالک نے زور دیا کہ شفاف انتخابات جمہوری تجدید کے لیے ضروری ہیں۔
-
-First reported by Dawn Latest
-
-#Palestine #Elections #France #UK #MiddleEast
-```
-
-### Historic Sikh Gurdwara Reopens in Punjab After 80 Years  [NORMAL]
-- Poster: پنجاب میں 80 سال بعد تاریخی سکھ گوردوارہ دوبارہ کھل گیا / Historic Sikh Gurdwara Reopens in Punjab | category other
-- Alternative headline: Punjab's Historic Sikh Gurdwara Reopens After Eight Decades
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmJUa0FPMnJCTTg1MWJpUXNnMzB2WE1FaEJTczlOVVM0WFZBMUNPcVZWdXNUUDBQMFQwN0dlLXJHeWNVYXJNNEZCUlZTLS15UGFuamdtLWVOV2k3aHkxb0NraGtCRkI3ekFWcjNQQzVqQzRVbF9qWS1TLVRrVXpiQ0xNRU1sQ3RFLU80Mm5UZnQyMFZZa1JZVDhhajg4aG9zMzJ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmJUa0FPMnJCTTg1MWJpUXNnMzB2WE1FaEJTczlOVVM0WFZBMUNPcVZWdXNUUDBQMFQwN0dlLXJHeWNVYXJNNEZCUlZTLS15UGFuamdtLWVOV2k3aHkxb0NraGtCRkI3ekFWcjNQQzVqQzRVbF9qWS1TLVRrVXpiQ0xNRU1sQ3RFLU80Mm5UZnQyMFZZa1JZVDhhajg4aG9zMzJ3?oc=5
-- Supporting coverage: samaa tv, samaa tv
-- Keywords: Sikh Gurdwara, reopens, Punjab, historic site, 80 years | hashtags: #Punjab #SikhGurdwara #Heritage #History
-- Scheduled: Sun 29 Nov, 02:28 AM PKT
-- Caption:
-```
-In a historic milestone, a centuries-old Sikh gurdwara in Punjab has officially reopened its doors after being closed for 80 years.
-
-A historic Sikh gurdwara located in Punjab has officially reopened after remaining closed for 80 years, according to media reports.
-
-میڈیا رپورٹس کے مطابق پنجاب میں واقع ایک تاریخی سکھ گوردوارہ 80 سال بند رہنے کے بعد باضابطہ طور پر دوبارہ کھول دیا گیا ہے۔
-
-First reported by samaa tv
-
-#Punjab #SikhGurdwara #Heritage #History
+#SpainElections #Europe #WorldNews #Politics #AlJazeera
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
-- [published] promo | [YouTube] Latif Khosa’s Upcoming Adiala Visit & New Provinces Game | Thu 26 Nov, 02:29 AM PKT
-- [published] promo | [YouTube] AL-QADIR TRUST CASE: WHAT HAPPENED IN TODAY’S HEARING? | Thu 26 Nov, 02:29 AM PKT
-- [published] normal | President Zardari calls for stronger Pakistan-Bangladesh ties, offers  | Thu 26 Nov, 02:29 AM PKT
 - [needs_review] normal | PIA passengers in UK left distressed as 2 flights cancelled due to abr | Thu 26 Nov, 02:39 AM PKT
 - [needs_review] normal | Moment Nasa spacecraft leaves stadium-sized crater in asteroid | Thu 26 Nov, 02:49 AM PKT
 - [needs_review] normal | Bangladesh ties of 'great importance' to Pakistan, President and PM te | Thu 26 Nov, 02:59 AM PKT
@@ -426,8 +355,8 @@ First reported by samaa tv
 - [needs_review] normal | Taiwan Opposition Party Secures Victory in Taipei Mayoral Re-Election | Sat 28 Nov, 07:36 PM PKT
 - [needs_review] normal | Star Fast Bowler Naseem Shah Ruled Out of ILT20 Due to Knee Injury | Sat 28 Nov, 07:46 PM PKT
 - [published] normal | Pakistani Envoy to Kuwait Visits National Injured in Drone Attack | Sat 28 Nov, 07:56 PM PKT
-- [queued] normal | Violence erupts at anti-government protests in Albania | Sat 28 Nov, 08:26 PM PKT
-- [queued] normal | Bangladesh's Mushfiqur Rahim to retire in February, board announces | Sat 28 Nov, 08:36 PM PKT
+- [needs_review] normal | Violence erupts at anti-government protests in Albania | Sat 28 Nov, 08:26 PM PKT
+- [published] normal | Bangladesh's Mushfiqur Rahim to retire in February, board announces | Sat 28 Nov, 08:36 PM PKT
 - [queued] normal | Iran points to Europe’s war role after Italians killed in Kuwait strik | Sat 28 Nov, 08:46 PM PKT
 - [queued] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
 - [queued] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
@@ -454,12 +383,14 @@ First reported by samaa tv
 - [queued] normal | Russia and Ukraine Strike Energy Grid as Attacks Kill 10 | Sun 29 Nov, 02:08 AM PKT
 - [queued] normal | France, UK and Six Allies Call for Palestinian Elections in 2027 | Sun 29 Nov, 02:18 AM PKT
 - [queued] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
+- [queued] normal | Govt and PPP discuss upcoming Parliament session and potential legisla | Sun 29 Nov, 02:38 AM PKT
+- [queued] normal | Will Spain vote in the right wing for the first time in 50 years? | Sun 29 Nov, 02:48 AM PKT
 
 ## Publishing this run
-- Published 'Pakistani Envoy to Kuwait Visits National Injured in Drone Attack'.
+- Published 'Bangladesh's Mushfiqur Rahim to retire in February, board announces'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 7487 | output tokens: 2842
+- Calls: 2 | prompt tokens: 3193 | output tokens: 1058
 - Errors: 1
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {

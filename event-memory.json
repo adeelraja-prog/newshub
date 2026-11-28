@@ -199257,7 +199257,424 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec2b93322813e5dd93b886d4",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T20:47:34+00:00",
+      "last_update": "2026-11-28T20:47:34+00:00",
+      "event": "Will Spain vote in the right wing for the first time in 50 years?",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bastions",
+        "elections",
+        "europe",
+        "first",
+        "for",
+        "held",
+        "last",
+        "left",
+        "one",
+        "politics",
+        "right",
+        "snap",
+        "spain",
+        "the",
+        "time",
+        "vote",
+        "will",
+        "wing",
+        "years"
+      ],
+      "source_excerpt": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+          "published_at": "2026-11-28T20:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b4a74c4b50d2f17f7c0380a1",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T21:24:22+00:00",
+      "last_update": "2026-11-28T21:24:22+00:00",
+      "event": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "before",
+        "blast",
+        "challenges",
+        "dangers",
+        "drinking",
+        "elevated",
+        "environmental",
+        "epa",
+        "explosion",
+        "fears",
+        "finds",
+        "following",
+        "health",
+        "iowa",
+        "lead",
+        "legal",
+        "levels",
+        "outcry",
+        "over",
+        "paused",
+        "public",
+        "several",
+        "the",
+        "times",
+        "was",
+        "water"
+      ],
+      "source_excerpt": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T21:24:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC Science",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65c3b2b6134f6a90836c031c",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T21:16:00+00:00",
+      "last_update": "2026-11-28T21:16:00+00:00",
+      "event": "'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dark",
+        "energy",
+        "flannery",
+        "gave",
+        "her",
+        "hollywood",
+        "international",
+        "kate",
+        "news",
+        "office",
+        "reveals",
+        "star",
+        "stars",
+        "the",
+        "who"
+      ],
+      "source_excerpt": "'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEdhV1EzNjE0YjZhV29hbDBNV09oM3l4Z252T0N0c05QUW53M2xNMWx5ZldUZmw5RmtMY3hkc05nVmw0UFhOa2V0dmpNOC1DRDlJcjg5OVZ2Y0hEQXBoUGhFcW1hQ3VOWktCU2lXVXdCUFVqdjVNYWhtRlE3UGxwNUNoS3lvMU5FUEMwc0xaVzd4UlRIRXhrUlB0SXBiVFR0N3dv0gGjAUFVX3lxTE80R2FXUTM2MTRiNmFXb2FsME1XT2gzeXhnbnZPQ3RzTlBRbnczbE0xbHlmV1RmbDlGa0xjeGRzTmdWbDRQWE5rZXR2ak04LUNEOUlyODk5VnZjSERBcGhQaEVxbWFDdU5aS0JTaVdVd0JQVWp2NU1haG1GUTdQbHA1Q2hLeW8xTkVQQzBzTFpXN3hSVEhFeGtSUHRJcGJUVHQ3d28?oc=5",
+          "published_at": "2026-11-28T21:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEdhV1EzNjE0YjZhV29hbDBNV09oM3l4Z252T0N0c05QUW53M2xNMWx5ZldUZmw5RmtMY3hkc05nVmw0UFhOa2V0dmpNOC1DRDlJcjg5OVZ2Y0hEQXBoUGhFcW1hQ3VOWktCU2lXVXdCUFVqdjVNYWhtRlE3UGxwNUNoS3lvMU5FUEMwc0xaVzd4UlRIRXhrUlB0SXBiVFR0N3dv0gGjAUFVX3lxTE80R2FXUTM2MTRiNmFXb2FsME1XT2gzeXhnbnZPQ3RzTlBRbnczbE0xbHlmV1RmbDlGa0xjeGRzTmdWbDRQWE5rZXR2ak04LUNEOUlyODk5VnZjSERBcGhQaEVxbWFDdU5aS0JTaVdVd0JQVWp2NU1haG1GUTdQbHA1Q2hLeW8xTkVQQzBzTFpXN3hSVEhFeGtSUHRJcGJUVHQ3d28?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "957f6dbd49a9fa5fa3afc678",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T20:54:41+00:00",
+      "last_update": "2026-11-28T20:54:41+00:00",
+      "event": "A daily struggle",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "daily",
+        "express",
+        "struggle",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "A daily struggle The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1meXR5VGFJOEpUY19jMDBUVGVJTGxZd3JaUll4VUpXM081d21rRzlIdkNsZFNvX1kwb3pKZ3lxbDhKbUlyRVVMTC1LUzBEdUV1V0NSSjdDV1duTDk5UkFRNmpQUlU?oc=5",
+          "published_at": "2026-11-28T20:54:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1meXR5VGFJOEpUY19jMDBUVGVJTGxZd3JaUll4VUpXM081d21rRzlIdkNsZFNvX1kwb3pKZ3lxbDhKbUlyRVVMTC1LUzBEdUV1V0NSSjdDV1duTDk5UkFRNmpQUlU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f99f1bb115c06e7c30afe6c8",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T20:59:42+00:00",
+      "last_update": "2026-11-28T20:59:42+00:00",
+      "event": "Water shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "shortage",
+        "the",
+        "tribune",
+        "water"
+      ],
+      "source_excerpt": "Water shortage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hUDFYOVdOajQwMWpfQ0tkOE1OWTc4MmtjckllSW9naHFQT1ZfcDd2WTVkVWVNNjcwOF8yQ2t6RkotUVp0c0JueDZHVVN5dzdGbm54MWwwaElSNi13RkpCRWFGcnFEZw?oc=5",
+          "published_at": "2026-11-28T20:59:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hUDFYOVdOajQwMWpfQ0tkOE1OWTc4MmtjckllSW9naHFQT1ZfcDd2WTVkVWVNNjcwOF8yQ2t6RkotUVp0c0JueDZHVVN5dzdGbm54MWwwaElSNi13RkpCRWFGcnFEZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "feede8e7f8176284f3caa1d4",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T20:54:24+00:00",
+      "last_update": "2026-11-28T20:54:24+00:00",
+      "event": "Appearance vs reality",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appearance",
+        "express",
+        "reality",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Appearance vs reality The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wLTJpbjRSdndxbWVLUkEtOVEzemtBR3lIVUZ3a2tNazR4Mk83ajc2LWEtTVRQZDliRDlrYnAzX0pxenBGaXhTRmhWSFdhcWIxTm0wM2hXemN0TXNSQ3pPMkdtR0NTcVlGbTJn?oc=5",
+          "published_at": "2026-11-28T20:54:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wLTJpbjRSdndxbWVLUkEtOVEzemtBR3lIVUZ3a2tNazR4Mk83ajc2LWEtTVRQZDliRDlrYnAzX0pxenBGaXhTRmhWSFdhcWIxTm0wM2hXemN0TXNSQ3pPMkdtR0NTcVlGbTJn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "72eb1625303a0ef23ff2fc55",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T21:14:46+00:00",
+      "last_update": "2026-11-28T21:14:46+00:00",
+      "event": "Princess Kate's journey back to royal life celebrated in emotional new video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "ahead",
+        "back",
+        "bbc",
+        "being",
+        "bringing",
+        "britain",
+        "catherine",
+        "celebrated",
+        "compilation",
+        "documentary",
+        "emotional",
+        "engagements",
+        "followed",
+        "for",
+        "guard",
+        "has",
+        "heal",
+        "her",
+        "journey",
+        "kate",
+        "kings",
+        "life",
+        "media",
+        "new",
+        "one",
+        "princess",
+        "public",
+        "released",
+        "return",
+        "royal",
+        "shared",
+        "social",
+        "special",
+        "the",
+        "tours",
+        "video",
+        "wales",
+        "which"
+      ],
+      "source_excerpt": "The Princess of Wales is being celebrated for her return to royal life in a new compilation released ahead of the BBC One documentary Heal. Kings Guard Tours, which has followed Catherine’s public engagements across Britain, shared the special video on social media, bringing...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693068-princess-kates-journey-back-to-royal-life-celebrated-in-emotional-new-video",
+          "published_at": "2026-11-28T21:14:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693068-princess-kates-journey-back-to-royal-life-celebrated-in-emotional-new-video",
+        "publisher_url": "https://www.geo.tv/latest/693068-princess-kates-journey-back-to-royal-life-celebrated-in-emotional-new-video",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c10376ca93a94959ff37165b",
+      "remembered_at": "2026-11-28T21:30:53.022579+00:00",
+      "event_date": "2026-11-28T20:54:00+00:00",
+      "last_update": "2026-11-28T20:54:00+00:00",
+      "event": "Why JoJo Siwa and Chris Hughes called it quits after two years?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "after",
+        "and",
+        "broke",
+        "called",
+        "came",
+        "chris",
+        "couple",
+        "dating",
+        "deal",
+        "finding",
+        "for",
+        "friend",
+        "getting",
+        "hard",
+        "having",
+        "hughes",
+        "jojo",
+        "just",
+        "kids",
+        "like",
+        "married",
+        "months",
+        "news",
+        "november",
+        "quits",
+        "said",
+        "shared",
+        "singer",
+        "siwa",
+        "talked",
+        "the",
+        "together",
+        "two",
+        "weeks",
+        "why",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "JoJo Siwa and Chris Hughes broke up after dating for like 18 months. The news came just weeks after the couple talked about getting married and having kids together. A friend of JoJo shared the news on November 27. The friend said the singer is finding it hard to deal with...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693065-why-jojo-siwa-and-chris-hughes-called-it-quits-after-two-years",
+          "published_at": "2026-11-28T20:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693065-why-jojo-siwa-and-chris-hughes-called-it-quits-after-two-years",
+        "publisher_url": "https://www.geo.tv/latest/693065-why-jojo-siwa-and-chris-hughes-called-it-quits-after-two-years",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-28T20:48:56.422363+00:00"
+  "updated_at": "2026-11-28T21:30:53.022579+00:00"
 }
