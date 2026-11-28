@@ -1,101 +1,145 @@
-# News Hub report - Sun 29 Nov, 02:30 AM PKT
+# News Hub report - Sun 29 Nov, 03:24 AM PKT
 
 ## Collection
-- New items this run: 23 | items in rolling pool: 424
-- Unique story clusters: 376 (duplicates merged: 48)
-- Clusters dropped as already published/queued: 32; unchanged since last analysis: 8
-- Items per outlet: Pakistan Today 5, The Express Tribune 3, Geo News 3, Engadget 3, Al Jazeera 2, Wired 2, The News International 1, The Verge 1, GSMArena 1, BBC Science 1, The Washington Post 1, Samaa TV 0
+- New items this run: 11 | items in rolling pool: 358
+- Unique story clusters: 318 (duplicates merged: 40)
+- Clusters dropped as already published/queued: 31; unchanged since last analysis: 12
+- Items per outlet: Al Jazeera 3, Engadget 3, The News International 1, Geo News 1, Wired 1, The Jerusalem Post 1, upi 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Will Spain vote in the right wing for the first time in 50 years? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - No elevated lead levels in drinking water following Iowa explosion, EPA finds | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- ‘GTA: West Bank Edition’ shows reality of life for Palestinians | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Two people die as hundreds of migrants reach Greek islands in 48 hours | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - CM Punjab inaugurates cardiac catheterisation lab at Chakwal DHQ Hospital | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Gas cylinder explosion destroys two-storey building, 4 injures in Karachi | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Advertisement urging end of US military aid to Israel dropped by NBC: Reports | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 112/120 | empty: 3 | failed: 4 | malformed/partial: 5
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Samaa TV | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: The Guardian | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Govt and PPP discuss upcoming Parliament session and potential legislative agendas  [NORMAL]
-- Poster: حکومت اور پیپلز پارٹی کی پارلیمنٹ کے آئندہ اجلاس پر مشاورت / Govt and PPP discuss upcoming Parliament session | category politics
-- Alternative headline: Government and PPP leadership hold talks on upcoming parliamentary session
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxwa1ljeEFlOXpKNXg1Nm9YY1pDXzNvR1ZpbmhsRkdDTTI4YUJrX3RZMzZqMW9BamxoWDNzS2JRMEpjdk5MMkkwTUVmT1pEWmI0dTdrcUZSOW13MHpfek1JME4zUU9SX2lTbzJRUVJKM09VZXZPVkhraExGZ05TcFNRaXdzZElaTWV5c1YwMHM2eE5aWHpzMk00ZFhtMi1WM3ljeDlLcEVvSmVTWWlzUnVTQQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Parliament session, Government, PPP, legislation, political talks, Pakistan | hashtags: #Pakistan #PPP #Parliament #Govt #News
-- Scheduled: Sun 29 Nov, 02:38 AM PKT
-- Caption:
-```
-Government and PPP leaders have met to discuss the upcoming session of Parliament and potential legislative agendas.
-
-The government and the Pakistan Peoples Party (PPP) held discussions regarding the upcoming session of Parliament and potential legislative agendas, according to a report by Dawn.
-
-ڈان کی رپورٹ کے مطابق حکومت اور پاکستان پیپلز پارٹی (پی پی پی) نے پارلیمنٹ کے آئندہ اجلاس اور مجوزہ قانون سازی کے ایجنڈے پر تبادلہ خیال کیا ہے۔
-
-First reported by Dawn
-
-#Pakistan #PPP #Parliament #Govt #News
-```
-
-### Will Spain vote in the right wing for the first time in 50 years?  [NORMAL]
-- Poster: کیا اسپین پچاس سال بعد دائیں بازو کی حکومت منتخب کرے گا؟ / Will Spain vote right-wing after 50 years? | category world
-- Alternative headline: Snap elections in Spain raise questions over right-wing return
+### Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition'  [NORMAL]
+- Poster: فلسطینیوں کی زندگی پر طنزیہ جی ٹی اے سکیٹ جاری / GTA West Bank Skit Mocks Israeli Minister | category politics
+- Alternative headline: Palestinians' Reality Highlighted Through Satirical GTA West Bank Skit
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss
 - Supporting coverage: Al Jazeera
-- Keywords: Spain elections, right wing, left-wing politics, Europe, snap elections, Al Jazeera | hashtags: #SpainElections #Europe #WorldNews #Politics #AlJazeera
-- Scheduled: Sun 29 Nov, 02:48 AM PKT
+- Keywords: GTA West Bank Edition, Itamar Ben-Gvir, Palestine, Satire, West Bank, Al Jazeera | hashtags: #GTAPalestine #WestBank #ItamarBenGvir #Palestine #AlJazeera
+- Scheduled: Sun 29 Nov, 03:24 AM PKT
 - Caption:
 ```
-Snap elections are being held in one of the last bastions of left-wing politics in Europe, raising major political questions.
+A satirical skit is mocking Israeli National Security Minister Itamar Ben-Gvir by depicting him playing a fictional video game titled 'GTA: West Bank Edition'.
 
-Snap elections have been held in Spain, marking a crucial test for one of the last bastions of left-wing politics in Europe, as observers question if the right wing will return to power for the first time in 50 years, according to Al Jazeera.
+A satirical sketch has emerged mocking Israeli National Security Minister Itamar Ben-Gvir by portraying him playing 'Grand Theft Auto: West Bank Edition'. The video highlights the grim reality of life and ongoing hardships faced by Palestinians under occupation in the West Bank.
 
-الجزیرہ کے مطابق اسپین میں قبل از وقت انتخابات کا انعقاد کیا گیا ہے جو یورپ میں بائیں بازو کی سیاست کے آخری گڑھ میں ایک اہم امتحان کی حیثیت رکھتے ہیں۔
+ایک طنزیہ ویڈیو سامنے آئی ہے جس میں اسرائیلی وزیر برائے قومی سلامتی اتامر بن گویر کا مذاق اڑایا گیا ہے کہ وہ 'GTA: West Bank Edition' نامی فکشنل ویڈیو گیم کھیل رہے ہیں۔ یہ ویڈیو مغربی کنارے میں فلسطینیوں کو درپیش زندگی کی تلخ حقیقت اور مشکلات کو اجاگر کرتی ہے۔
 
 First reported by Al Jazeera
 
-#SpainElections #Europe #WorldNews #Politics #AlJazeera
+#GTAPalestine #WestBank #ItamarBenGvir #Palestine #AlJazeera
+```
+
+### No Elevated Lead Levels Found in Iowa Water After Military Blast  [NORMAL]
+- Poster: آئیووا دھماکے کے بعد پینے کے پانی میں سیسہ نہیں پایا گیا / No Lead in Iowa Water After Blast | category other
+- Alternative headline: EPA Confirms Safe Drinking Water Following Massive Iowa Military Explosion
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - BBC Science https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC Science https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC Science
+- Keywords: Iowa explosion, EPA, lead levels, drinking water, US military, explosives | hashtags: #IowaExplosion #EPA #DrinkingWater #USNews #BBC
+- Scheduled: Sun 29 Nov, 03:34 AM PKT
+- Caption:
+```
+Days after the US military detonated toxic explosives in Iowa, the EPA reported no elevated lead levels in local drinking water supplies.
+
+Following the US military's detonation of nearly five tonnes of toxic explosives in Iowa, the Environmental Protection Agency reported no elevated lead levels in local drinking water. Officials tested numerous water samples and confirmed safety as lab results for thousands of samples continue to return.
+
+امریکی فوج کی جانب سے آئیووا میں تقریباً پانچ ٹن زہریلے دھماکہ خیز مواد کے دھماکے کے بعد، انوائرنمنٹل پروٹیکشن ایجنسی نے اطلاع دی ہے کہ مقامی پینے کے پانی میں سیسے کی سطح میں کوئی اضافہ نہیں ہوا۔ حکام نے پانی کے متعدد نمونوں کا تجربہ کیا اور حفاظت کی تصدیق کی۔
+
+First reported by BBC Science
+
+#IowaExplosion #EPA #DrinkingWater #USNews #BBC
+```
+
+### Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours  [NORMAL]
+- Poster: یونانی جزائر پر مہاجرین کی آمد، دو افراد جاں بحق / Two Dead as Migrants Reach Greece | category other
+- Alternative headline: Greek Coastguard Rescues Hundreds of Migrants Amid Two Deaths
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Greek islands migrants, migrant deaths, Crete, Gavdos, Greek coastguard, Al Jazeera | hashtags: #GreeceMigrants #RefugeeCrisis #GreekCoastguard #AlJazeera #Migration
+- Scheduled: Sun 29 Nov, 03:44 AM PKT
+- Caption:
+```
+Two people have died as hundreds of migrants reached Greek islands in less than 48 hours, according to coastguard figures.
+
+Two people have lost their lives as hundreds of migrants arrived at Greek islands, including Crete and Gavdos, within a 48-hour window. According to Greek coastguard figures, hundreds of individuals were rescued at sea during these perilous crossing attempts.
+
+48 گھنٹوں سے بھی کم وقت میں سینکڑوں تارکین وطن کے یونانی جزائر (کریٹ اور گاودوس سمیت) پہنچنے پر دو افراد جاں بحق ہو گئے۔ یونانی کوسٹ گارڈ کے اعداد و شمار کے مطابق، اس دوران سمندر میں سینکڑوں افراد کو ریسکیو کیا گیا۔
+
+First reported by Al Jazeera
+
+#GreeceMigrants #RefugeeCrisis #GreekCoastguard #AlJazeera #Migration
+```
+
+### CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal  [NORMAL]
+- Poster: مریم نواز نے چکوال میں کارڈیک کیتھ لیب کا افتتاح کر دیا / CM Punjab Opens Cath Lab in Chakwal | category other
+- Alternative headline: Chakwal DHQ Hospital Gets New Cardiac Catheterisation Lab From CM Punjab
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/cm-punjab-inaugurates-cardiac-catheterisation-lab-at-chakwal-dhq-hospital | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/cm-punjab-inaugurates-cardiac-catheterisation-lab-at-chakwal-dhq-hospital
+- Supporting coverage: ARY News
+- Keywords: CM Punjab Cath Lab Chakwal, Maryam Nawaz, Chakwal DHQ Hospital, cardiac lab, angioplasty, ARY News | hashtags: #CMPunjab #MaryamNawaz #Chakwal #Healthcare #ARYNews
+- Scheduled: Sun 29 Nov, 03:54 AM PKT
+- Caption:
+```
+Punjab Chief Minister Maryam Nawaz Sharif inaugurated a cardiac catheterisation laboratory at the DHQ Hospital in Chakwal.
+
+Punjab Chief Minister Maryam Nawaz Sharif inaugurated a new cardiac catheterisation laboratory at the District Headquarters Hospital in Chakwal. During her visit, she inspected medical supplies, observed an angioplasty procedure, and interacted with patients and local residents.
+
+وزیر اعلیٰ پنجاب مریم نواز شریف نے چکوال کے ڈسٹرکٹ ہیڈ کوارٹر اسپتال میں کارڈیک کیتھ لیب کا افتتاح کیا۔ اپنے دورے کے دوران انہوں نے ادویات کا معائنہ کیا، اینجیو پلاسٹی کے عمل کا جائزہ لیا اور مریضوں اور مقامی شہریوں سے ملاقات کی۔
+
+First reported by ARY News
+
+#CMPunjab #MaryamNawaz #Chakwal #Healthcare #ARYNews
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
@@ -357,10 +401,10 @@ First reported by Al Jazeera
 - [published] normal | Pakistani Envoy to Kuwait Visits National Injured in Drone Attack | Sat 28 Nov, 07:56 PM PKT
 - [needs_review] normal | Violence erupts at anti-government protests in Albania | Sat 28 Nov, 08:26 PM PKT
 - [published] normal | Bangladesh's Mushfiqur Rahim to retire in February, board announces | Sat 28 Nov, 08:36 PM PKT
-- [queued] normal | Iran points to Europe’s war role after Italians killed in Kuwait strik | Sat 28 Nov, 08:46 PM PKT
-- [queued] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
-- [queued] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
-- [queued] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
+- [needs_review] normal | Iran points to Europe’s war role after Italians killed in Kuwait strik | Sat 28 Nov, 08:46 PM PKT
+- [needs_review] normal | Albania police and protesters clash as thousands rally against governm | Sat 28 Nov, 08:56 PM PKT
+- [needs_review] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
+- [published] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
 - [queued] normal | Myanmar military airstrike on village school kills at least 30 people | Sat 28 Nov, 10:20 PM PKT
 - [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
 - [queued] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
@@ -385,14 +429,20 @@ First reported by Al Jazeera
 - [queued] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
 - [queued] normal | Govt and PPP discuss upcoming Parliament session and potential legisla | Sun 29 Nov, 02:38 AM PKT
 - [queued] normal | Will Spain vote in the right wing for the first time in 50 years? | Sun 29 Nov, 02:48 AM PKT
+- [queued] normal | Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition' | Sun 29 Nov, 03:24 AM PKT
+- [queued] normal | No Elevated Lead Levels Found in Iowa Water After Military Blast | Sun 29 Nov, 03:34 AM PKT
+- [queued] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
+- [queued] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
 
 ## Publishing this run
-- Published 'Bangladesh's Mushfiqur Rahim to retire in February, board announces'.
+- Published 'Two injured in Karachi building collapse due to suspected gas explosion'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 3193 | output tokens: 1058
-- Errors: 1
+- Calls: 4 | prompt tokens: 8168 | output tokens: 4458
+- Errors: 3
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 57 column 7 (char 2820)

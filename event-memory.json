@@ -199674,7 +199674,231 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a19233ff5e67d2cd447f164",
+      "remembered_at": "2026-11-28T22:24:40.496034+00:00",
+      "event_date": "2026-11-28T22:01:23+00:00",
+      "last_update": "2026-11-28T22:01:23+00:00",
+      "event": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "auto",
+        "bank",
+        "ben",
+        "edition",
+        "for",
+        "grand",
+        "gta",
+        "gvir",
+        "itamar",
+        "life",
+        "minister",
+        "mocking",
+        "national",
+        "palestinians",
+        "playing",
+        "reality",
+        "satirical",
+        "security",
+        "shows",
+        "skit",
+        "theft",
+        "west"
+      ],
+      "source_excerpt": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+          "published_at": "2026-11-28T22:01:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da8c4949e2628b24c6d7a88f",
+      "remembered_at": "2026-11-28T22:24:40.496034+00:00",
+      "event_date": "2026-11-28T21:34:07+00:00",
+      "last_update": "2026-11-28T21:34:07+00:00",
+      "event": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "and",
+        "coastguard",
+        "crete",
+        "die",
+        "figures",
+        "gavdos",
+        "greek",
+        "hours",
+        "hundreds",
+        "islands",
+        "less",
+        "migrants",
+        "off",
+        "people",
+        "reach",
+        "rescued",
+        "sea",
+        "than",
+        "two"
+      ],
+      "source_excerpt": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+          "published_at": "2026-11-28T21:34:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "20007402f9779c96a290c01a",
+      "remembered_at": "2026-11-28T22:24:40.496034+00:00",
+      "event_date": "2026-11-28T21:23:57+00:00",
+      "last_update": "2026-11-28T21:23:57+00:00",
+      "event": "Prince Harry, Meghan Markle change Christmas plans, will fly to California",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "california",
+        "change",
+        "christmas",
+        "fly",
+        "harry",
+        "international",
+        "markle",
+        "meghan",
+        "news",
+        "plans",
+        "prince",
+        "the",
+        "will"
+      ],
+      "source_excerpt": "Prince Harry, Meghan Markle change Christmas plans, will fly to California The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXI0N0tqTmNuXzVwczZ5T1d6MVFqZmRGelFnUXpWemFJY1A2cndBdmxZVS1nbENxNGFMbVVvcDRKMHZuVVhEM0c4b1lfOTdHbDZ1ajJBbFFxd0ZQZ29FN3lSV1o4bGtYbVFqMGN1dktxSExUMGphUWxoYjU2SnRWTXZIT0NUZXJJM2VQbUhLSWVHcjNhemxab0FiZy1hb21WV3FhX3lObDJmTU5FZGtLS9IBsAFBVV95cUxQNXI0N0tqTmNuXzVwczZ5T1d6MVFqZmRGelFnUXpWemFJY1A2cndBdmxZVS1nbENxNGFMbVVvcDRKMHZuVVhEM0c4b1lfOTdHbDZ1ajJBbFFxd0ZQZ29FN3lSV1o4bGtYbVFqMGN1dktxSExUMGphUWxoYjU2SnRWTXZIT0NUZXJJM2VQbUhLSWVHcjNhemxab0FiZy1hb21WV3FhX3lObDJmTU5FZGtLSw?oc=5",
+          "published_at": "2026-11-28T21:23:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXI0N0tqTmNuXzVwczZ5T1d6MVFqZmRGelFnUXpWemFJY1A2cndBdmxZVS1nbENxNGFMbVVvcDRKMHZuVVhEM0c4b1lfOTdHbDZ1ajJBbFFxd0ZQZ29FN3lSV1o4bGtYbVFqMGN1dktxSExUMGphUWxoYjU2SnRWTXZIT0NUZXJJM2VQbUhLSWVHcjNhemxab0FiZy1hb21WV3FhX3lObDJmTU5FZGtLS9IBsAFBVV95cUxQNXI0N0tqTmNuXzVwczZ5T1d6MVFqZmRGelFnUXpWemFJY1A2cndBdmxZVS1nbENxNGFMbVVvcDRKMHZuVVhEM0c4b1lfOTdHbDZ1ajJBbFFxd0ZQZ29FN3lSV1o4bGtYbVFqMGN1dktxSExUMGphUWxoYjU2SnRWTXZIT0NUZXJJM2VQbUhLSWVHcjNhemxab0FiZy1hb21WV3FhX3lObDJmTU5FZGtLSw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3881e2ef41f058f51caa6f79",
+      "remembered_at": "2026-11-28T22:24:40.496034+00:00",
+      "event_date": "2026-11-28T21:56:00+00:00",
+      "last_update": "2026-11-28T21:56:00+00:00",
+      "event": "Kelly Osbourne reveals why she ended engagement to Sid Wilson",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "about",
+        "after",
+        "and",
+        "breakup",
+        "concert",
+        "couple",
+        "decided",
+        "end",
+        "ended",
+        "engagement",
+        "father",
+        "final",
+        "first",
+        "for",
+        "get",
+        "her",
+        "interview",
+        "july",
+        "kelly",
+        "married",
+        "new",
+        "opened",
+        "osbourne",
+        "ozzy",
+        "planned",
+        "proposed",
+        "reveals",
+        "shared",
+        "she",
+        "sid",
+        "the",
+        "their",
+        "time",
+        "why",
+        "wilson",
+        "with"
+      ],
+      "source_excerpt": "Kelly Osbourne opened up about her breakup with Sid Wilson for the first time and shared why she decided to end their engagement. The couple planned to get married after Sid proposed to her at her father Ozzy Osbourne’s final concert in July 2025. In a new interview with...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693066-kelly-osbourne-reveals-why-she-ended-engagement-to-sid-wilson",
+          "published_at": "2026-11-28T21:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693066-kelly-osbourne-reveals-why-she-ended-engagement-to-sid-wilson",
+        "publisher_url": "https://www.geo.tv/latest/693066-kelly-osbourne-reveals-why-she-ended-engagement-to-sid-wilson",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-28T21:30:53.022579+00:00"
+  "updated_at": "2026-11-28T22:24:40.496034+00:00"
 }
