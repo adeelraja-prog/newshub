@@ -7,21 +7,17 @@ native Facebook Page link posts. It does not download or re-upload other platfor
 
 | Source | Check interval | Facebook distribution |
 |---|---:|---|
-| X (@adeelraja) | 2 hours | Link post, with source attribution |
-| YouTube (@adeelrajaviews, @adeelrajashorts and @pakistaninsideadeelraja) | 8 hours | Link post |
-| Instagram (@adeelrajaviews) | 8 hours (default) | Link post |
-| TikTok (@adeelrajaviews) | 8 hours | Link post |
+| X (@adeelraja) | 2 hours | Link post, with source attribution (official API required) |
+| YouTube (@adeelrajaviews, @adeelrajashorts and @pakistaninsideadeelraja) | 8 hours | Link post; queued Facebook promotions are spaced 4 hours apart |
 
-The Instagram interval is configurable in code; it currently defaults to 8 hours because no
-separate interval was specified. All promotions share the normal Facebook Page queue and
-are spaced by the platform-specific cooldown. News posters remain separate.
+Only YouTube and X are monitored. Instagram and TikTok are out of scope. All promotions share the Facebook Page queue; YouTube link promotions are separated by four hours. News posters remain separate.
 
 The Facebook Page itself is intentionally not polled as a source: it is the destination,
 and polling/reposting it would create a duplicate loop.
 
 ## YouTube channels
 
-The YouTube monitor now checks all three channels above. It resolves channel IDs from their public @handles when needed and reads each channel's official YouTube RSS feed. New uploads are queued as Facebook link posts, with duplicate IDs tracked across runs.
+The YouTube monitor checks all three channels above. It resolves channel IDs from public @handles when needed and reads each channel's public RSS feed. The first scan queues uploads published today (Pakistan time), not older catalogue videos. Later scans queue only newly detected uploads. The public channel RSS feed returns only the latest 15 entries, so this is not a complete historical archive.
 
 ## GitHub Actions configuration
 
@@ -49,10 +45,7 @@ Existing Facebook publishing still requires `FB_PAGE_ID` and `FB_PAGE_TOKEN`.
 
 ## First run and duplicate safety
 
-For each source, the first successful API read seeds the most recent post IDs without backfilling
-old posts. Later runs enqueue only IDs not previously seen. API failures do not advance the
-source's last-checked timestamp, so the next workflow can retry. Promotions are link posts with
-the original profile URL and source attribution; the bot does not copy full video content.
+For X, the first successful official API read seeds recent post IDs; later runs enqueue only IDs not previously seen. API failures do not advance the last-checked timestamp. X's terms prohibit automated scraping without express written permission; therefore the current X monitor uses its official API and cannot be changed to a scraper just to avoid credentials. YouTube uses public RSS and does not need an API key. Promotions are link posts with original URLs.
 
 ## Current limitation
 
