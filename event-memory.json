@@ -201768,7 +201768,503 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba561cab5447f964777bdbca",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T01:53:50+00:00",
+      "last_update": "2026-11-29T01:53:50+00:00",
+      "event": "Australia’s Labor suffers landslide defeat in Victoria state election",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australia",
+        "coalition",
+        "defeat",
+        "election",
+        "house",
+        "labor",
+        "landslide",
+        "least",
+        "liberal",
+        "lower",
+        "member",
+        "national",
+        "opposition",
+        "seats",
+        "state",
+        "stronghold",
+        "suffers",
+        "the",
+        "victoria",
+        "wins"
+      ],
+      "source_excerpt": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+          "published_at": "2026-11-29T01:53:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b4ce33f6bcbab14c263f317c",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T01:47:57+00:00",
+      "last_update": "2026-11-29T01:47:57+00:00",
+      "event": "Police officer set on fire during Albania protests",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "albania",
+        "anti",
+        "clashing",
+        "demonstrators",
+        "during",
+        "escalated",
+        "fire",
+        "government",
+        "into",
+        "led",
+        "officer",
+        "police",
+        "protests",
+        "set",
+        "student",
+        "violence",
+        "with"
+      ],
+      "source_excerpt": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+          "published_at": "2026-11-29T01:47:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4d3841bbb7f8778f865d976e",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T01:32:06+00:00",
+      "last_update": "2026-11-29T01:32:06+00:00",
+      "event": "Electric scooter interrupts Polish football match",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "electric",
+        "football",
+        "interrupted",
+        "interrupts",
+        "invader",
+        "match",
+        "pitch",
+        "poland",
+        "polish",
+        "riding",
+        "scooter",
+        "stalowa",
+        "third",
+        "tier",
+        "wola"
+      ],
+      "source_excerpt": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+          "published_at": "2026-11-29T01:32:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3dbac59ba4f1717817b39f08",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T01:08:17+00:00",
+      "last_update": "2026-11-29T01:08:17+00:00",
+      "event": "Men in Vienna rally against violence towards women",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "500",
+        "against",
+        "austria",
+        "based",
+        "gender",
+        "joined",
+        "led",
+        "male",
+        "men",
+        "organisers",
+        "people",
+        "protest",
+        "rally",
+        "say",
+        "second",
+        "the",
+        "this",
+        "towards",
+        "vienna",
+        "violence",
+        "women",
+        "year"
+      ],
+      "source_excerpt": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+          "published_at": "2026-11-29T01:08:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77971c22fd1ba4b729e226a1",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:26:05+00:00",
+      "last_update": "2026-11-29T00:26:05+00:00",
+      "event": "OVERHEARD",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "overheard"
+      ],
+      "source_excerpt": "OVERHEARD Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxX3Fqdm16dXJ0djNLdWhiSlFEM1EwXzJ1V1c4bDlDVFlGMFo1MDVVeE9TRU9JSXREQ0lXMUptN0pGTzJWVklmOE55UDEyTGdqSmlPX093?oc=5",
+          "published_at": "2026-11-29T00:26:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxX3Fqdm16dXJ0djNLdWhiSlFEM1EwXzJ1V1c4bDlDVFlGMFo1MDVVeE9TRU9JSXREQ0lXMUptN0pGTzJWVklmOE55UDEyTGdqSmlPX093?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4c85c0a58d79494b4699878",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:45:43+00:00",
+      "last_update": "2026-11-29T00:45:43+00:00",
+      "event": "Yemen crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crisis",
+        "dawn",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen crisis Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yWFNueGpaR2dUOUJlS2hoRFM1cXp5UWltd0ltOU44VWxnRWZEY2cxelVja3NRbTllOUplMmJaTjBlbnRReVlySVBRRDdzYzdtOEoySEk3aHVwdw?oc=5",
+          "published_at": "2026-11-29T00:45:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yWFNueGpaR2dUOUJlS2hoRFM1cXp5UWltd0ltOU44VWxnRWZEY2cxelVja3NRbTllOUplMmJaTjBlbnRReVlySVBRRDdzYzdtOEoySEk3aHVwdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7be9b64851edacd243934af4",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:26:05+00:00",
+      "last_update": "2026-11-29T00:26:05+00:00",
+      "event": "SATIATED WITH THE GAMES",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "games",
+        "satiated",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "SATIATED WITH THE GAMES Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxaXFSb3IwY2ZKNm9jMnliTmd5a2ZXOTNkdm5BNUhGUlp2TlFVdlBxdDJFdVN2ZURyc0xVc25XX3dsLWxzeUFyeFVveklBY1RNVmd3UDNLTEZrSE9VNE4wSnVROVVzWm9L?oc=5",
+          "published_at": "2026-11-29T00:26:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxaXFSb3IwY2ZKNm9jMnliTmd5a2ZXOTNkdm5BNUhGUlp2TlFVdlBxdDJFdVN2ZURyc0xVc25XX3dsLWxzeUFyeFVveklBY1RNVmd3UDNLTEZrSE9VNE4wSnVROVVzWm9L?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7e2c0ed0f6625516748c6b9",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:45:32+00:00",
+      "last_update": "2026-11-29T00:45:32+00:00",
+      "event": "Ambush predators",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambush",
+        "dawn",
+        "predators"
+      ],
+      "source_excerpt": "Ambush predators Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JczY2bVRCeXk2VUVXaEh5LWZ6eHVVWDQ3LWhScHMtbGtvV0MxdUZNNlNqak5OOVAtOEhUWkNycl9mLVZxUmNSeVkwM29yeWE5M0x0LXlFZENQdG1SS0ZV?oc=5",
+          "published_at": "2026-11-29T00:45:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JczY2bVRCeXk2VUVXaEh5LWZ6eHVVWDQ3LWhScHMtbGtvV0MxdUZNNlNqak5OOVAtOEhUWkNycl9mLVZxUmNSeVkwM29yeWE5M0x0LXlFZENQdG1SS0ZV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71cc3843fa31bd539553459f",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:45:32+00:00",
+      "last_update": "2026-11-29T00:45:32+00:00",
+      "event": "Watch party",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "party",
+        "watch"
+      ],
+      "source_excerpt": "Watch party Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qX2RvSmtaSjdYUXBsZ2xKaXdHXzA3SnhQWUhNNnhEVUNNLVVndTFhUEx1ZTZDZ2V6dlBveTJwY21mZnhGSDhXOGoyMlY0NlRqY2ZIcG5PTDQ?oc=5",
+          "published_at": "2026-11-29T00:45:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qX2RvSmtaSjdYUXBsZ2xKaXdHXzA3SnhQWUhNNnhEVUNNLVVndTFhUEx1ZTZDZ2V6dlBveTJwY21mZnhGSDhXOGoyMlY0NlRqY2ZIcG5PTDQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a9fea6596d721ecb6ce739c",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:45:32+00:00",
+      "last_update": "2026-11-29T00:45:32+00:00",
+      "event": "Judiciary’s legacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "judiciary",
+        "legacy"
+      ],
+      "source_excerpt": "Judiciary’s legacy Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FQ21WS0s0WEVEMUFxYWdjaExnamhWRzg3empLd3l6RGZEdGg0alFEZEVjazNyWGFzZTd1NFdVUnMyV1JBYlFzVjVQZG8xOV9ZU2xrc2lkaldvb3hzTTdzYg?oc=5",
+          "published_at": "2026-11-29T00:45:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FQ21WS0s0WEVEMUFxYWdjaExnamhWRzg3empLd3l6RGZEdGg0alFEZEVjazNyWGFzZTd1NFdVUnMyV1JBYlFzVjVQZG8xOV9ZU2xrc2lkaldvb3hzTTdzYg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6177f4f2c4b7b0d3df9ebcda",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:26:05+00:00",
+      "last_update": "2026-11-29T00:26:05+00:00",
+      "event": "Eyes Wide Shut",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "eyes",
+        "shut",
+        "wide"
+      ],
+      "source_excerpt": "Eyes Wide Shut Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CTTU5Wm90eHRfWEI5LWdsTm41cjNxWE9yZU51d0RlZkxUMGpHZERUNlhpM2tLellsYzhNWXp1MWpvelpJcW5NUTRJT2VvNHNWd3VqcDV5Q2djRmts?oc=5",
+          "published_at": "2026-11-29T00:26:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CTTU5Wm90eHRfWEI5LWdsTm41cjNxWE9yZU51d0RlZkxUMGpHZERUNlhpM2tLellsYzhNWXp1MWpvelpJcW5NUTRJT2VvNHNWd3VqcDV5Q2djRmts?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "74a41461ae0c977eb1c8baed",
+      "remembered_at": "2026-11-29T02:25:29.487950+00:00",
+      "event_date": "2026-11-29T00:25:54+00:00",
+      "last_update": "2026-11-29T00:25:54+00:00",
+      "event": "BOOKS IN BRIEF",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "books",
+        "brief",
+        "dawn"
+      ],
+      "source_excerpt": "BOOKS IN BRIEF Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeVdFVmdEMnBudWtsby1IMVllRXB0Wmg0bFB1ZVNBdDF5N1hQakJ2SHo2aElLMk1TUEJCM3o1Y2N0Vng3SWlCbm1sMmtQV2hpT2k0SC1HU0VUWnB1?oc=5",
+          "published_at": "2026-11-29T00:25:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeVdFVmdEMnBudWtsby1IMVllRXB0Wmg0bFB1ZVNBdDF5N1hQakJ2SHo2aElLMk1TUEJCM3o1Y2N0Vng3SWlCbm1sMmtQV2hpT2k0SC1HU0VUWnB1?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T01:17:08.698182+00:00"
+  "updated_at": "2026-11-29T02:25:29.487950+00:00"
 }
