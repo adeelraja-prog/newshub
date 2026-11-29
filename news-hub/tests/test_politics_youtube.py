@@ -154,3 +154,45 @@ class ReportRankingIntegrityTests(unittest.TestCase):
             {"event": "Publisher lane item", "editorial_lane": "publisher_fast_lane"},
         ]
         self.assertEqual([x["event"] for x in main.assessed_ranked_items(rows)], ["Assessed item"])
+
+
+class PublicYouTubeFastPollingTests(unittest.TestCase):
+    def test_all_three_public_channels_are_configured(self):
+        handles = {c["handle"] for c in main.yt.CHANNELS}
+        self.assertEqual(handles, {"@adeelrajaviews", "@adeelrajashorts", "@pakistaninsideadeelraja"})
+
+    def test_youtube_feed_is_polled_again_after_ten_minutes(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        state = {"yt_last_checked": (t0-timedelta(minutes=11)).isoformat(),
+                 "yt_baseline_set": t0.isoformat(), "yt_seen": {}}
+        with patch.object(main.yt, "fetch_videos", return_value=([], [])) as fetch:
+            info = main.youtube_step(state, {"items": []}, t0)
+        fetch.assert_called_once()
+        self.assertFalse(info["skipped"])
+
+    def test_youtube_feed_is_not_repolled_before_ten_minutes(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        state = {"yt_last_checked": (t0-timedelta(minutes=5)).isoformat()}
+        with patch.object(main.yt, "fetch_videos") as fetch:
+            info = main.youtube_step(state, {"items": []}, t0)
+        fetch.assert_not_called()
+        self.assertTrue(info["skipped"])
+
+
+class ReviewQueueHousekeepingTests(unittest.TestCase):
+    def test_expired_review_rows_are_archived_and_removed_from_live_queue(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        expired = {"qid": "old-1", "status": "needs_review",
+                   "review_reason": "Scheduled slot passed; retained for editorial review, not published or deleted."}
+        unsafe_legacy = {"qid": "old-2", "status": "needs_review",
+                   "review_reason": "Legacy fast-lane item lacks a verifiable original publisher domain; held to prevent an unverified post."}
+        manual = {"qid": "manual-1", "status": "needs_review",
+                  "review_reason": "Previous run stopped during Facebook upload; publication outcome is uncertain."}
+        queued = {"qid": "queued-1", "status": "queued", "priority": "normal",
+                  "created": (t0-timedelta(hours=8)).isoformat(),
+                  "not_before": (t0-timedelta(hours=8)).isoformat()}
+        queue, archive = {"items": [expired, unsafe_legacy, manual, queued]}, []
+        main.housekeeping(queue, t0, archive)
+        self.assertEqual({x["qid"] for x in queue["items"]}, {"manual-1"})
+        self.assertEqual({x["qid"] for x in archive}, {"old-1", "old-2", "queued-1"})
+        self.assertTrue(all(x["archive_status"] == "expired_or_policy_rejected" for x in archive))
