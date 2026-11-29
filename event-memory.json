@@ -213384,7 +213384,369 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c8bea50b496c5be21355c65",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:53:23+00:00",
+      "last_update": "2026-11-29T20:53:23+00:00",
+      "event": "Pakistan’s tech trailblazer",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "pakistan",
+        "tech",
+        "the",
+        "trailblazer",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan’s tech trailblazer The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5",
+          "published_at": "2026-11-29T20:53:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "29d96c6b2d900763a6bad07e",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:56:23+00:00",
+      "last_update": "2026-11-29T20:56:23+00:00",
+      "event": "50km restriction",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "50km",
+        "express",
+        "restriction",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "50km restriction The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5",
+          "published_at": "2026-11-29T20:56:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8aa1f72a4ebee7a41646ce4d",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:53:23+00:00",
+      "last_update": "2026-11-29T20:53:23+00:00",
+      "event": "Nijaat, not quite!",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "nijaat",
+        "not",
+        "quite",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Nijaat, not quite! The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5",
+          "published_at": "2026-11-29T20:53:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d8bc1d1d80eb5e344040841a",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:48:45+00:00",
+      "last_update": "2026-11-29T20:48:45+00:00",
+      "event": "Falling behind in AI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "behind",
+        "express",
+        "falling",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Falling behind in AI The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5",
+          "published_at": "2026-11-29T20:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88d7960ce4a94a0250e85f1b",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:48:45+00:00",
+      "last_update": "2026-11-29T20:48:45+00:00",
+      "event": "Beyond the classroom",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beyond",
+        "classroom",
+        "express",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Beyond the classroom The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yZFZoNGNON2VPY2NEMmsyQXVMNncwWlJzY3ZWTmpPNHlub2d0TThVRkl5QkNGcUliS0xhOUV3eWtSUGpScjBBdjVkU3g4TzNpWk1MNzhfY08waHFCa2ZQUTJmOTJvcWdy0gFwQVVfeXFMT2IzVng4VTNqcF80UC1pRGxSNEtvSGFvVHlCYmNLTXVjdlR0Y2g5VUVUc1pDdXRkVmxhUVlIM1BoN0NzQWtJS0tCTGluZ2hyRXZrelhQVUUxeHF3N2hhcDRHTF9LMkxtVm9IbjVrYlcyRw?oc=5",
+          "published_at": "2026-11-29T20:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yZFZoNGNON2VPY2NEMmsyQXVMNncwWlJzY3ZWTmpPNHlub2d0TThVRkl5QkNGcUliS0xhOUV3eWtSUGpScjBBdjVkU3g4TzNpWk1MNzhfY08waHFCa2ZQUTJmOTJvcWdy0gFwQVVfeXFMT2IzVng4VTNqcF80UC1pRGxSNEtvSGFvVHlCYmNLTXVjdlR0Y2g5VUVUc1pDdXRkVmxhUVlIM1BoN0NzQWtJS0tCTGluZ2hyRXZrelhQVUUxeHF3N2hhcDRHTF9LMkxtVm9IbjVrYlcyRw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "784d6a92096ac76b7306028b",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:48:45+00:00",
+      "last_update": "2026-11-29T20:48:45+00:00",
+      "event": "War and hunger",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "express",
+        "hunger",
+        "the",
+        "tribune",
+        "war"
+      ],
+      "source_excerpt": "War and hunger The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuckQ0c1FpTEkzT3doY3p3cDhqZFVSUm1ueE9SRU95TDEwbzhNUmdvWG9ETEk3Z2NrY2g1Z2VGZndJZXlUYU1jLXlxUFBFQjJneHZNbHdPOUNpSUNYbTdoa9IBaEFVX3lxTE9tZzFPSDhUSmVkVUs0WEl6MGlLbndIR25nWTFqN21OZlVzaG5fN0pFeTdVUkQtVzVOeWNkVFNqZ2Z2RWEwVWdyazZ2U1BpNUlMWmYteVc5QTI0MndUTUZPekR0RFhGdXVn?oc=5",
+          "published_at": "2026-11-29T20:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuckQ0c1FpTEkzT3doY3p3cDhqZFVSUm1ueE9SRU95TDEwbzhNUmdvWG9ETEk3Z2NrY2g1Z2VGZndJZXlUYU1jLXlxUFBFQjJneHZNbHdPOUNpSUNYbTdoa9IBaEFVX3lxTE9tZzFPSDhUSmVkVUs0WEl6MGlLbndIR25nWTFqN21OZlVzaG5fN0pFeTdVUkQtVzVOeWNkVFNqZ2Z2RWEwVWdyazZ2U1BpNUlMWmYteVc5QTI0MndUTUZPekR0RFhGdXVn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc60f94ecaf4ee1def923c8c",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T20:06:43+00:00",
+      "last_update": "2026-11-29T20:06:43+00:00",
+      "event": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "123",
+        "723",
+        "army",
+        "express",
+        "fighters",
+        "houthi",
+        "neutralized",
+        "says",
+        "strikes",
+        "the",
+        "tribune",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXN1NEpnc1k0LXJHNU11NndOWWhucGUtTHk2bEI1YW5tMWZGQVZlazZqMkRvcWkzejlDWUdfVjlxaUFucFYzMi0wTDZQbXdRbmk3ZS10MWR6ZkZwdjFjN0o0VmxhZ0prU0o1cWtPV054VDZwS1AySXNoLVJXWWdHS1FiaXhhNVcwNUNRNHg4N091eGF3c0IweTNJblNUSnZidmfSAaoBQVVfeXFMTl9wcURjN2FRblNfT0xsVzh3V3lBQ1d6R1M3cGZZMXVwWS16MWN6Y1dudkZaeDRRemxydWk3dnY5ckp5TVpaQkZkV05PU2tNOE5OYU44UjY2Ymt2YkIzRUlzZWF6b0FMazduR2x2eHBjbDZCTk0zZWRkU2tRampZdm43TTRnNlRuMHBpeU1hRVF5VWhRX1VYSENkX2pPbngyUHhCWHJmU0FYZWc?oc=5",
+          "published_at": "2026-11-29T20:06:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXN1NEpnc1k0LXJHNU11NndOWWhucGUtTHk2bEI1YW5tMWZGQVZlazZqMkRvcWkzejlDWUdfVjlxaUFucFYzMi0wTDZQbXdRbmk3ZS10MWR6ZkZwdjFjN0o0VmxhZ0prU0o1cWtPV054VDZwS1AySXNoLVJXWWdHS1FiaXhhNVcwNUNRNHg4N091eGF3c0IweTNJblNUSnZidmfSAaoBQVVfeXFMTl9wcURjN2FRblNfT0xsVzh3V3lBQ1d6R1M3cGZZMXVwWS16MWN6Y1dudkZaeDRRemxydWk3dnY5ckp5TVpaQkZkV05PU2tNOE5OYU44UjY2Ymt2YkIzRUlzZWF6b0FMazduR2x2eHBjbDZCTk0zZWRkU2tRampZdm43TTRnNlRuMHBpeU1hRVF5VWhRX1VYSENkX2pPbngyUHhCWHJmU0FYZWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ad31da93fa105369171395c",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T16:12:06+00:00",
+      "last_update": "2026-11-29T16:12:06+00:00",
+      "event": "PIA Plans Biggest Aircraft Order in Pakistan's Aviation History | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aircraft",
+        "aviation",
+        "biggest",
+        "dawn",
+        "english",
+        "history",
+        "news",
+        "order",
+        "pakistan",
+        "pia",
+        "plans"
+      ],
+      "source_excerpt": "PIA Plans Biggest Aircraft Order in Pakistan's Aviation History | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTU3VXVyaEZ5dWNHRzhoQlZ0cmlQQVlwckhtX3V1NDdUS2l6QmxvNC1SMTNPc3dOSUVMVHdjODZYM1ByaHFhQ2hGaFpIa0VCdlJUakFSMHJpVmN1REFyb2VuSDh6M25YMFhQazFfMWJtNldwdk5hcS1MSVBBTXlhblFmWXlRQ1VhMHQxa2NkMWw0NmpRV2ZfbHRnWE5XU25pd3FBaHFEU2hqR3pEd2tpT2JOeDE?oc=5",
+          "published_at": "2026-11-29T16:12:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTU3VXVyaEZ5dWNHRzhoQlZ0cmlQQVlwckhtX3V1NDdUS2l6QmxvNC1SMTNPc3dOSUVMVHdjODZYM1ByaHFhQ2hGaFpIa0VCdlJUakFSMHJpVmN1REFyb2VuSDh6M25YMFhQazFfMWJtNldwdk5hcS1MSVBBTXlhblFmWXlRQ1VhMHQxa2NkMWw0NmpRV2ZfbHRnWE5XU25pd3FBaHFEU2hqR3pEd2tpT2JOeDE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d5db6729036edaca2c6c06e",
+      "remembered_at": "2026-11-29T21:10:41.782112+00:00",
+      "event_date": "2026-11-29T17:29:12+00:00",
+      "last_update": "2026-11-29T17:29:12+00:00",
+      "event": "PIA plans record order for over 50 aircraft in 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "aircraft",
+        "for",
+        "order",
+        "over",
+        "pia",
+        "plans",
+        "record",
+        "samaa"
+      ],
+      "source_excerpt": "PIA plans record order for over 50 aircraft in 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWZueHltWjU1a1c5aWVHRXlCb05EUnVXU2ktS3Bsam5odmk5S1labHZXR2pXaUFFYVdoUDRYZFZrS1g3cjdFUmY4TjFzc1JPbklPRnhOZEoyOVZ5ZHJpZVJELTE4dlg3ekY3Z1hYMEQzS09CMUpzM1VqMlAyTjdhV1Q1aUR1cGdRdHdvQXE1Vm45LU1KZVZvYXEwcWxNdw?oc=5",
+          "published_at": "2026-11-29T17:29:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWZueHltWjU1a1c5aWVHRXlCb05EUnVXU2ktS3Bsam5odmk5S1labHZXR2pXaUFFYVdoUDRYZFZrS1g3cjdFUmY4TjFzc1JPbklPRnhOZEoyOVZ5ZHJpZVJELTE4dlg3ekY3Z1hYMEQzS09CMUpzM1VqMlAyTjdhV1Q1aUR1cGdRdHdvQXE1Vm45LU1KZVZvYXEwcWxNdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T20:12:42.497097+00:00"
+  "updated_at": "2026-11-29T21:10:41.782112+00:00"
 }

@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 01:12 AM PKT
+# News Hub report - Mon 30 Nov, 02:10 AM PKT
 
 ## Collection
-- New items this run: 28 | items in rolling pool: 486
-- Unique story clusters: 405 (duplicates merged: 81)
+- New items this run: 25 | items in rolling pool: 439
+- Unique story clusters: 372 (duplicates merged: 67)
 - Clusters dropped as already published/queued: 36; unchanged since last analysis: 4
-- Items per outlet: Al Jazeera 8, Engadget 5, ARY News 4, The Express Tribune 2, The Verge 2, samaa tv 1, Dawn 1, WRAL 1, TechCrunch 1, Wired 1, ABNA English 1, New Politics 1
+- Items per outlet: The Express Tribune 7, Engadget 4, Al Jazeera 2, The Verge 2, TechCrunch 1, GSMArena 1, BBC World 1, East Asia Forum 1, DW.com 1, The Jerusalem Post 1, The American Conservative 1, DNE Africa 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,115 +24,65 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
+- Overall feeds with entries: 117/120 | empty: 2 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: ARY News | HTTP/status=200 | entries=47 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Kuwait Joins International Campaign to Encourage Children to Offer Fajr Prayers  [NORMAL]
-- Poster: کویت میں بچوں کو نماز فجر کی ترغیب کے لیے خصوصی مہم شروع / Kuwait Joins Campaign to Encourage Children to Pray Fajr | category politics
-- Alternative headline: Hundreds of Children Gather in Kuwait for International Fajr Prayer Campaign
+### Spain votes en masse as right eyes end of Pedro Sanchez era  [NORMAL]
+- Poster: سپین میں عام انتخابات، وزیر اعظم پیڈرو سانچیز کا سیاسی مستقبل داؤ پر / Spain votes en masse as right eyes end of Pedro Sanchez era | category politics
+- Alternative headline: Spaniards flock to polls as far-right targets historic government entry
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/men-of-fajr-launched-in-kuwait | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/men-of-fajr-launched-in-kuwait
-- Supporting coverage: ARY News
-- Keywords: Men of Fajr campaign, Kuwait mosque, Fajr prayers, Yousef Al-Omran, children prayer | hashtags: #Kuwait #FajrPrayer #MenOfFajr #Islam
-- Scheduled: Mon 30 Nov, 01:12 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047918/spain-votes-en-masse-as-right-eyes-end-of-pedro-sanchez-era | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047918/spain-votes-en-masse-as-right-eyes-end-of-pedro-sanchez-era
+- Supporting coverage: Dawn Latest
+- Keywords: Spain elections, Pedro Sanchez, Spain voting, far right, Spanish parliament | hashtags: #SpainElections #PedroSanchez #WorldNews #Spain
+- Scheduled: Mon 30 Nov, 02:10 AM PKT
 - Caption:
 ```
-Around 500 children and parents gathered at a Kuwaiti mosque as the country joined the international 'Men of Fajr' campaign.
+Spaniards flocked to polling stations on Sunday as Socialist Prime Minister Pedro Sanchez aimed to defy polls suggesting the far right could take power.
 
-Around 500 children and their parents gathered for Fajr prayers at Mouza Mohammed Salem Mosque in Kuwait under the international 'Men of Fajr' campaign. Launched to encourage youth to build a connection with mosques, the initiative has spread across several countries since starting in Algeria.
+Spaniards voted in high numbers on Sunday in a crucial election that could end Socialist Prime Minister Pedro Sanchez's eight-year tenure. Polls suggest conservatives and the far-right Vox party could form a government, marking a significant political shift in Europe.
 
-کویت کی ایک مسجد میں بین الاقوامی 'مین آف فجر' مہم کے تحت تقریبا 500 بچوں اور والدین نے نماز فجر ادا کی۔ اس مہم کا مقصد نوجوانوں میں مساجد سے تعلق اور نماز کی عادت کو فروغ دینا ہے۔
+سپین میں اتوار کے روز عام انتخابات کے لیے بڑی تعداد میں شہریوں نے ووٹ ڈالے۔ ان انتخابات سے سوشلسٹ وزیر اعظم پیڈرو سانچیز کا آٹھ سالہ دور اقتدار ختم ہو سکتا ہے، جبکہ جائزوں کے مطابق دائیں بازو کی جماعتیں اقتدار میں آ سکتی ہیں۔
 
-First reported by ARY News.
+First reported by Dawn Latest.
 
-#Kuwait #FajrPrayer #MenOfFajr #Islam
+#SpainElections #PedroSanchez #WorldNews #Spain
 ```
 
-### Rescue 1122 Recovers 16 Bodies and 15 Survivors from Karachi Building Collapse  [NORMAL]
-- Poster: کراچی عمارت گرنے کا واقعہ: ریسکیو 1122 نے 16 لاشیں اور 15 افراد کو نکالا / Karachi Building Collapse: 16 Bodies Recovered by Rescue 1122 | category disaster
-- Alternative headline: DG Rescue 1122 Shares Details of Baloch Colony Building Collapse Operation
+### Pakistan’s tech trailblazer making waves in the industry  [NORMAL]
+- Poster: پاکستان کا ٹیکنالوجی کے میدان میں اہم سنگ میل / Pakistan’s tech trailblazer making waves | category tech
+- Alternative headline: Exploring Pakistan’s latest technological advancements and trailblazers
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/rescue-1122-chief-shares-details-of-karachi-building-collapse-operation | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/rescue-1122-chief-shares-details-of-karachi-building-collapse-operation
-- Supporting coverage: ARY News
-- Keywords: Karachi building collapse, Rescue 1122, Wajid Subghatullah, Baloch Colony, Karachi incident | hashtags: #Karachi #BuildingCollapse #Rescue1122 #BreakingNews
-- Scheduled: Mon 30 Nov, 01:22 AM PKT
-- Caption:
-```
-Rescue 1122 DG Wajid Subghatullah shared details of the operation after 16 bodies and 15 survivors were pulled from a collapsed building in Karachi.
-
-Director General Rescue 1122 Wajid Subghatullah stated that rescue teams recovered 15 survivors and 16 bodies from a six-storey building collapse in Karachi’s Baloch Colony Admin Society. Over 80 rescuers used modern tools, including thermal imaging and search cameras, during the operation.
-
-ڈائریکٹر جنرل ریسکیو 1122 واجد سبغت اللہ کے مطابق کراچی کے علاقے بلوچ کالونی میں عمارت گرنے کے واقعے کے بعد ریسکیو آپریشن میں 15 زندہ افراد اور 16 لاشیں نکالی گئیں۔
-
-First reported by ARY News.
-
-#Karachi #BuildingCollapse #Rescue1122 #BreakingNews
-```
-
-### Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Final Loss  [NORMAL]
-- Poster: اے ایشیا کپ رائزنگ سٹارز: فائنل شکست کے باوجود پاکستانی کپتان کی ٹیم کی تعریف / Pakistan Captain Abdul Samad Praises Team Despite Final Loss | category sports
-- Alternative headline: Abdul Samad Regrets Batting Collapse After Final Defeat Against Sri Lanka A
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-captain-abdul-samad-praises-team-despite-final-loss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-captain-abdul-samad-praises-team-despite-final-loss
-- Supporting coverage: ARY News
-- Keywords: Abdul Samad, Pakistan Shaheens, Sri Lanka A, Asia Cup Rising Stars, Doha cricket | hashtags: #PakistanCricket #AbdulSamad #AsiaCup #PakistanShaheens
-- Scheduled: Mon 30 Nov, 01:32 AM PKT
-- Caption:
-```
-Pakistan Shaheens skipper Abdul Samad commended his team's performance despite their close defeat to Sri Lanka A in the final.
-
-Pakistan Shaheens captain Abdul Samad praised his team's fighting spirit and commitment following their defeat against Sri Lanka A in the ACC Men’s Asia Cup Rising Stars 2026 final in Doha. Samad noted that a batting collapse cost them a more competitive total.
-
-پاکستان شاہینز کے کپتان عبد الصمد نے ایشیا کپ رائزنگ سٹارز کے فائنل میں سری لنکا اے کے خلاف شکست کے باوجود اپنی ٹیم کی کارکردگی اور جذبے کو سراہا۔ انہوں نے کہا کہ بیٹنگ میں تیزی سے وکٹیں گرنے کی وجہ سے ٹیم بڑا سکور نہ بنا سکی۔
-
-First reported by ARY News.
-
-#PakistanCricket #AbdulSamad #AsiaCup #PakistanShaheens
-```
-
-### Exploring Pakistan's Mineral Potential Beyond the Gold Rush  [NORMAL]
-- Poster: پاکستان کے معدنیات کے ذخائر: سونے کی دوڑ سے آگے کی کہانی / Exploring Pakistan's Mineral Potential Beyond Gold | category other
-- Alternative headline: Pakistan's Minerals Sector Examined in Express Tribune Report
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNTXBkRFA2bFBNSXBhc0tMN0Nnb1dleXB2LXl6al9YRjV5MXczYnNwWjlodVZ1WWFsUTRfZEJISlc1cXFZMzhHbnc0VkxBUXdZYnIta3BabzdPUjlxSXZGQWlRZ1BlazgwVGUwbTNnM2VOMjFEdzdjYmhzS2Z5TEREazNn0gGKAUFVX3lxTFBVcnpNZ2lEQzhqLUJFdDR5dmNPcGdKWlFIZjh5VllOSHJrTGQyckNTYTBrLUNRZVdoLVZxWDhScERRVTQxYTdLcWtlS3I4d1dySTcwNGVXN1JyN2hVMUxJeVg3czZwQkR0TjAzNDVnSENsVEtXVmZWTUJ4aVBjalRZT2xhSUtvM3VtUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNTXBkRFA2bFBNSXBhc0tMN0Nnb1dleXB2LXl6al9YRjV5MXczYnNwWjlodVZ1WWFsUTRfZEJISlc1cXFZMzhHbnc0VkxBUXdZYnIta3BabzdPUjlxSXZGQWlRZ1BlazgwVGUwbTNnM2VOMjFEdzdjYmhzS2Z5TEREazNn0gGKAUFVX3lxTFBVcnpNZ2lEQzhqLUJFdDR5dmNPcGdKWlFIZjh5VllOSHJrTGQyckNTYTBrLUNRZVdoLVZxWDhScERRVTQxYTdLcWtlS3I4d1dySTcwNGVXN1JyN2hVMUxJeVg3czZwQkR0TjAzNDVnSENsVEtXVmZWTUJ4aVBjalRZT2xhSUtvM3VtUQ?oc=5
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5
 - Supporting coverage: The Express Tribune
-- Keywords: Pakistan minerals, mineral exploration, Pakistan mining, Express Tribune | hashtags: #PakistanMinerals #Mining #Economy #ExpressTribune
-- Scheduled: Mon 30 Nov, 01:42 AM PKT
+- Keywords: Pakistan tech, tech trailblazer, Express Tribune, technology Pakistan | hashtags: #PakistanTech #Technology #Innovation
+- Scheduled: Mon 30 Nov, 02:20 AM PKT
 - Caption:
 ```
-A recent report looks into Pakistan's diverse mineral resources and potential beyond just gold exploration.
+Pakistan's growing tech landscape continues to produce trailblazers making significant impacts in the industry.
 
-An Express Tribune report examines Pakistan's vast mineral resources, focusing on exploration and potential economic opportunities beyond the traditional focus on gold.
+A brief report highlighting Pakistan's tech trailblazers as covered by The Express Tribune, reflecting ongoing developments in the country's technology and innovation sector.
 
-ایکسپریس ٹریبیون کی رپورٹ میں پاکستان کے معدنی ذخائر اور سونے کی تلاش سے ہٹ کر دیگر معدنیات کے حوالے سے بات کی گئی ہے۔
+ایکسپریس ٹریبیون کی رپورٹ کے مطابق پاکستان کے ٹیکنالوجی کے شعبے میں نمایاں کارکردگی دکھانے والے افراد اور اداروں کا احوال۔
 
 First reported by The Express Tribune.
 
-#PakistanMinerals #Mining #Economy #ExpressTribune
+#PakistanTech #Technology #Innovation
 ```
 
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -211,8 +161,7 @@ First reported by The Express Tribune.
 - [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
 - [published] normal | Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi o | Sun 29 Nov, 07:45 PM PKT
 - [published] normal | Pakistan Army troops given send-off for deployment to Saudi Arabia | Sun 29 Nov, 07:55 PM PKT
-- [queued] normal | Saudi-led coalition calls for evacuation of Houthi-controlled port in  | Sun 29 Nov, 08:05 PM PKT
-- [queued] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
+- [published] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
 - [queued] normal | Iran warns Strait of Hormuz to remain closed until enemy recognises it | Sun 29 Nov, 08:25 PM PKT
 - [queued] normal | King Charles and Prince Harry respond as details of secret meeting eme | Sun 29 Nov, 08:35 PM PKT
 - [queued] normal | Rana Sanaullah Urges Consensus on New Provinces Referendum | Sun 29 Nov, 08:45 PM PKT
@@ -239,13 +188,19 @@ First reported by The Express Tribune.
 - [queued] normal | Rescue 1122 Recovers 16 Bodies and 15 Survivors from Karachi Building  | Mon 30 Nov, 01:22 AM PKT
 - [queued] normal | Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Fi | Mon 30 Nov, 01:32 AM PKT
 - [queued] normal | Exploring Pakistan's Mineral Potential Beyond the Gold Rush | Mon 30 Nov, 01:42 AM PKT
+- [queued] normal | Spain votes en masse as right eyes end of Pedro Sanchez era | Mon 30 Nov, 02:10 AM PKT
+- [queued] normal | Pakistan’s tech trailblazer making waves in the industry | Mon 30 Nov, 02:20 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan Army troops given send-off for deployment to Saudi Arabia'.
+- Published 'Iran's supreme leader orders intelligence ministry overhaul'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 5376 | output tokens: 2331
-- Errors: 1
+- Calls: 3 | prompt tokens: 2798 | output tokens: 984
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
