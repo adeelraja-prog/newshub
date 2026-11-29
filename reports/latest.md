@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 11:34 AM PKT
+# News Hub report - Sun 29 Nov, 12:55 PM PKT
 
 ## Collection
-- New items this run: 41 | items in rolling pool: 262
-- Unique story clusters: 222 (duplicates merged: 40)
-- Clusters dropped as already published/queued: 16; unchanged since last analysis: 15
-- Items per outlet: UrduPoint 19, Geo News 3, ARY News 3, Dawn 2, Dawn Latest 2, X 2, samaa tv 1, Dawn Pakistan 1, Al Jazeera 1, GSMArena 1, BBC Business 1, TechJuice 1
+- New items this run: 50 | items in rolling pool: 294
+- Unique story clusters: 256 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 21; unchanged since last analysis: 11
+- Items per outlet: UrduPoint 33, Geo News 4, Al Jazeera 4, ARY News 3, BBC Business 3, TechJuice 3, Geo News Fast Lane 0, ARY News Fast Lane 0, Samaa Fast Lane 0, Express News Fast Lane 0, Dawn Fast Lane 0, Jang Fast Lane 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,144 +24,176 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
-- Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- Overall feeds with entries: 23/120 | empty: 1 | failed: 96 | malformed/partial: 97
+- Trusted publisher desks with at least one healthy source: 4/10
+- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: ARY News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express Tribune Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dunya News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Pakistan | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Latest | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The Nation | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Samaa, Express News, Dawn, The News International, Dunya News, Dunya News TV
 
 ## Selected for the queue
-### Iran Army Reports US Drone Strike On Fishing Boat  [NORMAL]
-- Poster: ایرانی فوج کا دعویٰ: امریکی ڈرون حملے میں ماہی گیروں کی کشتی نشانہ، ایک شخص لاپتہ / US drone strike hits fishing boat, one missing: Iran | category world
-- Alternative headline: Fishing boat hit by US drone off Sirik, one missing
+### Karachi Police Issue Alternative Traffic Plan for Political Rally Today  [NORMAL]
+- Poster: کراچی میں سیاسی جلسے کے پیش نظر متبادل ٹریفک پلان جاری / Karachi Police Issue Traffic Plan for Rally | category politics
+- Alternative headline: Traffic Diversions Announced in Karachi Ahead of Sunday Political Rally
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5
-- Supporting coverage: Dawn, Al Jazeera, Anadolu Ajansı
-- Keywords: US drone strike, Iran, fishing boat, missing, drone, military | hashtags: #Iran #US #DroneStrike #WorldNews #MiddleEast
-- Scheduled: Sun 29 Nov, 11:34 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally
+- Supporting coverage: Geo News, Geo News
+- Keywords: Karachi traffic plan, Karachi rally, Sindh Taraqqi-pasand Party, MQM-P, Fawara Chowk, traffic congestion | hashtags: #Karachi #KarachiTraffic #TrafficAlert #PakistanPolitics #STP
+- Scheduled: Sun 29 Nov, 12:55 PM PKT
 - Caption:
 ```
-The Iranian army has reported that a US drone strike targeted a fishing boat, leaving one person missing.
+Karachi traffic police have issued an alternative route map and traffic plan ahead of a political party's rally scheduled for today.
 
-The Iranian army reported a US drone strike on a fishing boat, resulting in one person missing. The incident has added to regional tensions, drawing wide coverage from international news outlets.
+Karachi traffic police have released an alternative traffic plan and route map for commuters as a political party holds a rally heading toward Fawara Chowk on Abdullah Haroon Road. The STP is protesting proposed new provinces, while MQM-P cancelled its gathering to maintain peace and demanded a referendum.
 
-ایرانی فوج نے اطلاع دی ہے کہ ایک امریکی ڈرون حملے میں ماہی گیروں کی کشتی کو نشانہ بنایا گیا جس کے نتیجے میں ایک شخص لاپتہ ہو گیا۔
+کراچی ٹریفک پولیس نے اتوار کو ہونے والے سیاسی جلسے کے پیش نظر شہر میں متبادل ٹریفک پلان اور روٹ میپ جاری کر دیا۔ سندھ ترقی پسند پارٹی نئے صوبوں کے قیام کے خلاف احتجاج کر رہی ہے جبکہ ایم کیو ایم پاکستان نے امن برقرار رکھنے کے لیے اپنا جلسہ منسوخ کر دیا۔
+
+First reported by Geo News
+
+#Karachi #KarachiTraffic #TrafficAlert #PakistanPolitics #STP
+```
+
+### Major Transfers and Appointments Announced Following Karachi Building Collapse  [NORMAL]
+- Poster: کراچی عمارت انہدام کے بعد اہم تبادلے اور تقرریوں کا اعلان / Transfers Announced After Karachi Collapse | category other
+- Alternative headline: New Administrative Postings Announced After Karachi Building Disaster
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ppb2tXRWxFcGhYcDRGTUlGNEExZnpHU0lYWlRvOHBQeVlNbWh6NzMwaDlkcEhjMktKaTlzMEpyRi1IR2RlLTVKTWtDaklrU0hXOExUd3B2d1lxNHNZWWdMMkRFSnZhTGZPSURhQzdVaF9rSEZNS2c2XzBmUVV5TFZVNTlJcHFLeTFEMEh3dDBuVzFfN1BiNGVXNUdGMkZJcE85cDNMVFIzZ3Y1NGxZUDBIc01PeXZyVjVyY2VUSTZ0S3pvNWxRaGRvOUZoYnh1MUpv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ppb2tXRWxFcGhYcDRGTUlGNEExZnpHU0lYWlRvOHBQeVlNbWh6NzMwaDlkcEhjMktKaTlzMEpyRi1IR2RlLTVKTWtDaklrU0hXOExUd3B2d1lxNHNZWWdMMkRFSnZhTGZPSURhQzdVaF9rSEZNS2c2XzBmUVV5TFZVNTlJcHFLeTFEMEh3dDBuVzFfN1BiNGVXNUdGMkZJcE85cDNMVFIzZ3Y1NGxZUDBIc01PeXZyVjVyY2VUSTZ0S3pvNWxRaGRvOUZoYnh1MUpv?oc=5
+- Supporting coverage: Dunya News
+- Keywords: Karachi building collapse, transfers and appointments, Dunya News, Karachi incident, administrative changes | hashtags: #Karachi #BuildingCollapse #DunyaNews #PakistanNews #KarachiUpdates
+- Scheduled: Sun 29 Nov, 01:05 PM PKT
+- Caption:
+```
+Major administrative transfers and new appointments have been officially announced in the wake of the recent Karachi building collapse incident.
+
+Major administrative transfers and new appointments have been announced following the recent building collapse tragedy in Karachi, according to reports by Dunya News. The decisions come as rescue operations and follow-up administrative reviews continue in the city.
+
+دنیا نیوز کی رپورٹ کے مطابق کراچی میں پیش آنے والے عمارت انہدام کے واقعے کے بعد اہم انتظامی تبادلات اور نئی تقرریوں کا اعلان کر دیا گیا ہے۔ یہ فیصلے شہر میں جاری ریسکیو آپریشنز اور انتظامی جائزوں کے تناظر میں کیے گئے ہیں۔
+
+First reported by Dunya News
+
+#Karachi #BuildingCollapse #DunyaNews #PakistanNews #KarachiUpdates
+```
+
+### Spain Votes in Crucial Election as Far-Right Eyes Government Role  [NORMAL]
+- Poster: اسپین میں اہم عام انتخابات، انتہائی دائیں بازو کی جماعت کی حکومت میں شمولیت کا امکان / Spain Votes as Far-Right Eyes Government | category politics
+- Alternative headline: Spanish Voters Head to Polls Amid Far-Right's Historic Government Bid
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2xMOXlaWDhvaHptMzJBMm1vTnd6UXlRWUFSMmNoZzBtdlJUeWVQck5XNnVzNXViM3Q0TTJxSnZhQ0lYYTh0Zl9kV01kXzJGRGVkVGdrNFlwOVJyTmZIS2JTMmp3Z2NvMTRJeDZMbnQ0QXRZNl91dXJicFItaVNjbWlkMzlIWmhLNlFv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2xMOXlaWDhvaHptMzJBMm1vTnd6UXlRWUFSMmNoZzBtdlJUeWVQck5XNnVzNXViM3Q0TTJxSnZhQ0lYYTh0Zl9kV01kXzJGRGVkVGdrNFlwOVJyTmZIS2JTMmp3Z2NvMTRJeDZMbnQ0QXRZNl91dXJicFItaVNjbWlkMzlIWmhLNlFv?oc=5
+- Supporting coverage: samaa tv, Al Jazeera
+- Keywords: Spain elections, far-right Spain, Spanish politics, election day, government role | hashtags: #SpainElections #Spain #WorldNews #FarRight #Elections2026
+- Scheduled: Sun 29 Nov, 01:15 PM PKT
+- Caption:
+```
+Spaniards are heading to the polls in a high-stakes election as the far-right eyes its first government role in half a century.
+
+Voters in Spain are casting their ballots in a crucial election that could bring the far-right into government for the first time in decades. The political shift is being closely watched across Europe as polling stations open and results are anticipated.
+
+اسپین میں اہم عام انتخابات کے لیے ووٹنگ جاری ہے، جہاں دائیں بازو کی انتہا پسند جماعت دہائیوں میں پہلی بار حکومت میں شامل ہونے کی کوشش کر رہی ہے۔ اس سیاسی تبدیلی پر پورے یورپ کی نظریں مرکوز ہیں۔
+
+First reported by Samaa TV
+
+#SpainElections #Spain #WorldNews #FarRight #Elections2026
+```
+
+### Earthquake and Multiple Aftershocks Rattle Los Angeles, Disrupting Flights  [NORMAL]
+- Poster: امریکہ کے شہر لاس اینجلس میں زلزلے اور جھٹکوں کے بعد پرواز کو لینڈنگ سے روکنا پڑا / Earthquake Rattles Los Angeles | category disaster
+- Alternative headline: Los Angeles Shaken by Earthquake and Aftershocks, Forcing Plane to Abort Landing
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing
+- Supporting coverage: Dawn Latest, ARY News
+- Keywords: Los Angeles earthquake, earthquake aftershocks, LAX plane landing, California tremors, Dawn News | hashtags: #LosAngeles #Earthquake #California #BreakingNews #LAX
+- Scheduled: Sun 29 Nov, 01:25 PM PKT
+- Caption:
+```
+An earthquake and multiple aftershocks have rattled Los Angeles, forcing an incoming commercial flight to abort its landing.
+
+An earthquake and subsequent aftershocks struck Los Angeles, causing widespread shaking across California. The tremors prompted air traffic controllers to order an arriving plane at LAX to abort its landing as a safety precaution.
+
+لاس اینجلس میں زلزلے اور متعدد بعد کے جھٹکوں نے شہر کو ہلا کر رکھ دیا، جس کے نتیجے میں حفاظتی اقدام کے طور پر ایک طیارے کو اپنی لینڈنگ منسوخ کرنا پڑی۔ زلزلے کے یہ جھٹکے کیلیفورنیا کے مختلف علاقوں میں محسوس کیے گئے۔
 
 First reported by Dawn
 
-#Iran #US #DroneStrike #WorldNews #MiddleEast
+#LosAngeles #Earthquake #California #BreakingNews #LAX
 ```
 
-### Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally  [NORMAL]
-- Poster: کراچی: قوم پرست جماعتوں کے جلسے کے باعث فوارہ چوک کے اطراف کی سڑکیں بند / Roads around Fawara Chowk closed for rally | category politics
-- Alternative headline: Traffic diverted as nationalist parties stage rally near Fawara Chowk
+### Pakistani Troops Depart for Saudi Arabia Amid Regional Security Concerns  [NORMAL]
+- Poster: پاکستانی فوج کے دستے دفاعی تعاون کے تحت سعودی عرب روانہ / Pakistani Troops Leave for Saudi Arabia | category security
+- Alternative headline: Pakistan Army Contingent Departs for Saudi Arabia Under Defense Pact
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Karachi rally, Fawara Chowk, roads closed, nationalist parties, traffic, Karachi | hashtags: #Karachi #TrafficUpdate #FawaraChowk #Pakistan #Rally
-- Scheduled: Sun 29 Nov, 11:44 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693086-pakistani-troops-depart-for-saudi-arabia-amid-emerging-security-concerns | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693086-pakistani-troops-depart-for-saudi-arabia-amid-emerging-security-concerns
+- Supporting coverage: Geo News
+- Keywords: Pakistani troops Saudi Arabia, Khawaja Asif, ISPR, Pakistan Saudi defense, military deployment | hashtags: #PakistanArmy #SaudiArabia #PakistanSaudiRelations #DefenseCooperation #ISPR
+- Scheduled: Sun 29 Nov, 01:35 PM PKT
 - Caption:
 ```
-Traffic arrangements have been altered in Karachi as roads around Fawara Chowk are closed due to a nationalist parties' rally.
+A send-off ceremony was held for Pakistan Army troops departing for Saudi Arabia under a bilateral defense cooperation framework.
 
-Roads surrounding Karachi's Fawara Chowk have been closed to traffic due to a planned rally by nationalist parties. Citizens have been advised to use alternative routes to avoid inconvenience.
+Pakistan Army troops have departed for Saudi Arabia under the two nations' defense cooperation framework. Defence Minister Khawaja Muhammad Asif attended the send-off ceremony, with ISPR stating the deployment aims to strengthen the Kingdom's defensive capabilities amid emerging security concerns.
 
-کراچی میں قوم پرست جماعتوں کے طے شدہ جلسے کے باعث فوارہ چوک کے گردونواح کی سڑکیں ٹریفک کے لیے بند کر دی گئی ہیں۔
+پاکستانی فوج کے دستے دونوں ممالک کے درمیان دفاعی تعاون کے فریم ورک کے تحت سعودی عرب روانہ ہو گئے۔ وزیر دفاع خواجہ محمد آصف نے روانگی کی تقریب میں شرکت کی، جبکہ آئی ایس پی آر کے مطابق اس تعیناتی کا مقصد خطے کی سکیورٹی صورتحال کے پیش نظر سعودی عرب کی دفاعی صلاحیتوں کو مضبوط بنانا ہے۔
 
-First reported by Dawn
+First reported by Geo News
 
-#Karachi #TrafficUpdate #FawaraChowk #Pakistan #Rally
+#PakistanArmy #SaudiArabia #PakistanSaudiRelations #DefenseCooperation #ISPR
 ```
 
-### Division Persists In Sindh Assembly Over Demand For New Provinces  [NORMAL]
-- Poster: سندھ اسمبلی میں نئے صوبوں کے مطالبے پر تقسیم برقرار / Division in Sindh Assembly over new provinces | category politics
-- Alternative headline: Sindh Assembly remains divided over calls for new provinces
+### Send-Off Ceremony Held for Pakistan Army Troops Deploying to Saudi Arabia  [NORMAL]
+- Poster: سعودی عرب جانے والے پاکستانی فوج کے دستوں کے لیے الوداعی تقریب کا انعقاد / Send-off Ceremony for Troops to Saudi Arabia | category security
+- Alternative headline: Defense Minister Khawaja Asif Attends Troop Send-Off to Saudi Arabia
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: new provinces, Sindh Assembly, political division, provinces, Pakistan, politics | hashtags: #SindhAssembly #NewProvinces #PakistaniPolitics #Sindh #News
-- Scheduled: Sun 29 Nov, 11:54 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia
+- Supporting coverage: ARY News
+- Keywords: Pakistan troops Saudi Arabia, Khawaja Asif, Dr Rajeh Tami Albugamy, ARY News, military deployment | hashtags: #PakistanArmy #SaudiArabia #KhawajaAsif #ARYNews #Military
+- Scheduled: Sun 29 Nov, 01:45 PM PKT
 - Caption:
 ```
-Political division continues to persist within the Sindh Assembly over ongoing demands for the creation of new provinces.
+A high-level send-off ceremony was held for Pakistan Army troops proceeding to Saudi Arabia under bilateral defense agreements.
 
-Lawmakers in the Sindh Assembly remain sharply divided over the contentious demand for new provinces. The issue continues to spark intense debate among different political factions within the legislature.
+Federal Minister for Defence Khawaja Muhammad Asif attended a send-off ceremony for Pakistan Army troops deploying to Saudi Arabia. The event was also attended by the Saudi Ambassador and senior military leadership to reaffirm strategic partnership and defense cooperation.
 
-سندھ اسمبلی میں نئے صوبوں کے مطالبے پر قانون سازوں کے درمیان سیاسی تقسیم بدستور برقرار ہے اور اس معاملے پر گرما گرم بحث جاری ہے۔
+وفاقی وزیر دفاع خواجہ محمد آصف نے سعودی عرب جانے والے پاک فوج کے دستوں کے اعزاز میں منعقدہ الوداعی تقریب میں شرکت کی۔ تقریب میں سعودی سفیر اور اعلیٰ عسکری قیادت بھی موجود تھی تاکہ دونوں برادر ممالک کے درمیان دفاعی تعاون کا اعادہ کیا جا سکے۔
 
-First reported by Dawn
+First reported by ARY News
 
-#SindhAssembly #NewProvinces #PakistaniPolitics #Sindh #News
-```
-
-### Three Killed, Six Injured In Karachi Northern Bypass Collision  [NORMAL]
-- Poster: کراچی: نادرن بائ پاس پر ٹریلر اور بس میں تصادم، 3 افراد جاں بحق، 6 زخمی / Three killed, six hurt in Karachi bypass crash | category disaster
-- Alternative headline: Trailer and bus crash on Karachi Northern Bypass leaves three dead
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: Karachi accident, Northern Bypass, trailer bus collision, dead, injured, Surjani Town | hashtags: #Karachi #Accident #NorthernBypass #BreakingNews #Pakistan
-- Scheduled: Sun 29 Nov, 12:04 PM PKT
-- Caption:
-```
-At least three people were killed and six others injured in a collision between a trailer and a bus in Karachi.
-
-Three persons were killed and six others injured when a trailer collided with a bus on the Northern Bypass near Zero Point in Karachi. Police attributed the fatal accident to reckless driving, and the injured were shifted to Abbasi Shaheed Hospital in serious condition.
-
-کراچی میں نادرن بائ پاس پر زیرو پوائنٹ کے قریب ٹریلر اور بس کے تصادم کے نتیجے میں ۳ افراد جاں بحق اور ۶ زخمی ہو گئے۔ لاشوں اور زخمیوں کو عباسی شہید اسپتال منتقل کر دیا گیا ہے۔
-
-First reported by Dawn Pakistan
-
-#Karachi #Accident #NorthernBypass #BreakingNews #Pakistan
-```
-
-### Pedro Pascal Breaks Down Recalling Mother's Tragic Death  [NORMAL]
-- Poster: پیڈرو پاسکل والدہ کی خودکشی کا ذکر کرتے ہوئے انٹرویو میں آبدیدہ ہو گئے / Pedro Pascal breaks down recalling mother's death | category lifestyle
-- Alternative headline: Pedro Pascal in tears during emotional interview about mother
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5
-- Supporting coverage: The News International, Geo News
-- Keywords: Pedro Pascal, mother, death, interview, emotional, actor | hashtags: #PedroPascal #Interview #Entertainment #CelebrityNews #MentalHealth
-- Scheduled: Sun 29 Nov, 12:14 PM PKT
-- Caption:
-```
-Actor Pedro Pascal broke down in an emotional interview while recalling his mother's tragic death by suicide.
-
-Actor Pedro Pascal became visibly emotional and broke down while recalling the tragic death of his mother by suicide, reflecting on the profound impact it left on him 26 years later.
-
-اداکار پیڈرو پاسکل اپنی والدہ کی خودکشی سے ہونے والی وفات کا ۲۶ سال بعد ذکر کرتے ہوئے ایک انٹرویو کے دوران آبدیدہ ہو گئے۔
-
-First reported by The News International
-
-#PedroPascal #Interview #Entertainment #CelebrityNews #MentalHealth
+#PakistanArmy #SaudiArabia #KhawajaAsif #ARYNews #Military
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 13 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 15
+- News posts published today: 14 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 20
 
 ## Queue status
-- [needs_review] normal | US grants SpaceX approval to deploy 1 million space data centres | Thu 26 Nov, 05:31 AM PKT
-- [needs_review] normal | A meeting with Democrats over healthcare? Trump says he’s open to it | Thu 26 Nov, 05:41 AM PKT
-- [needs_review] normal | Houthis target Saudi Arabia’s Red Sea ports as regional strikes escala | Thu 26 Nov, 05:51 AM PKT
-- [needs_review] normal | King tides and massive waves batter coastal California | Thu 26 Nov, 06:01 AM PKT
-- [needs_review] normal | What UK season changes mean for you, explained by meteorologists | Thu 26 Nov, 06:11 AM PKT
 - [needs_review] normal | Ukraine Claims Strike on Russian Air Base Damaging Five Planes | Thu 26 Nov, 07:03 AM PKT
 - [needs_review] normal | Netflix Cancels Will Ferrell's Golf Comedy 'The Hawk' After One Season | Thu 26 Nov, 07:13 AM PKT
 - [needs_review] normal | UK Winters Getting Shorter and Summers Hotter, Says Met Office | Thu 26 Nov, 07:23 AM PKT
@@ -173,7 +205,6 @@ First reported by The News International
 - [needs_review] normal | Tajik ambassador shares nostalgic memories of Karachi from the 1990s | Thu 26 Nov, 11:35 AM PKT
 - [needs_review] normal | Sindh CM inaugurates Siemens training academy at NED University | Thu 26 Nov, 11:45 AM PKT
 - [needs_review] normal | Two cousins lose their lives in a tragic gas cylinder blast in KP | Thu 26 Nov, 11:55 AM PKT
-- [published] normal | CDA Plans Blue Area-Style Commercial Bylaws for New Islamabad Avenue | Thu 26 Nov, 12:27 PM PKT
 - [needs_review] normal | President Zardari Holds Key Meeting to Strengthen Pakistan-Bangladesh  | Thu 26 Nov, 12:37 PM PKT
 - [needs_review] normal | Duran Duran Guitarist and Songwriter Andy Taylor Dies at 65 | Thu 26 Nov, 12:47 PM PKT
 - [needs_review] normal | Sindh CM Orders Immediate Suspension of Senior Local Govt and Police O | Thu 26 Nov, 12:57 PM PKT
@@ -438,7 +469,7 @@ First reported by The News International
 - [needs_review] normal | Australia's Labor party suffers a stunning landslide defeat in Victori | Sun 29 Nov, 08:05 AM PKT
 - [needs_review] normal | Police officer set on fire during violent anti-government protests in  | Sun 29 Nov, 08:15 AM PKT
 - [needs_review] normal | Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty | Sun 29 Nov, 08:25 AM PKT
-- [queued] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
+- [published] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
 - [queued] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
 - [queued] normal | Kinnow exports begin with nationwide clearance directives issued | Sun 29 Nov, 08:55 AM PKT
 - [queued] normal | CM Bugti bans transport of oil in passenger buses | Sun 29 Nov, 09:05 AM PKT
@@ -454,13 +485,23 @@ First reported by The News International
 - [queued] normal | Division Persists In Sindh Assembly Over Demand For New Provinces | Sun 29 Nov, 11:54 AM PKT
 - [queued] normal | Three Killed, Six Injured In Karachi Northern Bypass Collision | Sun 29 Nov, 12:04 PM PKT
 - [queued] normal | Pedro Pascal Breaks Down Recalling Mother's Tragic Death | Sun 29 Nov, 12:14 PM PKT
+- [queued] normal | Karachi Police Issue Alternative Traffic Plan for Political Rally Toda | Sun 29 Nov, 12:55 PM PKT
+- [queued] normal | Major Transfers and Appointments Announced Following Karachi Building  | Sun 29 Nov, 01:05 PM PKT
+- [queued] normal | Spain Votes in Crucial Election as Far-Right Eyes Government Role | Sun 29 Nov, 01:15 PM PKT
+- [queued] normal | Earthquake and Multiple Aftershocks Rattle Los Angeles, Disrupting Fli | Sun 29 Nov, 01:25 PM PKT
+- [queued] normal | Pakistani Troops Depart for Saudi Arabia Amid Regional Security Concer | Sun 29 Nov, 01:35 PM PKT
+- [queued] normal | Send-Off Ceremony Held for Pakistan Army Troops Deploying to Saudi Ara | Sun 29 Nov, 01:45 PM PKT
 
 ## Publishing this run
-- Published 'Daily political cartoon captures latest developments on November 29, 2026.'.
+- Published 'Outdoor drone ban in Punjab extended for another month'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 7918 | output tokens: 3240
-- Errors: 1
+- Calls: 3 | prompt tokens: 7535 | output tokens: 3595
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
