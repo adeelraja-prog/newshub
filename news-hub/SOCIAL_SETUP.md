@@ -8,7 +8,7 @@ native Facebook Page link posts. It does not download or re-upload other platfor
 | Source | Check interval | Facebook distribution |
 |---|---:|---|
 | X (@adeelraja) | 2 hours | Link post, with source attribution |
-| YouTube (@adeelrajaviews and Shorts) | 8 hours | Link post |
+| YouTube (@adeelrajaviews, @adeelrajashorts and @pakistaninsideadeelraja) | 8 hours | Link post |
 | Instagram (@adeelrajaviews) | 8 hours (default) | Link post |
 | TikTok (@adeelrajaviews) | 8 hours | Link post |
 
@@ -18,6 +18,10 @@ are spaced by the platform-specific cooldown. News posters remain separate.
 
 The Facebook Page itself is intentionally not polled as a source: it is the destination,
 and polling/reposting it would create a duplicate loop.
+
+## YouTube channels
+
+The YouTube monitor now checks all three channels above. It resolves channel IDs from their public @handles when needed and reads each channel's official YouTube RSS feed. New uploads are queued as Facebook link posts, with duplicate IDs tracked across runs.
 
 ## GitHub Actions configuration
 
