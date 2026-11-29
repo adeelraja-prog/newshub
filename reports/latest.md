@@ -1,196 +1,200 @@
-# News Hub report - Sun 29 Nov, 07:25 AM PKT
+# News Hub report - Sun 29 Nov, 08:25 AM PKT
 
 ## Collection
-- New items this run: 14 | items in rolling pool: 221
-- Unique story clusters: 202 (duplicates merged: 19)
-- Clusters dropped as already published/queued: 18; unchanged since last analysis: 7
-- Items per outlet: Al Jazeera 4, Dawn 2, Wired 2, The Express Tribune 1, Engadget 1, Gulf News 1, Investing.com 1, Countercurrents 1, The Guardian 1
+- New items this run: 27 | items in rolling pool: 213
+- Unique story clusters: 189 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 20; unchanged since last analysis: 7
+- Items per outlet: Dawn Latest 5, Dawn Pakistan 4, Al Jazeera 4, The Express Tribune 3, Geo News 2, The Nation 2, Investify 2, Dawn 1, BBC 1, GSMArena 1, ProPakistani 1, Benzinga 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
+- Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+
+## Social profile link monitoring (not posters)
+- New links queued: 0 | checked: {} | first-run seeded: {}
+- Skipped by interval: ['x', 'instagram', 'tiktok'] | errors / missing API credentials: ['x: X_BEARER_TOKEN is not configured', 'instagram: IG_ACCESS_TOKEN or IG_USER_ID is not configured', 'tiktok: TIKTOK_ACCESS_TOKEN is not configured']
 
 ## Top 5 most important
-- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Can the US regain influence in the Sahel? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Pilot ordered to abort landing as earthquake shakes LAX | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Australia’s Labor suffers landslide defeat in Victoria state election | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
+- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
+- Kinnow exports begin | trusted publisher fast lane; AI score not applied
+- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
+- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
 
 ## Top 5 most trending (measured signals)
-- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Can the US regain influence in the Sahel? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Pilot ordered to abort landing as earthquake shakes LAX | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Australia’s Labor suffers landslide defeat in Victoria state election | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
+- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
+- Kinnow exports begin | trusted publisher fast lane; AI score not applied
+- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
+- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Can the US regain influence in the Sahel? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Pilot ordered to abort landing as earthquake shakes LAX | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid? | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Australia’s Labor suffers landslide defeat in Victoria state election | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
+- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
+- Kinnow exports begin | trusted publisher fast lane; AI score not applied
+- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
+- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Can Edwin Sifuna turn his rising political popularity into a presidential bid?  [NORMAL]
-- Poster: کیا ایڈون سیফুনা صدارتی دوڑ میں شامل ہوں گے؟ / Will Edwin Sifuna run for president? | category politics
-- Alternative headline: Kenya's rising political star Edwin Sifuna eyes potential presidential run.
+### Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty  [NORMAL]
+- Poster: تائیوان کی اپوزیشن نے بیجنگ کے ناقد کو شکست دے کر تائی پے کی میئرداری برقرار رکھی / Taiwan opposition holds Taipei mayoralty | category politics
+- Alternative headline: Taipei mayoral race won by Taiwan opposition amid regional tensions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - BBC https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5
+- Original source: published_report - BBC https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss
 - Supporting coverage: BBC
-- Keywords: Edwin Sifuna, Kenya politics, presidential bid, BBC, African politics | hashtags: #EdwinSifuna #Kenya #AfricanPolitics #BBC
-- Scheduled: Sun 29 Nov, 07:25 AM PKT
+- Keywords: Taiwan elections, Taipei mayoralty, DPP, Beijing critic, Taiwan opposition | hashtags: #Taiwan #Taipei #WorldNews #Politics
+- Scheduled: Sun 29 Nov, 08:25 AM PKT
 - Caption:
 ```
-Could Kenya's rising political star Edwin Sifuna translate his widespread popularity into a formidable presidential bid?
+Taiwan's opposition party successfully defended the Taipei mayoralty against a critic of Beijing during local elections, despite the ruling party making gains elsewhere.
 
-BBC has reported on Kenya's rising political star Edwin Sifuna, analyzing whether his growing popularity could pave the way for a serious presidential bid in the country's future political landscape.
+Taiwan's opposition party successfully defended the Taipei mayoralty against a Beijing critic in recent local elections. Meanwhile, the ruling Democratic Progressive Party (DPP), viewed by Beijing as separatists, secured victories in other traditional opposition strongholds.
 
-بی بی سی نے کینیا کے ابھرتے ہوئے سیاسی ستارے ایڈون سیফুনা کے حوالے سے رپورٹ کیا ہے کہ آیا ان کی بڑھتی ہوئی مقبولیت مستقبل میں صدارتی دوڑ کی راہ ہموار کر سکتی ہے۔
+تائیوان کی اپوزیشن جماعت نے مقامی انتخابات میں بیجنگ کے ایک ناقد کو شکست دے کر تائی پے کی میئرداری پر قبضہ برقرار رکھا۔ دریں اثنا، حکمراں ڈی پی پی نے دیگر علاقوں میں کامیابیاں حاصل کیں۔
 
 First reported by BBC.
 
-#EdwinSifuna #Kenya #AfricanPolitics #BBC
+#Taiwan #Taipei #WorldNews #Politics
 ```
 
-### Daily political cartoon captures latest developments on November 29, 2026.  [NORMAL]
-- Poster: روزنامہ کارٹون: 29 نومبر 2026 / Daily Cartoon: November 29, 2026 | category other
-- Alternative headline: The Express Tribune publishes daily editorial cartoon for November 29, 2026.
+### Outdoor drone ban in Punjab extended for another month  [NORMAL]
+- Poster: پنجاب میں آؤٹ ڈور ڈرون کے استعمال پر پابندی میں ایک ماہ کی توسیع / Outdoor drone ban extended in Punjab | category other
+- Alternative headline: Punjab extends outdoor drone ban by one more month
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5clRmWFRScWpoYXIwX3M0X3UxQkE1Mlh0VnNWOHFuY0NfQ0dzVjBxSW5MdWlJTDBpRkZDb0ZjclN1MG0tckJKODJRYXpiclU0czBDMDhub2RCZ0ZXM1lkZQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5clRmWFRScWpoYXIwX3M0X3UxQkE1Mlh0VnNWOHFuY0NfQ0dzVjBxSW5MdWlJTDBpRkZDb0ZjclN1MG0tckJKODJRYXpiclU0czBDMDhub2RCZ0ZXM1lkZQ?oc=5
-- Supporting coverage: Pakistan Today, Pakistan Today, Pakistan Today, The Express Tribune, Dawn
-- Keywords: Cartoon, The Express Tribune, editorial cartoon, November 29 2026, pakistan news | hashtags: #Cartoon #ExpressTribune #Editorial
-- Scheduled: Sun 29 Nov, 07:35 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: drone ban, Punjab, Dawn, security measures, outdoor drones | hashtags: #Punjab #Pakistan #DroneBan #News
+- Scheduled: Sun 29 Nov, 08:35 AM PKT
 - Caption:
 ```
-The Express Tribune has released its daily editorial cartoon capturing current events and political commentary.
+The provincial authorities in Punjab have officially extended the ban on the use of outdoor drones for an additional month.
 
-The Express Tribune has published its daily cartoon for November 29, 2026, offering satirical commentary on current social and political affairs.
+The outdoor ban on drones in Punjab has been extended for another month, according to reports from Dawn. The restriction maintains existing security measures across the province.
 
-دی ایکسپریس ٹریبیون نے 29 نومبر 2026 کے لیے اپنا روزنامہ کارٹون شائع کیا ہے، جو موجودہ سیاسی اور سماجی حالات پر طنزیہ تبصرہ پیش کرتا ہے۔
+ڈان کی رپورٹس کے مطابق پنجاب میں آؤٹ ڈور ڈرون کے استعمال پر عائد پابندی میں ایک اور ماہ کی توسیع کر دی گئی ہے۔ یہ پابندی صوبے میں حفاظتی اقدامات کے تحت برقرار رکھی گئی ہے۔
+
+First reported by Dawn.
+
+#Punjab #Pakistan #DroneBan #News
+```
+
+### Exports to China remain at just 0.1% of its $3 trillion imports  [NORMAL]
+- Poster: چین کی تین ٹریلین ڈالر درآمدات میں پاکستان کی برآمدات کا حصہ صرف صفر عشاریہ ایک فیصد ہے / Exports to China at 0.1% of $3tr imports | category other
+- Alternative headline: Pakistan exports make up only 0.1pc of China's $3tr imports
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmdtcVR6Q3pSZ0lkVWxEVlNqRVVqNWJiUnFHbmRRTG1IU1U0RENYMkl5Wm9VOGZTNG9id3gzaTVOVDhoODZCSUlCMEdlQVFmV1N3UDhMeE03Zk9wSjJEOURyMkhfd3dLaFZNaHlnUGNmSEtxN0s0RUZGQ2ZqNFdYTkl5bmRnclnSAY8BQVVfeXFMTU9EWmNwS1BnbllZQ3BrcldodGwyRVlMNjl1NW5vb1hlVFVteWdxbElWV0sxQmJwNFV6NndZRmlhWnhoU0tmekwwS05rclpRZExMRFVvVkxST1FQZXJ1RW5GU2t3bmpLTzJ6REZxUlBXeVVsQl95TzNhSGlySGtpRHRvYW9jS2tmbVV1b1hKS0k?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmdtcVR6Q3pSZ0lkVWxEVlNqRVVqNWJiUnFHbmRRTG1IU1U0RENYMkl5Wm9VOGZTNG9id3gzaTVOVDhoODZCSUlCMEdlQVFmV1N3UDhMeE03Zk9wSjJEOURyMkhfd3dLaFZNaHlnUGNmSEtxN0s0RUZGQ2ZqNFdYTkl5bmRnclnSAY8BQVVfeXFMTU9EWmNwS1BnbllZQ3BrcldodGwyRVlMNjl1NW5vb1hlVFVteWdxbElWV0sxQmJwNFV6NndZRmlhWnhoU0tmekwwS05rclpRZExMRFVvVkxST1FQZXJ1RW5GU2t3bmpLTzJ6REZxUlBXeVVsQl95TzNhSGlySGtpRHRvYW9jS2tmbVV1b1hKS0k?oc=5
+- Supporting coverage: The Express Tribune, Investify
+- Keywords: exports to China, trade deficit, Express Tribune, imports, economy | hashtags: #Exports #China #Economy #Trade
+- Scheduled: Sun 29 Nov, 08:45 AM PKT
+- Caption:
+```
+Recent trade figures highlight a massive disparity, showing that exports to China account for a minuscule fraction of its massive import market.
+
+Exports to China account for a mere 0.1% of the country's massive $3 trillion import market, according to a report by The Express Tribune, highlighting significant untapped potential or trade imbalances.
+
+دی ایکسپریس ٹریبیون کی رپورٹ کے مطابق چین کو ہونے والی برآمدات اس کی تین ٹریلین ڈالر کی بڑی درآمدی مارکیٹ کا صرف صفر عشاریہ ایک فیصد ہیں۔
 
 First reported by The Express Tribune.
 
-#Cartoon #ExpressTribune #Editorial
+#Exports #China #Economy #Trade
 ```
 
-### Can the United States regain its lost influence in the Sahel region?  [NORMAL]
-- Poster: امریکہ ساحل کی خطے میں اپنا اثر و رسوخ کیسے بحال کرے گا؟ / Can US regain influence in Sahel? | category world
-- Alternative headline: Washington seeks to rebuild ties with military-led Sahel governments.
+### Kinnow exports begin with nationwide clearance directives issued  [NORMAL]
+- Poster: کنوں کی برآمدات کا آغاز، ایئرپورٹس اور بارڈر کراسنگز پر کلیئرنس کی ہدایات جاری / Kinnow exports begin nationwide | category other
+- Alternative headline: Kinnow exports kick off as authorities issue clearance directives
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Sahel region, US foreign policy, Al Jazeera, military governments, Africa | hashtags: #Sahel #USForeignPolicy #AlJazeera #Geopolitics
-- Scheduled: Sun 29 Nov, 07:45 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Kinnow exports, clearance directives, airports, seaports, Dawn | hashtags: #Kinnow #Exports #Agriculture #Pakistan
+- Scheduled: Sun 29 Nov, 08:55 AM PKT
 - Caption:
 ```
-Washington is attempting to rebuild diplomatic and security ties with military-led governments in the Sahel amid rising geopolitical competition.
+Kinnow exports have officially commenced, with authorities issuing strict clearance directives to airports, seaports, and border crossings across the country.
 
-Al Jazeera reports that Washington is actively seeking to rebuild ties with military-led governments in the Sahel region amid growing Russian and Chinese influence, raising questions about whether the US can regain its geopolitical foothold.
+Kinnow exports have officially begun, prompting authorities to issue special clearance directives across airports, seaports, and border crossings nationwide to facilitate smooth seasonal shipments, according to Dawn.
 
-الجزیرہ کی رپورٹ کے مطابق واشنگٹن، روس اور چین کے بڑھتے ہوئے اثر و رسوخ کے پیش نظر ساحل کے خطے میں فوجی قیادت والی حکومتوں کے ساتھ تعلقات کی بحالی کی کوشش کر رہا ہے۔
+ڈان کے مطابق کنوں کی برآمدات کا باضابطہ آغاز ہو گیا ہے، اور ملک بھر کے ایئرپورٹس، بندرگاہوں اور بارڈر کراسنگز پر کلیئرنس کی خصوصی ہدایات جاری کر دی گئی ہیں۔
 
-First reported by Al Jazeera.
+First reported by Dawn.
 
-#Sahel #USForeignPolicy #AlJazeera #Geopolitics
+#Kinnow #Exports #Agriculture #Pakistan
 ```
 
-### Pilot ordered to abort landing as earthquake shakes Los Angeles airport.  [NORMAL]
-- Poster: زلزلے کے جھٹکوں کے باعث طیارے کو لینڈنگ سے روک دیا گیا / Plane landing aborted during LAX earthquake | category disaster
-- Alternative headline: LAX earthquake forces air traffic controllers to wave off incoming Delta flight.
+### CM Bugti bans transport of oil in passenger buses  [NORMAL]
+- Poster: وزیراعلیٰ بگٹی نے مسافر بسوں میں تیل کی نقل و حمل پر پابندی عائد کر دی / CM Bugti bans oil transport in buses | category other
+- Alternative headline: Balochistan CM bans oil transportation via passenger buses
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: LAX earthquake, Delta Airlines, abort landing, Al Jazeera, Los Angeles | hashtags: #LAX #Earthquake #Aviation #AlJazeera
-- Scheduled: Sun 29 Nov, 07:55 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: oil transport ban, CM Bugti, passenger buses, Balochistan, Dawn | hashtags: #CMBugti #Balochistan #Safety #News
+- Scheduled: Sun 29 Nov, 09:05 AM PKT
 - Caption:
 ```
-Air traffic controllers swiftly ordered a Delta Airlines flight to abort its landing as a sudden earthquake struck LAX.
+Chief Minister Bugti has imposed an immediate ban on transporting oil through passenger buses across the region.
 
-Al Jazeera reports that air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport after an earthquake shook the facility.
+Chief Minister Bugti has enforced a strict ban prohibiting the transport of oil inside passenger buses, aiming to enhance passenger safety and prevent hazardous travel conditions, as reported by Dawn.
 
-الجزیرہ کے مطابق لاس اینجلس انٹرنیشنل ایئرپورٹ پر زلزلے کے جھٹکوں کے بعد ایئر ٹریفک کنٹرولرز نے ڈیلٹا ایئر لائنز کے طیارے کو لینڈنگ منسوخ کرنے کا حکم دیا۔
+ڈان کی رپورٹ کے مطابق وزیراعلیٰ بگٹی نے مسافر بسوں کے اندر تیل کی نقل و حمل پر پابندی عائد کر دی ہے تاکہ مسافروں کی حفاظت کو یقینی بنایا جا سکے۔
 
-First reported by Al Jazeera.
+First reported by Dawn.
 
-#LAX #Earthquake #Aviation #AlJazeera
+#CMBugti #Balochistan #Safety #News
 ```
 
-### Australia's Labor party suffers a stunning landslide defeat in Victoria state election.  [NORMAL]
-- Poster: آسٹریلیا کی لیبر پارٹی کو وکٹوریہ کے انتخابات میں تاریخی شکست / Labor suffers landslide defeat in Victoria | category politics
-- Alternative headline: Opposition coalition wins major victory in Australia's Victoria state polls.
+### Trade deficit with nine states widens by 26pc  [NORMAL]
+- Poster: نو ممالک کے ساتھ تجارتی خسارے میں چھبیس فیصد اضافہ / Trade deficit with nine states widens 26pc | category other
+- Alternative headline: Pakistan's trade deficit with nine countries increases 26 percent
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Victoria state election, Australia Labor, Liberal-National coalition, Al Jazeera, election results | hashtags: #Australia #VictoriaElection #LaborParty #AlJazeera
-- Scheduled: Sun 29 Nov, 08:05 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: trade deficit, nine states, 26 percent, Dawn, economy | hashtags: #TradeDeficit #Economy #Pakistan #Business
+- Scheduled: Sun 29 Nov, 09:15 AM PKT
 - Caption:
 ```
-Australia's ruling Labor party faced a crushing defeat as the opposition secured a sweeping victory in a traditional stronghold.
+Official data reveals that Pakistan's trade deficit with nine specific states has expanded significantly by 26 percent.
 
-Al Jazeera reports that Australia's Labor party suffered a landslide defeat in the Victoria state election, with the opposition Liberal-National coalition winning at least 49 seats in the 88-member lower house.
+Pakistan's trade deficit with nine designated states has widened by 26 percent, according to a recent report published by Dawn, pointing to growing economic pressures in external trade.
 
-الجزیرہ کے مطابق آسٹریلیا کی لیبر پارٹی کو وکٹوریہ کے صوبائی انتخابات میں تاریخی شکست کا سامنا کرنا پڑا ہے، جہاں اپوزیشن لبرل نیشنل اتحاد نے کم از کم 49 نشستیں حاصل کی ہیں۔
+ڈان کی شائع کردہ رپورٹ کے مطابق نو مخصوص ریاستوں کے ساتھ پاکستان کا تجارتی خسارہ 26 فیصد بڑھ گیا ہے، جو بیرونی تجارت میں بڑھتے ہوئے دباؤ کو ظاہر کرتا ہے۔
 
-First reported by Al Jazeera.
+First reported by Dawn.
 
-#Australia #VictoriaElection #LaborParty #AlJazeera
+#TradeDeficit #Economy #Pakistan #Business
 ```
 
-### Police officer set on fire during violent anti-government protests in Albania.  [NORMAL]
-- Poster: البانیہ میں حکومت مخالف مظاہروں کے دوران پولیس اہلکار کو آگ لگا دی گئی / Police officer set on fire in Albania protests | category politics
-- Alternative headline: Student-led demonstrations in Albania turn violent as police clash with protesters.
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Albania protests, police officer set on fire, Al Jazeera, anti-government protests, clashes | hashtags: #Albania #Protests #AlJazeera #Unrest
-- Scheduled: Sun 29 Nov, 08:15 AM PKT
-- Caption:
-```
-Student-led anti-government protests in Albania escalated dramatically into violence, leaving security forces and demonstrators clashing.
-
-Al Jazeera reports that student-led anti-government protests in Albania escalated into severe violence as demonstrators clashed with police, resulting in a police officer being set on fire.
-
-الجزیرہ کی رپورٹ کے مطابق البانیہ میں طلباء کی قیادت میں ہونے والے حکومت مخالف مظاہروں کے دوران جھڑپیں شدت اختیار کر گئیں اور ایک پولیس اہلکار کو آگ لگا دی گئی۔
-
-First reported by Al Jazeera.
-
-#Albania #Protests #AlJazeera #Unrest
-```
-
-- Indian outlets blocked this run: 0 items
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 9 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 21
+- News posts published today: 10 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 23
 
 ## Queue status
-- [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
 - [needs_review] normal | PIA passengers in UK left distressed as 2 flights cancelled due to abr | Thu 26 Nov, 02:39 AM PKT
 - [needs_review] normal | Moment Nasa spacecraft leaves stadium-sized crater in asteroid | Thu 26 Nov, 02:49 AM PKT
 - [needs_review] normal | Bangladesh ties of 'great importance' to Pakistan, President and PM te | Thu 26 Nov, 02:59 AM PKT
@@ -213,7 +217,6 @@ First reported by Al Jazeera.
 - [needs_review] normal | Ukraine Claims Strike on Russian Air Base Damaging Five Planes | Thu 26 Nov, 07:03 AM PKT
 - [needs_review] normal | Netflix Cancels Will Ferrell's Golf Comedy 'The Hawk' After One Season | Thu 26 Nov, 07:13 AM PKT
 - [needs_review] normal | UK Winters Getting Shorter and Summers Hotter, Says Met Office | Thu 26 Nov, 07:23 AM PKT
-- [published] normal | PTI Disowns Achakzai's Call for a National Government | Thu 26 Nov, 07:52 AM PKT
 - [needs_review] normal | Pakistan and China Set Sights on New Gas and Mining Projects | Thu 26 Nov, 08:02 AM PKT
 - [published] promo | [YouTube] Maryam Nawaz’s Medical College Speech & Pindi Show Exposed | Thu 26 Nov, 08:55 AM PKT
 - [published] normal | UK and EU set to release post-Brexit trade and emissions treaties | Thu 26 Nov, 08:55 AM PKT
@@ -468,10 +471,10 @@ First reported by Al Jazeera.
 - [needs_review] normal | Former economy minister detained over Paraguay's collapsed Ueno Bank f | Sun 29 Nov, 01:05 AM PKT
 - [needs_review] normal | Macy's Thanksgiving Day Parade returns for 100th year after weather de | Sun 29 Nov, 01:15 AM PKT
 - [published] normal | Karachi Traffic Plan Issued Ahead of Sunday Political Rally | Sun 29 Nov, 01:48 AM PKT
-- [queued] normal | US Civil Rights Group Challenges ICE Subpoenas as Free Speech Attack | Sun 29 Nov, 01:58 AM PKT
-- [queued] normal | Russia and Ukraine Strike Energy Grid as Attacks Kill 10 | Sun 29 Nov, 02:08 AM PKT
-- [queued] normal | France, UK and Six Allies Call for Palestinian Elections in 2027 | Sun 29 Nov, 02:18 AM PKT
-- [queued] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
+- [needs_review] normal | US Civil Rights Group Challenges ICE Subpoenas as Free Speech Attack | Sun 29 Nov, 01:58 AM PKT
+- [needs_review] normal | Russia and Ukraine Strike Energy Grid as Attacks Kill 10 | Sun 29 Nov, 02:08 AM PKT
+- [needs_review] normal | France, UK and Six Allies Call for Palestinian Elections in 2027 | Sun 29 Nov, 02:18 AM PKT
+- [published] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
 - [queued] normal | Govt and PPP discuss upcoming Parliament session and potential legisla | Sun 29 Nov, 02:38 AM PKT
 - [queued] normal | Will Spain vote in the right wing for the first time in 50 years? | Sun 29 Nov, 02:48 AM PKT
 - [queued] normal | Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition' | Sun 29 Nov, 03:24 AM PKT
@@ -489,15 +492,22 @@ First reported by Al Jazeera.
 - [queued] normal | Pilot ordered to abort landing as earthquake shakes Los Angeles airpor | Sun 29 Nov, 07:55 AM PKT
 - [queued] normal | Australia's Labor party suffers a stunning landslide defeat in Victori | Sun 29 Nov, 08:05 AM PKT
 - [queued] normal | Police officer set on fire during violent anti-government protests in  | Sun 29 Nov, 08:15 AM PKT
+- [queued] normal | Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty | Sun 29 Nov, 08:25 AM PKT
+- [queued] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
+- [queued] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
+- [queued] normal | Kinnow exports begin with nationwide clearance directives issued | Sun 29 Nov, 08:55 AM PKT
+- [queued] normal | CM Bugti bans transport of oil in passenger buses | Sun 29 Nov, 09:05 AM PKT
+- [queued] normal | Trade deficit with nine states widens by 26pc | Sun 29 Nov, 09:15 AM PKT
 
 ## Publishing this run
-- Published 'Karachi Traffic Plan Issued Ahead of Sunday Political Rally'.
+- Published 'Historic Sikh Gurdwara Reopens in Punjab After 80 Years'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 5848 | output tokens: 2863
-- Errors: 2
+- Calls: 4 | prompt tokens: 10856 | output tokens: 6272
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 231 column 7 (char 9370)

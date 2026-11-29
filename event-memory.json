@@ -202264,7 +202264,792 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d2c9c14744e9afc994e960f",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T00:23:36+00:00",
+      "last_update": "2026-11-29T02:56:50+00:00",
+      "event": "Outdoor drone ban extended for another month",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "another",
+        "ban",
+        "dawn",
+        "drone",
+        "extended",
+        "for",
+        "month",
+        "outdoor"
+      ],
+      "source_excerpt": "Outdoor drone ban extended for another month Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5",
+          "published_at": "2026-11-29T00:23:36+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047752/outdoor-drone-ban-in-punjab-extended-for-another-month",
+          "published_at": "2026-11-29T02:56:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac111f863d905ce8b24b2c4e",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T00:23:19+00:00",
+      "last_update": "2026-11-29T02:52:59+00:00",
+      "event": "Kinnow exports begin",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "begin",
+        "dawn",
+        "exports",
+        "kinnow"
+      ],
+      "source_excerpt": "Kinnow exports begin Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5",
+          "published_at": "2026-11-29T00:23:19+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047851/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-crossings-nationwide",
+          "published_at": "2026-11-29T02:52:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56e5e8455c2ba153a1441b33",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T00:23:36+00:00",
+      "last_update": "2026-11-29T02:52:55+00:00",
+      "event": "CM Bugti bans transport of oil in passenger buses",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bans",
+        "bugti",
+        "buses",
+        "dawn",
+        "oil",
+        "passenger",
+        "transport"
+      ],
+      "source_excerpt": "CM Bugti bans transport of oil in passenger buses Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5",
+          "published_at": "2026-11-29T00:23:36+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047762/cm-bugti-bans-transport-of-oil-in-passenger-buses",
+          "published_at": "2026-11-29T02:52:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "87fd00c473183bc736056cd3",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T00:23:19+00:00",
+      "last_update": "2026-11-29T02:57:03+00:00",
+      "event": "Trade deficit with nine states widens 26pc",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "26pc",
+        "dawn",
+        "deficit",
+        "nine",
+        "states",
+        "trade",
+        "widens",
+        "with"
+      ],
+      "source_excerpt": "Trade deficit with nine states widens 26pc Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5",
+          "published_at": "2026-11-29T00:23:19+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
+          "published_at": "2026-11-29T02:57:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "765212731c935cdeed1f4b54",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T00:20:18+00:00",
+      "last_update": "2026-11-29T03:20:40+00:00",
+      "event": "Unrest, fear grip hometown of ousted PM Hasina",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fear",
+        "grip",
+        "hasina",
+        "hometown",
+        "ousted",
+        "unrest"
+      ],
+      "source_excerpt": "Unrest, fear grip hometown of ousted PM Hasina Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXpaVm9aT1BYZkdXbk5sSS0waDZRbHZWdzhHckxBM0ZPYVhYeHQ0TkhtMzZVaGRrWm50V0dBSmtrdDJwRzFWeHYweVQ3U0JETEtrTmZXLW04aDl1R1RkUE5BN2psQ2h0SmJ1T0p5cEdJMGNRYjdVRFhqc2ZKbDZYdExFODJzZw?oc=5",
+          "published_at": "2026-11-29T00:20:18+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047816/unrest-fear-grip-hometown-of-ousted-bangladesh-pm-hasina",
+          "published_at": "2026-11-29T03:20:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXpaVm9aT1BYZkdXbk5sSS0waDZRbHZWdzhHckxBM0ZPYVhYeHQ0TkhtMzZVaGRrWm50V0dBSmtrdDJwRzFWeHYweVQ3U0JETEtrTmZXLW04aDl1R1RkUE5BN2psQ2h0SmJ1T0p5cEdJMGNRYjdVRFhqc2ZKbDZYdExFODJzZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3401a9a0bb2dd34506f6ca82",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T02:17:31+00:00",
+      "last_update": "2026-11-29T02:17:31+00:00",
+      "event": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "areas",
+        "beijing",
+        "but",
+        "considered",
+        "critic",
+        "dpp",
+        "fends",
+        "for",
+        "hold",
+        "mayoralty",
+        "off",
+        "opposition",
+        "other",
+        "party",
+        "ruling",
+        "separatists",
+        "strongholds",
+        "taipei",
+        "taiwan",
+        "the",
+        "views",
+        "which",
+        "won"
+      ],
+      "source_excerpt": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T02:17:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eed3e3d0c624b96d40f47e86",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T03:07:13+00:00",
+      "last_update": "2026-11-29T03:07:13+00:00",
+      "event": "Netanyahu proposes rotational govt as he fights for survival",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "caretaker",
+        "eisenkot",
+        "fights",
+        "for",
+        "from",
+        "gadi",
+        "govt",
+        "israel",
+        "minister",
+        "netanyahu",
+        "premiership",
+        "prime",
+        "proposal",
+        "proposes",
+        "rotational",
+        "share",
+        "survival",
+        "with"
+      ],
+      "source_excerpt": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+          "published_at": "2026-11-29T03:07:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "96a8ec50f795ac715240a77f",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T03:03:48+00:00",
+      "last_update": "2026-11-29T03:12:16+00:00",
+      "event": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "category": "us_politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accept",
+        "deal",
+        "for",
+        "makes",
+        "mediated",
+        "not",
+        "pay",
+        "president",
+        "rejects",
+        "russia",
+        "that",
+        "trump",
+        "ukraine",
+        "ukrainian",
+        "volodymyr",
+        "war",
+        "will",
+        "zelenskyy"
+      ],
+      "source_excerpt": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+          "published_at": "2026-11-29T03:03:48+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5",
+          "published_at": "2026-11-29T03:12:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2055a36d0585f69295dd370",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T02:47:41+00:00",
+      "last_update": "2026-11-29T02:47:41+00:00",
+      "event": "Pakistan’s digital talent falls short of rising demand: World Bank",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bank",
+        "cloud",
+        "computing",
+        "curricula",
+        "cybersecurity",
+        "demand",
+        "digital",
+        "ecosystem",
+        "entry",
+        "falls",
+        "finds",
+        "fragmented",
+        "governance",
+        "has",
+        "heavy",
+        "industry",
+        "internships",
+        "islamabad",
+        "job",
+        "linked",
+        "links",
+        "national",
+        "pakistan",
+        "pipeline",
+        "report",
+        "rising",
+        "rural",
+        "short",
+        "skills",
+        "stall",
+        "standards",
+        "talent",
+        "theory",
+        "unified",
+        "upskilling",
+        "urges",
+        "weak",
+        "weakest",
+        "world"
+      ],
+      "source_excerpt": "• Report finds talent pipeline weakest in AI, cloud computing, cybersecurity • Theory-heavy curricula, weak industry links, fragmented governance stall job entry • World Bank urges unified national standards, industry-linked internships, rural upskilling ISLAMABAD: Pakistan’s skills ecosystem has no",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+          "published_at": "2026-11-29T02:47:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+        "publisher_url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ceb8554c5df8ebb7fda1696",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T02:04:57+00:00",
+      "last_update": "2026-11-29T02:17:26+00:00",
+      "event": "News Archives for Sp Supplements - 2026-11-29",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "archives",
+        "dawn",
+        "for",
+        "news",
+        "supplements"
+      ],
+      "source_excerpt": "News Archives for Sp Supplements - 2026-11-29 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jR2NJTnlaMDRUVGl5aGxpYm5ta25Qd2U3WUhQcDdmcGFLUnN1UGFNMlJOYVVGS251eW1UcEVWUkJ5U01TdHlYc3dOMi01OTMycXlmcmRKNE1HT0RQeW1pOGVKd05PdVU?oc=5",
+          "published_at": "2026-11-29T02:04:57+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZUFpxTVpLbXNyT3lOV1NYZWREZDJUSXJhVktRdHVDNWo2YjN1X2Q5ZHpQWHZjWWswd0ZOTWtVZGQ2WnNBOGNZX2h6T2ktd25mUEh1cjBiVnFzZTBpS0lUSU13aUZxcksyMlE?oc=5",
+          "published_at": "2026-11-29T02:17:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jR2NJTnlaMDRUVGl5aGxpYm5ta25Qd2U3WUhQcDdmcGFLUnN1UGFNMlJOYVVGS251eW1UcEVWUkJ5U01TdHlYc3dOMi01OTMycXlmcmRKNE1HT0RQeW1pOGVKd05PdVU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1890c798f47f30d6ba87ab53",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T02:17:43+00:00",
+      "last_update": "2026-11-29T02:17:43+00:00",
+      "event": "Saudi Civil Defence issues, lifts danger alert for Riyadh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "civil",
+        "danger",
+        "dawn",
+        "defence",
+        "for",
+        "issues",
+        "lifts",
+        "riyadh",
+        "saudi"
+      ],
+      "source_excerpt": "Saudi Civil Defence issues, lifts danger alert for Riyadh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1k0WlZnOThNVWFjNWlqeE84S21FS0EzSDVwc3VaTDhETWJlejdDRGVPaThYbXgzTW15akZqSHJKM0dmWFg1UHVYN01JVTdZclpfVnAxazllTnVwQ3k0RWczazdlMUd0M28yR1FZNFcxSWpmRm0wWlRreTdPcldYODFQLTczcS0zYnpMUXREaWdBQW83?oc=5",
+          "published_at": "2026-11-29T02:17:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1k0WlZnOThNVWFjNWlqeE84S21FS0EzSDVwc3VaTDhETWJlejdDRGVPaThYbXgzTW15akZqSHJKM0dmWFg1UHVYN01JVTdZclpfVnAxazllTnVwQ3k0RWczazdlMUd0M28yR1FZNFcxSWpmRm0wWlRreTdPcldYODFQLTczcS0zYnpMUXREaWdBQW83?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "74eba937bec22e4f860169f7",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T03:01:37+00:00",
+      "last_update": "2026-11-29T03:01:37+00:00",
+      "event": "PPP rules out blanket support for govt legislation, says it will assess bills on merit",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assess",
+        "bills",
+        "blanket",
+        "for",
+        "govt",
+        "legislation",
+        "merit",
+        "out",
+        "ppp",
+        "rules",
+        "says",
+        "support",
+        "will"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047855/ppp-rules-out-blanket-support-for-govt-legislation-says-it-will-assess-bills-on-merit",
+          "published_at": "2026-11-29T03:01:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047855/ppp-rules-out-blanket-support-for-govt-legislation-says-it-will-assess-bills-on-merit",
+        "publisher_url": "https://www.dawn.com/news/2047855/ppp-rules-out-blanket-support-for-govt-legislation-says-it-will-assess-bills-on-merit",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ac77c403a6ce31d44f9afda",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T03:16:55+00:00",
+      "last_update": "2026-11-29T03:16:55+00:00",
+      "event": "Editorial: The Makkah alliance has understandably left the door open for diplomacy to resolve Yemen crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alliance",
+        "crisis",
+        "diplomacy",
+        "door",
+        "editorial",
+        "for",
+        "has",
+        "left",
+        "makkah",
+        "open",
+        "resolve",
+        "the",
+        "understandably",
+        "yemen"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047856/editorial-the-makkah-alliance-has-understandably-left-the-door-open-for-diplomacy-to-resolve-yemen-crisis",
+          "published_at": "2026-11-29T03:16:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2047856/editorial-the-makkah-alliance-has-understandably-left-the-door-open-for-diplomacy-to-resolve-yemen-crisis",
+        "publisher_url": "https://www.dawn.com/news/2047856/editorial-the-makkah-alliance-has-understandably-left-the-door-open-for-diplomacy-to-resolve-yemen-crisis",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2780dd877a8cdc29404370fd",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T03:20:00+00:00",
+      "last_update": "2026-11-29T03:20:00+00:00",
+      "event": "Prince Harry reunites with King Charles before Sussexes' return home",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "and",
+        "are",
+        "before",
+        "believed",
+        "charles",
+        "duke",
+        "earlier",
+        "family",
+        "finally",
+        "first",
+        "harry",
+        "have",
+        "his",
+        "home",
+        "invited",
+        "king",
+        "meeting",
+        "one",
+        "prince",
+        "privately",
+        "return",
+        "returned",
+        "reunited",
+        "reunites",
+        "scotland",
+        "since",
+        "son",
+        "sun",
+        "sussex",
+        "sussexes",
+        "the",
+        "their",
+        "this",
+        "with",
+        "year",
+        "younger"
+      ],
+      "source_excerpt": "Prince Harry and King Charles are have finally reunited privately in Scotland. It is believed to be their first one-on-one meeting since the Duke of Sussex returned to the UK with his family earlier this year. According to The Sun, the King invited his younger son to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693072-prince-harry-reunites-with-king-charles-before-sussexes-return-home",
+          "published_at": "2026-11-29T03:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693072-prince-harry-reunites-with-king-charles-before-sussexes-return-home",
+        "publisher_url": "https://www.geo.tv/latest/693072-prince-harry-reunites-with-king-charles-before-sussexes-return-home",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "005177df954e3973edca59f9",
+      "remembered_at": "2026-11-29T03:25:23.204190+00:00",
+      "event_date": "2026-11-29T02:52:00+00:00",
+      "last_update": "2026-11-29T02:52:00+00:00",
+      "event": "Meghan Markle channels her laid-back Montecito style for cosy festive moment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "and",
+        "another",
+        "back",
+        "brand",
+        "channels",
+        "complimentary",
+        "cosy",
+        "cup",
+        "customers",
+        "duchess",
+        "extra",
+        "festive",
+        "for",
+        "giving",
+        "her",
+        "herbal",
+        "inviting",
+        "laid",
+        "linger",
+        "markle",
+        "meghan",
+        "moment",
+        "montecito",
+        "morning",
+        "offer",
+        "over",
+        "reason",
+        "receive",
+        "shared",
+        "shoppers",
+        "shopping",
+        "spend",
+        "style",
+        "sussex",
+        "tea",
+        "teas",
+        "the",
+        "their",
+        "them",
+        "three",
+        "trio",
+        "with"
+      ],
+      "source_excerpt": "Meghan Markle is giving shoppers another reason to linger over their morning cup of tea with her complimentary trio of herbal teas. The Duchess of Sussex’s brand shared the festive shopping offer with customers, inviting them to spend $100 and receive three teas at no extra...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693073-meghan-markle-channels-her-laid-back-montecito-style-for-cosy-festive-moment",
+          "published_at": "2026-11-29T02:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693073-meghan-markle-channels-her-laid-back-montecito-style-for-cosy-festive-moment",
+        "publisher_url": "https://www.geo.tv/latest/693073-meghan-markle-channels-her-laid-back-montecito-style-for-cosy-festive-moment",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T02:25:29.487950+00:00"
+  "updated_at": "2026-11-29T03:25:23.204190+00:00"
 }
