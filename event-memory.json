@@ -212754,7 +212754,346 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "579e034c5761f5db3e6f5eae",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:17:00+00:00",
+      "last_update": "2026-11-29T18:17:00+00:00",
+      "event": "Why is Meek Mill talking about his Drake feud again?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "again",
+        "drake",
+        "feud",
+        "his",
+        "international",
+        "meek",
+        "mill",
+        "news",
+        "talking",
+        "the",
+        "why"
+      ],
+      "source_excerpt": "Why is Meek Mill talking about his Drake feud again? The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGxEckw1amlGTTBxRTFsdS1QYkt3QkR2a2FLakRIalBxcl9FT2VZanZLd3JpYTd1My1naFM2NG5fQWVEckZ3V3ZpV0t0NDl3NGFrS1FLaC1sbTU3NHQzbG9IeWdjM0o2NkdTOUZUUThzS3ZMS3ZfNFpKYUVSZVc0QkVkZEhmUkNXRnFxVllFM29vWlk30gGUAUFVX3lxTE9kbERyTDVqaUZNMHFFMWx1LVBiS3dCRHZrYUtqREhqUHFyX0VPZVlqdkt3cmlhN3UzLWdoUzY0bl9BZURyRndXdmlXS3Q0OXc0YWtLUUtoLWxtNTc0dDNsb0h5Z2MzSjY2R1M5RlRROHNLdkxLdl80WkphRVJlVzRCRWRkSGZSQ1dGcXFWWUUzb29aWTc?oc=5",
+          "published_at": "2026-11-29T18:17:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGxEckw1amlGTTBxRTFsdS1QYkt3QkR2a2FLakRIalBxcl9FT2VZanZLd3JpYTd1My1naFM2NG5fQWVEckZ3V3ZpV0t0NDl3NGFrS1FLaC1sbTU3NHQzbG9IeWdjM0o2NkdTOUZUUThzS3ZMS3ZfNFpKYUVSZVc0QkVkZEhmUkNXRnFxVllFM29vWlk30gGUAUFVX3lxTE9kbERyTDVqaUZNMHFFMWx1LVBiS3dCRHZrYUtqREhqUHFyX0VPZVlqdkt3cmlhN3UzLWdoUzY0bl9BZURyRndXdmlXS3Q0OXc0YWtLUUtoLWxtNTc0dDNsb0h5Z2MzSjY2R1M5RlRROHNLdkxLdl80WkphRVJlVzRCRWRkSGZSQ1dGcXFWWUUzb29aWTc?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4b8b8a4e83fa77d6399efa64",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:39:00+00:00",
+      "last_update": "2026-11-29T18:39:00+00:00",
+      "event": "Nancy Guthrie update: Why FBI rejected help from ex-NSA hacker",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fbi",
+        "from",
+        "guthrie",
+        "hacker",
+        "help",
+        "international",
+        "nancy",
+        "news",
+        "nsa",
+        "rejected",
+        "the",
+        "update",
+        "why"
+      ],
+      "source_excerpt": "Nancy Guthrie update: Why FBI rejected help from ex-NSA hacker The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkVmZmo1anlPdkhhaTFjNG5OaF9zTHV3TUp1Vi1iZHFVUklEVzNtVlY2NWs3WnZwM2R2ZG9pSmJibHhoTWVGd29UaG8zZVIxZ0NPX3dnbV9NSFotUmNBNmRuN1F1Sy14alo2ZFpvbXVxLTU1R0kxOWIyVmlaNV9WMEhXbXFqN19jeE44U1N2Z1VkRTFfbEN2aXJnVEZsVU8tdkHSAaIBQVVfeXFMT2JFZmZqNWp5T3ZIYWkxYzRuTmhfc0x1d01KdVYtYmRxVVJJRFczbVZWNjVrN1p2cDNkdmRvaUpiYmx4aE1lRndvVGhvM2VSMWdDT193Z21fTUhaLVJjQTZkbjdRdUsteGpaNmRab211cS01NUdJMTliMlZpWjVfVjBIV21xajdfY3hOOFNTdmdVZEUxX2xDdmlyZ1RGbFVPLXZB?oc=5",
+          "published_at": "2026-11-29T18:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkVmZmo1anlPdkhhaTFjNG5OaF9zTHV3TUp1Vi1iZHFVUklEVzNtVlY2NWs3WnZwM2R2ZG9pSmJibHhoTWVGd29UaG8zZVIxZ0NPX3dnbV9NSFotUmNBNmRuN1F1Sy14alo2ZFpvbXVxLTU1R0kxOWIyVmlaNV9WMEhXbXFqN19jeE44U1N2Z1VkRTFfbEN2aXJnVEZsVU8tdkHSAaIBQVVfeXFMT2JFZmZqNWp5T3ZIYWkxYzRuTmhfc0x1d01KdVYtYmRxVVJJRFczbVZWNjVrN1p2cDNkdmRvaUpiYmx4aE1lRndvVGhvM2VSMWdDT193Z21fTUhaLVJjQTZkbjdRdUsteGpaNmRab211cS01NUdJMTliMlZpWjVfVjBIV21xajdfY3hOOFNTdmdVZEUxX2xDdmlyZ1RGbFVPLXZB?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f66ba6f59d970336f6142396",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:25:00+00:00",
+      "last_update": "2026-11-29T18:25:00+00:00",
+      "event": "Beach Boys' Mike Love suffered 'full arrest' before his death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "beach",
+        "before",
+        "boys",
+        "death",
+        "full",
+        "his",
+        "international",
+        "love",
+        "mike",
+        "news",
+        "suffered",
+        "the"
+      ],
+      "source_excerpt": "Beach Boys' Mike Love suffered 'full arrest' before his death The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMFlxS2Zub1dqLXh4aFFMTG5vSy1UVVM4U1NHMkQtcUFQN1dIWmdHVnRtcE9PVjdGQ3JrOEZPQ2hkRVlXSFNjQXVZRmpLaEtUSHJEbkhFRWdDUXYyR0U1UUduUHktZHlYYkpzWXhibWVHVVJESjRoNEdoZ09vRmtSQ2pJcnlWTDJueFF0a3M2ZndfM3dfNHlwX1plZHE1Z9IBngFBVV95cUxQMFlxS2Zub1dqLXh4aFFMTG5vSy1UVVM4U1NHMkQtcUFQN1dIWmdHVnRtcE9PVjdGQ3JrOEZPQ2hkRVlXSFNjQXVZRmpLaEtUSHJEbkhFRWdDUXYyR0U1UUduUHktZHlYYkpzWXhibWVHVVJESjRoNEdoZ09vRmtSQ2pJcnlWTDJueFF0a3M2ZndfM3dfNHlwX1plZHE1Zw?oc=5",
+          "published_at": "2026-11-29T18:25:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMFlxS2Zub1dqLXh4aFFMTG5vSy1UVVM4U1NHMkQtcUFQN1dIWmdHVnRtcE9PVjdGQ3JrOEZPQ2hkRVlXSFNjQXVZRmpLaEtUSHJEbkhFRWdDUXYyR0U1UUduUHktZHlYYkpzWXhibWVHVVJESjRoNEdoZ09vRmtSQ2pJcnlWTDJueFF0a3M2ZndfM3dfNHlwX1plZHE1Z9IBngFBVV95cUxQMFlxS2Zub1dqLXh4aFFMTG5vSy1UVVM4U1NHMkQtcUFQN1dIWmdHVnRtcE9PVjdGQ3JrOEZPQ2hkRVlXSFNjQXVZRmpLaEtUSHJEbkhFRWdDUXYyR0U1UUduUHktZHlYYkpzWXhibWVHVVJESjRoNEdoZ09vRmtSQ2pJcnlWTDJueFF0a3M2ZndfM3dfNHlwX1plZHE1Zw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f9a9b7ae8569d3854720174",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:17:00+00:00",
+      "last_update": "2026-11-29T18:17:00+00:00",
+      "event": "Britney Spears has 'accepted' that she'll 'never be with another man again'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accepted",
+        "again",
+        "and",
+        "another",
+        "been",
+        "britney",
+        "caption",
+        "city",
+        "confidence",
+        "currently",
+        "dating",
+        "divorced",
+        "done",
+        "explained",
+        "has",
+        "instagram",
+        "instead",
+        "lengthy",
+        "love",
+        "man",
+        "married",
+        "never",
+        "new",
+        "november",
+        "pop",
+        "posted",
+        "princess",
+        "reflective",
+        "saturday",
+        "self",
+        "she",
+        "spears",
+        "that",
+        "the",
+        "thrice",
+        "who",
+        "with",
+        "york"
+      ],
+      "source_excerpt": "Spears has been married and divorced thrice Britney Spears is done with dating. In a lengthy and reflective Instagram caption posted on Saturday, November 28, the Princess of Pop — who is currently in New York City — explained that instead of dating, “self-love and confidence...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693144-britney-spears-has-accepted-that-shell-never-be-with-another-man-again",
+          "published_at": "2026-11-29T18:17:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693144-britney-spears-has-accepted-that-shell-never-be-with-another-man-again",
+        "publisher_url": "https://www.geo.tv/latest/693144-britney-spears-has-accepted-that-shell-never-be-with-another-man-again",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f350608808e6e047f1630770",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T19:07:33+00:00",
+      "last_update": "2026-11-29T19:07:33+00:00",
+      "event": "Kuwait joins international ‘Men of Fajr’ campaign to encourage children to pray",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "campaign",
+        "children",
+        "encourage",
+        "fajr",
+        "international",
+        "joins",
+        "kuwait",
+        "men",
+        "pray"
+      ],
+      "source_excerpt": "Kuwait joins international ‘Men of Fajr’ campaign to encourage children to pray",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/men-of-fajr-launched-in-kuwait",
+          "published_at": "2026-11-29T19:07:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/men-of-fajr-launched-in-kuwait",
+        "publisher_url": "https://arynews.tv/men-of-fajr-launched-in-kuwait",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b233ffead11b1ac74ffa01f4",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:22:10+00:00",
+      "last_update": "2026-11-29T18:22:10+00:00",
+      "event": "Tehran trying to 'move forward' through negotiations but won't accept humiliation, Pezeshkian says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accept",
+        "but",
+        "dawn",
+        "forward",
+        "humiliation",
+        "move",
+        "negotiations",
+        "pezeshkian",
+        "says",
+        "tehran",
+        "through",
+        "trying",
+        "won"
+      ],
+      "source_excerpt": "Tehran trying to 'move forward' through negotiations but won't accept humiliation, Pezeshkian says Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRlBYSnlKRUVSaGplQjVBaTZyelFIWmNDSzBidFhCYXZwSHZLQ1dEUGtCX3hKNEZLREluZkcyT0VJSE1wbEJCRXEwZDdCQlNBT1hJcWJwX3hSaVlmOG5IR0k4YXRWdW11LThmNnNfbU1PSHI2Ny1nNzNUS0lWUXVZeC11MGVta2dOaF9NRVhjeDl5MkE3STFjajFzRkN4cU1mbkNWOTRXOW1DQnRoVkp2Qm1FaUNNeEhCMm9wUS15SW04TFV1Q2M4?oc=5",
+          "published_at": "2026-11-29T18:22:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRlBYSnlKRUVSaGplQjVBaTZyelFIWmNDSzBidFhCYXZwSHZLQ1dEUGtCX3hKNEZLREluZkcyT0VJSE1wbEJCRXEwZDdCQlNBT1hJcWJwX3hSaVlmOG5IR0k4YXRWdW11LThmNnNfbU1PSHI2Ny1nNzNUS0lWUXVZeC11MGVta2dOaF9NRVhjeDl5MkE3STFjajFzRkN4cU1mbkNWOTRXOW1DQnRoVkp2Qm1FaUNNeEhCMm9wUS15SW04TFV1Q2M4?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "543dda51e632f1dca8abbcd4",
+      "remembered_at": "2026-11-29T19:10:57.923603+00:00",
+      "event_date": "2026-11-29T18:40:16+00:00",
+      "last_update": "2026-11-29T18:40:16+00:00",
+      "event": "Sonam Kapoor sends birthday wishes to Fawad Khan on his 45th birthday",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "45th",
+        "birthday",
+        "fawad",
+        "his",
+        "kapoor",
+        "khan",
+        "samaa",
+        "sends",
+        "sonam",
+        "wishes"
+      ],
+      "source_excerpt": "Sonam Kapoor sends birthday wishes to Fawad Khan on his 45th birthday samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFpXeUJjMENUX1QyNjVTWHJ3UEwyYy10SGJqYUhhS3ZQSkM3X0p4RjhFa09yeFB5aU1ZTThMMUhfRjlvbXlxcE1oRjc0RjRvS19BVFhkNjFpUUJGcDA0VUhjZ3d5aDR2eXZvdkxxYnhJS3Y3WHV1YWpvVU9NR3FNWll3M0tjaHl1Z3RzX3IxNEg1ZEdvYXlSRFNubm9MQVFNOUYzTmNmREc2MHh3SnlhRjNab2lCdw?oc=5",
+          "published_at": "2026-11-29T18:40:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFpXeUJjMENUX1QyNjVTWHJ3UEwyYy10SGJqYUhhS3ZQSkM3X0p4RjhFa09yeFB5aU1ZTThMMUhfRjlvbXlxcE1oRjc0RjRvS19BVFhkNjFpUUJGcDA0VUhjZ3d5aDR2eXZvdkxxYnhJS3Y3WHV1YWpvVU9NR3FNWll3M0tjaHl1Z3RzX3IxNEg1ZEdvYXlSRFNubm9MQVFNOUYzTmNmREc2MHh3SnlhRjNab2lCdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T18:09:56.500118+00:00"
+  "updated_at": "2026-11-29T19:10:57.923603+00:00"
 }

@@ -1,15 +1,14 @@
-# News Hub report - Sun 29 Nov, 11:09 PM PKT
+# News Hub report - Mon 30 Nov, 12:10 AM PKT
 
 ## Collection
-- New items this run: 32 | items in rolling pool: 595
-- Unique story clusters: 495 (duplicates merged: 100)
-- Clusters dropped as already published/queued: 36; unchanged since last analysis: 9
-- Items per outlet: Engadget 6, Al Jazeera 4, Pakistan Today 4, samaa tv 3, The News International 2, Dawn Latest 2, ARY News 2, Dawn Pakistan 1, Geo News 1, Dawn 1, The Verge 1, TechCrunch 1
+- New items this run: 27 | items in rolling pool: 548
+- Unique story clusters: 458 (duplicates merged: 90)
+- Clusters dropped as already published/queued: 36; unchanged since last analysis: 6
+- Items per outlet: Engadget 4, The News International 3, samaa tv 2, ARY News 2, Al Jazeera 2, Dawn Pakistan 1, Dawn Latest 1, Geo News 1, Dawn 1, The Verge 1, TechCrunch 1, Ars Technica 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZARDARI HELPLESS | https://www.youtube.com/watch?v=CKA7USMuk9I
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,162 +24,23 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 2
+- Overall feeds with entries: 111/120 | empty: 3 | failed: 5 | malformed/partial: 7
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=95 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=43 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Pakistan Political Crisis Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Rights and Accountability Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: Weather | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital  [NORMAL]
-- Poster: مولانا فضل الرحمٰن ہسپتال سے فارغ، ملتان رہائشگاہ منتقل / Fazl Discharged From Hospital, Taken Home | category politics
-- Alternative headline: Fazl Leaves Multan Cardiology Institute After Normal Test Results
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials
-- Supporting coverage: Dawn Pakistan, Dawn Pakistan
-- Keywords: Maulana Fazlur Rehman, JUI-F, Multan hospital, Chaudhry Pervaiz Elahi Institute, health update | hashtags: #MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #DawnNews
-- Scheduled: Sun 29 Nov, 11:09 PM PKT
-- Caption:
-```
-JUI-F chief Maulana Fazlur Rehman has been discharged from a Multan hospital after his medical test results came back completely normal.
-
-Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan on Sunday. Officials confirmed that he underwent multiple medical tests, including a CT scan, and all results were normal before he was moved to his local residence.
-
-جمعیت علمائے اسلام (ف) کے سربراہ مولانا فضل الرحمٰن کو اتوار کے روز ملتان کے چوہدری پرویز الٰہی انسٹی ٹیوٹ آف کارڈیالوجی سے فارغ کر دیا گیا۔ حکام نے تصدیق کی کہ ان کے طبی ٹیسٹ نارمل آنے کے بعد انہیں ان کی رہائش گاہ منتقل کر دیا گیا ہے۔
-
-First reported by Dawn Pakistan; also reported by Reuters
-
-#MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #DawnNews
-```
-
-### Sri Lanka A Edges Past Pakistan Shaheens in Asia Cup Thriller  [NORMAL]
-- Poster: سری لنکا اے نے ایشیا کپ رائزنگ سٹارز فائنل جیت لیا / Sri Lanka A Wins Asia Cup Final | category sports
-- Alternative headline: Sri Lanka A Defeats Pakistan Shaheens by One Wicket in Final
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047897/sri-lanka-a-restrict-pakistan-shaheens-to-216-in-asia-cup-rising-stars-final | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047897/sri-lanka-a-restrict-pakistan-shaheens-to-216-in-asia-cup-rising-stars-final
-- Supporting coverage: Dawn Latest, Dawn, samaa tv, samaa tv
-- Keywords: Asia Cup Rising Stars, Pakistan Shaheens, Sri Lanka A, cricket final, Doha | hashtags: #PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Doha
-- Scheduled: Sun 29 Nov, 11:19 PM PKT
-- Caption:
-```
-Sri Lanka A pulled off a dramatic last-wicket victory against defending champions Pakistan Shaheens in the Asia Cup Rising Stars final.
-
-Sri Lanka A defeated defending champions Pakistan Shaheens by one wicket in a thrilling Asia Cup Rising Stars final at Doha on Sunday. Chasing 217, Sri Lanka reached the target in 41.3 overs. Earlier, Pakistan Shaheens posted 216 for nine with Shahzaib Khan top-scoring with 60 runs.
-
-سری لنکا اے نے اتوار کو دوحہ میں کھیلے گئے ایشیا کپ رائزنگ سٹارز کے فائنل میں دفاعی چیمپئن پاکستان شاہینز کو ایک وکٹ سے شکست دے دی۔ پاکستان نے پہلے کھیلتے ہوئے 216 رنز بنائے، جس کے جواب میں سری لنکا نے مطلوبہ ہدف آخری وکٹ پر پورا کیا۔
-
-First reported by Dawn Latest
-
-#PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Doha
-```
-
-### Ahsan Iqbal: China’s Space Mission Selection Marks New Chapter  [NORMAL]
-- Poster: چین کا خلائی مشن کے لیے انتخاب نیا باب ہے: احسن اقبال / China Space Selection New Chapter: Ahsan Iqbal | category tech
-- Alternative headline: Pakistan-China Space Cooperation Enters New Era, Says Ahsan Iqbal
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME1vZEp3U2U0V0FrbXlKUHdrZXBqX1kyX29ER0k1NE02LXdhWDI1elUyT1dIdDEzLTMwbUx2RW41LTZDTHJxdTZvVTNVZWFOMkM4OVJWQ0gxV0pUZVh3c2ZBdzltYXE5SUtNVFh2by1SS2ZjQll0T1pQTzNaTkJ4NW1RSXJNT0tyd21SVG82MkRKTFhTaEdkZi1oSEEwMVA0X2ZsZFRiY001STBqSzM0Z1ZzQVFuTkpDR0x1OGlhTHk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME1vZEp3U2U0V0FrbXlKUHdrZXBqX1kyX29ER0k1NE02LXdhWDI1elUyT1dIdDEzLTMwbUx2RW41LTZDTHJxdTZvVTNVZWFOMkM4OVJWQ0gxV0pUZVh3c2ZBdzltYXE5SUtNVFh2by1SS2ZjQll0T1pQTzNaTkJ4NW1RSXJNT0tyd21SVG82MkRKTFhTaEdkZi1oSEEwMVA0X2ZsZFRiY001STBqSzM0Z1ZzQVFuTkpDR0x1OGlhTHk?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Ahsan Iqbal, China space mission, Pakistan China cooperation, space program | hashtags: #AhsanIqbal #PakistanChina #SpaceMission #Technology #SamaaTV
-- Scheduled: Sun 29 Nov, 11:29 PM PKT
-- Caption:
-```
-Ahsan Iqbal has stated that China choosing Pakistan for a space mission marks a historic new chapter in bilateral cooperation.
-
-Federal Minister Ahsan Iqbal remarked that China's selection of Pakistan for a joint space mission represents a significant milestone and opens a brand new chapter in space cooperation between the two allied nations.
-
-وفاقی وزیر احسن اقبال کا کہنا ہے کہ خلائی مشن کے لیے چین کی طرف سے پاکستان کا انتخاب دونوں ممالک کے درمیان دوستی اور تعاون میں ایک نئے باب کا آغاز ہے۔
-
-First reported by samaa tv
-
-#AhsanIqbal #PakistanChina #SpaceMission #Technology #SamaaTV
-```
-
-### The Rock Hints At In-Ring Retirement After WWE Survivor Series  [NORMAL]
-- Poster: دی راک کا ڈبلیو ڈبلیو ای میں ریٹائرمنٹ کا اشارہ / The Rock Hints At WWE Retirement | category other
-- Alternative headline: Wrestling Legend The Rock Teases Retirement Following WWE Appearance
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5
-- Supporting coverage: samaa tv
-- Keywords: The Rock, WWE Survivor Series, wrestling retirement, Dwayne Johnson | hashtags: #TheRock #WWE #SurvivorSeries #Wrestling #SamaaTV
-- Scheduled: Sun 29 Nov, 11:39 PM PKT
-- Caption:
-```
-Wrestling superstar The Rock has sparked retirement rumors following his latest appearance at WWE Survivor Series.
-
-Dwayne 'The Rock' Johnson has hinted at a potential in-ring retirement following his recent high-profile appearance at the WWE Survivor Series event, catching wrestling fans worldwide by surprise.
-
-ڈوین 'دی راک' جانسن نے ڈبلیو ڈبلیو ای سروائیور سیریز میں اپنی حالیہ پیشی کے بعد رنگ سے ریٹائرمنٹ کا اشارہ دے دیا ہے، جس سے مداحوں میں چہ مہ گوئیاں شروع ہو گئی ہیں۔
-
-First reported by samaa tv
-
-#TheRock #WWE #SurvivorSeries #Wrestling #SamaaTV
-```
-
-### Fazlur Rehman Discharged From Multan Hospital After Medical Tests  [NORMAL]
-- Poster: مولانا فضل الرحمٰن طبی ٹیسٹ کے بعد ملتان ہسپتال سے ڈسچارج / Fazlur Rehman Discharged From Hospital | category politics
-- Alternative headline: JUI-F Chief Leaves Multan Hospital Following Routine Medical Checks
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Maulana Fazlur Rehman, JUI-F, Multan hospital, medical tests | hashtags: #MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #SamaaTV
-- Scheduled: Sun 29 Nov, 11:49 PM PKT
-- Caption:
-```
-JUI-F chief Maulana Fazlur Rehman has been discharged from a Multan hospital after undergoing necessary medical examinations.
-
-JUI-F chief Maulana Fazlur Rehman was successfully discharged from the hospital in Multan on Sunday after completing a series of medical tests, according to reports.
-
-رپورٹس کے مطابق جمعیت علمائے اسلام (ف) کے سربراہ مولانا فضل الرحمٰن کو اتوار کے روز طبی ٹیسٹ مکمل ہونے کے بعد ملتان کے ہسپتال سے فارغ کر دیا گیا۔
-
-First reported by samaa tv
-
-#MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #SamaaTV
-```
-
-### Karen Rodriguez Shares Shocking Details About 'The Hunting Wives' Casting  [NORMAL]
-- Poster: کیرن روڈریگز کا 'دی ہنٹنگ وائوز' کی کاسٹنگ پر حیرت انگیز بیان / Karen Rodriguez On The Hunting Wives Casting | category fashion
-- Alternative headline: Actress Karen Rodriguez Makes Surprising Revelation Regarding New Role
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5
-- Supporting coverage: The News International
-- Keywords: Karen Rodriguez, The Hunting Wives, casting statement, entertainment news | hashtags: #KarenRodriguez #TheHuntingWives #Entertainment #Showbiz #TheNews
-- Scheduled: Sun 29 Nov, 11:59 PM PKT
-- Caption:
-```
-Actress Karen Rodriguez has surprised fans by opening up with shocking details about how she landed her role in 'The Hunting Wives'.
-
-Actress Karen Rodriguez has made a shocking statement regarding her casting process in the upcoming project 'The Hunting Wives', drawing significant attention from entertainment circles.
-
-اداکارہ کیرن روڈریگز نے اپنے نئے پروجیکٹ 'دی ہنٹنگ وائوز' میں کاسٹنگ کے حوالے سے ایک حیرت انگیز بیان جاری کیا ہے جس نے شوبز حلقوں میں توجہ حاصل کی ہے۔
-
-First reported by The News International
-
-#KarenRodriguez #TheHuntingWives #Entertainment #Showbiz #TheNews
-```
-
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 24 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 28
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 24
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -256,11 +116,8 @@ First reported by The News International
 - [published] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
 - [published] normal | New provinces: Ministers speak out, but no formal consultations yet in | Sun 29 Nov, 03:32 PM PKT
 - [published] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
-- [queued] normal | PM Shehbaz urges national unity and tough choices to beat debt | Sun 29 Nov, 05:12 PM PKT
 - [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
-- [queued] normal | Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested | Sun 29 Nov, 05:38 PM PKT
-- [queued] normal | Queen Camilla Shares Emotional Letter Highlighting Children's Lack of  | Sun 29 Nov, 05:48 PM PKT
-- [queued] normal | Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi o | Sun 29 Nov, 07:45 PM PKT
+- [published] normal | Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi o | Sun 29 Nov, 07:45 PM PKT
 - [queued] normal | Pakistan Army troops given send-off for deployment to Saudi Arabia | Sun 29 Nov, 07:55 PM PKT
 - [queued] normal | Saudi-led coalition calls for evacuation of Houthi-controlled port in  | Sun 29 Nov, 08:05 PM PKT
 - [queued] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
@@ -288,15 +145,16 @@ First reported by The News International
 - [queued] normal | Karen Rodriguez Shares Shocking Details About 'The Hunting Wives' Cast | Sun 29 Nov, 11:59 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZARDARI HELPLESS'.
+- Published 'Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi official'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8941 | output tokens: 3626
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 3 | prompt tokens: 3715 | output tokens: 1730
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
