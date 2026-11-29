@@ -1555,7 +1555,7 @@ def youtube_step(state, queue, t0):
     first_scan = not state.get("yt_baseline_set")
     if first_scan:
         today_pk = t0.astimezone(PKT).date()
-        fresh = [v for v in videos if v.get("ts") and v["ts"].astimezone(PKT).date() == today_pk]
+        fresh = [v for v in videos if v.get("ts") and v["ts"].astimezone(PKT).date() == today_pk and v["video_id"] not in seen]
         state["yt_baseline_set"] = iso(t0)
         info["seeded"] = len(videos) - len(fresh)
     else:
