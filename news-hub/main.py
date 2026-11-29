@@ -1549,15 +1549,22 @@ def youtube_step(state, queue, t0):
     recent.sort(key=lambda v: v["ts"].timestamp() if v.get("ts") else 0, reverse=True)
     if recent:
         state["yt_recent"] = [{"title": v["title"], "link": v["link"]} for v in recent[:6]]
-    seen = state.get("yt_seen")
-    if not isinstance(seen, dict):
-        state["yt_seen"] = {v["video_id"]: iso(t0) for v in videos}
-        info["seeded"] = len(videos)
-        print(f"[youtube] seeded {len(videos)} existing uploads; no old video was posted")
-        return info
-    fresh = [v for v in videos if v["video_id"] not in seen]
-    for video in fresh:
+    # On first activation, queue only videos published today in Pakistan time.
+    # Do not backfill the channel's older catalogue.
+    seen = state.setdefault("yt_seen", {})
+    first_scan = not state.get("yt_baseline_set")
+    if first_scan:
+        today_pk = t0.astimezone(PKT).date()
+        fresh = [v for v in videos if v.get("ts") and v["ts"].astimezone(PKT).date() == today_pk]
+        state["yt_baseline_set"] = iso(t0)
+        info["seeded"] = len(videos) - len(fresh)
+    else:
+        fresh = [v for v in videos if v["video_id"] not in seen]
+    for video in videos:
         seen[video["video_id"]] = iso(t0)
+    if len(seen) > 2000:
+        state["yt_seen"] = dict(list(seen.items())[-1500:])
+        seen = state["yt_seen"]
     fresh = [v for v in fresh if v.get("ts") is None or t0 - v["ts"] <= timedelta(hours=YT_MAX_AGE_H)]
     if not fresh:
         return info
@@ -1768,7 +1775,7 @@ def pick_due(queue, t0):
     gap = current_gap(queue)
     for it in due:
         platform = it.get("source_platform") or ("youtube" if it.get("type") == "youtube" else "")
-        cooldown_hours = {"x": 2, "youtube": 8, "instagram": 8, "tiktok": 8}.get(platform, 0)
+        cooldown_hours = {"x": 2, "youtube": 4, "instagram": 8, "tiktok": 8}.get(platform, 0)
         if platform and cooldown_hours:
             last_platform_promo = max((parse(row["published"]["time"]) for row in queue["items"]
                 if row.get("status") == "published"
