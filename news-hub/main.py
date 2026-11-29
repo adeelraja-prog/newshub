@@ -2028,6 +2028,12 @@ def publish_one(queue, state, item, t0):
     return True
 
 # ---------- report ----------
+def assessed_ranked_items(rows):
+    """Do not present unscored trusted-publisher intake as measured or ranked performance."""
+    return [s for s in (rows or [])
+            if not s.get("direct_source") and s.get("editorial_lane") != "publisher_fast_lane"]
+
+
 def build_report(info):
     L = ["# News Hub report - " + pkt(info["now"]) + (" (DRY RUN: nothing published)" if DRY_RUN else ""), ""]
     L += ["## Collection",
@@ -2051,15 +2057,16 @@ def build_report(info):
               f"- New links queued: {len(si.get('new', []))} | checked: {si.get('checked', {})} | first-run seeded: {si.get('seeded', {})}",
               f"- Skipped by interval: {si.get('skipped', [])} | errors / missing API credentials: {si.get('errors', [])}", ""]
     if info.get("lists"):
-        for key, title in (("important", "Top 5 most important"), ("trending", "Top 5 most trending (measured signals)"),
-                           ("viral", "Top 5 most viral (editorial estimate, not measured)")):
+        for key, title in (("important", "Top 5 important (assessed stories only)"),
+                           ("trending", "Top 5 trending (measured signals; assessed stories only)"),
+                           ("viral", "Top 5 viral potential (assessed stories only; estimates, not measured reach)")):
+            rows = assessed_ranked_items(info["lists"].get(key, []))
             L.append(f"## {title}")
-            for s in info["lists"][key]:
-                if s.get("direct_source") or s.get("editorial_lane") == "publisher_fast_lane":
-                    L.append(f"- {s['event']} | trusted publisher fast lane; AI score not applied")
-                else:
-                    L.append(f"- {s['event']} | imp {s['importance']} | trend {s['trend_score']} ({s['trend_basis']}) | "
-                             f"viral~{s['viral_potential']} | conf {s['confidence']} | urgency {s['urgency']}")
+            if not rows:
+                L.append("- No assessed stories available for this ranking in this run.")
+            for s in rows:
+                L.append(f"- {s['event']} | imp {s['importance']} | trend {s['trend_score']} ({s['trend_basis']}) | "
+                         f"viral~{s['viral_potential']} | conf {s['confidence']} | urgency {s['urgency']}")
             L.append("")
     if SOURCE_HEALTH:
         active = sum(1 for _, status, count, bozo in SOURCE_HEALTH if status == 200 and count > 0 and not bozo)
