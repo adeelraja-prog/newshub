@@ -8,17 +8,42 @@ import feedparser
 import requests
 
 CHANNELS = [
-    {"name": "Adeel Raja", "id": "UCS5Lljc_YNJU4aLXGMCYAOQ"},
-    {"name": "Adeel Raja Shorts", "id": "UCrCIWah6oQYS-safc4vkaeg"},
+    {"name": "Adeel Raja", "id": "UCS5Lljc_YNJU4aLXGMCYAOQ", "handle": "@adeelrajaviews"},
+    {"name": "Adeel Raja Shorts", "id": "UCrCIWah6oQYS-safc4vkaeg", "handle": "@adeelrajashorts"},
+    {"name": "Pakistan Inside Adeel Raja", "id": "", "handle": "@pakistaninsideadeelraja"},
 ]
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
+
+
+def resolve_channel_id(channel, headers):
+    """Resolve a YouTube @handle to its stable UC channel ID."""
+    if channel.get("id"):
+        return channel["id"]
+    handle = channel.get("handle")
+    if not handle:
+        raise ValueError("Channel has neither an ID nor a handle")
+    response = requests.get(f"https://www.youtube.com/{handle}", headers=headers, timeout=15)
+    response.raise_for_status()
+    html = response.text
+    patterns = [
+        r'"externalId"[ ]*:[ ]*"(UC[A-Za-z0-9_-]{20,})"',
+        r'"channelId"[ ]*:[ ]*"(UC[A-Za-z0-9_-]{20,})"',
+        r'itemprop="channelId" content="(UC[A-Za-z0-9_-]{20,})"',
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, html)
+        if match:
+            channel["id"] = match.group(1)
+            return channel["id"]
+    raise ValueError(f"Could not resolve YouTube channel ID for {handle}")
 
 
 def fetch_videos(headers):
     videos, errors = [], []
     for channel in CHANNELS:
         try:
-            response = requests.get(FEED.format(channel["id"]), headers=headers, timeout=15)
+            channel_id = resolve_channel_id(channel, headers)
+            response = requests.get(FEED.format(channel_id), headers=headers, timeout=15)
             response.raise_for_status()
             feed = feedparser.parse(response.content)
         except Exception as exc:
