@@ -213093,7 +213093,298 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f94e9069636d4fb02c22c066",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:34:10+00:00",
+      "last_update": "2026-11-29T19:34:10+00:00",
+      "event": "Rescue 1122 chief shares details of Karachi building collapse operation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1122",
+        "building",
+        "chief",
+        "collapse",
+        "details",
+        "karachi",
+        "operation",
+        "rescue",
+        "shares"
+      ],
+      "source_excerpt": "Rescue 1122 chief shares details of Karachi building collapse operation",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rescue-1122-chief-shares-details-of-karachi-building-collapse-operation",
+          "published_at": "2026-11-29T19:34:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/rescue-1122-chief-shares-details-of-karachi-building-collapse-operation",
+        "publisher_url": "https://arynews.tv/rescue-1122-chief-shares-details-of-karachi-building-collapse-operation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65c689d0469f21108240113c",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:11:12+00:00",
+      "last_update": "2026-11-29T19:11:12+00:00",
+      "event": "Pakistan captain Abdul Samad praises team despite final loss",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abdul",
+        "captain",
+        "despite",
+        "final",
+        "loss",
+        "pakistan",
+        "praises",
+        "samad",
+        "team"
+      ],
+      "source_excerpt": "Pakistan captain Abdul Samad praises team despite final loss",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-captain-abdul-samad-praises-team-despite-final-loss",
+          "published_at": "2026-11-29T19:11:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-captain-abdul-samad-praises-team-despite-final-loss",
+        "publisher_url": "https://arynews.tv/pakistan-captain-abdul-samad-praises-team-despite-final-loss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "896008952e2466ccc8d46b1b",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:52:30+00:00",
+      "last_update": "2026-11-29T19:52:30+00:00",
+      "event": "Pakistan's minerals: beyond the gold rush",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beyond",
+        "express",
+        "gold",
+        "minerals",
+        "pakistan",
+        "rush",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan's minerals: beyond the gold rush The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTXBkRFA2bFBNSXBhc0tMN0Nnb1dleXB2LXl6al9YRjV5MXczYnNwWjlodVZ1WWFsUTRfZEJISlc1cXFZMzhHbnc0VkxBUXdZYnIta3BabzdPUjlxSXZGQWlRZ1BlazgwVGUwbTNnM2VOMjFEdzdjYmhzS2Z5TEREazNn0gGKAUFVX3lxTFBVcnpNZ2lEQzhqLUJFdDR5dmNPcGdKWlFIZjh5VllOSHJrTGQyckNTYTBrLUNRZVdoLVZxWDhScERRVTQxYTdLcWtlS3I4d1dySTcwNGVXN1JyN2hVMUxJeVg3czZwQkR0TjAzNDVnSENsVEtXVmZWTUJ4aVBjalRZT2xhSUtvM3VtUQ?oc=5",
+          "published_at": "2026-11-29T19:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTXBkRFA2bFBNSXBhc0tMN0Nnb1dleXB2LXl6al9YRjV5MXczYnNwWjlodVZ1WWFsUTRfZEJISlc1cXFZMzhHbnc0VkxBUXdZYnIta3BabzdPUjlxSXZGQWlRZ1BlazgwVGUwbTNnM2VOMjFEdzdjYmhzS2Z5TEREazNn0gGKAUFVX3lxTFBVcnpNZ2lEQzhqLUJFdDR5dmNPcGdKWlFIZjh5VllOSHJrTGQyckNTYTBrLUNRZVdoLVZxWDhScERRVTQxYTdLcWtlS3I4d1dySTcwNGVXN1JyN2hVMUxJeVg3czZwQkR0TjAzNDVnSENsVEtXVmZWTUJ4aVBjalRZT2xhSUtvM3VtUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c344123131bccd601f7b528",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:29:11+00:00",
+      "last_update": "2026-11-29T19:29:11+00:00",
+      "event": "England clinch T20 series win in Australia despite Marsh century",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australia",
+        "century",
+        "clinch",
+        "despite",
+        "england",
+        "marsh",
+        "samaa",
+        "series",
+        "t20",
+        "win"
+      ],
+      "source_excerpt": "England clinch T20 series win in Australia despite Marsh century samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV3g3MTNGMVVmd1NOdzdmc2ItZDVaZTgzaEJaT0JoRF9uWVgwTzliRU5XME40aHVRdHpvbTF1T1hFdGJ1U1kzZGtYNFNxRXdmX2M4YnJDdzZQQzRVckEySXR0V19tbXRtYjRvbmJjVFRhWTBXQTlBU0xNR3hDOGVueC1kMWhGajdkYWtkVWNRbktma3VYbTlJU3NRT2c?oc=5",
+          "published_at": "2026-11-29T19:29:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV3g3MTNGMVVmd1NOdzdmc2ItZDVaZTgzaEJaT0JoRF9uWVgwTzliRU5XME40aHVRdHpvbTF1T1hFdGJ1U1kzZGtYNFNxRXdmX2M4YnJDdzZQQzRVckEySXR0V19tbXRtYjRvbmJjVFRhWTBXQTlBU0xNR3hDOGVueC1kMWhGajdkYWtkVWNRbktma3VYbTlJU3NRT2c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b36fab712ae2b568acd72a0",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:11:38+00:00",
+      "last_update": "2026-11-29T19:11:38+00:00",
+      "event": "Yemen's Houthis claim they attacked Jeddah port",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacked",
+        "claim",
+        "dawn",
+        "houthis",
+        "jeddah",
+        "port",
+        "they",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen's Houthis claim they attacked Jeddah port Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjFfaHVyRlJKd1R6M0FYMzVXUEVjdGNjenJhRzcyWVZ6OUNaeHlWZ0lHdWJ2U0JRTERXMFVnSldCa2t3VndVR1U3cTdHSFh6SzgyNmxheXY1YldSbFY0TVZyOWhIbUVhVlFfNXZWbHd3SENfUVJZSDI2RHhHLWhVSV9ZWFNZaHM?oc=5",
+          "published_at": "2026-11-29T19:11:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjFfaHVyRlJKd1R6M0FYMzVXUEVjdGNjenJhRzcyWVZ6OUNaeHlWZ0lHdWJ2U0JRTERXMFVnSldCa2t3VndVR1U3cTdHSFh6SzgyNmxheXY1YldSbFY0TVZyOWhIbUVhVlFfNXZWbHd3SENfUVJZSDI2RHhHLWhVSV9ZWFNZaHM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "37e9de8d49579980e87a9e9e",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:57:52+00:00",
+      "last_update": "2026-11-29T19:57:52+00:00",
+      "event": "Greece struggles with growing migrant influx on Crete",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crete",
+        "greece",
+        "growing",
+        "influx",
+        "migrant",
+        "struggles",
+        "with"
+      ],
+      "source_excerpt": "Greece struggles with growing migrant influx on Crete",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/greece-struggles-with-growing-migrant-influx-on-crete",
+          "published_at": "2026-11-29T19:57:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/greece-struggles-with-growing-migrant-influx-on-crete",
+        "publisher_url": "https://arynews.tv/greece-struggles-with-growing-migrant-influx-on-crete",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d14ba6845a8cf6bfd4414db8",
+      "remembered_at": "2026-11-29T20:12:42.497097+00:00",
+      "event_date": "2026-11-29T19:14:26+00:00",
+      "last_update": "2026-11-29T19:14:26+00:00",
+      "event": "Apple shifts iPhone Duo display cases toward service repairs",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "apple",
+        "cases",
+        "display",
+        "duo",
+        "iphone",
+        "repairs",
+        "service",
+        "shifts",
+        "toward"
+      ],
+      "source_excerpt": "Apple shifts iPhone Duo display cases toward service repairs",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/apple-shifts-iphone-duo-display-cases-toward-service-repairs",
+          "published_at": "2026-11-29T19:14:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/apple-shifts-iphone-duo-display-cases-toward-service-repairs",
+        "publisher_url": "https://arynews.tv/apple-shifts-iphone-duo-display-cases-toward-service-repairs",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T19:10:57.923603+00:00"
+  "updated_at": "2026-11-29T20:12:42.497097+00:00"
 }
