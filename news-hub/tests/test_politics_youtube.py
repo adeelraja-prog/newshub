@@ -78,6 +78,23 @@ class PromotionCooldownTests(unittest.TestCase):
         self.assertEqual(selected["qid"], "news")
 
 
+class YouTubeChannelResolutionTests(unittest.TestCase):
+    def test_new_pakistan_inside_handle_is_configured(self):
+        channel = next(c for c in main.yt.CHANNELS if c['handle'] == '@pakistaninsideadeelraja')
+        self.assertEqual(channel['name'], 'Pakistan Inside Adeel Raja')
+        self.assertEqual(channel['id'], '')
+
+    def test_handle_resolves_and_is_cached(self):
+        channel = {'name': 'Pakistan Inside Adeel Raja', 'id': '', 'handle': '@pakistaninsideadeelraja'}
+        response = type('Response', (), {'text': '"externalId":"UC1234567890123456789012"',
+                                         'raise_for_status': lambda self: None})()
+        with patch.object(main.yt.requests, 'get', return_value=response) as get:
+            first = main.yt.resolve_channel_id(channel, {})
+            second = main.yt.resolve_channel_id(channel, {})
+        self.assertEqual(first, 'UC1234567890123456789012')
+        self.assertEqual(second, first)
+        get.assert_called_once()
+
 class YouTubePromotionTests(unittest.TestCase):
     def test_first_run_seeds_existing_videos_without_backfilling(self):
         t0 = datetime(2026, 11, 20, 12, 0, tzinfo=timezone.utc)
