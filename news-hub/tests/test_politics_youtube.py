@@ -126,3 +126,21 @@ class YouTubePromotionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TrustedPublisherFastLaneTests(unittest.TestCase):
+    def test_only_approved_pakistani_publishers_bypass_second_source_check(self):
+        geo = {"source": "Geo News", "link": "https://www.geo.tv/news/123",
+               "publisher_url": "https://www.geo.tv/news/123", "title": "Pakistan political update"}
+        al_jazeera = {"source": "Al Jazeera", "link": "https://www.aljazeera.com/news/2026/11/29/example",
+                      "publisher_url": "https://www.aljazeera.com/news/2026/11/29/example",
+                      "title": "Netanyahu proposes rotational government"}
+        self.assertTrue(main.is_fast_lane_member(geo))
+        self.assertFalse(main.is_fast_lane_member(al_jazeera))
+
+    def test_google_news_wrapper_does_not_qualify_as_trusted_publisher(self):
+        wrapper = {"source": "Geo News Fast Lane",
+                   "link": "https://news.google.com/rss/articles/example",
+                   "publisher_url": "https://news.google.com/rss/articles/example",
+                   "title": "Pakistan political update"}
+        self.assertFalse(main.is_fast_lane_member(wrapper))
