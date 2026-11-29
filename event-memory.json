@@ -211149,7 +211149,453 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "440a38e9a747a2c6523265e1",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T16:16:07+00:00",
+      "last_update": "2026-11-29T16:16:07+00:00",
+      "event": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "dawn",
+        "downplays",
+        "eisenkot",
+        "government",
+        "israel",
+        "meeting",
+        "netanyahu",
+        "option",
+        "unity"
+      ],
+      "source_excerpt": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtsbFVrMnE3aHhSWndab0wxendXYXBVc2hueGJsbnVVbEtQQUYyVmNMSUJRWUZmSGhrd2wwanN5ZUowRnMteFdJY2Z5czdqbDAzcUpmNlc1NE1TclExLVBKY3ZVa0VfZ0YwNVh3NmxrNW9BSDVmSEh5QUxUWXlHb29aV2YxZ0RrU1JsMzhPQUE5anhJWHNHVlRrX1hrYTI5TkJ1dlZHRzlpSFlj?oc=5",
+          "published_at": "2026-11-29T16:16:07+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+          "published_at": "2026-11-29T16:16:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtsbFVrMnE3aHhSWndab0wxendXYXBVc2hueGJsbnVVbEtQQUYyVmNMSUJRWUZmSGhrd2wwanN5ZUowRnMteFdJY2Z5czdqbDAzcUpmNlc1NE1TclExLVBKY3ZVa0VfZ0YwNVh3NmxrNW9BSDVmSEh5QUxUWXlHb29aV2YxZ0RrU1JsMzhPQUE5anhJWHNHVlRrX1hrYTI5TkJ1dlZHRzlpSFlj?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "730631820b9f81ec8edc76be",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T15:37:16+00:00",
+      "last_update": "2026-11-29T15:37:16+00:00",
+      "event": "Rising flour prices add to Punjab's cost-of-living crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "add",
+        "cost",
+        "crisis",
+        "flour",
+        "living",
+        "prices",
+        "punjab",
+        "rising",
+        "samaa"
+      ],
+      "source_excerpt": "Rising flour prices add to Punjab's cost-of-living crisis samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5",
+          "published_at": "2026-11-29T15:37:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a3dc5e22726e7372f5e6aaa",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T16:00:00+00:00",
+      "last_update": "2026-11-29T16:00:00+00:00",
+      "event": "Florence Pugh reveals her mother got high with Snoop Dogg",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dogg",
+        "florence",
+        "geo",
+        "got",
+        "her",
+        "high",
+        "mother",
+        "news",
+        "pugh",
+        "reveals",
+        "snoop",
+        "with"
+      ],
+      "source_excerpt": "Florence Pugh reveals her mother got high with Snoop Dogg Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZFdW8tUGVTSm9BajhWMXBDZ2drSE9RZmZTNDIwbW5fWFp6WGp0Z2V3S1NCNmctR011eHExY0VZWk01VzlWQmxWNnFKZXRjUnBVZ014QVFKOXhza2h3VkF3ZHFXMjlOMEZicVhlYzFFUmEzZmN0bDJ5RVp4OWJmWjIzWS1jQk9kaWNGT3JXT1NvcFZ1?oc=5",
+          "published_at": "2026-11-29T16:00:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693120-florence-pugh-reveals-her-mother-got-high-with-snoop-dogg",
+          "published_at": "2026-11-29T16:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZFdW8tUGVTSm9BajhWMXBDZ2drSE9RZmZTNDIwbW5fWFp6WGp0Z2V3S1NCNmctR011eHExY0VZWk01VzlWQmxWNnFKZXRjUnBVZ014QVFKOXhza2h3VkF3ZHFXMjlOMEZicVhlYzFFUmEzZmN0bDJ5RVp4OWJmWjIzWS1jQk9kaWNGT3JXT1NvcFZ1?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65986d0fd96ff41c566a3c7f",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T15:57:43+00:00",
+      "last_update": "2026-11-29T15:57:43+00:00",
+      "event": "Fuel subsidy scheme crosses 100m token mark; benefits 18.4 million users",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100m",
+        "benefits",
+        "crosses",
+        "fuel",
+        "mark",
+        "million",
+        "samaa",
+        "scheme",
+        "subsidy",
+        "token",
+        "users"
+      ],
+      "source_excerpt": "Fuel subsidy scheme crosses 100m token mark; benefits 18.4 million users samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVxYUZTNm85U1NDYld6cE02ck5wWndOa2EtYzFnYzVoNko4MFZucmxRZ01FNUZHQzF0Ul8wRjBsdUVyS29jOGdmRllmVHJ0Y1QwZllBVG1pdzRPZHdhV3l0TS1rOFNVeGtrSGNvXzJZQnhTbGZrblZMb2JiR2prTXlSenBGT29BbkNSd09lWmpTMWF3MGE0ZU4xLXZXeEFfUlFSWjFB?oc=5",
+          "published_at": "2026-11-29T15:57:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVxYUZTNm85U1NDYld6cE02ck5wWndOa2EtYzFnYzVoNko4MFZucmxRZ01FNUZHQzF0Ul8wRjBsdUVyS29jOGdmRllmVHJ0Y1QwZllBVG1pdzRPZHdhV3l0TS1rOFNVeGtrSGNvXzJZQnhTbGZrblZMb2JiR2prTXlSenBGT29BbkNSd09lWmpTMWF3MGE0ZU4xLXZXeEFfUlFSWjFB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "522d84b9778e98ab5f594d8b",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T15:17:33+00:00",
+      "last_update": "2026-11-29T15:17:33+00:00",
+      "event": "Construction to continue at Iranian nuclear power plant: Russian ambassador",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambassador",
+        "construction",
+        "continue",
+        "dawn",
+        "iranian",
+        "nuclear",
+        "plant",
+        "power",
+        "russian"
+      ],
+      "source_excerpt": "Construction to continue at Iranian nuclear power plant: Russian ambassador Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWm5PR3JoeDNtSWNHLXlhNDliM3BHWE1QOGJ4MlkwbGdRZGFPRHQxT3RYeHRoRm1MbXhxUU1Lb0JQUkV2RHVra3V4QjBaWFhhS2Q2Q1pvVmdMc29JQUc5VTR1VmFKZW9JY2RYWUVWNGhpSjJ1YmpYMk1ZN0NCLUNXTHJ2bDFPX0JLYVBoMVFTUUN3VXJOU01yLUFYRVc5UDV5RTAyQWM1NFpXQUV4?oc=5",
+          "published_at": "2026-11-29T15:17:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWm5PR3JoeDNtSWNHLXlhNDliM3BHWE1QOGJ4MlkwbGdRZGFPRHQxT3RYeHRoRm1MbXhxUU1Lb0JQUkV2RHVra3V4QjBaWFhhS2Q2Q1pvVmdMc29JQUc5VTR1VmFKZW9JY2RYWUVWNGhpSjJ1YmpYMk1ZN0NCLUNXTHJ2bDFPX0JLYVBoMVFTUUN3VXJOU01yLUFYRVc5UDV5RTAyQWM1NFpXQUV4?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83fa25149a5aa1c96c99b388",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T16:16:31+00:00",
+      "last_update": "2026-11-29T16:16:31+00:00",
+      "event": "Fazl discharged from hospital, being taken to his Multan residence: officials",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "being",
+        "cardiology",
+        "chaudhry",
+        "chief",
+        "dawn",
+        "day",
+        "discharged",
+        "elahi",
+        "fazl",
+        "fazlur",
+        "from",
+        "his",
+        "hospital",
+        "institute",
+        "islam",
+        "jamiat",
+        "jui",
+        "lahore",
+        "maulana",
+        "moved",
+        "multan",
+        "multiple",
+        "officials",
+        "pervaiz",
+        "police",
+        "rehman",
+        "residence",
+        "same",
+        "sunday",
+        "taken",
+        "tests",
+        "the",
+        "told",
+        "ulema",
+        "underwent",
+        "was"
+      ],
+      "source_excerpt": "LAHORE: Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after he underwent multiple tests on Sunday, hospital and police officials told Dawn . The JUI-F chief was moved to the hospital the same day as a “p",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials",
+          "published_at": "2026-11-29T16:16:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials",
+        "publisher_url": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6670e1df8db2ef824af3bbd4",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T15:55:00+00:00",
+      "last_update": "2026-11-29T15:55:00+00:00",
+      "event": "'DWTS' champ Ezra Frech honours partner, 'best friend' Daniella Karagach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "best",
+        "champ",
+        "champion",
+        "dancing",
+        "daniella",
+        "days",
+        "dwts",
+        "ezra",
+        "fellow",
+        "frech",
+        "friend",
+        "his",
+        "home",
+        "honours",
+        "instagram",
+        "karagach",
+        "mirrorball",
+        "old",
+        "paralympian",
+        "partner",
+        "praises",
+        "season",
+        "singing",
+        "stars",
+        "taking",
+        "the",
+        "took",
+        "trophy",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "'DWTS' champ Ezra Frech honours partner, 'best friend' Daniella Karagach Ezra Frech is singing praises of his Dancing With The Stars partner and fellow Season 35 champion, Daniella Karagach. Days after taking home the Mirrorball Trophy, the 21-year-old Paralympian took to Instagram...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693135-dwts-champ-ezra-frech-honours-partner-best-friend-daniella-karagach",
+          "published_at": "2026-11-29T15:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693135-dwts-champ-ezra-frech-honours-partner-best-friend-daniella-karagach",
+        "publisher_url": "https://www.geo.tv/latest/693135-dwts-champ-ezra-frech-honours-partner-best-friend-daniella-karagach",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee7eaf4f19f94d8efae61fd6",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T16:14:12+00:00",
+      "last_update": "2026-11-29T16:14:12+00:00",
+      "event": "The Rock hints at in-ring retirement after WWE Survivor Series appearance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "appearance",
+        "hints",
+        "retirement",
+        "ring",
+        "rock",
+        "samaa",
+        "series",
+        "survivor",
+        "the",
+        "wwe"
+      ],
+      "source_excerpt": "The Rock hints at in-ring retirement after WWE Survivor Series appearance samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5",
+          "published_at": "2026-11-29T16:14:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66b79b32b8183c8f6e569df5",
+      "remembered_at": "2026-11-29T16:23:42.525709+00:00",
+      "event_date": "2026-11-29T15:50:19+00:00",
+      "last_update": "2026-11-29T15:50:19+00:00",
+      "event": "JI chief calls for complete Palestinian freedom",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "chief",
+        "complete",
+        "for",
+        "freedom",
+        "palestinian",
+        "samaa"
+      ],
+      "source_excerpt": "JI chief calls for complete Palestinian freedom samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHQ5Y1RLdG1NTXhBTU84b0k5dncwVzRJNjlqZm1Id205SlB3LXpOOThjYTVPS1ZvN3hVeTZ1WmF5MkI5TEgtUldMSk9EQmE1Q2xmOXVHcHNQUUVsZUZ2dEliek5VUk5XMFk4LV9rQTBoQzhVVmI1OTdJSUtNVTBadWlmMjZkQ213Y3dfRXgzSUFCeDAwVDFPMQ?oc=5",
+          "published_at": "2026-11-29T15:50:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHQ5Y1RLdG1NTXhBTU84b0k5dncwVzRJNjlqZm1Id205SlB3LXpOOThjYTVPS1ZvN3hVeTZ1WmF5MkI5TEgtUldMSk9EQmE1Q2xmOXVHcHNQUUVsZUZ2dEliek5VUk5XMFk4LV9rQTBoQzhVVmI1OTdJSUtNVTBadWlmMjZkQ213Y3dfRXgzSUFCeDAwVDFPMQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T15:29:04.102449+00:00"
+  "updated_at": "2026-11-29T16:23:42.525709+00:00"
 }
