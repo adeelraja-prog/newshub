@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 02:42 PM PKT
+# News Hub report - Sun 29 Nov, 03:42 PM PKT
 
 ## Collection
-- New items this run: 50 | items in rolling pool: 323
-- Unique story clusters: 284 (duplicates merged: 39)
-- Clusters dropped as already published/queued: 23; unchanged since last analysis: 10
-- Items per outlet: UrduPoint 15, ARY News 4, Geo News 3, Dawn 3, ProPakistani 3, Al Jazeera 2, Howl.Link 2, samaa tv 1, Dawn Pakistan 1, Breakingthenews.net 1, The Express Tribune 1, BBC 1
+- New items this run: 101 | items in rolling pool: 407
+- Unique story clusters: 353 (duplicates merged: 54)
+- Clusters dropped as already published/queued: 26; unchanged since last analysis: 9
+- Items per outlet: UrduPoint 62, Geo News 5, The Express Tribune 4, ARY News 4, Dawn 4, Wired 4, Dunya News 3, Al Jazeera 3, samaa tv 2, Dawn Pakistan 2, The News International 1, Dawn Latest 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,161 +24,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: ARY News | HTTP/status=200 | entries=77 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### National Assembly to meet on December 1 for key legislation  [NORMAL]
-- Poster: قومی اسمبلی کا اہم قانون سازی کے لیے یکم دسمبر کو اجلاس طلب / National Assembly session summoned for December 1 | category politics
-- Alternative headline: Session summoned: National Assembly set to meet on December 1
+### PM Shehbaz calls for political unity and bitter decisions to end loans  [NORMAL]
+- Poster: بیرونی قرضوں سے جان چھڑانے کے لیے تلخ فیصلے کرنا ہوں گے، وزیراعظم / Must make bitter decisions to get rid of loans, says PM | category politics
+- Alternative headline: Prime Minister urges collective action to rid Pakistan of external debt
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVZzamNVemYtR0JSN0FrQ1ZGY2VnXzF5QjJ1Z0IxRzI4MFU1T2Y2VDAyU0ZCMFZEV20yMTQxMGxGRzZzeFBGV0dtYVNLM1pLcjZMT3NNZTE1aWtNREdrdEdxN0ZGYzVLSHdaRC1RU0hSQ1BxNDZvMmxMaHA4LWZfclFTWFY3cUM1clprd2tOREx3UGtxWk1nWFRVamg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVZzamNVemYtR0JSN0FrQ1ZGY2VnXzF5QjJ1Z0IxRzI4MFU1T2Y2VDAyU0ZCMFZEV20yMTQxMGxGRzZzeFBGV0dtYVNLM1pLcjZMT3NNZTE1aWtNREdrdEdxN0ZGYzVLSHdaRC1RU0hSQ1BxNDZvMmxMaHA4LWZfclFTWFY3cUM1clprd2tOREx3UGtxWk1nWFRVamg?oc=5
-- Supporting coverage: The Express Tribune, Minute Mirror, ARY News
-- Keywords: National Assembly, legislation, session, December 1, government | hashtags: #NationalAssembly #PakistanPolitics #Islamabad #Legislation
-- Scheduled: Sun 29 Nov, 02:42 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans
+- Supporting coverage: Dawn Pakistan, Investify
+- Keywords: Shehbaz Sharif, loans, economy, political unity, subsidies, national security workshop | hashtags: #ShehbazSharif #PakistanEconomy #ForeignLoans #Islamabad #PoliticalUnity
+- Scheduled: Sun 29 Nov, 03:42 PM PKT
 - Caption:
 ```
-The National Assembly has been summoned to meet on December 1 for crucial legislative business.
+Prime Minister Shehbaz Sharif has urged the nation and political parties to make united, bitter decisions to rid Pakistan of external debt.
 
-The federal government has sent a summary to summon a session of the National Assembly on December 1. The upcoming session is expected to focus on key legislative matters.
+Addressing the National Security Workshop in Islamabad, Prime Minister Shehbaz Sharif called for political unity and tough decisions to overcome Pakistan's mounting external debt. He noted that subsidies and state-owned enterprise losses have historically impoverished the nation, stressing that collective action can steer the economy forward.
 
-وفاقی حکومت نے یکم دسمبر کو قومی اسمبلی کا اجلاس طلب کرنے کے لیے سمری ارسال کر دی ہے۔ متوقع اجلاس میں اہم قانون سازی پر غور کیے جانے کا امکان ہے۔
+اسلام آباد میں نیشنل سیکیورٹی ورکشاپ سے خطاب کرتے ہوئے وزیر اعظم شہباز شریف نے پاکستان کے بیرونی قرضوں سے نجات حاصل کرنے کے لیے سیاسی اتحاد اور سخت فیصلوں پر زور دیا۔ انہوں نے کہا کہ سبسڈی اور خسارے میں چلنے والے اداروں نے قوم کو نقصان پہنچایا ہے۔
 
-First reported by The Express Tribune; also reported by ARY News.
+First reported by Dawn Pakistan; also reported by Investify.
 
-#NationalAssembly #PakistanPolitics #Islamabad #Legislation
+#ShehbazSharif #PakistanEconomy #ForeignLoans #Islamabad #PoliticalUnity
 ```
 
-### Rangers arrest four from New Karachi linked to street crimes  [NORMAL]
-- Poster: رینجرز کی کارروائی، نیو کراچی سے چار اسٹریٹ کرمنلز گرفتار / Rangers arrest four suspects in New Karachi raid | category crime
-- Alternative headline: Four suspected robbers nabbed in New Karachi Rangers raid
+### Pakistan Shaheens elect to bat first against Sri Lanka A in final  [NORMAL]
+- Poster: پاکستان شاہینز کا سری لنکا اے کے خلاف فائنل میں پہلے بیٹنگ کا فیصلہ / Pakistan Shaheens elect to bat first in Asia Cup final | category sports
+- Alternative headline: Defending champions win toss and choose to bat in Asia Cup Rising Stars final
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/rangers-arrest-four-new-karachi-linked-street-crimes | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/rangers-arrest-four-new-karachi-linked-street-crimes
+- Original source: published_report - Geo News https://www.geo.tv/latest/693099-pakistan-shaheens-elect-to-bat-first-against-sri-lanka-a-in-asia-cup-rising-stars-final | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693099-pakistan-shaheens-elect-to-bat-first-against-sri-lanka-a-in-asia-cup-rising-stars-final
+- Supporting coverage: Geo News, Geo News, The Express Tribune, Dawn Latest, Dawn
+- Keywords: Pakistan Shaheens, Sri Lanka A, Asia Cup Rising Stars, final, cricket, toss | hashtags: #PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Final
+- Scheduled: Sun 29 Nov, 03:52 PM PKT
+- Caption:
+```
+Defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the ACC Men's Asia Cup Rising Stars final.
+
+Defending champions Pakistan Shaheens won the toss and chose to bat first against Sri Lanka A in the final of the ACC Men's Asia Cup Rising Stars 2026 at West End Park International Cricket Stadium. Both teams entered the match unchanged from their semi-final victories.
+
+ڈفینڈنگ چیمپئن پاکستان شاہینز نے اے سی سی مینز ایشیا کپ رائزنگ سٹارز کے فائنل میں سری لنکا اے کے خلاف ٹاس جیت کر پہلے بیٹنگ کرنے کا فیصلہ کیا۔ دونوں ٹیمیں اپنے سیمی فائنل والے اسکواڈ کے ساتھ میدان میں اتری ہیں۔
+
+First reported by Geo News; also reported by Dawn and The Express Tribune.
+
+#PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Final
+```
+
+### Trilateral defence pact is not against any country, says PM Shehbaz  [NORMAL]
+- Poster: سہ فریقی دفاعی معاہدہ کسی ملک کے خلاف نہیں، وزیراعظم شہباز شریف / Trilateral defence pact against no country: PM Shehbaz | category politics
+- Alternative headline: PM Shehbaz clarifies that trilateral defence agreement targets no nation
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlaYjNQMkdWZm9Qc0w2WVdLc1Y0NmtuR2ZKZEs1SDM5MWlqWUNaTmJlS0pJOHVGYlNQdEozZFA2S2ljNTd0MU5LaV9vWERQOENwS012dTNvQWFsM0haSV9Od2gzZGY2UG1xZFBGY0QwbGZOWW1oWXVhU24ta28xMExiSjAwc0VNMVVlZWwybEF0TmhqS2hBWmVPd0UyRjQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlaYjNQMkdWZm9Qc0w2WVdLc1Y0NmtuR2ZKZEs1SDM5MWlqWUNaTmJlS0pJOHVGYlNQdEozZFA2S2ljNTd0MU5LaV9vWERQOENwS012dTNvQWFsM0haSV9Od2gzZGY2UG1xZFBGY0QwbGZOWW1oWXVhU24ta28xMExiSjAwc0VNMVVlZWwybEF0TmhqS2hBWmVPd0UyRjQ?oc=5
+- Supporting coverage: samaa tv
+- Keywords: trilateral defence pact, Shehbaz Sharif, defence, foreign policy, pact | hashtags: #ShehbazSharif #DefencePact #ForeignPolicy #Pakistan
+- Scheduled: Sun 29 Nov, 04:02 PM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif has clarified that the newly discussed trilateral defence pact is not directed against any particular country.
+
+Prime Minister Shehbaz Sharif stated that the trilateral defence pact is not against any country, addressing regional and international diplomatic contexts surrounding Pakistan's foreign policy and security arrangements.
+
+وزیر اعظم شہباز شریف نے واضح کیا ہے کہ سہ فریقی دفاعی معاہدہ کسی بھی ملک کے خلاف نہیں ہے۔
+
+First reported by samaa tv.
+
+#ShehbazSharif #DefencePact #ForeignPolicy #Pakistan
+```
+
+### DG ISPR visits IBA Karachi for special session with students and faculty  [NORMAL]
+- Poster: ڈی جی آئی ایس پی آر کا دورہ آئی بی اے کراچی، طلبا اور فیکلٹی سے سیشن / DG ISPR visits IBA Karachi for interactive session | category security
+- Alternative headline: Director General ISPR interacts with IBA Karachi students and faculty members
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlRzNmx3cElpWHNBckV6d0oydEgzbXVNd2NBVkNNYTJ6eXF2WnlrajlubEpMejBRcWhVbG1xQmdKRlR2SjdHVFMxc2t3dzRVbU9sR3hZU0g3a3pGa3hWWm5jT1VsTFBfRXB6d1QzVWhhRm1uT0NSVXVTV3NhZzAtXzVoOHFoRFphR1BpWEdONGRCTFk3ZTgzRUFPYlc4bnJPRWVBRG55eDNpeG5FQnBSVHdBalQwa2w5UjhkSE84X3NMWENDSUpXWFI5ZF82YldjdXk0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlRzNmx3cElpWHNBckV6d0oydEgzbXVNd2NBVkNNYTJ6eXF2WnlrajlubEpMejBRcWhVbG1xQmdKRlR2SjdHVFMxc2t3dzRVbU9sR3hZU0g3a3pGa3hWWm5jT1VsTFBfRXB6d1QzVWhhRm1uT0NSVXVTV3NhZzAtXzVoOHFoRFphR1BpWEdONGRCTFk3ZTgzRUFPYlc4bnJPRWVBRG55eDNpeG5FQnBSVHdBalQwa2w5UjhkSE84X3NMWENDSUpXWFI5ZF82YldjdXk0?oc=5
+- Supporting coverage: Dunya News
+- Keywords: DG ISPR, IBA Karachi, students, faculty, special session | hashtags: #DGISPR #IBAKarachi #Karachi #Students #PakistanArmy
+- Scheduled: Sun 29 Nov, 04:12 PM PKT
+- Caption:
+```
+DG ISPR visited IBA Karachi to hold a special interactive session with university students and faculty members.
+
+Director General of the Inter-Services Public Relations (ISPR) visited IBA Karachi, where he engaged in a special session with students and faculty members, discussing important national and educational themes.
+
+ڈی جی آئی ایس پی آر نے انسدادِ دہشت گردی اور تعلیمی رابطوں کے سلسلے میں آئی بی اے کراچی کا دورہ کیا اور طلبا و فیکلٹی سے خصوصی سیشن کیا۔
+
+First reported by Dunya News.
+
+#DGISPR #IBAKarachi #Karachi #Students #PakistanArmy
+```
+
+### Political realignments in Punjab brew amid discussions over new provinces  [NORMAL]
+- Poster: نئے صوبوں پر ریفرنڈم کی گہما گہمی، پنجاب میں سیاسی جوڑ توڑ جاری / Political realignments and new province talks underway in Punjab | category politics
+- Alternative headline: Inside story of Punjab political developments and potential referendum
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/referendum-on-new-provinces-inside-story-of-political-developments-in-punjab | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/referendum-on-new-provinces-inside-story-of-political-developments-in-punjab
 - Supporting coverage: ARY News
-- Keywords: Rangers, New Karachi, street crime, arrest, robbers | hashtags: #Karachi #Rangers #Crime #NewKarachi
-- Scheduled: Sun 29 Nov, 02:52 PM PKT
+- Keywords: new provinces, Punjab, referendum, political realignments, Asif Ali Zardari, Lahore | hashtags: #NewProvinces #PunjabPolitics #Referendum #AsifAliZardari #Lahore
+- Scheduled: Sun 29 Nov, 04:22 PM PKT
 - Caption:
 ```
-Paramilitary Rangers arrested four suspected robbers during an intelligence-based operation in New Karachi.
+Political realignments and discussions over a potential referendum for new provinces are reportedly intensifying across Punjab.
 
-Pakistan Rangers conducted an intelligence-based raid in New Karachi, arresting four alleged gang members involved in street crimes and robberies. Law enforcement recovered weapons, mobile phones, a motorcycle, and cash from the suspects.
+Preparations for a new political realignment in Punjab are underway amid discussions surrounding a possible referendum. Recent high-level meetings involving President Asif Ali Zardari, Interior Minister Mohsin Naqvi, and PML-Q President Chaudhry Shujaat Hussain have brought Lahore to the center of intense political activity.
 
-پاکستان رینجرز نے نیو کراچی میں انٹیلی جنس کی بنیاد پر کارروائی کرتے ہوئے ڈکیتی اور اسٹریٹ کرائمز میں ملوث گینگ کے چار مبینہ کارندوں کو گرفتار کر لیا۔ ملزمان کے قبضے سے اسلحہ، موٹر سائیکل اور نقدی برآمد کی گئی۔
+نئے صوبوں کے قیام اور ممکنہ ریفرنڈم کے حوالے سے پنجاب میں سیاسی سرگرمیاں تیز ہو گئی ہیں۔ صدر آصف علی زرداری، وزیر داخلہ محسن نقوی اور چوہدری شجاعت حسین کی ملاقاتوں کو اس پس منظر میں اہم سمجھا جا رہا ہے۔
 
-According to ARY News.
+First reported by ARY News.
 
-#Karachi #Rangers #Crime #NewKarachi
+#NewProvinces #PunjabPolitics #Referendum #AsifAliZardari #Lahore
 ```
 
-### Pakistan hockey's Azlan Shah flop sparks calls for accountability  [NORMAL]
-- Poster: اذلان شاہ ہاکی کپ میں ناقص کارکردگی پر احتساب کا مطالبہ / Calls for accountability after Azlan Shah hockey disappointment | category sports
-- Alternative headline: Calls for accountability grow after Pakistan's poor Azlan Shah show
+### PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth  [NORMAL]
+- Poster: معیشت مستحکم ہو رہی ہے، 6 فیصد جی ڈی پی ترقی کا ہدف ہے، وزیراعظم / Economy stabilising, targeting 6% GDP growth: PM Shehbaz | category economy
+- Alternative headline: Economy moving toward stability as PM Shehbaz sets ambitious growth target
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2tfWGx4LU9IYXozX2ZxVE9IVTZGOGhTRE1EQXByWnktLWkxaHkzS0VUWnhGNE9FR3FfUUNrVFpHY1BYNGxOQzFaMEVqTENrV1J1Sms5S2dDYmo5QjZVdnlORGZIQnJfaGxSY0FlMUMzUmlfaHBVVmlTYkpVOXAxeXc1bjEtMHJ1bU9kTDgzODFpQko1cFZsRjlvU0V0S0VsLVdr0gGrAUFVX3lxTE9kN0lZdktaYjREWTc2ZjNYNDRVem9LUEhYSWdaQ1BOc1d2aDB5d2w3ZThDb3Z2dUlzd0RpcXJwOGhvYWRGSHVReHFlN3lIdXRXdXBtelBLbkpvaXhrd2Q3YzZ0YUZPX1J0cVFpNVBseHV4UUJ4UDFWX2ZjRXM2MUY5M29KNUhlaTZzR0JnNUlzOUx3UVgwUnJoa01ueXBfNm5nUnpvbUx0YmFYZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2tfWGx4LU9IYXozX2ZxVE9IVTZGOGhTRE1EQXByWnktLWkxaHkzS0VUWnhGNE9FR3FfUUNrVFpHY1BYNGxOQzFaMEVqTENrV1J1Sms5S2dDYmo5QjZVdnlORGZIQnJfaGxSY0FlMUMzUmlfaHBVVmlTYkpVOXAxeXc1bjEtMHJ1bU9kTDgzODFpQko1cFZsRjlvU0V0S0VsLVdr0gGrAUFVX3lxTE9kN0lZdktaYjREWTc2ZjNYNDRVem9LUEhYSWdaQ1BOc1d2aDB5d2w3ZThDb3Z2dUlzd0RpcXJwOGhvYWRGSHVReHFlN3lIdXRXdXBtelBLbkpvaXhrd2Q3YzZ0YUZPX1J0cVFpNVBseHV4UUJ4UDFWX2ZjRXM2MUY5M29KNUhlaTZzR0JnNUlzOUx3UVgwUnJoa01ueXBfNm5nUnpvbUx0YmFYZw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan hockey, Azlan Shah Cup, accountability, sports, flop | hashtags: #PakistanHockey #AzlanShahCup #Sports #Accountability
-- Scheduled: Sun 29 Nov, 03:02 PM PKT
-- Caption:
-```
-Pakistan's disappointing performance in the Azlan Shah Hockey Cup has triggered widespread calls for accountability.
-
-Following a disappointing campaign in the Azlan Shah Hockey Cup, critics and observers in Pakistan have raised concerns, sparking urgent calls for accountability within the national hockey setup.
-
-اذلان شاہ ہاکی کپ میں مایوس کن کارکردگی کے بعد پاکستان میں حلقوں کی جانب سے قومی ہاکی سیٹ اپ میں احتساب کا مطالبہ کیا جا رہا ہے۔
-
-According to The Express Tribune.
-
-#PakistanHockey #AzlanShahCup #Sports #Accountability
-```
-
-### Pakistan govt seeks Rs3.04/unit electricity tariff hike for three months  [NORMAL]
-- Poster: حکومت نے بجلی تین ماہ کے لیے 3 روپے 4 پیسے مہنگی کرنے کی درخواست کر دی / Government seeks Rs3.04/unit power tariff hike | category economy
-- Alternative headline: Government proposes Rs3.04 per unit electricity price hike
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-govt-seeks-rs3-04-unit-electricity-tariff-hike-for-three-months | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-govt-seeks-rs3-04-unit-electricity-tariff-hike-for-three-months
+- Original source: published_report - ARY News https://arynews.tv/pm-shehbaz-sharif-says-pakistans-economy-is-stabilising-targets-6-gdp-growth | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pm-shehbaz-sharif-says-pakistans-economy-is-stabilising-targets-6-gdp-growth
 - Supporting coverage: ARY News
-- Keywords: electricity tariff, NEPRA, Power Division, price hike, Pakistan economy | hashtags: #ElectricityPrice #NEPRA #Economy #Pakistan
-- Scheduled: Sun 29 Nov, 03:12 PM PKT
+- Keywords: GDP growth, Shehbaz Sharif, economy, stabilisation, utility stores, IMF | hashtags: #ShehbazSharif #PakistanEconomy #GDPGrowth #IMF #Islamabad
+- Scheduled: Sun 29 Nov, 04:32 PM PKT
 - Caption:
 ```
-The federal government has requested a three-month electricity tariff increase of Rs3.04 per unit.
+Prime Minister Shehbaz Sharif has stated that Pakistan's economy is gradually stabilising and set a target for robust GDP growth.
 
-The federal government has formally requested NEPRA to approve an average electricity tariff increase of Rs3.04 per unit for three months. If approved, the adjustment will place an additional financial burden of Rs95 billion on consumers from October to December.
+Prime Minister Shehbaz Sharif stated that Pakistan's economy is gradually stabilising, expressing confidence in achieving a 6% GDP growth target. Speaking at the National Security Workshop, he highlighted tax compliance by the salaried class and noted that closing loss-making utility stores saved billions.
 
-وفاقی حکومت نے نیپرا سے تین ماہ کے لیے بجلی کی قیمتوں میں اوسطاً 3 روپے 4 پیسے فی یونٹ اضافے کی درخواست کی ہے۔ منظوری کی صورت میں صارفین پر 95 ارب روپے کا اضافی بوجھ پڑے گا۔
+وزیر اعظم شہباز شریف نے کہا ہے کہ پاکستان کی معیشت بتدریج مستحکم ہو رہی ہے اور حکومت کا ہدف 6 فیصد جی ڈی پی ترقی حاصل کرنا ہے۔ نیشنل سیکیورٹی ورکشاپ سے خطاب کرتے ہوئے انہوں نے معاشی بہتری اور یوٹیلیٹی سٹورز کی بندش سے اربوں کی بچت کا ذکر کیا۔
 
-According to ARY News.
+First reported by ARY News.
 
-#ElectricityPrice #NEPRA #Economy #Pakistan
+#ShehbazSharif #PakistanEconomy #GDPGrowth #IMF #Islamabad
 ```
 
-### Jessica Biel finally addresses Justin Timberlake marriage drama in documentary preview  [NORMAL]
-- Poster: جیسیکا بiel کا ڈاکومنٹری میں جسٹن ٹمبرلیک کے ساتھ ازدواجی تعلق پر تبصرہ / Jessica Biel addresses marriage rumors in documentary | category other
-- Alternative headline: Jessica Biel hints at addressing marriage rumors in upcoming documentary
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693094-jessica-biel-finally-addresses-justin-timberlake-marriage-drama | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693094-jessica-biel-finally-addresses-justin-timberlake-marriage-drama
-- Supporting coverage: Geo News
-- Keywords: Jessica Biel, Justin Timberlake, documentary, marriage, entertainment | hashtags: #JessicaBiel #JustinTimberlake #Documentary #Entertainment
-- Scheduled: Sun 29 Nov, 03:22 PM PKT
-- Caption:
-```
-Actress Jessica Biel has dropped an intriguing hint about her marriage in a new documentary trailer.
-
-In the trailer for Justin Timberlake's upcoming Apple TV documentary, Jessica Biel hints at addressing their marriage drama. The four-part series is set to premiere on December 11, following Timberlake's career and personal life.
-
-جسٹن ٹمبرلیک کی آنے والی نئی ڈاکومنٹری کے ٹریلر میں جیسیکا بiel نے اپنی شادی کے حوالے سے اہم اشارہ دیا ہے۔ یہ چار حصوں پر مشتمل ڈاکومنٹری 11 دسمبر کو ریلیز ہوگی۔
-
-According to Geo News.
-
-#JessicaBiel #JustinTimberlake #Documentary #Entertainment
-```
-
-### New provinces: Ministers speak out, but no formal consultations yet in PML-N  [NORMAL]
-- Poster: نئے صوبوں پر وزراء کے بیانات، لیکن حکومتی سطح پر کوئی مشاورت نہیں ہوئی / No formal discussions yet on new provinces, sources say | category politics
-- Alternative headline: No formal government discussions yet on new provinces, say sources
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693090-new-provinces-ministers-speak-out-but-no-formal-consultations-yet-in-pml-n-govt | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693090-new-provinces-ministers-speak-out-but-no-formal-consultations-yet-in-pml-n-govt
-- Supporting coverage: Geo News
-- Keywords: new provinces, PML-N, government, ministers, consultations | hashtags: #NewProvinces #PMLN #PakistanPolitics #Islamabad
-- Scheduled: Sun 29 Nov, 03:32 PM PKT
-- Caption:
-```
-Despite statements from federal ministers, no formal consultations have taken place regarding new provinces.
-
-Sources indicate that despite recent statements by federal ministers regarding new provinces and referendums, neither the PML-N nor the government has held any formal deliberations or structured discussions on the matter.
-
-ذرائع کے مطابق وفاقی وزراء کے بیانات کے باوجود نئے صوبوں اور ریفرنڈم کے معاملے پر مسلم لیگ ن یا حکومت کی سطح پر کوئی باضابطہ مشاورت نہیں کی گئی ہے۔
-
-According to Geo News.
-
-#NewProvinces #PMLN #PakistanPolitics #Islamabad
-```
-
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 16 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 25
+- News posts published today: 17 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -246,10 +247,7 @@ According to Geo News.
 - [published] normal | Daily political cartoon captures latest developments on November 29, 2 | Sun 29 Nov, 07:35 AM PKT
 - [published] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
 - [published] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
-- [queued] normal | Kinnow exports begin with nationwide clearance directives issued | Sun 29 Nov, 08:55 AM PKT
-- [queued] normal | CM Bugti bans transport of oil in passenger buses | Sun 29 Nov, 09:05 AM PKT
-- [queued] normal | Trade deficit with nine states widens by 26pc | Sun 29 Nov, 09:15 AM PKT
-- [queued] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
+- [published] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
 - [queued] normal | Sindh CM Murad invites Bohra community to invest in industrial partner | Sun 29 Nov, 09:55 AM PKT
 - [queued] normal | Peshawar police claim breakthrough in identifying killers of Nadra off | Sun 29 Nov, 10:05 AM PKT
 - [queued] normal | Rawalpindi SHO and SI arrested for extorting Rs4m from drug trafficker | Sun 29 Nov, 10:15 AM PKT
@@ -272,12 +270,18 @@ According to Geo News.
 - [queued] normal | Pakistan govt seeks Rs3.04/unit electricity tariff hike for three mont | Sun 29 Nov, 03:12 PM PKT
 - [queued] normal | Jessica Biel finally addresses Justin Timberlake marriage drama in doc | Sun 29 Nov, 03:22 PM PKT
 - [queued] normal | New provinces: Ministers speak out, but no formal consultations yet in | Sun 29 Nov, 03:32 PM PKT
+- [queued] normal | PM Shehbaz calls for political unity and bitter decisions to end loans | Sun 29 Nov, 03:42 PM PKT
+- [queued] normal | Pakistan Shaheens elect to bat first against Sri Lanka A in final | Sun 29 Nov, 03:52 PM PKT
+- [queued] normal | Trilateral defence pact is not against any country, says PM Shehbaz | Sun 29 Nov, 04:02 PM PKT
+- [queued] normal | DG ISPR visits IBA Karachi for special session with students and facul | Sun 29 Nov, 04:12 PM PKT
+- [queued] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
+- [queued] normal | PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth | Sun 29 Nov, 04:32 PM PKT
 
 ## Publishing this run
-- Published 'Exports to China remain at just 0.1% of its $3 trillion imports'.
+- Published 'Iran reportedly used Starlink in attacks against US forces, Washington Post reveals'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7569 | output tokens: 3240
+- Calls: 3 | prompt tokens: 9211 | output tokens: 3416
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
