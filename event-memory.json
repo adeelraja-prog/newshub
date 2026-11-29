@@ -213936,7 +213936,344 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "33bf7a10cd739cea66f79798",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T22:26:29+00:00",
+      "last_update": "2026-11-29T22:26:29+00:00",
+      "event": "Raphinha hat-trick helps La Liga leaders Barca thrash Deportivo",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barca",
+        "dawn",
+        "deportivo",
+        "hat",
+        "helps",
+        "leaders",
+        "liga",
+        "raphinha",
+        "thrash",
+        "trick"
+      ],
+      "source_excerpt": "Raphinha hat-trick helps La Liga leaders Barca thrash Deportivo Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5",
+          "published_at": "2026-11-29T22:26:29+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048008/raphinha-hat-trick-helps-la-liga-leaders-barca-thrash-deportivo",
+          "published_at": "2026-11-29T22:26:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7cc72eef9003af824d283d2f",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T22:46:22+00:00",
+      "last_update": "2026-11-29T22:46:22+00:00",
+      "event": "Pakistan sixth in global measles league",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "global",
+        "league",
+        "measles",
+        "pakistan",
+        "sixth",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan sixth in global measles league The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXlTNjFlLUUxTll1bU5vTDBlWkRBem4zNWpPeDNuNmdFOUpiYTBDRGI3V1pwdHdReW5KQ2xzalJ3YWc5VE02QUZtVGVtS01uU0RzUnc3VUdrYTVBZUQ5V3AtbFhVbENGbjlRY3ZwdzRPLVhGeWhHMlprMXBQVV85TS130gGKAUFVX3lxTFA5bEIwcE9hWWIzNTlXcjlOVDlyRV9iQ01uLWVfd0hFQlBiekRwS3JScTZqZE1DT2s4NXo5QmdMLV81NVVXVW5xOTNOcWtwempFcHFWeHdoNW9NU2E5ZGFCeHZwNUUtNENaVThzUEFPXzhrS2R0X3JjUFY4aW9IdGNXNTBHSjNMbzA2UQ?oc=5",
+          "published_at": "2026-11-29T22:46:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXlTNjFlLUUxTll1bU5vTDBlWkRBem4zNWpPeDNuNmdFOUpiYTBDRGI3V1pwdHdReW5KQ2xzalJ3YWc5VE02QUZtVGVtS01uU0RzUnc3VUdrYTVBZUQ5V3AtbFhVbENGbjlRY3ZwdzRPLVhGeWhHMlprMXBQVV85TS130gGKAUFVX3lxTFA5bEIwcE9hWWIzNTlXcjlOVDlyRV9iQ01uLWVfd0hFQlBiekRwS3JScTZqZE1DT2s4NXo5QmdMLV81NVVXVW5xOTNOcWtwempFcHFWeHdoNW9NU2E5ZGFCeHZwNUUtNENaVThzUEFPXzhrS2R0X3JjUFY4aW9IdGNXNTBHSjNMbzA2UQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2993f28aea41dfda7a26bfe",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T19:08:26+00:00",
+      "last_update": "2026-11-29T19:08:26+00:00",
+      "event": "Few roads reopen, multiple remain closed in Karachi as nationalist party concludes rally",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alternative",
+        "area",
+        "around",
+        "been",
+        "blocked",
+        "chowk",
+        "city",
+        "closed",
+        "commuters",
+        "concludes",
+        "due",
+        "earlier",
+        "fawara",
+        "few",
+        "for",
+        "four",
+        "had",
+        "however",
+        "issuing",
+        "karachi",
+        "ktp",
+        "multiple",
+        "nationalist",
+        "particularly",
+        "party",
+        "planned",
+        "police",
+        "rally",
+        "remain",
+        "remained",
+        "reopen",
+        "reopened",
+        "roads",
+        "routes",
+        "saddar",
+        "sunday",
+        "the",
+        "traffic",
+        "with"
+      ],
+      "source_excerpt": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, remained closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. However, four of the earlier blocked routes had been reopened by",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
+          "published_at": "2026-11-29T19:08:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
+        "publisher_url": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d8627fed7af7fb7e8322dd67",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T23:05:00+00:00",
+      "last_update": "2026-11-29T23:05:00+00:00",
+      "event": "Judi Dench reflects on playing 'M' in M in James Bond",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "dench",
+        "geo",
+        "james",
+        "judi",
+        "news",
+        "playing",
+        "reflects"
+      ],
+      "source_excerpt": "Judi Dench reflects on playing 'M' in M in James Bond Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6S3hUY1pObUFiN3lQUllWclRhV3V5TGh0cGM2dUVjQU5HaHVBSW9md1Fhcll1SmNaOENoRFd6VzVJc1JTSlNqdjcyaHNwV2ltSHJ2NkZXM3J0allINmE5MTlNcTlQQQ?oc=5",
+          "published_at": "2026-11-29T23:05:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693147-judi-dench-reflects-on",
+          "published_at": "2026-11-29T23:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6S3hUY1pObUFiN3lQUllWclRhV3V5TGh0cGM2dUVjQU5HaHVBSW9md1Fhcll1SmNaOENoRFd6VzVJc1JTSlNqdjcyaHNwV2ltSHJ2NkZXM3J0allINmE5MTlNcTlQQQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78184dd1d44a490d377d73b9",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T23:02:43+00:00",
+      "last_update": "2026-11-29T23:02:43+00:00",
+      "event": "Arsenal and City share spoils in controversial draw as Liverpool held by Everton, Brighton lose at home in EPL",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "albion",
+        "and",
+        "arsenal",
+        "between",
+        "brighton",
+        "chance",
+        "city",
+        "controversial",
+        "controversy",
+        "cut",
+        "draw",
+        "epl",
+        "everton",
+        "ferocious",
+        "filled",
+        "gap",
+        "held",
+        "home",
+        "hove",
+        "lead",
+        "league",
+        "leaving",
+        "liverpool",
+        "lose",
+        "lost",
+        "maintained",
+        "manchester",
+        "missed",
+        "newcastle",
+        "over",
+        "point",
+        "premier",
+        "rivals",
+        "share",
+        "six",
+        "spoils",
+        "sunday",
+        "the",
+        "their",
+        "them",
+        "they",
+        "thi",
+        "title",
+        "top",
+        "united",
+        "when"
+      ],
+      "source_excerpt": "Arsenal maintained their six-point lead over Manchester City at the top of the Premier League after a ferocious and controversy-filled 2-2 draw between the title rivals on Sunday. Brighton and Hove Albion missed a chance to cut the gap when they lost 1-0 at home to Newcastle United, leaving them thi",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl",
+          "published_at": "2026-11-29T23:02:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl",
+        "publisher_url": "https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "73de707e2179a16a6bad2255",
+      "remembered_at": "2026-11-29T23:08:07.550006+00:00",
+      "event_date": "2026-11-29T22:31:08+00:00",
+      "last_update": "2026-11-29T22:33:00+00:00",
+      "event": "See Harry Styles fan fall from second tier at Marvel Stadium",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fall",
+        "fan",
+        "from",
+        "geo",
+        "harry",
+        "marvel",
+        "news",
+        "second",
+        "see",
+        "stadium",
+        "styles",
+        "tier"
+      ],
+      "source_excerpt": "See Harry Styles fan fall from second tier at Marvel Stadium Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDlETkhCMm1DTWVxam8wYWktZjFYV2x5ZDd5UmdDLVBsYy1MQzVuQ1lkc0xnYVVTcUV2TXNtT3VoSEJuMnlGOXA3X19DUVVpVDczQW05TmFBeHRPN0RVdzhPejJ3bDV1OXlDU1RzX25WNE9TY2lscDFtWGF6NGlHemR6RDFkUWsxeFpMM3hXci1tdUVzb3J2UA?oc=5",
+          "published_at": "2026-11-29T22:31:08+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693146-see-harry-styles-fan-fall-from-second-tier-at-marvel-stadium",
+          "published_at": "2026-11-29T22:33:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDlETkhCMm1DTWVxam8wYWktZjFYV2x5ZDd5UmdDLVBsYy1MQzVuQ1lkc0xnYVVTcUV2TXNtT3VoSEJuMnlGOXA3X19DUVVpVDczQW05TmFBeHRPN0RVdzhPejJ3bDV1OXlDU1RzX25WNE9TY2lscDFtWGF6NGlHemR6RDFkUWsxeFpMM3hXci1tdUVzb3J2UA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T22:10:40.189201+00:00"
+  "updated_at": "2026-11-29T23:08:07.550006+00:00"
 }

@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 03:10 AM PKT
+# News Hub report - Mon 30 Nov, 04:08 AM PKT
 
 ## Collection
-- New items this run: 22 | items in rolling pool: 318
-- Unique story clusters: 274 (duplicates merged: 44)
-- Clusters dropped as already published/queued: 29; unchanged since last analysis: 5
-- Items per outlet: Engadget 4, Al Jazeera 3, The Express Tribune 3, TechCrunch 2, Geo News 1, The Verge 1, Wired 1, BBC World 1, ProPakistani 1, ABNA English 1, CNA 1, France 24 1
+- New items this run: 14 | items in rolling pool: 230
+- Unique story clusters: 198 (duplicates merged: 32)
+- Clusters dropped as already published/queued: 28; unchanged since last analysis: 4
+- Items per outlet: Geo News 4, Engadget 3, Dawn Latest 2, Dawn 1, Al Jazeera 1, The Express Tribune 1, Dunya News 1, Anadolu Ajansı 1, Express News TV Search 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,163 +24,114 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
+- Overall feeds with entries: 116/120 | empty: 2 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: ARY News | HTTP/status=200 | entries=47 | malformed=True
-- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Experts propose five-point agenda to reset economic governance in Pakistan  [NORMAL]
-- Poster: معاشی حکمرانی کی بہتری کے لیے پانچ نکاتی ایجنڈا پیش / Five-point agenda to reset economic governance | category politics
-- Alternative headline: Can a new five-point agenda fix Pakistan's economic governance?
+### Raphinha Hat-Trick Drives Barcelona to Massive Win Over Deportivo  [NORMAL]
+- Poster: رافিনহা کی شاندار ہیٹ ٹرک، بارسلونا نے Deportivo کو روند ڈالا / Raphinha Hat-Trick Inspires Barca Win | category sports
+- Alternative headline: La Liga Leaders Barca Rout Deportivo Thanks to Raphinha Hat-Trick
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: economic governance, economy, policy, reform, Pakistan | hashtags: #Pakistan #Economy #Governance #Policy
-- Scheduled: Mon 30 Nov, 03:10 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Raphinha, Barcelona, La Liga, Deportivo, hat-trick, football | hashtags: #Raphinha #Barcelona #LaLiga #Football #Barca
+- Scheduled: Mon 30 Nov, 04:10 AM PKT
 - Caption:
 ```
-Economic experts have proposed a comprehensive five-point agenda aimed at resetting economic governance in Pakistan.
+La Liga leaders Barcelona secured a commanding victory over Deportivo, powered by an exceptional hat-trick from star player Raphinha.
 
-A newly proposed five-point agenda focuses on resetting economic governance in Pakistan to address structural challenges and improve overall financial stability, according to a report by The Express Tribune.
+Barcelona solidified their position at the top of the La Liga standings with a resounding victory over Deportivo, spearheaded by a brilliant hat-trick from Raphinha. The commanding performance highlights the team's strong form in the ongoing Spanish league campaign.
 
-دی ایکسپریس ٹریبیون کی رپورٹ کے مطابق پاکستان میں معاشی حکمرانی کو بہتر بنانے اور ساختیاتی چیلنجز سے نمٹنے کے لیے ایک نیا پانچ نکاتی ایجنڈا پیش کیا گیا ہے۔
+بارسلونا نے رافنহা کی شاندار ہیٹ ٹرک کی بدولت Deportivo کے خلاف زبردست فتح حاصل کرکے لا لیگا میں اپنی پوزیشن مزید مضبوط کر لی ہے۔ یہ شاندار کارکردگی ہسپانوی لیگ میں ٹیم کی بہترین فارم کو ظاہر کرتی ہے۔
 
-First reported by The Express Tribune
+First reported by Dawn.
 
-#Pakistan #Economy #Governance #Policy
+#Raphinha #Barcelona #LaLiga #Football #Barca
 ```
 
-### Analyzing the road ahead for Pakistan amid evolving US tariffs  [NORMAL]
-- Poster: امریکی ٹیرف: پاکستان کے لیے آئندہ کا لائحہ عمل / US tariffs: road ahead for Pakistan | category economy
-- Alternative headline: US tariffs: What lies ahead for Pakistan's economy?
+### Karachi Traffic Restored on Several Roads After Nationalist Party Rally  [NORMAL]
+- Poster: کراچی میں سیاسی جلسے کے بعد بند راستے کھول دیے گئے / Karachi Roads Reopened After Rally | category politics
+- Alternative headline: Multiple Roads Reopen in Karachi Following STP Political Gathering
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: US tariffs, trade, economy, Pakistan, exports | hashtags: #USTariffs #Pakistan #Trade #Economy
-- Scheduled: Mon 30 Nov, 03:20 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally
+- Supporting coverage: Dawn Pakistan
+- Keywords: Karachi traffic, rally, Saddar, road closure, STP, Police | hashtags: #Karachi #TrafficUpdate #STP #Pakistan #RoadClosure
+- Scheduled: Mon 30 Nov, 04:20 AM PKT
 - Caption:
 ```
-As new US tariffs take shape, analysts examine the potential economic road ahead and implications for Pakistan.
+Karachi Traffic Police confirmed the reopening of key roads after a nationalist party concluded its rally in the city.
 
-A recent analysis by The Express Tribune explores the road ahead for Pakistan in the wake of changing US tariffs and their potential impact on trade and economic policies.
+Karachi Traffic Police reported that several major roads, including sections of MA Jinnah Road and Shahrah-i-Quaideen, were reopened by midnight following the conclusion of a nationalist party's rally. However, certain areas remained closed due to ongoing political activities and security measures.
 
-دی ایکسپریس ٹریبیون کے ایک تجزیے میں امریکی ٹیرف کی تبدیلیوں اور تجارت پر ان کے ممکنہ اثرات کے تناظر میں پاکستان کے لیے آئندہ کے راستے کا جائزہ لیا گیا ہے۔
+کراچی ٹریفک پولیس نے بتایا کہ قوم پرست جماعت کے جلسے کے اختتام کے بعد ایم اے جناح روڈ اور شاہراہ قائدین کے حصوں سمیت کئی اہم سڑکیں آدھی رات کو کھول دی گئیں۔ تاہم، سیاسی سرگرمیوں اور سیکیورٹی اقدامات کی وجہ سے کچھ علاقے اب بھی بند ہیں۔
 
-First reported by The Express Tribune
+First reported by Dawn Pakistan.
 
-#USTariffs #Pakistan #Trade #Economy
+#Karachi #TrafficUpdate #STP #Pakistan #RoadClosure
 ```
 
-### Why experts argue Pakistan needs to establish a gold treasury  [NORMAL]
-- Poster: کیا پاکستان کو سونے کا ذخیرہ قائم کرنا چاہیے؟ / Pakistan needs a gold treasury | category economy
-- Alternative headline: Should Pakistan set up a dedicated gold treasury?
+### Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale  [NORMAL]
+- Poster: میگن مارکل کے برانڈ نے تہوار کے موقع پر بڑی چھوٹ کا اعلان کر دیا / Meghan's Brand Offers Festive Discount | category lifestyle
+- Alternative headline: As Ever Introduces Sitewide Discount Ahead of Christmas Shopping Rush
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: gold treasury, reserves, economy, Pakistan, gold | hashtags: #GoldTreasury #Pakistan #Economy #Reserves
-- Scheduled: Mon 30 Nov, 03:30 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race
+- Supporting coverage: Geo News
+- Keywords: Meghan Markle, As Ever, discount, festive shopping, lifestyle brand | hashtags: #MeghanMarkle #AsEver #FestiveShopping #Lifestyle #Discount
+- Scheduled: Mon 30 Nov, 04:30 AM PKT
 - Caption:
 ```
-Experts are discussing the strategic necessity for Pakistan to establish a national gold treasury to strengthen reserves.
+Meghan Markle’s lifestyle brand has introduced a 25% sitewide discount to attract shoppers during the competitive festive season.
 
-A report by The Express Tribune discusses the proposition that Pakistan needs to establish a gold treasury to enhance financial security and bolster national economic reserves.
+Meghan Markle’s lifestyle brand, As Ever, has launched a 25% sitewide discount as part of its promotional strategy during the festive shopping season. While aiming to boost sales in a crowded market, the frequent discounts have sparked discussions among commentators regarding market competition.
 
-دی ایکسپریس ٹریبیون کی رپورٹ میں اس تجاویز پر بحث کی گئی ہے کہ مالیاتی تحفظ کو بڑھانے اور قومی معاشی ذخائر کو مضبوط کرنے کے لیے پاکستان کو سونے کا خزانہ قائم کرنے کی ضرورت ہے۔
+میگن مارکل کے لائف اسٹائل برانڈ 'ایز ایور' نے تہوار کے سیزن میں خریداروں کو راغب کرنے کے لیے پوری ویب سائٹ پر 25 فیصد رعایت کا اعلان کیا ہے۔ بازار کے شدید مسابقتی ماحول میں فروخت بڑھانے کے اس اقدام پر مبصرین نے مختلف تبصرے بھی کیے ہیں۔
 
-First reported by The Express Tribune
+First reported by Geo News.
 
-#GoldTreasury #Pakistan #Economy #Reserves
+#MeghanMarkle #AsEver #FestiveShopping #Lifestyle #Discount
 ```
 
-### Understanding the implications of the newly discussed 50km restriction  [NORMAL]
-- Poster: پچاس کلومیٹر کی پابندی کے اثرات کا جائزہ / 50km restriction implications | category other
-- Alternative headline: What does the 50km restriction mean for citizens?
+### Arsenal and Manchester City Play Out Controversial 2-2 Draw in EPL  [NORMAL]
+- Poster: آرسنل اور مانچسٹر سٹی کا میچ ڈرا، لیورپول کو بھی برتری نہ مل سکی / Arsenal and City Draw in EPL Thriller | category sports
+- Alternative headline: Title Rivals Arsenal and City Share Points After Late VAR Drama
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: 50km restriction, policy, travel, regulations | hashtags: #Restriction #Policy #News
-- Scheduled: Mon 30 Nov, 03:40 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl
+- Supporting coverage: Dawn Latest
+- Keywords: Premier League, Arsenal, Manchester City, Liverpool, Everton, draw | hashtags: #EPL #Arsenal #ManCity #PremierLeague #Football
+- Scheduled: Mon 30 Nov, 04:40 AM PKT
 - Caption:
 ```
-A fresh look at the newly reported 50km restriction and what it entails for affected individuals.
+Arsenal maintained their Premier League lead after a dramatic 2-2 draw against title rivals Manchester City, marred by late VAR decisions.
 
-The Express Tribune has highlighted discussions surrounding a 50km restriction, examining its potential impact and enforcement details.
+Arsenal retained a six-point lead at the top of the Premier League following a tense 2-2 draw with Manchester City, featuring a late VAR penalty decision. Elsewhere, Liverpool drew 1-1 with Everton in the Merseyside derby, while Brighton suffered a home defeat to Newcastle United.
 
-دی ایکسپریس ٹریبیون نے پچاس کلومیٹر کی پابندی کے حوالے سے جاری بحث اور اس کے ممکنہ اثرات پر روشنی ڈالی ہے۔
+ٹائٹل کے حریف مانچسٹر سٹی کے خلاف سنسنی خیز 2-2 سے میچ برابر ہونے کے بعد آرسنل نے پریمیئر لیگ میں اپنی چھ پوائنٹس کی برتری برقرار رکھی ہے۔ دریں اثنا، لیورپول نے ایورٹن کے خلاف ڈرا کھیلا جبکہ برائٹن کو نیوکاسل کے ہاتھوں شکست کا سامنا کرنا پڑا۔
 
-First reported by The Express Tribune
+First reported by Dawn Latest.
 
-#Restriction #Policy #News
-```
-
-### Nijaat, not quite: Examining the challenges in recent developments  [NORMAL]
-- Poster: نجات، ابھی پوری طرح نہیں! / Nijaat, not quite! | category other
-- Alternative headline: Why 'Nijaat' may not be complete just yet
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Nijaat, challenges, analysis, opinion | hashtags: #Nijaat #Analysis #Editorial
-- Scheduled: Mon 30 Nov, 03:50 AM PKT
-- Caption:
-```
-An insightful look into why recent relief or resolution efforts fall short of complete 'Nijaat'.
-
-A commentary piece by The Express Tribune titled 'Nijaat, not quite!' evaluates ongoing challenges and the limits of recent remedial measures.
-
-دی ایکسپریس ٹریبیون کے ایک اداریے میں 'نجات، ابھی پوری طرح نہیں!' کے عنوان سے جاری مسائل اور اصلاحی اقدامات کی خامیوں کا جائزہ لیا گیا ہے۔
-
-First reported by The Express Tribune
-
-#Nijaat #Analysis #Editorial
-```
-
-### Is Pakistan falling behind in the global artificial intelligence race?  [NORMAL]
-- Poster: مصنوعی ذہانت کی دوڑ میں پاکستان کیوں پیچھے رہ رہا ہے؟ / Falling behind in AI | category tech_ai
-- Alternative headline: Examining the factors behind lagging AI adoption and development
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: artificial intelligence, AI, technology, Pakistan, innovation | hashtags: #ArtificialIntelligence #AI #Pakistan #Tech
-- Scheduled: Mon 30 Nov, 04:00 AM PKT
-- Caption:
-```
-Experts warn that critical gaps in infrastructure and policy are causing Pakistan to fall behind in artificial intelligence.
-
-A report by The Express Tribune highlights concerns that Pakistan is falling behind in artificial intelligence advancements due to a lack of proper infrastructure and strategic focus.
-
-دی ایکسپریس ٹریبیون کی رپورٹ میں اس تشویش کا اظہار کیا گیا ہے کہ مناسب بنیادی ڈھانچے اور حکمت عملی کی کمی کی وجہ سے پاکستان مصنوعی ذہانت کی دوڑ میں پیچھے رہ رہا ہے۔
-
-First reported by The Express Tribune
-
-#ArtificialIntelligence #AI #Pakistan #Tech
+#EPL #Arsenal #ManCity #PremierLeague #Football
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 25
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -261,12 +212,7 @@ First reported by The Express Tribune
 - [published] normal | Pakistan Army troops given send-off for deployment to Saudi Arabia | Sun 29 Nov, 07:55 PM PKT
 - [published] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
 - [published] normal | PIA Plans Largest Aircraft Order in Pakistan's History | Sun 29 Nov, 09:15 PM PKT
-- [queued] normal | NCCIA Busts Online Beauty Products Fraud Network in Karachi | Sun 29 Nov, 09:25 PM PKT
-- [queued] normal | Israel's Eisenkot downplays unity government option after meeting Neta | Sun 29 Nov, 09:35 PM PKT
-- [queued] normal | Pakistan's Gill and Saudi partner capture Qatar junior doubles title | Sun 29 Nov, 09:45 PM PKT
-- [queued] normal | Fazl being moved to hospital as 'precautionary measure': Multan DC | Sun 29 Nov, 09:55 PM PKT
-- [queued] normal | Shahzaib, Rohail steer Pakistan A to 216 in Asia Cup final | Sun 29 Nov, 10:05 PM PKT
-- [queued] normal | Karachi's Lines Area tense after clash between STP and MQM workers | Sun 29 Nov, 10:19 PM PKT
+- [published] normal | Karachi's Lines Area tense after clash between STP and MQM workers | Sun 29 Nov, 10:19 PM PKT
 - [queued] normal | China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins re | Sun 29 Nov, 10:29 PM PKT
 - [queued] normal | Rising flour prices add to Punjab's escalating cost-of-living crisis | Sun 29 Nov, 10:39 PM PKT
 - [queued] normal | ISPR chief discusses national security and unity with IBA Karachi stud | Sun 29 Nov, 10:49 PM PKT
@@ -289,18 +235,19 @@ First reported by The Express Tribune
 - [queued] normal | Understanding the implications of the newly discussed 50km restriction | Mon 30 Nov, 03:40 AM PKT
 - [queued] normal | Nijaat, not quite: Examining the challenges in recent developments | Mon 30 Nov, 03:50 AM PKT
 - [queued] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
+- [queued] normal | Raphinha Hat-Trick Drives Barcelona to Massive Win Over Deportivo | Mon 30 Nov, 04:10 AM PKT
+- [queued] normal | Karachi Traffic Restored on Several Roads After Nationalist Party Rall | Mon 30 Nov, 04:20 AM PKT
+- [queued] normal | Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale | Mon 30 Nov, 04:30 AM PKT
+- [queued] normal | Arsenal and Manchester City Play Out Controversial 2-2 Draw in EPL | Mon 30 Nov, 04:40 AM PKT
 
 ## Publishing this run
-- Published 'PIA Plans Largest Aircraft Order in Pakistan's History'.
+- Published 'Karachi's Lines Area tense after clash between STP and MQM workers'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 4722 | output tokens: 2873
+- Calls: 3 | prompt tokens: 6283 | output tokens: 3180
 - Errors: 2
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
