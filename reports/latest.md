@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 03:42 PM PKT
+# News Hub report - Sun 29 Nov, 04:39 PM PKT
 
 ## Collection
-- New items this run: 101 | items in rolling pool: 407
-- Unique story clusters: 353 (duplicates merged: 54)
-- Clusters dropped as already published/queued: 26; unchanged since last analysis: 9
-- Items per outlet: UrduPoint 62, Geo News 5, The Express Tribune 4, ARY News 4, Dawn 4, Wired 4, Dunya News 3, Al Jazeera 3, samaa tv 2, Dawn Pakistan 2, The News International 1, Dawn Latest 1
+- New items this run: 91 | items in rolling pool: 466
+- Unique story clusters: 399 (duplicates merged: 67)
+- Clusters dropped as already published/queued: 30; unchanged since last analysis: 8
+- Items per outlet: UrduPoint 50, Geo News 8, ProPakistani 6, Al Jazeera 4, Wired 3, samaa tv 2, Dunya News 1, Dawn Pakistan 1, ARY News 1, شفق نيوز 1, News of Bahrain 1, Howl.Link 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,162 +24,139 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=77 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=78 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### PM Shehbaz calls for political unity and bitter decisions to end loans  [NORMAL]
-- Poster: بیرونی قرضوں سے جان چھڑانے کے لیے تلخ فیصلے کرنا ہوں گے، وزیراعظم / Must make bitter decisions to get rid of loans, says PM | category politics
-- Alternative headline: Prime Minister urges collective action to rid Pakistan of external debt
+### Punjab minister denies JUI-F chief Fazl's alleged detention  [NORMAL]
+- Poster: پنجاب حکومت نے فضل الرحمٰن کی گرفتاری کی تردید کر دی / Punjab minister denies Fazl's arrest | category politics
+- Alternative headline: Provincial minister rejects claims of Fazlur Rehman's arrest in Punjab
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans
-- Supporting coverage: Dawn Pakistan, Investify
-- Keywords: Shehbaz Sharif, loans, economy, political unity, subsidies, national security workshop | hashtags: #ShehbazSharif #PakistanEconomy #ForeignLoans #Islamabad #PoliticalUnity
-- Scheduled: Sun 29 Nov, 03:42 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazlNNl94X1JWNU5YSkM2bkJjeGxFVklBc0JWQi1CbFZYVmUzcjJTN1ZYSzRfNlBDazA3QTEtQURHRHYtQ0VkQjJBRWU3ZHRxWkxWZzd6d1JjUTVUQVdLU3hhenZNLU03NU9HSVVxeDlxMzZzOG12MDg4MkVtOUsyRGNLdmRUb1RSRlBueG5lVDd5ZU5URXJOQWFDMG9FNVZkNkxMRGxuSlJvUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazlNNl94X1JWNU5YSkM2bkJjeGxFVklBc0JWQi1CbFZYVmUzcjJTN1ZYSzRfNlBDazA3QTEtQURHRHYtQ0VkQjJBRWU3ZHRxWkxWZzd6d1JjUTVUQVdLU3hhenZNLU03NU9HSVVxeDlxMzZzOG12MDg4MkVtOUsyRGNLdmRUb1RSRlBueG5lVDd5ZU5URXJOQWFDMG9FNVZkNkxMRGxuSlJvUQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Fazlur Rehman, JUI-F, Punjab minister, detention claim, Lahore | hashtags: #FazlurRehman #JUIF #Punjab #PakistanPolitics
+- Scheduled: Sun 29 Nov, 04:42 PM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has urged the nation and political parties to make united, bitter decisions to rid Pakistan of external debt.
+A provincial minister has dismissed claims regarding the alleged detention of JUI-F chief Fazlur Rehman in Punjab.
 
-Addressing the National Security Workshop in Islamabad, Prime Minister Shehbaz Sharif called for political unity and tough decisions to overcome Pakistan's mounting external debt. He noted that subsidies and state-owned enterprise losses have historically impoverished the nation, stressing that collective action can steer the economy forward.
+A provincial minister in Punjab has officially denied the JUI-F's claims regarding the alleged detention of party chief Maulana Fazlur Rehman. The clarification comes amid discussions and legal pleas concerning security and movement restrictions in Lahore.
 
-اسلام آباد میں نیشنل سیکیورٹی ورکشاپ سے خطاب کرتے ہوئے وزیر اعظم شہباز شریف نے پاکستان کے بیرونی قرضوں سے نجات حاصل کرنے کے لیے سیاسی اتحاد اور سخت فیصلوں پر زور دیا۔ انہوں نے کہا کہ سبسڈی اور خسارے میں چلنے والے اداروں نے قوم کو نقصان پہنچایا ہے۔
+پنجاب کے ایک صوبائی وزیر نے جے یو آئی ف کے سربراہ مولانا فضل الرحمٰن کی مبینہ نظربندی کے دعوؤں کی تردید کی ہے۔ یہ وضاحت لاہور میں سیکیورٹی اور نقل و حرکت کی پابندیوں کے حوالے سے سامنے آنے والی اطلاعات کے بعد دی گئی ہے۔
 
-First reported by Dawn Pakistan; also reported by Investify.
+First reported by Dawn
 
-#ShehbazSharif #PakistanEconomy #ForeignLoans #Islamabad #PoliticalUnity
+#FazlurRehman #JUIF #Punjab #PakistanPolitics
 ```
 
-### Pakistan Shaheens elect to bat first against Sri Lanka A in final  [NORMAL]
-- Poster: پاکستان شاہینز کا سری لنکا اے کے خلاف فائنل میں پہلے بیٹنگ کا فیصلہ / Pakistan Shaheens elect to bat first in Asia Cup final | category sports
-- Alternative headline: Defending champions win toss and choose to bat in Asia Cup Rising Stars final
+### Pakistan seeks tariff financing to curb electricity prices  [NORMAL]
+- Poster: بجلی کی قیمتیں کم کرنے کیلئے ٹیرف فنانسنگ کی تلاش / Pakistan seeks tariff financing for power prices | category politics
+- Alternative headline: Energy minister says Pakistan pursuing tariff financing to lower power costs
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693099-pakistan-shaheens-elect-to-bat-first-against-sri-lanka-a-in-asia-cup-rising-stars-final | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693099-pakistan-shaheens-elect-to-bat-first-against-sri-lanka-a-in-asia-cup-rising-stars-final
-- Supporting coverage: Geo News, Geo News, The Express Tribune, Dawn Latest, Dawn
-- Keywords: Pakistan Shaheens, Sri Lanka A, Asia Cup Rising Stars, final, cricket, toss | hashtags: #PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Final
-- Scheduled: Sun 29 Nov, 03:52 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxQWThmQklBRkQxdkVSQTBtWUhpZE40R3pGb0lJQXRwUm91SlYya1EzeFNOU0FQMHo4Q19VTEJNS18za0EtZXl4TEcxVjk5QTdhM3kzT2FOdGswVnlTNzJaVzJQRnN3ODZUbWhPclJxVDFaNlI3RUVjVjMzNlpHdnFDQlZMdXdJYkRZb0RCUEd4dHpvZHpiVUp2Vk9SR2hLZjVOODc5M25FZ3V5alNHZWg0Uw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxQWThmQklBRkQxdkVSQTBtWUhpZE40R3pGb0lJQXRwUm91SlYya1EzeFNOU0FQMHo4Q19VTEJNS18za0EtZXl4TEcxVjk5QTdhM3kzT2FOdGswVnlTNzJaVzJQRnN3ODZUbWhPclJxVDFaNlI3RUVjVjMzNlpHdnFDQlZMdXdJYkRZb0RCUEd4dHpvZHpiVUp2Vk9SR2hLZjVOODc5M25FZ3V5alNHZWg0Uw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: electricity prices, tariff financing, energy minister, Pakistan, power sector | hashtags: #ElectricityPrices #EnergyMinister #PakistanEconomy #PowerSector
+- Scheduled: Sun 29 Nov, 04:52 PM PKT
 - Caption:
 ```
-Defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the ACC Men's Asia Cup Rising Stars final.
+The energy minister has announced that Pakistan is actively seeking tariff financing solutions to help curb soaring electricity prices.
 
-Defending champions Pakistan Shaheens won the toss and chose to bat first against Sri Lanka A in the final of the ACC Men's Asia Cup Rising Stars 2026 at West End Park International Cricket Stadium. Both teams entered the match unchanged from their semi-final victories.
+Pakistan is seeking tariff financing options in a bid to curb rising electricity prices, according to the energy minister. The measure is part of ongoing efforts to manage the country's energy sector financial challenges and provide relief to consumers.
 
-ڈفینڈنگ چیمپئن پاکستان شاہینز نے اے سی سی مینز ایشیا کپ رائزنگ سٹارز کے فائنل میں سری لنکا اے کے خلاف ٹاس جیت کر پہلے بیٹنگ کرنے کا فیصلہ کیا۔ دونوں ٹیمیں اپنے سیمی فائنل والے اسکواڈ کے ساتھ میدان میں اتری ہیں۔
+وفاقی وزیر توانائی کے مطابق پاکستان بجلی کی بڑھتی ہوئی قیمتوں پر قابو پانے کے لیے ٹیرف فنانسنگ کے ذرائع تلاش کر رہا ہے۔ یہ اقدام ملک کے توانائی کے شعبے کے مالیاتی چیلنجوں سے نمٹنے اور صارفین کو ریلیف فراہم کرنے کی کوششوں کا حصہ ہے۔
 
-First reported by Geo News; also reported by Dawn and The Express Tribune.
+First reported by The Express Tribune
 
-#PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Final
+#ElectricityPrices #EnergyMinister #PakistanEconomy #PowerSector
 ```
 
-### Trilateral defence pact is not against any country, says PM Shehbaz  [NORMAL]
-- Poster: سہ فریقی دفاعی معاہدہ کسی ملک کے خلاف نہیں، وزیراعظم شہباز شریف / Trilateral defence pact against no country: PM Shehbaz | category politics
-- Alternative headline: PM Shehbaz clarifies that trilateral defence agreement targets no nation
+### Bangladeshi journalists visit Dunya Media Group head office in Lahore  [NORMAL]
+- Poster: بنگلہ دیشی صحافیوں کا دنیا میڈیا گروپ کے دورہ لاہور / Bangladeshi journalists visit Dunya Media | category other
+- Alternative headline: Delegation of journalists from Bangladesh tours Dunya Media Group office
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlaYjNQMkdWZm9Qc0w2WVdLc1Y0NmtuR2ZKZEs1SDM5MWlqWUNaTmJlS0pJOHVGYlNQdEozZFA2S2ljNTd0MU5LaV9vWERQOENwS012dTNvQWFsM0haSV9Od2gzZGY2UG1xZFBGY0QwbGZOWW1oWXVhU24ta28xMExiSjAwc0VNMVVlZWwybEF0TmhqS2hBWmVPd0UyRjQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlaYjNQMkdWZm9Qc0w2WVdLc1Y0NmtuR2ZKZEs1SDM5MWlqWUNaTmJlS0pJOHVGYlNQdEozZFA2S2ljNTd0MU5LaV9vWERQOENwS012dTNvQWFsM0haSV9Od2gzZGY2UG1xZFBGY0QwbGZOWW1oWXVhU24ta28xMExiSjAwc0VNMVVlZWwybEF0TmhqS2hBWmVPd0UyRjQ?oc=5
-- Supporting coverage: samaa tv
-- Keywords: trilateral defence pact, Shehbaz Sharif, defence, foreign policy, pact | hashtags: #ShehbazSharif #DefencePact #ForeignPolicy #Pakistan
-- Scheduled: Sun 29 Nov, 04:02 PM PKT
-- Caption:
-```
-Prime Minister Shehbaz Sharif has clarified that the newly discussed trilateral defence pact is not directed against any particular country.
-
-Prime Minister Shehbaz Sharif stated that the trilateral defence pact is not against any country, addressing regional and international diplomatic contexts surrounding Pakistan's foreign policy and security arrangements.
-
-وزیر اعظم شہباز شریف نے واضح کیا ہے کہ سہ فریقی دفاعی معاہدہ کسی بھی ملک کے خلاف نہیں ہے۔
-
-First reported by samaa tv.
-
-#ShehbazSharif #DefencePact #ForeignPolicy #Pakistan
-```
-
-### DG ISPR visits IBA Karachi for special session with students and faculty  [NORMAL]
-- Poster: ڈی جی آئی ایس پی آر کا دورہ آئی بی اے کراچی، طلبا اور فیکلٹی سے سیشن / DG ISPR visits IBA Karachi for interactive session | category security
-- Alternative headline: Director General ISPR interacts with IBA Karachi students and faculty members
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlRzNmx3cElpWHNBckV6d0oydEgzbXVNd2NBVkNNYTJ6eXF2WnlrajlubEpMejBRcWhVbG1xQmdKRlR2SjdHVFMxc2t3dzRVbU9sR3hZU0g3a3pGa3hWWm5jT1VsTFBfRXB6d1QzVWhhRm1uT0NSVXVTV3NhZzAtXzVoOHFoRFphR1BpWEdONGRCTFk3ZTgzRUFPYlc4bnJPRWVBRG55eDNpeG5FQnBSVHdBalQwa2w5UjhkSE84X3NMWENDSUpXWFI5ZF82YldjdXk0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlRzNmx3cElpWHNBckV6d0oydEgzbXVNd2NBVkNNYTJ6eXF2WnlrajlubEpMejBRcWhVbG1xQmdKRlR2SjdHVFMxc2t3dzRVbU9sR3hZU0g3a3pGa3hWWm5jT1VsTFBfRXB6d1QzVWhhRm1uT0NSVXVTV3NhZzAtXzVoOHFoRFphR1BpWEdONGRCTFk3ZTgzRUFPYlc4bnJPRWVBRG55eDNpeG5FQnBSVHdBalQwa2w5UjhkSE84X3NMWENDSUpXWFI5ZF82YldjdXk0?oc=5
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi6AFBVV95cUxObDg3LXV5MXpTVVNULWRibWItQ01LbjJOWmdneEdIcHdsdnBDSERNcV9xT3R5d3hLbmJVY3Jfd0ZKN0lpRTUyd1V2RUVpTGd3YV9MdnlNWUV5VWU5Z3plLUtOOVFQRWw0OEFZLWR3VkRENU0weWhGNmxRdDAxcHhkMTRhV2ZGNkwzTUFpQmdlZFdqcUdUNzl3NGFnMzhKN0VCWS1uSVhjUGFUVThDalAyQV9hZ1JGQldtZFMyenFUNEhISTZVbFY2QVF1YmcxMkI1Uno2WnVXa2twLUFLdW9EZU1yMkF5V2Q4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi6AFBVV95cUxObDg3LXV5MXpTVVNULWRibWItQ01LbjJOWmdneEdIcHdsdnBDSERNcV9xT3R5d3hLbmJVY3Jfd0ZKN0lpRTUyd1V2RUVpTGd3YV9MdnlNWUV5VWU5Z3plLUtOOVFQRWw0OEFZLWR3VkRENU0weWhGNmxRdDAxcHhkMTRhV2ZGNkwzTUFpQmdlZFdqcUdUNzl3NGFnMzhKN0VCWS1uSVhjUGFUVThDalAyQV9hZ1JGQldtZFMyenFUNEhISTZVbFY2QVF1YmcxMkI1Uno2WnVXa2twLUFLdW9EZU1yMkF5V2Q4?oc=5
 - Supporting coverage: Dunya News
-- Keywords: DG ISPR, IBA Karachi, students, faculty, special session | hashtags: #DGISPR #IBAKarachi #Karachi #Students #PakistanArmy
-- Scheduled: Sun 29 Nov, 04:12 PM PKT
+- Keywords: Bangladeshi journalists, Dunya Media Group, Lahore, media visit | hashtags: #DunyaNews #Lahore #Journalists #Media
+- Scheduled: Sun 29 Nov, 05:02 PM PKT
 - Caption:
 ```
-DG ISPR visited IBA Karachi to hold a special interactive session with university students and faculty members.
+A delegation of Bangladeshi journalists recently visited the Dunya Media Group head office in Lahore.
 
-Director General of the Inter-Services Public Relations (ISPR) visited IBA Karachi, where he engaged in a special session with students and faculty members, discussing important national and educational themes.
+A delegation of journalists from Bangladesh visited the head office of Dunya Media Group in Lahore. The visit included discussions on media operations and professional cooperation between journalists from both regions.
 
-ڈی جی آئی ایس پی آر نے انسدادِ دہشت گردی اور تعلیمی رابطوں کے سلسلے میں آئی بی اے کراچی کا دورہ کیا اور طلبا و فیکلٹی سے خصوصی سیشن کیا۔
+بنگلہ دیش سے تعلق رکھنے والے صحافیوں کے ایک وفد نے لاہور میں دنیا میڈیا گروپ کے ہیڈ آفس کا دورہ کیا۔ دورے کے دوران دونوں خطوں کے صحافیوں کے درمیان میڈیا کے امور اور پیشہ ورانہ تعاون پر تبادلہ خیال کیا گیا۔
 
-First reported by Dunya News.
+First reported by Dunya News
 
-#DGISPR #IBAKarachi #Karachi #Students #PakistanArmy
+#DunyaNews #Lahore #Journalists #Media
 ```
 
-### Political realignments in Punjab brew amid discussions over new provinces  [NORMAL]
-- Poster: نئے صوبوں پر ریفرنڈم کی گہما گہمی، پنجاب میں سیاسی جوڑ توڑ جاری / Political realignments and new province talks underway in Punjab | category politics
-- Alternative headline: Inside story of Punjab political developments and potential referendum
+### PM Shehbaz urges national unity and tough choices to beat debt  [NORMAL]
+- Poster: قرضوں کے خاتمے کیلئے قومی اتحاد اور سخت فیصلوں کی ضرورت ہے: وزیراعظم / PM Shehbaz urges unity to overcome debt | category politics
+- Alternative headline: Prime Minister calls for collective commitment to overcome country's debt burden
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/referendum-on-new-provinces-inside-story-of-political-developments-in-punjab | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/referendum-on-new-provinces-inside-story-of-political-developments-in-punjab
-- Supporting coverage: ARY News
-- Keywords: new provinces, Punjab, referendum, political realignments, Asif Ali Zardari, Lahore | hashtags: #NewProvinces #PunjabPolitics #Referendum #AsifAliZardari #Lahore
-- Scheduled: Sun 29 Nov, 04:22 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693104-pm-shehbaz-urges-unity-tough-choices-to-overcome-debt-burden | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693104-pm-shehbaz-urges-unity-tough-choices-to-overcome-debt-burden
+- Supporting coverage: Geo News, Geo News
+- Keywords: Shehbaz Sharif, national debt, tough choices, National Security Workshop, Pakistan economy | hashtags: #ShehbazSharif #PakistanEconomy #NationalUnity #Islamabad
+- Scheduled: Sun 29 Nov, 05:12 PM PKT
 - Caption:
 ```
-Political realignments and discussions over a potential referendum for new provinces are reportedly intensifying across Punjab.
+Prime Minister Shehbaz Sharif has called for national unity and difficult decisions to free Pakistan from its mounting debt burden.
 
-Preparations for a new political realignment in Punjab are underway amid discussions surrounding a possible referendum. Recent high-level meetings involving President Asif Ali Zardari, Interior Minister Mohsin Naqvi, and PML-Q President Chaudhry Shujaat Hussain have brought Lahore to the center of intense political activity.
+Prime Minister Shehbaz Sharif stressed the need for national unity and tough economic decisions during an address in Islamabad. He highlighted that growing debt, subsidies funded by taxpayers, and losses in state-owned enterprises require collective political and social resolve to achieve self-reliance.
 
-نئے صوبوں کے قیام اور ممکنہ ریفرنڈم کے حوالے سے پنجاب میں سیاسی سرگرمیاں تیز ہو گئی ہیں۔ صدر آصف علی زرداری، وزیر داخلہ محسن نقوی اور چوہدری شجاعت حسین کی ملاقاتوں کو اس پس منظر میں اہم سمجھا جا رہا ہے۔
+وزیراعظم شہباز شریف نے اسلام آباد میں ایک خطاب کے دوران قومی اتحاد اور مشکل اقتصادی فیصلوں پر زور دیا۔ انہوں نے واضح کیا کہ بڑھتے ہوئے قرضوں، ٹیکس دہندگان کی رقم سے دی جانے والی سبسڈی اور سرکاری اداروں کے خسارے سے نمٹنے کے لیے اجتماعی عزم کی ضرورت ہے۔
 
-First reported by ARY News.
+First reported by Geo News
 
-#NewProvinces #PunjabPolitics #Referendum #AsifAliZardari #Lahore
+#ShehbazSharif #PakistanEconomy #NationalUnity #Islamabad
 ```
 
-### PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth  [NORMAL]
-- Poster: معیشت مستحکم ہو رہی ہے، 6 فیصد جی ڈی پی ترقی کا ہدف ہے، وزیراعظم / Economy stabilising, targeting 6% GDP growth: PM Shehbaz | category economy
-- Alternative headline: Economy moving toward stability as PM Shehbaz sets ambitious growth target
+### Karachi traffic update: key road closures and alternative routes issued  [NORMAL]
+- Poster: کراچی میں ٹریفک کی صورتحال اور متبادل راستوں کا اعلان / Karachi traffic update: closures and routes | category other
+- Alternative headline: Karachi traffic police announce route diversions and closures for commuters
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pm-shehbaz-sharif-says-pakistans-economy-is-stabilising-targets-6-gdp-growth | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pm-shehbaz-sharif-says-pakistans-economy-is-stabilising-targets-6-gdp-growth
+- Original source: published_report - ARY News https://arynews.tv/karachi-traffic-update-for-nov-29 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/karachi-traffic-update-for-nov-29
 - Supporting coverage: ARY News
-- Keywords: GDP growth, Shehbaz Sharif, economy, stabilisation, utility stores, IMF | hashtags: #ShehbazSharif #PakistanEconomy #GDPGrowth #IMF #Islamabad
-- Scheduled: Sun 29 Nov, 04:32 PM PKT
+- Keywords: Karachi traffic, road closures, alternative routes, traffic police, Shahrah-e-Faisal | hashtags: #KarachiTraffic #TrafficUpdate #Karachi #ARYNews
+- Scheduled: Sun 29 Nov, 05:22 PM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has stated that Pakistan's economy is gradually stabilising and set a target for robust GDP growth.
+Karachi traffic police have issued key road closures and alternative routes for commuters across the city.
 
-Prime Minister Shehbaz Sharif stated that Pakistan's economy is gradually stabilising, expressing confidence in achieving a 6% GDP growth target. Speaking at the National Security Workshop, he highlighted tax compliance by the salaried class and noted that closing loss-making utility stores saved billions.
+Karachi traffic police have released updates regarding road closures near Bismillah Roundabout, Sarawan Hotel, and Rex Centre, directing commuters toward alternative routes. Citizens traveling to the airport or arriving from Hyderabad have been advised to use Shahrah-e-Faisal.
 
-وزیر اعظم شہباز شریف نے کہا ہے کہ پاکستان کی معیشت بتدریج مستحکم ہو رہی ہے اور حکومت کا ہدف 6 فیصد جی ڈی پی ترقی حاصل کرنا ہے۔ نیشنل سیکیورٹی ورکشاپ سے خطاب کرتے ہوئے انہوں نے معاشی بہتری اور یوٹیلیٹی سٹورز کی بندش سے اربوں کی بچت کا ذکر کیا۔
+کراچی ٹریفک پولیس نے بسم اللہ چوک، ساروان ہوٹل اور ریکس سینٹر کے قریب سڑکوں کی بندش اور متبادل راستوں کے حوالے سے اپ ڈیٹ جاری کی ہے۔ ہوائی اڈے جانے والے یا حیدرآباد سے آنے والے مسافروں کو شاہراہ فیصل استعمال کرنے کا مشورہ دیا گیا ہے۔
 
-First reported by ARY News.
+First reported by ARY News
 
-#ShehbazSharif #PakistanEconomy #GDPGrowth #IMF #Islamabad
+#KarachiTraffic #TrafficUpdate #Karachi #ARYNews
 ```
 
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 17 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 18 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 26
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -248,11 +225,7 @@ First reported by ARY News.
 - [published] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
 - [published] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
 - [published] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
-- [queued] normal | Sindh CM Murad invites Bohra community to invest in industrial partner | Sun 29 Nov, 09:55 AM PKT
-- [queued] normal | Peshawar police claim breakthrough in identifying killers of Nadra off | Sun 29 Nov, 10:05 AM PKT
-- [queued] normal | Rawalpindi SHO and SI arrested for extorting Rs4m from drug trafficker | Sun 29 Nov, 10:15 AM PKT
-- [queued] normal | Stakeholders fear new Sindh medical council may disrupt nationwide doc | Sun 29 Nov, 10:25 AM PKT
-- [queued] normal | Iran Army Reports US Drone Strike On Fishing Boat | Sun 29 Nov, 11:34 AM PKT
+- [published] normal | Iran Army Reports US Drone Strike On Fishing Boat | Sun 29 Nov, 11:34 AM PKT
 - [queued] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
 - [queued] normal | Division Persists In Sindh Assembly Over Demand For New Provinces | Sun 29 Nov, 11:54 AM PKT
 - [queued] normal | Three Killed, Six Injured In Karachi Northern Bypass Collision | Sun 29 Nov, 12:04 PM PKT
@@ -276,15 +249,17 @@ First reported by ARY News.
 - [queued] normal | DG ISPR visits IBA Karachi for special session with students and facul | Sun 29 Nov, 04:12 PM PKT
 - [queued] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
 - [queued] normal | PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth | Sun 29 Nov, 04:32 PM PKT
+- [queued] normal | Punjab minister denies JUI-F chief Fazl's alleged detention | Sun 29 Nov, 04:42 PM PKT
+- [queued] normal | Pakistan seeks tariff financing to curb electricity prices | Sun 29 Nov, 04:52 PM PKT
+- [queued] normal | Bangladeshi journalists visit Dunya Media Group head office in Lahore | Sun 29 Nov, 05:02 PM PKT
+- [queued] normal | PM Shehbaz urges national unity and tough choices to beat debt | Sun 29 Nov, 05:12 PM PKT
+- [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
 
 ## Publishing this run
-- Published 'Iran reportedly used Starlink in attacks against US forces, Washington Post reveals'.
+- Published 'Iran Army Reports US Drone Strike On Fishing Boat'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 9211 | output tokens: 3416
+- Calls: 3 | prompt tokens: 6237 | output tokens: 2761
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
