@@ -206678,7 +206678,378 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6c65939a7912f2b09548f321",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T08:46:25+00:00",
+      "last_update": "2026-11-29T08:46:25+00:00",
+      "event": "Pakistan hockey's Azlan Shah flop sparks calls for accountability",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accountability",
+        "azlan",
+        "calls",
+        "express",
+        "flop",
+        "for",
+        "hockey",
+        "pakistan",
+        "shah",
+        "sparks",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan hockey's Azlan Shah flop sparks calls for accountability The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2tfWGx4LU9IYXozX2ZxVE9IVTZGOGhTRE1EQXByWnktLWkxaHkzS0VUWnhGNE9FR3FfUUNrVFpHY1BYNGxOQzFaMEVqTENrV1J1Sms5S2dDYmo5QjZVdnlORGZIQnJfaGxSY0FlMUMzUmlfaHBVVmlTYkpVOXAxeXc1bjEtMHJ1bU9kTDgzODFpQko1cFZsRjlvU0V0S0VsLVdr0gGrAUFVX3lxTE9kN0lZdktaYjREWTc2ZjNYNDRVem9LUEhYSWdaQ1BOc1d2aDB5d2w3ZThDb3Z2dUlzd0RpcXJwOGhvYWRGSHVReHFlN3lIdXRXdXBtelBLbkpvaXhrd2Q3YzZ0YUZPX1J0cVFpNVBseHV4UUJ4UDFWX2ZjRXM2MUY5M29KNUhlaTZzR0JnNUlzOUx3UVgwUnJoa01ueXBfNm5nUnpvbUx0YmFYZw?oc=5",
+          "published_at": "2026-11-29T08:46:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2tfWGx4LU9IYXozX2ZxVE9IVTZGOGhTRE1EQXByWnktLWkxaHkzS0VUWnhGNE9FR3FfUUNrVFpHY1BYNGxOQzFaMEVqTENrV1J1Sms5S2dDYmo5QjZVdnlORGZIQnJfaGxSY0FlMUMzUmlfaHBVVmlTYkpVOXAxeXc1bjEtMHJ1bU9kTDgzODFpQko1cFZsRjlvU0V0S0VsLVdr0gGrAUFVX3lxTE9kN0lZdktaYjREWTc2ZjNYNDRVem9LUEhYSWdaQ1BOc1d2aDB5d2w3ZThDb3Z2dUlzd0RpcXJwOGhvYWRGSHVReHFlN3lIdXRXdXBtelBLbkpvaXhrd2Q3YzZ0YUZPX1J0cVFpNVBseHV4UUJ4UDFWX2ZjRXM2MUY5M29KNUhlaTZzR0JnNUlzOUx3UVgwUnJoa01ueXBfNm5nUnpvbUx0YmFYZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "081ca0db1b5bf7fb90414177",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:36:00+00:00",
+      "last_update": "2026-11-29T09:36:00+00:00",
+      "event": "Scarlett Thomas signs Sony Music deal after making bold education decision",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "bold",
+        "deal",
+        "decision",
+        "education",
+        "geo",
+        "making",
+        "music",
+        "news",
+        "scarlett",
+        "signs",
+        "sony",
+        "thomas"
+      ],
+      "source_excerpt": "Scarlett Thomas signs Sony Music deal after making bold education decision Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KcHBCMnBDLTRTWEZzZGlVbFVuaHNzeFQ3MmRNRTktd1JzNXVtczN2UnpUUDl5eDEzcGxZMmREZkMyNW5rSDJmY0J3?oc=5",
+          "published_at": "2026-11-29T09:36:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693092-s",
+          "published_at": "2026-11-29T09:36:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KcHBCMnBDLTRTWEZzZGlVbFVuaHNzeFQ3MmRNRTktd1JzNXVtczN2UnpUUDl5eDEzcGxZMmREZkMyNW5rSDJmY0J3?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea86208db4ef6829701482e3",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:00:00+00:00",
+      "last_update": "2026-11-29T09:00:00+00:00",
+      "event": "Atif Aslam changes ‘Tere Liye’ lyrics during Dubai concert",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aslam",
+        "atif",
+        "changes",
+        "concert",
+        "dubai",
+        "during",
+        "liye",
+        "lyrics",
+        "samaa",
+        "tere"
+      ],
+      "source_excerpt": "Atif Aslam changes ‘Tere Liye’ lyrics during Dubai concert samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnQ2Zk9WR290dFBrZFFjb2hvcU5uVmk5ZDJ0QWFFcFZQRlRJc0tFZTlidnRGdVN6Nll6bzByZzd4ZTcyTk4wU3ZUR0FXSHV5ZXRhcG45NU1vSmFEYXpaQnZtWHdHa2VzLVZfU3U0bXZKNGlrVWRCaUQ4SjJTdEREOUkxWUpJYm9kLTNnaGhyRFA3Zw?oc=5",
+          "published_at": "2026-11-29T09:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnQ2Zk9WR290dFBrZFFjb2hvcU5uVmk5ZDJ0QWFFcFZQRlRJc0tFZTlidnRGdVN6Nll6bzByZzd4ZTcyTk4wU3ZUR0FXSHV5ZXRhcG45NU1vSmFEYXpaQnZtWHdHa2VzLVZfU3U0bXZKNGlrVWRCaUQ4SjJTdEREOUkxWUpJYm9kLTNnaGhyRFA3Zw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7c5c864f1affd7e2128baa7",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:35:00+00:00",
+      "last_update": "2026-11-29T09:35:00+00:00",
+      "event": "Duchess Sophie takes chance as Prince Edward set to leave for key mission",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "amid",
+        "and",
+        "announcement",
+        "benefitted",
+        "buckingham",
+        "busy",
+        "chance",
+        "couple",
+        "duchess",
+        "edward",
+        "especially",
+        "few",
+        "for",
+        "from",
+        "given",
+        "good",
+        "have",
+        "key",
+        "leave",
+        "may",
+        "mission",
+        "official",
+        "palace",
+        "prince",
+        "role",
+        "schedules",
+        "seemed",
+        "set",
+        "sophie",
+        "spirits",
+        "takes",
+        "the",
+        "their"
+      ],
+      "source_excerpt": "Duchess Sophie takes chance as Prince Edward set to leave for key mission Prince Edward and Duchess Sophie may have benefitted from their official role amid their busy schedules. The couple seemed in good spirits given especially after the announcement from Buckingham Palace a few...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693097-duchess-sophie-takes-chance-as-prince-edward-set-to-leave-for-key-mission",
+          "published_at": "2026-11-29T09:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693097-duchess-sophie-takes-chance-as-prince-edward-set-to-leave-for-key-mission",
+        "publisher_url": "https://www.geo.tv/latest/693097-duchess-sophie-takes-chance-as-prince-edward-set-to-leave-for-key-mission",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "11a5354f14372a00ab0f02b1",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:14:56+00:00",
+      "last_update": "2026-11-29T09:14:56+00:00",
+      "event": "Israel leadership rivals to meet for coalition talks",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "coalition",
+        "for",
+        "israel",
+        "leadership",
+        "meet",
+        "rivals",
+        "talks"
+      ],
+      "source_excerpt": "Israel leadership rivals to meet for coalition talks",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/israel-leadership-rivals-meet-coalition-talks",
+          "published_at": "2026-11-29T09:14:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/israel-leadership-rivals-meet-coalition-talks",
+        "publisher_url": "https://arynews.tv/israel-leadership-rivals-meet-coalition-talks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1d0b6649f75f1f1be4c89c49",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:11:34+00:00",
+      "last_update": "2026-11-29T09:11:34+00:00",
+      "event": "Saad Rafique denies launching new political party",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "denies",
+        "launching",
+        "new",
+        "party",
+        "political",
+        "rafique",
+        "saad"
+      ],
+      "source_excerpt": "Saad Rafique denies launching new political party",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/saad-rafique-denies-launching-new-political-party",
+          "published_at": "2026-11-29T09:11:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/saad-rafique-denies-launching-new-political-party",
+        "publisher_url": "https://arynews.tv/saad-rafique-denies-launching-new-political-party",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f7410df6e49bdcfd202009cc",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T09:08:26+00:00",
+      "last_update": "2026-11-29T09:08:26+00:00",
+      "event": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dozens",
+        "kayah",
+        "kill",
+        "military",
+        "myanmar",
+        "rakhine",
+        "residents",
+        "say",
+        "states",
+        "strikes"
+      ],
+      "source_excerpt": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
+          "published_at": "2026-11-29T09:08:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
+        "publisher_url": "https://arynews.tv/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43f18a9e078293b4eca446f3",
+      "remembered_at": "2026-11-29T09:42:28.823293+00:00",
+      "event_date": "2026-11-29T08:39:43+00:00",
+      "last_update": "2026-11-29T08:39:43+00:00",
+      "event": "Yemeni ministry accuses Houthis of killing dozens of civilians",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accuses",
+        "civilians",
+        "dawn",
+        "dozens",
+        "houthis",
+        "killing",
+        "ministry",
+        "yemeni"
+      ],
+      "source_excerpt": "Yemeni ministry accuses Houthis of killing dozens of civilians Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTBBYU5jOWQwODY0aTQ5cjJld0xrT2dTbGhPaDNBSDh5MDQwNi1JWjQxcGFseVpweTFReUlPNG9PSFRURFdsdHk0RDVMbWtGcWFReFEwN0tUbGNvZnYwMUl3RC1lQ3V3anlrdEs0SEhxQU1HMzNWaVRxVC1TZ0NRZTFFdGlISVhLZ2tkUUlsdlMzRTZEY1NqMjU2c0w?oc=5",
+          "published_at": "2026-11-29T08:39:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTBBYU5jOWQwODY0aTQ5cjJld0xrT2dTbGhPaDNBSDh5MDQwNi1JWjQxcGFseVpweTFReUlPNG9PSFRURFdsdHk0RDVMbWtGcWFReFEwN0tUbGNvZnYwMUl3RC1lQ3V3anlrdEs0SEhxQU1HMzNWaVRxVC1TZ0NRZTFFdGlISVhLZ2tkUUlsdlMzRTZEY1NqMjU2c0w?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T08:48:53.354270+00:00"
+  "updated_at": "2026-11-29T09:42:28.823293+00:00"
 }
