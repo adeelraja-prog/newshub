@@ -1989,7 +1989,7 @@ def publish_one(queue, state, item, t0):
             story_id = post_facebook_photo_story(story_path)
             story_status = "published"
         elif is_link_item:
-            story_status = "not_applicable_youtube_link"
+            story_status = "not_applicable_social_link"
         else:
             story_status = "missing_story_asset"
             print("[facebook-story] no vertical Story export found")
@@ -2046,8 +2046,11 @@ def build_report(info):
                            ("viral", "Top 5 most viral (editorial estimate, not measured)")):
             L.append(f"## {title}")
             for s in info["lists"][key]:
-                L.append(f"- {s['event']} | imp {s['importance']} | trend {s['trend_score']} ({s['trend_basis']}) | "
-                         f"viral~{s['viral_potential']} | conf {s['confidence']} | urgency {s['urgency']}")
+                if s.get("direct_source") or s.get("editorial_lane") == "publisher_fast_lane":
+                    L.append(f"- {s['event']} | trusted publisher fast lane; AI score not applied")
+                else:
+                    L.append(f"- {s['event']} | imp {s['importance']} | trend {s['trend_score']} ({s['trend_basis']}) | "
+                             f"viral~{s['viral_potential']} | conf {s['confidence']} | urgency {s['urgency']}")
             L.append("")
     if SOURCE_HEALTH:
         active = sum(1 for _, status, count, bozo in SOURCE_HEALTH if status == 200 and count > 0 and not bozo)
