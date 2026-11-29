@@ -50,6 +50,7 @@ PKT = timezone(timedelta(hours=5))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; NewsHubBot/2.0)"}
 STATE_DIR = env_dir = os.getenv("STATE_DIR", ".").strip() or "."   # the workflow keeps saved memory on its own branch
 STATE_FILE, QUEUE_FILE = os.path.join(STATE_DIR, "state.json"), os.path.join(STATE_DIR, "queue.json")
+REVIEW_ARCHIVE_FILE = os.path.join(STATE_DIR, "review_archive.json")
 POSTER_DIR = "posters"
 CATEGORIES = ["politics", "economy", "security", "sports", "world", "courts", "disaster", "health",
               "tech", "tech_ai", "tech_gadgets", "tech_mobile", "tech_laptop", "tech_apps",
@@ -1534,10 +1535,10 @@ def write_posts(stories, size=8):
 
 
 def youtube_step(state, queue, t0):
-    """Check the official channel feeds every eight hours; never backfill old uploads."""
+    """Check public RSS feeds for all configured channels every newsroom cycle; never backfill old uploads."""
     info = {"checked": 0, "new": [], "errors": [], "seeded": 0, "skipped": False}
     last_check = state.get("yt_last_checked")
-    if valid_timestamp(last_check) and t0 - parse(last_check) < timedelta(hours=8):
+    if valid_timestamp(last_check) and t0 - parse(last_check) < timedelta(minutes=10):
         info["skipped"] = True
         return info
     try:
@@ -1716,9 +1717,9 @@ def enqueue(queue, story, w, caption, t0):
     return item
 
 
-def housekeeping(queue, t0):
-    # Never silently discard a queued story. Once its planned slot is too old,
-    # move it to a time-bounded review archive instead of publishing it late.
+def housekeeping(queue, t0, review_archive=None):
+    """Expire overdue items out of the live queue; preserve an audit copy separately."""
+    archive = review_archive if isinstance(review_archive, list) else []
     for it in queue["items"]:
         if it["status"] == "queued":
             ttl = 3 if it.get("type") == "engage" else {"breaking": 3, "high": 6, "promo": 24}.get(it["priority"], QUEUE_TTL_H)
@@ -1726,20 +1727,27 @@ def housekeeping(queue, t0):
                 it["status"] = "needs_review"
                 it["needs_review_at"] = iso(t0)
                 it["review_reason"] = "Scheduled slot passed; retained for editorial review, not published or deleted."
-    # Keep recent review items for audit, but do not let weeks of expired queue rows
-    # accumulate forever. The bot-data branch and run artifacts retain older history.
-    cutoff = t0 - timedelta(days=3)
-    queue["items"] = [i for i in queue["items"]
-                      if parse(i["created"]) > cutoff or i["status"] == "queued"
-                      or (i["status"] == "needs_review" and valid_timestamp(i.get("needs_review_at"))
-                          and parse(i["needs_review_at"]) > cutoff)]
-    # Keep a bounded review archive in the active queue file; older review rows
-    # remain represented in Git history and run artifacts, not forever in hot state.
-    reviews = sorted((i for i in queue["items"] if i["status"] == "needs_review"),
-                     key=lambda i: i.get("needs_review_at") or i.get("created") or "")
-    keep_review_ids = {id(i) for i in reviews[-500:]}
-    queue["items"] = [i for i in queue["items"]
-                      if i["status"] != "needs_review" or id(i) in keep_review_ids]
+    # These two legacy reasons are not actionable editorial reviews: the slot expired
+    # or the source failed the current publisher-provenance rule. Archive, don't publish.
+    archive_reasons = {
+        "Scheduled slot passed; retained for editorial review, not published or deleted.",
+        "Legacy fast-lane item lacks a verifiable original publisher domain; held to prevent an unverified post."
+    }
+    active, moved = [], 0
+    for item in queue["items"]:
+        if item.get("status") == "needs_review" and item.get("review_reason") in archive_reasons:
+            item["archived_at"] = iso(t0)
+            item["archive_status"] = "expired_or_policy_rejected"
+            archive.append(item)
+            moved += 1
+        else:
+            active.append(item)
+    queue["items"] = active
+    if moved:
+        print(f"[review] cleared {moved} expired / policy-held records into review_archive.json; active review holds={sum(1 for x in active if x.get('status') == 'needs_review')}")
+    # Keep a bounded audit archive; the GitHub bot-data branch persists it separately.
+    if len(archive) > 2000:
+        del archive[:-2000]
 
 
 def last_published(queue):
@@ -2142,6 +2150,9 @@ def main():
             print(f"[state] malformed {key} timestamp; ignoring it")
             state.pop(key, None)
     queue = load_json(QUEUE_FILE, {"items": []})
+    review_archive = load_json(REVIEW_ARCHIVE_FILE, [])
+    if not isinstance(review_archive, list):
+        review_archive = []
     if not isinstance(queue.get("items"), list):
         print("[queue] invalid items collection; resetting queue container")
         queue = {"items": []}
@@ -2204,7 +2215,7 @@ def main():
     queue["items"] = valid_items
     # Restore new-video promotions; engagement polls remain retired.
     queue["items"] = [it for it in queue["items"] if it.get("type") != "engage"]
-    housekeeping(queue, t0)
+    housekeeping(queue, t0, review_archive)
 
     # rolling pool of recent items so clusters keep their full coverage between runs
     new_items, stats = collect_new(state)
@@ -2592,6 +2603,7 @@ def main():
                 os.remove(p)
         save_json(STATE_FILE, state)
         save_json(QUEUE_FILE, queue)
+        save_json(REVIEW_ARCHIVE_FILE, review_archive)
         if not publish_ok:
             # Persist queue/state first, then mark the Actions run failed so the outage is visible.
             sys.exit(1)
