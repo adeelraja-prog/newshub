@@ -97,10 +97,10 @@ def _tiktok_posts():
     return rows, None
 
 
+# Only X is in scope for this monitor alongside the YouTube channels.
+# Facebook is the publishing destination; Instagram and TikTok are not polled.
 POLLERS = {
     "x": (_x_posts, 2),
-    "instagram": (_instagram_posts, 8),
-    "tiktok": (_tiktok_posts, 8),
 }
 
 
