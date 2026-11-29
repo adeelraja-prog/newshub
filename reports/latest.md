@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 09:23 PM PKT
+# News Hub report - Sun 29 Nov, 10:19 PM PKT
 
 ## Collection
-- New items this run: 36 | items in rolling pool: 668
-- Unique story clusters: 541 (duplicates merged: 127)
-- Clusters dropped as already published/queued: 35; unchanged since last analysis: 9
-- Items per outlet: Al Jazeera 6, Pakistan Today 5, samaa tv 4, Engadget 4, Geo News 3, Dawn 3, Reuters 2, The Verge 2, Dawn Pakistan 1, Dawn Latest 1, X 1, BBC Science 1
+- New items this run: 35 | items in rolling pool: 651
+- Unique story clusters: 532 (duplicates merged: 119)
+- Clusters dropped as already published/queued: 35; unchanged since last analysis: 8
+- Items per outlet: ARY News 4, The News International 3, Geo News 3, Al Jazeera 3, Engadget 3, samaa tv 2, Dawn 2, Reuters 2, The Verge 2, Dawn Latest 1, Jang Urdu 1, Dunya News 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -26,112 +26,112 @@
 ## Source health
 - Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=89 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=93 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Israel's Eisenkot downplays unity government option after meeting Netanyahu  [NORMAL]
-- Poster: اسرائیل کے آئزن کوٹ نے نیتن یاہو سے ملاقات کے بعد اتحادی حکومت کا امکان مسترد کر دیا / Eisenkot downplays unity government after meeting Netanyahu | category politics
-- Alternative headline: Eisenkot dismisses unity government possibility following talks with Netanyahu
+### Karachi's Lines Area tense after clash between STP and MQM workers  [NORMAL]
+- Poster: کراچی کے لائنز ایریا میں تصادم کے بعد کشیدگی، پولیس اور رینجرز طلب / Tension in Karachi's Lines Area after political clash | category security
+- Alternative headline: Clash between political workers sparks heavy security deployment in Karachi
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtsbFVrMnE3aHhSWndab0wxendXYXBVc2hueGJsbnVVbEtQQUYyVmNMSUJRWUZmSGhrd2wwanN5ZUowRnMteFdJY2Z5czdqbDAzcUpmNlc1NE1TclExLVBKY3ZVa0VfZ0YwNVh3NmxrNW9BSDVmSEh5QUxUWXlHb29aV2YxZ0RrU1JsMzhPQUE5anhJWHNHVlRrX1hrYTI5TkJ1dlZHRzlpSFlj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtsbFVrMnE3aHhSWndab0wxendXYXBVc2hueGJsbnVVbEtQQUYyVmNMSUJRWUZmSGhrd2wwanN5ZUowRnMteFdJY2Z5czdqbDAzcUpmNlc1NE1TclExLVBKY3ZVa0VfZ0YwNVh3NmxrNW9BSDVmSEh5QUxUWXlHb29aV2YxZ0RrU1JsMzhPQUE5anhJWHNHVlRrX1hrYTI5TkJ1dlZHRzlpSFlj?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Eisenkot, Israel, Netanyahu, unity government, politics | hashtags: #Israel #Eisenkot #Netanyahu #MiddleEast #Politics
-- Scheduled: Sun 29 Nov, 09:35 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area
+- Supporting coverage: ARY News
+- Keywords: Karachi clash, Lines Area, STP, MQM, police, Rangers | hashtags: #Karachi #LinesArea #STP #MQM #BreakingNews
+- Scheduled: Sun 29 Nov, 10:19 PM PKT
 - Caption:
 ```
-Israeli politician Gadi Eisenkot has played down the possibility of forming a unity government following a meeting with Prime Minister Benjamin Netanyahu.
+A clash between STP and MQM workers in Karachi's Lines Area left one injured and triggered a massive police and Rangers response.
 
-Israeli politician Gadi Eisenkot has downplayed the option of a unity government after holding a meeting with Prime Minister Benjamin Netanyahu. The development highlights ongoing political dynamics and challenges within Israel's leadership landscape as discussions surrounding governance continue.
+Tension erupted in Karachi’s Lines Area following a clash between workers of the Sindh Taraqqi Pasand Party and MQM during a returning rally. One person was injured by a stone, prompting a heavy deployment of police and Rangers. The area experienced a power blackout while law enforcement detained several individuals and engaged with protesters.
 
-اسرائیلی سیاستدان گادی آئزن کوٹ نے وزیر اعظم بنجمن نیتن یاہو سے ملاقات کے بعد اتحادی حکومت کے آپشن کو کم اہمیت دی ہے۔ یہ پیشرفت اسرائیل کے سیاسی منظر نامے میں جاری چیلنجوں کو اجاگر کرتی ہے۔
+کراچی کے لائنز ایریا میں سندھ ترقی پسند پارٹی اور ایم کیو ایم کے کارکنوں کے درمیان تصادم کے بعد کشیدگی پھیل گئی۔ پتھر لگنے سے ایک شخص زخمی ہوگیا، جس کے بعد پولیس اور رینجرز کی بھاری نفری طلب کرلی گئی۔ علاقے میں بجلی معطل ہوگئی جبکہ قانون نافذ کرنے والے اداروں نے کئی افراد کو حتحیرا میں لے لیا۔
 
-According to Dawn
+First reported by ARY News
 
-#Israel #Eisenkot #Netanyahu #MiddleEast #Politics
+#Karachi #LinesArea #STP #MQM #BreakingNews
 ```
 
-### Pakistan's Gill and Saudi partner capture Qatar junior doubles title  [NORMAL]
-- Poster: پاکستان کے ابراہیم گل نے سعودی ساتھی کے ساتھ قطر جونیئر ڈبلز ٹائٹل جیت لیا / Pakistan's Gill wins Qatar junior doubles title | category sports
-- Alternative headline: Ibraheem Gill wins junior doubles tennis title in Qatar with Saudi partner
+### China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins return journey  [NORMAL]
+- Poster: پہلا پاکستانی خلاباز ذیشان علی چین کے خلائی اسٹیشن سے زمین کی طرف روانہ / Pakistani astronaut Zeeshan Ali begins journey back to Earth | category science
+- Alternative headline: First Pakistani astronaut Zeeshan Ali heads back to Earth from Chinese space station
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXJveTYtenBwYWx2cER1aTlTSHNGWXBTenFwWVRiXzcwcHdra2x6WUZ4NWJJSkdPTmh2TEFjbHJkb1E4T3ZJcU5YQkFESkh3RzcyRXZJSzBGNzhmX1FDX0RJbTlkNEg4Tng5c1pOQms1bG9qODEwdUxPdEJOQVRlNFZRZVdTQmpWTXlna1dnZDIyMlE4LTNIQldCbG8xeWRRUVZBVDhGWdIBrwFBVV95cUxNeWFKNEE4RDgyZXRleE9BVzVSLUZjZ2tXb1NGcEtvYVNkQmlmNXhEdllmNzBtT2ZsVEJVNTFtcDBNdkJFQ0l5bUFMWGgwOWRXc0RpU2J0VXhBNW83V2JmZWpjaG4wYThZdzE5b0xtaHFMeWlmQlNXOC15RVBiS09zLVN2S0szRlFFZEpZZWlwTnJwd2xDM1pKNDg1UmpPTXcyLVpZUGdCdEVfSi03VmEw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXJveTYtenBwYWx2cER1aTlTSHNGWXBTenFwWVRiXzcwcHdra2x6WUZ4NWJJSkdPTmh2TEFjbHJkb1E4T3ZJcU5YQkFESkh3RzcyRXZJSzBGNzhmX1FDX0RJbTlkNEg4Tng5c1pOQms1bG9qODEwdUxPdEJOQVRlNFZRZVdTQmpWTXlna1dnZDIyMlE4LTNIQldCbG8xeWRRUVZBVDhGWdIBrwFBVV95cUxNeWFKNEE4RDgyZXRleE9BVzVSLUZjZ2tXb1NGcEtvYVNkQmlmNXhEdllmNzBtT2ZsVEJVNTFtcDBNdkJFQ0l5bUFMWGgwOWRXc0RpU2J0VXhBNW83V2JmZWpjaG4wYThZdzE5b0xtaHFMeWlmQlNXOC15RVBiS09zLVN2S0szRlFFZEpZZWlwTnJwd2xDM1pKNDg1UmpPTXcyLVpZUGdCdEVfSi03VmEw?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: Ibraheem Gill, Pakistan, Saudi Arabia, Qatar, tennis, junior doubles | hashtags: #Tennis #Pakistan #Qatar #SaudiArabia #Sports
-- Scheduled: Sun 29 Nov, 09:45 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth
+- Supporting coverage: Reuters, Geo News, Geo News, Dawn, Dawn Latest
+- Keywords: Zeeshan Ali, Shenzhou-23, Pakistani astronaut, China space station, Tiangong | hashtags: #ZeeshanAli #PakistaniAstronaut #Space #ChinaPakistan
+- Scheduled: Sun 29 Nov, 10:29 PM PKT
 - Caption:
 ```
-Pakistan's Ibraheem Gill and his Saudi partner have triumphed by capturing the Qatar junior doubles tennis title.
+China's Shenzhou-23 spacecraft carrying Pakistan's first astronaut Zeeshan Ali undocked from the space station and began its return journey.
 
-Pakistan's Ibraheem Gill, teaming up with a Saudi partner, has successfully captured the Qatar junior doubles tennis title. This victory marks a notable achievement for the young athletes on the international junior tennis circuit, showcasing cross-border sporting collaboration.
+China's Shenzhou-23 spacecraft carrying three astronauts, including Pakistan's first astronaut Zeeshan Ali, undocked from the Tiangong space station to begin its journey back to Earth. Ali spent about five days aboard the station following his arrival on the Shenzhou-24 spacecraft as part of a historic joint mission.
 
-پاکستان کے ابراہیم گل نے اپنے سعودی ساتھی کے ساتھ مل کر قطر جونیئر ڈبلز ٹائٹل اپنے نام کر لیا ہے۔ یہ کامیابی نوجوان کھلاڑیوں کے لیے بین الاقوامی سطح پر ایک اہم سنگ میل ہے۔
+چین کا شینزو-23 خلائی جہاز، جس میں پاکستان کے پہلے خلا باز ذیشان علی سمیت تین خلا باز سوار ہیں، تیانگونگ خلائی اسٹیشن سے زمین کی طرف واپس روانہ ہوگیا ہے۔ ذیشان علی نے شینزو-24 کے ذریعے تاریخی مشن کے تحت خلائی اسٹیشن پر تقریباً پانچ دن گزارے۔
 
-First reported by The Express Tribune
+First reported by Reuters and Geo News
 
-#Tennis #Pakistan #Qatar #SaudiArabia #Sports
+#ZeeshanAli #PakistaniAstronaut #Space #ChinaPakistan
 ```
 
-### Fazl being moved to hospital as 'precautionary measure': Multan DC  [NORMAL]
-- Poster: مولانا فضل الرحمان کو احتیاطی تدبیر کے طور پر اسپتال منتقل کیا جا رہا ہے: ڈپٹی کمشنر ملتان / Fazl moved to hospital as precaution: Multan DC | category politics
-- Alternative headline: Multan DC confirms Fazlur Rehman is being shifted to hospital as precaution
+### Rising flour prices add to Punjab's escalating cost-of-living crisis  [NORMAL]
+- Poster: پنجاب میں آٹے کی بڑھتی ہوئی قیمتوں نے مہنگائی کا بحران مزید سنگین کردیا / Rising flour prices add to Punjab's cost-of-living crisis | category economy
+- Alternative headline: Cost-of-living crisis deepens in Punjab as flour prices continue to rise
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YTFE5YnBqbmFmSU9DekFSc1BNVlJEYllvUGJPeUR1RVBnb2pBUk1hcTBuSWRLOWNvRWVIY29DYngwMjV6c1NYcw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YTFE5YnBqbmFmSU9DekFSc1BNVlJEYllvUGJPeUR1RVBnb2pBUk1hcTBuSWRLOWNvRWVIY29DYngwMjV6c1NYcw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Fazlur Rehman, Multan DC, hospital, JUI-F, health | hashtags: #FazlurRehman #Multan #JUIF #Pakistan
-- Scheduled: Sun 29 Nov, 09:55 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5
+- Supporting coverage: samaa tv
+- Keywords: flour prices, Punjab, cost of living, inflation, economy | hashtags: #Punjab #Inflation #CostOfLiving #Economy
+- Scheduled: Sun 29 Nov, 10:39 PM PKT
 - Caption:
 ```
-JUI-F chief Fazlur Rehman is being shifted to a hospital as a precautionary measure, according to the Multan Deputy Commissioner.
+A fresh surge in flour prices is compounding the severe cost-of-living crisis facing residents across Punjab.
 
-Jamiat Ulema-e-Islam-Fazl (JUI-F) chief Fazlur Rehman is being moved to a hospital as a precautionary measure, according to a statement by the Multan Deputy Commissioner. Authorities confirmed the decision was taken to ensure his health and well-being.
+Ongoing increases in flour prices have added further pressure to the cost-of-living crisis affecting households throughout Punjab, compounding financial hardships for ordinary citizens amid broader economic challenges.
 
-ڈپٹی کمشنر ملتان کے مطابق جے یو آئی (ف) کے سربراہ مولانا فضل الرحمان کو احتیاطی تدبیر کے طور پر اسپتال منتقل کیا جا رہا ہے۔ حکام نے تصدیق کی ہے کہ یہ قدم ان کی صحت کو مدنظر رکھتے ہوئے اٹھایا گیا ہے۔
+پنجاب بھر میں آٹے کی بڑھتی ہوئی قیمتوں نے مہنگائی کے بحران میں مزید اضافہ کردیا ہے، جس سے عام شہریوں کی مالی مشکلات اور بھی سنگین ہوتی جا رہی ہیں۔
 
-According to Dawn
+First reported by samaa tv
 
-#FazlurRehman #Multan #JUIF #Pakistan
+#Punjab #Inflation #CostOfLiving #Economy
 ```
 
-### Shahzaib, Rohail steer Pakistan A to 216 in Asia Cup final  [NORMAL]
-- Poster: شاہ زیب اور روہیل نے ایشیا کپ کے فائنل میں پاکستان اے کا اسکور 216 تک پہنچا دیا / Shahzaib and Rohail steer Pakistan A to 216 | category sports
-- Alternative headline: Shahzaib and Rohail lead Pakistan A total to 216 in Asia Cup final
+### ISPR chief discusses national security and unity with IBA Karachi students  [NORMAL]
+- Poster: آئی ایس پی آر کے سربراہ کا آئی بی اے کراچی کے طلباء سے قومی سلامتی اور اتحاد پر خطاب / ISPR chief discusses national security with IBA Karachi students | category security
+- Alternative headline: DG ISPR holds special interactive session with IBA Karachi students and faculty
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0dqX1ByM0JteTdETWwwR0dFZ29ydnFpenZidndNb0hObmZCSWxRNV9kVmZDSXNZZVVaY2pMT1FRT2J1bVJzWTY1QWstOFY0WXhVQUtraGx1ZUhzNHBRTzI2V1hVMHBSZHMtaDRoaGl2ZWpDUm5sY1N6cmQwSWlHcUdvQ0pzMDNtWmU3TUZtQlp2ckxTRng1Y3NaSWplRUJjcTkyMVJHYm5pT3RDYzhYctIBuAFBVV95cUxObDlpWk45aE5LN3lFamZXRG5hdm56YmRjbTJJNW1kdW5vQXNSaHZGNEgwdWFCNnB3Q1JGMGJ3RzVtbXhzNlZzQURjOGhzYWVtcDF4RV9Oa0VsUjNJcXlHU3AzZjZkdDIyUHJrSVhScEQ0QTVOd1FIODJjcVpTLXU0TkZmRTR4enZlellRRTI1U0VIQ1FUNTU4UUlPQWd6YWg2QkFkTWdKd3FlYXRVYXYwQnBlMVNOT1A3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0dqX1ByM0JteTdETWwwR0dFZ29ydnFpenZidndNb0hObmZCSWxRNV9kVmZDSXNZZVVaY2pMT1FRT2J1bVJzWTY1QWstOFY0WXhVQUtraGx1ZUhzNHBRTzI2V1hVMHBSZHMtaDRoaGl2ZWpDUm5sY1N6cmQwSWlHcUdvQ0pzMDNtWmU3TUZtQlp2ckxTRng1Y3NaSWplRUJjcTkyMVJHYm5pT3RDYzhYctIBuAFBVV95cUxObDlpWk45aE5LN3lFamZXRG5hdm56YmRjbTJJNW1kdW5vQXNSaHZGNEgwdWFCNnB3Q1JGMGJ3RzVtbXhzNlZzQURjOGhzYWVtcDF4RV9Oa0VsUjNJcXlHU3AzZjZkdDIyUHJrSVhScEQ0QTVOd1FIODJjcVpTLXU0TkZmRTR4enZlellRRTI1U0VIQ1FUNTU4UUlPQWd6YWg2QkFkTWdKd3FlYXRVYXYwQnBlMVNOT1A3?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan A, Shahzaib, Rohail, Asia Cup final, cricket | hashtags: #AsiaCup #PakistanA #Cricket #Final
-- Scheduled: Sun 29 Nov, 10:05 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5
+- Supporting coverage: samaa tv
+- Keywords: ISPR chief, IBA Karachi, national security, students, unity | hashtags: #ISPR #IBAKarachi #NationalSecurity #Pakistan
+- Scheduled: Sun 29 Nov, 10:49 PM PKT
 - Caption:
 ```
-Batters Shahzaib and Rohail played crucial roles in steering Pakistan A to a total of 216 in the Asia Cup final.
+The chief of ISPR engaged with students and faculty at IBA Karachi during a special session focused on national security and unity.
 
-Shahzaib and Rohail put up a notable batting performance to steer Pakistan A to a total of 216 runs in the Asia Cup final. Their partnership helped steady the innings and post a competitive target in the summit clash.
+The Director General of ISPR held a special interactive session with students and faculty members at IBA Karachi, discussing key topics surrounding national security, social unity, and current challenges.
 
-شاہ زیب اور روہیل نے شاندار بلے بازی کا مظاہرہ کرتے ہوئے ایشیا کپ کے فائنل میں پاکستان اے کا مجموعی اسکور 216 تک پہنچایا۔ ان کی شراکت داری نے ٹیم کو ایک قابل دفاع ہدف دینے میں اہم کردار ادا کیا۔
+ڈی جی آئی ایس پی آر نے آئی بی اے کراچی کے طلباء اور فیکلٹی ممبران سے خصوصی سیشن میں ملاقات کی، جس میں قومی سلامتی، قومی اتحاد اور موجودہ ملکی چیلنجز پر تفصیلی گفتگو کی گئی۔
 
-First reported by The Express Tribune
+First reported by samaa tv
 
-#AsiaCup #PakistanA #Cricket #Final
+#ISPR #IBAKarachi #NationalSecurity #Pakistan
 ```
 
-- Indian outlets blocked this run: 5 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 22 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 23 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 26
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -206,11 +206,7 @@ First reported by The Express Tribune
 - [published] normal | National Assembly to meet on December 1 for key legislation | Sun 29 Nov, 02:42 PM PKT
 - [published] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
 - [published] normal | New provinces: Ministers speak out, but no formal consultations yet in | Sun 29 Nov, 03:32 PM PKT
-- [queued] normal | PM Shehbaz calls for political unity and bitter decisions to end loans | Sun 29 Nov, 03:42 PM PKT
-- [queued] normal | Pakistan Shaheens elect to bat first against Sri Lanka A in final | Sun 29 Nov, 03:52 PM PKT
-- [queued] normal | Trilateral defence pact is not against any country, says PM Shehbaz | Sun 29 Nov, 04:02 PM PKT
-- [queued] normal | DG ISPR visits IBA Karachi for special session with students and facul | Sun 29 Nov, 04:12 PM PKT
-- [queued] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
+- [published] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
 - [queued] normal | PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth | Sun 29 Nov, 04:32 PM PKT
 - [queued] normal | Punjab minister denies JUI-F chief Fazl's alleged detention | Sun 29 Nov, 04:42 PM PKT
 - [queued] normal | Pakistan seeks tariff financing to curb electricity prices | Sun 29 Nov, 04:52 PM PKT
@@ -234,12 +230,22 @@ First reported by The Express Tribune
 - [queued] normal | Pakistan's Gill and Saudi partner capture Qatar junior doubles title | Sun 29 Nov, 09:45 PM PKT
 - [queued] normal | Fazl being moved to hospital as 'precautionary measure': Multan DC | Sun 29 Nov, 09:55 PM PKT
 - [queued] normal | Shahzaib, Rohail steer Pakistan A to 216 in Asia Cup final | Sun 29 Nov, 10:05 PM PKT
+- [queued] normal | Karachi's Lines Area tense after clash between STP and MQM workers | Sun 29 Nov, 10:19 PM PKT
+- [queued] normal | China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins re | Sun 29 Nov, 10:29 PM PKT
+- [queued] normal | Rising flour prices add to Punjab's escalating cost-of-living crisis | Sun 29 Nov, 10:39 PM PKT
+- [queued] normal | ISPR chief discusses national security and unity with IBA Karachi stud | Sun 29 Nov, 10:49 PM PKT
 
 ## Publishing this run
-- Published 'New provinces: Ministers speak out, but no formal consultations yet in PML-N'.
+- Published 'Political realignments in Punjab brew amid discussions over new provinces'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 5940 | output tokens: 2307
+- Calls: 3 | prompt tokens: 8668 | output tokens: 2778
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i

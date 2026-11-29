@@ -211595,7 +211595,613 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c59c4fc6a58eef64fc0575f",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:25:43+00:00",
+      "last_update": "2026-11-29T17:01:24+00:00",
+      "event": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "afpjourney",
+        "and",
+        "astronaut",
+        "astronauts",
+        "back",
+        "begins",
+        "carrying",
+        "center",
+        "china",
+        "chinese",
+        "crew",
+        "earth",
+        "from",
+        "gansu",
+        "jiuquan",
+        "journey",
+        "landing",
+        "launch",
+        "lifts",
+        "likely",
+        "long",
+        "march",
+        "northwest",
+        "november",
+        "off",
+        "one",
+        "pakistani",
+        "province",
+        "rocket",
+        "satellite",
+        "shenzhou",
+        "spacecraft",
+        "take",
+        "the",
+        "two",
+        "undocking",
+        "with"
+      ],
+      "source_excerpt": "A Long March-2F rocket carrying the Shenzhou-24 spacecraft, with a crew of two Chinese and one Pakistani astronauts, lifts off from the Jiuquan Satellite Launch Center in Jiuquan, in China's northwest Gansu province, November 25, 2026. — AFPJourney from undocking to landing likely to take...",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+          "published_at": "2026-11-29T16:25:43+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+          "published_at": "2026-11-29T16:38:29+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmI1WkowVGhvLUE0REZSazFkd0ZPU1NjTVVzYkp0Q2dvLUdIblR2QklIa2dvRzVFQVRRcmhuT2JHdGpDSnBPVGxsb08ySjY1WE93a1o2NG44UXFWRE0yZU9ieUtNV0RtYmZEbFhWclVvVi01a0k2VUZhc2pnMGVqUXgtQXlpR3Jma1VxalFzd04yU2dicDV2SWFTejhfZzRCM2pfek9iUGtvcENsWlpDMmptZk5TXzhNNC1KTw?oc=5",
+          "published_at": "2026-11-29T16:38:29+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejFMMHNvbUJwbjNUQ1d1TFBZbGk3R0lTeFpnb3ZXLVlKaFdCelMwMUxlYjJYWktFSTRvUmJkWUk1Y1I4X1FLMW9uUTJSZldUVUFhQzNHdlMtcmZLUTlIdW5WcGplTnZmQzl2NVBMXzVSRXBRemxmVHowZTFqUjJuY21Lam5rbC10bXduWld4UkFJS05haEUzbGw3UzV0Y085OWlKVzJxdDJITTBIYVVTdXRlU3NKMWRzaTU0RnNB?oc=5",
+          "published_at": "2026-11-29T16:54:23+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth",
+          "published_at": "2026-11-29T17:01:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+        "publisher_url": "https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0a82555f1bf12d86ef2b0be",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:29:45+00:00",
+      "last_update": "2026-11-29T16:29:45+00:00",
+      "event": "ISPR chief discusses national security and unity with IBA Karachi students",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "chief",
+        "discusses",
+        "iba",
+        "ispr",
+        "karachi",
+        "national",
+        "samaa",
+        "security",
+        "students",
+        "unity",
+        "with"
+      ],
+      "source_excerpt": "ISPR chief discusses national security and unity with IBA Karachi students samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5",
+          "published_at": "2026-11-29T16:29:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "675a3a3eae8cd2a6110f9d78",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:53:14+00:00",
+      "last_update": "2026-11-29T16:53:14+00:00",
+      "event": "Clash between STP and MQM workers triggers tension in Karachi’s Lines Area",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "area",
+        "between",
+        "clash",
+        "karachi",
+        "lines",
+        "mqm",
+        "stp",
+        "tension",
+        "triggers",
+        "workers"
+      ],
+      "source_excerpt": "Clash between STP and MQM workers triggers tension in Karachi’s Lines Area",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area",
+          "published_at": "2026-11-29T16:53:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area",
+        "publisher_url": "https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b408d949c51c3f50659085c9",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:23:43+00:00",
+      "last_update": "2026-11-29T16:23:43+00:00",
+      "event": "Fazlur Rehman discharged from Multan hospital after medical tests",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "discharged",
+        "fazlur",
+        "from",
+        "hospital",
+        "medical",
+        "multan",
+        "rehman",
+        "samaa",
+        "tests"
+      ],
+      "source_excerpt": "Fazlur Rehman discharged from Multan hospital after medical tests samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5",
+          "published_at": "2026-11-29T16:23:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2155f7d96e31c3343ba6243a",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:42:00+00:00",
+      "last_update": "2026-11-29T16:42:00+00:00",
+      "event": "Karen Rodriguez makes shocking statement about her casting in 'The Hunting Wives'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "casting",
+        "her",
+        "hunting",
+        "international",
+        "karen",
+        "makes",
+        "news",
+        "rodriguez",
+        "shocking",
+        "statement",
+        "the",
+        "wives"
+      ],
+      "source_excerpt": "Karen Rodriguez makes shocking statement about her casting in 'The Hunting Wives' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5",
+          "published_at": "2026-11-29T16:42:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "03b1138adaba1fe88913098b",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:22:00+00:00",
+      "last_update": "2026-11-29T16:22:00+00:00",
+      "event": "Google DeepMind chief credits AI betterment for faster Gemini releases",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "betterment",
+        "chief",
+        "credits",
+        "deepmind",
+        "faster",
+        "for",
+        "gemini",
+        "google",
+        "international",
+        "news",
+        "releases",
+        "the"
+      ],
+      "source_excerpt": "Google DeepMind chief credits AI betterment for faster Gemini releases The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObEkyaTA3SEtZd3FYYTBVanNrWGpYNFVmblRUQWZVcTZ2VmF1emc5Vk9kakFTQnViTmIzX2dIMnY5bXIzeGRzQ2IyMEFjdHJVcHlLaTBhd0p4R0g3VnZRQmZYdUJlQ240YUt6N29DZjhSZm1lWXNVN2R5QVJtSUI3c3RwektVVHpNVmN4OVF4NkhKS3BGVVoxTTkyUUNxV3A4a2dTMkZTQVdjZVJjMXFPWXFQRDNtQdIBtgFBVV95cUxObEkyaTA3SEtZd3FYYTBVanNrWGpYNFVmblRUQWZVcTZ2VmF1emc5Vk9kakFTQnViTmIzX2dIMnY5bXIzeGRzQ2IyMEFjdHJVcHlLaTBhd0p4R0g3VnZRQmZYdUJlQ240YUt6N29DZjhSZm1lWXNVN2R5QVJtSUI3c3RwektVVHpNVmN4OVF4NkhKS3BGVVoxTTkyUUNxV3A4a2dTMkZTQVdjZVJjMXFPWXFQRDNtQQ?oc=5",
+          "published_at": "2026-11-29T16:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObEkyaTA3SEtZd3FYYTBVanNrWGpYNFVmblRUQWZVcTZ2VmF1emc5Vk9kakFTQnViTmIzX2dIMnY5bXIzeGRzQ2IyMEFjdHJVcHlLaTBhd0p4R0g3VnZRQmZYdUJlQ240YUt6N29DZjhSZm1lWXNVN2R5QVJtSUI3c3RwektVVHpNVmN4OVF4NkhKS3BGVVoxTTkyUUNxV3A4a2dTMkZTQVdjZVJjMXFPWXFQRDNtQdIBtgFBVV95cUxObEkyaTA3SEtZd3FYYTBVanNrWGpYNFVmblRUQWZVcTZ2VmF1emc5Vk9kakFTQnViTmIzX2dIMnY5bXIzeGRzQ2IyMEFjdHJVcHlLaTBhd0p4R0g3VnZRQmZYdUJlQ240YUt6N29DZjhSZm1lWXNVN2R5QVJtSUI3c3RwektVVHpNVmN4OVF4NkhKS3BGVVoxTTkyUUNxV3A4a2dTMkZTQVdjZVJjMXFPWXFQRDNtQQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "433dd90c9110d6781d058186",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:44:00+00:00",
+      "last_update": "2026-11-29T16:44:00+00:00",
+      "event": "Which Hollywood star helped Pedro Pascal pay rent when he was struggling financially?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "financially",
+        "helped",
+        "hollywood",
+        "international",
+        "news",
+        "pascal",
+        "pay",
+        "pedro",
+        "rent",
+        "star",
+        "struggling",
+        "the",
+        "was",
+        "when",
+        "which"
+      ],
+      "source_excerpt": "Which Hollywood star helped Pedro Pascal pay rent when he was struggling financially? The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWh5eGJ6MXpBZjdhdUtzMzJ2aklZTUJPV0V6SG1xcW45OXF0aVh5SUFBbnlPeHJIOXFfelZpM0phN05fYXBwTnZWZFpmbmFNTTJNdVQ5WW1zOW1ySUlJbWpic3RuN2plQnBSZ3VEbmhCREVpVE56dmR2eVZseU9CaFFSQl8yVVNUaER3TGMtUWRtRmV2MmtJdUE3aS1QeTNEZVFhV1ZBUE1IMXdpZm84R0hROUFRLXExekZZUUsxMmLSAcABQVVfeXFMUGFoeXhiejF6QWY3YXVLczMydmpJWU1CT1dFekhtcXFuOTlxdGlYeUlBQW55T3hySDlxX3pWaTNKYTdOX2FwcE52VmRaZm5hTU0yTXVUOVltczltcklJSW1qYnN0bjdqZUJwUmd1RG5oQkRFaVROenZkdnlWbHlPQmhRUkJfMlVTVGhEd0xjLVFkbUZldjJrSXVBN2ktUHkzRGVRYVdWQVBNSDF3aWZvOEdIUTlBUS1xMXpGWVFLMTJi?oc=5",
+          "published_at": "2026-11-29T16:44:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWh5eGJ6MXpBZjdhdUtzMzJ2aklZTUJPV0V6SG1xcW45OXF0aVh5SUFBbnlPeHJIOXFfelZpM0phN05fYXBwTnZWZFpmbmFNTTJNdVQ5WW1zOW1ySUlJbWpic3RuN2plQnBSZ3VEbmhCREVpVE56dmR2eVZseU9CaFFSQl8yVVNUaER3TGMtUWRtRmV2MmtJdUE3aS1QeTNEZVFhV1ZBUE1IMXdpZm84R0hROUFRLXExekZZUUsxMmLSAcABQVVfeXFMUGFoeXhiejF6QWY3YXVLczMydmpJWU1CT1dFekhtcXFuOTlxdGlYeUlBQW55T3hySDlxX3pWaTNKYTdOX2FwcE52VmRaZm5hTU0yTXVUOVltczltcklJSW1qYnN0bjdqZUJwUmd1RG5oQkRFaVROenZkdnlWbHlPQmhRUkJfMlVTVGhEd0xjLVFkbUZldjJrSXVBN2ktUHkzRGVRYVdWQVBNSDF3aWZvOEdIUTlBUS1xMXpGWVFLMTJi?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e4438f1329b91cd8d8a56fc",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T17:12:00+00:00",
+      "last_update": "2026-11-29T17:12:00+00:00",
+      "event": "Marvin Humes challenges toxic masculinity with his parenting approach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "approach",
+        "believes",
+        "blake",
+        "boys",
+        "challenges",
+        "chances",
+        "daughters",
+        "especially",
+        "freedom",
+        "girls",
+        "grow",
+        "have",
+        "his",
+        "humes",
+        "ideas",
+        "life",
+        "marvin",
+        "masculinity",
+        "parenting",
+        "same",
+        "should",
+        "singer",
+        "son",
+        "the",
+        "time",
+        "toxic",
+        "two",
+        "values",
+        "wants",
+        "when",
+        "with"
+      ],
+      "source_excerpt": "Marvin Humes challenges toxic masculinity with his parenting approach Marvin Humes wants his son Blake to grow up with the same freedom and values as his two daughters. The singer believes boys and girls should have the same chances in life, especially at a time when toxic ideas...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693121-marvin-humes-challenges-toxic-masculinity-with-his-parenting-approach",
+          "published_at": "2026-11-29T17:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693121-marvin-humes-challenges-toxic-masculinity-with-his-parenting-approach",
+        "publisher_url": "https://www.geo.tv/latest/693121-marvin-humes-challenges-toxic-masculinity-with-his-parenting-approach",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "24b68b6756dede537db7d712",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T17:16:47+00:00",
+      "last_update": "2026-11-29T17:16:47+00:00",
+      "event": "Carpet exporters seek reversal of sharp cut in customs rebate",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "carpet",
+        "customs",
+        "cut",
+        "exporters",
+        "rebate",
+        "reversal",
+        "seek",
+        "sharp"
+      ],
+      "source_excerpt": "Carpet exporters seek reversal of sharp cut in customs rebate",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/carpet-exporters-seek-reversal-of-sharp-cut-in-customs-rebate",
+          "published_at": "2026-11-29T17:16:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/carpet-exporters-seek-reversal-of-sharp-cut-in-customs-rebate",
+        "publisher_url": "https://arynews.tv/carpet-exporters-seek-reversal-of-sharp-cut-in-customs-rebate",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff21ce45a294a1a960f4858a",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T17:06:40+00:00",
+      "last_update": "2026-11-29T17:06:40+00:00",
+      "event": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "brussels",
+        "cancellations",
+        "eurostar",
+        "hit",
+        "incident",
+        "lille",
+        "line",
+        "services",
+        "widespread"
+      ],
+      "source_excerpt": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line",
+          "published_at": "2026-11-29T17:06:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line",
+        "publisher_url": "https://arynews.tv/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2c7719f1e8ddfdabec15b02",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:32:48+00:00",
+      "last_update": "2026-11-29T16:32:48+00:00",
+      "event": "Sophie Cunningham reveals why she sets boundaries with fans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boundaries",
+        "cunningham",
+        "fans",
+        "reveals",
+        "sets",
+        "she",
+        "sophie",
+        "why",
+        "with"
+      ],
+      "source_excerpt": "Sophie Cunningham reveals why she sets boundaries with fans",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sophie-cunningham-reveals-why-she-sets-boundaries-with-fans",
+          "published_at": "2026-11-29T16:32:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sophie-cunningham-reveals-why-she-sets-boundaries-with-fans",
+        "publisher_url": "https://arynews.tv/sophie-cunningham-reveals-why-she-sets-boundaries-with-fans",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c0128658a59c17b143c1984",
+      "remembered_at": "2026-11-29T17:19:54.155048+00:00",
+      "event_date": "2026-11-29T16:11:52+00:00",
+      "last_update": "2026-11-29T16:11:52+00:00",
+      "event": "کراچی: لائنز ایریا میں فائرنگ، پولیس کی بھاری نفری پہنچ گئی: پولیس",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اسکرین",
+        "ایریا",
+        "ایکس",
+        "بعد",
+        "بھاری",
+        "علاقے",
+        "فائرنگ",
+        "فائرنگ،",
+        "لائنز",
+        "میں",
+        "نفری",
+        "وزیر",
+        "پولیس",
+        "پہنچ",
+        "کراچی",
+        "گئی",
+        "گریب",
+        "ہوئی",
+        "ہے،",
+        "ہے۔صوبائی"
+      ],
+      "source_excerpt": "اسکرین گریب/ ایکس کراچی کے علاقے لائنز ایریا میں فائرنگ ہوئی ہے، جس کے بعد پولیس کی بھاری نفری علاقے میں پہنچ گئی ہے۔صوبائی وزیر...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1637751",
+          "published_at": "2026-11-29T16:11:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1637751",
+        "publisher_url": "https://jang.com.pk/news/1637751",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T16:23:42.525709+00:00"
+  "updated_at": "2026-11-29T17:19:54.155048+00:00"
 }
