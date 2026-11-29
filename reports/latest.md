@@ -1,202 +1,203 @@
-# News Hub report - Sun 29 Nov, 08:25 AM PKT
+# News Hub report - Sun 29 Nov, 09:35 AM PKT
 
 ## Collection
-- New items this run: 27 | items in rolling pool: 213
-- Unique story clusters: 189 (duplicates merged: 24)
-- Clusters dropped as already published/queued: 20; unchanged since last analysis: 7
-- Items per outlet: Dawn Latest 5, Dawn Pakistan 4, Al Jazeera 4, The Express Tribune 3, Geo News 2, The Nation 2, Investify 2, Dawn 1, BBC 1, GSMArena 1, ProPakistani 1, Benzinga 1
+- New items this run: 49 | items in rolling pool: 238
+- Unique story clusters: 205 (duplicates merged: 33)
+- Clusters dropped as already published/queued: 21; unchanged since last analysis: 9
+- Items per outlet: Dawn Pakistan 15, samaa tv 9, Dawn 6, The Express Tribune 6, ARY News 3, Dawn Latest 2, Al Jazeera 2, Geo News 1, X 1, BBC World 1, BigGo Finance 1, The National 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: True
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
 - Skipped by interval: ['x', 'instagram', 'tiktok'] | errors / missing API credentials: ['x: X_BEARER_TOKEN is not configured', 'instagram: IG_ACCESS_TOKEN or IG_USER_ID is not configured', 'tiktok: TIKTOK_ACCESS_TOKEN is not configured']
 
 ## Top 5 most important
-- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
-- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
-- Kinnow exports begin | trusted publisher fast lane; AI score not applied
-- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
-- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
+- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
+- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
+- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
+- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
+- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
 
 ## Top 5 most trending (measured signals)
-- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
-- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
-- Kinnow exports begin | trusted publisher fast lane; AI score not applied
-- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
-- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
+- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
+- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
+- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
+- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
+- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Outdoor drone ban extended for another month | trusted publisher fast lane; AI score not applied
-- Exports to China just 0.1% of its $3tr imports | trusted publisher fast lane; AI score not applied
-- Kinnow exports begin | trusted publisher fast lane; AI score not applied
-- CM Bugti bans transport of oil in passenger buses | trusted publisher fast lane; AI score not applied
-- Trade deficit with nine states widens 26pc | trusted publisher fast lane; AI score not applied
+- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
+- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
+- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
+- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
+- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
-- Trusted publisher desks with at least one healthy source: 10/10
+- Overall feeds with entries: 113/120 | empty: 3 | failed: 3 | malformed/partial: 4
+- Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Parliament and Constitution Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: Balochistan Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Dunya News TV
 
 ## Selected for the queue
-### Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty  [NORMAL]
-- Poster: تائیوان کی اپوزیشن نے بیجنگ کے ناقد کو شکست دے کر تائی پے کی میئرداری برقرار رکھی / Taiwan opposition holds Taipei mayoralty | category politics
-- Alternative headline: Taipei mayoral race won by Taiwan opposition amid regional tensions
+### Netanyahu proposes rotational government as political survival battle intensifies  [NORMAL]
+- Poster: نتن یاہو کی حکومت بچانے کے لیے وزارت عظمیٰ کی پیشکش / Netanyahu proposes rotational govt to survive | category politics
+- Alternative headline: Netanyahu offers premiership share to Gadi Eisenkot amid mounting pressure
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - BBC https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC
-- Keywords: Taiwan elections, Taipei mayoralty, DPP, Beijing critic, Taiwan opposition | hashtags: #Taiwan #Taipei #WorldNews #Politics
-- Scheduled: Sun 29 Nov, 08:25 AM PKT
+- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss
+- Supporting coverage: Al Jazeera
+- Keywords: Netanyahu, Israel, Gadi Eisenkot, rotational government, premiership | hashtags: #Netanyahu #Israel #MiddleEast #Politics
+- Scheduled: Sun 29 Nov, 09:35 AM PKT
 - Caption:
 ```
-Taiwan's opposition party successfully defended the Taipei mayoralty against a critic of Beijing during local elections, despite the ruling party making gains elsewhere.
+Israeli caretaker Prime Minister Benjamin Netanyahu has proposed sharing the premiership with Gadi Eisenkot as he fights for political survival.
 
-Taiwan's opposition party successfully defended the Taipei mayoralty against a Beijing critic in recent local elections. Meanwhile, the ruling Democratic Progressive Party (DPP), viewed by Beijing as separatists, secured victories in other traditional opposition strongholds.
+Israeli caretaker Prime Minister Benjamin Netanyahu has proposed sharing the premiership with Gadi Eisenkot. The move comes as Netanyahu faces intense political pressure and fights for his political survival amidst ongoing legal and governance challenges.
 
-تائیوان کی اپوزیشن جماعت نے مقامی انتخابات میں بیجنگ کے ایک ناقد کو شکست دے کر تائی پے کی میئرداری پر قبضہ برقرار رکھا۔ دریں اثنا، حکمراں ڈی پی پی نے دیگر علاقوں میں کامیابیاں حاصل کیں۔
+اسرائیل کے نگراں وزیراعظم بنجمن نیتن یاہو نے گیڈی آئزن کوٹ کے ساتھ وزارت عظمیٰ شیئر کرنے کی تجویز دی ہے۔ یہ قدم ایسے وقت میں اٹھایا گیا ہے جب نیتن یاہو شدید سیاسی دباؤ کا شکار ہیں اور اپنی سیاسی بقا کی جنگ لڑ رہے ہیں۔
 
-First reported by BBC.
+First reported by Al Jazeera.
 
-#Taiwan #Taipei #WorldNews #Politics
+#Netanyahu #Israel #MiddleEast #Politics
 ```
 
-### Outdoor drone ban in Punjab extended for another month  [NORMAL]
-- Poster: پنجاب میں آؤٹ ڈور ڈرون کے استعمال پر پابندی میں ایک ماہ کی توسیع / Outdoor drone ban extended in Punjab | category other
-- Alternative headline: Punjab extends outdoor drone ban by one more month
+### Iran reportedly used Starlink in attacks against US forces, Washington Post reveals  [NORMAL]
+- Poster: امریکہ کے خلاف حملوں میں ایران کی طرف سے اسٹارلنک کا استعمال / Iran used Starlink in attacks on US forces | category other
+- Alternative headline: Elon Musk enraged over unauthorized use of Starlink by Iran against US troops
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzRNLTJaUVFSUTJHUloxQ1NKeUFYcUo4UENHcFVSSDc1ZjFMNUtBYUF0M1NWM0J4MndIN3dsWVJyQ1BFdktHdVprZFUwZGV0YlFKcS0tYmVnYlNhelpfX01hTVBJeVVZOU5ZR3lRclJBd0tzd2hsSWl5dWNfQ014QzVvYlc?oc=5
+- Original source: published_report - ARY News https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports
+- Supporting coverage: The Washington Post, The Jerusalem Post, TechCrunch, TechCrunch, cwibc.co.id, BigGo Finance
+- Keywords: Starlink, Iran, US forces, Elon Musk, Washington Post | hashtags: #Starlink #Iran #USForces #ElonMusk #WashingtonPost
+- Scheduled: Sun 29 Nov, 09:45 AM PKT
+- Caption:
+```
+The Washington Post reports that Iran utilized SpaceX’s Starlink satellite internet services during attacks on US forces following US and Israeli strikes.
+
+According to a Washington Post report, Iran utilized SpaceX’s Starlink satellite internet services in attacks on US forces following strikes by the US and Israel. SpaceX CEO Elon Musk reportedly grew enraged upon discovering the unauthorized use of the technology.
+
+واشنگٹن پوسٹ کی رپورٹ کے مطابق، امریکہ اور اسرائیل کے حملوں کے بعد ایران نے امریکی افواج پر حملوں کے دوران اسپیس ایکس کی اسٹارلنک سیٹلائٹ انٹرنیٹ سروسز کا استعمال کیا۔ اسپیس ایکس کے سی ای او ایلন مسک اس غیر مجاز استعمال پر شدید غصے میں آ گئے۔
+
+First reported by ARY News; also reported by The Washington Post.
+
+#Starlink #Iran #USForces #ElonMusk #WashingtonPost
+```
+
+### Sindh CM Murad invites Bohra community to invest in industrial partnerships  [NORMAL]
+- Poster: وزیر اعلیٰ سندھ مراد علی شاہ کی بوہرہ کمیونٹی کو سرمایہ کاری کی دعوت / CM Murad invites Bohra community to invest in Sindh | category other
+- Alternative headline: CM Murad calls on Dawoodi Bohra business community to explore Sindh investments
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: drone ban, Punjab, Dawn, security measures, outdoor drones | hashtags: #Punjab #Pakistan #DroneBan #News
-- Scheduled: Sun 29 Nov, 08:35 AM PKT
+- Keywords: CM Murad, Bohra community, Sindh, investment, industrial partnership | hashtags: #CMMurad #Sindh #BohraCommunity #Investment #Pakistan
+- Scheduled: Sun 29 Nov, 09:55 AM PKT
 - Caption:
 ```
-The provincial authorities in Punjab have officially extended the ban on the use of outdoor drones for an additional month.
+Sindh Chief Minister Murad Ali Shah has formally invited the Dawoodi Bohra business community to invest and build partnerships in the province.
 
-The outdoor ban on drones in Punjab has been extended for another month, according to reports from Dawn. The restriction maintains existing security measures across the province.
+Sindh Chief Minister Murad Ali Shah has invited the Dawoodi Bohra business community to invest in Sindh. The initiative aims to foster new industrial and economic partnerships to boost development and business opportunities in the region.
 
-ڈان کی رپورٹس کے مطابق پنجاب میں آؤٹ ڈور ڈرون کے استعمال پر عائد پابندی میں ایک اور ماہ کی توسیع کر دی گئی ہے۔ یہ پابندی صوبے میں حفاظتی اقدامات کے تحت برقرار رکھی گئی ہے۔
+سندھ کے وزیر اعلیٰ مراد علی شاہ نے داؤدی بوہرہ کاروباری برادری کو سندھ میں سرمایہ کاری کی دعوت دی ہے۔ اس اقدام کا مقصد خطے میں ترقی اور کاروباری مواقع کو فروغ دینے کے لیے نئی صنعتی اور معاشی شراکت داری قائم کرنا ہے۔
 
 First reported by Dawn.
 
-#Punjab #Pakistan #DroneBan #News
+#CMMurad #Sindh #BohraCommunity #Investment #Pakistan
 ```
 
-### Exports to China remain at just 0.1% of its $3 trillion imports  [NORMAL]
-- Poster: چین کی تین ٹریلین ڈالر درآمدات میں پاکستان کی برآمدات کا حصہ صرف صفر عشاریہ ایک فیصد ہے / Exports to China at 0.1% of $3tr imports | category other
-- Alternative headline: Pakistan exports make up only 0.1pc of China's $3tr imports
+### Peshawar police claim breakthrough in identifying killers of Nadra official  [NORMAL]
+- Poster: نادرا اہلکار کے قاتلوں کی شناخت کر لی گئی، پولیس کا دعویٰ / Nadra official's killers identified, claim police | category crime
+- Alternative headline: Killers of Nadra official successfully identified by police, reports Dawn
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmdtcVR6Q3pSZ0lkVWxEVlNqRVVqNWJiUnFHbmRRTG1IU1U0RENYMkl5Wm9VOGZTNG9id3gzaTVOVDhoODZCSUlCMEdlQVFmV1N3UDhMeE03Zk9wSjJEOURyMkhfd3dLaFZNaHlnUGNmSEtxN0s0RUZGQ2ZqNFdYTkl5bmRnclnSAY8BQVVfeXFMTU9EWmNwS1BnbllZQ3BrcldodGwyRVlMNjl1NW5vb1hlVFVteWdxbElWV0sxQmJwNFV6NndZRmlhWnhoU0tmekwwS05rclpRZExMRFVvVkxST1FQZXJ1RW5GU2t3bmpLTzJ6REZxUlBXeVVsQl95TzNhSGlySGtpRHRvYW9jS2tmbVV1b1hKS0k?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmdtcVR6Q3pSZ0lkVWxEVlNqRVVqNWJiUnFHbmRRTG1IU1U0RENYMkl5Wm9VOGZTNG9id3gzaTVOVDhoODZCSUlCMEdlQVFmV1N3UDhMeE03Zk9wSjJEOURyMkhfd3dLaFZNaHlnUGNmSEtxN0s0RUZGQ2ZqNFdYTkl5bmRnclnSAY8BQVVfeXFMTU9EWmNwS1BnbllZQ3BrcldodGwyRVlMNjl1NW5vb1hlVFVteWdxbElWV0sxQmJwNFV6NndZRmlhWnhoU0tmekwwS05rclpRZExMRFVvVkxST1FQZXJ1RW5GU2t3bmpLTzJ6REZxUlBXeVVsQl95TzNhSGlySGtpRHRvYW9jS2tmbVV1b1hKS0k?oc=5
-- Supporting coverage: The Express Tribune, Investify
-- Keywords: exports to China, trade deficit, Express Tribune, imports, economy | hashtags: #Exports #China #Economy #Trade
-- Scheduled: Sun 29 Nov, 08:45 AM PKT
-- Caption:
-```
-Recent trade figures highlight a massive disparity, showing that exports to China account for a minuscule fraction of its massive import market.
-
-Exports to China account for a mere 0.1% of the country's massive $3 trillion import market, according to a report by The Express Tribune, highlighting significant untapped potential or trade imbalances.
-
-دی ایکسپریس ٹریبیون کی رپورٹ کے مطابق چین کو ہونے والی برآمدات اس کی تین ٹریلین ڈالر کی بڑی درآمدی مارکیٹ کا صرف صفر عشاریہ ایک فیصد ہیں۔
-
-First reported by The Express Tribune.
-
-#Exports #China #Economy #Trade
-```
-
-### Kinnow exports begin with nationwide clearance directives issued  [NORMAL]
-- Poster: کنوں کی برآمدات کا آغاز، ایئرپورٹس اور بارڈر کراسنگز پر کلیئرنس کی ہدایات جاری / Kinnow exports begin nationwide | category other
-- Alternative headline: Kinnow exports kick off as authorities issue clearance directives
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IN3lyVlc0b2xzS3hZMWktb19FT1VNckRyRHZCN1JGUEdUUUk2MC1yVGU1ajZnUnZmQl9Yb2h6NmYwSWhIRE5QaHFFbFFPRXdlWExtLU5vcUpmQnRZSGxlWlpPX2k?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Kinnow exports, clearance directives, airports, seaports, Dawn | hashtags: #Kinnow #Exports #Agriculture #Pakistan
-- Scheduled: Sun 29 Nov, 08:55 AM PKT
-- Caption:
-```
-Kinnow exports have officially commenced, with authorities issuing strict clearance directives to airports, seaports, and border crossings across the country.
-
-Kinnow exports have officially begun, prompting authorities to issue special clearance directives across airports, seaports, and border crossings nationwide to facilitate smooth seasonal shipments, according to Dawn.
-
-ڈان کے مطابق کنوں کی برآمدات کا باضابطہ آغاز ہو گیا ہے، اور ملک بھر کے ایئرپورٹس، بندرگاہوں اور بارڈر کراسنگز پر کلیئرنس کی خصوصی ہدایات جاری کر دی گئی ہیں۔
-
-First reported by Dawn.
-
-#Kinnow #Exports #Agriculture #Pakistan
-```
-
-### CM Bugti bans transport of oil in passenger buses  [NORMAL]
-- Poster: وزیراعلیٰ بگٹی نے مسافر بسوں میں تیل کی نقل و حمل پر پابندی عائد کر دی / CM Bugti bans oil transport in buses | category other
-- Alternative headline: Balochistan CM bans oil transportation via passenger buses
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNBNUZmbGZGejRsMEJmRDAtVHVpRmVGQzJJaExsRGtFSjAwOGhKNEhZQTAtY1RsUm41RHZuYVdVRHM0MEdoTy1qNFJTWlctTUozUWc4OGNjc203dTdqM3pRYUpyZnZJYl96M1NKZEJFQ3NUT1NKX3dBMTE1enV1dW1BNVlWdnpBN3pR?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: oil transport ban, CM Bugti, passenger buses, Balochistan, Dawn | hashtags: #CMBugti #Balochistan #Safety #News
-- Scheduled: Sun 29 Nov, 09:05 AM PKT
+- Keywords: Nadra official, killers identified, Peshawar police, crime, investigation | hashtags: #PeshawarPolice #Nadra #Crime #Pakistan
+- Scheduled: Sun 29 Nov, 10:05 AM PKT
 - Caption:
 ```
-Chief Minister Bugti has imposed an immediate ban on transporting oil through passenger buses across the region.
+Peshawar police have announced that the perpetrators involved in the killing of a Nadra official have been successfully identified.
 
-Chief Minister Bugti has enforced a strict ban prohibiting the transport of oil inside passenger buses, aiming to enhance passenger safety and prevent hazardous travel conditions, as reported by Dawn.
+Police in Peshawar have announced that the killers of a Nadra official have been identified. Authorities are moving forward with the investigation to apprehend the suspects following the breakthrough in the high-profile case.
 
-ڈان کی رپورٹ کے مطابق وزیراعلیٰ بگٹی نے مسافر بسوں کے اندر تیل کی نقل و حمل پر پابندی عائد کر دی ہے تاکہ مسافروں کی حفاظت کو یقینی بنایا جا سکے۔
+پشاور پولیس نے اعلان کیا ہے کہ نادرا اہلکار کے قاتلوں کی شناخت کر لی گئی ہے۔ اس اہم پیش رفت کے بعد حکام ملزمان کو گرفتار کرنے کے لیے تفتیش کو آگے بڑھا رہے ہیں۔
 
 First reported by Dawn.
 
-#CMBugti #Balochistan #Safety #News
+#PeshawarPolice #Nadra #Crime #Pakistan
 ```
 
-### Trade deficit with nine states widens by 26pc  [NORMAL]
-- Poster: نو ممالک کے ساتھ تجارتی خسارے میں چھبیس فیصد اضافہ / Trade deficit with nine states widens 26pc | category other
-- Alternative headline: Pakistan's trade deficit with nine countries increases 26 percent
+### Rawalpindi SHO and SI arrested for extorting Rs4m from drug traffickers  [NORMAL]
+- Poster: منشیات فروشوں سے لاکھوں روپے بھتہ لینے پر ایس ایچ اور ایس آئی گرفتار / SHO, SI arrested for extorting Rs4m from drug gang | category crime
+- Alternative headline: Two police officers arrested in Rawalpindi over Rs4m drug gang extortion
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWlYM2M0dTk0aHI0S3poc19XQlNMTjZjSXFwS0JMRnRZUmpIV0dCTXVIUkw1UjI2czBQOVJfeTdSWkZleF9YUFJLZ0NYT0ZWQzF3RGZXdWwyVjdMckhUajlFZXRfWVJKTXF6S3BfUWp5bGg4R3hiY0hHSmt3N01NRVB3?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: trade deficit, nine states, 26 percent, Dawn, economy | hashtags: #TradeDeficit #Economy #Pakistan #Business
-- Scheduled: Sun 29 Nov, 09:15 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: SHO and SI arrested, Rawalpindi, extortion, drug trafficking, police corruption | hashtags: #Rawalpindi #PoliceCorruption #Extortion #Crime
+- Scheduled: Sun 29 Nov, 10:15 AM PKT
 - Caption:
 ```
-Official data reveals that Pakistan's trade deficit with nine specific states has expanded significantly by 26 percent.
+An SHO and a Sub-Inspector have been arrested in Rawalpindi for allegedly extorting Rs4 million from a drug trafficking gang.
 
-Pakistan's trade deficit with nine designated states has widened by 26 percent, according to a recent report published by Dawn, pointing to growing economic pressures in external trade.
+A Station House Officer (SHO) and a Sub-Inspector (SI) have been arrested in Rawalpindi for allegedly extorting Rs4 million from a drug trafficking gang. The arrests highlight ongoing accountability measures within local law enforcement agencies.
 
-ڈان کی شائع کردہ رپورٹ کے مطابق نو مخصوص ریاستوں کے ساتھ پاکستان کا تجارتی خسارہ 26 فیصد بڑھ گیا ہے، جو بیرونی تجارت میں بڑھتے ہوئے دباؤ کو ظاہر کرتا ہے۔
+راولپنڈی میں ایک ایس ایچ او اور سب انسپکٹر کو منشیات فروشی کے گروہ سے 4 ملین روپے بھتہ وصول کرنے کے الزام میں گرفتار کر لیا گیا۔ یہ گرفتاریاں مقامی قانون نافذ کرنے والے اداروں میں احتساب کے عمل کی عکاسی کرتی ہیں۔
 
 First reported by Dawn.
 
-#TradeDeficit #Economy #Pakistan #Business
+#Rawalpindi #PoliceCorruption #Extortion #Crime
 ```
 
-- Indian outlets blocked this run: 1 items
+### Stakeholders fear new Sindh medical council may disrupt nationwide doctors' practice  [NORMAL]
+- Poster: سندھ میڈیکل کونسل کے قیام سے ڈاکٹروں کی پریکٹس متاثر ہونے کا خدشہ / Stakeholders fear Sindh council may affect doctors' practice | category other
+- Alternative headline: Creation of Sindh Medical and Dividend Council raises nationwide practice concerns
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Sindh medical council, doctors practice, stakeholders, medical standards, Sindh | hashtags: #SindhMedicalCouncil #Doctors #Healthcare #Pakistan
+- Scheduled: Sun 29 Nov, 10:25 AM PKT
+- Caption:
+```
+Medical stakeholders have expressed serious concerns that the creation of a separate Sindh medical council could impact doctors' practices nationwide.
+
+Stakeholders have raised concerns that the establishment of the Sindh Medical and Dental Council may adversely affect doctors' practice nationwide. Critics fear regulatory fragmentation and inconsistencies in medical standards across different provinces.
+
+فریقین نے خدشات کا اظہار کیا ہے کہ سندھ میڈیکل اینڈ ڈینٹل کونسل کے قیام سے ملک بھر میں ڈاکٹروں کی پریکٹس متاثر ہو سکتی ہے۔ ناقدین کو خدشہ ہے کہ اس سے مختلف صوبوں میں طبی معیار اور ضابطہ کاری میں تضاد پیدا ہوگا۔
+
+First reported by Dawn.
+
+#SindhMedicalCouncil #Doctors #Healthcare #Pakistan
+```
+
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 10 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 23
+- News posts published today: 11 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 24
 
 ## Queue status
-- [needs_review] normal | PIA passengers in UK left distressed as 2 flights cancelled due to abr | Thu 26 Nov, 02:39 AM PKT
-- [needs_review] normal | Moment Nasa spacecraft leaves stadium-sized crater in asteroid | Thu 26 Nov, 02:49 AM PKT
 - [needs_review] normal | Bangladesh ties of 'great importance' to Pakistan, President and PM te | Thu 26 Nov, 02:59 AM PKT
 - [needs_review] normal | Petrol price cut by Rs4 to Rs314 per litre; diesel by Rs5 to Rs348 | Thu 26 Nov, 03:09 AM PKT
 - [needs_review] normal | At least 30 killed in Egypt vehicle fire, health ministry says | Thu 26 Nov, 03:19 AM PKT
@@ -218,8 +219,6 @@ First reported by Dawn.
 - [needs_review] normal | Netflix Cancels Will Ferrell's Golf Comedy 'The Hawk' After One Season | Thu 26 Nov, 07:13 AM PKT
 - [needs_review] normal | UK Winters Getting Shorter and Summers Hotter, Says Met Office | Thu 26 Nov, 07:23 AM PKT
 - [needs_review] normal | Pakistan and China Set Sights on New Gas and Mining Projects | Thu 26 Nov, 08:02 AM PKT
-- [published] promo | [YouTube] Maryam Nawaz’s Medical College Speech & Pindi Show Exposed | Thu 26 Nov, 08:55 AM PKT
-- [published] normal | UK and EU set to release post-Brexit trade and emissions treaties | Thu 26 Nov, 08:55 AM PKT
 - [needs_review] normal | Qatari firm expresses interest in agricultural investment in Pakistan | Thu 26 Nov, 09:05 AM PKT
 - [needs_review] normal | Lahore High Court seeks police report on Maulana Fazl's confinement | Thu 26 Nov, 09:15 AM PKT
 - [published] normal | PPP expresses serious concern over the ongoing situation in Balochista | Thu 26 Nov, 11:05 AM PKT
@@ -475,11 +474,11 @@ First reported by Dawn.
 - [needs_review] normal | Russia and Ukraine Strike Energy Grid as Attacks Kill 10 | Sun 29 Nov, 02:08 AM PKT
 - [needs_review] normal | France, UK and Six Allies Call for Palestinian Elections in 2027 | Sun 29 Nov, 02:18 AM PKT
 - [published] normal | Historic Sikh Gurdwara Reopens in Punjab After 80 Years | Sun 29 Nov, 02:28 AM PKT
-- [queued] normal | Govt and PPP discuss upcoming Parliament session and potential legisla | Sun 29 Nov, 02:38 AM PKT
-- [queued] normal | Will Spain vote in the right wing for the first time in 50 years? | Sun 29 Nov, 02:48 AM PKT
-- [queued] normal | Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition' | Sun 29 Nov, 03:24 AM PKT
-- [queued] normal | No Elevated Lead Levels Found in Iowa Water After Military Blast | Sun 29 Nov, 03:34 AM PKT
-- [queued] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
+- [needs_review] normal | Govt and PPP discuss upcoming Parliament session and potential legisla | Sun 29 Nov, 02:38 AM PKT
+- [needs_review] normal | Will Spain vote in the right wing for the first time in 50 years? | Sun 29 Nov, 02:48 AM PKT
+- [needs_review] normal | Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition' | Sun 29 Nov, 03:24 AM PKT
+- [needs_review] normal | No Elevated Lead Levels Found in Iowa Water After Military Blast | Sun 29 Nov, 03:34 AM PKT
+- [published] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
 - [queued] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
 - [queued] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
 - [queued] normal | Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War | Sun 29 Nov, 05:02 AM PKT
@@ -498,16 +497,20 @@ First reported by Dawn.
 - [queued] normal | Kinnow exports begin with nationwide clearance directives issued | Sun 29 Nov, 08:55 AM PKT
 - [queued] normal | CM Bugti bans transport of oil in passenger buses | Sun 29 Nov, 09:05 AM PKT
 - [queued] normal | Trade deficit with nine states widens by 26pc | Sun 29 Nov, 09:15 AM PKT
+- [queued] normal | Netanyahu proposes rotational government as political survival battle  | Sun 29 Nov, 09:35 AM PKT
+- [queued] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
+- [queued] normal | Sindh CM Murad invites Bohra community to invest in industrial partner | Sun 29 Nov, 09:55 AM PKT
+- [queued] normal | Peshawar police claim breakthrough in identifying killers of Nadra off | Sun 29 Nov, 10:05 AM PKT
+- [queued] normal | Rawalpindi SHO and SI arrested for extorting Rs4m from drug trafficker | Sun 29 Nov, 10:15 AM PKT
+- [queued] normal | Stakeholders fear new Sindh medical council may disrupt nationwide doc | Sun 29 Nov, 10:25 AM PKT
 
 ## Publishing this run
-- Published 'Historic Sikh Gurdwara Reopens in Punjab After 80 Years'.
+- Published 'Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 10856 | output tokens: 6272
-- Errors: 3
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 2 | prompt tokens: 6470 | output tokens: 3392
+- Errors: 1
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan an
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 231 column 7 (char 9370)

@@ -203049,7 +203049,844 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e2b6e23aba5ca0c3a1314b2",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-28T21:08:16+00:00",
+      "last_update": "2026-11-29T04:26:06+00:00",
+      "event": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "forces",
+        "iran",
+        "post",
+        "reports",
+        "starlink",
+        "used",
+        "washington"
+      ],
+      "source_excerpt": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+          "published_at": "2026-11-28T21:08:16+00:00"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybFdpMWM0S282RjhrQllZeHp4TzNDNW02dkVTN3dxWjBXbUNFcWp5bUVWYVBYTW4zR0pWYjVTS2twNjJ0V0RMcmtKYnJDaVp3Zi14d21Gb2xUVXV1LTBYSFBEckl3OTZDS1E?oc=5",
+          "published_at": "2026-11-28T21:31:57+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "published_at": "2026-11-28T22:28:01+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEhLX0xIWm4tME9zTlY5X1VFc2xUVV9WR3hjc3RhNWphd2wxYkRoN1VpWWNaTUM2U0RNTlhjN3FnVFlkb2xFMERTTlhSMWQxb1JtM1NvOUVOM1RFbHl5bUpWOVJqeDJaa0cwSElaa2pKM1p6Sl9FaEFzQndndHFudXRxLVE4YzRGOWwweDhPUWprb092b3NzYVdMNFNadkQ4?oc=5",
+          "published_at": "2026-11-28T22:28:01+00:00"
+        },
+        {
+          "name": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VGxYUWhEa19Odng5eFVvb202akY2Uy01a09hRmFwTVVONmNaSXBpOHY3X0QzaldSbDNVUVhJVzFzX2tGUWVIZ0dBb3lUNS1LVmloaTdsdzVwdHFMUTB1RTJiLXlyMXc?oc=5",
+          "published_at": "2026-11-28T22:53:00+00:00"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVDcwZ3ltNnRPczU2bmEzZktCYThfb0xoTnU5V1FfbVVWLUo3a3JQODBvRFY4TFIyQnNwMndKUG1DeEw0WXNNczBtdl9lbnFYQjhwNXd4WlVyNHF4SEI3MDAzeTdselZoZVlja1Y5aFA2Tjc3TWc?oc=5",
+          "published_at": "2026-11-29T04:05:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+          "published_at": "2026-11-29T04:26:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+        "publisher_url": "https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae69751609ce27b7db527c34",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T04:18:56+00:00",
+      "event": "Nadra official’s killers identified, claim police",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claim",
+        "dawn",
+        "identified",
+        "killers",
+        "nadra",
+        "official",
+        "police"
+      ],
+      "source_excerpt": "Nadra official’s killers identified, claim police Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047714/nadra-officials-killers-identified-claim-peshawar-police",
+          "published_at": "2026-11-29T04:18:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9550c5ed9224b41cc3e9ef2e",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T00:24:03+00:00",
+      "last_update": "2026-11-29T04:12:20+00:00",
+      "event": "SHO, SI arrested for extorting Rs4m from drug trafficking gang",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "dawn",
+        "drug",
+        "extorting",
+        "for",
+        "from",
+        "gang",
+        "rs4m",
+        "sho",
+        "trafficking"
+      ],
+      "source_excerpt": "SHO, SI arrested for extorting Rs4m from drug trafficking gang Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5",
+          "published_at": "2026-11-29T00:24:03+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047733/rawalpindi-sho-si-arrested-for-extorting-rs4m-from-drug-trafficking-gang",
+          "published_at": "2026-11-29T04:12:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9b00b401af0c49c87a442c9",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:52:20+00:00",
+      "last_update": "2026-11-29T03:52:20+00:00",
+      "event": "Three killed, six hurt in trailer-bus collision on Northern Bypass, Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "15pm",
+        "accident",
+        "and",
+        "apparently",
+        "around",
+        "bus",
+        "bypass",
+        "collided",
+        "collision",
+        "due",
+        "evening",
+        "fatal",
+        "hurt",
+        "injured",
+        "karachi",
+        "killed",
+        "limits",
+        "near",
+        "northern",
+        "occurred",
+        "official",
+        "others",
+        "persons",
+        "point",
+        "police",
+        "rec",
+        "said",
+        "saturday",
+        "six",
+        "station",
+        "surjani",
+        "the",
+        "three",
+        "town",
+        "traffic",
+        "trailer",
+        "were",
+        "when",
+        "with",
+        "within",
+        "zero"
+      ],
+      "source_excerpt": "KARACHI: Three persons were killed and six others injured when a trailer collided with a bus on the Northern Bypass within the limits of Surjani Town police station on Saturday evening. A traffic police official said the fatal accident occurred near Zero Point at around 7:15pm, apparently due to rec",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi",
+          "published_at": "2026-11-29T03:52:20+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPME9PMHhDOG1hOVluSUlSSUtrSWxqUEhvQWF0cDB3MXJfSnZwbXZZLVJvRGJQSm01eG0yZnB1OWc4WDJTOHhzWk9icHBjWVpIaXJvdEt2X0lJQVBOdW91UUR2b1NOQk1XVmp0dnpwNGczcXpzc0lqZURweU1NQklFUHNSZmlTaVVJOUtFQ3hsVG9RNEtoczRVYXB1VjJaNy1MV1hDM05MZWNETzA?oc=5",
+          "published_at": "2026-11-29T03:52:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi",
+        "publisher_url": "https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "91d11d13a06e4ec5bad3dbb5",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T00:23:36+00:00",
+      "last_update": "2026-11-29T03:46:17+00:00",
+      "event": "Madressah registration allowed under Societies Act",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "allowed",
+        "dawn",
+        "madressah",
+        "registration",
+        "societies",
+        "under"
+      ],
+      "source_excerpt": "Madressah registration allowed under Societies Act Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0lhaGhKV1lJZmU1c2ZNdUZIeFBnakExdk14MnhTY1h2YkxKdkE3S1d0RHV3SDlOSVZvY19OcEwxcElRWDEtNERpYkItTy1HUjYzcVBnd1o2SWtmQ1JWSl9mbmpFdk5QYkRyVmlqbDBXdmQ2Tzd3ZE96bjNOT0RmUjlHby1HRExsRmw2Yg?oc=5",
+          "published_at": "2026-11-29T00:23:36+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047766/madressah-registration-allowed-under-societies-act",
+          "published_at": "2026-11-29T03:46:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0lhaGhKV1lJZmU1c2ZNdUZIeFBnakExdk14MnhTY1h2YkxKdkE3S1d0RHV3SDlOSVZvY19OcEwxcElRWDEtNERpYkItTy1HUjYzcVBnd1o2SWtmQ1JWSl9mbmpFdk5QYkRyVmlqbDBXdmQ2Tzd3ZE96bjNOT0RmUjlHby1HRExsRmw2Yg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e81dfc8b88c2a1917f2eec47",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T04:15:30+00:00",
+      "event": "Sites for drinking water schemes identified in upper Bara",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bara",
+        "dawn",
+        "drinking",
+        "for",
+        "identified",
+        "schemes",
+        "sites",
+        "upper",
+        "water"
+      ],
+      "source_excerpt": "Sites for drinking water schemes identified in upper Bara Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjN1dGtTS1pGTGRaTFM5WHJsRjE2b1VBOFpVUWJmOUJrSGgzY2loSjFJX1ZCWEpJQ2xmUG9tRjlaZ1J2Vm5fU1oxRDh1cDJpZmxGUHJPVVJtSDg1SFRWcWJqcy1oR1dhNWFSWXFjYUM3enhUYWhKcVlHRWxjQnRxSFpxeUdpdDVQamtkNU9qYzhUWndjY2c?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047709/sites-for-drinking-water-schemes-identified-in-upper-bara",
+          "published_at": "2026-11-29T04:15:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjN1dGtTS1pGTGRaTFM5WHJsRjE2b1VBOFpVUWJmOUJrSGgzY2loSjFJX1ZCWEpJQ2xmUG9tRjlaZ1J2Vm5fU1oxRDh1cDJpZmxGUHJPVVJtSDg1SFRWcWJqcy1oR1dhNWFSWXFjYUM3enhUYWhKcVlHRWxjQnRxSFpxeUdpdDVQamtkNU9qYzhUWndjY2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8f29ea1faf74f9f8caebb6c",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T04:09:36+00:00",
+      "event": "Govt notifies rules for civil admin",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admin",
+        "civil",
+        "dawn",
+        "for",
+        "govt",
+        "notifies",
+        "rules"
+      ],
+      "source_excerpt": "Govt notifies rules for civil admin Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BanJEbkFhd1hXNWdqVnBzVUJZNFU1VXh3aWpoaVFFR2pVd1BhdlRBclVwbzd4TEI1dGtfSTd1TDZCMkphRkpTYmExTEZxcmMxa2tfV1p1bE9JcXpNbnMzaVhESUVTeEtzLWs0dF83LXdSdXVsUUpyUA?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047867/kp-notifies-rules-for-civil-admin-years-after-provincial-govts-enactment",
+          "published_at": "2026-11-29T04:09:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BanJEbkFhd1hXNWdqVnBzVUJZNFU1VXh3aWpoaVFFR2pVd1BhdlRBclVwbzd4TEI1dGtfSTd1TDZCMkphRkpTYmExTEZxcmMxa2tfV1p1bE9JcXpNbnMzaVhESUVTeEtzLWs0dF83LXdSdXVsUUpyUA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "25457b04b1b528b7557def88",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:56:19+00:00",
+      "last_update": "2026-11-29T03:56:21+00:00",
+      "event": "Division persists in PA over demand for new provinces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "demand",
+        "division",
+        "for",
+        "new",
+        "over",
+        "persists",
+        "provinces"
+      ],
+      "source_excerpt": "Division persists in PA over demand for new provinces Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5",
+          "published_at": "2026-11-29T03:56:19+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047866/division-persists-in-sindh-assembly-over-demand-for-new-provinces",
+          "published_at": "2026-11-29T03:56:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec2a202817a7deab1ce53f3a",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T04:14:06+00:00",
+      "last_update": "2026-11-29T04:14:06+00:00",
+      "event": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "approach",
+        "beijing",
+        "china",
+        "dialogue",
+        "election",
+        "engage",
+        "gains",
+        "governing",
+        "insists",
+        "party",
+        "poll",
+        "pragmatic",
+        "responds",
+        "results",
+        "reunification",
+        "taipei",
+        "taiwan",
+        "take",
+        "the",
+        "urging"
+      ],
+      "source_excerpt": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+          "published_at": "2026-11-29T04:14:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3390855a5e464ab7f84c2a28",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:29:43+00:00",
+      "last_update": "2026-11-29T03:29:43+00:00",
+      "event": "Domestic abuse survivors find strength through boxing",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abuse",
+        "after",
+        "and",
+        "boxing",
+        "confidence",
+        "domestic",
+        "find",
+        "heal",
+        "help",
+        "lost",
+        "rebuild",
+        "strength",
+        "survivors",
+        "the",
+        "them",
+        "they",
+        "through",
+        "trauma",
+        "turn"
+      ],
+      "source_excerpt": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+          "published_at": "2026-11-29T03:29:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "935137392d2fd9f379ae0a82",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T04:12:53+00:00",
+      "last_update": "2026-11-29T04:12:53+00:00",
+      "event": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administration",
+        "benjamin",
+        "break",
+        "caretaker",
+        "critical",
+        "deadlock",
+        "eisenkot",
+        "election",
+        "form",
+        "gadi",
+        "has",
+        "hold",
+        "israeli",
+        "leadership",
+        "meet",
+        "minister",
+        "netanyahu",
+        "prime",
+        "rivals",
+        "talks",
+        "week",
+        "who",
+        "will"
+      ],
+      "source_excerpt": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T04:12:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d2ed831a3e14b3b130f37515",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T04:13:28+00:00",
+      "last_update": "2026-11-29T04:13:28+00:00",
+      "event": "Chashma canal water supply restored after breach repair",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "breach",
+        "canal",
+        "chashma",
+        "dawn",
+        "repair",
+        "restored",
+        "supply",
+        "water"
+      ],
+      "source_excerpt": "Chashma canal water supply restored after breach repair Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1RBM0F2NE5oOGZ5V0RoclVpMnBiNENwNzBXYTc2eHJIdkJsVDh4aUFuaUdhS2oxMHlrR1lTTGNFNHVublNPTWhKdXJ4SmczaVdpY3A4RGI1ZEtEOEJIWlBKaGUxREduLVg4cmt4T1JBaU5oa0dORThaZkN0dHF3REY1c3l5dDVvZ1Z1Q3p4TFhONnc?oc=5",
+          "published_at": "2026-11-29T04:13:28+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047716/chashma-canal-water-supply-restored-after-breach-repair",
+          "published_at": "2026-11-29T04:13:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1RBM0F2NE5oOGZ5V0RoclVpMnBiNENwNzBXYTc2eHJIdkJsVDh4aUFuaUdhS2oxMHlrR1lTTGNFNHVublNPTWhKdXJ4SmczaVdpY3A4RGI1ZEtEOEJIWlBKaGUxREduLVg4cmt4T1JBaU5oa0dORThaZkN0dHF3REY1c3l5dDVvZ1Z1Q3p4TFhONnc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f4d81b4b966c53fc45a2d75e",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:41:01+00:00",
+      "last_update": "2026-11-29T03:41:01+00:00",
+      "event": "14 arrested for ‘manipulating fuel dispensers’ in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "agency",
+        "allegedly",
+        "also",
+        "arrested",
+        "arresting",
+        "crime",
+        "cyber",
+        "devices",
+        "digital",
+        "dispensers",
+        "dispensing",
+        "displayed",
+        "filling",
+        "for",
+        "fuel",
+        "has",
+        "investigation",
+        "lahore",
+        "less",
+        "machines",
+        "manipulating",
+        "meters",
+        "national",
+        "nccia",
+        "petrol",
+        "quantity",
+        "raiding",
+        "spokesperson",
+        "started",
+        "station",
+        "supply",
+        "suspects",
+        "than",
+        "the",
+        "through"
+      ],
+      "source_excerpt": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) has also started raiding filling station arresting 14 suspects for allegedly manipulating fuel dispensing machines through digital devices to supply less petrol than the quantity displayed on the meters. According to an NCCIA spokesperson",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047729/14-arrested-for-manipulating-fuel-dispensers-in-lahore",
+          "published_at": "2026-11-29T03:41:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047729/14-arrested-for-manipulating-fuel-dispensers-in-lahore",
+        "publisher_url": "https://www.dawn.com/news/2047729/14-arrested-for-manipulating-fuel-dispensers-in-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "08be119b4cdc677b723721d0",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T04:30:25+00:00",
+      "last_update": "2026-11-29T04:30:25+00:00",
+      "event": "Islamabad benami property scandal: FIA, NAB ‘expand probe’ into fake CNIC network",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "benami",
+        "cnic",
+        "expand",
+        "fake",
+        "fia",
+        "into",
+        "islamabad",
+        "nab",
+        "network",
+        "probe",
+        "property",
+        "scandal"
+      ],
+      "source_excerpt": "Islamabad benami property scandal: FIA, NAB ‘expand probe’ into fake CNIC network",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-benami-property-fia-nab-expand-probe",
+          "published_at": "2026-11-29T04:30:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/islamabad-benami-property-fia-nab-expand-probe",
+        "publisher_url": "https://arynews.tv/islamabad-benami-property-fia-nab-expand-probe",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "59475d2d97816b27e8f2b3a7",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:33:01+00:00",
+      "last_update": "2026-11-29T03:33:01+00:00",
+      "event": "Key meetings take place in Lahore and Islamabad as political activity intensifies",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activity",
+        "and",
+        "geo",
+        "intensifies",
+        "islamabad",
+        "key",
+        "lahore",
+        "meetings",
+        "news",
+        "place",
+        "political",
+        "take"
+      ],
+      "source_excerpt": "Key meetings take place in Lahore and Islamabad as political activity intensifies Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBieW9YUlpBQVhoTU9kMVZBRTNlZVV0eUN4b3lFdEdfcE5zLTBXWXdTRTdfa29LOXU0TE01OWxmQ0pwUzk3SGdPUkExYzRQejhFOGpCd2VTOTF0TkZRMGhlWFBMRjlVLUJPT002X2VweG5Ra3JxVy1oNkxRMlpqREl1WHdqNEhWNFpsd25tWDRCYWZHX0J5ZXFWUTFlSHJ5aXlIaUUxaWVSb0NBUlBEV0I1NDJ1WEowTmp6V2hlQTh3U1pGeWc?oc=5",
+          "published_at": "2026-11-29T03:33:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBieW9YUlpBQVhoTU9kMVZBRTNlZVV0eUN4b3lFdEdfcE5zLTBXWXdTRTdfa29LOXU0TE01OWxmQ0pwUzk3SGdPUkExYzRQejhFOGpCd2VTOTF0TkZRMGhlWFBMRjlVLUJPT002X2VweG5Ra3JxVy1oNkxRMlpqREl1WHdqNEhWNFpsd25tWDRCYWZHX0J5ZXFWUTFlSHJ5aXlIaUUxaWVSb0NBUlBEV0I1NDJ1WEowTmp6V2hlQTh3U1pGeWc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "793d3ec35ecd85b8d29f69dc",
+      "remembered_at": "2026-11-29T04:35:56.929706+00:00",
+      "event_date": "2026-11-29T03:46:45+00:00",
+      "last_update": "2026-11-29T03:46:45+00:00",
+      "event": "Sindh PA witnesses stormy session on new provinces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "new",
+        "provinces",
+        "session",
+        "sindh",
+        "stormy",
+        "the",
+        "tribune",
+        "witnesses"
+      ],
+      "source_excerpt": "Sindh PA witnesses stormy session on new provinces The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzh5OW1zQWcyaEJEU1lHTUc0LWx3ekJVSF9PdlpkaE40d2dhZkRibjRuLXZBajhiR1FfQ1pBS2NaVXRuQThEU1lmNWEwaUF1R3N2U2x3QUZXUzFKVEpfRGZUdWJEZ0hSWTdmZUhyTi1EdElRZHZRQjdpMXYybFpHM2JFMGkwMGFtTzJlaExuZWbSAZgBQVVfeXFMT0RyMzlSR0FsZ1EzWklfaVg5Y1YzQVFfZ202WV94MEQzREpkSmhhRGVVN3ZNQ0Ezb08tUmUwUjhQV21oMjNYWVAtZ2NTbGZuVExCVXZxY0JlOTJSUFZ1a1Z0OGpnd2lzTERhMEM5Q3dmSjFIcXZDT01JcGdnb0RzZlAtN1U1UF9VRlRuY0Vkb0tCUjJUNjFhbmM?oc=5",
+          "published_at": "2026-11-29T03:46:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzh5OW1zQWcyaEJEU1lHTUc0LWx3ekJVSF9PdlpkaE40d2dhZkRibjRuLXZBajhiR1FfQ1pBS2NaVXRuQThEU1lmNWEwaUF1R3N2U2x3QUZXUzFKVEpfRGZUdWJEZ0hSWTdmZUhyTi1EdElRZHZRQjdpMXYybFpHM2JFMGkwMGFtTzJlaExuZWbSAZgBQVVfeXFMT0RyMzlSR0FsZ1EzWklfaVg5Y1YzQVFfZ202WV94MEQzREpkSmhhRGVVN3ZNQ0Ezb08tUmUwUjhQV21oMjNYWVAtZ2NTbGZuVExCVXZxY0JlOTJSUFZ1a1Z0OGpnd2lzTERhMEM5Q3dmSjFIcXZDT01JcGdnb0RzZlAtN1U1UF9VRlRuY0Vkb0tCUjJUNjFhbmM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T03:25:23.204190+00:00"
+  "updated_at": "2026-11-29T04:35:56.929706+00:00"
 }
