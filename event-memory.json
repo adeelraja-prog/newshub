@@ -200650,7 +200650,1125 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa9fcba734e2546705ca0cfe",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-28T21:03:48+00:00",
+      "last_update": "2026-11-29T01:12:32+00:00",
+      "event": "Cartoon: November 29, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "cartoon",
+        "express",
+        "november",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Cartoon: November 29, 2026 The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ODFWRmRVZWFyZzNtUWN0M3VWUWVTbjk3X0JLRkdlU3VRWkdLUXF4M3Z2VlNSbF9FenY5bzlRT3N4amNlX24zbWNkdlRGN1NuZHIyLW5ubERQbnJtZGwybW9aRnB4eWxZYWJsZndTQQ?oc=5",
+          "published_at": "2026-11-28T21:03:48+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ON01CYXJfNFlaRy1nYTJSZnRqNVROV2ZxTmNuRkNvWE83b0l3dXpkdFE1UWVMVERUYUxsN21FSzNhUERpVGM0R1N0VlZPeU1MX0kyYUR2NG5MbFVKMnhLS1Z6N09VM3NkS3VBeXpaRQ?oc=5",
+          "published_at": "2026-11-28T21:05:23+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMSktKT1pBU2E0dks1Rm9ic0dvLXRKamYzakFKZFBob21JMk10STVZaHRwdGkzeUszN1JqWkNlM2tqQjVzeHFmX2hhVTJMSkFhaHV0M2l0RXM0MERJMXRPcWFoVUlJeG14TGxBM2xZQQ?oc=5",
+          "published_at": "2026-11-28T21:06:57+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5clRmWFRScWpoYXIwX3M0X3UxQkE1Mlh0VnNWOHFuY0NfQ0dzVjBxSW5MdWlJTDBpRkZDb0ZjclN1MG0tckJKODJRYXpiclU0czBDMDhub2RCZ0ZXM1lkZQ?oc=5",
+          "published_at": "2026-11-28T23:46:40+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40N2FyQnBhcGNyOTdPRW5RakFfOUJIcEU2U2Q0bFh4ZmRoc1ZTU004MHA0aWVlWjY4MlZrcWZlNUI5OHNOMmdPZXdzSGpDNjJobWpublpJeE5WYzItbzJIRElrSGR2TmNpaHc?oc=5",
+          "published_at": "2026-11-29T01:12:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5clRmWFRScWpoYXIwX3M0X3UxQkE1Mlh0VnNWOHFuY0NfQ0dzVjBxSW5MdWlJTDBpRkZDb0ZjclN1MG0tckJKODJRYXpiclU0czBDMDhub2RCZ0ZXM1lkZQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "afd1506d499ebb0477604268",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-28T17:31:44+00:00",
+      "last_update": "2026-11-29T00:24:32+00:00",
+      "event": "Historic Gurdwara restored in Nowshera Virkan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "gurdwara",
+        "historic",
+        "nowshera",
+        "restored",
+        "virkan"
+      ],
+      "source_excerpt": "Historic Gurdwara restored in Nowshera Virkan Dawn",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd3dvV1g2c1J5RkFybjMxcmFhb1VpaUJQTVZNWjdaTlhlOXVrMmFxdThCWng4bGVoZnFUQkdWV2lOWkdqLXNqd2p0VDhWaGdGdmt4RHNnbFVPME1pTlIwRDdCZm9EMnROa3ZfYTdDbU52dG41TUtFQzFmOWQyMG9tU3BYejZkUnJvQUwwUmJRSXJjNFBsX2VYRjd0dURULS1hTnc1RWRsVDkwRzRiUEFWU0twblZiY2pTaTY4SUpn?oc=5",
+          "published_at": "2026-11-28T17:31:44+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWklSVjdmeFFOS1BrRE9hb2x0U3lsRmQ0aGMydGR5ZkQ2d1FzUU5leFNpYW5pbVhtRGZvVmVxYUM2YnpPUFRYNC1fU0hUaDVnTkE1amRUWGhSc3E5Z1ZQekNZbGdZV3ZESlNjeDdHSXpyYWc1Q1lJZVVGOXN4NnBvdWtGMlJIQQ?oc=5",
+          "published_at": "2026-11-29T00:24:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWklSVjdmeFFOS1BrRE9hb2x0U3lsRmQ0aGMydGR5ZkQ2d1FzUU5leFNpYW5pbVhtRGZvVmVxYUM2YnpPUFRYNC1fU0hUaDVnTkE1amRUWGhSc3E5Z1ZQekNZbGdZV3ZESlNjeDdHSXpyYWc1Q1lJZVVGOXN4NnBvdWtGMlJIQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a741e8259e706f09bf779e2",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-28T23:57:47+00:00",
+      "last_update": "2026-11-28T23:58:16+00:00",
+      "event": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "amid",
+        "are",
+        "becoming",
+        "border",
+        "broader",
+        "campaign",
+        "combat",
+        "crackdown",
+        "crossings",
+        "instrument",
+        "iran",
+        "iraq",
+        "oil",
+        "part",
+        "smuggling",
+        "trump",
+        "unofficial",
+        "warns"
+      ],
+      "source_excerpt": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+          "published_at": "2026-11-28T23:57:47+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ1hhcGJTN3puXzRxX1lidE5TMmprOFdlSEg0cTFrQjNCdjVFMVJLd0dsN2hfT2xPbHE4MmxmcHV6NHM1ZHBuMGxDeHlPbW1lRzRIc1h4OWk0anlWNlUtMXZ0ZzQ0a09TWUhFZGJiNlRDdUdMdkNvdWtTMkdTZEpXWlN2NUZScnNYQ3c4dlViSl9iTXBBWmhsM2FmX2NuNW8yZmUwbWJoaEFycF8zV09RQnVtYW_SAboBQVVfeXFMT1hheDhvMUtZaTVHNXVkSmZnaEdhTVdRZmUzV0l0d0s4RjdyajI5XzNTVFdwVHBXT0dqcGZFLThqM0VNdVpMZWs5QUh4WFBST1NIbFhkb0gzc3pkS2tCeHpnVHN0TVgxc1FxTEFxa1hZc2NxRWt6ZTQ5VW5kdjdFUE5OYzdhRVNQSElnZDRlRk9uT3BqT1BVOGRDTk9maEhadXNZTmFzQTdhaF9QZkZSc01ET1Vwekd3akxn?oc=5",
+          "published_at": "2026-11-28T23:58:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "296ef14da053c1e74add8cfd",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:49:29+00:00",
+      "last_update": "2026-11-29T00:49:29+00:00",
+      "event": "Can the US regain influence in the Sahel?",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "and",
+        "can",
+        "chinese",
+        "governments",
+        "growing",
+        "influence",
+        "led",
+        "military",
+        "rebuild",
+        "regain",
+        "russian",
+        "sahel",
+        "seeks",
+        "the",
+        "ties",
+        "washington",
+        "with"
+      ],
+      "source_excerpt": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+          "published_at": "2026-11-29T00:49:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "909c4e0441dd3c18bc264670",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:25:48+00:00",
+      "last_update": "2026-11-29T00:25:48+00:00",
+      "event": "Pilot ordered to abort landing as earthquake shakes LAX",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abort",
+        "air",
+        "airlines",
+        "airport",
+        "angeles",
+        "controllers",
+        "delta",
+        "earthquake",
+        "international",
+        "its",
+        "landing",
+        "lax",
+        "los",
+        "ordered",
+        "pilot",
+        "plane",
+        "shakes",
+        "traffic"
+      ],
+      "source_excerpt": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+          "published_at": "2026-11-29T00:25:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b8e5e61da94e977b2ee573e",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:00:47+00:00",
+      "last_update": "2026-11-29T00:00:47+00:00",
+      "event": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "caught",
+        "continues",
+        "east",
+        "fighting",
+        "fire",
+        "has",
+        "hitting",
+        "hormuz",
+        "iran",
+        "live",
+        "mine",
+        "naval",
+        "navy",
+        "oil",
+        "said",
+        "strait",
+        "tanker",
+        "the",
+        "war",
+        "yemen"
+      ],
+      "source_excerpt": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+          "published_at": "2026-11-29T00:00:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df576948b4e60ee4c200e695",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-28T23:53:41+00:00",
+      "last_update": "2026-11-28T23:53:41+00:00",
+      "event": "Miraculous rescue of boy from borehole in Indonesia",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "being",
+        "borehole",
+        "boy",
+        "deep",
+        "for",
+        "from",
+        "hours",
+        "indonesia",
+        "metre",
+        "miraculous",
+        "more",
+        "old",
+        "rescue",
+        "rescued",
+        "than",
+        "three",
+        "trapped",
+        "was",
+        "year"
+      ],
+      "source_excerpt": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+          "published_at": "2026-11-28T23:53:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+        "publisher_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a125bf7b0119109b7eefacfd",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:06:11+00:00",
+      "last_update": "2026-11-29T00:06:11+00:00",
+      "event": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "category": "other",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "are",
+        "automatic",
+        "choice",
+        "comes",
+        "coming",
+        "complex",
+        "contraception",
+        "decade",
+        "dropped",
+        "experts",
+        "has",
+        "longer",
+        "off",
+        "over",
+        "past",
+        "pill",
+        "proportion",
+        "reasons",
+        "say",
+        "taking",
+        "the",
+        "when",
+        "why",
+        "women",
+        "young"
+      ],
+      "source_excerpt": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "sources": [
+        {
+          "name": "BBC Health",
+          "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T00:06:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC Health",
+        "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+        "publisher_url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1ab5536d6ef6b4da5581bbe4",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:58:01+00:00",
+      "last_update": "2026-11-29T00:58:01+00:00",
+      "event": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid?",
+      "category": "politics",
+      "scope": "international",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bbc",
+        "bid",
+        "can",
+        "edwin",
+        "into",
+        "kenya",
+        "political",
+        "popularity",
+        "presidential",
+        "rising",
+        "sifuna",
+        "star",
+        "turn"
+      ],
+      "source_excerpt": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid? BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5",
+          "published_at": "2026-11-29T00:58:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5",
+        "publisher_url": "https://www.bbc.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04162fa182e53a4daf8f01d7",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:22:45+00:00",
+      "last_update": "2026-11-29T00:22:45+00:00",
+      "event": "CM Murad invites Bohra community to invest in Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bohra",
+        "community",
+        "dawn",
+        "invest",
+        "invites",
+        "murad",
+        "sindh"
+      ],
+      "source_excerpt": "CM Murad invites Bohra community to invest in Sindh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5",
+          "published_at": "2026-11-29T00:22:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cbf26737dfe87fca08c946a0",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:24:03+00:00",
+      "last_update": "2026-11-29T00:24:03+00:00",
+      "event": "44pc work on Islamabad Expressway service road completed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "44pc",
+        "completed",
+        "dawn",
+        "expressway",
+        "islamabad",
+        "road",
+        "service",
+        "work"
+      ],
+      "source_excerpt": "44pc work on Islamabad Expressway service road completed Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEVZM3ZiWnVkVHdyVFZtcnN0MXpJV0RGWWh4Y1RBdWxRamQ1ZXlQd1VoU1JVeWtFdURTWmlmNWdKWUVpS0s0ZkFJQUhuTFdvYnBsV0lKRHFjeHFSeHZueEozbXMxZXE4TFdTeU5Ja21RXzZXcW9SV0x4aDJsX05YbjdxZTZXWlFHMHJfVHhOOVpNRzky?oc=5",
+          "published_at": "2026-11-29T00:24:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEVZM3ZiWnVkVHdyVFZtcnN0MXpJV0RGWWh4Y1RBdWxRamQ1ZXlQd1VoU1JVeWtFdURTWmlmNWdKWUVpS0s0ZkFJQUhuTFdvYnBsV0lKRHFjeHFSeHZueEozbXMxZXE4TFdTeU5Ja21RXzZXcW9SV0x4aDJsX05YbjdxZTZXWlFHMHJfVHhOOVpNRzky?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e601d4612c667fc41d366a4",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:23:00+00:00",
+      "last_update": "2026-11-29T00:23:00+00:00",
+      "event": "Lahore ranked world’s most polluted major city",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "city",
+        "dawn",
+        "lahore",
+        "major",
+        "most",
+        "polluted",
+        "ranked",
+        "world"
+      ],
+      "source_excerpt": "Lahore ranked world’s most polluted major city Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSm9ybnZxaDhWM2xwQkxmRjdDcUpla2lycDg0WlFRT3dOeHI2RGZMTzJWemVqUmFVd1Ywcmhtb2VNXzFoRUFBRlByQzR1eElhdzZ6WVdzTkVCdHI2RWJIUmpobmtTR1BKdHQ4b2JiSTYwblAyMDNoWW1yOC1HS2hpU0JjU1BUQQ?oc=5",
+          "published_at": "2026-11-29T00:23:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSm9ybnZxaDhWM2xwQkxmRjdDcUpla2lycDg0WlFRT3dOeHI2RGZMTzJWemVqUmFVd1Ywcmhtb2VNXzFoRUFBRlByQzR1eElhdzZ6WVdzTkVCdHI2RWJIUmpobmtTR1BKdHQ4b2JiSTYwblAyMDNoWW1yOC1HS2hpU0JjU1BUQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df47b37967b10006b4bc8378",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:26:05+00:00",
+      "last_update": "2026-11-29T00:26:05+00:00",
+      "event": "THE WORLD IN KARACHI, AGAIN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "again",
+        "dawn",
+        "karachi",
+        "the",
+        "world"
+      ],
+      "source_excerpt": "THE WORLD IN KARACHI, AGAIN Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sTF85eU02X3dJeDM3b0otM0xwcWtFOFJVNVp1MTIza1dqZW8yMnBCTDhfVzhjS29ObVVmZWZhMWJMTWRhSEo5R3o5M3ZUc0F4elhQbXdCOVhoN01LTXYtaWR4dS1XbnlvQ0IwYQ?oc=5",
+          "published_at": "2026-11-29T00:26:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sTF85eU02X3dJeDM3b0otM0xwcWtFOFJVNVp1MTIza1dqZW8yMnBCTDhfVzhjS29ObVVmZWZhMWJMTWRhSEo5R3o5M3ZUc0F4elhQbXdCOVhoN01LTXYtaWR4dS1XbnlvQ0IwYQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89701e222317a049c1f38c22",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:23:49+00:00",
+      "last_update": "2026-11-29T00:23:49+00:00",
+      "event": "Pakistan still in grip of measles amid decline in global deaths",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "dawn",
+        "deaths",
+        "decline",
+        "global",
+        "grip",
+        "measles",
+        "pakistan",
+        "still"
+      ],
+      "source_excerpt": "Pakistan still in grip of measles amid decline in global deaths Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSm1aZ3VmMWMyekVFaGxSN1lMeGRuMzFId1hZakd6a1lYTGJzY0doejh1bkMzSVRraHhQdUpGSC1heXpoYzdHT2s4WFZzLWNSNG14MjBYenRZdlM1WV9LUXRBQ3RYZ3doSE1xVS1PRmoyNHhZQmFveFVlTkZhTExVRnVsVGFIMkpySEk1aGpHVWR5enljYTE2NlJfUnNjZw?oc=5",
+          "published_at": "2026-11-29T00:23:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSm1aZ3VmMWMyekVFaGxSN1lMeGRuMzFId1hZakd6a1lYTGJzY0doejh1bkMzSVRraHhQdUpGSC1heXpoYzdHT2s4WFZzLWNSNG14MjBYenRZdlM1WV9LUXRBQ3RYZ3doSE1xVS1PRmoyNHhZQmFveFVlTkZhTExVRnVsVGFIMkpySEk1aGpHVWR5enljYTE2NlJfUnNjZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "69a1767314a024e81831b50c",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:22:24+00:00",
+      "last_update": "2026-11-29T00:22:24+00:00",
+      "event": "Both Pakistan teams reach semi-finals at IBSF Team World Cup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "both",
+        "cup",
+        "dawn",
+        "finals",
+        "ibsf",
+        "pakistan",
+        "reach",
+        "semi",
+        "team",
+        "teams",
+        "world"
+      ],
+      "source_excerpt": "Both Pakistan teams reach semi-finals at IBSF Team World Cup Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjg2U3RtZlhZYl9DcVkzRXNHejVTT2JSTUNWa2piNVVmUTQzcWx0MnJXMlBSWk9VLTJ0RWJ3SUw4S0ZqZ1MySF9idUNxVnotaFo3cWJZRTlHTXl4V2xiN2RjWjZfdE1qS2ZuUnduSUhrMFZId0lsTGFyMXhPYzdyRWtaOUUzVDlWR254eWowblhYU2hSVnJyQVd3?oc=5",
+          "published_at": "2026-11-29T00:22:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjg2U3RtZlhZYl9DcVkzRXNHejVTT2JSTUNWa2piNVVmUTQzcWx0MnJXMlBSWk9VLTJ0RWJ3SUw4S0ZqZ1MySF9idUNxVnotaFo3cWJZRTlHTXl4V2xiN2RjWjZfdE1qS2ZuUnduSUhrMFZId0lsTGFyMXhPYzdyRWtaOUUzVDlWR254eWowblhYU2hSVnJyQVd3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d2e40c698bc832d2ccd73874",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:23:36+00:00",
+      "last_update": "2026-11-29T00:23:36+00:00",
+      "event": "Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affect",
+        "council",
+        "creation",
+        "dawn",
+        "doctors",
+        "fear",
+        "may",
+        "nationwide",
+        "practice",
+        "sindh",
+        "stakeholders"
+      ],
+      "source_excerpt": "Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5",
+          "published_at": "2026-11-29T00:23:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06fd2a4eec367ab038a09d55",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:46:41+00:00",
+      "last_update": "2026-11-29T00:46:41+00:00",
+      "event": "Pakistan eyes polio-free status by 2029-30",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2029",
+        "express",
+        "eyes",
+        "free",
+        "pakistan",
+        "polio",
+        "status",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan eyes polio-free status by 2029-30 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFZyXzctT3JNbF9ETi1hOWNNUXl0WEYwOXBpR2RsaDFNY2hId2FDWjJxZG4yRE1CbWx0Q1d1dE93RGZtbVB0eEw3R0dUVU1OcUxEQ0RzNzcteEstTTU2QnNCQlNjbE1Ba1BONWwxYk81YkRUZHQ5VVZ3SVNlYW5QT2M2MjNsZ9IBjgFBVV95cUxPbUxmV2xyT0dNT3VtLVF3VnlLeW8ydDNMRk04V3RUdGJoOVBwdkpSeHlubjZSZ3BBUm9lQngxNHBwM00yVmZzOWQxamNwSzNrc2JlOVgwYzQtUTZXUzRhR2U1X19reXJEdUlQWlNLaUZWZTZZZHdqc29hNTdrVksxaFpmZU9WWmExdGdTVGJR?oc=5",
+          "published_at": "2026-11-29T00:46:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFZyXzctT3JNbF9ETi1hOWNNUXl0WEYwOXBpR2RsaDFNY2hId2FDWjJxZG4yRE1CbWx0Q1d1dE93RGZtbVB0eEw3R0dUVU1OcUxEQ0RzNzcteEstTTU2QnNCQlNjbE1Ba1BONWwxYk81YkRUZHQ5VVZ3SVNlYW5QT2M2MjNsZ9IBjgFBVV95cUxPbUxmV2xyT0dNT3VtLVF3VnlLeW8ydDNMRk04V3RUdGJoOVBwdkpSeHlubjZSZ3BBUm9lQngxNHBwM00yVmZzOWQxamNwSzNrc2JlOVgwYzQtUTZXUzRhR2U1X19reXJEdUlQWlNLaUZWZTZZZHdqc29hNTdrVksxaFpmZU9WWmExdGdTVGJR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "364fd1b67be059a572b90bf6",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T00:24:49+00:00",
+      "event": "Police remove students from exam hall over cheating issue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cheating",
+        "dawn",
+        "exam",
+        "from",
+        "hall",
+        "issue",
+        "over",
+        "police",
+        "remove",
+        "students"
+      ],
+      "source_excerpt": "Police remove students from exam hall over cheating issue Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlVQN1hNeUlyNWM5QWR0cU5jcUY0cS15X2o2MkZFbFdGamI3X3o0Q1RGU1BhdmxySV9pbzZyNFhabzRHN3ROck52VGhGblFLT1hMM0dzdUE5WG9ubzdZZXJpQlpZckNoU2hHTm12ZnBDcUZoZ2ZabTlHdFFpTndmcVFkTzVzY2cwbjQ2NzhadnIwNTlLWUE?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlVQN1hNeUlyNWM5QWR0cU5jcUY0cS15X2o2MkZFbFdGamI3X3o0Q1RGU1BhdmxySV9pbzZyNFhabzRHN3ROck52VGhGblFLT1hMM0dzdUE5WG9ubzdZZXJpQlpZckNoU2hHTm12ZnBDcUZoZ2ZabTlHdFFpTndmcVFkTzVzY2cwbjQ2NzhadnIwNTlLWUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86e04aaf84e1259f973932e8",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:23:00+00:00",
+      "last_update": "2026-11-29T00:23:00+00:00",
+      "event": "Internet back to normal after cable repair: PTA",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "back",
+        "cable",
+        "dawn",
+        "internet",
+        "normal",
+        "pta",
+        "repair"
+      ],
+      "source_excerpt": "Internet back to normal after cable repair: PTA Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlpxUmN6VVpkLWk0b24xLTcwTU9qOVpfdkpsTHpfX2NnSDN3RlZBQ1ZOTC1WX2F5WHNkUnU0M3UzajhOYnJ3azM3M3FfV1IzRWRQYTl2VWpuQ2lUOXoxN0hmSl94dEJ2VnBRUGtoVVI0OGlZZDBLOFAzSFZndS1FNXpRZTNhZHc?oc=5",
+          "published_at": "2026-11-29T00:23:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlpxUmN6VVpkLWk0b24xLTcwTU9qOVpfdkpsTHpfX2NnSDN3RlZBQ1ZOTC1WX2F5WHNkUnU0M3UzajhOYnJ3azM3M3FfV1IzRWRQYTl2VWpuQ2lUOXoxN0hmSl94dEJ2VnBRUGtoVVI0OGlZZDBLOFAzSFZndS1FNXpRZTNhZHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "654515ed648590741ab0e772",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:24:32+00:00",
+      "last_update": "2026-11-29T00:24:32+00:00",
+      "event": "PSCA helps police make swift arrest of suspect",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "dawn",
+        "helps",
+        "make",
+        "police",
+        "psca",
+        "suspect",
+        "swift"
+      ],
+      "source_excerpt": "PSCA helps police make swift arrest of suspect Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTFllNjdiSGV1M2MyMjJiSjhmTEx0MmN1bEtNYTFBTDVBeTdBTzhBUjZuQk9uTnJQVzNhNHFIYVBQd3IweU1lVk9CRTIyLVVpZGxQc3NiaHRqNTFGc2tJT3UzUXdxQmVWV05BaXJVY0VNREVZajQ4Y0ZCZzZJOXhkdnAzNWlfR2s?oc=5",
+          "published_at": "2026-11-29T00:24:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTFllNjdiSGV1M2MyMjJiSjhmTEx0MmN1bEtNYTFBTDVBeTdBTzhBUjZuQk9uTnJQVzNhNHFIYVBQd3IweU1lVk9CRTIyLVVpZGxQc3NiaHRqNTFGc2tJT3UzUXdxQmVWV05BaXJVY0VNREVZajQ4Y0ZCZzZJOXhkdnAzNWlfR2s?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5eb57be63881f5fa7157bc8",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:22:45+00:00",
+      "last_update": "2026-11-29T00:22:45+00:00",
+      "event": "The blue shade of life",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blue",
+        "dawn",
+        "life",
+        "shade",
+        "the"
+      ],
+      "source_excerpt": "The blue shade of life Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tVklLVFY5UEtBVDZXNkdXcVBJajdDb01KUnNGZEU1enREZlFuQ0lNdHpRUG9HOFBfYjhnbVc5NlFCbDZUWldiRHZqZHVsNE9mTnozTC04QnlJd01Fc0pLQzh2ZVF3TVE?oc=5",
+          "published_at": "2026-11-29T00:22:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tVklLVFY5UEtBVDZXNkdXcVBJajdDb01KUnNGZEU1enREZlFuQ0lNdHpRUG9HOFBfYjhnbVc5NlFCbDZUWldiRHZqZHVsNE9mTnozTC04QnlJd01Fc0pLQzh2ZVF3TVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e53513b731c25f6f76c39e00",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:59:01+00:00",
+      "last_update": "2026-11-29T00:59:01+00:00",
+      "event": "News stories for Susi Geiger",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "geiger",
+        "news",
+        "stories",
+        "susi"
+      ],
+      "source_excerpt": "News stories for Susi Geiger Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TXh3WEtqQUdLUThSTTVOWTNjVWtjN2ZxTFY5bWd4UFBfT3FkNnI3ZnFUQ3RkTEZoRjZXLW9oYjQ5NENjSGpuYnp2MTZLT3NHMzI0TDZMUXdDdw?oc=5",
+          "published_at": "2026-11-29T00:59:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TXh3WEtqQUdLUThSTTVOWTNjVWtjN2ZxTFY5bWd4UFBfT3FkNnI3ZnFUQ3RkTEZoRjZXLW9oYjQ5NENjSGpuYnp2MTZLT3NHMzI0TDZMUXdDdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5cfaf3dbf105bf90ae2d3d66",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T00:24:49+00:00",
+      "event": "Two die on road in Haripur",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "die",
+        "haripur",
+        "road",
+        "two"
+      ],
+      "source_excerpt": "Two die on road in Haripur Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nMWtldGRWbm9wTzEyY19GZzlFUTBJTDQ4bTRpc2RZLWxPNm1NYVB0MkhQZ0swTW9CWGVuQ0w1Z2dTOVMtR2wxNUVMMXhMNXVoYW9hQ3R3TGQzSzJkWFJsLUxsRkxwNmdqbm1Tcg?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nMWtldGRWbm9wTzEyY19GZzlFUTBJTDQ4bTRpc2RZLWxPNm1NYVB0MkhQZ0swTW9CWGVuQ0w1Z2dTOVMtR2wxNUVMMXhMNXVoYW9hQ3R3TGQzSzJkWFJsLUxsRkxwNmdqbm1Tcg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc2789b11d36cd24b2b5274e",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:24:49+00:00",
+      "last_update": "2026-11-29T00:24:49+00:00",
+      "event": "Couple shot dead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "couple",
+        "dawn",
+        "dead",
+        "shot"
+      ],
+      "source_excerpt": "Couple shot dead Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hNjdHZm5lM1F1NU9MNk5hejVxU1B4Y2NSNUZQVm1uQTIxVjNEanB3TWRuUklxZ2JMRDlkRW16X1Nmdm1YeDI2c0tvczJxdWNycDVwSDY5TGpjLVYybzBF?oc=5",
+          "published_at": "2026-11-29T00:24:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hNjdHZm5lM1F1NU9MNk5hejVxU1B4Y2NSNUZQVm1uQTIxVjNEanB3TWRuUklxZ2JMRDlkRW16X1Nmdm1YeDI2c0tvczJxdWNycDVwSDY5TGpjLVYybzBF?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7234e4a8ac34d05f08939d54",
+      "remembered_at": "2026-11-29T01:17:08.698182+00:00",
+      "event_date": "2026-11-29T00:45:43+00:00",
+      "last_update": "2026-11-29T00:45:43+00:00",
+      "event": "Sandpapergate",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "sandpapergate"
+      ],
+      "source_excerpt": "Sandpapergate Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fdk5IcXBtSHRPMXlqWnFiVF9EWUVMWFdvbFVBd2xTWlhWTEdpeXRSa0xXRGx3X0JHTHhkUlRSN2dpeVdTVGdYMkZnUzVvUmhYR19yTEpMd1lpOGM?oc=5",
+          "published_at": "2026-11-29T00:45:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fdk5IcXBtSHRPMXlqWnFiVF9EWUVMWFdvbFVBd2xTWlhWTEdpeXRSa0xXRGx3X0JHTHhkUlRSN2dpeVdTVGdYMkZnUzVvUmhYR19yTEpMd1lpOGM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T00:02:18.206015+00:00"
+  "updated_at": "2026-11-29T01:17:08.698182+00:00"
 }

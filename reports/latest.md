@@ -1,145 +1,50 @@
-# News Hub report - Sun 29 Nov, 05:02 AM PKT
+# News Hub report - Sun 29 Nov, 06:17 AM PKT
 
 ## Collection
-- New items this run: 12 | items in rolling pool: 222
-- Unique story clusters: 198 (duplicates merged: 24)
-- Clusters dropped as already published/queued: 30; unchanged since last analysis: 9
-- Items per outlet: Dawn Latest 3, The Express Tribune 2, Engadget 2, The News International 1, BBC 1, Iran International 1, https://theins.press/en 1, Al Jazeera 1
+- New items this run: 89 | items in rolling pool: 253
+- Unique story clusters: 227 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 26; unchanged since last analysis: 8
+- Items per outlet: Dawn 72, Al Jazeera 5, Engadget 5, The Express Tribune 2, Iran International 1, GSMArena 1, BBC Health 1, The Arab Weekly 1, BBC 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Bayern held at Hamburg after Kimmich sees red, Schalke humbled at Paderborn | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Gurdwara restored in Nowshera Virkan | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Bayern held at Hamburg after Kimmich sees red, Schalke humbled at Paderborn | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Gurdwara restored in Nowshera Virkan | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Cartoon: November 29, 2026 | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Bayern held at Hamburg after Kimmich sees red, Schalke humbled at Paderborn | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Historic Gurdwara restored in Nowshera Virkan | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War  [NORMAL]
-- Poster: سابق صدر کے قتل کا مقدمہ منشیات کی جنگ کے زخم پھر تازہ کرے گا / Ex-President's Murder Trial Restarts Drug War Pain | category politics
-- Alternative headline: Murder Trial Against Former President Revives Pain of Drug War Victims
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - BBC https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC
-- Keywords: murder trial, drug war, ex-president, victims, accountability, killings | hashtags: #DrugWar #Trial #Accountability #News #BBC
-- Scheduled: Sun 29 Nov, 05:02 AM PKT
-- Caption:
-```
-Thousands of victims may finally see accountability as a high-profile murder trial reopens painful memories of a brutal drug war.
-
-A former president's murder trial is set to reopen memories of a violent drug war, offering thousands of victims the accountability they have long been denied since the killings began.
-
-سابق صدر کے خلاف قتل کا مقدمہ ایک پرتشدد منشیات کی جنگ کی یادوں کو تازہ کرنے کے لیے تیار ہے، جس سے ہزاروں متاثرین کو وہ احتساب ملے گا جس سے وہ طویل عرصے سے محروم تھے۔
-
-According to a BBC report
-
-#DrugWar #Trial #Accountability #News #BBC
-```
-
-### Lazio Eyes Serie A Title After Win at Torino  [NORMAL]
-- Poster: لازیو نے ٹورینو کو شکست دے کر سیری اے ٹائٹل کی دوڑ میں برتری حاصل کر لی / Lazio Beats Torino, Boosts Serie A Hopes | category sports
-- Alternative headline: Lazio Beats Torino to Maintain Momentum in Serie A Title Race
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047790/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047790/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa
-- Supporting coverage: Dawn Latest
-- Keywords: Serie A, Lazio, Inter Milan, Torino, Genoa, football | hashtags: #SerieA #Lazio #InterMilan #Football #DawnNews
-- Scheduled: Sun 29 Nov, 05:12 AM PKT
-- Caption:
-```
-Lazio's impressive Serie A title charge gathered pace with a hard-fought victory over Torino, while Inter Milan cruised past Genoa.
-
-Unbeaten Lazio maintained their Serie A title charge with a 2-1 win at Torino, while champions Inter Milan moved into second place with a commanding 4-0 victory over Genoa. Lazio now sit at 35 points, three ahead of Inter.
-
-ناقابل شکست لازو نے ٹورینو کے خلاف 2-1 کی فتح کے ساتھ اپنی سیری اے ٹائٹل کی دوڑ کو برقرار رکھا، جبکہ چیمپئن انٹر میلان نے جنوا کو 4-0 سے شکست دے کر دوسری پوزیشن حاصل کر لی۔
-
-First reported by Dawn Latest
-
-#SerieA #Lazio #InterMilan #Football #DawnNews
-```
-
-### PSG Extends Ligue 1 Lead as Sima Scores Five for Lens  [NORMAL]
-- Poster: عبداللہ سیما کے پانچ گول، پی ایس جی نے بھی لیگ ون میں برتری بڑھا دی / Sima Scores Five, PSG Extends Lead | category sports
-- Alternative headline: Abdallah Sima's Five-Goal Haul Overshadows PSG's Ligue 1 Victory
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047784/psg-extend-ligue-1-lead-but-five-goal-sima-steals-spotlight-for-lens | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047784/psg-extend-ligue-1-lead-but-five-goal-sima-steals-spotlight-for-lens
-- Supporting coverage: Dawn Latest
-- Keywords: Ligue 1, PSG, Abdallah Sima, Lens, Lorient, football | hashtags: #Ligue1 #PSG #Lens #Football #Sports
-- Scheduled: Sun 29 Nov, 05:22 AM PKT
-- Caption:
-```
-Paris Saint-Germain claimed another Ligue 1 win, but Lens striker Abdallah Sima stole the show with a stunning five-goal display.
-
-Champions Paris Saint-Germain claimed their ninth successive Ligue 1 victory to extend their lead to six points. However, headlines were stolen by Lens striker Abdallah Sima, who scored all five goals in a 5-2 win against Angers.
-
-چیمپئن پیرس سینٹ جرمین نے اپنی نویں مسلسل فتح کے ساتھ لیگ ون میں برتری چھ پوائنٹس تک بڑھا دی۔ تاہم، لینس کے اسٹرائیکر عبداللہ سیما نے انجرز کے خلاف پانچ گول کر کے تمام توجہ سمیٹ لی۔
-
-First reported by Dawn Latest
-
-#Ligue1 #PSG #Lens #Football #Sports
-```
-
-### Health Authorities Investigate E.coli Outbreak Linked to Nursery  [NORMAL]
-- Poster: نرسری سے منسلک ای کولائی انفیکشن کی وباء کی تحقیقات شروع / E.coli Outbreak Investigated at Nursery | category health
-- Alternative headline: E.coli Outbreak Linked to Southern Trust Nursery Triggers Probe
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - BBC Health https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: BBC Health https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss
-- Supporting coverage: BBC Health
-- Keywords: E.coli outbreak, nursery, Public Health Agency, STEC, health investigation, Southern Trust | hashtags: #Ecoli #HealthNews #PublicHealth #Nursery #BBC
-- Scheduled: Sun 29 Nov, 05:32 AM PKT
-- Caption:
-```
-Public health officials have launched an investigation into a contagious E.coli outbreak linked to a nursery in the Southern Health Trust area.
-
-An investigation is underway into an outbreak of Shiga toxin-producing Escherichia coli (STEC) linked to a nursery in the Southern Health Trust area. The Public Health Agency is managing the outbreak and providing guidance to parents and staff.
-
-ساؤتھ ہرلتھ ٹرسٹ کے علاقے میں ایک نرسری سے جڑے ای کولائی (STEC) کی وباء کی تحقیقات شروع کر دی گئی ہیں۔ پبلک ہیلتھ ایجنسی صورتحال کو سنبھال رہی ہے اور والدین کو احتیاطی تدابیر بتا رہی ہے۔
-
-According to a BBC Health report
-
-#Ecoli #HealthNews #PublicHealth #Nursery #BBC
-```
-
-- Indian outlets blocked this run: 0 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 7 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 8 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 21
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
@@ -157,7 +62,6 @@ According to a BBC Health report
 - [needs_review] normal | Deadly truck fire is latest of Egypt’s transport disasters | Thu 26 Nov, 04:45 AM PKT
 - [needs_review] normal | Long waits for ADHD and autism assessments called a tragedy | Thu 26 Nov, 04:55 AM PKT
 - [needs_review] normal | Images from Earth's asteroid defence test reveal new crater | Thu 26 Nov, 05:05 AM PKT
-- [published] normal | Explosion rocks Sanaa as Saudi coalition intercepts missiles over Riya | Thu 26 Nov, 05:21 AM PKT
 - [needs_review] normal | US grants SpaceX approval to deploy 1 million space data centres | Thu 26 Nov, 05:31 AM PKT
 - [needs_review] normal | A meeting with Democrats over healthcare? Trump says he’s open to it | Thu 26 Nov, 05:41 AM PKT
 - [needs_review] normal | Houthis target Saudi Arabia’s Red Sea ports as regional strikes escala | Thu 26 Nov, 05:51 AM PKT
@@ -410,12 +314,12 @@ According to a BBC Health report
 - [needs_review] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
 - [published] promo | [YouTube] MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI E | Sat 28 Nov, 11:09 PM PKT
 - [published] normal | Dozens killed as Myanmar military air strikes hit wedding and school | Sat 28 Nov, 11:09 PM PKT
-- [queued] normal | Israeli strike kills two Doctors Without Borders staff in Gaza | Sat 28 Nov, 11:19 PM PKT
-- [queued] normal | Alert taxi driver foils murder bid, helps police arrest suspects in La | Sat 28 Nov, 11:29 PM PKT
-- [queued] normal | Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2 | Sat 28 Nov, 11:39 PM PKT
-- [queued] normal | Facing Ouster, Netanyahu Offers Unity Government Role to Rival Eisenko | Sun 29 Nov, 12:05 AM PKT
-- [queued] normal | Brentford Humbles Manchester United 4-0 as Pochettino Suffers Nightmar | Sun 29 Nov, 12:15 AM PKT
-- [queued] normal | Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps  | Sun 29 Nov, 12:25 AM PKT
+- [needs_review] normal | Israeli strike kills two Doctors Without Borders staff in Gaza | Sat 28 Nov, 11:19 PM PKT
+- [needs_review] normal | Alert taxi driver foils murder bid, helps police arrest suspects in La | Sat 28 Nov, 11:29 PM PKT
+- [needs_review] normal | Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2 | Sat 28 Nov, 11:39 PM PKT
+- [needs_review] normal | Facing Ouster, Netanyahu Offers Unity Government Role to Rival Eisenko | Sun 29 Nov, 12:05 AM PKT
+- [needs_review] normal | Brentford Humbles Manchester United 4-0 as Pochettino Suffers Nightmar | Sun 29 Nov, 12:15 AM PKT
+- [published] normal | Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps  | Sun 29 Nov, 12:25 AM PKT
 - [queued] normal | Dozens Killed in Devastating Series of Airstrikes Across Myanmar | Sun 29 Nov, 12:35 AM PKT
 - [queued] normal | Teen Campaigner Fights Plastic Toys in Magazines: 'Companies Shouldn't | Sun 29 Nov, 12:45 AM PKT
 - [queued] normal | Israel's Eisenkot Proposes Immediate Talks to Test Netanyahu's Serious | Sun 29 Nov, 12:55 AM PKT
@@ -439,16 +343,18 @@ According to a BBC Health report
 - [queued] normal | Health Authorities Investigate E.coli Outbreak Linked to Nursery | Sun 29 Nov, 05:32 AM PKT
 
 ## Publishing this run
-- Published 'Dozens killed as Myanmar military air strikes hit wedding and school'.
+- Published 'Luka Doncic Shoved by Fan During Spurs-Lakers Clash as Security Steps In'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 4471 | output tokens: 2373
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 3 | prompt tokens: 7409 | output tokens: 4223
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 81 column 7 (char 3396)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
