@@ -144,3 +144,13 @@ class TrustedPublisherFastLaneTests(unittest.TestCase):
                    "publisher_url": "https://news.google.com/rss/articles/example",
                    "title": "Pakistan political update"}
         self.assertFalse(main.is_fast_lane_member(wrapper))
+
+
+class ReportRankingIntegrityTests(unittest.TestCase):
+    def test_unscored_trusted_publishers_are_excluded_from_ranked_lists(self):
+        rows = [
+            {"event": "Trusted publisher item", "direct_source": True},
+            {"event": "Assessed item", "direct_source": False, "editorial_lane": "assessed"},
+            {"event": "Publisher lane item", "editorial_lane": "publisher_fast_lane"},
+        ]
+        self.assertEqual([x["event"] for x in main.assessed_ranked_items(rows)], ["Assessed item"])
