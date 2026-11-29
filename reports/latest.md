@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 02:10 AM PKT
+# News Hub report - Mon 30 Nov, 03:10 AM PKT
 
 ## Collection
-- New items this run: 25 | items in rolling pool: 439
-- Unique story clusters: 372 (duplicates merged: 67)
-- Clusters dropped as already published/queued: 36; unchanged since last analysis: 4
-- Items per outlet: The Express Tribune 7, Engadget 4, Al Jazeera 2, The Verge 2, TechCrunch 1, GSMArena 1, BBC World 1, East Asia Forum 1, DW.com 1, The Jerusalem Post 1, The American Conservative 1, DNE Africa 1
+- New items this run: 22 | items in rolling pool: 318
+- Unique story clusters: 274 (duplicates merged: 44)
+- Clusters dropped as already published/queued: 29; unchanged since last analysis: 5
+- Items per outlet: Engadget 4, Al Jazeera 3, The Express Tribune 3, TechCrunch 2, Geo News 1, The Verge 1, Wired 1, BBC World 1, ProPakistani 1, ABNA English 1, CNA 1, France 24 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,65 +24,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 2 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: ARY News | HTTP/status=200 | entries=47 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Spain votes en masse as right eyes end of Pedro Sanchez era  [NORMAL]
-- Poster: سپین میں عام انتخابات، وزیر اعظم پیڈرو سانچیز کا سیاسی مستقبل داؤ پر / Spain votes en masse as right eyes end of Pedro Sanchez era | category politics
-- Alternative headline: Spaniards flock to polls as far-right targets historic government entry
+### Experts propose five-point agenda to reset economic governance in Pakistan  [NORMAL]
+- Poster: معاشی حکمرانی کی بہتری کے لیے پانچ نکاتی ایجنڈا پیش / Five-point agenda to reset economic governance | category politics
+- Alternative headline: Can a new five-point agenda fix Pakistan's economic governance?
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047918/spain-votes-en-masse-as-right-eyes-end-of-pedro-sanchez-era | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2047918/spain-votes-en-masse-as-right-eyes-end-of-pedro-sanchez-era
-- Supporting coverage: Dawn Latest
-- Keywords: Spain elections, Pedro Sanchez, Spain voting, far right, Spanish parliament | hashtags: #SpainElections #PedroSanchez #WorldNews #Spain
-- Scheduled: Mon 30 Nov, 02:10 AM PKT
-- Caption:
-```
-Spaniards flocked to polling stations on Sunday as Socialist Prime Minister Pedro Sanchez aimed to defy polls suggesting the far right could take power.
-
-Spaniards voted in high numbers on Sunday in a crucial election that could end Socialist Prime Minister Pedro Sanchez's eight-year tenure. Polls suggest conservatives and the far-right Vox party could form a government, marking a significant political shift in Europe.
-
-سپین میں اتوار کے روز عام انتخابات کے لیے بڑی تعداد میں شہریوں نے ووٹ ڈالے۔ ان انتخابات سے سوشلسٹ وزیر اعظم پیڈرو سانچیز کا آٹھ سالہ دور اقتدار ختم ہو سکتا ہے، جبکہ جائزوں کے مطابق دائیں بازو کی جماعتیں اقتدار میں آ سکتی ہیں۔
-
-First reported by Dawn Latest.
-
-#SpainElections #PedroSanchez #WorldNews #Spain
-```
-
-### Pakistan’s tech trailblazer making waves in the industry  [NORMAL]
-- Poster: پاکستان کا ٹیکنالوجی کے میدان میں اہم سنگ میل / Pakistan’s tech trailblazer making waves | category tech
-- Alternative headline: Exploring Pakistan’s latest technological advancements and trailblazers
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMickFVX3lxTE92WEpGVUJFQWdBTV9sTGdlcmZVOEVSTW5tSTZxZDB5WG1Ic0hCWDJQODFJa1YyX01iQk9zN2c5QzBxYm9NSGUwMm9UcF9sazdKV25LdG1raW9tbXhQNWFjaDY1QmdKMldPREs2SktPcHpOQQ?oc=5
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5
 - Supporting coverage: The Express Tribune
-- Keywords: Pakistan tech, tech trailblazer, Express Tribune, technology Pakistan | hashtags: #PakistanTech #Technology #Innovation
-- Scheduled: Mon 30 Nov, 02:20 AM PKT
+- Keywords: economic governance, economy, policy, reform, Pakistan | hashtags: #Pakistan #Economy #Governance #Policy
+- Scheduled: Mon 30 Nov, 03:10 AM PKT
 - Caption:
 ```
-Pakistan's growing tech landscape continues to produce trailblazers making significant impacts in the industry.
+Economic experts have proposed a comprehensive five-point agenda aimed at resetting economic governance in Pakistan.
 
-A brief report highlighting Pakistan's tech trailblazers as covered by The Express Tribune, reflecting ongoing developments in the country's technology and innovation sector.
+A newly proposed five-point agenda focuses on resetting economic governance in Pakistan to address structural challenges and improve overall financial stability, according to a report by The Express Tribune.
 
-ایکسپریس ٹریبیون کی رپورٹ کے مطابق پاکستان کے ٹیکنالوجی کے شعبے میں نمایاں کارکردگی دکھانے والے افراد اور اداروں کا احوال۔
+دی ایکسپریس ٹریبیون کی رپورٹ کے مطابق پاکستان میں معاشی حکمرانی کو بہتر بنانے اور ساختیاتی چیلنجز سے نمٹنے کے لیے ایک نیا پانچ نکاتی ایجنڈا پیش کیا گیا ہے۔
 
-First reported by The Express Tribune.
+First reported by The Express Tribune
 
-#PakistanTech #Technology #Innovation
+#Pakistan #Economy #Governance #Policy
 ```
 
-- Indian outlets blocked this run: 2 items
+### Analyzing the road ahead for Pakistan amid evolving US tariffs  [NORMAL]
+- Poster: امریکی ٹیرف: پاکستان کے لیے آئندہ کا لائحہ عمل / US tariffs: road ahead for Pakistan | category economy
+- Alternative headline: US tariffs: What lies ahead for Pakistan's economy?
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: US tariffs, trade, economy, Pakistan, exports | hashtags: #USTariffs #Pakistan #Trade #Economy
+- Scheduled: Mon 30 Nov, 03:20 AM PKT
+- Caption:
+```
+As new US tariffs take shape, analysts examine the potential economic road ahead and implications for Pakistan.
+
+A recent analysis by The Express Tribune explores the road ahead for Pakistan in the wake of changing US tariffs and their potential impact on trade and economic policies.
+
+دی ایکسپریس ٹریبیون کے ایک تجزیے میں امریکی ٹیرف کی تبدیلیوں اور تجارت پر ان کے ممکنہ اثرات کے تناظر میں پاکستان کے لیے آئندہ کے راستے کا جائزہ لیا گیا ہے۔
+
+First reported by The Express Tribune
+
+#USTariffs #Pakistan #Trade #Economy
+```
+
+### Why experts argue Pakistan needs to establish a gold treasury  [NORMAL]
+- Poster: کیا پاکستان کو سونے کا ذخیرہ قائم کرنا چاہیے؟ / Pakistan needs a gold treasury | category economy
+- Alternative headline: Should Pakistan set up a dedicated gold treasury?
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: gold treasury, reserves, economy, Pakistan, gold | hashtags: #GoldTreasury #Pakistan #Economy #Reserves
+- Scheduled: Mon 30 Nov, 03:30 AM PKT
+- Caption:
+```
+Experts are discussing the strategic necessity for Pakistan to establish a national gold treasury to strengthen reserves.
+
+A report by The Express Tribune discusses the proposition that Pakistan needs to establish a gold treasury to enhance financial security and bolster national economic reserves.
+
+دی ایکسپریس ٹریبیون کی رپورٹ میں اس تجاویز پر بحث کی گئی ہے کہ مالیاتی تحفظ کو بڑھانے اور قومی معاشی ذخائر کو مضبوط کرنے کے لیے پاکستان کو سونے کا خزانہ قائم کرنے کی ضرورت ہے۔
+
+First reported by The Express Tribune
+
+#GoldTreasury #Pakistan #Economy #Reserves
+```
+
+### Understanding the implications of the newly discussed 50km restriction  [NORMAL]
+- Poster: پچاس کلومیٹر کی پابندی کے اثرات کا جائزہ / 50km restriction implications | category other
+- Alternative headline: What does the 50km restriction mean for citizens?
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yT0pld3luYktSM19EQzB3OHRndVJ3OS1OT21oYnFKdWhjUkdYak1lOGpEZjNNMjVoR3VjdGh2OVFxQWZEX1hubklKSkcyRFZ0TmRzWFpScVdza2M1NWtsQWdrSlM?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: 50km restriction, policy, travel, regulations | hashtags: #Restriction #Policy #News
+- Scheduled: Mon 30 Nov, 03:40 AM PKT
+- Caption:
+```
+A fresh look at the newly reported 50km restriction and what it entails for affected individuals.
+
+The Express Tribune has highlighted discussions surrounding a 50km restriction, examining its potential impact and enforcement details.
+
+دی ایکسپریس ٹریبیون نے پچاس کلومیٹر کی پابندی کے حوالے سے جاری بحث اور اس کے ممکنہ اثرات پر روشنی ڈالی ہے۔
+
+First reported by The Express Tribune
+
+#Restriction #Policy #News
+```
+
+### Nijaat, not quite: Examining the challenges in recent developments  [NORMAL]
+- Poster: نجات، ابھی پوری طرح نہیں! / Nijaat, not quite! | category other
+- Alternative headline: Why 'Nijaat' may not be complete just yet
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nejFHY3N2UUZSVXRjVTFDUjVxbjllVEJkc0RCd0twOEhvOW1Zc2NMOHJIc1FKRG14SUdXTnFySzV2MEIxNEoyazM4UElVMko4cGRUYnBGa2M1elQ3OFZaNkdSTVc?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Nijaat, challenges, analysis, opinion | hashtags: #Nijaat #Analysis #Editorial
+- Scheduled: Mon 30 Nov, 03:50 AM PKT
+- Caption:
+```
+An insightful look into why recent relief or resolution efforts fall short of complete 'Nijaat'.
+
+A commentary piece by The Express Tribune titled 'Nijaat, not quite!' evaluates ongoing challenges and the limits of recent remedial measures.
+
+دی ایکسپریس ٹریبیون کے ایک اداریے میں 'نجات، ابھی پوری طرح نہیں!' کے عنوان سے جاری مسائل اور اصلاحی اقدامات کی خامیوں کا جائزہ لیا گیا ہے۔
+
+First reported by The Express Tribune
+
+#Nijaat #Analysis #Editorial
+```
+
+### Is Pakistan falling behind in the global artificial intelligence race?  [NORMAL]
+- Poster: مصنوعی ذہانت کی دوڑ میں پاکستان کیوں پیچھے رہ رہا ہے؟ / Falling behind in AI | category tech_ai
+- Alternative headline: Examining the factors behind lagging AI adoption and development
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZGRDZjh0WnRTZ05RTUg0b25fT2lFN2NnUkl0QTVCOU1ZM3ZNMU5wYkFkekYwektoUGRaUlA5TThvdnNSQ1N5N1BhZENHalhwWHo4aldNTmpzZWZla3NjUGtzMVlrdFh10gFwQVVfeXFMTlRBWWJKVGF4WTBiOE0tb2hrUWg3MUxpVk9maVBYWFZpX3NaQ3N0NHBSZlBGQVdMcEFpaDVtYlpzcDhUX29XU3VGamUtZ1RIdVZVR2d4bzBlbVRsZ1NjMmdtdEdvQmRLRElxb2E1d3kxNQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: artificial intelligence, AI, technology, Pakistan, innovation | hashtags: #ArtificialIntelligence #AI #Pakistan #Tech
+- Scheduled: Mon 30 Nov, 04:00 AM PKT
+- Caption:
+```
+Experts warn that critical gaps in infrastructure and policy are causing Pakistan to fall behind in artificial intelligence.
+
+A report by The Express Tribune highlights concerns that Pakistan is falling behind in artificial intelligence advancements due to a lack of proper infrastructure and strategic focus.
+
+دی ایکسپریس ٹریبیون کی رپورٹ میں اس تشویش کا اظہار کیا گیا ہے کہ مناسب بنیادی ڈھانچے اور حکمت عملی کی کمی کی وجہ سے پاکستان مصنوعی ذہانت کی دوڑ میں پیچھے رہ رہا ہے۔
+
+First reported by The Express Tribune
+
+#ArtificialIntelligence #AI #Pakistan #Tech
+```
+
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -162,12 +260,7 @@ First reported by The Express Tribune.
 - [published] normal | Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi o | Sun 29 Nov, 07:45 PM PKT
 - [published] normal | Pakistan Army troops given send-off for deployment to Saudi Arabia | Sun 29 Nov, 07:55 PM PKT
 - [published] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
-- [queued] normal | Iran warns Strait of Hormuz to remain closed until enemy recognises it | Sun 29 Nov, 08:25 PM PKT
-- [queued] normal | King Charles and Prince Harry respond as details of secret meeting eme | Sun 29 Nov, 08:35 PM PKT
-- [queued] normal | Rana Sanaullah Urges Consensus on New Provinces Referendum | Sun 29 Nov, 08:45 PM PKT
-- [queued] normal | OPEC+ Set to Keep Oil Output Unchanged Amid Rifts | Sun 29 Nov, 08:55 PM PKT
-- [queued] normal | 11 Coal Miners Shot Dead After Abduction in Kohlu | Sun 29 Nov, 09:05 PM PKT
-- [queued] normal | PIA Plans Largest Aircraft Order in Pakistan's History | Sun 29 Nov, 09:15 PM PKT
+- [published] normal | PIA Plans Largest Aircraft Order in Pakistan's History | Sun 29 Nov, 09:15 PM PKT
 - [queued] normal | NCCIA Busts Online Beauty Products Fraud Network in Karachi | Sun 29 Nov, 09:25 PM PKT
 - [queued] normal | Israel's Eisenkot downplays unity government option after meeting Neta | Sun 29 Nov, 09:35 PM PKT
 - [queued] normal | Pakistan's Gill and Saudi partner capture Qatar junior doubles title | Sun 29 Nov, 09:45 PM PKT
@@ -190,12 +283,18 @@ First reported by The Express Tribune.
 - [queued] normal | Exploring Pakistan's Mineral Potential Beyond the Gold Rush | Mon 30 Nov, 01:42 AM PKT
 - [queued] normal | Spain votes en masse as right eyes end of Pedro Sanchez era | Mon 30 Nov, 02:10 AM PKT
 - [queued] normal | Pakistan’s tech trailblazer making waves in the industry | Mon 30 Nov, 02:20 AM PKT
+- [queued] normal | Experts propose five-point agenda to reset economic governance in Paki | Mon 30 Nov, 03:10 AM PKT
+- [queued] normal | Analyzing the road ahead for Pakistan amid evolving US tariffs | Mon 30 Nov, 03:20 AM PKT
+- [queued] normal | Why experts argue Pakistan needs to establish a gold treasury | Mon 30 Nov, 03:30 AM PKT
+- [queued] normal | Understanding the implications of the newly discussed 50km restriction | Mon 30 Nov, 03:40 AM PKT
+- [queued] normal | Nijaat, not quite: Examining the challenges in recent developments | Mon 30 Nov, 03:50 AM PKT
+- [queued] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
 
 ## Publishing this run
-- Published 'Iran's supreme leader orders intelligence ministry overhaul'.
+- Published 'PIA Plans Largest Aircraft Order in Pakistan's History'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 2798 | output tokens: 984
+- Calls: 3 | prompt tokens: 4722 | output tokens: 2873
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {

@@ -213746,7 +213746,197 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c3872bb76438fbeef8e590c6",
+      "remembered_at": "2026-11-29T22:10:40.189201+00:00",
+      "event_date": "2026-11-29T21:45:00+00:00",
+      "last_update": "2026-11-29T21:45:00+00:00",
+      "event": "US tariffs: road ahead for Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "express",
+        "for",
+        "pakistan",
+        "road",
+        "tariffs",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "US tariffs: road ahead for Pakistan The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5",
+          "published_at": "2026-11-29T21:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeGVySnQ3T0FnaVlIYjBvSm56bjdTT2JtN0lOQ2dtRUhrWl9jVWtDbVF3eEVNc0pMaF9lR1dnRkxZY2tOMnFLN2NtdFRoZ0QzQTQybU5COWhBSU9HOVphWE9LVFk0ckI5Rndjb2FVTWRWczkyVmlENVFkONIBgwFBVV95cUxOUWl2M0ZyUHAzalgwYlBZUmVNWFZxcjg1bnhRcjhidzQzVE5ZZVRVS1RSczFvRzE4UnZjZmhoYWxGcUlZeEhmbGJOeGotbC02QV9IclczczJXdlRSdktwV056U0hRSUI1cEdjN19CY1FNYVd4bDFmWEJvRFpoN1lKaHNIMA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5e4a6ce1e7c593aa89bf6d1",
+      "remembered_at": "2026-11-29T22:10:40.189201+00:00",
+      "event_date": "2026-11-29T21:44:47+00:00",
+      "last_update": "2026-11-29T21:44:47+00:00",
+      "event": "Pakistan needs a gold treasury",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "gold",
+        "needs",
+        "pakistan",
+        "the",
+        "treasury",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan needs a gold treasury The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5",
+          "published_at": "2026-11-29T21:44:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNFBVVHYzNG1aQUNvNEdiTkIzNUJHRVdJNkctdGlGQzdmNVcwZmdYNXp1bml3bGlvcnM3WHJaNmd1dUxkbjhJUzZMbDZJRlY5QWxTRG9FYURXSU5MdnBKU19NSzBTRENhcjZSaTNnYl85aXVPSVHSAX5BVV95cUxOUHN3R3QybXd2Nm1rbWozWUFUQkEtT2pLaU94MkFhVFIyYldPMHBwUDJ1VXRxOWpQRkluSngwYWlTVkJjNjQwYVNKRjhONlFfdU8zU19oUktvSk9NakNkMXoyaTBDSmtWbjJBWXdPUlpDYWRtV2szMEJLVUZldXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba1dd02ef639301e1f457d38",
+      "remembered_at": "2026-11-29T22:10:40.189201+00:00",
+      "event_date": "2026-11-29T21:56:00+00:00",
+      "last_update": "2026-11-29T21:56:00+00:00",
+      "event": "Meghan Markle turns to another big discount amid fierce festive shopping race",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "another",
+        "big",
+        "brand",
+        "crucial",
+        "discount",
+        "enters",
+        "ever",
+        "festive",
+        "fierce",
+        "follows",
+        "from",
+        "has",
+        "including",
+        "introduced",
+        "latest",
+        "lifestyle",
+        "markle",
+        "meghan",
+        "months",
+        "off",
+        "offering",
+        "offers",
+        "period",
+        "promotion",
+        "promotional",
+        "race",
+        "recent",
+        "series",
+        "shoppers",
+        "shopping",
+        "sitewide",
+        "the",
+        "turns"
+      ],
+      "source_excerpt": "Meghan Markle’s As Ever has introduced another promotion, offering shoppers 25% off sitewide as the lifestyle brand enters the crucial festive shopping period. The latest discount follows a series of promotional offers from the brand in recent months, including...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race",
+          "published_at": "2026-11-29T21:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race",
+        "publisher_url": "https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b89302e90924aa5d463092e",
+      "remembered_at": "2026-11-29T22:10:40.189201+00:00",
+      "event_date": "2026-11-29T21:45:00+00:00",
+      "last_update": "2026-11-29T21:45:00+00:00",
+      "event": "Five-point agenda to reset economic governance",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agenda",
+        "economic",
+        "express",
+        "five",
+        "governance",
+        "point",
+        "reset",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Five-point agenda to reset economic governance The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5",
+          "published_at": "2026-11-29T21:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlyZ285TTBhQ1NfOE1RYmNDUzNpMndkdlBTTm5DZ1hYMVdsaVdoY09JNDd5Q01xbkYzRHJIQkstMXhnOUZ5Wm9vQXh2b19Sb3gwN2JBczFSQ0s1LUp5WjVvSnpGdklqRS1MUnVDRGJpdEJnY3YtTlVteWc4czBibnZVZkhzbU5PR2Zv0gGTAUFVX3lxTE9oTXBJTzJQSWY5RzRqazBDdTFXTWtZUTF0SU9EZTlfN0hmMkxMNEMyMHg4NzNBdHJsd2phdkRZWmVmYkg3bWF4UUhzRHc4bGYwR3NCRHBlNDFLcGVGakhKWmh6TERHRXdUU0hqd0Mtb3ZjNGQ1V1R5ZTVUeHA1bVpCN2JoX05Zbk1nck1zZnlGdjBtNA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T21:10:41.782112+00:00"
+  "updated_at": "2026-11-29T22:10:40.189201+00:00"
 }
