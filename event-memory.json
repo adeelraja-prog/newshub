@@ -203886,7 +203886,928 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6af87e1beac3da40e79a44c9",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:38:40+00:00",
+      "last_update": "2026-11-29T04:50:30+00:00",
+      "event": "Spain votes as far right eyes entry into government",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "entry",
+        "eyes",
+        "far",
+        "government",
+        "into",
+        "right",
+        "samaa",
+        "spain",
+        "votes"
+      ],
+      "source_excerpt": "Spain votes as far right eyes entry into government samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2xMOXlaWDhvaHptMzJBMm1vTnd6UXlRWUFSMmNoZzBtdlJUeWVQck5XNnVzNXViM3Q0TTJxSnZhQ0lYYTh0Zl9kV01kXzJGRGVkVGdrNFlwOVJyTmZIS2JTMmp3Z2NvMTRJeDZMbnQ0QXRZNl91dXJicFItaVNjbWlkMzlIWmhLNlFv?oc=5",
+          "published_at": "2026-11-29T03:38:40+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "published_at": "2026-11-29T04:50:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2xMOXlaWDhvaHptMzJBMm1vTnd6UXlRWUFSMmNoZzBtdlJUeWVQck5XNnVzNXViM3Q0TTJxSnZhQ0lYYTh0Zl9kV01kXzJGRGVkVGdrNFlwOVJyTmZIS2JTMmp3Z2NvMTRJeDZMbnQ0QXRZNl91dXJicFItaVNjbWlkMzlIWmhLNlFv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5844f0671efb8c0dbf7635e0",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:34:00+00:00",
+      "last_update": "2026-11-29T05:03:16+00:00",
+      "event": "Pedro Pascal breaks down while recalling mother's tragic death by suicide after 26 years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "breaks",
+        "death",
+        "down",
+        "international",
+        "mother",
+        "news",
+        "pascal",
+        "pedro",
+        "recalling",
+        "suicide",
+        "the",
+        "tragic",
+        "while",
+        "years"
+      ],
+      "source_excerpt": "Pedro Pascal breaks down while recalling mother's tragic death by suicide after 26 years The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5",
+          "published_at": "2026-11-29T04:34:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693080-pedro-pascal-breaks-down-over-mothers-death-in-emotional-interview",
+          "published_at": "2026-11-29T05:03:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4f757f1f300a76a595e77b29",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:30:54+00:00",
+      "last_update": "2026-11-29T04:30:54+00:00",
+      "event": "Major Transfers and Appointments Announced! Karachi Building Collapse | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "announced",
+        "appointments",
+        "building",
+        "collapse",
+        "dunya",
+        "karachi",
+        "major",
+        "news",
+        "transfers"
+      ],
+      "source_excerpt": "Major Transfers and Appointments Announced! Karachi Building Collapse | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ppb2tXRWxFcGhYcDRGTUlGNEExZnpHU0lYWlRvOHBQeVlNbWh6NzMwaDlkcEhjMktKaTlzMEpyRi1IR2RlLTVKTWtDaklrU0hXOExUd3B2d1lxNHNZWWdMMkRFSnZhTGZPSURhQzdVaF9rSEZNS2c2XzBmUVV5TFZVNTlJcHFLeTFEMEh3dDBuVzFfN1BiNGVXNUdGMkZJcE85cDNMVFIzZ3Y1NGxZUDBIc01PeXZyVjVyY2VUSTZ0S3pvNWxRaGRvOUZoYnh1MUpv?oc=5",
+          "published_at": "2026-11-29T04:30:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ppb2tXRWxFcGhYcDRGTUlGNEExZnpHU0lYWlRvOHBQeVlNbWh6NzMwaDlkcEhjMktKaTlzMEpyRi1IR2RlLTVKTWtDaklrU0hXOExUd3B2d1lxNHNZWWdMMkRFSnZhTGZPSURhQzdVaF9rSEZNS2c2XzBmUVV5TFZVNTlJcHFLeTFEMEh3dDBuVzFfN1BiNGVXNUdGMkZJcE85cDNMVFIzZ3Y1NGxZUDBIc01PeXZyVjVyY2VUSTZ0S3pvNWxRaGRvOUZoYnh1MUpv?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05a7dbc63c81f656c93d11c9",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T05:21:00+00:00",
+      "last_update": "2026-11-29T05:21:00+00:00",
+      "event": "Karachi police announce traffic plan for today's rally",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2022",
+        "ahead",
+        "alternative",
+        "and",
+        "announce",
+        "banner",
+        "bridge",
+        "campaign",
+        "commuters",
+        "displaying",
+        "for",
+        "from",
+        "have",
+        "issued",
+        "july",
+        "karachi",
+        "map",
+        "monsoon",
+        "moves",
+        "pakistan",
+        "plan",
+        "plantation",
+        "police",
+        "political",
+        "rally",
+        "released",
+        "reuters",
+        "route",
+        "the",
+        "today",
+        "traffic",
+        "tree",
+        "under"
+      ],
+      "source_excerpt": "Traffic moves under a bridge displaying a banner from the monsoon tree plantation campaign in Karachi, Pakistan, on July 5, 2022. — Reuters Karachi traffic police have issued an alternative traffic plan and released a route map for commuters ahead of a political...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally",
+          "published_at": "2026-11-29T05:21:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzVPekhrZmk1RlBtekUxVG90emZIenZBTzA0MDBFMEZ2SjViZEp1TzgwMDhFaEVWWG54Uk8xQ1VqUDBOckN5TDZmc1dMRjRMeHRManRWUGo4Sm92NDhRc3ZHZjE2MktwRkFFOGR1WXVJQllkWEVoNmN0NnVzMng4dFhFWk9jWlBpSzV4Y21GVQ?oc=5",
+          "published_at": "2026-11-29T05:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally",
+        "publisher_url": "https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a60b61be72a7c0e0707f01c1",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:41:49+00:00",
+      "last_update": "2026-11-29T04:41:49+00:00",
+      "event": "ATC seeks report on presence of PTI leaders in May 9 case",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "atc",
+        "case",
+        "express",
+        "leaders",
+        "may",
+        "presence",
+        "pti",
+        "report",
+        "seeks",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "ATC seeks report on presence of PTI leaders in May 9 case The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNE96Q2FUZTNKZExNU1hLZDJBSUJKVTJMNTBmUHBZWkprVUgtVGlXSXJzT2VjeGFPOTJPLXZiUlpyMnhQbGE5M011UDRVaDU4bnJZTWZLSHM1YUk3eFVhaDNtUEVSdDVwWXpLSkx3OEtydi1yRXVTUkppX05NV3RpYW9ZVHRSb25EbXdnRU9oLUZrQlEtb0V1aGp30gGiAUFVX3lxTFB3RTQ5QklYX3dhYjJaa2ZRUjgtLVpFVFhIRXZYaHoyR0swNjY0cG9FT19jdTVtZnFTdlZOaG9hdmN5N2hJRS1ZMlJDU2FyWHdBMkJuVlN3ODZicmN3TTNmdjl2RUYxTU4yeVRiajYxaExOaktvdU1jUTlUaDJrQW8wb2M2X0FVQnJLbG1vdVJkWThmZGhZbTNVM1Rsd3R4eTdidw?oc=5",
+          "published_at": "2026-11-29T04:41:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNE96Q2FUZTNKZExNU1hLZDJBSUJKVTJMNTBmUHBZWkprVUgtVGlXSXJzT2VjeGFPOTJPLXZiUlpyMnhQbGE5M011UDRVaDU4bnJZTWZLSHM1YUk3eFVhaDNtUEVSdDVwWXpLSkx3OEtydi1yRXVTUkppX05NV3RpYW9ZVHRSb25EbXdnRU9oLUZrQlEtb0V1aGp30gGiAUFVX3lxTFB3RTQ5QklYX3dhYjJaa2ZRUjgtLVpFVFhIRXZYaHoyR0swNjY0cG9FT19jdTVtZnFTdlZOaG9hdmN5N2hJRS1ZMlJDU2FyWHdBMkJuVlN3ODZicmN3TTNmdjl2RUYxTU4yeVRiajYxaExOaktvdU1jUTlUaDJrQW8wb2M2X0FVQnJLbG1vdVJkWThmZGhZbTNVM1Rsd3R4eTdidw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c127726aad2905023b644dc",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:40:55+00:00",
+      "last_update": "2026-11-29T04:40:55+00:00",
+      "event": "Motorways Closed! Important Alert for Travelers in Pakistan | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "breaking",
+        "closed",
+        "dunya",
+        "for",
+        "important",
+        "motorways",
+        "news",
+        "pakistan",
+        "travelers"
+      ],
+      "source_excerpt": "Motorways Closed! Important Alert for Travelers in Pakistan | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXQ5ZWNId2wzUkxCQm02dlgtRGFjUUdLQ3VGMUN0bXZsM3RIT1JIMXZpTGRmdmZsUlIzel9NM0NxMUZjZjlfa3FQcDhZX1BVS0NsVHVRQzhRZ3d4dU93bTRERGM2NWFTbUw2cVdGWkZ3RjVjVnMzQnhZT3BvaUhOX0JDMmotTkZPUGRfTWtQUE9iVmRCRUFHSmttS1NuaUxyendVUVN1RmRuZENqSjVkanBrYTJzNFIyX2lJUEpNSFFDVnd6UDlyRkRvYVF0ekU4MHREYVNsSVlhQQ?oc=5",
+          "published_at": "2026-11-29T04:40:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXQ5ZWNId2wzUkxCQm02dlgtRGFjUUdLQ3VGMUN0bXZsM3RIT1JIMXZpTGRmdmZsUlIzel9NM0NxMUZjZjlfa3FQcDhZX1BVS0NsVHVRQzhRZ3d4dU93bTRERGM2NWFTbUw2cVdGWkZ3RjVjVnMzQnhZT3BvaUhOX0JDMmotTkZPUGRfTWtQUE9iVmRCRUFHSmttS1NuaUxyendVUVN1RmRuZENqSjVkanBrYTJzNFIyX2lJUEpNSFFDVnd6UDlyRkRvYVF0ekU4MHREYVNsSVlhQQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f01a8b359e0ae87a940e1e20",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:26:40+00:00",
+      "last_update": "2026-11-29T04:26:40+00:00",
+      "event": "Gold prices today: Nov 29, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "gold",
+        "nov",
+        "prices",
+        "samaa",
+        "today"
+      ],
+      "source_excerpt": "Gold prices today: Nov 29, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLTZpRXdSMzBfLWVNNDVkQThfZnVacDlDeFkwZXVoRXd3c2VIN09YR0IteGVFYzZxY0VSZzdrcGpnR19PcWFWX0JIeVRVUE9CbmNzUjd6WG9GQ0pTN0FGTHJpTnNzRmx3NXlGZ0Rn?oc=5",
+          "published_at": "2026-11-29T04:26:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLTZpRXdSMzBfLWVNNDVkQThfZnVacDlDeFkwZXVoRXd3c2VIN09YR0IteGVFYzZxY0VSZzdrcGpnR19PcWFWX0JIeVRVUE9CbmNzUjd6WG9GQ0pTN0FGTHJpTnNzRmx3NXlGZ0Rn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56ab980d24164b394198a018",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:44:44+00:00",
+      "last_update": "2026-11-29T03:44:44+00:00",
+      "event": "Saudi coalition intercepts three Houthi missiles, warns of response",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "coalition",
+        "houthi",
+        "intercepts",
+        "missiles",
+        "response",
+        "samaa",
+        "saudi",
+        "three",
+        "warns"
+      ],
+      "source_excerpt": "Saudi coalition intercepts three Houthi missiles, warns of response samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenVUdWhpaFFRdHFkcWpRYjN6Wk05X1IwVmU3aXN3TDNrUGxudXlNVEE3QVRVVHZIN1VhcEdlYW5wSElNd0lnN2N0NXpCb3Z3S2g5WEYzdG42dFl4OTRtcU9QeHQzbjZIWnoxLUthRlVLeHRaU2dZempwekw4Ty00N3BxdkFGOW9pb29vYm1Dc3F2TGtvNm50RmFNelJkYWc?oc=5",
+          "published_at": "2026-11-29T03:44:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenVUdWhpaFFRdHFkcWpRYjN6Wk05X1IwVmU3aXN3TDNrUGxudXlNVEE3QVRVVHZIN1VhcEdlYW5wSElNd0lnN2N0NXpCb3Z3S2g5WEYzdG42dFl4OTRtcU9QeHQzbjZIWnoxLUthRlVLeHRaU2dZempwekw4Ty00N3BxdkFGOW9pb29vYm1Dc3F2TGtvNm50RmFNelJkYWc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "49f350af12c1e10f0618730f",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:48:52+00:00",
+      "last_update": "2026-11-29T03:48:52+00:00",
+      "event": "Iran's army chief warns Hormuz closure will continue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "army",
+        "chief",
+        "closure",
+        "continue",
+        "hormuz",
+        "iran",
+        "samaa",
+        "warns",
+        "will"
+      ],
+      "source_excerpt": "Iran's army chief warns Hormuz closure will continue samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTlJLRXkxakU3T1U5ZF9kdHdCLTNZbkVmcTRJdGFidW5lSGdYaE9OeUEzMzBoUlFfcHpPcmJIMGdCQ2JsdGlYTV96SVFwMkE1cWItWl9WU3ZEVjBLOGxjTjNPWHRuYUFCaWJLYV9nbEJPT2kwMF9tcklDRVpkUWJXbFNoaVpxamdZLV85aA?oc=5",
+          "published_at": "2026-11-29T03:48:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTlJLRXkxakU3T1U5ZF9kdHdCLTNZbkVmcTRJdGFidW5lSGdYaE9OeUEzMzBoUlFfcHpPcmJIMGdCQ2JsdGlYTV96SVFwMkE1cWItWl9WU3ZEVjBLOGxjTjNPWHRuYUFCaWJLYV9nbEJPT2kwMF9tcklDRVpkUWJXbFNoaVpxamdZLV85aA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5155720a4344b4c215da42cf",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:53:54+00:00",
+      "last_update": "2026-11-29T03:53:54+00:00",
+      "event": "Opec+ braces for difficult 2027 oil output talks today",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "braces",
+        "dawn",
+        "difficult",
+        "for",
+        "oil",
+        "opec",
+        "output",
+        "talks",
+        "today"
+      ],
+      "source_excerpt": "Opec+ braces for difficult 2027 oil output talks today Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3F0UUxkU2tUeDZWQXk2Wnh0Zy1LVld3QzhtQ051ZW5aN1kwMU8wOEJWb25fd1hmSDFQbFphM0hKNGtBaUtzMExPTkJmU2VicUhSTGRwZ292eTRpcmQyOUlQWjVPYkV3V2NGdUt4QzJkZmt5b0toN3lpU3YwWUVTcnZ4QzV6ekFIc2x3bmRRTGk?oc=5",
+          "published_at": "2026-11-29T03:53:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3F0UUxkU2tUeDZWQXk2Wnh0Zy1LVld3QzhtQ051ZW5aN1kwMU8wOEJWb25fd1hmSDFQbFphM0hKNGtBaUtzMExPTkJmU2VicUhSTGRwZ292eTRpcmQyOUlQWjVPYkV3V2NGdUt4QzJkZmt5b0toN3lpU3YwWUVTcnZ4QzV6ekFIc2x3bmRRTGk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e5742ff68d931f575451983",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:50:29+00:00",
+      "last_update": "2026-11-29T03:50:29+00:00",
+      "event": "Minister cracks the whip on public varsity VCs",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cracks",
+        "express",
+        "minister",
+        "public",
+        "the",
+        "tribune",
+        "varsity",
+        "vcs",
+        "whip"
+      ],
+      "source_excerpt": "Minister cracks the whip on public varsity VCs The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR05MT0M2TU1xVXNOZnBZMGNncVg3WXhQNzlYQWVFdm5fUXFuTmUwNEZRcHFLUS1ONFhxVGM3amxCc2N2WWxmS284VURSRGdGTmFMNHNhcWhiSy1NZHlVbmJmeC12OFV0TWNiaHJTX0pYV3RIY0ZoX1dyeFJPN2hrYnlaaHQwd3hNR0F30gGTAUFVX3lxTE5aSmhoM0pwLUptYnVKYVRsNU1DN0RjM0lrc1c4ZE4xSmxxeDVDWG5QYlpkSDFQZmdRNUszRWhXd0tNMXZSa1o3dkR4dVZtV29nU0htUE04SDhvMU0xQkRwU0RDUmc0VGMtNS03TVRnR0xWaFF0NXpZcjhMckhqWnFoaHM0VXN5VGZsbk12MVBxSDI4Zw?oc=5",
+          "published_at": "2026-11-29T03:50:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR05MT0M2TU1xVXNOZnBZMGNncVg3WXhQNzlYQWVFdm5fUXFuTmUwNEZRcHFLUS1ONFhxVGM3amxCc2N2WWxmS284VURSRGdGTmFMNHNhcWhiSy1NZHlVbmJmeC12OFV0TWNiaHJTX0pYV3RIY0ZoX1dyeFJPN2hrYnlaaHQwd3hNR0F30gGTAUFVX3lxTE5aSmhoM0pwLUptYnVKYVRsNU1DN0RjM0lrc1c4ZE4xSmxxeDVDWG5QYlpkSDFQZmdRNUszRWhXd0tNMXZSa1o3dkR4dVZtV29nU0htUE04SDhvMU0xQkRwU0RDUmc0VGMtNS03TVRnR0xWaFF0NXpZcjhMckhqWnFoaHM0VXN5VGZsbk12MVBxSDI4Zw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "765d2d29718821f17b50204f",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:04:40+00:00",
+      "last_update": "2026-11-29T04:04:40+00:00",
+      "event": "Families in Bajaur complain of ‘delay’ in boat tragedy probe",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "ascertain",
+        "bajaur",
+        "boat",
+        "called",
+        "capsizing",
+        "complain",
+        "concern",
+        "dead",
+        "delay",
+        "families",
+        "family",
+        "feared",
+        "for",
+        "high",
+        "incident",
+        "investigation",
+        "level",
+        "libya",
+        "mediterranean",
+        "members",
+        "men",
+        "missing",
+        "over",
+        "probe",
+        "saturday",
+        "sea",
+        "sent",
+        "suspected",
+        "team",
+        "the",
+        "tragedy",
+        "victims",
+        "voiced",
+        "whereabouts",
+        "young"
+      ],
+      "source_excerpt": "BAJAUR: Family members of 25 young men feared dead or missing in a suspected boat capsizing incident in the Mediterranean Sea on Saturday voiced concern over a “delay in the investigation” and called for a high-level investigation team to be sent to Libya to ascertain the whereabouts of the victims.",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+          "published_at": "2026-11-29T04:04:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+        "publisher_url": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "831eb302254216257b04f11c",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:43:20+00:00",
+      "last_update": "2026-11-29T03:43:20+00:00",
+      "event": "AJK prime minister unveils development drive for Bagh",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addressing",
+        "ajk",
+        "alongside",
+        "and",
+        "announced",
+        "azad",
+        "bagh",
+        "buses",
+        "cardiac",
+        "chowk",
+        "development",
+        "drive",
+        "electric",
+        "employment",
+        "for",
+        "gathering",
+        "gillani",
+        "gyari",
+        "healthcare",
+        "hospital",
+        "iftikhar",
+        "initiatives",
+        "jammu",
+        "kashmir",
+        "minister",
+        "month",
+        "near",
+        "prime",
+        "promising",
+        "public",
+        "reconstruction",
+        "road",
+        "saturday",
+        "three",
+        "unveils"
+      ],
+      "source_excerpt": "BAGH: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Saturday announced a three-month development drive for Bagh, promising road reconstruction, electric buses and a cardiac hospital, alongside employment and healthcare initiatives. Addressing a public gathering near Gyari Chowk, he",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047764/ajk-prime-minister-unveils-development-drive-for-bagh",
+          "published_at": "2026-11-29T03:43:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047764/ajk-prime-minister-unveils-development-drive-for-bagh",
+        "publisher_url": "https://www.dawn.com/news/2047764/ajk-prime-minister-unveils-development-drive-for-bagh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de5baf5a502af58850ae03bb",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T03:48:47+00:00",
+      "last_update": "2026-11-29T03:48:47+00:00",
+      "event": "IHC seeks govt reply on challenge to new LPG pricing policy",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegedly",
+        "and",
+        "authoris",
+        "authority",
+        "challenge",
+        "challenging",
+        "court",
+        "curtails",
+        "federal",
+        "from",
+        "gas",
+        "government",
+        "govt",
+        "has",
+        "high",
+        "ihc",
+        "introduced",
+        "islamabad",
+        "liquefied",
+        "lpg",
+        "new",
+        "newly",
+        "ogra",
+        "oil",
+        "other",
+        "petition",
+        "petroleum",
+        "policy",
+        "powers",
+        "pricing",
+        "regulatory",
+        "reply",
+        "respondents",
+        "responses",
+        "seeks",
+        "sought",
+        "statutory",
+        "the",
+        "which"
+      ],
+      "source_excerpt": "ISLAMABAD: The Islamabad High Court has sought responses from the federal government and other respondents on a petition challenging the newly introduced liquefied petroleum gas pricing policy , which allegedly curtails the statutory powers of the Oil and Gas Regulatory Authority (Ogra) and authoris",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047768/ihc-seeks-govt-reply-on-challenge-to-new-lpg-pricing-policy",
+          "published_at": "2026-11-29T03:48:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047768/ihc-seeks-govt-reply-on-challenge-to-new-lpg-pricing-policy",
+        "publisher_url": "https://www.dawn.com/news/2047768/ihc-seeks-govt-reply-on-challenge-to-new-lpg-pricing-policy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65d4957e44bd15755e960b48",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:16:51+00:00",
+      "last_update": "2026-11-29T04:16:51+00:00",
+      "event": "AJK chief justice seeks binding global rules for use of AI in warfare",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "akram",
+        "and",
+        "artificial",
+        "autonomous",
+        "azad",
+        "binding",
+        "called",
+        "chief",
+        "court",
+        "for",
+        "framework",
+        "global",
+        "has",
+        "humanitarian",
+        "intelligence",
+        "international",
+        "jammu",
+        "justice",
+        "kashmir",
+        "legally",
+        "muzaffarabad",
+        "pose",
+        "raja",
+        "regulate",
+        "rules",
+        "saeed",
+        "seeks",
+        "serious",
+        "supreme",
+        "systems",
+        "that",
+        "the",
+        "unchecked",
+        "use",
+        "warfare",
+        "warning",
+        "weapons"
+      ],
+      "source_excerpt": "MUZAFFARABAD: Chief Justice of the Supreme Court of Azad Jammu and Kashmir (AJK), Justice Raja Saeed Akram, has called for a legally binding international framework to regulate the use of artificial intelligence in warfare, warning that unchecked autonomous weapons systems pose serious humanitarian",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047736/ajk-chief-justice-seeks-binding-global-rules-for-use-of-ai-in-warfare",
+          "published_at": "2026-11-29T04:16:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2047736/ajk-chief-justice-seeks-binding-global-rules-for-use-of-ai-in-warfare",
+        "publisher_url": "https://www.dawn.com/news/2047736/ajk-chief-justice-seeks-binding-global-rules-for-use-of-ai-in-warfare",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5358165862d25eda6a23a76",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:15:08+00:00",
+      "last_update": "2026-11-29T04:15:08+00:00",
+      "event": "Breathing conditions turn 'very unhealthy'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breathing",
+        "conditions",
+        "express",
+        "the",
+        "tribune",
+        "turn",
+        "unhealthy",
+        "very"
+      ],
+      "source_excerpt": "Breathing conditions turn 'very unhealthy' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYklXbnlfaEhzVzhaRkVlTm96OWVHNGFYMHBDZWcwSXJWblBtOVNJMDdHQTQweGl6aVZvQ056MG9TUVVIQkZENWxXYThmQUplVG1VTkZCMkt5am1rQmVkX3VMdVp2UVBwcVVHN2pOeW1zUzhpbFJqQ2F3RkswZ1dYTjlPd9IBiwFBVV95cUxPYzZGY3pZZS1QV3lQbkJRRXpOeEdDYzNUZExITlo2YTZIZ0RIUTV3OWZzUnlqMmpVWGtiUndQVkVlX0xIMmRmWS1zU3lDSGpsbnNoeWluRExyTDVsNnJrS0JxRmZQTjVfWEtUOGVWWEtCSkpuXzJ2SFBUSUlUUXlOSDF5Y3E1eHh3VnFn?oc=5",
+          "published_at": "2026-11-29T04:15:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYklXbnlfaEhzVzhaRkVlTm96OWVHNGFYMHBDZWcwSXJWblBtOVNJMDdHQTQweGl6aVZvQ056MG9TUVVIQkZENWxXYThmQUplVG1VTkZCMkt5am1rQmVkX3VMdVp2UVBwcVVHN2pOeW1zUzhpbFJqQ2F3RkswZ1dYTjlPd9IBiwFBVV95cUxPYzZGY3pZZS1QV3lQbkJRRXpOeEdDYzNUZExITlo2YTZIZ0RIUTV3OWZzUnlqMmpVWGtiUndQVkVlX0xIMmRmWS1zU3lDSGpsbnNoeWluRExyTDVsNnJrS0JxRmZQTjVfWEtUOGVWWEtCSkpuXzJ2SFBUSUlUUXlOSDF5Y3E1eHh3VnFn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "575e05a829f72f6ef683a788",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:15:08+00:00",
+      "last_update": "2026-11-29T04:15:08+00:00",
+      "event": "Money laundering suspect held",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "held",
+        "laundering",
+        "money",
+        "suspect",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Money laundering suspect held The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mS29wNjRlbTBGVjRqVndhMmdocVUxelJhdmZaSWxoNHd1aTVUVURBM2kzcGR3QTJzczlhUGxaRVFSQ3hWR0lkOXNDVjdQcE53Um9xX1pCNERFV2w3SlRzUTB4ZmVVVWw1eFcweGlrb05kME4x0gF8QVVfeXFMTXB4NTRQQUkzUndhZzVlUFdZWXpoSFlLc3lIcHE4YmdsYjF1bjJRY0J4TWF1OTYzWVZ6MGI0R0lEN1hBZTFWTHVHVUlwSmh0N1JuM0ZmWjlNRXNpUTV5T2RqM1E4Nmc2QXF2aW01R19oQnFiV1QzYm1zSjEzSQ?oc=5",
+          "published_at": "2026-11-29T04:15:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mS29wNjRlbTBGVjRqVndhMmdocVUxelJhdmZaSWxoNHd1aTVUVURBM2kzcGR3QTJzczlhUGxaRVFSQ3hWR0lkOXNDVjdQcE53Um9xX1pCNERFV2w3SlRzUTB4ZmVVVWw1eFcweGlrb05kME4x0gF8QVVfeXFMTXB4NTRQQUkzUndhZzVlUFdZWXpoSFlLc3lIcHE4YmdsYjF1bjJRY0J4TWF1OTYzWVZ6MGI0R0lEN1hBZTFWTHVHVUlwSmh0N1JuM0ZmWjlNRXNpUTV5T2RqM1E4Nmc2QXF2aW01R19oQnFiV1QzYm1zSjEzSQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bf7bd1e407bee8a91a4c9b88",
+      "remembered_at": "2026-11-29T05:38:03.010740+00:00",
+      "event_date": "2026-11-29T04:41:00+00:00",
+      "last_update": "2026-11-29T04:41:00+00:00",
+      "event": "Love Island's new host revealed? Olivia Attwood 'offered' Maya Jama's role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attwood",
+        "geo",
+        "host",
+        "island",
+        "jama",
+        "love",
+        "maya",
+        "new",
+        "news",
+        "offered",
+        "olivia",
+        "revealed",
+        "role"
+      ],
+      "source_excerpt": "Love Island's new host revealed? Olivia Attwood 'offered' Maya Jama's role Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzc0F0YmtjMDJUcVdGT09XeUp6TkNSZzA2WVVENktfYVBWWWVleW5RcWwzMVU1X05qaDlLREJZMnlvY19jN0hTUk1n?oc=5",
+          "published_at": "2026-11-29T04:41:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693076-o",
+          "published_at": "2026-11-29T04:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzc0F0YmtjMDJUcVdGT09XeUp6TkNSZzA2WVVENktfYVBWWWVleW5RcWwzMVU1X05qaDlLREJZMnlvY19jN0hTUk1n?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T04:35:56.929706+00:00"
+  "updated_at": "2026-11-29T05:38:03.010740+00:00"
 }

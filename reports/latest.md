@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 09:35 AM PKT
+# News Hub report - Sun 29 Nov, 10:38 AM PKT
 
 ## Collection
-- New items this run: 49 | items in rolling pool: 238
-- Unique story clusters: 205 (duplicates merged: 33)
-- Clusters dropped as already published/queued: 21; unchanged since last analysis: 9
-- Items per outlet: Dawn Pakistan 15, samaa tv 9, Dawn 6, The Express Tribune 6, ARY News 3, Dawn Latest 2, Al Jazeera 2, Geo News 1, X 1, BBC World 1, BigGo Finance 1, The National 1
+- New items this run: 23 | items in rolling pool: 232
+- Unique story clusters: 197 (duplicates merged: 35)
+- Clusters dropped as already published/queued: 25; unchanged since last analysis: 7
+- Items per outlet: Geo News 7, samaa tv 4, Al Jazeera 3, Dawn 2, Dunya News 2, The News International 1, ARY News 1, The Express Tribune 1, The New York Times 1, i24NEWS 1, Dawn Pakistan 0, Dawn Latest 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -12,199 +12,37 @@
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
-- Skipped by interval: ['x', 'instagram', 'tiktok'] | errors / missing API credentials: ['x: X_BEARER_TOKEN is not configured', 'instagram: IG_ACCESS_TOKEN or IG_USER_ID is not configured', 'tiktok: TIKTOK_ACCESS_TOKEN is not configured']
+- Skipped by interval: ['x'] | errors / missing API credentials: ['x: X_BEARER_TOKEN is not configured']
 
-## Top 5 most important
-- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
-- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
-- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
-- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
-- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
+## Top 5 important (assessed stories only)
+- No assessed stories available for this ranking in this run.
 
-## Top 5 most trending (measured signals)
-- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
-- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
-- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
-- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
-- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
+## Top 5 trending (measured signals; assessed stories only)
+- No assessed stories available for this ranking in this run.
 
-## Top 5 most viral (editorial estimate, not measured)
-- Iran used Starlink in attacks on US forces, Washington Post reports | trusted publisher fast lane; AI score not applied
-- CM Murad invites Bohra community to invest in Sindh | trusted publisher fast lane; AI score not applied
-- Nadra official’s killers identified, claim police | trusted publisher fast lane; AI score not applied
-- SHO, SI arrested for extorting Rs4m from drug trafficking gang | trusted publisher fast lane; AI score not applied
-- Stakeholders fear creation of Sindh council may affect doctors’ practice nationwide | trusted publisher fast lane; AI score not applied
+## Top 5 viral potential (assessed stories only; estimates, not measured reach)
+- No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 113/120 | empty: 3 | failed: 3 | malformed/partial: 4
-- Trusted publisher desks with at least one healthy source: 9/10
+- Overall feeds with entries: 111/120 | empty: 4 | failed: 4 | malformed/partial: 6
+- Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: Dawn Pakistan | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Latest | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Parliament and Constitution Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Balochistan Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Dunya News TV
+- ATTENTION: GSMArena | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Netanyahu proposes rotational government as political survival battle intensifies  [NORMAL]
-- Poster: نتن یاہو کی حکومت بچانے کے لیے وزارت عظمیٰ کی پیشکش / Netanyahu proposes rotational govt to survive | category politics
-- Alternative headline: Netanyahu offers premiership share to Gadi Eisenkot amid mounting pressure
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: Netanyahu, Israel, Gadi Eisenkot, rotational government, premiership | hashtags: #Netanyahu #Israel #MiddleEast #Politics
-- Scheduled: Sun 29 Nov, 09:35 AM PKT
-- Caption:
-```
-Israeli caretaker Prime Minister Benjamin Netanyahu has proposed sharing the premiership with Gadi Eisenkot as he fights for political survival.
-
-Israeli caretaker Prime Minister Benjamin Netanyahu has proposed sharing the premiership with Gadi Eisenkot. The move comes as Netanyahu faces intense political pressure and fights for his political survival amidst ongoing legal and governance challenges.
-
-اسرائیل کے نگراں وزیراعظم بنجمن نیتن یاہو نے گیڈی آئزن کوٹ کے ساتھ وزارت عظمیٰ شیئر کرنے کی تجویز دی ہے۔ یہ قدم ایسے وقت میں اٹھایا گیا ہے جب نیتن یاہو شدید سیاسی دباؤ کا شکار ہیں اور اپنی سیاسی بقا کی جنگ لڑ رہے ہیں۔
-
-First reported by Al Jazeera.
-
-#Netanyahu #Israel #MiddleEast #Politics
-```
-
-### Iran reportedly used Starlink in attacks against US forces, Washington Post reveals  [NORMAL]
-- Poster: امریکہ کے خلاف حملوں میں ایران کی طرف سے اسٹارلنک کا استعمال / Iran used Starlink in attacks on US forces | category other
-- Alternative headline: Elon Musk enraged over unauthorized use of Starlink by Iran against US troops
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports
-- Supporting coverage: The Washington Post, The Jerusalem Post, TechCrunch, TechCrunch, cwibc.co.id, BigGo Finance
-- Keywords: Starlink, Iran, US forces, Elon Musk, Washington Post | hashtags: #Starlink #Iran #USForces #ElonMusk #WashingtonPost
-- Scheduled: Sun 29 Nov, 09:45 AM PKT
-- Caption:
-```
-The Washington Post reports that Iran utilized SpaceX’s Starlink satellite internet services during attacks on US forces following US and Israeli strikes.
-
-According to a Washington Post report, Iran utilized SpaceX’s Starlink satellite internet services in attacks on US forces following strikes by the US and Israel. SpaceX CEO Elon Musk reportedly grew enraged upon discovering the unauthorized use of the technology.
-
-واشنگٹن پوسٹ کی رپورٹ کے مطابق، امریکہ اور اسرائیل کے حملوں کے بعد ایران نے امریکی افواج پر حملوں کے دوران اسپیس ایکس کی اسٹارلنک سیٹلائٹ انٹرنیٹ سروسز کا استعمال کیا۔ اسپیس ایکس کے سی ای او ایلন مسک اس غیر مجاز استعمال پر شدید غصے میں آ گئے۔
-
-First reported by ARY News; also reported by The Washington Post.
-
-#Starlink #Iran #USForces #ElonMusk #WashingtonPost
-```
-
-### Sindh CM Murad invites Bohra community to invest in industrial partnerships  [NORMAL]
-- Poster: وزیر اعلیٰ سندھ مراد علی شاہ کی بوہرہ کمیونٹی کو سرمایہ کاری کی دعوت / CM Murad invites Bohra community to invest in Sindh | category other
-- Alternative headline: CM Murad calls on Dawoodi Bohra business community to explore Sindh investments
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3lId1UyTnEyRS1uUncyU2pmMlhpT25yS1VZQjd3U2tMd3dIVWpjdnJhMzZrb2ctTVU3WGdFQkxDYWxYZGpMdHRCQUozTlgzNzQ0dHRiMUxiMTJMUmhzeV9WczF4d3lfQ0FoT0ppdkNkWXc3dlFXbW12YWNLaXFHVlhqd0p2NHh3NGpQYktB?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: CM Murad, Bohra community, Sindh, investment, industrial partnership | hashtags: #CMMurad #Sindh #BohraCommunity #Investment #Pakistan
-- Scheduled: Sun 29 Nov, 09:55 AM PKT
-- Caption:
-```
-Sindh Chief Minister Murad Ali Shah has formally invited the Dawoodi Bohra business community to invest and build partnerships in the province.
-
-Sindh Chief Minister Murad Ali Shah has invited the Dawoodi Bohra business community to invest in Sindh. The initiative aims to foster new industrial and economic partnerships to boost development and business opportunities in the region.
-
-سندھ کے وزیر اعلیٰ مراد علی شاہ نے داؤدی بوہرہ کاروباری برادری کو سندھ میں سرمایہ کاری کی دعوت دی ہے۔ اس اقدام کا مقصد خطے میں ترقی اور کاروباری مواقع کو فروغ دینے کے لیے نئی صنعتی اور معاشی شراکت داری قائم کرنا ہے۔
-
-First reported by Dawn.
-
-#CMMurad #Sindh #BohraCommunity #Investment #Pakistan
-```
-
-### Peshawar police claim breakthrough in identifying killers of Nadra official  [NORMAL]
-- Poster: نادرا اہلکار کے قاتلوں کی شناخت کر لی گئی، پولیس کا دعویٰ / Nadra official's killers identified, claim police | category crime
-- Alternative headline: Killers of Nadra official successfully identified by police, reports Dawn
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGRxQVpCeWtDaGwwT3dtZnNLNEpSWV94ZFp4YmxLekcyM0VFUFd2TUJLOF9JQWhsY21Od1hzMGZSVF9LbGI0eVZxMTdwQmpwbHBuZGtQeDZyLU94SF9XaFRkV0lNMVFBLWZId19DSldGSzdOVkNpcXowYWRmamZZY0JzVVlkWEVK?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Nadra official, killers identified, Peshawar police, crime, investigation | hashtags: #PeshawarPolice #Nadra #Crime #Pakistan
-- Scheduled: Sun 29 Nov, 10:05 AM PKT
-- Caption:
-```
-Peshawar police have announced that the perpetrators involved in the killing of a Nadra official have been successfully identified.
-
-Police in Peshawar have announced that the killers of a Nadra official have been identified. Authorities are moving forward with the investigation to apprehend the suspects following the breakthrough in the high-profile case.
-
-پشاور پولیس نے اعلان کیا ہے کہ نادرا اہلکار کے قاتلوں کی شناخت کر لی گئی ہے۔ اس اہم پیش رفت کے بعد حکام ملزمان کو گرفتار کرنے کے لیے تفتیش کو آگے بڑھا رہے ہیں۔
-
-First reported by Dawn.
-
-#PeshawarPolice #Nadra #Crime #Pakistan
-```
-
-### Rawalpindi SHO and SI arrested for extorting Rs4m from drug traffickers  [NORMAL]
-- Poster: منشیات فروشوں سے لاکھوں روپے بھتہ لینے پر ایس ایچ اور ایس آئی گرفتار / SHO, SI arrested for extorting Rs4m from drug gang | category crime
-- Alternative headline: Two police officers arrested in Rawalpindi over Rs4m drug gang extortion
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGw0YmxHZW91aEhONGNwSGlYYkk1QnM0ZFhvYW5IOFZHdmxvZFlxOVhVNXFIYktPeHpWUVpSWTFfNjdFb2ZsdHRlbVpxN2JwRlQ3OEpENGRZTzlXZURFSGdlMlhlRS1kWm5XV25ONk85bTduZWxXMy1ib0RVMWhfOXBsZ3BDYmZUMTZrX1A2MjJPWFFoUm1nNjg4RQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: SHO and SI arrested, Rawalpindi, extortion, drug trafficking, police corruption | hashtags: #Rawalpindi #PoliceCorruption #Extortion #Crime
-- Scheduled: Sun 29 Nov, 10:15 AM PKT
-- Caption:
-```
-An SHO and a Sub-Inspector have been arrested in Rawalpindi for allegedly extorting Rs4 million from a drug trafficking gang.
-
-A Station House Officer (SHO) and a Sub-Inspector (SI) have been arrested in Rawalpindi for allegedly extorting Rs4 million from a drug trafficking gang. The arrests highlight ongoing accountability measures within local law enforcement agencies.
-
-راولپنڈی میں ایک ایس ایچ او اور سب انسپکٹر کو منشیات فروشی کے گروہ سے 4 ملین روپے بھتہ وصول کرنے کے الزام میں گرفتار کر لیا گیا۔ یہ گرفتاریاں مقامی قانون نافذ کرنے والے اداروں میں احتساب کے عمل کی عکاسی کرتی ہیں۔
-
-First reported by Dawn.
-
-#Rawalpindi #PoliceCorruption #Extortion #Crime
-```
-
-### Stakeholders fear new Sindh medical council may disrupt nationwide doctors' practice  [NORMAL]
-- Poster: سندھ میڈیکل کونسل کے قیام سے ڈاکٹروں کی پریکٹس متاثر ہونے کا خدشہ / Stakeholders fear Sindh council may affect doctors' practice | category other
-- Alternative headline: Creation of Sindh Medical and Dividend Council raises nationwide practice concerns
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxOTl9NX2NZVTRTMFp1cmliS1Q4MDlWX09kbDRlbUJhTDNHVW9FMzE2eS1rcW5ELXBwV0pYVGZGRmk4TFg5X05RTl9KTm5PZDFnN1BQMUU2Y2lfSF9qYXltT0tNaDEyYlc3U0VaSWpCaThTNUlabXJQdlkySE9ySTMwRWEtcG1xN0pvTWVMMk0zUTF1ZjZsSzdEMHFncld1SU5LektzWEZsOTcyOHJhUHBuaE5XQjVDa2c?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Sindh medical council, doctors practice, stakeholders, medical standards, Sindh | hashtags: #SindhMedicalCouncil #Doctors #Healthcare #Pakistan
-- Scheduled: Sun 29 Nov, 10:25 AM PKT
-- Caption:
-```
-Medical stakeholders have expressed serious concerns that the creation of a separate Sindh medical council could impact doctors' practices nationwide.
-
-Stakeholders have raised concerns that the establishment of the Sindh Medical and Dental Council may adversely affect doctors' practice nationwide. Critics fear regulatory fragmentation and inconsistencies in medical standards across different provinces.
-
-فریقین نے خدشات کا اظہار کیا ہے کہ سندھ میڈیکل اینڈ ڈینٹل کونسل کے قیام سے ملک بھر میں ڈاکٹروں کی پریکٹس متاثر ہو سکتی ہے۔ ناقدین کو خدشہ ہے کہ اس سے مختلف صوبوں میں طبی معیار اور ضابطہ کاری میں تضاد پیدا ہوگا۔
-
-First reported by Dawn.
-
-#SindhMedicalCouncil #Doctors #Healthcare #Pakistan
-```
-
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 11 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 24
+- News posts published today: 12 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 12
 
 ## Queue status
-- [needs_review] normal | Bangladesh ties of 'great importance' to Pakistan, President and PM te | Thu 26 Nov, 02:59 AM PKT
-- [needs_review] normal | Petrol price cut by Rs4 to Rs314 per litre; diesel by Rs5 to Rs348 | Thu 26 Nov, 03:09 AM PKT
-- [needs_review] normal | At least 30 killed in Egypt vehicle fire, health ministry says | Thu 26 Nov, 03:19 AM PKT
-- [needs_review] normal | Baby Aliyah steals the show during Australian Senate debate | Thu 26 Nov, 03:29 AM PKT
-- [needs_review] normal | Ukraine says five Russian military jets hit in airfield strike | Thu 26 Nov, 03:39 AM PKT
-- [needs_review] normal | US Education Department probes Virginia schools after abuse scandal | Thu 26 Nov, 03:49 AM PKT
-- [needs_review] normal | What is really driving the wave of protests across Europe? | Thu 26 Nov, 03:59 AM PKT
 - [needs_review] normal | Saudi-led coalition reports Houthi projectile strike on Jazan port | Thu 26 Nov, 04:25 AM PKT
 - [needs_review] normal | Malen and Roma hold injury-hit PSG to 2-2 draw | Thu 26 Nov, 04:35 AM PKT
 - [needs_review] normal | Deadly truck fire is latest of Egypt’s transport disasters | Thu 26 Nov, 04:45 AM PKT
@@ -479,25 +317,25 @@ First reported by Dawn.
 - [needs_review] normal | Satirical Sketch Mocks Israeli Minister With 'GTA: West Bank Edition' | Sun 29 Nov, 03:24 AM PKT
 - [needs_review] normal | No Elevated Lead Levels Found in Iowa Water After Military Blast | Sun 29 Nov, 03:34 AM PKT
 - [published] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
-- [queued] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
-- [queued] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
-- [queued] normal | Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War | Sun 29 Nov, 05:02 AM PKT
-- [queued] normal | Lazio Eyes Serie A Title After Win at Torino | Sun 29 Nov, 05:12 AM PKT
+- [needs_review] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
+- [needs_review] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
+- [needs_review] normal | Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War | Sun 29 Nov, 05:02 AM PKT
+- [published] normal | Lazio Eyes Serie A Title After Win at Torino | Sun 29 Nov, 05:12 AM PKT
 - [queued] normal | PSG Extends Ligue 1 Lead as Sima Scores Five for Lens | Sun 29 Nov, 05:22 AM PKT
-- [queued] normal | Health Authorities Investigate E.coli Outbreak Linked to Nursery | Sun 29 Nov, 05:32 AM PKT
-- [queued] normal | Can Edwin Sifuna turn his rising political popularity into a president | Sun 29 Nov, 07:25 AM PKT
+- [needs_review] normal | Health Authorities Investigate E.coli Outbreak Linked to Nursery | Sun 29 Nov, 05:32 AM PKT
+- [needs_review] normal | Can Edwin Sifuna turn his rising political popularity into a president | Sun 29 Nov, 07:25 AM PKT
 - [queued] normal | Daily political cartoon captures latest developments on November 29, 2 | Sun 29 Nov, 07:35 AM PKT
-- [queued] normal | Can the United States regain its lost influence in the Sahel region? | Sun 29 Nov, 07:45 AM PKT
-- [queued] normal | Pilot ordered to abort landing as earthquake shakes Los Angeles airpor | Sun 29 Nov, 07:55 AM PKT
-- [queued] normal | Australia's Labor party suffers a stunning landslide defeat in Victori | Sun 29 Nov, 08:05 AM PKT
-- [queued] normal | Police officer set on fire during violent anti-government protests in  | Sun 29 Nov, 08:15 AM PKT
-- [queued] normal | Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty | Sun 29 Nov, 08:25 AM PKT
+- [needs_review] normal | Can the United States regain its lost influence in the Sahel region? | Sun 29 Nov, 07:45 AM PKT
+- [needs_review] normal | Pilot ordered to abort landing as earthquake shakes Los Angeles airpor | Sun 29 Nov, 07:55 AM PKT
+- [needs_review] normal | Australia's Labor party suffers a stunning landslide defeat in Victori | Sun 29 Nov, 08:05 AM PKT
+- [needs_review] normal | Police officer set on fire during violent anti-government protests in  | Sun 29 Nov, 08:15 AM PKT
+- [needs_review] normal | Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty | Sun 29 Nov, 08:25 AM PKT
 - [queued] normal | Outdoor drone ban in Punjab extended for another month | Sun 29 Nov, 08:35 AM PKT
 - [queued] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
 - [queued] normal | Kinnow exports begin with nationwide clearance directives issued | Sun 29 Nov, 08:55 AM PKT
 - [queued] normal | CM Bugti bans transport of oil in passenger buses | Sun 29 Nov, 09:05 AM PKT
 - [queued] normal | Trade deficit with nine states widens by 26pc | Sun 29 Nov, 09:15 AM PKT
-- [queued] normal | Netanyahu proposes rotational government as political survival battle  | Sun 29 Nov, 09:35 AM PKT
+- [needs_review] normal | Netanyahu proposes rotational government as political survival battle  | Sun 29 Nov, 09:35 AM PKT
 - [queued] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
 - [queued] normal | Sindh CM Murad invites Bohra community to invest in industrial partner | Sun 29 Nov, 09:55 AM PKT
 - [queued] normal | Peshawar police claim breakthrough in identifying killers of Nadra off | Sun 29 Nov, 10:05 AM PKT
@@ -505,12 +343,13 @@ First reported by Dawn.
 - [queued] normal | Stakeholders fear new Sindh medical council may disrupt nationwide doc | Sun 29 Nov, 10:25 AM PKT
 
 ## Publishing this run
-- Published 'Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours'.
+- Published 'Lazio Eyes Serie A Title After Win at Torino'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 6470 | output tokens: 3392
-- Errors: 1
-  - Gemini gemini-3.8-flash: HTTP 429 {
+- Calls: 3 | prompt tokens: 6386 | output tokens: 2956
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
