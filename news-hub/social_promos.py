@@ -4,7 +4,7 @@ Requires official API credentials for X, Instagram Graph API and TikTok Display 
 No scraping, password login, or third-party feed bridge is used.
 """
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import quote
 
 import requests
@@ -118,7 +118,7 @@ def poll_social(state, now):
                 try:
                     from datetime import datetime
                     dt = datetime.fromisoformat(last.replace("Z", "+00:00"))
-                    if now - dt < __import__("datetime").timedelta(hours=interval_h):
+                    if now - dt < timedelta(hours=interval_h):
                         result["skipped"].append(platform)
                         continue
                 except Exception:
