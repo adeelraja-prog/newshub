@@ -196,3 +196,22 @@ class ReviewQueueHousekeepingTests(unittest.TestCase):
         self.assertEqual({x["qid"] for x in queue["items"]}, {"manual-1"})
         self.assertEqual({x["qid"] for x in archive}, {"old-1", "old-2", "queued-1"})
         self.assertTrue(all(x["archive_status"] == "expired_or_policy_rejected" for x in archive))
+
+
+    def test_first_scan_queues_todays_uploads_from_every_channel(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        videos = [
+            {"video_id": "aaaaaaaaaaa", "channel": "Adeel Raja", "title": "Main",
+             "link": "https://www.youtube.com/watch?v=aaaaaaaaaaa", "ts": t0, "description": ""},
+            {"video_id": "bbbbbbbbbbb", "channel": "Adeel Raja Shorts", "title": "Short",
+             "link": "https://www.youtube.com/watch?v=bbbbbbbbbbb", "ts": t0, "description": ""},
+            {"video_id": "ccccccccccc", "channel": "Pakistan Inside Adeel Raja", "title": "Inside",
+             "link": "https://www.youtube.com/watch?v=ccccccccccc", "ts": t0, "description": ""},
+        ]
+        state, queue = {}, {"items": []}
+        with patch.object(main.yt, "fetch_videos", return_value=(videos, [])), \
+             patch.object(main, "gemini_json", return_value={"stories": []}):
+            info = main.youtube_step(state, queue, t0)
+        self.assertEqual(len(info["new"]), 3)
+        self.assertEqual({x["meta"]["channel"] for x in queue["items"]},
+                         {"Adeel Raja", "Adeel Raja Shorts", "Pakistan Inside Adeel Raja"})
