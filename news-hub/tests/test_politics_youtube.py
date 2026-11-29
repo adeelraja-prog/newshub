@@ -100,7 +100,7 @@ class YouTubePromotionTests(unittest.TestCase):
         t0 = datetime(2026, 11, 20, 12, 0, tzinfo=timezone.utc)
         video = {"video_id": "abcdefghijk", "channel": "Adeel Raja",
                  "title": "A recent video", "link": "https://www.youtube.com/watch?v=abcdefghijk",
-                 "ts": t0, "description": "Video description"}
+                 "ts": t0 - timedelta(days=1), "description": "Video description"}
         state, queue = {}, {"items": []}
         with patch.object(main.yt, "fetch_videos", return_value=([video], [])):
             info = main.youtube_step(state, queue, t0)
