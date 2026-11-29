@@ -210602,7 +210602,554 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9913461ec540ec29e352fa9",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T08:28:33+00:00",
+      "last_update": "2026-11-29T15:04:12+00:00",
+      "event": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capacity",
+        "iran",
+        "keep",
+        "oil",
+        "opec",
+        "output",
+        "persist",
+        "rifts",
+        "set",
+        "unchanged",
+        "war"
+      ],
+      "source_excerpt": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+          "published_at": "2026-11-29T08:28:33+00:00"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQnpuZVdPaXE3QWc0WmRCRUNyVDA2N0V6MTZPb0dyMUhaUVZNM1JEa2NaMkVXYkVYMmR0VkVOTUpPcldkZ0hwWEtUSC12X05rNEprV05DdmNYa25sb1N6cUpZT0hnd25yTnpWQnNjcmZzM2NGY2gtOF9aQ2xudWJWS2dodWZuSnl2NTNIRkxYd1NnQW14RXpjUTNCVncyS0tOYnVhZThpcHdXY1owVHMzN09n0gFWQVVfeXFMTVdWdGVHbjVRc3Y0Z0hCNFM1MWhjb3dDYTR5Sk4tcklaTkJYY0R5OGtEekw4QkRLYzJ2OTFRQ0Q3ckdCa21fNjlSZ08tdGZLRXIzUV9KR0E?oc=5",
+          "published_at": "2026-11-29T09:11:31+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcFFtOXM0RGlpT0ZQZ0ttM1otaXRoekl5VWwta05lWGw5eHBQb0hzSS01RjkxbUxoOWlaNGt3eU1zU01RaHRQYWN0YU9FNllLTFlqVVA3NDlZaE1YaGRLS3U3T1d6RW04WVIydHJNb0JIWnQ0b2FkTjMxVFdaUGhERTB0SkVKNGdHa2pyTFIxT21rYWhCY2tlMGdadV81eGZUTm1UUGZ0Z2NwdFMtZWIwYzlRMjJMdw?oc=5",
+          "published_at": "2026-11-29T09:11:31+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTjNJSE04alRVOUlVRFlDRnE1S1E4MzluTlc2N0NBNHJSdnN4VF9PYXFJaVJFVFAzbmNsSzgyTkhpQ1RTOW5RbXNYMllOQkM4bXo5c1FhZ0NNb2l1eWhzSC1rZjYzVjk4czZlQ2RzV0xqbDlhc25HWGRTOGZmaGlhVXdwS2FjUklBN28xY284WFpGbUhLODZ1MjZfa1lYTHNhWHlQanFNNnpHRnRYV3llZ0ZEeVNDcE5JNTR1NWxqOE9FY2lBYXpfdHZ2LVVGaFBOaGZNSVcybnpBdw?oc=5",
+          "published_at": "2026-11-29T11:28:52+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+          "published_at": "2026-11-29T14:53:38+00:00"
+        },
+        {
+          "name": "Internazionale",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkR4TkZ5QTVLcmo2dnIxdG45eVo5anYweFp4WFZiWEJjb0VfbEpERDNGZ1NTY3A3REZsU0N5SDZfSTJaRmN5aDhqVEp1S25fVnQ4VldxQWg5TG9KRi1uU3BCdzFQY0ZpVzVfMXlVUTFSejdZakpNTzFPXzd0enFvSFNqNERCRExJR0dwb051UlJVTGE4cl92VlpqMDhCRGZQekN6VFp3SUVzZVhmWHR3T2JFZWZIeWFUcFRVWWdrRTRRN0V5UHhYTGxDVkk2YnRwdnc?oc=5",
+          "published_at": "2026-11-29T15:04:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+        "publisher_url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6bad29598dcd7a6e62c381e2",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T15:00:00+00:00",
+      "last_update": "2026-11-29T15:00:00+00:00",
+      "event": "Shahzaib, Rohail steer Pakistan A to 216 in Asia Cup final",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "216",
+        "asia",
+        "cup",
+        "express",
+        "final",
+        "pakistan",
+        "rohail",
+        "shahzaib",
+        "steer",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Shahzaib, Rohail steer Pakistan A to 216 in Asia Cup final The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0dqX1ByM0JteTdETWwwR0dFZ29ydnFpenZidndNb0hObmZCSWxRNV9kVmZDSXNZZVVaY2pMT1FRT2J1bVJzWTY1QWstOFY0WXhVQUtraGx1ZUhzNHBRTzI2V1hVMHBSZHMtaDRoaGl2ZWpDUm5sY1N6cmQwSWlHcUdvQ0pzMDNtWmU3TUZtQlp2ckxTRng1Y3NaSWplRUJjcTkyMVJHYm5pT3RDYzhYctIBuAFBVV95cUxObDlpWk45aE5LN3lFamZXRG5hdm56YmRjbTJJNW1kdW5vQXNSaHZGNEgwdWFCNnB3Q1JGMGJ3RzVtbXhzNlZzQURjOGhzYWVtcDF4RV9Oa0VsUjNJcXlHU3AzZjZkdDIyUHJrSVhScEQ0QTVOd1FIODJjcVpTLXU0TkZmRTR4enZlellRRTI1U0VIQ1FUNTU4UUlPQWd6YWg2QkFkTWdKd3FlYXRVYXYwQnBlMVNOT1A3?oc=5",
+          "published_at": "2026-11-29T15:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0dqX1ByM0JteTdETWwwR0dFZ29ydnFpenZidndNb0hObmZCSWxRNV9kVmZDSXNZZVVaY2pMT1FRT2J1bVJzWTY1QWstOFY0WXhVQUtraGx1ZUhzNHBRTzI2V1hVMHBSZHMtaDRoaGl2ZWpDUm5sY1N6cmQwSWlHcUdvQ0pzMDNtWmU3TUZtQlp2ckxTRng1Y3NaSWplRUJjcTkyMVJHYm5pT3RDYzhYctIBuAFBVV95cUxObDlpWk45aE5LN3lFamZXRG5hdm56YmRjbTJJNW1kdW5vQXNSaHZGNEgwdWFCNnB3Q1JGMGJ3RzVtbXhzNlZzQURjOGhzYWVtcDF4RV9Oa0VsUjNJcXlHU3AzZjZkdDIyUHJrSVhScEQ0QTVOd1FIODJjcVpTLXU0TkZmRTR4enZlellRRTI1U0VIQ1FUNTU4UUlPQWd6YWg2QkFkTWdKd3FlYXRVYXYwQnBlMVNOT1A3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41aabc97bfda42afbd0cfc34",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:17:17+00:00",
+      "last_update": "2026-11-29T14:17:17+00:00",
+      "event": "Bilawal vows to continue fight against terrorism in meeting with KP governor",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "bilawal",
+        "continue",
+        "fight",
+        "governor",
+        "meeting",
+        "samaa",
+        "terrorism",
+        "vows",
+        "with"
+      ],
+      "source_excerpt": "Bilawal vows to continue fight against terrorism in meeting with KP governor samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlkyTG5WemxzdlcwTzF0c21VMmpHSFM5MlZabnMxbkp0ejVtU0s1VkdUb0VtNWV3Smg5TjMzQXlsTFVGN3ZfTG12VXlJbG1TMXBmQ3Mxc2ZpbmFJaXpOajBDSE84bjE0cG9XUWw4cENxUnVkRk1XUGdiT0FvbjgyMmwtQVpUb2dIV0c3UzdtcE9hNWtnVUpwOHk2Y0VCRExUVVJlc2VuRllDTjQzNjlEQ1NnWEhGUGMydU5BX1c5TQ?oc=5",
+          "published_at": "2026-11-29T14:17:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlkyTG5WemxzdlcwTzF0c21VMmpHSFM5MlZabnMxbkp0ejVtU0s1VkdUb0VtNWV3Smg5TjMzQXlsTFVGN3ZfTG12VXlJbG1TMXBmQ3Mxc2ZpbmFJaXpOajBDSE84bjE0cG9XUWw4cENxUnVkRk1XUGdiT0FvbjgyMmwtQVpUb2dIV0c3UzdtcE9hNWtnVUpwOHk2Y0VCRExUVVJlc2VuRllDTjQzNjlEQ1NnWEhGUGMydU5BX1c5TQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "979ada79d56a1d19b87e6f1c",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:43:34+00:00",
+      "last_update": "2026-11-29T14:43:34+00:00",
+      "event": "Fazlur Rehman taken to Multan cardiology institute after falling ill",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cardiology",
+        "falling",
+        "fazlur",
+        "ill",
+        "institute",
+        "multan",
+        "rehman",
+        "samaa",
+        "taken"
+      ],
+      "source_excerpt": "Fazlur Rehman taken to Multan cardiology institute after falling ill samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkNCZi1TSV96akdfTXBKXzE0VElDel9xeDJsNFJvcUJVOUJkanZudkpPTjV6Y3VWQ2JUMktlNnY5ZmxnbnMwRGFYbUJZcklzeGdsdHg5WFNZbUVlR3RxS2N0U1c3bTVRaGlPR1VWUF9Sa3ZKZll2THB1M0ljY2QxU0dyMFpPUTRGcHJoX0NGOUV5NlhFUXk0azQ2MGxjcnVmTzU4MlBDT2xBS25La2VLTFpPNk0?oc=5",
+          "published_at": "2026-11-29T14:43:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkNCZi1TSV96akdfTXBKXzE0VElDel9xeDJsNFJvcUJVOUJkanZudkpPTjV6Y3VWQ2JUMktlNnY5ZmxnbnMwRGFYbUJZcklzeGdsdHg5WFNZbUVlR3RxS2N0U1c3bTVRaGlPR1VWUF9Sa3ZKZll2THB1M0ljY2QxU0dyMFpPUTRGcHJoX0NGOUV5NlhFUXk0azQ2MGxjcnVmTzU4MlBDT2xBS25La2VLTFpPNk0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ccb0e3496ef2e8783ebc1a07",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:57:23+00:00",
+      "last_update": "2026-11-29T14:57:23+00:00",
+      "event": "Sanaullah calls for consensus on new provinces through parliament",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "consensus",
+        "for",
+        "new",
+        "parliament",
+        "provinces",
+        "samaa",
+        "sanaullah",
+        "through"
+      ],
+      "source_excerpt": "Sanaullah calls for consensus on new provinces through parliament samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3RVYVpSdU5EcXZFNzZqeGdQUzdxRWlRSXI0Ry01Q1hpeXNlOHZRV1dPaHRwbEotSkdjMjVvYlRqbEFUQkFCd1hQZU5hWXdMdERmZTlnMTdYbGFrY1htNWRwTXlpQzFSNUp4QTRzN0p3ei1UYVlXV1M5U0VSUFBmbTZ1a0w2SmdOQTNsRGpiN2F1ZEYxVkJZajB1akpxR0x5TkNuTEQwRDFlQVo4MXEzQw?oc=5",
+          "published_at": "2026-11-29T14:57:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3RVYVpSdU5EcXZFNzZqeGdQUzdxRWlRSXI0Ry01Q1hpeXNlOHZRV1dPaHRwbEotSkdjMjVvYlRqbEFUQkFCd1hQZU5hWXdMdERmZTlnMTdYbGFrY1htNWRwTXlpQzFSNUp4QTRzN0p3ei1UYVlXV1M5U0VSUFBmbTZ1a0w2SmdOQTNsRGpiN2F1ZEYxVkJZajB1akpxR0x5TkNuTEQwRDFlQVo4MXEzQw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fdf3367e580cb48a8154cc0c",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:35:26+00:00",
+      "last_update": "2026-11-29T14:35:26+00:00",
+      "event": "Yemen’s top diplomat, UN official discuss aid access to Taiz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "aid",
+        "dawn",
+        "diplomat",
+        "discuss",
+        "official",
+        "taiz",
+        "top",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen’s top diplomat, UN official discuss aid access to Taiz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalNWQlpzT2JBZkFQR01tUDRzTmRZeUw2TW5HS2lOdF9zOHNhcnJPMEZOTGZYZ0NsamV5MkxQazZPV1hoeERjanpFMkdScWdWaTRodTBnWDlhZVIxYV90M1Mxbm5tMFotZTR2SFZ4SGFCSjA3aEk1aWh0enVmYU1nUnpVV0hJbHlaZ0dBc2o2aE5UdFJUUmxn?oc=5",
+          "published_at": "2026-11-29T14:35:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalNWQlpzT2JBZkFQR01tUDRzTmRZeUw2TW5HS2lOdF9zOHNhcnJPMEZOTGZYZ0NsamV5MkxQazZPV1hoeERjanpFMkdScWdWaTRodTBnWDlhZVIxYV90M1Mxbm5tMFotZTR2SFZ4SGFCSjA3aEk1aWh0enVmYU1nUnpVV0hJbHlaZ0dBc2o2aE5UdFJUUmxn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ff3ca60daa25dccbdfb843d",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:52:00+00:00",
+      "last_update": "2026-11-29T14:52:00+00:00",
+      "event": "‘The Witcher 4' expected to make a huge leap like ‘GTA 6'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "and",
+        "are",
+        "behind",
+        "believes",
+        "better",
+        "bigger",
+        "change",
+        "expected",
+        "fans",
+        "game",
+        "gta",
+        "huge",
+        "just",
+        "leap",
+        "like",
+        "look",
+        "make",
+        "much",
+        "new",
+        "play",
+        "see",
+        "set",
+        "team",
+        "than",
+        "the",
+        "they",
+        "title",
+        "will",
+        "witcher"
+      ],
+      "source_excerpt": "‘The Witcher 4’ expected to make a huge leap like ‘GTA 6’ All of the fans of The Witcher 4 are set to see a much bigger change than they expected. The team behind the game believes the new title will look and play much better than The Witcher 3, just as GTA 6 is expected to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693119-the-witcher-4-expected-to-make-a-huge-leap-like-gta-6",
+          "published_at": "2026-11-29T14:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693119-the-witcher-4-expected-to-make-a-huge-leap-like-gta-6",
+        "publisher_url": "https://www.geo.tv/latest/693119-the-witcher-4-expected-to-make-a-huge-leap-like-gta-6",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5cbfe804d53ab467669db093",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:45:00+00:00",
+      "last_update": "2026-11-29T14:45:00+00:00",
+      "event": "Princess Kate gets Palace green light for 'influential' new royal role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alongside",
+        "and",
+        "appearance",
+        "been",
+        "but",
+        "conversations",
+        "crowd",
+        "example",
+        "fashion",
+        "for",
+        "future",
+        "gets",
+        "green",
+        "has",
+        "her",
+        "iconic",
+        "influential",
+        "kate",
+        "light",
+        "longer",
+        "makes",
+        "marks",
+        "moments",
+        "monarchy",
+        "most",
+        "new",
+        "only",
+        "palace",
+        "playing",
+        "powerful",
+        "prince",
+        "princess",
+        "queen",
+        "recent",
+        "role",
+        "royal",
+        "someone",
+        "strengthening",
+        "the",
+        "who",
+        "with"
+      ],
+      "source_excerpt": "Princess Kate is no longer someone who only marks iconic fashion moments and makes conversations with the crowd, but the future Queen has been playing an 'influential' royal role, strengthening the monarchy. The most recent example of it her powerful appearance alongside Prince...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693129-princess-kate-gets-palace-green-light-for-influential-new-royal-role",
+          "published_at": "2026-11-29T14:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693129-princess-kate-gets-palace-green-light-for-influential-new-royal-role",
+        "publisher_url": "https://www.geo.tv/latest/693129-princess-kate-gets-palace-green-light-for-influential-new-royal-role",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9ac1fbcaa40a99d6595876e",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T15:24:44+00:00",
+      "last_update": "2026-11-29T15:24:44+00:00",
+      "event": "Death toll from Myanmar weekend airstrikes rises to 50",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airstrikes",
+        "death",
+        "from",
+        "myanmar",
+        "rises",
+        "toll",
+        "weekend"
+      ],
+      "source_excerpt": "Death toll from Myanmar weekend airstrikes rises to 50",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/death-toll-from-myanmar-weekend-airstrikes-rises-to-50",
+          "published_at": "2026-11-29T15:24:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/death-toll-from-myanmar-weekend-airstrikes-rises-to-50",
+        "publisher_url": "https://arynews.tv/death-toll-from-myanmar-weekend-airstrikes-rises-to-50",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bc2692be080224be4172d88a",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T15:00:42+00:00",
+      "last_update": "2026-11-29T15:00:42+00:00",
+      "event": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "coal",
+        "confirm",
+        "kohlu",
+        "local",
+        "martyred",
+        "mine",
+        "police",
+        "workers"
+      ],
+      "source_excerpt": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+          "published_at": "2026-11-29T15:00:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+        "publisher_url": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06d1d76c8fa31b8190a969da",
+      "remembered_at": "2026-11-29T15:29:04.102449+00:00",
+      "event_date": "2026-11-29T14:58:42+00:00",
+      "last_update": "2026-11-29T14:58:42+00:00",
+      "event": "PM says national harmony essential to tackle economic and security challenges",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "challenges",
+        "economic",
+        "essential",
+        "express",
+        "harmony",
+        "national",
+        "says",
+        "security",
+        "tackle",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM says national harmony essential to tackle economic and security challenges The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmd6eGE2MWtveW5xcml1enlYQ3ZudVduSnJjdFBKYU0xT1FJeVdnVmhtNm8zR1lVQTRKUkt2QkJRTzRlbW5sdWNna19hVkVCTG9VakJfdURZLXY0U1dwR29ZaWIydkJITC1kVGNERkhiVHk3ZlpVYlRMcHgxWDhUT3dMc05ncTlCRDdZMUJYQnhEcFViaDl1d3FEUDNjNnZZNi1PYnE5QW1FYl9zY2NsbWJFWXU?oc=5",
+          "published_at": "2026-11-29T14:58:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmd6eGE2MWtveW5xcml1enlYQ3ZudVduSnJjdFBKYU0xT1FJeVdnVmhtNm8zR1lVQTRKUkt2QkJRTzRlbW5sdWNna19hVkVCTG9VakJfdURZLXY0U1dwR29ZaWIydkJITC1kVGNERkhiVHk3ZlpVYlRMcHgxWDhUT3dMc05ncTlCRDdZMUJYQnhEcFViaDl1d3FEUDNjNnZZNi1PYnE5QW1FYl9zY2NsbWJFWXU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T14:45:32.482041+00:00"
+  "updated_at": "2026-11-29T15:29:04.102449+00:00"
 }

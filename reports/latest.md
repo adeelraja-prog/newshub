@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 07:45 PM PKT
+# News Hub report - Sun 29 Nov, 08:29 PM PKT
 
 ## Collection
-- New items this run: 206 | items in rolling pool: 620
-- Unique story clusters: 519 (duplicates merged: 101)
-- Clusters dropped as already published/queued: 25; unchanged since last analysis: 6
-- Items per outlet: UrduPoint 100, Al Jazeera 11, Geo News 9, samaa tv 8, Pakistan Today 7, Dawn 6, Engadget 6, Profit by Pakistan Today 6, ARY News 5, ProPakistani 5, Investify 5, The News International 4
+- New items this run: 96 | items in rolling pool: 700
+- Unique story clusters: 577 (duplicates merged: 123)
+- Clusters dropped as already published/queued: 33; unchanged since last analysis: 6
+- Items per outlet: UrduPoint 45, Pakistan Today 9, Al Jazeera 5, Dawn 3, The Express Tribune 3, ARY News 3, Dawn Pakistan 2, Geo News 2, Engadget 2, Anadolu Ajansı 2, samaa tv 1, Cityairnews 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -26,161 +26,137 @@
 ## Source health
 - Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=86 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=89 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi official  [NORMAL]
-- Poster: حوثی اقوام متحدہ کے امن منصوبے پر آمادہ ہوں تو جنگ کل ختم ہو سکتی ہے / Yemen war can end tomorrow if Houthis accept UN plan | category politics
-- Alternative headline: Saudi-led coalition vows continued military pressure until Houthis negotiate peace
+### Rana Sanaullah Urges Consensus on New Provinces Referendum  [NORMAL]
+- Poster: رানা ثناء اللہ کا نئے صوبوں کے ریفرنڈم پر اتفاق رائے پر زور / Rana Sana Urges Consensus on New Provinces Referendum | category politics
+- Alternative headline: Rana Sana Warns Against Disputed Referendum on New Provinces
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says
-- Supporting coverage: Reuters, ARY News, Al Jazeera, Al Jazeera, Pakistan Today
-- Keywords: Yemen war, Saudi-led coalition, Houthis, UN peace plan, Turki al-Maliki, Aden | hashtags: #YemenWar #SaudiCoalition #Houthis #UN #MiddleEast
-- Scheduled: Sun 29 Nov, 07:45 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country
+- Supporting coverage: Dawn Pakistan, Pakistan Today
+- Keywords: new provinces referendum, Rana Sanaullah, political consensus, administrative units, Pakistan politics | hashtags: #RanaSanaullah #NewProvinces #PakistanPolitics #Referendum
+- Scheduled: Sun 29 Nov, 08:45 PM PKT
 - Caption:
 ```
-A top Saudi-led coalition official stated that the conflict in Yemen could conclude immediately if Houthi fighters engage with UN-backed peace initiatives.
+Adviser to the PM on Political Affairs Rana Sanaullah stated that any referendum on new provinces must rely on broad consensus.
 
-Major General Turki al-Maliki stated that the Yemen war could end tomorrow if Iran-aligned Houthis agree to a UN-backed peace plan. However, the Saudi-led coalition will maintain military pressure and protect Aden while Houthi attacks continue to threaten regional stability and major events.
+Adviser to the Prime Minister on Political Affairs Rana Sanaullah stated that a referendum on creating new provinces should be based on consensus, warning that a disputed exercise would not benefit the country. His remarks follow statements from other ministers regarding discussions on new administrative units expected by early next year.
 
-میجر جنرل ترکی المالکی نے کہا ہے کہ یمن کی جنگ کل ختم ہو سکتی ہے اگر حوثی اقوام متحدہ کے امن منصوبے پر رضامند ہو جائیں۔ تاہم، حوثی حملے جاری رہنے تک سعودی اتحاد فوجی دباؤ برقرار رکھے گا اور عدن کا دفاع کرے گا۔
+وزیر اعظم کے مشیر برائے سیاسی امور رانا ثناء اللہ نے کہا ہے کہ نئے صوبوں کے قیام کے لیے ریفرنڈم کا فیصلہ اتفاق رائے پر ہونا چاہیے، اور خبردار کیا کہ متنازع اقدام ملک کے لیے فائدہ مند نہیں ہوگا۔
 
-First reported by ARY News; also reported by Reuters.
+First reported by Dawn Pakistan.
 
-#YemenWar #SaudiCoalition #Houthis #UN #MiddleEast
+#RanaSanaullah #NewProvinces #PakistanPolitics #Referendum
 ```
 
-### Pakistan Army troops given send-off for deployment to Saudi Arabia  [NORMAL]
-- Poster: پاکستانی فوجیوں کا سعودی عرب روانگی کے لیے اعزازی رخصتی کا تقریب / Pakistani troops given send-off for Saudi Arabia deployment | category other
-- Alternative headline: Defence Minister Khawaja Asif attends send-off ceremony for troops heading to Saudi Arabia
+### OPEC+ Set to Keep Oil Output Unchanged Amid Rifts  [NORMAL]
+- Poster: اوپیک پلس نے تیل کی پیداوار برقرار رکھنے کا فیصلہ کر لیا / OPEC+ Set to Keep Oil Output Unchanged | category economy
+- Alternative headline: OPEC+ Maintains Oil Output Targets as Iran War Disrupts Exports
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia
-- Supporting coverage: ARY News, Geo News, samaa tv, Dawn Pakistan, Dawn, AP News
-- Keywords: Pakistan Army troops, Saudi Arabia, Khawaja Asif, ISPR, defence cooperation, military deployment | hashtags: #PakistanArmy #SaudiArabia #DefenceCooperation #ISPR #KhawajaAsif
-- Scheduled: Sun 29 Nov, 07:55 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist
+- Supporting coverage: Reuters, Business Recorder, Investify, TradingView, ARY News, Internazionale
+- Keywords: OPEC+ oil output, oil production, Iran war, Gulf exports, energy markets | hashtags: #OPEC #OilOutput #GlobalEconomy #Energy
+- Scheduled: Sun 29 Nov, 08:55 PM PKT
 - Caption:
 ```
-A formal send-off ceremony was held for Pakistan Army troops deploying to Saudi Arabia to strengthen regional defence cooperation.
+OPEC+ is expected to keep its oil output targets unchanged for early 2027 due to regional conflicts and member rifts.
 
-A send-off ceremony was held for Pakistan Army troops proceeding to Saudi Arabia. Defence Minister Khawaja Muhammad Asif attended as chief guest alongside the Saudi ambassador and senior military officials, reflecting bilateral defence ties and a commitment to the kingdom's security.
+OPEC+ is set to keep oil output targets unchanged in the first three months of 2027 as the Iran war disrupts Gulf exports and members argue over production capacity assessments. The group faced difficulties in setting new targets after several countries challenged capacity assessments.
 
-سعودی عرب جانے والے پاک فوج کے دستوں کے لیے رخصتی کی تقریب منعقد ہوئی۔ وفاقی وزیر دفاع خواجہ محمد آصف نے تقریب میں بطور مہمانِ خصوصی شرکت کی، جس میں سعودی سفیر اور عسکری حکام بھی موجود تھے۔
+اوپیک پلس نے 2027 کے پہلے تین مہینے کے لیے تیل کی پیداوار کے اہداف کو برقرار رکھنے کا فیصلہ کیا ہے کیونکہ ایران کی جنگ خلیجی برآمدات میں خلل ڈال رہی ہے اور اراکین کے درمیان صلاحیت کے تنازعات ہیں۔
 
-First reported by ARY News; also reported by Dawn and Geo News.
+First reported by ARY News.
 
-#PakistanArmy #SaudiArabia #DefenceCooperation #ISPR #KhawajaAsif
+#OPEC #OilOutput #GlobalEconomy #Energy
 ```
 
-### Saudi-led coalition calls for evacuation of Houthi-controlled port in Yemen  [NORMAL]
-- Poster: سعودی اتحاد کا یمن میں حوثی کے زیر کنٹرول بندرگاہ خالی کرنے کا حکم / Saudi coalition calls for evacuation of Houthi-held port in Yemen | category politics
-- Alternative headline: Saudi coalition issues evacuation warning for Ras Isa port amid escalating Yemen strikes
+### 11 Coal Miners Shot Dead After Abduction in Kohlu  [NORMAL]
+- Poster: کوہلو میں اغوا کے بعد 11 کوئلہ کان کن جاں بحق / 11 Coal Miners Killed in Kohlu | category security
+- Alternative headline: Eleven Coal Miners Killed by Armed Men in Balochistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJfY0lOUDVPTnhYTDhzdm1HSjJRS1FLM0hac1ROdUQ2N1VqMU4ySVo4dktYaWxNU1hNX2JiZkU4d2hZazI2RVpXcE95MUZXbzBzUHFETXkwaEVZTC1KS3h4WjZZVU9PeEdlb2pJZVJlbk5xNG50dHlsbHdqVEFGLUw4VVRDaFNJOXBJQ0dWVkNrVDlFSXl6SUtnRlcyU1VOVFBEYWFySHIyZTZ3blE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJfY0lOUDVPTnhYTDhzdm1HSjJRS1FLM0hac1ROdUQ2N1VqMU4ySVo4dktYaWxNU1hNX2JiZkU4d2hZazI2RVpXcE95MUZXbzBzUHFETXkwaEVZTC1KS3h4WjZZVU9PeEdlb2pJZVJlbk5xNG50dHlsbHdqVEFGLUw4VVRDaFNJOXBJQ0dWVkNrVDlFSXl6SUtnRlcyU1VOVFBEYWFySHIyZTZ3blE?oc=5
-- Supporting coverage: Al Jazeera, Dawn, The New Arab
-- Keywords: Yemen port evacuation, Saudi-led coalition, Houthis, Ras Isa, Red Sea, Yemen strikes | hashtags: #Yemen #SaudiCoalition #Houthis #RedSea #MiddleEast
-- Scheduled: Sun 29 Nov, 08:05 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMirgFBVV95cUxPQl9Ed0phRUM5UURiVm5zcFdLcmdKbVEwSHdpdWhJV1hGUldiSjZTM2hyMDdUMVNpcUtFVVB3d2pzUkc1MU9LcGlCZ1NqTGVEcTlTX0d5b0s4WElEdHdOZk0wNXlsQnZROXljQ19iVFNuZTJDT0JqcURWSE9VMmxJVDZUeGNWR2F2VTU1cklsa19IMFEtb09ub1llcG9JbVQ4NEFiaVh1WU9vMXgxV0E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMirgFBVV95cUxPQl9Ed0phRUM5UURiVm5zcFdLcmdKbVEwSHdpdWhJV1hGUldiSjZTM2hyMDdUMVNpcUtFVVB3d2pzUkc1MU9LcGlCZ1NqTGVEcTlTX0d5b0s4WElEdHdOZk0wNXlsQnZROXljQ19iVFNuZTJDT0JqcURWSE9VMmxJVDZUeGNWR2F2VTU1cklsa19IMFEtb09ub1llcG9JbVQ4NEFiaVh1WU9vMXgxV0E?oc=5
+- Supporting coverage: samaa tv, Geo News, The Express Tribune, Dawn, Dawn Pakistan
+- Keywords: coal miners killed, Balochistan violence, Kohlu incident, security update, miners abducted | hashtags: #Balochistan #Kohlu #BreakingNews #Security
+- Scheduled: Sun 29 Nov, 09:05 PM PKT
 - Caption:
 ```
-The Saudi-led coalition has issued an evacuation call for a Houthi-controlled port in Yemen as regional tensions escalate.
+Tragedy struck Balochistan's Kohlu district as 11 coal miners were shot dead following their abduction.
 
-The Saudi-led coalition has called for the evacuation of a Houthi-controlled port in Yemen, intensifying military measures following ongoing cross-border projectile attacks and heightened conflicts in the Red Sea region.
+Police reported that 11 coal miners were shot dead after being abducted in Balochistan's Kohlu district. The incident highlights ongoing security concerns and threats faced by laborers working in remote mining areas of the province.
 
-سعودی اتحاد نے یمن میں حوثی کے زیر کنٹرول بندرگاہ کو خالی کرنے کا مطالبہ کیا ہے، جو خطے میں بڑھتی ہوئی کشیدگی اور حملوں کے پیش نظر سامنے آیا ہے۔
+پولیس کے مطابق بلوچستان کے ضلع کوہلو میں اغوا کے بعد 11 کوئلہ کان کنوں کو فائرنگ کر کے قتل کر دیا گیا۔ اس افسوسناک واقعے نے علاقے میں مزدوروں کی سیکیورٹی سے متعلق خدات کو بڑھا دیا ہے۔
 
-First reported by Dawn; also reported by Al Jazeera.
+First reported by samaa tv.
 
-#Yemen #SaudiCoalition #Houthis #RedSea #MiddleEast
+#Balochistan #Kohlu #BreakingNews #Security
 ```
 
-### Iran's supreme leader orders intelligence ministry overhaul  [NORMAL]
-- Poster: ایران کے سپریم لیڈر کا وزارتِ انٹیلی جنس میں بڑی تبدیلیاں کرنے کا حکم / Iran supreme leader orders intelligence ministry overhaul | category other
-- Alternative headline: Supreme leader of Iran directs structural changes in intelligence ministry
+### PIA Plans Largest Aircraft Order in Pakistan's History  [NORMAL]
+- Poster: پی آئی اے کی تاریخ کا سب سے بڑا طیاروں کا آرڈر دینے کی تیاری / PIA Plans Record Aircraft Order | category economy
+- Alternative headline: Pakistan International Airlines Preparing Record Aircraft Procurement Order
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOYllBVXhsa1NIamJKanlKWDBiYVBOSVpuQ1NiRnZ5YmdYdGtiOVJURmNhbTJKSWZTamEtRXNwaThDM0Fwc2dEZ2FsamNCRjFlY19ZcTJFYzJnbmZqdmdkb0pzTktWb01mbS0xeUsxTHJ0UXhUR2hfalhwQXZfTFNnY1RQQ3dQZkROZGFybUZSVG1qV3lyMWhV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOYllBVXhsa1NIamJKanlKWDBiYVBOSVpuQ1NiRnZ5YmdYdGtiOVJURmNhbTJKSWZTamEtRXNwaThDM0Fwc2dEZ2FsamNCRjFlY19ZcTJFYzJnbmZqdmdkb0pzTktWb01mbS0xeUsxTHJ0UXhUR2hfalhwQXZfTFNnY1RQQ3dQZkROZGFybUZSVG1qV3lyMWhV?oc=5
-- Supporting coverage: Reuters, Dawn, Dawn Latest
-- Keywords: Iran intelligence ministry, supreme leader, overhaul, Iran news, intelligence reform | hashtags: #Iran #IntelligenceMinistry #SupremeLeader #MiddleEast
-- Scheduled: Sun 29 Nov, 08:15 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmhCeHRIbWdaRjhDeFdoMWJPazlDbkg2Q2lLVzR5SUlZWFBqdGdKdjVPSGVUZ0liUjh2b2hYU3ZvcFljYUdoQk5wNUUxVzhBcGVTMjFPbEpienVFc3oxUHN6Nno0Um5IMmpjR3lZLWpXYUIwVHQ4WnFHYmNNeDB5eGdEOVQ4MlhHQmVsbHpFZVBNY2swdUFEZWZSemxMU3YzUjEzRS1URXV5d3M?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmhCeHRIbWdaRjhDeFdoMWJPazlDbkg2Q2lLVzR5SUlZWFBqdGdKdjVPSGVUZ0liUjh2b2hYU3ZvcFljYUdoQk5wNUUxVzhBcGVTMjFPbEpienVFc3oxUHN6Nno0Um5IMmpjR3lZLWpXYUIwVHQ4WnFHYmNNeDB5eGdEOVQ4MlhHQmVsbHpFZVBNY2swdUFEZWZSemxMU3YzUjEzRS1URXV5d3M?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan, Dawn Pakistan
+- Keywords: PIA aircraft order, aviation, Pakistan International Airlines, fleet overhaul, business news | hashtags: #PIA #Aviation #PakistanEconomy #Business
+- Scheduled: Sun 29 Nov, 09:15 PM PKT
 - Caption:
 ```
-Iran's supreme leader has reportedly ordered a comprehensive overhaul of the country's intelligence ministry.
+The CEO of Pakistan International Airlines announced plans to place the single largest aircraft order in the country's history.
 
-Iran's supreme leader has issued directives for a complete overhaul of the intelligence ministry, marking a significant structural shift amidst ongoing regional tensions and domestic developments.
+Pakistan International Airlines (PIA) is planning to place the single largest aircraft order in the nation's history, according to its CEO. The move is part of a broader fleet overhaul strategy aimed at improving operational capabilities and expanding routes.
 
-ایران کے سپریم لیڈر نے ملک کی وزارتِ انٹیلی جنس میں مکمل اوور ہال اور اصلاحات کا حکم دے دیا ہے، جو حالیہ علاقائی صورتحال کے تناظر میں اہم ہے۔
+پی آئی اے کے سی ای او کے مطابق قومی ایئر لائن تاریخ کا سب سے بڑا طیاروں کا آرڈر دینے کا ارادہ رکھتی ہے، جو فلیٹ کی بہتری اور توسیع کی حکمت عملی کا حصہ ہے۔
 
-First reported by Dawn; also reported by Reuters.
+First reported by Dawn.
 
-#Iran #IntelligenceMinistry #SupremeLeader #MiddleEast
+#PIA #Aviation #PakistanEconomy #Business
 ```
 
-### Iran warns Strait of Hormuz to remain closed until enemy recognises its strength  [NORMAL]
-- Poster: تہران کی طاقت تسلیم ہونے تک آبنائے ہرمز بند رہے گی: ایران کی تنبیہ / Strait of Hormuz to stay closed until Iran strength recognised | category other
-- Alternative headline: Strait of Hormuz will stay shut until enemies acknowledge Tehran's strength, says Iran
+### NCCIA Busts Online Beauty Products Fraud Network in Karachi  [NORMAL]
+- Poster: این سی سی آئی اے کا کراچی میں آن لائن فراڈ نیٹ ورک کا خاتمہ / NCCIA Busts Fraud Network in Karachi | category crime
+- Alternative headline: Karachi Online Fraud Network Dealing in Beauty Products Busted
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMivwFBVV95cUxQVl9LdXhVekI5TTBKZmRzU1RlSnQ4M0VxS0F3dFZKelJMa2VrM2pOUkZEVUVjQnRZdzZOaEtFYlRRamZnYS16QUh1TkhzODUzb3llVTZNZGlGNW1pTDBZNHJuQllTMjk2aHRlVE9Oc19JLTFaZUtZdU9hVldTb0M3bk5MVXoxWlBFWGkzVTFpWDB2LTJ3d3JxdjhXSE9FVU1rS3E1Sng2bWJKcUFjWXBjQUJSU1pxaGpnVWdyWVY5SQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMivwFBVV95cUxQVl9LdXhVekI5TTBKZmRzU1RlSnQ4M0VxS0F3dFZKelJMa2VrM2pOUkZEVUVjQnRZdzZOaEtFYlRRamZnYS16QUh1TkhzODUzb3llVTZNZGlGNW1pTDBZNHJuQllTMjk2aHRlVE9Oc19JLTFaZUtZdU9hVldTb0M3bk5MVXoxWlBFWGkzVTFpWDB2LTJ3d3JxdjhXSE9FVU1rS3E1Sng2bWJKcUFjWXBjQUJSU1pxaGpnVWdyWVY5SQ?oc=5
-- Supporting coverage: Dawn, Pakistan Today
-- Keywords: Strait of Hormuz, Iran, Tehran strength, strait closed, geopolitics | hashtags: #StraitOfHormuz #Iran #Tehran #MiddleEast
-- Scheduled: Sun 29 Nov, 08:25 PM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMihAFBVV95cUxPUjJQa1A2UlRreDdlaFRWNFY5eXBNTlR0MEpJdnJ2Si1kQnJ5a2ZMTDBXektLbmNXT1FKaUZRWHp0dzZnei1xVjdRa0VIdUlfOVc4LV9PV0FmU0x0Q0poRVl3MldtZ2JvVDhuTE5QNGthUzNZdWQySUNRRzV5N1BjeDl3SDg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMihAFBVV95cUxPUjJQa1A2UlRreDdlaFRWNFY5eXBNTlR0MEpJdnJ2Si1kQnJ5a2ZMTDBXektLbmNXT1FKaUZRWHp0dzZnei1xVjdRa0VIdUlfOVc4LV9PV0FmU0x0Q0poRVl3MldtZ2JvVDhuTE5QNGthUzNZdWQySUNRRzV5N1BjeDl3SDg?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: NCCIA Karachi raid, online fraud, beauty products scam, cyber crime, Karachi crime | hashtags: #NCCIA #Karachi #CyberCrime #OnlineFraud
+- Scheduled: Sun 29 Nov, 09:25 PM PKT
 - Caption:
 ```
-Iran has warned that the critical Strait of Hormuz will remain closed until adversaries recognize Tehran's strength.
+The NCCIA successfully busted an online fraud network operating beauty products scams in Karachi.
 
-Iran has reiterated that the vital Strait of Hormuz will remain closed until the enemy recognizes Tehran's strength and the unity of the Iranian nation, maintaining its firm stance amid ongoing geopolitical confrontations.
+The National Cyber Crime Investigation Agency (NCCIA) has busted an online fraud network operating in Karachi that targeted consumers through fake beauty products. Authorities are taking strict actions against online scams across the country.
 
-ایران نے خبردار کیا ہے کہ آبنائے ہرمز اس وقت تک بند رہے گی جب تک دشمن تہران کی طاقت اور ایرانی قوم کے اتحاد کو تسلیم نہیں کر لیتا۔
+نیشنل سائبر کرائم انویسٹی گیشن ایجنسی (این سی سی آئی اے) نے کراچی میں آن لائن بیوٹی پراڈکٹس کے نام پر فراڈ کرنے والے ایک نیٹ ورک کا پردہ فاش کر دیا ہے۔
 
-First reported by Dawn; also reported by Pakistan Today.
+First reported by ARYnews.tv.
 
-#StraitOfHormuz #Iran #Tehran #MiddleEast
-```
-
-### King Charles and Prince Harry respond as details of secret meeting emerge  [NORMAL]
-- Poster: شاہ چارلس اور پرنس ہری کی خفیہ ملاقات کی تفصیلات سامنے آ گئیں / King Charles and Prince Harry secret meeting details revealed | category other
-- Alternative headline: Details of secret meeting between King Charles and Prince Harry revealed
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693101-king-charles-prince-harry-respond-as-details-of-secret-meeting-revealed | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693101-king-charles-prince-harry-respond-as-details-of-secret-meeting-revealed
-- Supporting coverage: Geo News, The News International
-- Keywords: King Charles Prince Harry, secret meeting, royal family, Birkhall, Buckingham Palace | hashtags: #KingCharles #PrinceHarry #RoyalFamily #UK
-- Scheduled: Sun 29 Nov, 08:35 PM PKT
-- Caption:
-```
-Details have emerged regarding a secret meeting between King Charles and Prince Harry during a brief UK visit.
-
-Reports revealed that King Charles and Prince Harry held a secret father-son meeting at Birkhall on the Balmoral estate to keep on good terms. Representatives for both parties declined to comment as sources noted tensions still persist.
-
-رپورٹس کے مطابق شاہ چارلس اور پرنس ہری نے تعلقات بہتر رکھنے کے لیے بالমোরাল اسٹیٹ میں ایک خفیہ ملاقات کی۔ شاہی نمائندگان نے اس پر تبصرہ کرنے سے گریز کیا ہے۔
-
-First reported by Geo News; also reported by The News International.
-
-#KingCharles #PrinceHarry #RoyalFamily #UK
+#NCCIA #Karachi #CyberCrime #OnlineFraud
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 20 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 23
+- News posts published today: 21 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -253,7 +229,7 @@ First reported by Geo News; also reported by The News International.
 - [published] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
 - [published] promo | [YouTube] NATIONAL GOVERNMENT PLAN: ESTABLISHMENT’S OLD DREAM? | Sun 29 Nov, 01:48 PM PKT
 - [published] normal | National Assembly to meet on December 1 for key legislation | Sun 29 Nov, 02:42 PM PKT
-- [queued] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
+- [published] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
 - [queued] normal | Pakistan hockey's Azlan Shah flop sparks calls for accountability | Sun 29 Nov, 03:02 PM PKT
 - [queued] normal | Pakistan govt seeks Rs3.04/unit electricity tariff hike for three mont | Sun 29 Nov, 03:12 PM PKT
 - [queued] normal | Jessica Biel finally addresses Justin Timberlake marriage drama in doc | Sun 29 Nov, 03:22 PM PKT
@@ -277,12 +253,17 @@ First reported by Geo News; also reported by The News International.
 - [queued] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
 - [queued] normal | Iran warns Strait of Hormuz to remain closed until enemy recognises it | Sun 29 Nov, 08:25 PM PKT
 - [queued] normal | King Charles and Prince Harry respond as details of secret meeting eme | Sun 29 Nov, 08:35 PM PKT
+- [queued] normal | Rana Sanaullah Urges Consensus on New Provinces Referendum | Sun 29 Nov, 08:45 PM PKT
+- [queued] normal | OPEC+ Set to Keep Oil Output Unchanged Amid Rifts | Sun 29 Nov, 08:55 PM PKT
+- [queued] normal | 11 Coal Miners Shot Dead After Abduction in Kohlu | Sun 29 Nov, 09:05 PM PKT
+- [queued] normal | PIA Plans Largest Aircraft Order in Pakistan's History | Sun 29 Nov, 09:15 PM PKT
+- [queued] normal | NCCIA Busts Online Beauty Products Fraud Network in Karachi | Sun 29 Nov, 09:25 PM PKT
 
 ## Publishing this run
-- Published 'National Assembly to meet on December 1 for key legislation'.
+- Published 'Rangers arrest four from New Karachi linked to street crimes'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 10766 | output tokens: 3559
+- Calls: 3 | prompt tokens: 8345 | output tokens: 2783
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
