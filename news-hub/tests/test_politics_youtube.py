@@ -64,11 +64,11 @@ class PromotionCooldownTests(unittest.TestCase):
         selected, _ = main.pick_due(queue, t0)
         self.assertEqual(selected["qid"], "news")
 
-    def test_youtube_promo_uses_eight_hour_cooldown(self):
+    def test_youtube_promo_uses_four_hour_cooldown(self):
         t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
         queue = {"items": [
             {"status": "published", "type": "youtube",
-             "published": {"time": (t0-timedelta(hours=7)).isoformat()}},
+             "published": {"time": (t0-timedelta(hours=3)).isoformat()}},
             {"qid": "yt-new", "type": "youtube", "priority": "promo", "status": "queued",
              "not_before": t0.isoformat()},
             {"qid": "news", "priority": "normal", "status": "queued", "not_before": t0.isoformat(),
@@ -96,7 +96,7 @@ class YouTubeChannelResolutionTests(unittest.TestCase):
         get.assert_called_once()
 
 class YouTubePromotionTests(unittest.TestCase):
-    def test_first_run_seeds_existing_videos_without_backfilling(self):
+    def test_first_run_does_not_backfill_yesterdays_videos(self):
         t0 = datetime(2026, 11, 20, 12, 0, tzinfo=timezone.utc)
         video = {"video_id": "abcdefghijk", "channel": "Adeel Raja",
                  "title": "A recent video", "link": "https://www.youtube.com/watch?v=abcdefghijk",
