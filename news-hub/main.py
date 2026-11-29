@@ -1754,25 +1754,28 @@ def pick_due(queue, t0):
     if not due:
         return None, "nothing due yet"
     order = {"P1": 0, "P2": 1, "P3": 2, "P4": 3, "P5": 4}
-    # True breaking/high items first; then fresh YouTube promotions before routine
-    # P2/P3 stories. A separate cooldown prevents promotions flooding the Page.
+    # True breaking/high items first; then social link promotions before routine news.
     due.sort(key=lambda i: (
         0 if i.get("priority") in ("breaking", "high") else
-        1 if i.get("type") == "youtube" else 2,
+        1 if i.get("type") in ("youtube", "social_link") else 2,
         order.get((i.get("meta") or {}).get("editorial_priority_band", "P3"), 2),
         0 if (i.get("meta") or {}).get("direct_source") else 1,
         -((i.get("meta") or {}).get("scores") or {}).get("composite", 0)
     ))
     last = last_published(queue)
-    last_promo = max((parse(i["published"]["time"]) for i in queue["items"]
-                      if i.get("type") == "youtube" and i.get("status") == "published"
-                      and valid_timestamp((i.get("published") or {}).get("time"))), default=None)
     today = t0.astimezone(PKT).date()
     done = count_day(queue, None, today, include_queued=False)
     gap = current_gap(queue)
     for it in due:
-        if it.get("type") == "youtube" and last_promo and t0 - last_promo < timedelta(hours=2):
-            continue
+        platform = it.get("source_platform") or ("youtube" if it.get("type") == "youtube" else "")
+        cooldown_hours = {"x": 2, "youtube": 8, "instagram": 8, "tiktok": 8}.get(platform, 0)
+        if platform and cooldown_hours:
+            last_platform_promo = max((parse(row["published"]["time"]) for row in queue["items"]
+                if row.get("status") == "published"
+                and (row.get("source_platform") or ("youtube" if row.get("type") == "youtube" else "")) == platform
+                and valid_timestamp((row.get("published") or {}).get("time"))), default=None)
+            if last_platform_promo and t0 - last_platform_promo < timedelta(hours=cooldown_hours):
+                continue
         if it["priority"] in ("breaking", "high", "promo"):
             # Breaking bypasses editorial scoring and the normal queue buffer, not the
             # global publication cadence: never publish two feed posters inside ten minutes.
@@ -1985,7 +1988,7 @@ def publish_one(queue, state, item, t0):
         if story_path and os.path.exists(story_path):
             story_id = post_facebook_photo_story(story_path)
             story_status = "published"
-        elif is_youtube:
+        elif is_link_item:
             story_status = "not_applicable_youtube_link"
         else:
             story_status = "missing_story_asset"
@@ -1996,7 +1999,7 @@ def publish_one(queue, state, item, t0):
         print(f"[facebook-story] FAILED (feed post remains successful): {story_error}")
 
     item["status"] = "published"
-    item["distribution"] = "facebook_link" if is_youtube else "facebook_feed"
+    item["distribution"] = "facebook_link" if is_link_item else "facebook_feed"
     item["published"] = {"time": iso(t0), "facebook_post_id": fb_id,
                          "facebook_post_url": f"https://www.facebook.com/{fb_id}",
                          "facebook_story_id": str(story_id) if story_id else None,
@@ -2012,7 +2015,7 @@ def publish_one(queue, state, item, t0):
         "facebook_post_id": fb_id, "facebook_story_status": story_status
     })
     save_json(QUEUE_FILE, queue)
-    print("[queue] Facebook " + ("YouTube link" if is_youtube else "poster") + " published", item.get("qid"), item["published"]["facebook_post_url"])
+    print("[queue] Facebook " + ("social link" if is_link_item else "poster") + " published", item.get("qid"), item["published"]["facebook_post_url"])
     return True
 
 # ---------- report ----------
@@ -2038,11 +2041,6 @@ def build_report(info):
         L += ["## Social profile link monitoring (not posters)",
               f"- New links queued: {len(si.get('new', []))} | checked: {si.get('checked', {})} | first-run seeded: {si.get('seeded', {})}",
               f"- Skipped by interval: {si.get('skipped', [])} | errors / missing API credentials: {si.get('errors', [])}", ""]
-        for video in yt_info.get("new", []):
-            L.append(f"- {video.get('channel')}: {video.get('title')} | {video.get('link')}")
-        for warning in yt_info.get("errors", [])[:5]:
-            L.append(f"- Feed warning: {warning[:160]}")
-        L.append("")
     if info.get("lists"):
         for key, title in (("important", "Top 5 most important"), ("trending", "Top 5 most trending (measured signals)"),
                            ("viral", "Top 5 most viral (editorial estimate, not measured)")):
