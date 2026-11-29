@@ -25,6 +25,59 @@ class PoliticalCoverageTests(unittest.TestCase):
         self.assertEqual(selected["id"], "politics")
 
 
+class SocialPromotionQueueTests(unittest.TestCase):
+    def test_new_social_posts_enter_facebook_link_queue(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        post = {"platform": "x", "id": "123", "title": "New post", "text": "New post text",
+                "url": "https://x.com/adeelraja/status/123", "created_at": t0.isoformat()}
+        state, queue = {}, {"items": []}
+        with patch.object(main.sp, "poll_social", return_value={"new": [post], "checked": {"x": 1},
+                "seeded": {}, "skipped": [], "errors": []}):
+            info = main.social_promotions_step(state, queue, t0)
+        self.assertEqual(len(info["new"]), 1)
+        self.assertEqual(queue["items"][0]["type"], "social_link")
+        self.assertEqual(queue["items"][0]["source_platform"], "x")
+        self.assertEqual(queue["items"][0]["link"], post["url"])
+
+    def test_social_post_is_not_queued_twice(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        post = {"platform": "x", "id": "123", "title": "New post", "text": "New post text",
+                "url": "https://x.com/adeelraja/status/123"}
+        state, queue = {}, {"items": [{"qid": "social-x-123", "status": "published"}]}
+        with patch.object(main.sp, "poll_social", return_value={"new": [post], "checked": {},
+                "seeded": {}, "skipped": [], "errors": []}):
+            main.social_promotions_step(state, queue, t0)
+        self.assertEqual(len(queue["items"]), 1)
+
+
+class PromotionCooldownTests(unittest.TestCase):
+    def test_x_promo_waits_two_hours_after_last_x_promo(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        queue = {"items": [
+            {"status": "published", "source_platform": "x",
+             "published": {"time": (t0-timedelta(hours=1)).isoformat()}},
+            {"qid": "x-new", "type": "social_link", "source_platform": "x",
+             "priority": "promo", "status": "queued", "not_before": t0.isoformat()},
+            {"qid": "news", "priority": "normal", "status": "queued", "not_before": t0.isoformat(),
+             "meta": {"scores": {"composite": 50}}}
+        ]}
+        selected, _ = main.pick_due(queue, t0)
+        self.assertEqual(selected["qid"], "news")
+
+    def test_youtube_promo_uses_eight_hour_cooldown(self):
+        t0 = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        queue = {"items": [
+            {"status": "published", "type": "youtube",
+             "published": {"time": (t0-timedelta(hours=7)).isoformat()}},
+            {"qid": "yt-new", "type": "youtube", "priority": "promo", "status": "queued",
+             "not_before": t0.isoformat()},
+            {"qid": "news", "priority": "normal", "status": "queued", "not_before": t0.isoformat(),
+             "meta": {"scores": {"composite": 50}}}
+        ]}
+        selected, _ = main.pick_due(queue, t0)
+        self.assertEqual(selected["qid"], "news")
+
+
 class YouTubePromotionTests(unittest.TestCase):
     def test_first_run_seeds_existing_videos_without_backfilling(self):
         t0 = datetime(2026, 11, 20, 12, 0, tzinfo=timezone.utc)
