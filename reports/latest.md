@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 05:38 PM PKT
+# News Hub report - Sun 29 Nov, 07:45 PM PKT
 
 ## Collection
-- New items this run: 80 | items in rolling pool: 507
-- Unique story clusters: 434 (duplicates merged: 73)
-- Clusters dropped as already published/queued: 30; unchanged since last analysis: 4
-- Items per outlet: UrduPoint 42, Geo News 9, Al Jazeera 5, The News International 4, ARY News 3, Howl.Link 2, Reuters 2, BBC Health 2, Dawn Pakistan 1, Dawn 1, The New York Times 1, Wired 1
+- New items this run: 206 | items in rolling pool: 620
+- Unique story clusters: 519 (duplicates merged: 101)
+- Clusters dropped as already published/queued: 25; unchanged since last analysis: 6
+- Items per outlet: UrduPoint 100, Al Jazeera 11, Geo News 9, samaa tv 8, Pakistan Today 7, Dawn 6, Engadget 6, Profit by Pakistan Today 6, ARY News 5, ProPakistani 5, Investify 5, The News International 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,66 +24,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=81 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=86 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested  [NORMAL]
-- Poster: مولانا فضل الرحمان کی گرفتاری کی تردید کر دی گئی / Maulana Fazlur Rehman Not Arrested: Minister | category politics
-- Alternative headline: Denying Rumours, Punjab Minister Confirms Maulana Fazlur Rehman Free
+### Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi official  [NORMAL]
+- Poster: حوثی اقوام متحدہ کے امن منصوبے پر آمادہ ہوں تو جنگ کل ختم ہو سکتی ہے / Yemen war can end tomorrow if Houthis accept UN plan | category politics
+- Alternative headline: Saudi-led coalition vows continued military pressure until Houthis negotiate peace
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5
-- Supporting coverage: Geo News, Geo News
-- Keywords: Maulana Fazlur Rehman, Punjab minister, arrest denial, JUI-F, politics, Pakistan news | hashtags: #MaulanaFazlurRehman #PunjabNews #PakistanPolitics #GeoNews #BreakingNews
-- Scheduled: Sun 29 Nov, 05:38 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says
+- Supporting coverage: Reuters, ARY News, Al Jazeera, Al Jazeera, Pakistan Today
+- Keywords: Yemen war, Saudi-led coalition, Houthis, UN peace plan, Turki al-Maliki, Aden | hashtags: #YemenWar #SaudiCoalition #Houthis #UN #MiddleEast
+- Scheduled: Sun 29 Nov, 07:45 PM PKT
 - Caption:
 ```
-A Punjab minister has officially clarified that JUI-F chief Maulana Fazlur Rehman has not been arrested, dismissing circulating rumours.
+A top Saudi-led coalition official stated that the conflict in Yemen could conclude immediately if Houthi fighters engage with UN-backed peace initiatives.
 
-A Punjab government minister has officially stated that JUI-F chief Maulana Fazlur Rehman has not been arrested. The clarification comes amid various unverified reports and speculations circulating regarding the political leader's status.
+Major General Turki al-Maliki stated that the Yemen war could end tomorrow if Iran-aligned Houthis agree to a UN-backed peace plan. However, the Saudi-led coalition will maintain military pressure and protect Aden while Houthi attacks continue to threaten regional stability and major events.
 
-پنجاب کے ایک وزیر نے باضابطہ طور پر بیان دیا ہے کہ جے یو آئی (ف) کے سربراہ مولانا فضل الرحمان کو گرفتار نہیں کیا گیا۔ یہ تردید سیاسی رہنما کی حیثیت کے بارے میں گردش کرنے والی مختلف غیر مصدقہ خبروں کے بعد سامنے آئی ہے۔
+میجر جنرل ترکی المالکی نے کہا ہے کہ یمن کی جنگ کل ختم ہو سکتی ہے اگر حوثی اقوام متحدہ کے امن منصوبے پر رضامند ہو جائیں۔ تاہم، حوثی حملے جاری رہنے تک سعودی اتحاد فوجی دباؤ برقرار رکھے گا اور عدن کا دفاع کرے گا۔
 
-According to Geo News
+First reported by ARY News; also reported by Reuters.
 
-#MaulanaFazlurRehman #PunjabNews #PakistanPolitics #GeoNews #BreakingNews
+#YemenWar #SaudiCoalition #Houthis #UN #MiddleEast
 ```
 
-### Queen Camilla Shares Emotional Letter Highlighting Children's Lack of Books  [NORMAL]
-- Poster: ملکہ کمیلا کا بچوں میں کتابوں کی کمی پر جذباتی خط / Queen Camilla's Emotional Letter on Books | category other
-- Alternative headline: Buckingham Palace Releases Queen Camilla's Open Letter on Children's Literature
+### Pakistan Army troops given send-off for deployment to Saudi Arabia  [NORMAL]
+- Poster: پاکستانی فوجیوں کا سعودی عرب روانگی کے لیے اعزازی رخصتی کا تقریب / Pakistani troops given send-off for Saudi Arabia deployment | category other
+- Alternative headline: Defence Minister Khawaja Asif attends send-off ceremony for troops heading to Saudi Arabia
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693091-palace-shares-queen-camillas-emotional-letter-amid-heartbreak-for-children | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693091-palace-shares-queen-camillas-emotional-letter-amid-heartbreak-for-children
+- Original source: published_report - ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia
+- Supporting coverage: ARY News, Geo News, samaa tv, Dawn Pakistan, Dawn, AP News
+- Keywords: Pakistan Army troops, Saudi Arabia, Khawaja Asif, ISPR, defence cooperation, military deployment | hashtags: #PakistanArmy #SaudiArabia #DefenceCooperation #ISPR #KhawajaAsif
+- Scheduled: Sun 29 Nov, 07:55 PM PKT
+- Caption:
+```
+A formal send-off ceremony was held for Pakistan Army troops deploying to Saudi Arabia to strengthen regional defence cooperation.
+
+A send-off ceremony was held for Pakistan Army troops proceeding to Saudi Arabia. Defence Minister Khawaja Muhammad Asif attended as chief guest alongside the Saudi ambassador and senior military officials, reflecting bilateral defence ties and a commitment to the kingdom's security.
+
+سعودی عرب جانے والے پاک فوج کے دستوں کے لیے رخصتی کی تقریب منعقد ہوئی۔ وفاقی وزیر دفاع خواجہ محمد آصف نے تقریب میں بطور مہمانِ خصوصی شرکت کی، جس میں سعودی سفیر اور عسکری حکام بھی موجود تھے۔
+
+First reported by ARY News; also reported by Dawn and Geo News.
+
+#PakistanArmy #SaudiArabia #DefenceCooperation #ISPR #KhawajaAsif
+```
+
+### Saudi-led coalition calls for evacuation of Houthi-controlled port in Yemen  [NORMAL]
+- Poster: سعودی اتحاد کا یمن میں حوثی کے زیر کنٹرول بندرگاہ خالی کرنے کا حکم / Saudi coalition calls for evacuation of Houthi-held port in Yemen | category politics
+- Alternative headline: Saudi coalition issues evacuation warning for Ras Isa port amid escalating Yemen strikes
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJfY0lOUDVPTnhYTDhzdm1HSjJRS1FLM0hac1ROdUQ2N1VqMU4ySVo4dktYaWxNU1hNX2JiZkU4d2hZazI2RVpXcE95MUZXbzBzUHFETXkwaEVZTC1KS3h4WjZZVU9PeEdlb2pJZVJlbk5xNG50dHlsbHdqVEFGLUw4VVRDaFNJOXBJQ0dWVkNrVDlFSXl6SUtnRlcyU1VOVFBEYWFySHIyZTZ3blE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJfY0lOUDVPTnhYTDhzdm1HSjJRS1FLM0hac1ROdUQ2N1VqMU4ySVo4dktYaWxNU1hNX2JiZkU4d2hZazI2RVpXcE95MUZXbzBzUHFETXkwaEVZTC1KS3h4WjZZVU9PeEdlb2pJZVJlbk5xNG50dHlsbHdqVEFGLUw4VVRDaFNJOXBJQ0dWVkNrVDlFSXl6SUtnRlcyU1VOVFBEYWFySHIyZTZ3blE?oc=5
+- Supporting coverage: Al Jazeera, Dawn, The New Arab
+- Keywords: Yemen port evacuation, Saudi-led coalition, Houthis, Ras Isa, Red Sea, Yemen strikes | hashtags: #Yemen #SaudiCoalition #Houthis #RedSea #MiddleEast
+- Scheduled: Sun 29 Nov, 08:05 PM PKT
+- Caption:
+```
+The Saudi-led coalition has issued an evacuation call for a Houthi-controlled port in Yemen as regional tensions escalate.
+
+The Saudi-led coalition has called for the evacuation of a Houthi-controlled port in Yemen, intensifying military measures following ongoing cross-border projectile attacks and heightened conflicts in the Red Sea region.
+
+سعودی اتحاد نے یمن میں حوثی کے زیر کنٹرول بندرگاہ کو خالی کرنے کا مطالبہ کیا ہے، جو خطے میں بڑھتی ہوئی کشیدگی اور حملوں کے پیش نظر سامنے آیا ہے۔
+
+First reported by Dawn; also reported by Al Jazeera.
+
+#Yemen #SaudiCoalition #Houthis #RedSea #MiddleEast
+```
+
+### Iran's supreme leader orders intelligence ministry overhaul  [NORMAL]
+- Poster: ایران کے سپریم لیڈر کا وزارتِ انٹیلی جنس میں بڑی تبدیلیاں کرنے کا حکم / Iran supreme leader orders intelligence ministry overhaul | category other
+- Alternative headline: Supreme leader of Iran directs structural changes in intelligence ministry
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOYllBVXhsa1NIamJKanlKWDBiYVBOSVpuQ1NiRnZ5YmdYdGtiOVJURmNhbTJKSWZTamEtRXNwaThDM0Fwc2dEZ2FsamNCRjFlY19ZcTJFYzJnbmZqdmdkb0pzTktWb01mbS0xeUsxTHJ0UXhUR2hfalhwQXZfTFNnY1RQQ3dQZkROZGFybUZSVG1qV3lyMWhV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOYllBVXhsa1NIamJKanlKWDBiYVBOSVpuQ1NiRnZ5YmdYdGtiOVJURmNhbTJKSWZTamEtRXNwaThDM0Fwc2dEZ2FsamNCRjFlY19ZcTJFYzJnbmZqdmdkb0pzTktWb01mbS0xeUsxTHJ0UXhUR2hfalhwQXZfTFNnY1RQQ3dQZkROZGFybUZSVG1qV3lyMWhV?oc=5
+- Supporting coverage: Reuters, Dawn, Dawn Latest
+- Keywords: Iran intelligence ministry, supreme leader, overhaul, Iran news, intelligence reform | hashtags: #Iran #IntelligenceMinistry #SupremeLeader #MiddleEast
+- Scheduled: Sun 29 Nov, 08:15 PM PKT
+- Caption:
+```
+Iran's supreme leader has reportedly ordered a comprehensive overhaul of the country's intelligence ministry.
+
+Iran's supreme leader has issued directives for a complete overhaul of the intelligence ministry, marking a significant structural shift amidst ongoing regional tensions and domestic developments.
+
+ایران کے سپریم لیڈر نے ملک کی وزارتِ انٹیلی جنس میں مکمل اوور ہال اور اصلاحات کا حکم دے دیا ہے، جو حالیہ علاقائی صورتحال کے تناظر میں اہم ہے۔
+
+First reported by Dawn; also reported by Reuters.
+
+#Iran #IntelligenceMinistry #SupremeLeader #MiddleEast
+```
+
+### Iran warns Strait of Hormuz to remain closed until enemy recognises its strength  [NORMAL]
+- Poster: تہران کی طاقت تسلیم ہونے تک آبنائے ہرمز بند رہے گی: ایران کی تنبیہ / Strait of Hormuz to stay closed until Iran strength recognised | category other
+- Alternative headline: Strait of Hormuz will stay shut until enemies acknowledge Tehran's strength, says Iran
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMivwFBVV95cUxQVl9LdXhVekI5TTBKZmRzU1RlSnQ4M0VxS0F3dFZKelJMa2VrM2pOUkZEVUVjQnRZdzZOaEtFYlRRamZnYS16QUh1TkhzODUzb3llVTZNZGlGNW1pTDBZNHJuQllTMjk2aHRlVE9Oc19JLTFaZUtZdU9hVldTb0M3bk5MVXoxWlBFWGkzVTFpWDB2LTJ3d3JxdjhXSE9FVU1rS3E1Sng2bWJKcUFjWXBjQUJSU1pxaGpnVWdyWVY5SQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMivwFBVV95cUxQVl9LdXhVekI5TTBKZmRzU1RlSnQ4M0VxS0F3dFZKelJMa2VrM2pOUkZEVUVjQnRZdzZOaEtFYlRRamZnYS16QUh1TkhzODUzb3llVTZNZGlGNW1pTDBZNHJuQllTMjk2aHRlVE9Oc19JLTFaZUtZdU9hVldTb0M3bk5MVXoxWlBFWGkzVTFpWDB2LTJ3d3JxdjhXSE9FVU1rS3E1Sng2bWJKcUFjWXBjQUJSU1pxaGpnVWdyWVY5SQ?oc=5
+- Supporting coverage: Dawn, Pakistan Today
+- Keywords: Strait of Hormuz, Iran, Tehran strength, strait closed, geopolitics | hashtags: #StraitOfHormuz #Iran #Tehran #MiddleEast
+- Scheduled: Sun 29 Nov, 08:25 PM PKT
+- Caption:
+```
+Iran has warned that the critical Strait of Hormuz will remain closed until adversaries recognize Tehran's strength.
+
+Iran has reiterated that the vital Strait of Hormuz will remain closed until the enemy recognizes Tehran's strength and the unity of the Iranian nation, maintaining its firm stance amid ongoing geopolitical confrontations.
+
+ایران نے خبردار کیا ہے کہ آبنائے ہرمز اس وقت تک بند رہے گی جب تک دشمن تہران کی طاقت اور ایرانی قوم کے اتحاد کو تسلیم نہیں کر لیتا۔
+
+First reported by Dawn; also reported by Pakistan Today.
+
+#StraitOfHormuz #Iran #Tehran #MiddleEast
+```
+
+### King Charles and Prince Harry respond as details of secret meeting emerge  [NORMAL]
+- Poster: شاہ چارلس اور پرنس ہری کی خفیہ ملاقات کی تفصیلات سامنے آ گئیں / King Charles and Prince Harry secret meeting details revealed | category other
+- Alternative headline: Details of secret meeting between King Charles and Prince Harry revealed
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/693101-king-charles-prince-harry-respond-as-details-of-secret-meeting-revealed | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693101-king-charles-prince-harry-respond-as-details-of-secret-meeting-revealed
 - Supporting coverage: Geo News, The News International
-- Keywords: Queen Camilla, Buckingham Palace, children books, emotional letter, literacy, Royal family | hashtags: #QueenCamilla #BuckinghamPalace #RoyalFamily #ChildrenLiteracy #GeoNews
-- Scheduled: Sun 29 Nov, 05:48 PM PKT
+- Keywords: King Charles Prince Harry, secret meeting, royal family, Birkhall, Buckingham Palace | hashtags: #KingCharles #PrinceHarry #RoyalFamily #UK
+- Scheduled: Sun 29 Nov, 08:35 PM PKT
 - Caption:
 ```
-Buckingham Palace has released an emotional letter from Queen Camilla addressing the lack of access to books for disadvantaged children.
+Details have emerged regarding a secret meeting between King Charles and Prince Harry during a brief UK visit.
 
-Buckingham Palace has shared an emotional letter from Queen Camilla focused on disadvantaged children lacking access to books. As King Charles met with Prince Harry, Queen Camilla highlighted how missing out on literature impacts children's lives and lifelong opportunities.
+Reports revealed that King Charles and Prince Harry held a secret father-son meeting at Birkhall on the Balmoral estate to keep on good terms. Representatives for both parties declined to comment as sources noted tensions still persist.
 
-بکنگھم محل نے ملکہ کمیلا کا ایک جذباتی خط شیئر کیا ہے جو محروم بچوں کو کتابوں تک رسائی نہ ملنے کے بارے میں ہے۔ جب شاہ چارلس نے شہزادہ ہیری سے ملاقات کی، تو ملکہ کمیلا نے اس بات پر روشنی ڈالی کہ ادب سے محرومی بچوں کی زندگیوں اور مواقع کو کیسے متاثر کرتی ہے۔
+رپورٹس کے مطابق شاہ چارلس اور پرنس ہری نے تعلقات بہتر رکھنے کے لیے بالমোরাল اسٹیٹ میں ایک خفیہ ملاقات کی۔ شاہی نمائندگان نے اس پر تبصرہ کرنے سے گریز کیا ہے۔
 
-First reported by Geo News
+First reported by Geo News; also reported by The News International.
 
-#QueenCamilla #BuckinghamPalace #RoyalFamily #ChildrenLiteracy #GeoNews
+#KingCharles #PrinceHarry #RoyalFamily #UK
 ```
 
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 19 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 20 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 23
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -154,17 +251,8 @@ First reported by Geo News
 - [published] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
 - [published] normal | Iran Army Reports US Drone Strike On Fishing Boat | Sun 29 Nov, 11:34 AM PKT
 - [published] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
-- [queued] normal | Division Persists In Sindh Assembly Over Demand For New Provinces | Sun 29 Nov, 11:54 AM PKT
-- [queued] normal | Three Killed, Six Injured In Karachi Northern Bypass Collision | Sun 29 Nov, 12:04 PM PKT
-- [queued] normal | Pedro Pascal Breaks Down Recalling Mother's Tragic Death | Sun 29 Nov, 12:14 PM PKT
-- [queued] normal | Karachi Police Issue Alternative Traffic Plan for Political Rally Toda | Sun 29 Nov, 12:55 PM PKT
-- [queued] normal | Major Transfers and Appointments Announced Following Karachi Building  | Sun 29 Nov, 01:05 PM PKT
-- [queued] normal | Spain Votes in Crucial Election as Far-Right Eyes Government Role | Sun 29 Nov, 01:15 PM PKT
-- [queued] normal | Earthquake and Multiple Aftershocks Rattle Los Angeles, Disrupting Fli | Sun 29 Nov, 01:25 PM PKT
-- [queued] normal | Pakistani Troops Depart for Saudi Arabia Amid Regional Security Concer | Sun 29 Nov, 01:35 PM PKT
-- [queued] normal | Send-Off Ceremony Held for Pakistan Army Troops Deploying to Saudi Ara | Sun 29 Nov, 01:45 PM PKT
 - [published] promo | [YouTube] NATIONAL GOVERNMENT PLAN: ESTABLISHMENT’S OLD DREAM? | Sun 29 Nov, 01:48 PM PKT
-- [queued] normal | National Assembly to meet on December 1 for key legislation | Sun 29 Nov, 02:42 PM PKT
+- [published] normal | National Assembly to meet on December 1 for key legislation | Sun 29 Nov, 02:42 PM PKT
 - [queued] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
 - [queued] normal | Pakistan hockey's Azlan Shah flop sparks calls for accountability | Sun 29 Nov, 03:02 PM PKT
 - [queued] normal | Pakistan govt seeks Rs3.04/unit electricity tariff hike for three mont | Sun 29 Nov, 03:12 PM PKT
@@ -183,12 +271,24 @@ First reported by Geo News
 - [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
 - [queued] normal | Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested | Sun 29 Nov, 05:38 PM PKT
 - [queued] normal | Queen Camilla Shares Emotional Letter Highlighting Children's Lack of  | Sun 29 Nov, 05:48 PM PKT
+- [queued] normal | Yemen war can end tomorrow if Houthis join UN peace plan, says Saudi o | Sun 29 Nov, 07:45 PM PKT
+- [queued] normal | Pakistan Army troops given send-off for deployment to Saudi Arabia | Sun 29 Nov, 07:55 PM PKT
+- [queued] normal | Saudi-led coalition calls for evacuation of Houthi-controlled port in  | Sun 29 Nov, 08:05 PM PKT
+- [queued] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
+- [queued] normal | Iran warns Strait of Hormuz to remain closed until enemy recognises it | Sun 29 Nov, 08:25 PM PKT
+- [queued] normal | King Charles and Prince Harry respond as details of secret meeting eme | Sun 29 Nov, 08:35 PM PKT
 
 ## Publishing this run
-- Published 'Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally'.
+- Published 'National Assembly to meet on December 1 for key legislation'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 3563 | output tokens: 1092
+- Calls: 3 | prompt tokens: 10766 | output tokens: 3559
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
