@@ -858,14 +858,16 @@ FAST_LANE_NAMES = {
 
 
 def is_fast_lane_member(member):
+    """Only the ten explicitly approved Pakistani publishers bypass the second-source AI check."""
     name = str(member.get("source") or "").strip().lower()
     url = str(member.get("link") or "")
     publisher_url = str(member.get("publisher_url") or url)
     host = (urlparse(publisher_url).hostname or "").removeprefix("www.")
-    allowed_domains = set(TRUSTED_PUBLISHERS) | INTERNATIONAL_DESKS
-    if any(host == d or host.endswith("." + d) for d in allowed_domains):
-        return not is_international_pakistan_item(name, publisher_url, member.get("title", ""))
-    # A feed label or Google News wrapper is not original-publisher provenance.
+    # International outlets (including BBC, CNN and Al Jazeera) remain eligible
+    # discovery sources, but they are NOT part of the user's ten-publisher fast lane.
+    if any(host == d or host.endswith("." + d) for d in TRUSTED_PUBLISHERS):
+        return True
+    # A feed label, Google News wrapper or international publisher is not enough.
     return False
 
 
