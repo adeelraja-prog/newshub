@@ -208698,7 +208698,597 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c0c6ee9c2eee8cc7c511778",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:03:52+00:00",
+      "last_update": "2026-11-29T12:25:01+00:00",
+      "event": "PIA plans to place 'single largest' aircraft order in Pakistan's history: CEO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aircraft",
+        "ceo",
+        "dawn",
+        "history",
+        "largest",
+        "order",
+        "pakistan",
+        "pia",
+        "place",
+        "plans",
+        "single"
+      ],
+      "source_excerpt": "PIA plans to place 'single largest' aircraft order in Pakistan's history: CEO Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmhCeHRIbWdaRjhDeFdoMWJPazlDbkg2Q2lLVzR5SUlZWFBqdGdKdjVPSGVUZ0liUjh2b2hYU3ZvcFljYUdoQk5wNUUxVzhBcGVTMjFPbEpienVFc3oxUHN6Nno0Um5IMmpjR3lZLWpXYUIwVHQ4WnFHYmNNeDB5eGdEOVQ4MlhHQmVsbHpFZVBNY2swdUFEZWZSemxMU3YzUjEzRS1URXV5d3M?oc=5",
+          "published_at": "2026-11-29T12:03:52+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047899/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-ceo",
+          "published_at": "2026-11-29T12:25:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmhCeHRIbWdaRjhDeFdoMWJPazlDbkg2Q2lLVzR5SUlZWFBqdGdKdjVPSGVUZ0liUjh2b2hYU3ZvcFljYUdoQk5wNUUxVzhBcGVTMjFPbEpienVFc3oxUHN6Nno0Um5IMmpjR3lZLWpXYUIwVHQ4WnFHYmNNeDB5eGdEOVQ4MlhHQmVsbHpFZVBNY2swdUFEZWZSemxMU3YzUjEzRS1URXV5d3M?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "20fd4d1df49d3eab14d13112",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:06:00+00:00",
+      "last_update": "2026-11-29T12:06:00+00:00",
+      "event": "Punjab minister says Maulana Fazlur Rehman has not been arrested",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "been",
+        "fazlur",
+        "geo",
+        "has",
+        "maulana",
+        "minister",
+        "news",
+        "not",
+        "punjab",
+        "rehman",
+        "says"
+      ],
+      "source_excerpt": "Punjab minister says Maulana Fazlur Rehman has not been arrested Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5",
+          "published_at": "2026-11-29T12:06:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693114-punjab-minister-says-maulana-fazlur-rehman-has-not-been-arrested",
+          "published_at": "2026-11-29T12:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0da1cd47433478039b8c1091",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:08:00+00:00",
+      "last_update": "2026-11-29T12:08:00+00:00",
+      "event": "Rosie O'Donnell demands Russell Brand face the harm caused to women",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brand",
+        "caused",
+        "demands",
+        "donnell",
+        "face",
+        "geo",
+        "harm",
+        "news",
+        "rosie",
+        "russell",
+        "the",
+        "women"
+      ],
+      "source_excerpt": "Rosie O'Donnell demands Russell Brand face the harm caused to women Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2REbGVkQU9Pa19ISEZvLUVNbV9FSE5uN3F0ZDJUTG5kSkhMZkFsaml3M0p6LXBTbVE4Q1N1VU1yd3oxR2lheERkaU9TZmttRVZweHNsRlUwT1pIVGpfV0ZSTW1mNUNEVmtGX3EzR1FtbFN6VVV2QVc5WFR1LUZkSi1PenFRMHBOS0d1dVVaU3ExRGZYYUl4R2F2QWxiVjlr?oc=5",
+          "published_at": "2026-11-29T12:08:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693113-rosie-odonnell-demands-russell-brand-face-the-harm-caused-to-women",
+          "published_at": "2026-11-29T12:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2REbGVkQU9Pa19ISEZvLUVNbV9FSE5uN3F0ZDJUTG5kSkhMZkFsaml3M0p6LXBTbVE4Q1N1VU1yd3oxR2lheERkaU9TZmttRVZweHNsRlUwT1pIVGpfV0ZSTW1mNUNEVmtGX3EzR1FtbFN6VVV2QVc5WFR1LUZkSi1PenFRMHBOS0d1dVVaU3ExRGZYYUl4R2F2QWxiVjlr?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83a6bc3524297a1678ea5a80",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:35:00+00:00",
+      "last_update": "2026-11-29T12:35:00+00:00",
+      "event": "KU holds first computerised admission test for evening programme",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admission",
+        "computerised",
+        "evening",
+        "first",
+        "for",
+        "geo",
+        "holds",
+        "news",
+        "programme",
+        "test"
+      ],
+      "source_excerpt": "KU holds first computerised admission test for evening programme Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMTNUNlhDVGtYVHBjdlZ0SUd0akE0RTFYV0VpWGhVRGIxNy1BeFczRXBGaFgyLWsxM0tXeVdRTGx6NnZTQmdFNTBxQTRhWnlfVy1Mcmt0U1JQU21FSVBpS04zenBRRmJDMTg5Qld0ZU5mV2JkSTJpWjU2Vm1yRjRHZGg4UlhOZHpaTnVneUhfY3V6QVlFWFVvNVp1T2dsdw?oc=5",
+          "published_at": "2026-11-29T12:35:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693122-ku-holds-first-computerised-admission-test-for-evening-programme",
+          "published_at": "2026-11-29T12:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMTNUNlhDVGtYVHBjdlZ0SUd0akE0RTFYV0VpWGhVRGIxNy1BeFczRXBGaFgyLWsxM0tXeVdRTGx6NnZTQmdFNTBxQTRhWnlfVy1Mcmt0U1JQU21FSVBpS04zenBRRmJDMTg5Qld0ZU5mV2JkSTJpWjU2Vm1yRjRHZGg4UlhOZHpaTnVneUhfY3V6QVlFWFVvNVp1T2dsdw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b19610cbd4e7efd51dc42fe0",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T11:32:00+00:00",
+      "last_update": "2026-11-29T11:32:00+00:00",
+      "event": "Jenny McCarthy recalls breaking a Hollywood boss' nose amid 'casting couch' era",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "boss",
+        "breaking",
+        "casting",
+        "couch",
+        "era",
+        "hollywood",
+        "international",
+        "jenny",
+        "mccarthy",
+        "news",
+        "nose",
+        "recalls",
+        "the"
+      ],
+      "source_excerpt": "Jenny McCarthy recalls breaking a Hollywood boss' nose amid 'casting couch' era The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3h5OW5BTnVOc3k4d3lWcVB6eGZXNGViUjM2UFFSR2c1RDBDdjNyNFlNSWpBelE5a0p3V3JjN2lZd2dodEV0eVNnanFrVXhSVF95WEVJSzl0a1pLSEV1dk5uZVUxZGYwTzR6bDh4ajJ4LXRBeWNHVExBQ0w3ZldZekVjbW43MVhyZUh3TERWanc4ZUZqTGZuZHNDR3A3Z05BNHhPN21KR1NOcHBwaUxz0gGvAUFVX3lxTFB3eHk5bkFOdU5zeTh3eVZxUHp4Zlc0ZWJSMzZQUVJHZzVEMEN2M3I0WU1JakF6UTlrSndXcmM3aVl3Z2h0RXR5U2dqcWtVeFJUX3lYRUlLOXRrWktIRXV2Tm5lVTFkZjBPNHpsOHhqMngtdEF5Y0dUTEFDTDdmV1l6RWNtbjcxWHJlSHdMRFZqdzhlRmpMZm5kc0NHcDdnTkE0eE83bUpHU05wcHBpTHM?oc=5",
+          "published_at": "2026-11-29T11:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3h5OW5BTnVOc3k4d3lWcVB6eGZXNGViUjM2UFFSR2c1RDBDdjNyNFlNSWpBelE5a0p3V3JjN2lZd2dodEV0eVNnanFrVXhSVF95WEVJSzl0a1pLSEV1dk5uZVUxZGYwTzR6bDh4ajJ4LXRBeWNHVExBQ0w3ZldZekVjbW43MVhyZUh3TERWanc4ZUZqTGZuZHNDR3A3Z05BNHhPN21KR1NOcHBwaUxz0gGvAUFVX3lxTFB3eHk5bkFOdU5zeTh3eVZxUHp4Zlc0ZWJSMzZQUVJHZzVEMEN2M3I0WU1JakF6UTlrSndXcmM3aVl3Z2h0RXR5U2dqcWtVeFJUX3lYRUlLOXRrWktIRXV2Tm5lVTFkZjBPNHpsOHhqMngtdEF5Y0dUTEFDTDdmV1l6RWNtbjcxWHJlSHdMRFZqdzhlRmpMZm5kc0NHcDdnTkE0eE83bUpHU05wcHBpTHM?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8f9e02a0920e7c98d299d617",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:27:00+00:00",
+      "last_update": "2026-11-29T12:27:00+00:00",
+      "event": "Meghan Markle upset over latest development in father Thomas case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "case",
+        "development",
+        "father",
+        "international",
+        "latest",
+        "markle",
+        "meghan",
+        "news",
+        "over",
+        "the",
+        "thomas",
+        "upset"
+      ],
+      "source_excerpt": "Meghan Markle upset over latest development in father Thomas case The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanVqUjlNbjRKZXlUQVlVTEdya0toR2h6c19pVDBmM3NxZ2xZYVpRR0V6bUhISUZyck9pNGdiYWlfUmxNeDFIaDMzRE5vWmVsYVRueDB2Mnk3dTN3Ungxa0ZMUWNBVkw3MklDaGZLWWx5THpGdkJFZktJSHZGd1lIbDJTTlVIcUVZV1VyYUFpMkpic1hqQW9ydXJxbEZVYjlWRzR2dzNISdIBpwFBVV95cUxOanVqUjlNbjRKZXlUQVlVTEdya0toR2h6c19pVDBmM3NxZ2xZYVpRR0V6bUhISUZyck9pNGdiYWlfUmxNeDFIaDMzRE5vWmVsYVRueDB2Mnk3dTN3Ungxa0ZMUWNBVkw3MklDaGZLWWx5THpGdkJFZktJSHZGd1lIbDJTTlVIcUVZV1VyYUFpMkpic1hqQW9ydXJxbEZVYjlWRzR2dzNISQ?oc=5",
+          "published_at": "2026-11-29T12:27:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanVqUjlNbjRKZXlUQVlVTEdya0toR2h6c19pVDBmM3NxZ2xZYVpRR0V6bUhISUZyck9pNGdiYWlfUmxNeDFIaDMzRE5vWmVsYVRueDB2Mnk3dTN3Ungxa0ZMUWNBVkw3MklDaGZLWWx5THpGdkJFZktJSHZGd1lIbDJTTlVIcUVZV1VyYUFpMkpic1hqQW9ydXJxbEZVYjlWRzR2dzNISdIBpwFBVV95cUxOanVqUjlNbjRKZXlUQVlVTEdya0toR2h6c19pVDBmM3NxZ2xZYVpRR0V6bUhISUZyck9pNGdiYWlfUmxNeDFIaDMzRE5vWmVsYVRueDB2Mnk3dTN3Ungxa0ZMUWNBVkw3MklDaGZLWWx5THpGdkJFZktJSHZGd1lIbDJTTlVIcUVZV1VyYUFpMkpic1hqQW9ydXJxbEZVYjlWRzR2dzNISQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff7f2660de8f248757dcc07e",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:07:00+00:00",
+      "last_update": "2026-11-29T12:07:00+00:00",
+      "event": "Princess Diana’s only life regret crops up",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crops",
+        "diana",
+        "international",
+        "life",
+        "news",
+        "only",
+        "princess",
+        "regret",
+        "the"
+      ],
+      "source_excerpt": "Princess Diana’s only life regret crops up The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdk43STB1VThhRmlMQ0RNb0J6TG5wN3Q0S1BMTHhBa1U2QVFtRkt6V1ZTUE9wMnZLTElmZFVwT3dhZlJQWEFHaEk0dkZlWWxtdFhMMm81MzViZnI2bzhNZWhrMG0xeXJTNkZ0QXdxcnZOVWxRSDB5VS1qMEluRkpacUdUTzFlbmvSAYcBQVVfeXFMUHZON0kwdVU4YUZpTENETW9CekxucDd0NEtQTEx4QWtVNkFRbUZLeldWU1BPcDJ2S0xJZmRVcE93YWZSUFhBR2hJNHZGZVlsbXRYTDJvNTM1YmZyNm84TWVoazBtMXlyUzZGdEF3cXJ2TlVsUUgweVUtajBJbkZKWnFHVE8xZW5r?oc=5",
+          "published_at": "2026-11-29T12:07:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdk43STB1VThhRmlMQ0RNb0J6TG5wN3Q0S1BMTHhBa1U2QVFtRkt6V1ZTUE9wMnZLTElmZFVwT3dhZlJQWEFHaEk0dkZlWWxtdFhMMm81MzViZnI2bzhNZWhrMG0xeXJTNkZ0QXdxcnZOVWxRSDB5VS1qMEluRkpacUdUTzFlbmvSAYcBQVVfeXFMUHZON0kwdVU4YUZpTENETW9CekxucDd0NEtQTEx4QWtVNkFRbUZLeldWU1BPcDJ2S0xJZmRVcE93YWZSUFhBR2hJNHZGZVlsbXRYTDJvNTM1YmZyNm84TWVoazBtMXlyUzZGdEF3cXJ2TlVsUUgweVUtajBJbkZKWnFHVE8xZW5r?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "158887c22985d98e824753eb",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T11:56:00+00:00",
+      "last_update": "2026-11-29T11:56:00+00:00",
+      "event": "Queen Camilla opens up on 'frightening' situation amid health fears",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "affecting",
+        "amid",
+        "camilla",
+        "children",
+        "come",
+        "concerns",
+        "expressed",
+        "fears",
+        "frightening",
+        "has",
+        "health",
+        "her",
+        "idea",
+        "literacy",
+        "meaningful",
+        "message",
+        "national",
+        "new",
+        "opens",
+        "patron",
+        "queen",
+        "situation",
+        "the",
+        "trust",
+        "video",
+        "which",
+        "who",
+        "with"
+      ],
+      "source_excerpt": "Queen Camilla opens up on 'frightening' situation amid health fears Queen Camilla expressed her concerns about a 'frightening' situation affecting children in a new video message. The Queen, who is a patron of the National Literacy Trust, has come up with a meaningful idea which...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693112-queen-camilla-opens-up-on-frightening-situation-amid-health-fears",
+          "published_at": "2026-11-29T11:56:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGlOMGVrS0s3c2MxeHBjYXk1dGlYb05mTkVWRklzZ3JTVklPZkoxU216UjRRWEN2N1h5YWZ0OE1XQm1BUlZvR3daRjJsc2xjRkpiNnBtdnB0YVMwU0ZYR0xpNF9RRXBpeUg2ZF9vSldiNGlTUk54Ylg1dHJ3RkV6T1R1VEZ2WE9lWno3azl1NEUzaEFaOXZMZzN1VWRlTUk?oc=5",
+          "published_at": "2026-11-29T11:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693112-queen-camilla-opens-up-on-frightening-situation-amid-health-fears",
+        "publisher_url": "https://www.geo.tv/latest/693112-queen-camilla-opens-up-on-frightening-situation-amid-health-fears",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dd6554fc0dc75246806a1b7",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T11:50:00+00:00",
+      "last_update": "2026-11-29T11:50:00+00:00",
+      "event": "Another KATSEYE member falls ill after Megan's concussion, show postponed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ahead",
+        "and",
+        "another",
+        "city",
+        "concerned",
+        "concert",
+        "concussion",
+        "due",
+        "falls",
+        "fans",
+        "for",
+        "girls",
+        "grow",
+        "has",
+        "health",
+        "hours",
+        "ill",
+        "illness",
+        "increasingly",
+        "katseye",
+        "megan",
+        "member",
+        "mental",
+        "mexico",
+        "physical",
+        "postponed",
+        "show",
+        "the",
+        "their",
+        "tour",
+        "wildworld",
+        "yet"
+      ],
+      "source_excerpt": "Another KATSEYE member falls ill after Megan's concussion, show postponed KATSEYE has postponed yet another show due to “illness” as fans grow increasingly concerned for the girls’ mental and physical health. Hours ahead of their Wildworld Tour concert in Mexico City on...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693117-another-katseye-member-falls-ill-after-megans-concussion-show-postponed",
+          "published_at": "2026-11-29T11:50:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693117-another-katseye-member-falls-ill-after-megans-concussion-show-postponed",
+        "publisher_url": "https://www.geo.tv/latest/693117-another-katseye-member-falls-ill-after-megans-concussion-show-postponed",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "330c1f10aed27cbf2ea094b6",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:23:31+00:00",
+      "last_update": "2026-11-29T12:23:31+00:00",
+      "event": "TrojanPony malware hides inside fake Claude Code skills on GitHub",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claude",
+        "code",
+        "fake",
+        "github",
+        "hides",
+        "inside",
+        "malware",
+        "skills",
+        "trojanpony"
+      ],
+      "source_excerpt": "TrojanPony malware hides inside fake Claude Code skills on GitHub",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/trojanpony-malware-hides-inside-fake-claude-code-skills-on-github",
+          "published_at": "2026-11-29T12:23:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/trojanpony-malware-hides-inside-fake-claude-code-skills-on-github",
+        "publisher_url": "https://arynews.tv/trojanpony-malware-hides-inside-fake-claude-code-skills-on-github",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "515c63181d1edb4761fce90b",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:20:00+00:00",
+      "last_update": "2026-11-29T12:20:00+00:00",
+      "event": "Governor Faisal Karim Kundi briefs Bilawal Bhutto on KP peace efforts",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bhutto",
+        "bilawal",
+        "briefs",
+        "efforts",
+        "faisal",
+        "governor",
+        "karim",
+        "kundi",
+        "peace"
+      ],
+      "source_excerpt": "Governor Faisal Karim Kundi briefs Bilawal Bhutto on KP peace efforts",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/governor-faisal-karim-kundi-briefs-bilawal-bhutto-on-kp-peace-efforts",
+          "published_at": "2026-11-29T12:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/governor-faisal-karim-kundi-briefs-bilawal-bhutto-on-kp-peace-efforts",
+        "publisher_url": "https://arynews.tv/governor-faisal-karim-kundi-briefs-bilawal-bhutto-on-kp-peace-efforts",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f6902d246ba9723da9c9e71",
+      "remembered_at": "2026-11-29T12:38:18.566118+00:00",
+      "event_date": "2026-11-29T12:17:33+00:00",
+      "last_update": "2026-11-29T12:17:33+00:00",
+      "event": "Windows 11 File Explorer lag tied to UI thread tasks, Microsoft says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "explorer",
+        "file",
+        "lag",
+        "microsoft",
+        "says",
+        "tasks",
+        "thread",
+        "tied",
+        "windows"
+      ],
+      "source_excerpt": "Windows 11 File Explorer lag tied to UI thread tasks, Microsoft says",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/windows-11-file-explorer-lag-tied-to-ui-thread-tasks-microsoft-says",
+          "published_at": "2026-11-29T12:17:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/windows-11-file-explorer-lag-tied-to-ui-thread-tasks-microsoft-says",
+        "publisher_url": "https://arynews.tv/windows-11-file-explorer-lag-tied-to-ui-thread-tasks-microsoft-says",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T11:39:39.837413+00:00"
+  "updated_at": "2026-11-29T12:38:18.566118+00:00"
 }

@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 04:39 PM PKT
+# News Hub report - Sun 29 Nov, 05:38 PM PKT
 
 ## Collection
-- New items this run: 91 | items in rolling pool: 466
-- Unique story clusters: 399 (duplicates merged: 67)
-- Clusters dropped as already published/queued: 30; unchanged since last analysis: 8
-- Items per outlet: UrduPoint 50, Geo News 8, ProPakistani 6, Al Jazeera 4, Wired 3, samaa tv 2, Dunya News 1, Dawn Pakistan 1, ARY News 1, شفق نيوز 1, News of Bahrain 1, Howl.Link 1
+- New items this run: 80 | items in rolling pool: 507
+- Unique story clusters: 434 (duplicates merged: 73)
+- Clusters dropped as already published/queued: 30; unchanged since last analysis: 4
+- Items per outlet: UrduPoint 42, Geo News 9, Al Jazeera 5, The News International 4, ARY News 3, Howl.Link 2, Reuters 2, BBC Health 2, Dawn Pakistan 1, Dawn 1, The New York Times 1, Wired 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,139 +24,66 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 0 | malformed/partial: 2
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=78 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=81 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Punjab minister denies JUI-F chief Fazl's alleged detention  [NORMAL]
-- Poster: پنجاب حکومت نے فضل الرحمٰن کی گرفتاری کی تردید کر دی / Punjab minister denies Fazl's arrest | category politics
-- Alternative headline: Provincial minister rejects claims of Fazlur Rehman's arrest in Punjab
+### Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested  [NORMAL]
+- Poster: مولانا فضل الرحمان کی گرفتاری کی تردید کر دی گئی / Maulana Fazlur Rehman Not Arrested: Minister | category politics
+- Alternative headline: Denying Rumours, Punjab Minister Confirms Maulana Fazlur Rehman Free
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazlNNl94X1JWNU5YSkM2bkJjeGxFVklBc0JWQi1CbFZYVmUzcjJTN1ZYSzRfNlBDazA3QTEtQURHRHYtQ0VkQjJBRWU3ZHRxWkxWZzd6d1JjUTVUQVdLU3hhenZNLU03NU9HSVVxeDlxMzZzOG12MDg4MkVtOUsyRGNLdmRUb1RSRlBueG5lVDd5ZU5URXJOQWFDMG9FNVZkNkxMRGxuSlJvUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazlNNl94X1JWNU5YSkM2bkJjeGxFVklBc0JWQi1CbFZYVmUzcjJTN1ZYSzRfNlBDazA3QTEtQURHRHYtQ0VkQjJBRWU3ZHRxWkxWZzd6d1JjUTVUQVdLU3hhenZNLU03NU9HSVVxeDlxMzZzOG12MDg4MkVtOUsyRGNLdmRUb1RSRlBueG5lVDd5ZU5URXJOQWFDMG9FNVZkNkxMRGxuSlJvUQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Fazlur Rehman, JUI-F, Punjab minister, detention claim, Lahore | hashtags: #FazlurRehman #JUIF #Punjab #PakistanPolitics
-- Scheduled: Sun 29 Nov, 04:42 PM PKT
-- Caption:
-```
-A provincial minister has dismissed claims regarding the alleged detention of JUI-F chief Fazlur Rehman in Punjab.
-
-A provincial minister in Punjab has officially denied the JUI-F's claims regarding the alleged detention of party chief Maulana Fazlur Rehman. The clarification comes amid discussions and legal pleas concerning security and movement restrictions in Lahore.
-
-پنجاب کے ایک صوبائی وزیر نے جے یو آئی ف کے سربراہ مولانا فضل الرحمٰن کی مبینہ نظربندی کے دعوؤں کی تردید کی ہے۔ یہ وضاحت لاہور میں سیکیورٹی اور نقل و حرکت کی پابندیوں کے حوالے سے سامنے آنے والی اطلاعات کے بعد دی گئی ہے۔
-
-First reported by Dawn
-
-#FazlurRehman #JUIF #Punjab #PakistanPolitics
-```
-
-### Pakistan seeks tariff financing to curb electricity prices  [NORMAL]
-- Poster: بجلی کی قیمتیں کم کرنے کیلئے ٹیرف فنانسنگ کی تلاش / Pakistan seeks tariff financing for power prices | category politics
-- Alternative headline: Energy minister says Pakistan pursuing tariff financing to lower power costs
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxQWThmQklBRkQxdkVSQTBtWUhpZE40R3pGb0lJQXRwUm91SlYya1EzeFNOU0FQMHo4Q19VTEJNS18za0EtZXl4TEcxVjk5QTdhM3kzT2FOdGswVnlTNzJaVzJQRnN3ODZUbWhPclJxVDFaNlI3RUVjVjMzNlpHdnFDQlZMdXdJYkRZb0RCUEd4dHpvZHpiVUp2Vk9SR2hLZjVOODc5M25FZ3V5alNHZWg0Uw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisAFBVV95cUxQWThmQklBRkQxdkVSQTBtWUhpZE40R3pGb0lJQXRwUm91SlYya1EzeFNOU0FQMHo4Q19VTEJNS18za0EtZXl4TEcxVjk5QTdhM3kzT2FOdGswVnlTNzJaVzJQRnN3ODZUbWhPclJxVDFaNlI3RUVjVjMzNlpHdnFDQlZMdXdJYkRZb0RCUEd4dHpvZHpiVUp2Vk9SR2hLZjVOODc5M25FZ3V5alNHZWg0Uw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: electricity prices, tariff financing, energy minister, Pakistan, power sector | hashtags: #ElectricityPrices #EnergyMinister #PakistanEconomy #PowerSector
-- Scheduled: Sun 29 Nov, 04:52 PM PKT
-- Caption:
-```
-The energy minister has announced that Pakistan is actively seeking tariff financing solutions to help curb soaring electricity prices.
-
-Pakistan is seeking tariff financing options in a bid to curb rising electricity prices, according to the energy minister. The measure is part of ongoing efforts to manage the country's energy sector financial challenges and provide relief to consumers.
-
-وفاقی وزیر توانائی کے مطابق پاکستان بجلی کی بڑھتی ہوئی قیمتوں پر قابو پانے کے لیے ٹیرف فنانسنگ کے ذرائع تلاش کر رہا ہے۔ یہ اقدام ملک کے توانائی کے شعبے کے مالیاتی چیلنجوں سے نمٹنے اور صارفین کو ریلیف فراہم کرنے کی کوششوں کا حصہ ہے۔
-
-First reported by The Express Tribune
-
-#ElectricityPrices #EnergyMinister #PakistanEconomy #PowerSector
-```
-
-### Bangladeshi journalists visit Dunya Media Group head office in Lahore  [NORMAL]
-- Poster: بنگلہ دیشی صحافیوں کا دنیا میڈیا گروپ کے دورہ لاہور / Bangladeshi journalists visit Dunya Media | category other
-- Alternative headline: Delegation of journalists from Bangladesh tours Dunya Media Group office
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi6AFBVV95cUxObDg3LXV5MXpTVVNULWRibWItQ01LbjJOWmdneEdIcHdsdnBDSERNcV9xT3R5d3hLbmJVY3Jfd0ZKN0lpRTUyd1V2RUVpTGd3YV9MdnlNWUV5VWU5Z3plLUtOOVFQRWw0OEFZLWR3VkRENU0weWhGNmxRdDAxcHhkMTRhV2ZGNkwzTUFpQmdlZFdqcUdUNzl3NGFnMzhKN0VCWS1uSVhjUGFUVThDalAyQV9hZ1JGQldtZFMyenFUNEhISTZVbFY2QVF1YmcxMkI1Uno2WnVXa2twLUFLdW9EZU1yMkF5V2Q4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi6AFBVV95cUxObDg3LXV5MXpTVVNULWRibWItQ01LbjJOWmdneEdIcHdsdnBDSERNcV9xT3R5d3hLbmJVY3Jfd0ZKN0lpRTUyd1V2RUVpTGd3YV9MdnlNWUV5VWU5Z3plLUtOOVFQRWw0OEFZLWR3VkRENU0weWhGNmxRdDAxcHhkMTRhV2ZGNkwzTUFpQmdlZFdqcUdUNzl3NGFnMzhKN0VCWS1uSVhjUGFUVThDalAyQV9hZ1JGQldtZFMyenFUNEhISTZVbFY2QVF1YmcxMkI1Uno2WnVXa2twLUFLdW9EZU1yMkF5V2Q4?oc=5
-- Supporting coverage: Dunya News
-- Keywords: Bangladeshi journalists, Dunya Media Group, Lahore, media visit | hashtags: #DunyaNews #Lahore #Journalists #Media
-- Scheduled: Sun 29 Nov, 05:02 PM PKT
-- Caption:
-```
-A delegation of Bangladeshi journalists recently visited the Dunya Media Group head office in Lahore.
-
-A delegation of journalists from Bangladesh visited the head office of Dunya Media Group in Lahore. The visit included discussions on media operations and professional cooperation between journalists from both regions.
-
-بنگلہ دیش سے تعلق رکھنے والے صحافیوں کے ایک وفد نے لاہور میں دنیا میڈیا گروپ کے ہیڈ آفس کا دورہ کیا۔ دورے کے دوران دونوں خطوں کے صحافیوں کے درمیان میڈیا کے امور اور پیشہ ورانہ تعاون پر تبادلہ خیال کیا گیا۔
-
-First reported by Dunya News
-
-#DunyaNews #Lahore #Journalists #Media
-```
-
-### PM Shehbaz urges national unity and tough choices to beat debt  [NORMAL]
-- Poster: قرضوں کے خاتمے کیلئے قومی اتحاد اور سخت فیصلوں کی ضرورت ہے: وزیراعظم / PM Shehbaz urges unity to overcome debt | category politics
-- Alternative headline: Prime Minister calls for collective commitment to overcome country's debt burden
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693104-pm-shehbaz-urges-unity-tough-choices-to-overcome-debt-burden | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693104-pm-shehbaz-urges-unity-tough-choices-to-overcome-debt-burden
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5
 - Supporting coverage: Geo News, Geo News
-- Keywords: Shehbaz Sharif, national debt, tough choices, National Security Workshop, Pakistan economy | hashtags: #ShehbazSharif #PakistanEconomy #NationalUnity #Islamabad
-- Scheduled: Sun 29 Nov, 05:12 PM PKT
+- Keywords: Maulana Fazlur Rehman, Punjab minister, arrest denial, JUI-F, politics, Pakistan news | hashtags: #MaulanaFazlurRehman #PunjabNews #PakistanPolitics #GeoNews #BreakingNews
+- Scheduled: Sun 29 Nov, 05:38 PM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has called for national unity and difficult decisions to free Pakistan from its mounting debt burden.
+A Punjab minister has officially clarified that JUI-F chief Maulana Fazlur Rehman has not been arrested, dismissing circulating rumours.
 
-Prime Minister Shehbaz Sharif stressed the need for national unity and tough economic decisions during an address in Islamabad. He highlighted that growing debt, subsidies funded by taxpayers, and losses in state-owned enterprises require collective political and social resolve to achieve self-reliance.
+A Punjab government minister has officially stated that JUI-F chief Maulana Fazlur Rehman has not been arrested. The clarification comes amid various unverified reports and speculations circulating regarding the political leader's status.
 
-وزیراعظم شہباز شریف نے اسلام آباد میں ایک خطاب کے دوران قومی اتحاد اور مشکل اقتصادی فیصلوں پر زور دیا۔ انہوں نے واضح کیا کہ بڑھتے ہوئے قرضوں، ٹیکس دہندگان کی رقم سے دی جانے والی سبسڈی اور سرکاری اداروں کے خسارے سے نمٹنے کے لیے اجتماعی عزم کی ضرورت ہے۔
+پنجاب کے ایک وزیر نے باضابطہ طور پر بیان دیا ہے کہ جے یو آئی (ف) کے سربراہ مولانا فضل الرحمان کو گرفتار نہیں کیا گیا۔ یہ تردید سیاسی رہنما کی حیثیت کے بارے میں گردش کرنے والی مختلف غیر مصدقہ خبروں کے بعد سامنے آئی ہے۔
+
+According to Geo News
+
+#MaulanaFazlurRehman #PunjabNews #PakistanPolitics #GeoNews #BreakingNews
+```
+
+### Queen Camilla Shares Emotional Letter Highlighting Children's Lack of Books  [NORMAL]
+- Poster: ملکہ کمیلا کا بچوں میں کتابوں کی کمی پر جذباتی خط / Queen Camilla's Emotional Letter on Books | category other
+- Alternative headline: Buckingham Palace Releases Queen Camilla's Open Letter on Children's Literature
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/693091-palace-shares-queen-camillas-emotional-letter-amid-heartbreak-for-children | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693091-palace-shares-queen-camillas-emotional-letter-amid-heartbreak-for-children
+- Supporting coverage: Geo News, The News International
+- Keywords: Queen Camilla, Buckingham Palace, children books, emotional letter, literacy, Royal family | hashtags: #QueenCamilla #BuckinghamPalace #RoyalFamily #ChildrenLiteracy #GeoNews
+- Scheduled: Sun 29 Nov, 05:48 PM PKT
+- Caption:
+```
+Buckingham Palace has released an emotional letter from Queen Camilla addressing the lack of access to books for disadvantaged children.
+
+Buckingham Palace has shared an emotional letter from Queen Camilla focused on disadvantaged children lacking access to books. As King Charles met with Prince Harry, Queen Camilla highlighted how missing out on literature impacts children's lives and lifelong opportunities.
+
+بکنگھم محل نے ملکہ کمیلا کا ایک جذباتی خط شیئر کیا ہے جو محروم بچوں کو کتابوں تک رسائی نہ ملنے کے بارے میں ہے۔ جب شاہ چارلس نے شہزادہ ہیری سے ملاقات کی، تو ملکہ کمیلا نے اس بات پر روشنی ڈالی کہ ادب سے محرومی بچوں کی زندگیوں اور مواقع کو کیسے متاثر کرتی ہے۔
 
 First reported by Geo News
 
-#ShehbazSharif #PakistanEconomy #NationalUnity #Islamabad
+#QueenCamilla #BuckinghamPalace #RoyalFamily #ChildrenLiteracy #GeoNews
 ```
 
-### Karachi traffic update: key road closures and alternative routes issued  [NORMAL]
-- Poster: کراچی میں ٹریفک کی صورتحال اور متبادل راستوں کا اعلان / Karachi traffic update: closures and routes | category other
-- Alternative headline: Karachi traffic police announce route diversions and closures for commuters
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/karachi-traffic-update-for-nov-29 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/karachi-traffic-update-for-nov-29
-- Supporting coverage: ARY News
-- Keywords: Karachi traffic, road closures, alternative routes, traffic police, Shahrah-e-Faisal | hashtags: #KarachiTraffic #TrafficUpdate #Karachi #ARYNews
-- Scheduled: Sun 29 Nov, 05:22 PM PKT
-- Caption:
-```
-Karachi traffic police have issued key road closures and alternative routes for commuters across the city.
-
-Karachi traffic police have released updates regarding road closures near Bismillah Roundabout, Sarawan Hotel, and Rex Centre, directing commuters toward alternative routes. Citizens traveling to the airport or arriving from Hyderabad have been advised to use Shahrah-e-Faisal.
-
-کراچی ٹریفک پولیس نے بسم اللہ چوک، ساروان ہوٹل اور ریکس سینٹر کے قریب سڑکوں کی بندش اور متبادل راستوں کے حوالے سے اپ ڈیٹ جاری کی ہے۔ ہوائی اڈے جانے والے یا حیدرآباد سے آنے والے مسافروں کو شاہراہ فیصل استعمال کرنے کا مشورہ دیا گیا ہے۔
-
-First reported by ARY News
-
-#KarachiTraffic #TrafficUpdate #Karachi #ARYNews
-```
-
-- Indian outlets blocked this run: 0 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 18 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 26
+- News posts published today: 19 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -226,7 +153,7 @@ First reported by ARY News
 - [published] normal | Exports to China remain at just 0.1% of its $3 trillion imports | Sun 29 Nov, 08:45 AM PKT
 - [published] normal | Iran reportedly used Starlink in attacks against US forces, Washington | Sun 29 Nov, 09:45 AM PKT
 - [published] normal | Iran Army Reports US Drone Strike On Fishing Boat | Sun 29 Nov, 11:34 AM PKT
-- [queued] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
+- [published] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
 - [queued] normal | Division Persists In Sindh Assembly Over Demand For New Provinces | Sun 29 Nov, 11:54 AM PKT
 - [queued] normal | Three Killed, Six Injured In Karachi Northern Bypass Collision | Sun 29 Nov, 12:04 PM PKT
 - [queued] normal | Pedro Pascal Breaks Down Recalling Mother's Tragic Death | Sun 29 Nov, 12:14 PM PKT
@@ -254,12 +181,14 @@ First reported by ARY News
 - [queued] normal | Bangladeshi journalists visit Dunya Media Group head office in Lahore | Sun 29 Nov, 05:02 PM PKT
 - [queued] normal | PM Shehbaz urges national unity and tough choices to beat debt | Sun 29 Nov, 05:12 PM PKT
 - [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
+- [queued] normal | Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested | Sun 29 Nov, 05:38 PM PKT
+- [queued] normal | Queen Camilla Shares Emotional Letter Highlighting Children's Lack of  | Sun 29 Nov, 05:48 PM PKT
 
 ## Publishing this run
-- Published 'Iran Army Reports US Drone Strike On Fishing Boat'.
+- Published 'Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6237 | output tokens: 2761
+- Calls: 3 | prompt tokens: 3563 | output tokens: 1092
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
