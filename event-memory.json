@@ -204807,7 +204807,579 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c2fa3bbb682e4dfc37922166",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:08:18+00:00",
+      "last_update": "2026-11-29T05:42:50+00:00",
+      "event": "Iran army reports US drone strike on fishing boat, one missing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "army",
+        "boat",
+        "dawn",
+        "drone",
+        "fishing",
+        "iran",
+        "missing",
+        "one",
+        "reports",
+        "strike"
+      ],
+      "source_excerpt": "Iran army reports US drone strike on fishing boat, one missing Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5",
+          "published_at": "2026-11-29T05:08:18+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueA?oc=5",
+          "published_at": "2026-11-29T05:26:15+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGRUcWMtaGVhZ3lFejNRTUZEN1NGOFJzS25SM0xscHpNRzZPWXpwTXY2bXhhOXlwYWtkbDRjVGhiNmJYc3ZwMm9ob2VHYVctRDVpNDQ5c1NnMkZYRTBRYzFfR0FaclJiYVppVTJENlphemw1c0pGeU44YWFKVXpDOUNnMnI4TmxGRkg0LTNjRmZkMVRXU1Jv?oc=5",
+          "published_at": "2026-11-29T05:42:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1f4c96ec2d36f1521addcb0",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:44:10+00:00",
+      "last_update": "2026-11-29T06:12:46+00:00",
+      "event": "Roads around Karachi's Fawara Chowk closed due to nationalist parties' rally",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "around",
+        "chowk",
+        "closed",
+        "dawn",
+        "due",
+        "fawara",
+        "karachi",
+        "nationalist",
+        "parties",
+        "rally",
+        "roads"
+      ],
+      "source_excerpt": "Roads around Karachi's Fawara Chowk closed due to nationalist parties' rally Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5",
+          "published_at": "2026-11-29T05:44:10+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047872/roads-around-karachis-fawara-chowk-closed-due-to-nationalist-partys-planned-rally",
+          "published_at": "2026-11-29T06:12:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8f84b6ff34f661b20fc9c5b4",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T06:07:11+00:00",
+      "last_update": "2026-11-29T06:08:11+00:00",
+      "event": "Earthquake, multiple aftershocks rattle Los Angeles; plane forced to abort landing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abort",
+        "aftershocks",
+        "airliner",
+        "airport",
+        "and",
+        "angeles",
+        "area",
+        "beach",
+        "california",
+        "centred",
+        "city",
+        "coast",
+        "earthquake",
+        "forced",
+        "forcing",
+        "geological",
+        "landing",
+        "los",
+        "magnitude",
+        "manhattan",
+        "multiple",
+        "near",
+        "off",
+        "plane",
+        "quake",
+        "rattle",
+        "rattling",
+        "reported",
+        "saturday",
+        "southern",
+        "struck",
+        "survey",
+        "the",
+        "was",
+        "windows"
+      ],
+      "source_excerpt": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city’s airport. The quake was centred off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
+          "published_at": "2026-11-29T06:07:11+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/earthquake-aftershocks-rattle-los-angeles",
+          "published_at": "2026-11-29T06:08:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
+        "publisher_url": "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0412deef0b04b86888f157f",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:15:00+00:00",
+      "last_update": "2026-11-29T05:15:00+00:00",
+      "event": "Sunil Grover earns standing ovation for Piyush Mishra impression",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "earns",
+        "for",
+        "grover",
+        "impression",
+        "mishra",
+        "ovation",
+        "piyush",
+        "samaa",
+        "standing",
+        "sunil"
+      ],
+      "source_excerpt": "Sunil Grover earns standing ovation for Piyush Mishra impression samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdl9Lc1cza2VxRGVxZm1VODc3c1FNVWVhd3N2bmNVcDk4Q1E3T29mVXBXNVRyRXVBMzlIWHdqVHJvT1lqMzBGdENhdXd1ZVZvTUZRRkFiLXI3VVhISk5kY3JJY0lZaGhGYkVBRUpJa2VEYkxZckxkVVZqd1l6dWRtekxlTzJMRkthd0NDT0JOV2JJbUwwVEg3eG12Q1Q?oc=5",
+          "published_at": "2026-11-29T05:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdl9Lc1cza2VxRGVxZm1VODc3c1FNVWVhd3N2bmNVcDk4Q1E3T29mVXBXNVRyRXVBMzlIWHdqVHJvT1lqMzBGdENhdXd1ZVZvTUZRRkFiLXI3VVhISk5kY3JJY0lZaGhGYkVBRUpJa2VEYkxZckxkVVZqd1l6dWRtekxlTzJMRkthd0NDT0JOV2JJbUwwVEg3eG12Q1Q?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35e1615eac5e7d0b1b601c52",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:27:44+00:00",
+      "last_update": "2026-11-29T05:27:44+00:00",
+      "event": "Atif Aslam recreates Nusrat’s magic with 'Dhurandhar 2' qawwali in Dubai",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aslam",
+        "atif",
+        "dhurandhar",
+        "dubai",
+        "magic",
+        "nusrat",
+        "qawwali",
+        "recreates",
+        "samaa",
+        "with"
+      ],
+      "source_excerpt": "Atif Aslam recreates Nusrat’s magic with 'Dhurandhar 2' qawwali in Dubai samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzQ4c3BVUnNmVTNLVGVOYnRHU3NTVFRkN2x1LUVXWXowMU0wM2xpTW02M1RyQ3FibXpicHVqZ2NGZW1wWG1VT1AtX1VSam1oc3lMckR2N3JBSW9xaG9GWTVWalAya2JVY19PTG5lQmptUkRUTnR1WjZnbl8ycGt2Nm9oeHFXTWl1bmJuQjFDd3EzREpjbVRfZzlIWmFWLW1vZ3ZZRw?oc=5",
+          "published_at": "2026-11-29T05:27:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzQ4c3BVUnNmVTNLVGVOYnRHU3NTVFRkN2x1LUVXWXowMU0wM2xpTW02M1RyQ3FibXpicHVqZ2NGZW1wWG1VT1AtX1VSam1oc3lMckR2N3JBSW9xaG9GWTVWalAya2JVY19PTG5lQmptUkRUTnR1WjZnbl8ycGt2Nm9oeHFXTWl1bmJuQjFDd3EzREpjbVRfZzlIWmFWLW1vZ3ZZRw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2597ad9b477829bba4118448",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:15:29+00:00",
+      "last_update": "2026-11-29T05:15:29+00:00",
+      "event": "Ali Zafar announces new album ‘ROG’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "album",
+        "ali",
+        "announces",
+        "new",
+        "rog",
+        "samaa",
+        "zafar"
+      ],
+      "source_excerpt": "Ali Zafar announces new album ‘ROG’ samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZk9pQ0V1U1liWEJOUER4WVZKRG5uLTdOZjRjTkg5QWt1MjZuN0lpd2xIUWV4NGJidFhJTks3akktZFJ4bHpCcFZWbzFGaUFCOTA2UjZybVpiNzh6ZnV1Tm5PcmF4TmVfWV9LTXpCaDlGQ00?oc=5",
+          "published_at": "2026-11-29T05:15:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZk9pQ0V1U1liWEJOUER4WVZKRG5uLTdOZjRjTkg5QWt1MjZuN0lpd2xIUWV4NGJidFhJTks3akktZFJ4bHpCcFZWbzFGaUFCOTA2UjZybVpiNzh6ZnV1Tm5PcmF4TmVfWV9LTXpCaDlGQ00?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a2c2520cca5fc07d4558dd2d",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:00:01+00:00",
+      "last_update": "2026-11-29T05:00:01+00:00",
+      "event": "Broken record: Aviation milestone, unfriendly neighbour and mourning an empire",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "aviation",
+        "broken",
+        "dawn",
+        "empire",
+        "milestone",
+        "mourning",
+        "neighbour",
+        "record",
+        "unfriendly"
+      ],
+      "source_excerpt": "Broken record: Aviation milestone, unfriendly neighbour and mourning an empire Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHFWLWtRbkcwNXh5ZThxTnVOVDN5dTNXempUSDZoeGF6RHZ0bUltbHhjeHhsZDZfUWVXWGxkd2RMeVh4MGlYcFBnd2VlamZYQnZybVpkVlZNelVoWUE1NXBmRUp6N3M4M081OFo1aWxpUkxCalBWVnRXUEdzRVgtSzBfSmhfTldjMmJNU1ZaM1JMZjViQU9kUmhwNHhxekxBSklidkFfMURzbS1TdHhV?oc=5",
+          "published_at": "2026-11-29T05:00:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHFWLWtRbkcwNXh5ZThxTnVOVDN5dTNXempUSDZoeGF6RHZ0bUltbHhjeHhsZDZfUWVXWGxkd2RMeVh4MGlYcFBnd2VlamZYQnZybVpkVlZNelVoWUE1NXBmRUp6N3M4M081OFo1aWxpUkxCalBWVnRXUEdzRVgtSzBfSmhfTldjMmJNU1ZaM1JMZjViQU9kUmhwNHhxekxBSklidkFfMURzbS1TdHhV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0848c585a1b074595ccf434",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:29:00+00:00",
+      "last_update": "2026-11-29T05:29:00+00:00",
+      "event": "JoJo Siwa's ex Kath Ebbs sparks frenzy with new video after Chris Hughes split",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "boyfriend",
+        "called",
+        "chris",
+        "contestant",
+        "cryptic",
+        "dating",
+        "ebbs",
+        "former",
+        "frenzy",
+        "from",
+        "had",
+        "half",
+        "has",
+        "her",
+        "hughes",
+        "internet",
+        "island",
+        "jojo",
+        "kath",
+        "love",
+        "new",
+        "now",
+        "reported",
+        "reportedly",
+        "romance",
+        "siwa",
+        "sources",
+        "sparked",
+        "sparks",
+        "split",
+        "the",
+        "their",
+        "time",
+        "video",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "JoJo, 23, and former 'Love Island' contestant Chris, 33, had called time on their romance after a year and a half of dating, sources reported JoJo Siwa has reportedly split from her boyfriend Chris Hughes, and now her ex Kath Ebbs has sparked frenzy on the internet with a cryptic...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693078-j",
+          "published_at": "2026-11-29T05:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693078-j",
+        "publisher_url": "https://www.geo.tv/latest/693078-j",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2937f350896a4ec234646a03",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T04:38:00+00:00",
+      "last_update": "2026-11-29T04:38:00+00:00",
+      "event": "Culture of inclusion",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acpkhiofficial",
+        "are",
+        "arts",
+        "but",
+        "choreographed",
+        "clouds",
+        "council",
+        "culture",
+        "dance",
+        "dark",
+        "during",
+        "feel",
+        "festival",
+        "gathered",
+        "girls",
+        "have",
+        "horizon",
+        "inclusion",
+        "instagram",
+        "karachi",
+        "may",
+        "pakistan",
+        "perform",
+        "political",
+        "published",
+        "stage",
+        "still",
+        "sunday",
+        "the",
+        "these",
+        "when",
+        "words",
+        "world"
+      ],
+      "source_excerpt": "Girls perform a choreographed dance on stage during the World Culture Festival at the Pakistan Arts Council in Karachi.— Instagram/acpkhiofficial When these words are published on Sunday, dark clouds may have gathered on Karachi’s political horizon. But I still feel...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693075-culture-of-inclusion",
+          "published_at": "2026-11-29T04:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693075-culture-of-inclusion",
+        "publisher_url": "https://www.geo.tv/latest/693075-culture-of-inclusion",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "16bc3f52e081ac96a252072d",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T05:56:00+00:00",
+      "last_update": "2026-11-29T05:56:00+00:00",
+      "event": "Prince William, Prince Harry reunion possible after major loss? Truth exposed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "exposed",
+        "geo",
+        "harry",
+        "loss",
+        "major",
+        "news",
+        "possible",
+        "prince",
+        "reunion",
+        "truth",
+        "william"
+      ],
+      "source_excerpt": "Prince William, Prince Harry reunion possible after major loss? Truth exposed Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOblpEclRucy1UVGpCZFk0OHdERUI0dlhJd3JTZ3lNQjNobUdlN0Rqd0N2emhOblF6am9BN0d1WXlVaUtaTVM0cGt3Z0EyQ3laZXdfSjNocE5TUjVyamVSWFl6QkJsVEozNDcwUkg0NDFWWHpfb0tEMExSLWV5d042V2t6YmJJQVlEVDJ1blZ6b2Z0WWxidzhFTXFSLVNLVU43SkNBQk11UXRDSFVS?oc=5",
+          "published_at": "2026-11-29T05:56:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693083-prince-william-prince-harry-reunion-possible-after-major-loss-truth-exposed",
+          "published_at": "2026-11-29T05:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOblpEclRucy1UVGpCZFk0OHdERUI0dlhJd3JTZ3lNQjNobUdlN0Rqd0N2emhOblF6am9BN0d1WXlVaUtaTVM0cGt3Z0EyQ3laZXdfSjNocE5TUjVyamVSWFl6QkJsVEozNDcwUkg0NDFWWHpfb0tEMExSLWV5d042V2t6YmJJQVlEVDJ1blZ6b2Z0WWxidzhFTXFSLVNLVU43SkNBQk11UXRDSFVS?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "096345da25b863f81cc83e12",
+      "remembered_at": "2026-11-29T06:34:30.498811+00:00",
+      "event_date": "2026-11-29T06:21:49+00:00",
+      "last_update": "2026-11-29T06:21:49+00:00",
+      "event": "Problematic internet use affects over 10% of global population",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affects",
+        "global",
+        "internet",
+        "over",
+        "population",
+        "problematic",
+        "samaa",
+        "use"
+      ],
+      "source_excerpt": "Problematic internet use affects over 10% of global population samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdXlfbFNIa0VYOGVGTUdRM3FaNlI0UmNRcW5uN2pRbGMyMVZIMzViMmdXWUctMHR6TWc0VFpMcllZUjFEaDBkRDVLbFhMdGUxM25XNmlleDBjN0U0ekNyOGx2aUlrdldiLTVkREJVRFJwZzlBcktlZnlxX21RZTYtUU5iV2VRM0hmbnRuem5QSkc1cHk5VzZ4WQ?oc=5",
+          "published_at": "2026-11-29T06:21:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdXlfbFNIa0VYOGVGTUdRM3FaNlI0UmNRcW5uN2pRbGMyMVZIMzViMmdXWUctMHR6TWc0VFpMcllZUjFEaDBkRDVLbFhMdGUxM25XNmlleDBjN0U0ekNyOGx2aUlrdldiLTVkREJVRFJwZzlBcktlZnlxX21RZTYtUU5iV2VRM0hmbnRuem5QSkc1cHk5VzZ4WQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-29T05:38:03.010740+00:00"
+  "updated_at": "2026-11-29T06:34:30.498811+00:00"
 }

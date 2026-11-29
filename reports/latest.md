@@ -1,10 +1,10 @@
-# News Hub report - Sun 29 Nov, 10:38 AM PKT
+# News Hub report - Sun 29 Nov, 11:34 AM PKT
 
 ## Collection
-- New items this run: 23 | items in rolling pool: 232
-- Unique story clusters: 197 (duplicates merged: 35)
-- Clusters dropped as already published/queued: 25; unchanged since last analysis: 7
-- Items per outlet: Geo News 7, samaa tv 4, Al Jazeera 3, Dawn 2, Dunya News 2, The News International 1, ARY News 1, The Express Tribune 1, The New York Times 1, i24NEWS 1, Dawn Pakistan 0, Dawn Latest 0
+- New items this run: 41 | items in rolling pool: 262
+- Unique story clusters: 222 (duplicates merged: 40)
+- Clusters dropped as already published/queued: 16; unchanged since last analysis: 15
+- Items per outlet: UrduPoint 19, Geo News 3, ARY News 3, Dawn 2, Dawn Latest 2, X 2, samaa tv 1, Dawn Pakistan 1, Al Jazeera 1, GSMArena 1, BBC Business 1, TechJuice 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,30 +24,139 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 111/120 | empty: 4 | failed: 4 | malformed/partial: 6
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: Dawn Pakistan | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Latest | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: UrduPoint | HTTP/status=200 | entries=100 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: GSMArena | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-- Indian outlets blocked this run: 2 items
+### Iran Army Reports US Drone Strike On Fishing Boat  [NORMAL]
+- Poster: ایرانی فوج کا دعویٰ: امریکی ڈرون حملے میں ماہی گیروں کی کشتی نشانہ، ایک شخص لاپتہ / US drone strike hits fishing boat, one missing: Iran | category world
+- Alternative headline: Fishing boat hit by US drone off Sirik, one missing
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZXbmlRdjJ0SmtnRm1NRW9YbmVwSjZYYWRBbmlRbUE2c3hWak56VHlKMGw2elMtMEM0YWl5Y2RXZW9TaE1JMEVYZk5MT2pVRzRGdWRBOERzdDQzQzN2Z2MxTDZ3eWNtWUFXU2RrRUozUG1KaEw4UHdmTkdmMjZxaFZqUHlQOF8tWWp2cFQ0TW1tTmN5ZW0zbVNqYw?oc=5
+- Supporting coverage: Dawn, Al Jazeera, Anadolu Ajansı
+- Keywords: US drone strike, Iran, fishing boat, missing, drone, military | hashtags: #Iran #US #DroneStrike #WorldNews #MiddleEast
+- Scheduled: Sun 29 Nov, 11:34 AM PKT
+- Caption:
+```
+The Iranian army has reported that a US drone strike targeted a fishing boat, leaving one person missing.
+
+The Iranian army reported a US drone strike on a fishing boat, resulting in one person missing. The incident has added to regional tensions, drawing wide coverage from international news outlets.
+
+ایرانی فوج نے اطلاع دی ہے کہ ایک امریکی ڈرون حملے میں ماہی گیروں کی کشتی کو نشانہ بنایا گیا جس کے نتیجے میں ایک شخص لاپتہ ہو گیا۔
+
+First reported by Dawn
+
+#Iran #US #DroneStrike #WorldNews #MiddleEast
+```
+
+### Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally  [NORMAL]
+- Poster: کراچی: قوم پرست جماعتوں کے جلسے کے باعث فوارہ چوک کے اطراف کی سڑکیں بند / Roads around Fawara Chowk closed for rally | category politics
+- Alternative headline: Traffic diverted as nationalist parties stage rally near Fawara Chowk
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01pd3VVc05CNWZwZW9sX2tOM3hUMG9EUElnZ181cmFrejh4X0FFU0N4Q0R3WmkxTWNlUmliNi0yTmNnS01uTHZBSUtyZURKb3cwaWt2amxNTXZ3YTRTcGtCSGRHNFR1VEYwV2lnVVZ2NE05NXJWUk8zM2poYmQwaW1kSzRzSlhoUmRiZkMzMGlOdUxhLVgyUVRIRFRsYnA0Z2JLbDhZaGFKYnM3?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Karachi rally, Fawara Chowk, roads closed, nationalist parties, traffic, Karachi | hashtags: #Karachi #TrafficUpdate #FawaraChowk #Pakistan #Rally
+- Scheduled: Sun 29 Nov, 11:44 AM PKT
+- Caption:
+```
+Traffic arrangements have been altered in Karachi as roads around Fawara Chowk are closed due to a nationalist parties' rally.
+
+Roads surrounding Karachi's Fawara Chowk have been closed to traffic due to a planned rally by nationalist parties. Citizens have been advised to use alternative routes to avoid inconvenience.
+
+کراچی میں قوم پرست جماعتوں کے طے شدہ جلسے کے باعث فوارہ چوک کے گردونواح کی سڑکیں ٹریفک کے لیے بند کر دی گئی ہیں۔
+
+First reported by Dawn
+
+#Karachi #TrafficUpdate #FawaraChowk #Pakistan #Rally
+```
+
+### Division Persists In Sindh Assembly Over Demand For New Provinces  [NORMAL]
+- Poster: سندھ اسمبلی میں نئے صوبوں کے مطالبے پر تقسیم برقرار / Division in Sindh Assembly over new provinces | category politics
+- Alternative headline: Sindh Assembly remains divided over calls for new provinces
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQckVxbUVPRXFtQ2tEbGhtNkpOcnc0cXkzOHNMS0J6MFVNdjF0aFlWOHNyR2lVa2Y5YmhteHJCdGRQNHZXMld4VzZVOUFXVm5hMU1JbW1qWFFRNDZTV0dpZkFXS1YyZDh3S3R1RXpSRWNSMVROVWtMZm1tekZsTFJQeDlrb05saEhJY0lwS283QmE?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: new provinces, Sindh Assembly, political division, provinces, Pakistan, politics | hashtags: #SindhAssembly #NewProvinces #PakistaniPolitics #Sindh #News
+- Scheduled: Sun 29 Nov, 11:54 AM PKT
+- Caption:
+```
+Political division continues to persist within the Sindh Assembly over ongoing demands for the creation of new provinces.
+
+Lawmakers in the Sindh Assembly remain sharply divided over the contentious demand for new provinces. The issue continues to spark intense debate among different political factions within the legislature.
+
+سندھ اسمبلی میں نئے صوبوں کے مطالبے پر قانون سازوں کے درمیان سیاسی تقسیم بدستور برقرار ہے اور اس معاملے پر گرما گرم بحث جاری ہے۔
+
+First reported by Dawn
+
+#SindhAssembly #NewProvinces #PakistaniPolitics #Sindh #News
+```
+
+### Three Killed, Six Injured In Karachi Northern Bypass Collision  [NORMAL]
+- Poster: کراچی: نادرن بائ پاس پر ٹریلر اور بس میں تصادم، 3 افراد جاں بحق، 6 زخمی / Three killed, six hurt in Karachi bypass crash | category disaster
+- Alternative headline: Trailer and bus crash on Karachi Northern Bypass leaves three dead
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047800/three-killed-six-hurt-in-trailer-bus-collision-on-northern-bypass-karachi
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Karachi accident, Northern Bypass, trailer bus collision, dead, injured, Surjani Town | hashtags: #Karachi #Accident #NorthernBypass #BreakingNews #Pakistan
+- Scheduled: Sun 29 Nov, 12:04 PM PKT
+- Caption:
+```
+At least three people were killed and six others injured in a collision between a trailer and a bus in Karachi.
+
+Three persons were killed and six others injured when a trailer collided with a bus on the Northern Bypass near Zero Point in Karachi. Police attributed the fatal accident to reckless driving, and the injured were shifted to Abbasi Shaheed Hospital in serious condition.
+
+کراچی میں نادرن بائ پاس پر زیرو پوائنٹ کے قریب ٹریلر اور بس کے تصادم کے نتیجے میں ۳ افراد جاں بحق اور ۶ زخمی ہو گئے۔ لاشوں اور زخمیوں کو عباسی شہید اسپتال منتقل کر دیا گیا ہے۔
+
+First reported by Dawn Pakistan
+
+#Karachi #Accident #NorthernBypass #BreakingNews #Pakistan
+```
+
+### Pedro Pascal Breaks Down Recalling Mother's Tragic Death  [NORMAL]
+- Poster: پیڈرو پاسکل والدہ کی خودکشی کا ذکر کرتے ہوئے انٹرویو میں آبدیدہ ہو گئے / Pedro Pascal breaks down recalling mother's death | category lifestyle
+- Alternative headline: Pedro Pascal in tears during emotional interview about mother
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVJTQmFjZ0ZwYk1mVjVXZEJja2ladzREeklWUEZTb0lDSnJFd0lrNFlzN01kdS1pcmVRaFdjSl9PR1duVjdGb0JCQUpuSFJXalFTckNXS051OUs1NGlNX2pQZXk2SlJua2xaSnZlZmJmWnZqTFZRM2ItWllRekU4R1dKbTNtYkdQczRhdTJoQXRRVjNqT2ZGeHJHVUlFS19iRlVfVmVXUmRQWnFqX0V1UUl6TFJsRDgtZjhya196SGIxSGVk0gHEAUFVX3lxTE9hUlNCYWNnRnBiTWZWNVdkQmNraVp3NER6SVZQRlNvSUNKckV3SWs0WXM3TWR1LWlyZVFoV2NKX09HV25WN0ZvQkJBSm5IUldqUVNyQ1dLTnU5SzU0aU1falBleTZKUm5rbFpKdmVmYmZadmpMVlEzYi1aWVF6RThHV0ptM21iR1BzNGF1MmhBdFFWM2pPZkZ4ckdVSUVLX2JGVV9WZVdSZFBacWpfRXVRSXpMUmxEOC1mOHJrX3pIYjFIZWQ?oc=5
+- Supporting coverage: The News International, Geo News
+- Keywords: Pedro Pascal, mother, death, interview, emotional, actor | hashtags: #PedroPascal #Interview #Entertainment #CelebrityNews #MentalHealth
+- Scheduled: Sun 29 Nov, 12:14 PM PKT
+- Caption:
+```
+Actor Pedro Pascal broke down in an emotional interview while recalling his mother's tragic death by suicide.
+
+Actor Pedro Pascal became visibly emotional and broke down while recalling the tragic death of his mother by suicide, reflecting on the profound impact it left on him 26 years later.
+
+اداکار پیڈرو پاسکل اپنی والدہ کی خودکشی سے ہونے والی وفات کا ۲۶ سال بعد ذکر کرتے ہوئے ایک انٹرویو کے دوران آبدیدہ ہو گئے۔
+
+First reported by The News International
+
+#PedroPascal #Interview #Entertainment #CelebrityNews #MentalHealth
+```
+
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 12 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 12
+- News posts published today: 13 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 15
 
 ## Queue status
-- [needs_review] normal | Saudi-led coalition reports Houthi projectile strike on Jazan port | Thu 26 Nov, 04:25 AM PKT
-- [needs_review] normal | Malen and Roma hold injury-hit PSG to 2-2 draw | Thu 26 Nov, 04:35 AM PKT
-- [needs_review] normal | Deadly truck fire is latest of Egypt’s transport disasters | Thu 26 Nov, 04:45 AM PKT
-- [needs_review] normal | Long waits for ADHD and autism assessments called a tragedy | Thu 26 Nov, 04:55 AM PKT
-- [needs_review] normal | Images from Earth's asteroid defence test reveal new crater | Thu 26 Nov, 05:05 AM PKT
 - [needs_review] normal | US grants SpaceX approval to deploy 1 million space data centres | Thu 26 Nov, 05:31 AM PKT
 - [needs_review] normal | A meeting with Democrats over healthcare? Trump says he’s open to it | Thu 26 Nov, 05:41 AM PKT
 - [needs_review] normal | Houthis target Saudi Arabia’s Red Sea ports as regional strikes escala | Thu 26 Nov, 05:51 AM PKT
@@ -59,7 +168,6 @@
 - [needs_review] normal | Pakistan and China Set Sights on New Gas and Mining Projects | Thu 26 Nov, 08:02 AM PKT
 - [needs_review] normal | Qatari firm expresses interest in agricultural investment in Pakistan | Thu 26 Nov, 09:05 AM PKT
 - [needs_review] normal | Lahore High Court seeks police report on Maulana Fazl's confinement | Thu 26 Nov, 09:15 AM PKT
-- [published] normal | PPP expresses serious concern over the ongoing situation in Balochista | Thu 26 Nov, 11:05 AM PKT
 - [needs_review] normal | Trump and NATO chief urge Russia to avoid expanding the Ukraine war | Thu 26 Nov, 11:15 AM PKT
 - [needs_review] normal | Security forces eliminate 12 terrorists during intelligence-based oper | Thu 26 Nov, 11:25 AM PKT
 - [needs_review] normal | Tajik ambassador shares nostalgic memories of Karachi from the 1990s | Thu 26 Nov, 11:35 AM PKT
@@ -321,10 +429,10 @@
 - [needs_review] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
 - [needs_review] normal | Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War | Sun 29 Nov, 05:02 AM PKT
 - [published] normal | Lazio Eyes Serie A Title After Win at Torino | Sun 29 Nov, 05:12 AM PKT
-- [queued] normal | PSG Extends Ligue 1 Lead as Sima Scores Five for Lens | Sun 29 Nov, 05:22 AM PKT
+- [needs_review] normal | PSG Extends Ligue 1 Lead as Sima Scores Five for Lens | Sun 29 Nov, 05:22 AM PKT
 - [needs_review] normal | Health Authorities Investigate E.coli Outbreak Linked to Nursery | Sun 29 Nov, 05:32 AM PKT
 - [needs_review] normal | Can Edwin Sifuna turn his rising political popularity into a president | Sun 29 Nov, 07:25 AM PKT
-- [queued] normal | Daily political cartoon captures latest developments on November 29, 2 | Sun 29 Nov, 07:35 AM PKT
+- [published] normal | Daily political cartoon captures latest developments on November 29, 2 | Sun 29 Nov, 07:35 AM PKT
 - [needs_review] normal | Can the United States regain its lost influence in the Sahel region? | Sun 29 Nov, 07:45 AM PKT
 - [needs_review] normal | Pilot ordered to abort landing as earthquake shakes Los Angeles airpor | Sun 29 Nov, 07:55 AM PKT
 - [needs_review] normal | Australia's Labor party suffers a stunning landslide defeat in Victori | Sun 29 Nov, 08:05 AM PKT
@@ -341,15 +449,19 @@
 - [queued] normal | Peshawar police claim breakthrough in identifying killers of Nadra off | Sun 29 Nov, 10:05 AM PKT
 - [queued] normal | Rawalpindi SHO and SI arrested for extorting Rs4m from drug trafficker | Sun 29 Nov, 10:15 AM PKT
 - [queued] normal | Stakeholders fear new Sindh medical council may disrupt nationwide doc | Sun 29 Nov, 10:25 AM PKT
+- [queued] normal | Iran Army Reports US Drone Strike On Fishing Boat | Sun 29 Nov, 11:34 AM PKT
+- [queued] normal | Karachi: Roads Around Fawara Chowk Closed For Nationalist Rally | Sun 29 Nov, 11:44 AM PKT
+- [queued] normal | Division Persists In Sindh Assembly Over Demand For New Provinces | Sun 29 Nov, 11:54 AM PKT
+- [queued] normal | Three Killed, Six Injured In Karachi Northern Bypass Collision | Sun 29 Nov, 12:04 PM PKT
+- [queued] normal | Pedro Pascal Breaks Down Recalling Mother's Tragic Death | Sun 29 Nov, 12:14 PM PKT
 
 ## Publishing this run
-- Published 'Lazio Eyes Serie A Title After Win at Torino'.
+- Published 'Daily political cartoon captures latest developments on November 29, 2026.'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6386 | output tokens: 2956
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
+- Calls: 2 | prompt tokens: 7918 | output tokens: 3240
+- Errors: 1
+  - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
