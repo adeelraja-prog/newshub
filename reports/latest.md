@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 04:08 AM PKT
+# News Hub report - Mon 30 Nov, 04:56 AM PKT
 
 ## Collection
-- New items this run: 14 | items in rolling pool: 230
-- Unique story clusters: 198 (duplicates merged: 32)
-- Clusters dropped as already published/queued: 28; unchanged since last analysis: 4
-- Items per outlet: Geo News 4, Engadget 3, Dawn Latest 2, Dawn 1, Al Jazeera 1, The Express Tribune 1, Dunya News 1, Anadolu Ajansı 1, Express News TV Search 0
+- New items this run: 14 | items in rolling pool: 216
+- Unique story clusters: 187 (duplicates merged: 29)
+- Clusters dropped as already published/queued: 28; unchanged since last analysis: 6
+- Items per outlet: Al Jazeera 3, Dawn Latest 2, The Express Tribune 2, The Jerusalem Post 2, Dawn 1, Geo News 1, BBC 1, BBC Science 1, Anadolu Ajansı 1, Political and Court Breaking Desk 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,114 +24,164 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 2 | failed: 1 | malformed/partial: 2
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: ARY News | HTTP/status=200 | entries=47 | malformed=True
-- ATTENTION: Express News TV Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Engadget | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Raphinha Hat-Trick Drives Barcelona to Massive Win Over Deportivo  [NORMAL]
-- Poster: رافিনহা کی شاندار ہیٹ ٹرک، بارسلونا نے Deportivo کو روند ڈالا / Raphinha Hat-Trick Inspires Barca Win | category sports
-- Alternative headline: La Liga Leaders Barca Rout Deportivo Thanks to Raphinha Hat-Trick
+### Senate panel investigates massive Rs400b tax evasion scandal  [NORMAL]
+- Poster: سিনেٹ کمیٹی کی چار سو ارب روپے کی ٹیکس چوری پر تحقیقات / Senate panel investigates Rs400b tax evasion | category politics
+- Alternative headline: Senate committee takes up inquiry into Rs400 billion tax evasion
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNT3prSFc2RW9ZUHM3djhnODJMMHZiLThqaVUxejQwVGRaNnVuRzR6akFYalVnWF9SeFRPb1BfUUhPSmNtWVJLQTY1eE9Bc0g0bG1KOWZrdlZ6YXBRRTV0RWhocnU3N0IzN3ZZb1JDaFV3ZkFTUkM1MkMwY1p3cFd6QzZETzZSQUQ1WlNOMkNaVGYyOXJXZS1yN25EVWRVUQ?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Raphinha, Barcelona, La Liga, Deportivo, hat-trick, football | hashtags: #Raphinha #Barcelona #LaLiga #Football #Barca
-- Scheduled: Mon 30 Nov, 04:10 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOLU84WFE3VHdiQ0JsTklOSUFFX0JZM2tpalY4S3ZSNVJjUnh2Rzl4MVprYThmQmVXamVRVWx1aEt3aDZyTUwzSU95bTFLYUpKak0teWMwU1lPZWEyODR6ZE5GQUJwN1dtQjczRjVpSE9WUUVnZUhoblNkN3I4eHhHZdIBiAFBVV95cUxQQml4RENFclE2Umc2dEFJWXlFeEZSdEpaLW8xcFJCLWJTb3VJc2hVWkRzdUVLOFlBZklWQ3paME5Xd0QzcWhBX0FPZlNnajkwLU9DTmUyTnVyOEpOYlY0Zm1Ea2p2UndBWWV3OHlSaHZ0XzBwbHlieG5INE1vRjVhU19JbnZLY05I?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOLU84WFE3VHdiQ0JsTklOSUFFX0JZM2tpalY4S3ZSNVJjUnh2Rzl4MVprYThmQmVXamVRVWx1aEt3aDZyTUwzSU95bTFLYUpKak0teWMwU1lPZWEyODR6ZE5GQUJwN1dtQjczRjVpSE9WUUVnZUhoblNkN3I4eHhHZdIBiAFBVV95cUxQQml4RENFclE2Umc2dEFJWXlFeEZSdEpaLW8xcFJCLWJTb3VJc2hVWkRzdUVLOFlBZklWQ3paME5Xd0QzcWhBX0FPZlNnajkwLU9DTmUyTnVyOEpOYlY0Zm1Ea2p2UndBWWV3OHlSaHZ0XzBwbHlieG5INE1vRjVhU19JbnZLY05I?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: tax evasion, Senate panel, investigation, Rs400b, Parliament, tax fraud | hashtags: #Senate #TaxEvasion #Pakistan #Economy
+- Scheduled: Mon 30 Nov, 04:56 AM PKT
 - Caption:
 ```
-La Liga leaders Barcelona secured a commanding victory over Deportivo, powered by an exceptional hat-trick from star player Raphinha.
+A parliamentary committee has launched an inquiry into a staggering Rs400 billion tax evasion case.
 
-Barcelona solidified their position at the top of the La Liga standings with a resounding victory over Deportivo, spearheaded by a brilliant hat-trick from Raphinha. The commanding performance highlights the team's strong form in the ongoing Spanish league campaign.
+A Senate panel has initiated an official inquiry into a reported Rs400 billion tax evasion scandal. The committee is reviewing the details surrounding the massive financial discrepancy to determine accountability and plug loopholes in the system.
 
-بارسلونا نے رافنহা کی شاندار ہیٹ ٹرک کی بدولت Deportivo کے خلاف زبردست فتح حاصل کرکے لا لیگا میں اپنی پوزیشن مزید مضبوط کر لی ہے۔ یہ شاندار کارکردگی ہسپانوی لیگ میں ٹیم کی بہترین فارم کو ظاہر کرتی ہے۔
+سিনেٹ کی ایک کمیٹی نے چار سو ارب روپے کی مبینہ ٹیکس چوری کے اسکینڈل پر باضابطہ تحقیقات شروع کر دی ہیں۔ کمیٹی مالیاتی گڑبڑ کی تفصیلات کا جائزہ لے رہی ہے۔
 
-First reported by Dawn.
+First reported by The Express Tribune
 
-#Raphinha #Barcelona #LaLiga #Football #Barca
+#Senate #TaxEvasion #Pakistan #Economy
 ```
 
-### Karachi Traffic Restored on Several Roads After Nationalist Party Rally  [NORMAL]
-- Poster: کراچی میں سیاسی جلسے کے بعد بند راستے کھول دیے گئے / Karachi Roads Reopened After Rally | category politics
-- Alternative headline: Multiple Roads Reopen in Karachi Following STP Political Gathering
+### First Pakistani astronaut Zeeshan Ali returns safely to Earth  [NORMAL]
+- Poster: پہلا پاکستانی خلا باز محمد ذیشان علی کامیابی سے زمین پر واپس پہنچ گیا / Pakistani astronaut Zeeshan Ali safely returns to Earth | category other
+- Alternative headline: Pakistani astronaut completes historic space mission and returns home
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally
-- Supporting coverage: Dawn Pakistan
-- Keywords: Karachi traffic, rally, Saddar, road closure, STP, Police | hashtags: #Karachi #TrafficUpdate #STP #Pakistan #RoadClosure
-- Scheduled: Mon 30 Nov, 04:20 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth
+- Supporting coverage: Reuters, Geo News, Geo News, Dawn, Dawn Latest, samaa tv
+- Keywords: Pakistani astronaut, Zeeshan Ali, Shenzhou-23, space mission, China, Tiangong | hashtags: #ZeeshanAli #SpaceMission #Pakistan #China
+- Scheduled: Mon 30 Nov, 05:06 AM PKT
 - Caption:
 ```
-Karachi Traffic Police confirmed the reopening of key roads after a nationalist party concluded its rally in the city.
+Pakistan's first astronaut Wing Commander Muhammad Zeeshan Ali has safely returned to Earth after a historic five-day mission.
 
-Karachi Traffic Police reported that several major roads, including sections of MA Jinnah Road and Shahrah-i-Quaideen, were reopened by midnight following the conclusion of a nationalist party's rally. However, certain areas remained closed due to ongoing political activities and security measures.
+Pakistan’s first astronaut, Wing Commander Muhammad Zeeshan Ali, has safely returned to Earth following a historic five-day mission aboard China’s Tiangong space station. The return capsule landed at the Dongfeng Landing Site, where medical checks confirmed the crew's good health.
 
-کراچی ٹریفک پولیس نے بتایا کہ قوم پرست جماعت کے جلسے کے اختتام کے بعد ایم اے جناح روڈ اور شاہراہ قائدین کے حصوں سمیت کئی اہم سڑکیں آدھی رات کو کھول دی گئیں۔ تاہم، سیاسی سرگرمیوں اور سیکیورٹی اقدامات کی وجہ سے کچھ علاقے اب بھی بند ہیں۔
+پاکستان کے پہلے خلا باز ونگ کمانڈر محمد ذیشان علی چین کے تیانگونگ خلائی اسٹیشن پر پانچ روزہ تاریخی مشن مکمل کرنے کے بعد بحفاظت زمین پر واپس پہنچ گئے ہیں۔
 
-First reported by Dawn Pakistan.
+First reported by Geo News
 
-#Karachi #TrafficUpdate #STP #Pakistan #RoadClosure
+#ZeeshanAli #SpaceMission #Pakistan #China
 ```
 
-### Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale  [NORMAL]
-- Poster: میگن مارکل کے برانڈ نے تہوار کے موقع پر بڑی چھوٹ کا اعلان کر دیا / Meghan's Brand Offers Festive Discount | category lifestyle
-- Alternative headline: As Ever Introduces Sitewide Discount Ahead of Christmas Shopping Rush
+### Como stuns 10-man Juventus as Roma climbs to second in Serie A  [NORMAL]
+- Poster: کومو نے یوভেন্টوس کو شکست دی جبکہ روما سیری اے میں دوسرے نمبر پر پہنچ گئی / Como stuns Juventus as Roma rises in Serie A | category sports
+- Alternative headline: Roma thrashes Monza and Como defeats Juventus in Serie A action
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race
-- Supporting coverage: Geo News
-- Keywords: Meghan Markle, As Ever, discount, festive shopping, lifestyle brand | hashtags: #MeghanMarkle #AsEver #FestiveShopping #Lifestyle #Discount
-- Scheduled: Mon 30 Nov, 04:30 AM PKT
-- Caption:
-```
-Meghan Markle’s lifestyle brand has introduced a 25% sitewide discount to attract shoppers during the competitive festive season.
-
-Meghan Markle’s lifestyle brand, As Ever, has launched a 25% sitewide discount as part of its promotional strategy during the festive shopping season. While aiming to boost sales in a crowded market, the frequent discounts have sparked discussions among commentators regarding market competition.
-
-میگن مارکل کے لائف اسٹائل برانڈ 'ایز ایور' نے تہوار کے سیزن میں خریداروں کو راغب کرنے کے لیے پوری ویب سائٹ پر 25 فیصد رعایت کا اعلان کیا ہے۔ بازار کے شدید مسابقتی ماحول میں فروخت بڑھانے کے اس اقدام پر مبصرین نے مختلف تبصرے بھی کیے ہیں۔
-
-First reported by Geo News.
-
-#MeghanMarkle #AsEver #FestiveShopping #Lifestyle #Discount
-```
-
-### Arsenal and Manchester City Play Out Controversial 2-2 Draw in EPL  [NORMAL]
-- Poster: آرسنل اور مانچسٹر سٹی کا میچ ڈرا، لیورپول کو بھی برتری نہ مل سکی / Arsenal and City Draw in EPL Thriller | category sports
-- Alternative headline: Title Rivals Arsenal and City Share Points After Late VAR Drama
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048021/arsenal-and-city-share-spoils-in-controversial-draw-as-liverpool-held-by-everton-brighton-lose-at-home-in-epl
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048026/como-punish-juventus-as-soule-double-powers-roma-in-serie-a | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048026/como-punish-juventus-as-soule-double-powers-roma-in-serie-a
 - Supporting coverage: Dawn Latest
-- Keywords: Premier League, Arsenal, Manchester City, Liverpool, Everton, draw | hashtags: #EPL #Arsenal #ManCity #PremierLeague #Football
-- Scheduled: Mon 30 Nov, 04:40 AM PKT
+- Keywords: Serie A, Como, Juventus, Roma, football, Monza | hashtags: #SerieA #Juventus #ASRoma #Football
+- Scheduled: Mon 30 Nov, 05:16 AM PKT
 - Caption:
 ```
-Arsenal maintained their Premier League lead after a dramatic 2-2 draw against title rivals Manchester City, marred by late VAR decisions.
+Como secured a dominant 3-0 victory over 10-man Juventus, while AS Roma thrashed Monza to move second in Serie A.
 
-Arsenal retained a six-point lead at the top of the Premier League following a tense 2-2 draw with Manchester City, featuring a late VAR penalty decision. Elsewhere, Liverpool drew 1-1 with Everton in the Merseyside derby, while Brighton suffered a home defeat to Newcastle United.
+Como crushed 10-man Juventus 3-0 in Serie A after an early red card for Randal Kolo Muani, lifting Como to fourth place. Meanwhile, AS Roma climbed to second with a 4-0 win over Monza, and Napoli was held to a draw by Sassuolo.
 
-ٹائٹل کے حریف مانچسٹر سٹی کے خلاف سنسنی خیز 2-2 سے میچ برابر ہونے کے بعد آرسنل نے پریمیئر لیگ میں اپنی چھ پوائنٹس کی برتری برقرار رکھی ہے۔ دریں اثنا، لیورپول نے ایورٹن کے خلاف ڈرا کھیلا جبکہ برائٹن کو نیوکاسل کے ہاتھوں شکست کا سامنا کرنا پڑا۔
+کومو نے سیری اے کے میچ میں دس کھلاڑیوں پر مشتمل یوভেন্টوس کو تین صفر سے شکست دے دی، جبکہ روما نے مونزا کو ہرا کر دوسری پوزیشن حاصل کر لی۔
 
-First reported by Dawn Latest.
+First reported by Dawn Latest
 
-#EPL #Arsenal #ManCity #PremierLeague #Football
+#SerieA #Juventus #ASRoma #Football
 ```
 
-- Indian outlets blocked this run: 0 items
+### Dortmund misses chance to extend Bundesliga lead after Leverkusen defeat  [NORMAL]
+- Poster: لیورکوسن کے ہاتھوں شکست، ڈর্ٹمنڈ بنڈسلیگا میں برتری مستحکم کرنے کا موقع گنوا بیٹھا / Dortmund misses Bundesliga lead chance after Leverkusen defeat | category sports
+- Alternative headline: Leverkusen hands Dortmund defeat, halting Bundesliga title momentum
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxNY3pCNS1OVFBkUU9rekExX0pDV3U2N21nRXVrbExTU1FUaVdhaEtjZHdFRkFrVWlzVUVQUXdkTUdBcGRZd3VWaXhkcDJqVmZaVXlSMldSQVNNWGwxTVhsYjIwTXJHTDktSU8yZFV0V1N6SklJSmJVSDRqa1hrczFWMHpHcUdoWkZEWEM1dXRGbkhuOEp4NWFaTXNqRXhBNW15OE5nLVBn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxNY3pCNS1OVFBkUU9rekExX0pDV3U2N21nRXVrbExTU1FUaVdhaEtjZHdFRkFrVWlzVUVQUXdkTUdBcGRZd3VWaXhkcDJqVmZaVXlSMldSQVNNWGwxTVhsYjIwTXJHTDktSU8yZFV0V1N6SklJSmJVSDRqa1hrczFWMHpHcUdoWkZEWEM1dXRGbkhuOEp4NWFaTXNqRXhBNW15OE5nLVBn?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Bundesliga, Dortmund, Leverkusen, football, defeat, german league | hashtags: #Bundesliga #Dortmund #Leverkusen #Football
+- Scheduled: Mon 30 Nov, 05:26 AM PKT
+- Caption:
+```
+Borussia Dortmund squandered an opportunity to extend their lead at the top of the Bundesliga standings following a defeat against Leverkusen.
+
+Borussia Dortmund failed to capitalize on their position at the top of the Bundesliga standings, suffering a defeat against Leverkusen that kept the title race tightly contested.
+
+بروسیا ڈর্ٹمنڈ لیورکوسن کے خلاف شکست کے بعد بنڈسلیگا میں اپنی برتری کو مزید مستحکم کرنے کا موقع گنوا بیٹھا ہے۔
+
+First reported by Dawn
+
+#Bundesliga #Dortmund #Leverkusen #Football
+```
+
+### Pakistan ranks sixth globally on the measles burden league table  [NORMAL]
+- Poster: پاکستان خسرہ کے عالمی کیسز میں چھٹے نمبر پر پہنچ گیا / Pakistan ranks sixth globally in measles cases | category health
+- Alternative headline: Report places Pakistan sixth worldwide in measles cases
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXlTNjFlLUUxTll1bU5vTDBlWkRBem4zNWpPeDNuNmdFOUpiYTBDRGI3V1pwdHdReW5KQ2xzalJ3YWc5VE02QUZtVGVtS01uU0RzUnc3VUdrYTVBZUQ5V3AtbFhVbENGbjlRY3ZwdzRPLVhGeWhHMlprMXBQVV85TS130gGKAUFVX3lxTFA5bEIwcE9hWWIzNTlXcjlOVDlyRV9iQ01uLWVfd0hFQlBiekRwS3JScTZqZE1DT2s4NXo5QmdMLV81NVVXVW5xOTNOcWtwempFcHFWeHdoNW9NU2E5ZGFCeHZwNUUtNENaVThzUEFPXzhrS2R0X3JjUFY4aW9IdGNXNTBHSjNMbzA2UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXlTNjFlLUUxTll1bU5vTDBlWkRBem4zNWpPeDNuNmdFOUpiYTBDRGI3V1pwdHdReW5KQ2xzalJ3YWc5VE02QUZtVGVtS01uU0RzUnc3VUdrYTVBZUQ5V3AtbFhVbENGbjlRY3ZwdzRPLVhGeWhHMlprMXBQVV85TS130gGKAUFVX3lxTFA5bEIwcE9hWWIzNTlXcjlOVDlyRV9iQ01uLWVfd0hFQlBiekRwS3JScTZqZE1DT2s4NXo5QmdMLV81NVVXVW5xOTNOcWtwempFcHFWeHdoNW9NU2E5ZGFCeHZwNUUtNENaVThzUEFPXzhrS2R0X3JjUFY4aW9IdGNXNTBHSjNMbzA2UQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: measles, Pakistan, global health, disease outbreak, vaccination, health league | hashtags: #Measles #PublicHealth #Pakistan #Health
+- Scheduled: Mon 30 Nov, 05:36 AM PKT
+- Caption:
+```
+A recent assessment places Pakistan sixth globally in the international measles league.
+
+Pakistan has been ranked sixth globally in the measles league table, highlighting ongoing public health challenges regarding disease control and vaccination coverage across the country despite a general decline in global deaths.
+
+پاکستان کو خسرہ کی عالمی درجہ بندی میں چھٹے نمبر پر رکھا گیا ہے، جو ملک میں حفاظتی ٹیکوں کی کوریج اور بیماری پر قابو پانے کے چیلنجز کو ظاہر کرتا ہے۔
+
+First reported by The Express Tribune
+
+#Measles #PublicHealth #Pakistan #Health
+```
+
+### Judi Dench opens up about her iconic role as 'M' in James Bond  [NORMAL]
+- Poster: مشہور اداکارہ جوڈی ڈینچ کا جیمز بانڈ میں 'ایم' کا کردار نبھانے پر اظہارِ خیال / Judi Dench reflects on playing M in James Bond | category lifestyle
+- Alternative headline: Legendary actress Judi Dench reflects on playing M in James Bond
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6S3hUY1pObUFiN3lQUllWclRhV3V5TGh0cGM2dUVjQU5HaHVBSW9md1Fhcll1SmNaOENoRFd6VzVJc1JTSlNqdjcyaHNwV2ltSHJ2NkZXM3J0allINmE5MTlNcTlQQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6S3hUY1pObUFiN3lQUllWclRhV3V5TGh0cGM2dUVjQU5HaHVBSW9md1Fhcll1SmNaOENoRFd6VzVJc1JTSlNqdjcyaHNwV2ltSHJ2NkZXM3J0allINmE5MTlNcTlQQQ?oc=5
+- Supporting coverage: Geo News, Geo News
+- Keywords: Judi Dench, James Bond, M, actress, cinema, interview | hashtags: #JudiDench #JamesBond #Cinema #Hollywood
+- Scheduled: Mon 30 Nov, 05:46 AM PKT
+- Caption:
+```
+Veteran actress Judi Dench has reflected on her memorable tenure playing the spymaster 'M' in the James Bond film franchise.
+
+Acclaimed actress Judi Dench has shared her reflections on playing the iconic character 'M' in the James Bond series, discussing her experiences and the impact of the role on her legendary cinematic career.
+
+معروف اداکارہ جوڈی ڈینچ نے جیمز بانڈ فلمی سلسلے میں 'ایم' کا یادگار کردار نبھانے کے اپنے تجربات پر روشنی ڈالی ہے۔
+
+First reported by Geo News
+
+#JudiDench #JamesBond #Cinema #Hollywood
+```
+
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 25
+- News posts published today: 6 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -213,11 +263,8 @@ First reported by Dawn Latest.
 - [published] normal | Iran's supreme leader orders intelligence ministry overhaul | Sun 29 Nov, 08:15 PM PKT
 - [published] normal | PIA Plans Largest Aircraft Order in Pakistan's History | Sun 29 Nov, 09:15 PM PKT
 - [published] normal | Karachi's Lines Area tense after clash between STP and MQM workers | Sun 29 Nov, 10:19 PM PKT
-- [queued] normal | China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins re | Sun 29 Nov, 10:29 PM PKT
-- [queued] normal | Rising flour prices add to Punjab's escalating cost-of-living crisis | Sun 29 Nov, 10:39 PM PKT
-- [queued] normal | ISPR chief discusses national security and unity with IBA Karachi stud | Sun 29 Nov, 10:49 PM PKT
 - [published] promo | [YouTube] PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZA | Sun 29 Nov, 11:09 PM PKT
-- [queued] normal | JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital | Sun 29 Nov, 11:09 PM PKT
+- [published] normal | JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital | Sun 29 Nov, 11:09 PM PKT
 - [queued] normal | Sri Lanka A Edges Past Pakistan Shaheens in Asia Cup Thriller | Sun 29 Nov, 11:19 PM PKT
 - [queued] normal | Ahsan Iqbal: China’s Space Mission Selection Marks New Chapter | Sun 29 Nov, 11:29 PM PKT
 - [queued] normal | The Rock Hints At In-Ring Retirement After WWE Survivor Series | Sun 29 Nov, 11:39 PM PKT
@@ -239,15 +286,24 @@ First reported by Dawn Latest.
 - [queued] normal | Karachi Traffic Restored on Several Roads After Nationalist Party Rall | Mon 30 Nov, 04:20 AM PKT
 - [queued] normal | Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale | Mon 30 Nov, 04:30 AM PKT
 - [queued] normal | Arsenal and Manchester City Play Out Controversial 2-2 Draw in EPL | Mon 30 Nov, 04:40 AM PKT
+- [queued] normal | Senate panel investigates massive Rs400b tax evasion scandal | Mon 30 Nov, 04:56 AM PKT
+- [queued] normal | First Pakistani astronaut Zeeshan Ali returns safely to Earth | Mon 30 Nov, 05:06 AM PKT
+- [queued] normal | Como stuns 10-man Juventus as Roma climbs to second in Serie A | Mon 30 Nov, 05:16 AM PKT
+- [queued] normal | Dortmund misses chance to extend Bundesliga lead after Leverkusen defe | Mon 30 Nov, 05:26 AM PKT
+- [queued] normal | Pakistan ranks sixth globally on the measles burden league table | Mon 30 Nov, 05:36 AM PKT
+- [queued] normal | Judi Dench opens up about her iconic role as 'M' in James Bond | Mon 30 Nov, 05:46 AM PKT
 
 ## Publishing this run
-- Published 'Karachi's Lines Area tense after clash between STP and MQM workers'.
+- Published 'JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6283 | output tokens: 3180
+- Calls: 3 | prompt tokens: 7202 | output tokens: 3001
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+    "message": "This model is currently experiencing high demand. Spi
