@@ -28,6 +28,7 @@ import controversy as controversy_desk
 import editorial_quality as eq
 import editorial_policy as ep
 import youtube_promo as yt
+import social_promos as sp
 from sources import SOURCES, TRUSTED_PUBLISHERS
 
 try:
@@ -1531,13 +1532,19 @@ def write_posts(stories, size=8):
 
 
 def youtube_step(state, queue, t0):
-    """Queue only newly uploaded channel videos; first run seeds history without backfill."""
-    info = {"checked": 0, "new": [], "errors": [], "seeded": 0}
+    """Check the official channel feeds every eight hours; never backfill old uploads."""
+    info = {"checked": 0, "new": [], "errors": [], "seeded": 0, "skipped": False}
+    last_check = state.get("yt_last_checked")
+    if valid_timestamp(last_check) and t0 - parse(last_check) < timedelta(hours=8):
+        info["skipped"] = True
+        return info
     try:
         videos, errors = yt.fetch_videos(UA)
     except Exception as exc:
         videos, errors = [], [str(exc)]
     info["errors"], info["checked"] = errors, len(videos)
+    if not errors:
+        state["yt_last_checked"] = iso(t0)
     recent = [v for v in videos if v.get("channel") == "Adeel Raja"]
     recent.sort(key=lambda v: v["ts"].timestamp() if v.get("ts") else 0, reverse=True)
     if recent:
@@ -1582,6 +1589,31 @@ def youtube_step(state, queue, t0):
         queued.add(qid)
         info["new"].append(video)
     print(f"[youtube] checked {info['checked']} feed entries; queued {len(info['new'])} new uploads")
+    return info
+
+
+def social_promotions_step(state, queue, t0):
+    """Poll X, Instagram and TikTok on their configured intervals and queue link posts."""
+    info = sp.poll_social(state, t0)
+    existing = {str(item.get("qid")) for item in queue.get("items", [])}
+    for post in info.get("new", []):
+        qid = "social-" + post["platform"] + "-" + str(post["id"])
+        if qid in existing:
+            continue
+        queue["items"].append({
+            "qid": qid, "type": "social_link", "source_platform": post["platform"],
+            "status": "queued", "priority": "promo", "created": iso(t0),
+            "not_before": iso(t0), "attempts": 0, "caption": sp.promo_caption(post),
+            "category": post["platform"], "headline": "[{}] {}".format(
+                post["platform"].upper(), post.get("title") or "New Adeel Raja post"),
+            "title": post.get("title") or "", "link": post["url"], "tokens": [],
+            "source_name": "Adeel Raja " + post["platform"].upper(),
+            "meta": {"scores": {"composite": 100}, "source_platform": post["platform"],
+                     "source_post_id": str(post["id"]), "source_created_at": post.get("created_at", "")}
+        })
+        existing.add(qid)
+    print(f"[social] checked={info.get('checked', {})}; new links queued={len(info.get('new', []))}; "
+          f"seeded={info.get('seeded', {})}; skipped={info.get('skipped', [])}; errors={info.get('errors', [])}")
     return info
 
 
@@ -1866,9 +1898,9 @@ def persist_publish_claim():
 
 def publish_one(queue, state, item, t0):
     """Publish a news poster or native YouTube link post, then persist confirmation."""
-    is_youtube = item.get("type") == "youtube"
+    is_link_item = item.get("type") in ("youtube", "social_link")
     path = None
-    if not is_youtube:
+    if not is_link_item:
         try:
             path = make_poster(item, t0.astimezone(PKT).strftime("%Y%m%d-%H%M"))
         except Exception as ex:
@@ -1905,7 +1937,7 @@ def publish_one(queue, state, item, t0):
         return False
 
     try:
-        fb_id = str(post_facebook_link(item["link"], item["caption"]) if is_youtube else post_facebook(path, item["caption"]))
+        fb_id = str(post_facebook_link(item["link"], item["caption"]) if is_link_item else post_facebook(path, item["caption"]))
     except requests.HTTPError as ex:
         status_code = getattr(getattr(ex, "response", None), "status_code", 0)
         item["facebook_error"] = str(ex)[:500]
@@ -1995,7 +2027,17 @@ def build_report(info):
     yt_info = info.get("youtube") or {}
     if yt_info:
         L += ["## YouTube channel promotions",
-              f"- Feed entries checked: {yt_info.get('checked', 0)} | new uploads queued: {len(yt_info.get('new', []))} | first-run seeded: {yt_info.get('seeded', 0)}"]
+              f"- Feed entries checked: {yt_info.get('checked', 0)} | new uploads queued: {len(yt_info.get('new', []))} | first-run seeded: {yt_info.get('seeded', 0)} | skipped by 8-hour interval: {yt_info.get('skipped', False)}"]
+        for video in yt_info.get("new", []):
+            L.append(f"- {video.get('channel')}: {video.get('title')} | {video.get('link')}")
+        for warning in yt_info.get("errors", [])[:5]:
+            L.append(f"- Feed warning: {warning[:160]}")
+        L.append("")
+    if info.get("social"):
+        si = info["social"]
+        L += ["## Social profile link monitoring (not posters)",
+              f"- New links queued: {len(si.get('new', []))} | checked: {si.get('checked', {})} | first-run seeded: {si.get('seeded', {})}",
+              f"- Skipped by interval: {si.get('skipped', [])} | errors / missing API credentials: {si.get('errors', [])}", ""]
         for video in yt_info.get("new", []):
             L.append(f"- {video.get('channel')}: {video.get('title')} | {video.get('link')}")
         for warning in yt_info.get("errors", [])[:5]:
@@ -2066,11 +2108,10 @@ def recent_published_history(state, t0):
 
 def main():
     t0 = now()
-    if DRY_RUN:
-        # Preview artifacts must contain only posters produced by this run, never stale files.
-        os.makedirs(POSTER_DIR, exist_ok=True)
-        for old_poster in glob.glob(f"{POSTER_DIR}/*.jpg"):
-            os.remove(old_poster)
+    # Every run starts with an empty output folder so audit artifacts contain only fresh posters.
+    os.makedirs(POSTER_DIR, exist_ok=True)
+    for old_poster in glob.glob(f"{POSTER_DIR}/*.jpg"):
+        os.remove(old_poster)
     state = load_json(STATE_FILE, {})
     # A single malformed persisted collection/timestamp must not stop the entire newsroom.
     for key in ("pool", "history", "published", "editorial_review"):
@@ -2121,14 +2162,14 @@ def main():
             row["not_before"] = iso(t0)
             row["status"] = "needs_review"
             row["review_reason"] = "Invalid scheduled timestamp; manual review required"
-        youtube_item = row.get("type") == "youtube"
+        link_item = row.get("type") in ("youtube", "social_link")
         if (not row.get("headline") or not row.get("caption") or
-                (not youtube_item and not isinstance(row.get("poster"), dict)) or
-                (youtube_item and not row.get("link"))):
+                (not link_item and not isinstance(row.get("poster"), dict)) or
+                (link_item and not row.get("link"))):
             row["status"] = "needs_review"
             row["review_reason"] = "Incomplete queue record; manual review required"
             row.setdefault("needs_review_at", iso(t0))
-        elif not youtube_item and row.get("status") == "queued" and not has_urdu_script((row.get("poster") or {}).get("ur", "")):
+        elif not link_item and row.get("status") == "queued" and not has_urdu_script((row.get("poster") or {}).get("ur", "")):
             row["status"] = "needs_review"
             row["needs_review_at"] = iso(t0)
             row["review_reason"] = "Legacy English-only poster quarantined: Urdu-script headline is missing; regenerate before publishing."
@@ -2151,6 +2192,7 @@ def main():
     # rolling pool of recent items so clusters keep their full coverage between runs
     new_items, stats = collect_new(state)
     youtube_info = youtube_step(state, queue, t0)
+    social_info = social_promotions_step(state, queue, t0)
     pool = [p for p in state.get("pool", [])
             if isinstance(p, dict) and p.get("id") and p.get("source") and p.get("kind")
             and p.get("title") and p.get("link") and valid_timestamp(p.get("ts"))
@@ -2497,8 +2539,8 @@ def main():
     if item is None:
         info["publish_note"] = f"No post published: {why}."
     elif DRY_RUN:
-        if item.get("type") == "youtube":
-            info["publish_note"] = f"DRY RUN: would publish YouTube link '{item.get('link')}' now."
+        if item.get("type") in ("youtube", "social_link"):
+            info["publish_note"] = f"DRY RUN: would publish social link '{item.get('link')}' now."
         else:
             path = make_poster(item, "dryrun")
             info["publish_note"] = f"DRY RUN: would publish '{item['headline']}' now (poster saved: {path})."
@@ -2510,6 +2552,8 @@ def main():
         for it in info["queued_now"]:
             make_poster(it, "dryrun")
 
+    info["youtube"] = youtube_info
+    info["social"] = social_info
     report = build_report(info)
     print("\n" + report)
     report_dir = "reports" if DRY_RUN else os.path.join(STATE_DIR, "reports")
