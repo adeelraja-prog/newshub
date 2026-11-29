@@ -1,35 +1,35 @@
-# News Hub report - Sun 29 Nov, 04:15 AM PKT
+# News Hub report - Sun 29 Nov, 05:02 AM PKT
 
 ## Collection
-- New items this run: 12 | items in rolling pool: 295
-- Unique story clusters: 259 (duplicates merged: 36)
-- Clusters dropped as already published/queued: 33; unchanged since last analysis: 10
-- Items per outlet: Engadget 3, The Express Tribune 2, TechCrunch 2, Dawn Latest 1, Geo News 1, Al Jazeera 1, BBC Health 1, cwibc.co.id 1
+- New items this run: 12 | items in rolling pool: 222
+- Unique story clusters: 198 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 30; unchanged since last analysis: 9
+- Items per outlet: Dawn Latest 3, The Express Tribune 2, Engadget 2, The News International 1, BBC 1, Iran International 1, https://theins.press/en 1, Al Jazeera 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 30 | new uploads queued: 0 | first-run seeded: 0
 
 ## Top 5 most important
-- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most trending (measured signals)
-- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Top 5 most viral (editorial estimate, not measured)
-- El Nino floods hit Peru and Ecuador, forcing rescues and evacuations | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 - Investigation under way into E.coli outbreak linked to nursery | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- 'The Office' star Kate Flannery reveals Hollywood stars who gave her ‘dark energy’ | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Prince Harry, Meghan Markle change Christmas plans, will fly to California | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
-- Kelly Osbourne reveals why she ended engagement to Sid Wilson | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
+- Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown | imp 0 | trend 0 (not_assessed) | viral~0 | conf 0 | urgency 0
 
 ## Source health
 - Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
@@ -40,34 +40,106 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### El Nino Floods Leave At Least 34 Dead Across Ecuador  [NORMAL]
-- Poster: ایکواڈور میں طوفانی بارشوں اور سیلاب سے کم از کم 34 افراد ہلاک / El Nino Floods Kill 34 In Ecuador | category disaster
-- Alternative headline: Severe El Nino Floods Force Rescues And Evacuations In Ecuador
+### Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War  [NORMAL]
+- Poster: سابق صدر کے قتل کا مقدمہ منشیات کی جنگ کے زخم پھر تازہ کرے گا / Ex-President's Murder Trial Restarts Drug War Pain | category politics
+- Alternative headline: Murder Trial Against Former President Revives Pain of Drug War Victims
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Al Jazeera https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Al Jazeera https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss
-- Supporting coverage: Al Jazeera
-- Keywords: El Nino floods, Ecuador floods, natural disaster, heavy rain, Al Jazeera | hashtags: #ElNino #EcuadorFloods #Disaster #AlJazeera
-- Scheduled: Sun 29 Nov, 04:15 AM PKT
+- Original source: published_report - BBC https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC
+- Keywords: murder trial, drug war, ex-president, victims, accountability, killings | hashtags: #DrugWar #Trial #Accountability #News #BBC
+- Scheduled: Sun 29 Nov, 05:02 AM PKT
 - Caption:
 ```
-Severe El Nino floods have claimed at least 34 lives in Ecuador since August, with forecasters warning that heavy rains will continue.
+Thousands of victims may finally see accountability as a high-profile murder trial reopens painful memories of a brutal drug war.
 
-Devastating floods linked to El Nino have killed at least 34 people in Ecuador since August. Authorities and rescue teams are engaged in ongoing evacuations, while forecasters warn that heavy downpours will persist in the affected regions, exacerbating the humanitarian crisis.
+A former president's murder trial is set to reopen memories of a violent drug war, offering thousands of victims the accountability they have long been denied since the killings began.
 
-اگست سے ایکواڈور میں ایل نینو سے جڑے تباہ کن سیلاب کے نتیجے میں کم از کم 34 افراد ہلاک ہو چکے ہیں۔ حکام اور امدادی ٹیمیں نکاسی آب اور امدادی سرگرمیوں میں مصروف ہیں، جبکہ ماہرینِ موسمیات نے خبردار کیا ہے کہ متاثرہ علاقوں میں مزید شدید بارشوں کا سلسلہ جاری رہے گا۔
+سابق صدر کے خلاف قتل کا مقدمہ ایک پرتشدد منشیات کی جنگ کی یادوں کو تازہ کرنے کے لیے تیار ہے، جس سے ہزاروں متاثرین کو وہ احتساب ملے گا جس سے وہ طویل عرصے سے محروم تھے۔
 
-First reported by Al Jazeera.
+According to a BBC report
 
-#ElNino #EcuadorFloods #Disaster #AlJazeera
+#DrugWar #Trial #Accountability #News #BBC
+```
+
+### Lazio Eyes Serie A Title After Win at Torino  [NORMAL]
+- Poster: لازیو نے ٹورینو کو شکست دے کر سیری اے ٹائٹل کی دوڑ میں برتری حاصل کر لی / Lazio Beats Torino, Boosts Serie A Hopes | category sports
+- Alternative headline: Lazio Beats Torino to Maintain Momentum in Serie A Title Race
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047790/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047790/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa
+- Supporting coverage: Dawn Latest
+- Keywords: Serie A, Lazio, Inter Milan, Torino, Genoa, football | hashtags: #SerieA #Lazio #InterMilan #Football #DawnNews
+- Scheduled: Sun 29 Nov, 05:12 AM PKT
+- Caption:
+```
+Lazio's impressive Serie A title charge gathered pace with a hard-fought victory over Torino, while Inter Milan cruised past Genoa.
+
+Unbeaten Lazio maintained their Serie A title charge with a 2-1 win at Torino, while champions Inter Milan moved into second place with a commanding 4-0 victory over Genoa. Lazio now sit at 35 points, three ahead of Inter.
+
+ناقابل شکست لازو نے ٹورینو کے خلاف 2-1 کی فتح کے ساتھ اپنی سیری اے ٹائٹل کی دوڑ کو برقرار رکھا، جبکہ چیمپئن انٹر میلان نے جنوا کو 4-0 سے شکست دے کر دوسری پوزیشن حاصل کر لی۔
+
+First reported by Dawn Latest
+
+#SerieA #Lazio #InterMilan #Football #DawnNews
+```
+
+### PSG Extends Ligue 1 Lead as Sima Scores Five for Lens  [NORMAL]
+- Poster: عبداللہ سیما کے پانچ گول، پی ایس جی نے بھی لیگ ون میں برتری بڑھا دی / Sima Scores Five, PSG Extends Lead | category sports
+- Alternative headline: Abdallah Sima's Five-Goal Haul Overshadows PSG's Ligue 1 Victory
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047784/psg-extend-ligue-1-lead-but-five-goal-sima-steals-spotlight-for-lens | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047784/psg-extend-ligue-1-lead-but-five-goal-sima-steals-spotlight-for-lens
+- Supporting coverage: Dawn Latest
+- Keywords: Ligue 1, PSG, Abdallah Sima, Lens, Lorient, football | hashtags: #Ligue1 #PSG #Lens #Football #Sports
+- Scheduled: Sun 29 Nov, 05:22 AM PKT
+- Caption:
+```
+Paris Saint-Germain claimed another Ligue 1 win, but Lens striker Abdallah Sima stole the show with a stunning five-goal display.
+
+Champions Paris Saint-Germain claimed their ninth successive Ligue 1 victory to extend their lead to six points. However, headlines were stolen by Lens striker Abdallah Sima, who scored all five goals in a 5-2 win against Angers.
+
+چیمپئن پیرس سینٹ جرمین نے اپنی نویں مسلسل فتح کے ساتھ لیگ ون میں برتری چھ پوائنٹس تک بڑھا دی۔ تاہم، لینس کے اسٹرائیکر عبداللہ سیما نے انجرز کے خلاف پانچ گول کر کے تمام توجہ سمیٹ لی۔
+
+First reported by Dawn Latest
+
+#Ligue1 #PSG #Lens #Football #Sports
+```
+
+### Health Authorities Investigate E.coli Outbreak Linked to Nursery  [NORMAL]
+- Poster: نرسری سے منسلک ای کولائی انفیکشن کی وباء کی تحقیقات شروع / E.coli Outbreak Investigated at Nursery | category health
+- Alternative headline: E.coli Outbreak Linked to Southern Trust Nursery Triggers Probe
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established international newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - BBC Health https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: BBC Health https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss
+- Supporting coverage: BBC Health
+- Keywords: E.coli outbreak, nursery, Public Health Agency, STEC, health investigation, Southern Trust | hashtags: #Ecoli #HealthNews #PublicHealth #Nursery #BBC
+- Scheduled: Sun 29 Nov, 05:32 AM PKT
+- Caption:
+```
+Public health officials have launched an investigation into a contagious E.coli outbreak linked to a nursery in the Southern Health Trust area.
+
+An investigation is underway into an outbreak of Shiga toxin-producing Escherichia coli (STEC) linked to a nursery in the Southern Health Trust area. The Public Health Agency is managing the outbreak and providing guidance to parents and staff.
+
+ساؤتھ ہرلتھ ٹرسٹ کے علاقے میں ایک نرسری سے جڑے ای کولائی (STEC) کی وباء کی تحقیقات شروع کر دی گئی ہیں۔ پبلک ہیلتھ ایجنسی صورتحال کو سنبھال رہی ہے اور والدین کو احتیاطی تدابیر بتا رہی ہے۔
+
+According to a BBC Health report
+
+#Ecoli #HealthNews #PublicHealth #Nursery #BBC
 ```
 
 - Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 6 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
+- News posts published today: 7 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 27
 
 ## Queue status
 - [needs_review] normal | Sporting Lisbon vs Manchester United: UEFA Champions League live | Thu 26 Nov, 01:10 AM PKT
@@ -333,11 +405,11 @@ First reported by Al Jazeera.
 - [needs_review] normal | Swinney insists Scotland's NHS is safe despite hospital scandal | Sat 28 Nov, 09:23 PM PKT
 - [published] normal | Two injured in Karachi building collapse due to suspected gas explosio | Sat 28 Nov, 09:33 PM PKT
 - [published] normal | Myanmar military airstrike on village school kills at least 30 people | Sat 28 Nov, 10:20 PM PKT
-- [queued] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
-- [queued] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
-- [queued] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
+- [needs_review] normal | PM Shehbaz and CDF Munir speak with Pakistani astronaut in space | Sat 28 Nov, 10:30 PM PKT
+- [needs_review] normal | Alcaraz leads Spain into Davis Cup final showdown with Italy | Sat 28 Nov, 10:40 PM PKT
+- [needs_review] normal | Video reveals aftermath of deadly airstrike at Myanmar wedding venue | Sat 28 Nov, 10:50 PM PKT
 - [published] promo | [YouTube] MAULANA FAZLUR REHMAN SECRET OPERATION | AMANULLAH AFGHANI E | Sat 28 Nov, 11:09 PM PKT
-- [queued] normal | Dozens killed as Myanmar military air strikes hit wedding and school | Sat 28 Nov, 11:09 PM PKT
+- [published] normal | Dozens killed as Myanmar military air strikes hit wedding and school | Sat 28 Nov, 11:09 PM PKT
 - [queued] normal | Israeli strike kills two Doctors Without Borders staff in Gaza | Sat 28 Nov, 11:19 PM PKT
 - [queued] normal | Alert taxi driver foils murder bid, helps police arrest suspects in La | Sat 28 Nov, 11:29 PM PKT
 - [queued] normal | Haq Nawaz Talpur wins Sindh High Court Bar Association election with 2 | Sat 28 Nov, 11:39 PM PKT
@@ -361,18 +433,22 @@ First reported by Al Jazeera.
 - [queued] normal | Two Dead As Hundreds of Migrants Reach Greek Islands in 48 Hours | Sun 29 Nov, 03:44 AM PKT
 - [queued] normal | CM Punjab Maryam Nawaz Inaugurates Cardiac Cath Lab in Chakwal | Sun 29 Nov, 03:54 AM PKT
 - [queued] normal | El Nino Floods Leave At Least 34 Dead Across Ecuador | Sun 29 Nov, 04:15 AM PKT
+- [queued] normal | Ex-President's Murder Trial Set to Reopen Scars of Violent Drug War | Sun 29 Nov, 05:02 AM PKT
+- [queued] normal | Lazio Eyes Serie A Title After Win at Torino | Sun 29 Nov, 05:12 AM PKT
+- [queued] normal | PSG Extends Ligue 1 Lead as Sima Scores Five for Lens | Sun 29 Nov, 05:22 AM PKT
+- [queued] normal | Health Authorities Investigate E.coli Outbreak Linked to Nursery | Sun 29 Nov, 05:32 AM PKT
 
 ## Publishing this run
-- Published 'Myanmar military airstrike on village school kills at least 30 people'.
+- Published 'Dozens killed as Myanmar military air strikes hit wedding and school'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 2111 | output tokens: 556
+- Calls: 3 | prompt tokens: 4471 | output tokens: 2373
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
