@@ -1,14 +1,15 @@
-# News Hub report - Sun 29 Nov, 10:19 PM PKT
+# News Hub report - Sun 29 Nov, 11:09 PM PKT
 
 ## Collection
-- New items this run: 35 | items in rolling pool: 651
-- Unique story clusters: 532 (duplicates merged: 119)
-- Clusters dropped as already published/queued: 35; unchanged since last analysis: 8
-- Items per outlet: ARY News 4, The News International 3, Geo News 3, Al Jazeera 3, Engadget 3, samaa tv 2, Dawn 2, Reuters 2, The Verge 2, Dawn Latest 1, Jang Urdu 1, Dunya News 1
+- New items this run: 32 | items in rolling pool: 595
+- Unique story clusters: 495 (duplicates merged: 100)
+- Clusters dropped as already published/queued: 36; unchanged since last analysis: 9
+- Items per outlet: Engadget 6, Al Jazeera 4, Pakistan Today 4, samaa tv 3, The News International 2, Dawn Latest 2, ARY News 2, Dawn Pakistan 1, Geo News 1, Dawn 1, The Verge 1, TechCrunch 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZARDARI HELPLESS | https://www.youtube.com/watch?v=CKA7USMuk9I
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,114 +25,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 0 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=93 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=95 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 
 ## Selected for the queue
-### Karachi's Lines Area tense after clash between STP and MQM workers  [NORMAL]
-- Poster: کراچی کے لائنز ایریا میں تصادم کے بعد کشیدگی، پولیس اور رینجرز طلب / Tension in Karachi's Lines Area after political clash | category security
-- Alternative headline: Clash between political workers sparks heavy security deployment in Karachi
+### JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital  [NORMAL]
+- Poster: مولانا فضل الرحمٰن ہسپتال سے فارغ، ملتان رہائشگاہ منتقل / Fazl Discharged From Hospital, Taken Home | category politics
+- Alternative headline: Fazl Leaves Multan Cardiology Institute After Normal Test Results
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/clash-between-stp-and-mqm-workers-triggers-tension-in-karachis-lines-area
-- Supporting coverage: ARY News
-- Keywords: Karachi clash, Lines Area, STP, MQM, police, Rangers | hashtags: #Karachi #LinesArea #STP #MQM #BreakingNews
-- Scheduled: Sun 29 Nov, 10:19 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-being-taken-to-his-multan-residence-officials
+- Supporting coverage: Dawn Pakistan, Dawn Pakistan
+- Keywords: Maulana Fazlur Rehman, JUI-F, Multan hospital, Chaudhry Pervaiz Elahi Institute, health update | hashtags: #MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #DawnNews
+- Scheduled: Sun 29 Nov, 11:09 PM PKT
 - Caption:
 ```
-A clash between STP and MQM workers in Karachi's Lines Area left one injured and triggered a massive police and Rangers response.
+JUI-F chief Maulana Fazlur Rehman has been discharged from a Multan hospital after his medical test results came back completely normal.
 
-Tension erupted in Karachi’s Lines Area following a clash between workers of the Sindh Taraqqi Pasand Party and MQM during a returning rally. One person was injured by a stone, prompting a heavy deployment of police and Rangers. The area experienced a power blackout while law enforcement detained several individuals and engaged with protesters.
+Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan on Sunday. Officials confirmed that he underwent multiple medical tests, including a CT scan, and all results were normal before he was moved to his local residence.
 
-کراچی کے لائنز ایریا میں سندھ ترقی پسند پارٹی اور ایم کیو ایم کے کارکنوں کے درمیان تصادم کے بعد کشیدگی پھیل گئی۔ پتھر لگنے سے ایک شخص زخمی ہوگیا، جس کے بعد پولیس اور رینجرز کی بھاری نفری طلب کرلی گئی۔ علاقے میں بجلی معطل ہوگئی جبکہ قانون نافذ کرنے والے اداروں نے کئی افراد کو حتحیرا میں لے لیا۔
+جمعیت علمائے اسلام (ف) کے سربراہ مولانا فضل الرحمٰن کو اتوار کے روز ملتان کے چوہدری پرویز الٰہی انسٹی ٹیوٹ آف کارڈیالوجی سے فارغ کر دیا گیا۔ حکام نے تصدیق کی کہ ان کے طبی ٹیسٹ نارمل آنے کے بعد انہیں ان کی رہائش گاہ منتقل کر دیا گیا ہے۔
 
-First reported by ARY News
+First reported by Dawn Pakistan; also reported by Reuters
 
-#Karachi #LinesArea #STP #MQM #BreakingNews
+#MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #DawnNews
 ```
 
-### China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins return journey  [NORMAL]
-- Poster: پہلا پاکستانی خلاباز ذیشان علی چین کے خلائی اسٹیشن سے زمین کی طرف روانہ / Pakistani astronaut Zeeshan Ali begins journey back to Earth | category science
-- Alternative headline: First Pakistani astronaut Zeeshan Ali heads back to Earth from Chinese space station
+### Sri Lanka A Edges Past Pakistan Shaheens in Asia Cup Thriller  [NORMAL]
+- Poster: سری لنکا اے نے ایشیا کپ رائزنگ سٹارز فائنل جیت لیا / Sri Lanka A Wins Asia Cup Final | category sports
+- Alternative headline: Sri Lanka A Defeats Pakistan Shaheens by One Wicket in Final
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/693139-chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth
-- Supporting coverage: Reuters, Geo News, Geo News, Dawn, Dawn Latest
-- Keywords: Zeeshan Ali, Shenzhou-23, Pakistani astronaut, China space station, Tiangong | hashtags: #ZeeshanAli #PakistaniAstronaut #Space #ChinaPakistan
-- Scheduled: Sun 29 Nov, 10:29 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2047897/sri-lanka-a-restrict-pakistan-shaheens-to-216-in-asia-cup-rising-stars-final | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2047897/sri-lanka-a-restrict-pakistan-shaheens-to-216-in-asia-cup-rising-stars-final
+- Supporting coverage: Dawn Latest, Dawn, samaa tv, samaa tv
+- Keywords: Asia Cup Rising Stars, Pakistan Shaheens, Sri Lanka A, cricket final, Doha | hashtags: #PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Doha
+- Scheduled: Sun 29 Nov, 11:19 PM PKT
 - Caption:
 ```
-China's Shenzhou-23 spacecraft carrying Pakistan's first astronaut Zeeshan Ali undocked from the space station and began its return journey.
+Sri Lanka A pulled off a dramatic last-wicket victory against defending champions Pakistan Shaheens in the Asia Cup Rising Stars final.
 
-China's Shenzhou-23 spacecraft carrying three astronauts, including Pakistan's first astronaut Zeeshan Ali, undocked from the Tiangong space station to begin its journey back to Earth. Ali spent about five days aboard the station following his arrival on the Shenzhou-24 spacecraft as part of a historic joint mission.
+Sri Lanka A defeated defending champions Pakistan Shaheens by one wicket in a thrilling Asia Cup Rising Stars final at Doha on Sunday. Chasing 217, Sri Lanka reached the target in 41.3 overs. Earlier, Pakistan Shaheens posted 216 for nine with Shahzaib Khan top-scoring with 60 runs.
 
-چین کا شینزو-23 خلائی جہاز، جس میں پاکستان کے پہلے خلا باز ذیشان علی سمیت تین خلا باز سوار ہیں، تیانگونگ خلائی اسٹیشن سے زمین کی طرف واپس روانہ ہوگیا ہے۔ ذیشان علی نے شینزو-24 کے ذریعے تاریخی مشن کے تحت خلائی اسٹیشن پر تقریباً پانچ دن گزارے۔
+سری لنکا اے نے اتوار کو دوحہ میں کھیلے گئے ایشیا کپ رائزنگ سٹارز کے فائنل میں دفاعی چیمپئن پاکستان شاہینز کو ایک وکٹ سے شکست دے دی۔ پاکستان نے پہلے کھیلتے ہوئے 216 رنز بنائے، جس کے جواب میں سری لنکا نے مطلوبہ ہدف آخری وکٹ پر پورا کیا۔
 
-First reported by Reuters and Geo News
+First reported by Dawn Latest
 
-#ZeeshanAli #PakistaniAstronaut #Space #ChinaPakistan
+#PakistanShaheens #SriLankaA #AsiaCupRisingStars #Cricket #Doha
 ```
 
-### Rising flour prices add to Punjab's escalating cost-of-living crisis  [NORMAL]
-- Poster: پنجاب میں آٹے کی بڑھتی ہوئی قیمتوں نے مہنگائی کا بحران مزید سنگین کردیا / Rising flour prices add to Punjab's cost-of-living crisis | category economy
-- Alternative headline: Cost-of-living crisis deepens in Punjab as flour prices continue to rise
+### Ahsan Iqbal: China’s Space Mission Selection Marks New Chapter  [NORMAL]
+- Poster: چین کا خلائی مشن کے لیے انتخاب نیا باب ہے: احسن اقبال / China Space Selection New Chapter: Ahsan Iqbal | category tech
+- Alternative headline: Pakistan-China Space Cooperation Enters New Era, Says Ahsan Iqbal
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJZeG5KeWtZREhTZG9yMG1uV2ZEb2w0dXBVVFhYWnJMbjJlQ0NZMG9LS2dwQzR0SE1uSFQtaEJwUlBaQWVNWk5TSjlPR2JGXzNXQnVZMnZOejRoQWVPSnNLX0JOd3dsdzlWNWt5M2xydDJWbm1VZ3lzOEQyUGlHVHpFZDE0VFNmVHhVem5vTnNEMThORTVTZ21KLXR0c0hHLTNqTnNR?oc=5
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME1vZEp3U2U0V0FrbXlKUHdrZXBqX1kyX29ER0k1NE02LXdhWDI1elUyT1dIdDEzLTMwbUx2RW41LTZDTHJxdTZvVTNVZWFOMkM4OVJWQ0gxV0pUZVh3c2ZBdzltYXE5SUtNVFh2by1SS2ZjQll0T1pQTzNaTkJ4NW1RSXJNT0tyd21SVG82MkRKTFhTaEdkZi1oSEEwMVA0X2ZsZFRiY001STBqSzM0Z1ZzQVFuTkpDR0x1OGlhTHk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME1vZEp3U2U0V0FrbXlKUHdrZXBqX1kyX29ER0k1NE02LXdhWDI1elUyT1dIdDEzLTMwbUx2RW41LTZDTHJxdTZvVTNVZWFOMkM4OVJWQ0gxV0pUZVh3c2ZBdzltYXE5SUtNVFh2by1SS2ZjQll0T1pQTzNaTkJ4NW1RSXJNT0tyd21SVG82MkRKTFhTaEdkZi1oSEEwMVA0X2ZsZFRiY001STBqSzM0Z1ZzQVFuTkpDR0x1OGlhTHk?oc=5
 - Supporting coverage: samaa tv
-- Keywords: flour prices, Punjab, cost of living, inflation, economy | hashtags: #Punjab #Inflation #CostOfLiving #Economy
-- Scheduled: Sun 29 Nov, 10:39 PM PKT
+- Keywords: Ahsan Iqbal, China space mission, Pakistan China cooperation, space program | hashtags: #AhsanIqbal #PakistanChina #SpaceMission #Technology #SamaaTV
+- Scheduled: Sun 29 Nov, 11:29 PM PKT
 - Caption:
 ```
-A fresh surge in flour prices is compounding the severe cost-of-living crisis facing residents across Punjab.
+Ahsan Iqbal has stated that China choosing Pakistan for a space mission marks a historic new chapter in bilateral cooperation.
 
-Ongoing increases in flour prices have added further pressure to the cost-of-living crisis affecting households throughout Punjab, compounding financial hardships for ordinary citizens amid broader economic challenges.
+Federal Minister Ahsan Iqbal remarked that China's selection of Pakistan for a joint space mission represents a significant milestone and opens a brand new chapter in space cooperation between the two allied nations.
 
-پنجاب بھر میں آٹے کی بڑھتی ہوئی قیمتوں نے مہنگائی کے بحران میں مزید اضافہ کردیا ہے، جس سے عام شہریوں کی مالی مشکلات اور بھی سنگین ہوتی جا رہی ہیں۔
+وفاقی وزیر احسن اقبال کا کہنا ہے کہ خلائی مشن کے لیے چین کی طرف سے پاکستان کا انتخاب دونوں ممالک کے درمیان دوستی اور تعاون میں ایک نئے باب کا آغاز ہے۔
 
 First reported by samaa tv
 
-#Punjab #Inflation #CostOfLiving #Economy
+#AhsanIqbal #PakistanChina #SpaceMission #Technology #SamaaTV
 ```
 
-### ISPR chief discusses national security and unity with IBA Karachi students  [NORMAL]
-- Poster: آئی ایس پی آر کے سربراہ کا آئی بی اے کراچی کے طلباء سے قومی سلامتی اور اتحاد پر خطاب / ISPR chief discusses national security with IBA Karachi students | category security
-- Alternative headline: DG ISPR holds special interactive session with IBA Karachi students and faculty
+### The Rock Hints At In-Ring Retirement After WWE Survivor Series  [NORMAL]
+- Poster: دی راک کا ڈبلیو ڈبلیو ای میں ریٹائرمنٹ کا اشارہ / The Rock Hints At WWE Retirement | category other
+- Alternative headline: Wrestling Legend The Rock Teases Retirement Following WWE Appearance
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHBCVHVuNzBpbEUtUHFXUHZ4OW9hNlhUVENSTUxtdDVOekt3MnFHMzhKUmppSlZWNVVzbzI5cGtycEVWamdLNENic3ZjS1dpTDAxMjZUSHBwaVdVa3JXVGVRMksxa25fVWpwcjM3LTJadm4zcmhpVi15SmtNRDdpLXVrSk5HWmRRNVQ1amUzTTk2cGFvYnYtTV9MajZvQzlzZmhwR0RRWmhabnczZEZEbTlpazc0NWpG?oc=5
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhEcU1ucTlsaTRCc2x6VXFQN0g0RFplRzhIdVNBeFRkeUJ6NmR4aXhBSEVJLVJaa3ZLbThYWS04bDRTZTJZU2hHaDhlQ3ZqTTREM2JxbGVTdWllMzhEQVE5S3ZXZ3dVTjlNQTI3bk1kV0NCWTRNWUMyeUsyNURYdUNOTmY2d2lJV1pxSWh6TXg4QzVtRnVwTWVwTjZYZ3dGcDhGcFJ4cmY?oc=5
 - Supporting coverage: samaa tv
-- Keywords: ISPR chief, IBA Karachi, national security, students, unity | hashtags: #ISPR #IBAKarachi #NationalSecurity #Pakistan
-- Scheduled: Sun 29 Nov, 10:49 PM PKT
+- Keywords: The Rock, WWE Survivor Series, wrestling retirement, Dwayne Johnson | hashtags: #TheRock #WWE #SurvivorSeries #Wrestling #SamaaTV
+- Scheduled: Sun 29 Nov, 11:39 PM PKT
 - Caption:
 ```
-The chief of ISPR engaged with students and faculty at IBA Karachi during a special session focused on national security and unity.
+Wrestling superstar The Rock has sparked retirement rumors following his latest appearance at WWE Survivor Series.
 
-The Director General of ISPR held a special interactive session with students and faculty members at IBA Karachi, discussing key topics surrounding national security, social unity, and current challenges.
+Dwayne 'The Rock' Johnson has hinted at a potential in-ring retirement following his recent high-profile appearance at the WWE Survivor Series event, catching wrestling fans worldwide by surprise.
 
-ڈی جی آئی ایس پی آر نے آئی بی اے کراچی کے طلباء اور فیکلٹی ممبران سے خصوصی سیشن میں ملاقات کی، جس میں قومی سلامتی، قومی اتحاد اور موجودہ ملکی چیلنجز پر تفصیلی گفتگو کی گئی۔
+ڈوین 'دی راک' جانسن نے ڈبلیو ڈبلیو ای سروائیور سیریز میں اپنی حالیہ پیشی کے بعد رنگ سے ریٹائرمنٹ کا اشارہ دے دیا ہے، جس سے مداحوں میں چہ مہ گوئیاں شروع ہو گئی ہیں۔
 
 First reported by samaa tv
 
-#ISPR #IBAKarachi #NationalSecurity #Pakistan
+#TheRock #WWE #SurvivorSeries #Wrestling #SamaaTV
+```
+
+### Fazlur Rehman Discharged From Multan Hospital After Medical Tests  [NORMAL]
+- Poster: مولانا فضل الرحمٰن طبی ٹیسٹ کے بعد ملتان ہسپتال سے ڈسچارج / Fazlur Rehman Discharged From Hospital | category politics
+- Alternative headline: JUI-F Chief Leaves Multan Hospital Following Routine Medical Checks
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Maulana Fazlur Rehman, JUI-F, Multan hospital, medical tests | hashtags: #MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #SamaaTV
+- Scheduled: Sun 29 Nov, 11:49 PM PKT
+- Caption:
+```
+JUI-F chief Maulana Fazlur Rehman has been discharged from a Multan hospital after undergoing necessary medical examinations.
+
+JUI-F chief Maulana Fazlur Rehman was successfully discharged from the hospital in Multan on Sunday after completing a series of medical tests, according to reports.
+
+رپورٹس کے مطابق جمعیت علمائے اسلام (ف) کے سربراہ مولانا فضل الرحمٰن کو اتوار کے روز طبی ٹیسٹ مکمل ہونے کے بعد ملتان کے ہسپتال سے فارغ کر دیا گیا۔
+
+First reported by samaa tv
+
+#MaulanaFazlurRehman #JUIF #Multan #PakistanPolitics #SamaaTV
+```
+
+### Karen Rodriguez Shares Shocking Details About 'The Hunting Wives' Casting  [NORMAL]
+- Poster: کیرن روڈریگز کا 'دی ہنٹنگ وائوز' کی کاسٹنگ پر حیرت انگیز بیان / Karen Rodriguez On The Hunting Wives Casting | category fashion
+- Alternative headline: Actress Karen Rodriguez Makes Surprising Revelation Regarding New Role
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXZ2UGQ1QnNZWFU2TnpvUjBiX3RyWnVNXy1DWFAwSDB6c2ljbVlYQkJaTWhrZ3RINktlazVCQUlYWS1rUTUxemJIU1lUb0lMZWVLenlhVUROQW50ZTlLdjdMSXFmY3M5UTZNVFZaaWYtRHRmdkZZdnJndk5oNmV3NWZBMW52UFVnTHpQc2otREx0ZFFOTnJ2eGVGRExHQUFSOGx3TjBjdnZxUkxkcWhkMnliT25EU2ZTc3fSAboBQVVfeXFMT0F2dlBkNUJzWVhVNk56b1IwYl90clp1TV8tQ1hQMEgwenNpY21ZWEJCWk1oa2d0SDZLZWs1QkFJWFkta1E1MXpiSFNZVG9JTGVlS3p5YVVETkFudGU5S3Y3TElxZmNzOVE2TVRWWmlmLUR0ZnZGWXZyZ3ZOaDZldzVmQTFudlBVZ0x6UHNqLURMdGRRTk5ydnhlRkRMR0FBUjhsd04wY3Z2cVJMZHFoZDJ5Yk9uRFNmU3N3?oc=5
+- Supporting coverage: The News International
+- Keywords: Karen Rodriguez, The Hunting Wives, casting statement, entertainment news | hashtags: #KarenRodriguez #TheHuntingWives #Entertainment #Showbiz #TheNews
+- Scheduled: Sun 29 Nov, 11:59 PM PKT
+- Caption:
+```
+Actress Karen Rodriguez has surprised fans by opening up with shocking details about how she landed her role in 'The Hunting Wives'.
+
+Actress Karen Rodriguez has made a shocking statement regarding her casting process in the upcoming project 'The Hunting Wives', drawing significant attention from entertainment circles.
+
+اداکارہ کیرن روڈریگز نے اپنے نئے پروجیکٹ 'دی ہنٹنگ وائوز' میں کاسٹنگ کے حوالے سے ایک حیرت انگیز بیان جاری کیا ہے جس نے شوبز حلقوں میں توجہ حاصل کی ہے۔
+
+First reported by The News International
+
+#KarenRodriguez #TheHuntingWives #Entertainment #Showbiz #TheNews
 ```
 
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 23 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 26
+- News posts published today: 24 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 28
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -207,10 +256,6 @@ First reported by samaa tv
 - [published] normal | Rangers arrest four from New Karachi linked to street crimes | Sun 29 Nov, 02:52 PM PKT
 - [published] normal | New provinces: Ministers speak out, but no formal consultations yet in | Sun 29 Nov, 03:32 PM PKT
 - [published] normal | Political realignments in Punjab brew amid discussions over new provin | Sun 29 Nov, 04:22 PM PKT
-- [queued] normal | PM Shehbaz says Pakistan's economy stabilising, targets 6pc GDP growth | Sun 29 Nov, 04:32 PM PKT
-- [queued] normal | Punjab minister denies JUI-F chief Fazl's alleged detention | Sun 29 Nov, 04:42 PM PKT
-- [queued] normal | Pakistan seeks tariff financing to curb electricity prices | Sun 29 Nov, 04:52 PM PKT
-- [queued] normal | Bangladeshi journalists visit Dunya Media Group head office in Lahore | Sun 29 Nov, 05:02 PM PKT
 - [queued] normal | PM Shehbaz urges national unity and tough choices to beat debt | Sun 29 Nov, 05:12 PM PKT
 - [failed] normal | Karachi traffic update: key road closures and alternative routes issue | Sun 29 Nov, 05:22 PM PKT
 - [queued] normal | Punjab Minister Clarifies Maulana Fazlur Rehman Has Not Been Arrested | Sun 29 Nov, 05:38 PM PKT
@@ -234,18 +279,24 @@ First reported by samaa tv
 - [queued] normal | China's Shenzhou-23 carrying Pakistani astronaut Zeeshan Ali begins re | Sun 29 Nov, 10:29 PM PKT
 - [queued] normal | Rising flour prices add to Punjab's escalating cost-of-living crisis | Sun 29 Nov, 10:39 PM PKT
 - [queued] normal | ISPR chief discusses national security and unity with IBA Karachi stud | Sun 29 Nov, 10:49 PM PKT
+- [published] promo | [YouTube] PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZA | Sun 29 Nov, 11:09 PM PKT
+- [queued] normal | JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital | Sun 29 Nov, 11:09 PM PKT
+- [queued] normal | Sri Lanka A Edges Past Pakistan Shaheens in Asia Cup Thriller | Sun 29 Nov, 11:19 PM PKT
+- [queued] normal | Ahsan Iqbal: China’s Space Mission Selection Marks New Chapter | Sun 29 Nov, 11:29 PM PKT
+- [queued] normal | The Rock Hints At In-Ring Retirement After WWE Survivor Series | Sun 29 Nov, 11:39 PM PKT
+- [queued] normal | Fazlur Rehman Discharged From Multan Hospital After Medical Tests | Sun 29 Nov, 11:49 PM PKT
+- [queued] normal | Karen Rodriguez Shares Shocking Details About 'The Hunting Wives' Cast | Sun 29 Nov, 11:59 PM PKT
 
 ## Publishing this run
-- Published 'Political realignments in Punjab brew amid discussions over new provinces'.
+- Published '[YouTube] PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZARDARI HELPLESS'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8668 | output tokens: 2778
-- Errors: 2
+- Calls: 6 | prompt tokens: 8941 | output tokens: 3626
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
