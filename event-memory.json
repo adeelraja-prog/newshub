@@ -216811,7 +216811,307 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b8cb8979b220a151b7da8c0",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T01:03:47+00:00",
+      "last_update": "2026-11-30T04:33:52+00:00",
+      "event": "Stakeholders seek official measures to rescue dwindling agriculture sector",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agriculture",
+        "dawn",
+        "dwindling",
+        "measures",
+        "official",
+        "rescue",
+        "sector",
+        "seek",
+        "stakeholders"
+      ],
+      "source_excerpt": "Stakeholders seek official measures to rescue dwindling agriculture sector Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHNQT1hpSGJkOGhBaUJkcFRQeU8tNWNnN2J2M05qZ1hPSHBfTlU3NmFQd1dQclhrT1FlUEZsTlBuaXNlazFtYjA1R3lTYjNCVVhvMTNQWmVuNHpfWm52OW00T3R1RTJTN3hZR2R2ck44M1ZobFVkVXB1UHVUbzlsNDZDVlYwNVpYMms5NFVIeW53enRLNTRGOFEyQ3ZGVWVOXzZwSVdoVTZZMWZQ?oc=5",
+          "published_at": "2026-11-30T01:03:47+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047995/stakeholders-seek-official-measures-to-rescue-dwindling-agriculture-sector",
+          "published_at": "2026-11-30T04:33:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHNQT1hpSGJkOGhBaUJkcFRQeU8tNWNnN2J2M05qZ1hPSHBfTlU3NmFQd1dQclhrT1FlUEZsTlBuaXNlazFtYjA1R3lTYjNCVVhvMTNQWmVuNHpfWm52OW00T3R1RTJTN3hZR2R2ck44M1ZobFVkVXB1UHVUbzlsNDZDVlYwNVpYMms5NFVIeW53enRLNTRGOFEyQ3ZGVWVOXzZwSVdoVTZZMWZQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "359df4d5a9c2fc45c566e7ba",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T01:04:56+00:00",
+      "last_update": "2026-11-30T04:08:41+00:00",
+      "event": "Man jailed over second marriage without first wife’s permission",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "first",
+        "jailed",
+        "man",
+        "marriage",
+        "over",
+        "permission",
+        "second",
+        "wife",
+        "without"
+      ],
+      "source_excerpt": "Man jailed over second marriage without first wife’s permission Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjRfeTRyMk9GV1VlMnNXQ0F2a1ZUZXR2TzJpUjRJX2NiVHlXNUUtVWkzSWI2VjAzQkVxVEVfTEJXREQ3TG5aWlJuc041TlBOUFNhS25UZW9RbTRCUXlxc2dhNE9zWU5ndWlqYlE2NmZvMm9uMXQwRXdmYjRuUS1yS2N4dU1JazV4QmhEeFEtTm5FM2QtWEtDZmpXODI?oc=5",
+          "published_at": "2026-11-30T01:04:56+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047935/kasur-man-jailed-over-second-marriage-without-first-wifes-permission",
+          "published_at": "2026-11-30T04:08:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjRfeTRyMk9GV1VlMnNXQ0F2a1ZUZXR2TzJpUjRJX2NiVHlXNUUtVWkzSWI2VjAzQkVxVEVfTEJXREQ3TG5aWlJuc041TlBOUFNhS25UZW9RbTRCUXlxc2dhNE9zWU5ndWlqYlE2NmZvMm9uMXQwRXdmYjRuUS1yS2N4dU1JazV4QmhEeFEtTm5FM2QtWEtDZmpXODI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "73747b97ec245d7fa9772522",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T01:04:45+00:00",
+      "last_update": "2026-11-30T04:49:15+00:00",
+      "event": "Centre to launch two motorway projects soon, says minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "centre",
+        "dawn",
+        "launch",
+        "minister",
+        "motorway",
+        "projects",
+        "says",
+        "soon",
+        "two"
+      ],
+      "source_excerpt": "Centre to launch two motorway projects soon, says minister Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUl0b0RFb09kdFM5UVlmbG9vLS1wTHc0OGpTMmVRNmFGYnVKMk1rQTBycnU5SnpMbjJfTm8zYndpQXVSUjRwTlA5S2l2ZzRqV01SMDVrU0hZZ3FSMXN3SzFwXy1nOElsdmtoS3VZdkVmWDJVRkVfT2ZHbjlnYkl6N2dDZ2xUNU9fR3RSNkNqZk9jTk4yVVE?oc=5",
+          "published_at": "2026-11-30T01:04:45+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2047926/centre-to-launch-two-motorway-projects-soon-for-kp-ajk-gb-says-minister",
+          "published_at": "2026-11-30T04:49:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUl0b0RFb09kdFM5UVlmbG9vLS1wTHc0OGpTMmVRNmFGYnVKMk1rQTBycnU5SnpMbjJfTm8zYndpQXVSUjRwTlA5S2l2ZzRqV01SMDVrU0hZZ3FSMXN3SzFwXy1nOElsdmtoS3VZdkVmWDJVRkVfT2ZHbjlnYkl6N2dDZ2xUNU9fR3RSNkNqZk9jTk4yVVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a311a0dd533d3d22f6d5886",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T04:45:00+00:00",
+      "last_update": "2026-11-30T04:45:00+00:00",
+      "event": "Four friends die in car crash in Karachi's Bahadurabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "7am",
+        "accident",
+        "appeared",
+        "around",
+        "bahadurabad",
+        "breakfast",
+        "car",
+        "crash",
+        "die",
+        "eatery",
+        "fatal",
+        "four",
+        "friends",
+        "have",
+        "karachi",
+        "killed",
+        "men",
+        "millat",
+        "morning",
+        "official",
+        "police",
+        "reached",
+        "said",
+        "shaheed",
+        "sunday",
+        "that",
+        "the",
+        "their",
+        "they",
+        "traffic",
+        "underpass",
+        "van",
+        "way",
+        "were",
+        "when",
+        "young"
+      ],
+      "source_excerpt": "KARACHI: Four friends were killed in a fatal accident in Bahadurabad on Sunday morning, police said. A traffic police official said the four young men were on their way to have breakfast at an eatery in a van at around 7am. When they reached the Shaheed-i-Millat underpass, it appeared that their van",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048004/four-friends-die-in-car-crash-in-karachis-bahadurabad",
+          "published_at": "2026-11-30T04:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048004/four-friends-die-in-car-crash-in-karachis-bahadurabad",
+        "publisher_url": "https://www.dawn.com/news/2048004/four-friends-die-in-car-crash-in-karachis-bahadurabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "369f85c78b06460ed5a262c3",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T04:50:48+00:00",
+      "last_update": "2026-11-30T04:50:48+00:00",
+      "event": "Vehicle ownership transfer made easier via ePay Punjab app: Step-by-step guide",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "app",
+        "easier",
+        "epay",
+        "guide",
+        "made",
+        "ownership",
+        "punjab",
+        "step",
+        "transfer",
+        "vehicle",
+        "via"
+      ],
+      "source_excerpt": "Vehicle ownership transfer made easier via ePay Punjab app: Step-by-step guide",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/vehicle-ownership-transfer-made-easier-via-epay-punjab-app",
+          "published_at": "2026-11-30T04:50:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/vehicle-ownership-transfer-made-easier-via-epay-punjab-app",
+        "publisher_url": "https://arynews.tv/vehicle-ownership-transfer-made-easier-via-epay-punjab-app",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aab0f85d23b88fbf7d0f47c9",
+      "remembered_at": "2026-11-30T04:57:03.044325+00:00",
+      "event_date": "2026-11-30T03:46:48+00:00",
+      "last_update": "2026-11-30T03:46:48+00:00",
+      "event": "Mohsin Naqvi announces Rs50m reward for Pakistan Shaheens after Asia Cup campaign",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "announces",
+        "asia",
+        "campaign",
+        "cup",
+        "for",
+        "mohsin",
+        "naqvi",
+        "pakistan",
+        "reward",
+        "rs50m",
+        "shaheens"
+      ],
+      "source_excerpt": "Mohsin Naqvi announces Rs50m reward for Pakistan Shaheens after Asia Cup campaign",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mohsin-naqvi-announces-rs50m-reward-for-pakistan-shaheens",
+          "published_at": "2026-11-30T03:46:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mohsin-naqvi-announces-rs50m-reward-for-pakistan-shaheens",
+        "publisher_url": "https://arynews.tv/mohsin-naqvi-announces-rs50m-reward-for-pakistan-shaheens",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-30T03:45:57.596323+00:00"
+  "updated_at": "2026-11-30T04:57:03.044325+00:00"
 }

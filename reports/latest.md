@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 08:45 AM PKT
+# News Hub report - Mon 30 Nov, 09:57 AM PKT
 
 ## Collection
-- New items this run: 44 | items in rolling pool: 293
-- Unique story clusters: 259 (duplicates merged: 34)
-- Clusters dropped as already published/queued: 21; unchanged since last analysis: 6
-- Items per outlet: Dawn Latest 11, Dawn Pakistan 8, Profit by Pakistan Today 7, Geo News 3, The Express Tribune 3, Dawn 2, ARY News 1, BBC 1, Reuters 1, GSMArena 1, BBC World 1, PhoneWorld 1
+- New items this run: 47 | items in rolling pool: 313
+- Unique story clusters: 267 (duplicates merged: 46)
+- Clusters dropped as already published/queued: 22; unchanged since last analysis: 7
+- Items per outlet: Dawn Pakistan 13, Dawn Latest 4, ARY News 4, Al Jazeera 4, Geo News 3, samaa tv 2, A News 2, The News International 1, Dunya News 1, Hamariweb.com 1, WRAL 1, Bloomberg 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,166 +24,164 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 113/120 | empty: 2 | failed: 4 | malformed/partial: 5
-- Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: ARY News | HTTP/status=200 | entries=48 | malformed=True
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
+- Overall feeds with entries: 114/120 | empty: 2 | failed: 3 | malformed/partial: 4
+- Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: ARY News | HTTP/status=200 | entries=52 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Pakistan Elections Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Iran | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News
+- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### President summons National Assembly session tomorrow  [NORMAL]
-- Poster: صدر مملکت نے کل قومی اسمبلی کا اجلاس طلب کر لیا / President summons NA session tomorrow | category politics
-- Alternative headline: National Assembly session summoned by President for tomorrow
+### Bilawal seeks National Party backing against referendum  [NORMAL]
+- Poster: بلاول بھٹو کا ریفرنڈم کی مخالفت کے لیے نیشنل پارٹی سے رابطہ / Bilawal seeks National Party backing against referendum | category politics
+- Alternative headline: Bilawal Zardari approaches National Party to oppose referendum
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5tci1JSFNac3c3U1VIYUJZMUthTDkxVC1tMjRiMXk1TWF4RlFDYXVuMjZxbEE2QXZtVHdiOTQ3cHRBdWJWRTcyUXI3cUlfRFRmWURuekYxd2JMSkZ2bkJISFNqNDhYbXkxRmMxQVNibnhvWFZUcVZrV2tNRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5tci1JSFNac3c3U1VIYUJZMUthTDkxVC1tMjRiMXk1TWF4RlFDYXVuMjZxbEE2QXZtVHdiOTQ3cHRBdWJWRTcyUXI3cUlfRFRmWURuekYxd2JMSkZ2bkJISFNqNDhYbXkxRmMxQVNibnhvWFZUcVZrV2tNRQ?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3lZSFJSbW5pd1JUUjNUbW5hbnByWjd1RExJZ1Q4NXQ0RFBYTjJPcGdnWnBwUG5pYnFRTGg5aVBadHc1dnNhWE1HMVBlUG1zYTNOZjREU0pDeDZ3S0R1cUpFaXdvelVsLTFObkRtYjlVVVI0M09MdmhCdnlQRDdVaExvdFlkSWg0bExUajdTXzJhajA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3lZSFJSbW5pd1JUUjNUbW5hbnByWjd1RExJZ1Q4NXQ0RFBYTjJPcGdnWnBwUG5pYnFRTGg5aVBadHc1dnNhWE1HMVBlUG1zYTNOZjREU0pDeDZ3S0R1cUpFaXdvelVsLTFObkRtYjlVVVI0M09MdmhCdnlQRDdVaExvdFlkSWg0bExUajdTXzJhajA?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: National Assembly, President, NA session, Parliament, Islamabad | hashtags: #NationalAssembly #PakistanPolitics #PresidentPakistan #Islamabad
-- Scheduled: Mon 30 Nov, 08:45 AM PKT
+- Keywords: Bilawal Bhutto, National Party, referendum, PPP, politics | hashtags: #BilawalBhutto #NationalParty #PakistanPolitics #Dawn
+- Scheduled: Mon 30 Nov, 09:57 AM PKT
 - Caption:
 ```
-President Asif Ali Zardari has summoned a session of the National Assembly for tomorrow, according to reports.
+Bilawal Bhutto Zardari has initiated contacts to build political opposition against a proposed referendum.
 
-President has officially summoned a session of the National Assembly for tomorrow. The legislative meeting will discuss key parliamentary matters and upcoming agenda items.
+Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has sought the support of the National Party to build a joint political stance against an upcoming referendum, according to reports from Dawn.
 
-صدر مملکت نے کل قومی اسمبلی کا اجلاس طلب کر لیا ہے۔ اس پارلیمانی اجلاس میں اہم قانون سازی اور ملکی سیاسی صورتحال پر غور کیا جائے گا۔
+ڈان کی رپورٹ کے مطابق پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے مجوزہ ریفرنڈم کے خلاف مشترکہ سیاسی مؤقف اپنانے کے لیے نیشنل پارٹی سے حمایت طلب کی ہے۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Reuters
 
-#NationalAssembly #PakistanPolitics #PresidentPakistan #Islamabad
+#BilawalBhutto #NationalParty #PakistanPolitics #Dawn
 ```
 
-### Pakistan's first astronaut Zeeshan Ali returns safely to Earth  [NORMAL]
-- Poster: پاکستان کے پہلے خلاباز زیشان علی زمین پر واپس پہنچ گئے / Pakistan's first astronaut returns to Earth | category other
-- Alternative headline: Zeeshan Ali returns to Earth after historic space mission
+### Pedestrian bridges missing on Islamabad's busy Park Road  [NORMAL]
+- Poster: اسلام آباد کی مصروف پارک روڈ پر فٹ پاتھ اور پل غائب / Pedestrian bridges missing on busy Park Road | category other
+- Alternative headline: Busy Park Road in Islamabad lacks essential pedestrian bridges
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5
-- Supporting coverage: ProPakistani, Dawn, Dawn Pakistan, Dawn Pakistan, Profit by Pakistan Today
-- Keywords: Zeeshan Ali, astronaut, space mission, Pakistan space | hashtags: #ZeeshanAli #PakistanInSpace #Astronaut #SpaceMission
-- Scheduled: Mon 30 Nov, 08:55 AM PKT
-- Caption:
-```
-Pakistan's first astronaut, Zeeshan Ali, has safely returned to Earth after completing a historic space mission.
-
-Pakistan's first astronaut Zeeshan Ali has safely returned to Earth following a historic space mission. The remarkable feat marks a major milestone for the country's space endeavors.
-
-پاکستان کے پہلے خلاباز زیشان علی ایک تاریخی خلائی مشن کی تکمیل کے بعد بحفاظت زمین پر واپس پہنچ گئے ہیں۔ یہ پاکستان کے لیے ایک بڑا اعزاز ہے۔
-
-First reported by Dawn
-
-#ZeeshanAli #PakistanInSpace #Astronaut #SpaceMission
-```
-
-### Uraan Pakistan: Examining the long road ahead for reforms  [NORMAL]
-- Poster: اڑان پاکستان: اصلاحات کی طویل اور مشکل راہ / Uraan Pakistan: the long road ahead | category other
-- Alternative headline: Uraan Pakistan initiative faces a long road ahead
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3pWQWZudHZaZ2s1bUQyaVZiU3FnNHVVSUNoWkdvMjE0QUp0TUhlOWwyV29OTTBGZ25CRzJiY0dBSXFVemJNWmUyYTEwSEdDYWI4cTZyNXJSTFlkdW1KQWtlNUxlS0tsZm5SYjVUV2Z4MHRqSGlj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3pWQWZudHZaZ2s1bUQyaVZiU3FnNHVVSUNoWkdvMjE0QUp0TUhlOWwyV29OTTBGZ25CRzJiY0dBSXFVemJNWmUyYTEwSEdDYWI4cTZyNXJSTFlkdW1KQWtlNUxlS0tsZm5SYjVUV2Z4MHRqSGlj?oc=5
-- Supporting coverage: Dawn, Dawn Latest, Investify
-- Keywords: Uraan Pakistan, reforms, economy, development | hashtags: #UraanPakistan #EconomicReforms #PakistanEconomy #Policy
-- Scheduled: Mon 30 Nov, 09:05 AM PKT
-- Caption:
-```
-An in-depth look at the Uraan Pakistan initiative highlights the various challenges and long road ahead for economic reforms.
-
-A detailed analysis of Uraan Pakistan explores the long road ahead for the country's reform agenda. The initiative encompasses various strategic measures aimed at long-term national development.
-
-اڑان پاکستان کے حوالے سے ایک تفصیلی جائزے میں ملکی اصلاحاتی ایجنڈے کو درپیش طویل مدتی چیلنجز اور مستقبل کی سمت پر روشنی ڈالی گئی ہے۔
-
-First reported by Dawn
-
-#UraanPakistan #EconomicReforms #PakistanEconomy #Policy
-```
-
-### FPCCI urges PM Shehbaz to scrap proposed fuel cost adjustment  [NORMAL]
-- Poster: ایف پی سی سی آئی کا وزیراعظم سے فیول کاسٹ ایڈجسٹمنٹ ختم کرنے کا مطالبہ / FPCCI urges PM to scrap fuel cost adjustment | category economy
-- Alternative headline: Business body warns proposed fuel cost adjustment creates Rs81bn burden
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment
-- Supporting coverage: Dawn Latest, Dawn
-- Keywords: FPCCI, fuel cost adjustment, Shehbaz Sharif, Nepra, electricity tariff | hashtags: #FPCCI #ShehbazSharif #ElectricityTariff #Economy
-- Scheduled: Mon 30 Nov, 09:15 AM PKT
-- Caption:
-```
-The FPCCI has urged Prime Minister Shehbaz Sharif to scrap the proposed fuel cost adjustment, warning of an Rs81 billion cash-flow burden.
-
-The Federation of Pakistan Chambers of Commerce and Industry has called on Prime Minister Shehbaz Sharif to withdraw the proposed forward-looking fuel cost adjustment. FPCCI warns the mechanism will create Rs81 billion in cash-flow constraints and undermine Nepra's regulatory authority.
-
-فیڈریشن آف پاکستان چیمبرز آف کامرس اینڈ انڈسٹری نے وزیراعظم شہباز شریف سے اپیل کی ہے کہ وہ مجوزہ فیول کاسٹ ایڈجسٹمنٹ کو مسترد کریں۔ کاروبارای رہنماؤں کا کہنا ہے کہ اس سے اکیاسی ارب روپے کا اضافی بوجھ پڑے گا۔
-
-First reported by Dawn Latest
-
-#FPCCI #ShehbazSharif #ElectricityTariff #Economy
-```
-
-### Dwindling demand shrinks Pakistan's gold market despite falling prices  [NORMAL]
-- Poster: قیمتوں میں کمی کے باوجود سونے کی مارکیٹ میں کساد بازاری / Dwindling demand shrinking gold market | category economy
-- Alternative headline: Pakistan's gold market in defiance: Sharp price fall fails to lift demand
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTFBRMGtjSXB4cEUySUxINDRUM1ZwQk1RVVVZYXg1eTMtclhpQm9ZeFM4NFV2X1BYZUFnVTBWX0llZDh3c2Z3VUZfN0hJc2ppY1puaGZNVmpTUDhHM05VR2xtdXBaQnJfc2tMb3FWZkdJT2ZteHdkbUVWaHN5RnE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTFBRMGtjSXB4cEUySUxINDRUM1ZwQk1RVVVZYXg1eTMtclhpQm9ZeFM4NFV2X1BYZUFnVTBWX0llZDh3c2Z3VUZfN0hJc2ppY1puaGZNVmpTUDhHM05VR2xtdXBaQnJfc2tMb3FWZkdJT2ZteHdkbUVWaHN5RnE?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: gold market, gold prices, dwindling demand, Pakistan economy | hashtags: #GoldMarket #GoldPrices #PakistanEconomy #Business
-- Scheduled: Mon 30 Nov, 09:25 AM PKT
-- Caption:
-```
-Pakistan's gold market is facing a shrinking trend as plunging prices fail to stimulate consumer demand.
-
-A sharp fall in gold prices across Pakistan has unexpectedly failed to translate into higher consumer demand, leaving the local bullion market facing a severe contraction and shrinking business activity.
-
-پاکستان میں سونے کی قیمتوں میں نمایاں کمی کے باوجود صارفین کی دلچسپی میں اضافہ نہیں ہو سکا، جس کی وجہ سے صرافہ مارکیٹ میں کساد بازاری اور سستی کا رجحان پایا جاتا ہے۔
-
-First reported by Dawn
-
-#GoldMarket #GoldPrices #PakistanEconomy #Business
-```
-
-### Ulema back birth spacing to tackle growing economic pressures  [NORMAL]
-- Poster: معاشی دباؤ سے نمٹنے کے لیے علمائے کرام کی فیملی اسپیسنگ کی حمایت / Ulema back birth spacing to tackle economic pressure | category other
-- Alternative headline: Religious scholars support birth spacing amid economic challenges
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjVEaXltY1A4Z2NXemlIX1dlbjFOQTdrVGlWWE5LY0JuYzIzQlRBRmd4c2pZbzJoZEFvQVVMc19BZTJvbHlobXZqakNMM1M4OFhzSWJXRUFGQWtocGpLMzlaTEpSbGJjRm43eEh3c3pQdmo2LWVMcTlHR1pvbkxGaXFNYWVnd0ZMUWJhSnZnWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjVEaXltY1A4Z2NXemlIX1dlbjFOQTdrVGlWWE5LY0JuYzIzQlRBRmd4c2pZbzJoZEFvQVVMc19BZTJvbHlobXZqakNMM1M4OFhzSWJXRUFGQWtocGpLMzlaTEpSbGJjRm43eEh3c3pQdmo2LWVMcTlHR1pvbkxGaXFNYWVnd0ZMUWJhSnZnWQ?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXg1NjRDYTJyNXl3WFZHVXJpaE5tRHJaTHBQYlBhUjk0dy1laDB5MGpWcWUxeWx5RzF5VGE3UEFFR09JZ1F4QkdILXRkR1FrUl9iR3J4aDJVSHVtUjRvaVBCN3JLcWE2VHBEc3pGZkNZV0JHRDU0a251ZEttTDZWZkItUDg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXg1NjRDYTJyNXl3WFZHVXJpaE5tRHJaTHBQYlBhUjk0dy1laDB5MGpWcWUxeWx5RzF5VGE3UEFFR09JZ1F4QkdILXRkR1FrUl9iR3J4aDJVSHVtUjRvaVBCN3JLcWE2VHBEc3pGZkNZV0JHRDU0a251ZEttTDZWZkItUDg?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Ulema, birth spacing, economic pressure, family planning | hashtags: #Ulema #BirthSpacing #Economy #Pakistan
-- Scheduled: Mon 30 Nov, 09:35 AM PKT
+- Keywords: Park Road, Islamabad, pedestrian bridges, traffic safety | hashtags: #Islamabad #ParkRoad #TrafficSafety #DawnNews
+- Scheduled: Mon 30 Nov, 10:07 AM PKT
 - Caption:
 ```
-Prominent ulema have expressed support for birth spacing as a measure to cope with mounting economic pressures in Pakistan.
+Citizens face daily risks as essential pedestrian bridges remain conspicuously missing along Islamabad's heavily congested Park Road.
 
-Religious scholars have extended support for birth spacing policies to help families navigate mounting economic pressures. The endorsement aims to address socioeconomic challenges through balanced family planning.
+Reports highlight that essential pedestrian bridges are missing along Islamabad's busy Park Road, posing severe safety risks to citizens crossing the heavily trafficked route daily, as reported by Dawn.
 
-معاشی دباؤ سے نمٹنے کے لیے علمائے کرام نے بچوں کی پیدائش میں وقفے (برتھ اسپیسنگ) کی حمایت کی ہے۔ اس اقدام کا مقصد خاندانی منصوبہ بندی کے ذریعے معاشی مشکلات کو کم کرنا ہے۔
+ڈان کی رپورٹ کے مطابق اسلام آباد کی مصروف پارک روڈ پر پیدل چلنے والوں کے لیے پل غائب ہیں، جس کی وجہ سے روزانہ اس سڑک کو پار کرنے والے شہریوں کو شدید حفاظتی خطرات کا سامنا ہے۔
 
 First reported by Dawn
 
-#Ulema #BirthSpacing #Economy #Pakistan
+#Islamabad #ParkRoad #TrafficSafety #DawnNews
 ```
 
-- Indian outlets blocked this run: 1 items
+### Red Cross trains 140 people in emergency response along LoC  [NORMAL]
+- Poster: ریڈ کراس نے ایل او سی کے قریب 140 افراد کو تربیت دی / Red Cross trains 140 people in emergency response | category other
+- Alternative headline: Red Cross conducts emergency response training for 140 locals near LoC
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxONGVnWXY1UElUQlpJOXFXOUhob01OX0pHOVZaLXc4eERGNWpoWTU0OHBiRGIwcndwd0hZZVBYbWNwNVZyTnEwT2dnS2tUcl9yOTZ4NXdjMm9jNVF3UVNqUU1FRkRCSzBTdTlRTnl5UmZzUWxVQ3lnWC1WLUpJNndtbS1Cd2E2TEVvSGRyaGhGeE1BcnQwSnVDeA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxONGVnWXY1UElUQlpJOXFXOUhob01OX0pHOVZaLXc4eERGNWpoWTU0OHBiRGIwcndwd0hZZVBYbWNwNVZyTnEwT2dnS2tUcl9yOTZ4NXdjMm9jNVF3UVNqUU1FRkRCSzBTdTlRTnl5UmZzUWxVQ3lnWC1WLUpJNndtbS1Cd2E2TEVvSGRyaGhGeE1BcnQwSnVDeA?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Red Cross, LoC, emergency response, training, disaster preparedness | hashtags: #RedCross #LoC #EmergencyResponse #DawnNews
+- Scheduled: Mon 30 Nov, 10:17 AM PKT
+- Caption:
+```
+The Red Cross has successfully trained 140 individuals in critical emergency response skills along the Line of Control.
+
+The Red Cross has trained 140 people in emergency response along the Line of Control to enhance local disaster preparedness and community resilience, according to Dawn.
+
+ڈان کے مطابق ریڈ کراس نے لائن آف کنٹرول کے ساتھ ہنگامی حالات سے نمٹنے کی تیاری اور مقامی صلاحیت کو بہتر بنانے کے لیے 140 افراد کو تربیت دی ہے۔
+
+First reported by Dawn
+
+#RedCross #LoC #EmergencyResponse #DawnNews
+```
+
+### One worker killed, seven injured in Okara fireworks factory blast  [NORMAL]
+- Poster: اوکاڑہ میں پٹاخوں کی فیکٹری میں دھماکہ، ایک مزدور جاں بحق / One worker killed, seven injured in factory blast | category disaster
+- Alternative headline: Fireworks factory explosion in Okara leaves one dead and seven injured
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPVW45ZTFKQ3dOb2E3WFd5SHZkTDBCcGF6UklkVFdwYTNCdE1qb1BKbGtURVoxSzdMSTVENVlFejBNNDdURERhdTlzQUE0YXNac1lFTC1JRHJ2MUVvd29yWVRwMkd1WGlJTGJZbkUtZEZRNDYta3RZNHhTYmlzZmtTNHJJTmVIbVdKX0E5SDBiUmhsTUZDNnhLYXFLdzU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPVW45ZTFKQ3dOb2E3WFd5SHZkTDBCcGF6UklkVFdwYTNCdE1qb1BKbGtURVoxSzdMSTVENVlFejBNNDdURERhdTlzQUE0YXNac1lFTC1JRHJ2MUVvd29yWVRwMkd1WGlJTGJZbkUtZEZRNDYta3RZNHhTYmlzZmtTNHJJTmVIbVdKX0E5SDBiUmhsTUZDNnhLYXFLdzU?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Okara explosion, fireworks factory, worker killed, factory blast, Okara | hashtags: #Okara #FactoryBlast #BreakingNews #DawnNews
+- Scheduled: Mon 30 Nov, 10:27 AM PKT
+- Caption:
+```
+A powerful explosion at an Okara fireworks factory has left one worker dead and seven others injured.
+
+A tragic explosion at a fireworks factory in Okara has resulted in the death of one worker and left seven others injured, according to reports published by Dawn.
+
+ڈان کی رپورٹس کے مطابق اوکاڑہ میں پٹاخوں کی ایک فیکٹری میں ہونے والے دھماکے کے نتیجے میں ایک مزدور جاں بحق اور سات دیگر زخمی ہو گئے۔
+
+First reported by Dawn
+
+#Okara #FactoryBlast #BreakingNews #DawnNews
+```
+
+### Tribunal turns doctor’s lifetime ban into 10-year suspension  [NORMAL]
+- Poster: ٹرریبونل نے ڈاکٹر پر عائد تاحیات پابندی 10 سالہ معطلی میں بدل دی / Doctor's lifetime ban reduced to 10-year suspension | category courts
+- Alternative headline: Tribunal reduces doctor's lifetime ban to a 10-year suspension
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVk4UzJzcFduSUZJenRRdjZrNDFBaXZGVExoOEEyWXoxTlZSVGNLbTZPcTU4eTA3VnYxd29wTHFVMFNPZFVGLUxTdlVwUXFPbXZ0Y2xzalRhUkt1cU12V3ZSMDZaZXhndjJrSWlZQWVSREYtYWZuMXJHTHVxRG5DSkVyQjM4OGIyWXVpell5VTc0UVBiYXlMTw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVk4UzJzcFduSUZJenRRdjZrNDFBaXZGVExoOEEyWXoxTlZSVGNLbTZPcTU4eTA3VnYxd29wTHFVMFNPZFVGLUxTdlVwUXFPbXZ0Y2xzalRhUkt1cU12V3ZSMDZaZXhndjJrSWlZQWVSREYtYWZuMXJHTHVxRG5DSkVyQjM4OGIyWXVpell5VTc0UVBiYXlMTw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: medical tribunal, doctor ban, suspension, court ruling | hashtags: #Tribunal #MedicalNews #CourtRuling #Dawn
+- Scheduled: Mon 30 Nov, 10:37 AM PKT
+- Caption:
+```
+A tribunal has commuted a doctor's lifetime ban to a 10-year suspension following review.
+
+A tribunal has modified a doctor's penalty, converting a previously imposed lifetime ban into a 10-year suspension, according to information reported by Dawn.
+
+ڈان کی رپورٹ کے مطابق ایک ٹریبونل نے ڈاکٹر پر عائد تاحیات پابندی کو کم کر کے 10 سالہ معطلی میں تبدیل کر دیا ہے۔
+
+First reported by Dawn
+
+#Tribunal #MedicalNews #CourtRuling #Dawn
+```
+
+### Work on new convention centre, upgradation of existing one begins  [NORMAL]
+- Poster: نئے کنونشن سینٹر کی تعمیر اور پرانے کی تزئین و آرائش شروع / Work begins on new convention centre and upgrades | category other
+- Alternative headline: Construction begins on new convention centre and upgrade of current one
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpEcjFPYTM0bTU2SXozdmI3N0MxSUFKTVJLMklRYjU3WFZHTldfQ1ItVWJkb29xZWg3Sm1lRjl4WjNsdU9VMkhWSGlKekxhRl9jZmZyY2FDNWVxYk1uR2tDZE9sc1NOYUZpdFhnWTBWRDBaejFxNm5ULUQwWF9EQTFQaUh2MnUxVnhBMGxrbGRsUVNVX0MyU2RpMHYxZTg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpEcjFPYTM0bTU2SXozdmI3N0MxSUFKTVJLMklRYjU3WFZHTldfQ1ItVWJkb29xZWg3Sm1lRjl4WjNsdU9VMkhWSGlKekxhRl9jZmZyY2FDNWVxYk1uR2tDZE9sc1NOYUZpdFhnWTBWRDBaejFxNm5ULUQwWF9EQTFQaUh2MnUxVnhBMGxrbGRsUVNVX0MyU2RpMHYxZTg?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: convention centre, upgradation, construction, Islamabad | hashtags: #ConventionCentre #Development #Islamabad #DawnNews
+- Scheduled: Mon 30 Nov, 10:47 AM PKT
+- Caption:
+```
+Construction has officially commenced on a new convention centre alongside the upgradation of the existing facility.
+
+Work has officially started on the construction of a new convention centre and the modernization and upgradation of the existing facility, according to Dawn.
+
+ڈان کے مطابق ایک نئے کنونشن سینٹر کی تعمیر اور موجودہ سینٹر کی اپ گریڈیشن کا کام باقاعدہ شروع کر دیا گیا ہے۔
+
+First reported by Dawn
+
+#ConventionCentre #Development #Islamabad #DawnNews
+```
+
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 9 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 21
+- News posts published today: 10 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 22
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -270,11 +268,7 @@ First reported by Dawn
 - [published] normal | Kuwait Joins International Campaign to Encourage Children to Offer Faj | Mon 30 Nov, 01:12 AM PKT
 - [published] normal | Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Fi | Mon 30 Nov, 01:32 AM PKT
 - [published] normal | Experts propose five-point agenda to reset economic governance in Paki | Mon 30 Nov, 03:10 AM PKT
-- [queued] normal | Analyzing the road ahead for Pakistan amid evolving US tariffs | Mon 30 Nov, 03:20 AM PKT
-- [queued] normal | Why experts argue Pakistan needs to establish a gold treasury | Mon 30 Nov, 03:30 AM PKT
-- [queued] normal | Understanding the implications of the newly discussed 50km restriction | Mon 30 Nov, 03:40 AM PKT
-- [queued] normal | Nijaat, not quite: Examining the challenges in recent developments | Mon 30 Nov, 03:50 AM PKT
-- [queued] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
+- [published] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
 - [queued] normal | Raphinha Hat-Trick Drives Barcelona to Massive Win Over Deportivo | Mon 30 Nov, 04:10 AM PKT
 - [queued] normal | Karachi Traffic Restored on Several Roads After Nationalist Party Rall | Mon 30 Nov, 04:20 AM PKT
 - [queued] normal | Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale | Mon 30 Nov, 04:30 AM PKT
@@ -291,15 +285,20 @@ First reported by Dawn
 - [queued] normal | FPCCI urges PM Shehbaz to scrap proposed fuel cost adjustment | Mon 30 Nov, 09:15 AM PKT
 - [queued] normal | Dwindling demand shrinks Pakistan's gold market despite falling prices | Mon 30 Nov, 09:25 AM PKT
 - [queued] normal | Ulema back birth spacing to tackle growing economic pressures | Mon 30 Nov, 09:35 AM PKT
+- [queued] normal | Bilawal seeks National Party backing against referendum | Mon 30 Nov, 09:57 AM PKT
+- [queued] normal | Pedestrian bridges missing on Islamabad's busy Park Road | Mon 30 Nov, 10:07 AM PKT
+- [queued] normal | Red Cross trains 140 people in emergency response along LoC | Mon 30 Nov, 10:17 AM PKT
+- [queued] normal | One worker killed, seven injured in Okara fireworks factory blast | Mon 30 Nov, 10:27 AM PKT
+- [queued] normal | Tribunal turns doctor’s lifetime ban into 10-year suspension | Mon 30 Nov, 10:37 AM PKT
+- [queued] normal | Work on new convention centre, upgradation of existing one begins | Mon 30 Nov, 10:47 AM PKT
 
 ## Publishing this run
-- Published 'Experts propose five-point agenda to reset economic governance in Pakistan'.
+- Published 'Is Pakistan falling behind in the global artificial intelligence race?'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 13778 | output tokens: 7472
-- Errors: 2
+- Calls: 2 | prompt tokens: 6286 | output tokens: 3221
+- Errors: 1
   - Gemini gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan an
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 167 column 7 (char 6948)
