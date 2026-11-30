@@ -1,14 +1,16 @@
-# News Hub report - Mon 30 Nov, 09:57 AM PKT
+# News Hub report - Mon 30 Nov, 09:46 PM PKT
 
 ## Collection
-- New items this run: 47 | items in rolling pool: 313
-- Unique story clusters: 267 (duplicates merged: 46)
-- Clusters dropped as already published/queued: 22; unchanged since last analysis: 7
-- Items per outlet: Dawn Pakistan 13, Dawn Latest 4, ARY News 4, Al Jazeera 4, Geo News 3, samaa tv 2, A News 2, The News International 1, Dunya News 1, Hamariweb.com 1, WRAL 1, Bloomberg 1
+- New items this run: 315 | items in rolling pool: 315
+- Unique story clusters: 267 (duplicates merged: 48)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Geo News 29, ARY News 14, TechCrunch 12, Wired 11, TechJuice 11, Jang Urdu 10, Al Jazeera 10, The Verge 9, Engadget 9, ProPakistani 9, Bol News 8
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE IN KP & SINDH? | https://www.youtube.com/watch?v=yQde0JpQ2X8
+- Adeel Raja Shorts: MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CONTROVERSY & POLITICAL SILENCE | https://www.youtube.com/watch?v=I3vgMOxeDrY
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,164 +26,141 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 2 | failed: 3 | malformed/partial: 4
+- Overall feeds with entries: 113/120 | empty: 2 | failed: 4 | malformed/partial: 5
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: ARY News | HTTP/status=200 | entries=52 | malformed=True
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=101 | malformed=True
+- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Bilawal seeks National Party backing against referendum  [NORMAL]
-- Poster: بلاول بھٹو کا ریفرنڈم کی مخالفت کے لیے نیشنل پارٹی سے رابطہ / Bilawal seeks National Party backing against referendum | category politics
-- Alternative headline: Bilawal Zardari approaches National Party to oppose referendum
+### French Court Upholds Nicolas Sarkozy's Five-Year Jail Term Over Libya Financing  [NORMAL]
+- Poster: فرانسیسی عدالت نے سابق صدر نکولس سارکوزی کی سزا برقرار رکھی / French Court Upholds Sarkozy Jail Term | category politics
+- Alternative headline: Sarkozy Loses Appeal Against Conviction and Prison Sentence in Libya Campaign Case
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3lZSFJSbW5pd1JUUjNUbW5hbnByWjd1RExJZ1Q4NXQ0RFBYTjJPcGdnWnBwUG5pYnFRTGg5aVBadHc1dnNhWE1HMVBlUG1zYTNOZjREU0pDeDZ3S0R1cUpFaXdvelVsLTFObkRtYjlVVVI0M09MdmhCdnlQRDdVaExvdFlkSWg0bExUajdTXzJhajA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3lZSFJSbW5pd1JUUjNUbW5hbnByWjd1RExJZ1Q4NXQ0RFBYTjJPcGdnWnBwUG5pYnFRTGg5aVBadHc1dnNhWE1HMVBlUG1zYTNOZjREU0pDeDZ3S0R1cUpFaXdvelVsLTFObkRtYjlVVVI0M09MdmhCdnlQRDdVaExvdFlkSWg0bExUajdTXzJhajA?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Bilawal Bhutto, National Party, referendum, PPP, politics | hashtags: #BilawalBhutto #NationalParty #PakistanPolitics #Dawn
-- Scheduled: Mon 30 Nov, 09:57 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing
+- Supporting coverage: Dawn Latest, Geo News
+- Keywords: Nicolas Sarkozy, French court, Libya financing, prison sentence, appeal | hashtags: #NicolasSarkozy #France #Court #News
+- Scheduled: Mon 30 Nov, 09:46 PM PKT
 - Caption:
 ```
-Bilawal Bhutto Zardari has initiated contacts to build political opposition against a proposed referendum.
+A French appeals court has upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence over illegal campaign financing.
 
-Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has sought the support of the National Party to build a joint political stance against an upcoming referendum, according to reports from Dawn.
+A French appeals court upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence for criminal conspiracy regarding illegal Libyan financing for his 2007 election campaign. The court stated he played a decisive role as the sole beneficiary, though no immediate incarceration order was issued.
 
-ڈان کی رپورٹ کے مطابق پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے مجوزہ ریفرنڈم کے خلاف مشترکہ سیاسی مؤقف اپنانے کے لیے نیشنل پارٹی سے حمایت طلب کی ہے۔
+فرانسیسی عدالتِ اپیل نے سابق صدر نکولس سارکوزی کی 2007 کی انتخابی مہم کے لیے لیبیا سے غیر قانونی فنڈنگ حاصل کرنے کے مقدمے میں سزا اور پانچ سال قید کا فیصلہ برقرار رکھا ہے۔ عدالت نے کہا کہ وہ اس اسکیم کے مرکزی کردار تھے۔
 
-First reported by Dawn; also reported by Reuters
+First reported by Dawn Latest; also reported by Geo News
 
-#BilawalBhutto #NationalParty #PakistanPolitics #Dawn
+#NicolasSarkozy #France #Court #News
 ```
 
-### Pedestrian bridges missing on Islamabad's busy Park Road  [NORMAL]
-- Poster: اسلام آباد کی مصروف پارک روڈ پر فٹ پاتھ اور پل غائب / Pedestrian bridges missing on busy Park Road | category other
-- Alternative headline: Busy Park Road in Islamabad lacks essential pedestrian bridges
+### Committees Formed to Drive Development of Local Currency Bond Market  [NORMAL]
+- Poster: مقامی کرنسی کے بانڈ مارکیٹ کی ترقی کے لیے کمیٹیاں تشکیل / Committees Formed for Bond Market | category economy
+- Alternative headline: Government Steps Up Efforts to Upgrade Local Currency Bond Market
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXg1NjRDYTJyNXl3WFZHVXJpaE5tRHJaTHBQYlBhUjk0dy1laDB5MGpWcWUxeWx5RzF5VGE3UEFFR09JZ1F4QkdILXRkR1FrUl9iR3J4aDJVSHVtUjRvaVBCN3JLcWE2VHBEc3pGZkNZV0JHRDU0a251ZEttTDZWZkItUDg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXg1NjRDYTJyNXl3WFZHVXJpaE5tRHJaTHBQYlBhUjk0dy1laDB5MGpWcWUxeWx5RzF5VGE3UEFFR09JZ1F4QkdILXRkR1FrUl9iR3J4aDJVSHVtUjRvaVBCN3JLcWE2VHBEc3pGZkNZV0JHRDU0a251ZEttTDZWZkItUDg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Park Road, Islamabad, pedestrian bridges, traffic safety | hashtags: #Islamabad #ParkRoad #TrafficSafety #DawnNews
-- Scheduled: Mon 30 Nov, 10:07 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxOV3E2bW1uQVlBNUoxSGVjNjJDQ3BqX09uX0dvZVBOUjRPNUdUclFSVlA4eTh3d0hBSm1kZkUxSElCdmEwWkxnR0hUcENHN3dMSVNFc2hVbTUyakFsX2gtX1JnczIxRzd1TTVpVS1ZWlRCX3hKMDB2aTBSbGlOdkUyOXV4MVh2Q3J1S1JaTDZ6R1RxbENwZVduX0ZvV2JyZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxOV3E2bW1uQVlBNUoxSGVjNjJDQ3BqX09uX0dvZVBOUjRPNUdUclFSVlA4eTh3d0hBSm1kZkUxSElCdmEwWkxnR0hUcENHN3dMSVNFc2hVbTUyakFsX2gtX1JnczIxRzd1TTVpVS1ZWlRCX3hKMDB2aTBSbGlOdkUyOXV4MVh2Q3J1S1JaTDZ6R1RxbENwZVduX0ZvV2JyZw?oc=5
+- Supporting coverage: Dawn, Dawn Latest, ProPakistani
+- Keywords: bond market, local currency, committees, development, government | hashtags: #BondMarket #Economy #Pakistan #Finance
+- Scheduled: Mon 30 Nov, 09:56 PM PKT
 - Caption:
 ```
-Citizens face daily risks as essential pedestrian bridges remain conspicuously missing along Islamabad's heavily congested Park Road.
+Special committees have been established to work on the development and upgrading of the local currency bond market.
 
-Reports highlight that essential pedestrian bridges are missing along Islamabad's busy Park Road, posing severe safety risks to citizens crossing the heavily trafficked route daily, as reported by Dawn.
+Committees have been formed to oversee and accelerate the development of the local currency bond market, marking a significant step by authorities to strengthen financial frameworks and improve market operations.
 
-ڈان کی رپورٹ کے مطابق اسلام آباد کی مصروف پارک روڈ پر پیدل چلنے والوں کے لیے پل غائب ہیں، جس کی وجہ سے روزانہ اس سڑک کو پار کرنے والے شہریوں کو شدید حفاظتی خطرات کا سامنا ہے۔
+مقامی کرنسی کے بانڈ مارکیٹ کی ترقی اور بہتری کے لیے خصوصی کمیٹیاں تشکیل دے دی گئی ہیں تاکہ مالیاتی نظام کو مزید مستحکم بنایا جا سکے۔
 
-First reported by Dawn
+First reported by Dawn; also reported by ProPakistani
 
-#Islamabad #ParkRoad #TrafficSafety #DawnNews
+#BondMarket #Economy #Pakistan #Finance
 ```
 
-### Red Cross trains 140 people in emergency response along LoC  [NORMAL]
-- Poster: ریڈ کراس نے ایل او سی کے قریب 140 افراد کو تربیت دی / Red Cross trains 140 people in emergency response | category other
-- Alternative headline: Red Cross conducts emergency response training for 140 locals near LoC
+### Sealing of Fazlur Rehman's Islamabad Residence Challenged in IHC  [NORMAL]
+- Poster: فضل الرحمان کی اسلام آباد رہائش گاہ سیل کرنے کے خلاف عدالت سے رجوع / Fazl Residence Sealing Challenged | category courts
+- Alternative headline: Islamabad High Court Moves to Hear Challenge Against Sealing of Fazl's House
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxONGVnWXY1UElUQlpJOXFXOUhob01OX0pHOVZaLXc4eERGNWpoWTU0OHBiRGIwcndwd0hZZVBYbWNwNVZyTnEwT2dnS2tUcl9yOTZ4NXdjMm9jNVF3UVNqUU1FRkRCSzBTdTlRTnl5UmZzUWxVQ3lnWC1WLUpJNndtbS1Cd2E2TEVvSGRyaGhGeE1BcnQwSnVDeA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxONGVnWXY1UElUQlpJOXFXOUhob01OX0pHOVZaLXc4eERGNWpoWTU0OHBiRGIwcndwd0hZZVBYbWNwNVZyTnEwT2dnS2tUcl9yOTZ4NXdjMm9jNVF3UVNqUU1FRkRCSzBTdTlRTnl5UmZzUWxVQ3lnWC1WLUpJNndtbS1Cd2E2TEVvSGRyaGhGeE1BcnQwSnVDeA?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2dsa0pmdEk5RWFhT2Y4eUFCcklTUWxIM2trZ1RTc0c2UXVpMmo4S0dpWEtKYUpvcmFMN2JrOVgtYTVUNkNVUzVINU9VR2N6TlZHVWFaN0ZOQ01pOERLckd1a2ZEZFppczFRR1dKUGJ5c2lTRE5ablIzZDM1SWxWSnIxZ19DM1RiY1J6YUkyV3BaZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2dsa0pmdEk5RWFhT2Y4eUFCcklTUWxIM2trZ1RTc0c2UXVpMmo4S0dpWEtKYUpvcmFMN2JrOVgtYTVUNkNVUzVINU9VR2N6TlZHVWFaN0ZOQ01pOERLckd1a2ZEZFppczFRR1dKUGJ5c2lTRE5ablIzZDM1SWxWSnIxZ19DM1RiY1J6YUkyV3BaZw?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Red Cross, LoC, emergency response, training, disaster preparedness | hashtags: #RedCross #LoC #EmergencyResponse #DawnNews
-- Scheduled: Mon 30 Nov, 10:17 AM PKT
+- Keywords: Fazlur Rehman, Islamabad High Court, residence sealed, CDA, legal challenge | hashtags: #FazlurRehman #IslamabadHighCourt #Politics #Pakistan
+- Scheduled: Mon 30 Nov, 10:06 PM PKT
 - Caption:
 ```
-The Red Cross has successfully trained 140 individuals in critical emergency response skills along the Line of Control.
+A legal challenge has been filed in the Islamabad High Court against the recent sealing of JUI-F chief Fazlur Rehman's residence.
 
-The Red Cross has trained 140 people in emergency response along the Line of Control to enhance local disaster preparedness and community resilience, according to Dawn.
+The sealing of JUI-F chief Fazlur Rehman's Islamabad residence has been officially challenged in the Islamabad High Court. The CDA had previously sealed the property following the cancellation of the owner's CNIC.
 
-ڈان کے مطابق ریڈ کراس نے لائن آف کنٹرول کے ساتھ ہنگامی حالات سے نمٹنے کی تیاری اور مقامی صلاحیت کو بہتر بنانے کے لیے 140 افراد کو تربیت دی ہے۔
+اسلام آباد ہائی کورٹ میں جے یو آئی کے سربراہ مولانا فضل الرحمان کی اسلام آباد رہائش گاہ کو سیل کرنے کے اقدام کے خلاف درخواست دائر کر دی گئی ہے۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Dawn Pakistan
 
-#RedCross #LoC #EmergencyResponse #DawnNews
+#FazlurRehman #IslamabadHighCourt #Politics #Pakistan
 ```
 
-### One worker killed, seven injured in Okara fireworks factory blast  [NORMAL]
-- Poster: اوکاڑہ میں پٹاخوں کی فیکٹری میں دھماکہ، ایک مزدور جاں بحق / One worker killed, seven injured in factory blast | category disaster
-- Alternative headline: Fireworks factory explosion in Okara leaves one dead and seven injured
+### Talha Khan Leads Pakistan's Charge Into Tennis Championships  [NORMAL]
+- Poster: طلحہ خان نے ٹینس چیمپئن شپ میں پاکستان کی نمائندگی سنبھال لی / Talha Khan Leads Tennis Charge | category sports
+- Alternative headline: Talha Khan Qualifies for Main Draw of Prestigious Tennis Championships
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPVW45ZTFKQ3dOb2E3WFd5SHZkTDBCcGF6UklkVFdwYTNCdE1qb1BKbGtURVoxSzdMSTVENVlFejBNNDdURERhdTlzQUE0YXNac1lFTC1JRHJ2MUVvd29yWVRwMkd1WGlJTGJZbkUtZEZRNDYta3RZNHhTYmlzZmtTNHJJTmVIbVdKX0E5SDBiUmhsTUZDNnhLYXFLdzU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPVW45ZTFKQ3dOb2E3WFd5SHZkTDBCcGF6UklkVFdwYTNCdE1qb1BKbGtURVoxSzdMSTVENVlFejBNNDdURERhdTlzQUE0YXNac1lFTC1JRHJ2MUVvd29yWVRwMkd1WGlJTGJZbkUtZEZRNDYta3RZNHhTYmlzZmtTNHJJTmVIbVdKX0E5SDBiUmhsTUZDNnhLYXFLdzU?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Okara explosion, fireworks factory, worker killed, factory blast, Okara | hashtags: #Okara #FactoryBlast #BreakingNews #DawnNews
-- Scheduled: Mon 30 Nov, 10:27 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimwFBVV95cUxPQm5qQ2U4MlVVc3plcFpLZkU0bDZ4R1cybDVfUHdRcHhsR2RYVGdxT1pHeHZBQ2tweGRBWW1JU1Z0Mm02dVdMdGRReU8wZ212QnotYy1JWTVEbllzS255YjY4RWlBbWhNWjBRNmxaaGhJLWhKRUVydnZHc1JqbU9kRGtwNE9yaThuamNuQlE1cGxaWFhjejUxY1lqMNIBowFBVV95cUxNQmJ6ZHlMMlBBWVdsNWc2TUhyVndsSUtvcG5oLWRRMmRKWkNfYVV4YlNpdjlzcXh6ZXBGTFJITm1FckR2ekxWeHlCRm12Z0hTeXBja2Rfbk9DOUp2bVlrSnEwT0E3UU1BbDk1Y3dSVmxwR084Y1BPWWhGRUJRZEVTZjJyeTh5eGNKaHRDYUMzOFFaQnpqaWcxOFNTdExCejVrTXlz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimwFBVV95cUxPQm5qQ2U4MlVVc3plcFpLZkU0bDZ4R1cybDVfUHdRcHhsR2RYVGdxT1pHeHZBQ2tweGRBWW1JU1Z0Mm02dVdMdGRReU8wZ212QnotYy1JWTVEbllzS255YjY4RWlBbWhNWjBRNmxaaGhJLWhKRUVydnZHc1JqbU9kRGtwNE9yaThuamNuQlE1cGxaWFhjejUxY1lqMNIBowFBVV95cUxNQmJ6ZHlMMlBBWVdsNWc2TUhyVndsSUtvcG5oLWRRMmRKWkNfYVV4YlNpdjlzcXh6ZXBGTFJITm1FckR2ekxWeHlCRm12Z0hTeXBja2Rfbk9DOUp2bVlrSnEwT0E3UU1BbDk1Y3dSVmxwR084Y1BPWWhGRUJRZEVTZjJyeTh5eGNKaHRDYUMzOFFaQnpqaWcxOFNTdExCejVrTXlz?oc=5
+- Supporting coverage: The Express Tribune, Pakistan Today
+- Keywords: Talha Khan, tennis, championships, Pakistan sports, tournament | hashtags: #TalhaKhan #Tennis #PakistanSports #Sports
+- Scheduled: Mon 30 Nov, 10:16 PM PKT
 - Caption:
 ```
-A powerful explosion at an Okara fireworks factory has left one worker dead and seven others injured.
+Talha Khan is spearheading Pakistan's campaign as he advances into the tennis championships.
 
-A tragic explosion at a fireworks factory in Okara has resulted in the death of one worker and left seven others injured, according to reports published by Dawn.
+Talha Khan has successfully led Pakistan's charge into the tennis championships, showcasing strong performances to secure his place and represent the country at a competitive level.
 
-ڈان کی رپورٹس کے مطابق اوکاڑہ میں پٹاخوں کی ایک فیکٹری میں ہونے والے دھماکے کے نتیجے میں ایک مزدور جاں بحق اور سات دیگر زخمی ہو گئے۔
+طلحہ خان نے ٹینس چیمپئن شپ میں شاندار کارکردگی کا مظاہرہ کرتے ہوئے پاکستان کی نمائندگی کو آگے بڑھایا ہے۔
 
-First reported by Dawn
+First reported by The Express Tribune; also reported by Pakistan Today
 
-#Okara #FactoryBlast #BreakingNews #DawnNews
+#TalhaKhan #Tennis #PakistanSports #Sports
 ```
 
-### Tribunal turns doctor’s lifetime ban into 10-year suspension  [NORMAL]
-- Poster: ٹرریبونل نے ڈاکٹر پر عائد تاحیات پابندی 10 سالہ معطلی میں بدل دی / Doctor's lifetime ban reduced to 10-year suspension | category courts
-- Alternative headline: Tribunal reduces doctor's lifetime ban to a 10-year suspension
+### Ahsan Iqbal Stresses Viewing Provincial Debates Through National Welfare Lens  [NORMAL]
+- Poster: صوبوں کی بحث کو ملک و عوام کی بہتری کے لیے دیکھنا چاہیے: احسن اقبال / Ahsan Iqbal on Provincial Debate | category politics
+- Alternative headline: Power Concentration in Provinces Hinders Service Delivery, Says Ahsan Iqbal
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVk4UzJzcFduSUZJenRRdjZrNDFBaXZGVExoOEEyWXoxTlZSVGNLbTZPcTU4eTA3VnYxd29wTHFVMFNPZFVGLUxTdlVwUXFPbXZ0Y2xzalRhUkt1cU12V3ZSMDZaZXhndjJrSWlZQWVSREYtYWZuMXJHTHVxRG5DSkVyQjM4OGIyWXVpell5VTc0UVBiYXlMTw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVk4UzJzcFduSUZJenRRdjZrNDFBaXZGVExoOEEyWXoxTlZSVGNLbTZPcTU4eTA3VnYxd29wTHFVMFNPZFVGLUxTdlVwUXFPbXZ0Y2xzalRhUkt1cU12V3ZSMDZaZXhndjJrSWlZQWVSREYtYWZuMXJHTHVxRG5DSkVyQjM4OGIyWXVpell5VTc0UVBiYXlMTw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: medical tribunal, doctor ban, suspension, court ruling | hashtags: #Tribunal #MedicalNews #CourtRuling #Dawn
-- Scheduled: Mon 30 Nov, 10:37 AM PKT
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1638083 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1638083
+- Supporting coverage: Jang Urdu, UrduPoint
+- Keywords: Ahsan Iqbal, provinces, district governments, service delivery, federal minister | hashtags: #AhsanIqbal #Government #PakistanPolitics #News
+- Scheduled: Mon 30 Nov, 10:26 PM PKT
 - Caption:
 ```
-A tribunal has commuted a doctor's lifetime ban to a 10-year suspension following review.
+Federal Minister Ahsan Iqbal stated that discussions surrounding provinces should focus purely on the welfare of the country and its citizens.
 
-A tribunal has modified a doctor's penalty, converting a previously imposed lifetime ban into a 10-year suspension, according to information reported by Dawn.
+Federal Minister for Planning Ahsan Iqbal stated that debates regarding provinces should prioritize national and public interest. He noted that service delivery is hampered by power concentration in provinces, adding that 160 empowered district governments would have prevented such demands.
 
-ڈان کی رپورٹ کے مطابق ایک ٹریبونل نے ڈاکٹر پر عائد تاحیات پابندی کو کم کر کے 10 سالہ معطلی میں تبدیل کر دیا ہے۔
+وفاقی وزیر منصوبہ بندی احسن اقبال نے کہا ہے کہ صوبوں سے متعلق بحث کو ملک اور عوام کی بہتری کے مفاد میں دیکھنا چاہیے۔ انہوں نے مزید کہا کہ اختیارات کا ارتکاز تسلی بخش سروس ڈلیوری میں بڑی رکاوٹ ہے۔
 
-First reported by Dawn
+First reported by Jang Urdu; also reported by UrduPoint
 
-#Tribunal #MedicalNews #CourtRuling #Dawn
+#AhsanIqbal #Government #PakistanPolitics #News
 ```
 
-### Work on new convention centre, upgradation of existing one begins  [NORMAL]
-- Poster: نئے کنونشن سینٹر کی تعمیر اور پرانے کی تزئین و آرائش شروع / Work begins on new convention centre and upgrades | category other
-- Alternative headline: Construction begins on new convention centre and upgrade of current one
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpEcjFPYTM0bTU2SXozdmI3N0MxSUFKTVJLMklRYjU3WFZHTldfQ1ItVWJkb29xZWg3Sm1lRjl4WjNsdU9VMkhWSGlKekxhRl9jZmZyY2FDNWVxYk1uR2tDZE9sc1NOYUZpdFhnWTBWRDBaejFxNm5ULUQwWF9EQTFQaUh2MnUxVnhBMGxrbGRsUVNVX0MyU2RpMHYxZTg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpEcjFPYTM0bTU2SXozdmI3N0MxSUFKTVJLMklRYjU3WFZHTldfQ1ItVWJkb29xZWg3Sm1lRjl4WjNsdU9VMkhWSGlKekxhRl9jZmZyY2FDNWVxYk1uR2tDZE9sc1NOYUZpdFhnWTBWRDBaejFxNm5ULUQwWF9EQTFQaUh2MnUxVnhBMGxrbGRsUVNVX0MyU2RpMHYxZTg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: convention centre, upgradation, construction, Islamabad | hashtags: #ConventionCentre #Development #Islamabad #DawnNews
-- Scheduled: Mon 30 Nov, 10:47 AM PKT
-- Caption:
-```
-Construction has officially commenced on a new convention centre alongside the upgradation of the existing facility.
-
-Work has officially started on the construction of a new convention centre and the modernization and upgradation of the existing facility, according to Dawn.
-
-ڈان کے مطابق ایک نئے کنونشن سینٹر کی تعمیر اور موجودہ سینٹر کی اپ گریڈیشن کا کام باقاعدہ شروع کر دیا گیا ہے۔
-
-First reported by Dawn
-
-#ConventionCentre #Development #Islamabad #DawnNews
-```
-
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 18 items
 
 ## Today
-- News posts published today: 10 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 22
+- News posts published today: 11 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -269,36 +248,31 @@ First reported by Dawn
 - [published] normal | Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Fi | Mon 30 Nov, 01:32 AM PKT
 - [published] normal | Experts propose five-point agenda to reset economic governance in Paki | Mon 30 Nov, 03:10 AM PKT
 - [published] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
-- [queued] normal | Raphinha Hat-Trick Drives Barcelona to Massive Win Over Deportivo | Mon 30 Nov, 04:10 AM PKT
-- [queued] normal | Karachi Traffic Restored on Several Roads After Nationalist Party Rall | Mon 30 Nov, 04:20 AM PKT
-- [queued] normal | Meghan Markle's Lifestyle Brand Launches 25% Off Festive Sale | Mon 30 Nov, 04:30 AM PKT
-- [queued] normal | Arsenal and Manchester City Play Out Controversial 2-2 Draw in EPL | Mon 30 Nov, 04:40 AM PKT
-- [queued] normal | Senate panel investigates massive Rs400b tax evasion scandal | Mon 30 Nov, 04:56 AM PKT
-- [queued] normal | First Pakistani astronaut Zeeshan Ali returns safely to Earth | Mon 30 Nov, 05:06 AM PKT
-- [queued] normal | Como stuns 10-man Juventus as Roma climbs to second in Serie A | Mon 30 Nov, 05:16 AM PKT
-- [queued] normal | Dortmund misses chance to extend Bundesliga lead after Leverkusen defe | Mon 30 Nov, 05:26 AM PKT
-- [queued] normal | Pakistan ranks sixth globally on the measles burden league table | Mon 30 Nov, 05:36 AM PKT
-- [queued] normal | Judi Dench opens up about her iconic role as 'M' in James Bond | Mon 30 Nov, 05:46 AM PKT
-- [queued] normal | President summons National Assembly session tomorrow | Mon 30 Nov, 08:45 AM PKT
-- [queued] normal | Pakistan's first astronaut Zeeshan Ali returns safely to Earth | Mon 30 Nov, 08:55 AM PKT
-- [queued] normal | Uraan Pakistan: Examining the long road ahead for reforms | Mon 30 Nov, 09:05 AM PKT
-- [queued] normal | FPCCI urges PM Shehbaz to scrap proposed fuel cost adjustment | Mon 30 Nov, 09:15 AM PKT
-- [queued] normal | Dwindling demand shrinks Pakistan's gold market despite falling prices | Mon 30 Nov, 09:25 AM PKT
-- [queued] normal | Ulema back birth spacing to tackle growing economic pressures | Mon 30 Nov, 09:35 AM PKT
-- [queued] normal | Bilawal seeks National Party backing against referendum | Mon 30 Nov, 09:57 AM PKT
-- [queued] normal | Pedestrian bridges missing on Islamabad's busy Park Road | Mon 30 Nov, 10:07 AM PKT
-- [queued] normal | Red Cross trains 140 people in emergency response along LoC | Mon 30 Nov, 10:17 AM PKT
-- [queued] normal | One worker killed, seven injured in Okara fireworks factory blast | Mon 30 Nov, 10:27 AM PKT
-- [queued] normal | Tribunal turns doctor’s lifetime ban into 10-year suspension | Mon 30 Nov, 10:37 AM PKT
-- [queued] normal | Work on new convention centre, upgradation of existing one begins | Mon 30 Nov, 10:47 AM PKT
+- [published] promo | [YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE I | Mon 30 Nov, 09:46 PM PKT
+- [queued] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
+- [queued] normal | French Court Upholds Nicolas Sarkozy's Five-Year Jail Term Over Libya  | Mon 30 Nov, 09:46 PM PKT
+- [queued] normal | Committees Formed to Drive Development of Local Currency Bond Market | Mon 30 Nov, 09:56 PM PKT
+- [queued] normal | Sealing of Fazlur Rehman's Islamabad Residence Challenged in IHC | Mon 30 Nov, 10:06 PM PKT
+- [queued] normal | Talha Khan Leads Pakistan's Charge Into Tennis Championships | Mon 30 Nov, 10:16 PM PKT
+- [queued] normal | Ahsan Iqbal Stresses Viewing Provincial Debates Through National Welfa | Mon 30 Nov, 10:26 PM PKT
 
 ## Publishing this run
-- Published 'Is Pakistan falling behind in the global artificial intelligence race?'.
+- Published '[YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE IN KP & SINDH?'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 6286 | output tokens: 3221
-- Errors: 1
-  - Gemini gemini-3.8-flash: HTTP 429 {
+- Calls: 7 | prompt tokens: 11406 | output tokens: 6421
+- Errors: 5
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan an
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 60 column 7 (char 3038)
