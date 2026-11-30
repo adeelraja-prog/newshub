@@ -1,10 +1,10 @@
-# News Hub report - Mon 30 Nov, 06:10 AM PKT
+# News Hub report - Mon 30 Nov, 07:32 AM PKT
 
 ## Collection
-- New items this run: 77 | items in rolling pool: 243
-- Unique story clusters: 222 (duplicates merged: 21)
-- Clusters dropped as already published/queued: 35; unchanged since last analysis: 10
-- Items per outlet: Dawn 42, Al Jazeera 8, Engadget 5, The Express Tribune 2, BBC Health 2, BBC Business 2, CBS News 2, The News International 1, Dawn Latest 1, Geo News 1, Big News Network.com 1, The New York Times 1
+- New items this run: 89 | items in rolling pool: 282
+- Unique story clusters: 263 (duplicates merged: 19)
+- Clusters dropped as already published/queued: 33; unchanged since last analysis: 5
+- Items per outlet: Dawn 67, The Express Tribune 5, Geo News 3, Al Jazeera 3, Dawn Pakistan 2, BBC 2, Engadget 2, Wired 1, Profit by Pakistan Today 1, Iran International 1, CNN 1, The Guardian 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -31,10 +31,10 @@
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-- Indian outlets blocked this run: 1 items
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 7 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 21
+- News posts published today: 8 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 19
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -119,8 +119,7 @@
 - [published] promo | [YouTube] PAKISTAN POLITICAL CRISIS: NAWAZ SILENT, BILAWAL WORRIED, ZA | Sun 29 Nov, 11:09 PM PKT
 - [published] normal | JUI-F Chief Maulana Fazlur Rehman Discharged From Multan Hospital | Sun 29 Nov, 11:09 PM PKT
 - [published] normal | Kuwait Joins International Campaign to Encourage Children to Offer Faj | Mon 30 Nov, 01:12 AM PKT
-- [queued] normal | Rescue 1122 Recovers 16 Bodies and 15 Survivors from Karachi Building  | Mon 30 Nov, 01:22 AM PKT
-- [queued] normal | Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Fi | Mon 30 Nov, 01:32 AM PKT
+- [published] normal | Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Fi | Mon 30 Nov, 01:32 AM PKT
 - [queued] normal | Exploring Pakistan's Mineral Potential Beyond the Gold Rush | Mon 30 Nov, 01:42 AM PKT
 - [queued] normal | Spain votes en masse as right eyes end of Pedro Sanchez era | Mon 30 Nov, 02:10 AM PKT
 - [queued] normal | Pakistan’s tech trailblazer making waves in the industry | Mon 30 Nov, 02:20 AM PKT
@@ -142,12 +141,13 @@
 - [queued] normal | Judi Dench opens up about her iconic role as 'M' in James Bond | Mon 30 Nov, 05:46 AM PKT
 
 ## Publishing this run
-- Published 'Kuwait Joins International Campaign to Encourage Children to Offer Fajr Prayers'.
+- Published 'Pakistan Shaheens Captain Abdul Samad Praises Team Despite Asia Cup Final Loss'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6631 | output tokens: 2990
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 70 column 9 (char 3483)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
+- Calls: 3 | prompt tokens: 13256 | output tokens: 5496
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan an
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 142 column 7 (char 6177)

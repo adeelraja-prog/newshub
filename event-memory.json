@@ -215728,7 +215728,487 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "19677a5f0574f4361175f56c",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:04:09+00:00",
+      "last_update": "2026-11-30T01:04:09+00:00",
+      "event": "IT minister hails technical prowess behind PM’s fuel subsidy",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "behind",
+        "dawn",
+        "fuel",
+        "hails",
+        "minister",
+        "prowess",
+        "subsidy",
+        "technical"
+      ],
+      "source_excerpt": "IT minister hails technical prowess behind PM’s fuel subsidy Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDRPNUYySDdDM1kybkNoMm40WDVid1J3STk0MkVJSHN0MUN3bTJlMlYzNmxUTU4teUozX0hFQUdZemptSU44c09tU2ZkZV93VmRXYU81OHJYYVZhcUd5Sm5fYXl6c1BqNzc1YXhPU21DcFBlTmZZWEpWQVhBYlphUVk4OVhuUkhTb1VSeXJCWFRLSnA4T2xsZg?oc=5",
+          "published_at": "2026-11-30T01:04:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDRPNUYySDdDM1kybkNoMm40WDVid1J3STk0MkVJSHN0MUN3bTJlMlYzNmxUTU4teUozX0hFQUdZemptSU44c09tU2ZkZV93VmRXYU81OHJYYVZhcUd5Sm5fYXl6c1BqNzc1YXhPU21DcFBlTmZZWEpWQVhBYlphUVk4OVhuUkhTb1VSeXJCWFRLSnA4T2xsZg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9dea70df95b1b67d254f8ee2",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:03:31+00:00",
+      "last_update": "2026-11-30T02:28:24+00:00",
+      "event": "Zeeshan comes back after conquering ‘final frontier’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "back",
+        "comes",
+        "conquering",
+        "dawn",
+        "final",
+        "frontier",
+        "zeeshan"
+      ],
+      "source_excerpt": "Zeeshan comes back after conquering ‘final frontier’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5",
+          "published_at": "2026-11-30T01:03:31+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048069/zeeshan-ali-returns-to-earth-after-conquering-final-frontier",
+          "published_at": "2026-11-30T02:28:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac2e99aed8407b5d4a446b41",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T00:44:54+00:00",
+      "last_update": "2026-11-30T00:44:54+00:00",
+      "event": "Pakistan sends troops to bolster Saudi defences",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bolster",
+        "defences",
+        "express",
+        "pakistan",
+        "saudi",
+        "sends",
+        "the",
+        "tribune",
+        "troops"
+      ],
+      "source_excerpt": "Pakistan sends troops to bolster Saudi defences The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1xS3dISEcxY3dDRExzUjkwcXJ3Q1JMQktnQ3U1TjFvR1ppX0VCSUg4bGlqNFk3WkY1WDZ5d2FzSndkUzdYYS1SdWptQjU0OUp4eUZkV21uZ09DLW1xQnRjNVNZMWNsMkIya3dVWEVTMmFoZDgza1R0WnFCX1BKTzdaeXQwckoxRmJWdNIBlAFBVV95cUxQM3RTSXVWdlFzbFRoQlRTUzkxWUpocGxTQUVOWDE0d0ZTZ3VvOHZLdnRFZ3RhZXJZQkRKdERHbnNzR2pLelduQVdyODluSlZJTGRybDY5WTRPVWlWRmNfaUlkbU11MmFsZ01LbElOUFFTdDZoa3NZLWs2WUxGMGFpREhiakZGMm9xVHRDczF4RWl4cFB0?oc=5",
+          "published_at": "2026-11-30T00:44:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1xS3dISEcxY3dDRExzUjkwcXJ3Q1JMQktnQ3U1TjFvR1ppX0VCSUg4bGlqNFk3WkY1WDZ5d2FzSndkUzdYYS1SdWptQjU0OUp4eUZkV21uZ09DLW1xQnRjNVNZMWNsMkIya3dVWEVTMmFoZDgza1R0WnFCX1BKTzdaeXQwckoxRmJWdNIBlAFBVV95cUxQM3RTSXVWdlFzbFRoQlRTUzkxWUpocGxTQUVOWDE0d0ZTZ3VvOHZLdnRFZ3RhZXJZQkRKdERHbnNzR2pLelduQVdyODluSlZJTGRybDY5WTRPVWlWRmNfaUlkbU11MmFsZ01LbElOUFFTdDZoa3NZLWs2WUxGMGFpREhiakZGMm9xVHRDczF4RWl4cFB0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "732113ee4dfcdba3d827d00d",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:02:46+00:00",
+      "last_update": "2026-11-30T01:02:46+00:00",
+      "event": "Karachi, Sialkot, Peshawar register wins in QAT Gold",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "gold",
+        "karachi",
+        "peshawar",
+        "qat",
+        "register",
+        "sialkot",
+        "wins"
+      ],
+      "source_excerpt": "Karachi, Sialkot, Peshawar register wins in QAT Gold Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3RQN2pGUmpIM1N0MTY3YzJGT2FYaXVLTjM3YUVKR0lOaFJDOWd0a1RIVVBOTV9aVEh5Rl90MUtvLU9mMTJvR0dNQUkxY0hMcEJHMDdoYkIyVWNlU1k3SGxmbmhnS0l3b29iN0xUUVlyZXpaTjYzYkYxSy1ucW40c1BWdi1WeHVPbVJnbQ?oc=5",
+          "published_at": "2026-11-30T01:02:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3RQN2pGUmpIM1N0MTY3YzJGT2FYaXVLTjM3YUVKR0lOaFJDOWd0a1RIVVBOTV9aVEh5Rl90MUtvLU9mMTJvR0dNQUkxY0hMcEJHMDdoYkIyVWNlU1k3SGxmbmhnS0l3b29iN0xUUVlyZXpaTjYzYkYxSy1ucW40c1BWdi1WeHVPbVJnbQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f44a4f9bdbf1c7b787dc55a",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:04:09+00:00",
+      "last_update": "2026-11-30T01:04:09+00:00",
+      "event": "Speakers call for promoting Pakistani brands abroad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abroad",
+        "brands",
+        "call",
+        "dawn",
+        "for",
+        "pakistani",
+        "promoting",
+        "speakers"
+      ],
+      "source_excerpt": "Speakers call for promoting Pakistani brands abroad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnhRV1ZzLU5FNkVGN3gyaDFuTXJYbzFlUl9DbkhBS0lYR0lRUG5ReU5kQmtHcFBSNDRIS0RuTnUxTkZHelJXZEtTY3c4SGVTdXRnaXNFcEpaTTRycWR1ZWpmcE85SGZGV3Z0RVJxUUp4QzMtREdROWNGMTVkRGJJVFNFYWRhVTVYcW1GX1RB?oc=5",
+          "published_at": "2026-11-30T01:04:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnhRV1ZzLU5FNkVGN3gyaDFuTXJYbzFlUl9DbkhBS0lYR0lRUG5ReU5kQmtHcFBSNDRIS0RuTnUxTkZHelJXZEtTY3c4SGVTdXRnaXNFcEpaTTRycWR1ZWpmcE85SGZGV3Z0RVJxUUp4QzMtREdROWNGMTVkRGJJVFNFYWRhVTVYcW1GX1RB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "568e3a74443c355e237eb772",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:03:47+00:00",
+      "last_update": "2026-11-30T01:03:47+00:00",
+      "event": "STP rally rejects new provinces in Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "new",
+        "provinces",
+        "rally",
+        "rejects",
+        "sindh",
+        "stp"
+      ],
+      "source_excerpt": "STP rally rejects new provinces in Sindh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rOXFkNFFhR2kzT0VYSkpwQzhPSmZlbHRGSWEwZnUxaXNLaGdINjdmUS0ySkY5WlhXSjd1MnAwSlBQUmw3b1YwVE05OGxVVUMzbE9SWmNWWjBCZU44MjZCVFFKNkpQaGFKRVpXT214aWRxcjJoVlJNT2dDWTF4emc?oc=5",
+          "published_at": "2026-11-30T01:03:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rOXFkNFFhR2kzT0VYSkpwQzhPSmZlbHRGSWEwZnUxaXNLaGdINjdmUS0ySkY5WlhXSjd1MnAwSlBQUmw3b1YwVE05OGxVVUMzbE9SWmNWWjBCZU44MjZCVFFKNkpQaGFKRVpXT214aWRxcjJoVlJNT2dDWTF4emc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9b00587e1a4fc5d6cd22a3a",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:03:47+00:00",
+      "last_update": "2026-11-30T01:03:47+00:00",
+      "event": "Enthusiasm as Karachi-Peshawar classic car rally kicks off",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "car",
+        "classic",
+        "dawn",
+        "enthusiasm",
+        "karachi",
+        "kicks",
+        "off",
+        "peshawar",
+        "rally"
+      ],
+      "source_excerpt": "Enthusiasm as Karachi-Peshawar classic car rally kicks off Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzJiWTBHVjNMTElybk9OR1pkdlFfRHJlMXc0b0g1M2xEeExTTEZUakxUSXQ5Ui1RcG9NZ08zZDhmV1lWMjdLY05kMC1tQ3NXMDNaMlAtMndwand2S1FrV0hYVUJ5ekkyWmo3UmdLNTRkN24yOHhkMjJTSlU0Um9hRWJzY0hWUXdMY3N3ZTR0ZVJnVzV0ZnBr?oc=5",
+          "published_at": "2026-11-30T01:03:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzJiWTBHVjNMTElybk9OR1pkdlFfRHJlMXc0b0g1M2xEeExTTEZUakxUSXQ5Ui1RcG9NZ08zZDhmV1lWMjdLY05kMC1tQ3NXMDNaMlAtMndwand2S1FrV0hYVUJ5ekkyWmo3UmdLNTRkN24yOHhkMjJTSlU0Um9hRWJzY0hWUXdMY3N3ZTR0ZVJnVzV0ZnBr?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f4f43a1886aad9eecbb4a9b",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T02:25:34+00:00",
+      "last_update": "2026-11-30T02:25:34+00:00",
+      "event": "Jamaat joins Balochistan cabinet",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "also",
+        "and",
+        "baloch",
+        "balochistan",
+        "cabinet",
+        "champion",
+        "emir",
+        "following",
+        "gwadar",
+        "haq",
+        "hidayatur",
+        "islami",
+        "issues",
+        "jamaat",
+        "joins",
+        "khan",
+        "leader",
+        "magsi",
+        "maulana",
+        "minister",
+        "nawabzada",
+        "oath",
+        "office",
+        "party",
+        "pml",
+        "quetta",
+        "quits",
+        "rehman",
+        "sworn",
+        "taking",
+        "tehreek",
+        "vows",
+        "zarain"
+      ],
+      "source_excerpt": "• Haq Do Tehreek leader Maulana Hidayatur Rehman quits party office following oath-taking; vows to champion Gwadar’s issues • PML-N’s Nawabzada Zarain Magsi also sworn in as minister QUETTA: Jamaat-i-Islami’s (JI) Balochistan emir Maulana Hidayatur Rehman Baloch and Nawabzada Zarain Khan Magsi of th",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048020/jamaat-joins-balochistan-cabinet",
+          "published_at": "2026-11-30T02:25:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048020/jamaat-joins-balochistan-cabinet",
+        "publisher_url": "https://www.dawn.com/news/2048020/jamaat-joins-balochistan-cabinet",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6151996dfaba12401004bd8c",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:04:28+00:00",
+      "last_update": "2026-11-30T01:04:28+00:00",
+      "event": "Uraan Pakistan: the long road ahead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "dawn",
+        "long",
+        "pakistan",
+        "road",
+        "the",
+        "uraan"
+      ],
+      "source_excerpt": "Uraan Pakistan: the long road ahead Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3pWQWZudHZaZ2s1bUQyaVZiU3FnNHVVSUNoWkdvMjE0QUp0TUhlOWwyV29OTTBGZ25CRzJiY0dBSXFVemJNWmUyYTEwSEdDYWI4cTZyNXJSTFlkdW1KQWtlNUxlS0tsZm5SYjVUV2Z4MHRqSGlj?oc=5",
+          "published_at": "2026-11-30T01:04:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3pWQWZudHZaZ2s1bUQyaVZiU3FnNHVVSUNoWkdvMjE0QUp0TUhlOWwyV29OTTBGZ25CRzJiY0dBSXFVemJNWmUyYTEwSEdDYWI4cTZyNXJSTFlkdW1KQWtlNUxlS0tsZm5SYjVUV2Z4MHRqSGlj?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64f54c32b4e471305ae0db2d",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:02:46+00:00",
+      "last_update": "2026-11-30T01:02:46+00:00",
+      "event": "Eight Pakistan players advance at international tennis event",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advance",
+        "dawn",
+        "eight",
+        "event",
+        "international",
+        "pakistan",
+        "players",
+        "tennis"
+      ],
+      "source_excerpt": "Eight Pakistan players advance at international tennis event Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFhzdG5JRVV3QVdIdkRWZ2M2aW9BaWZJZmxVbUtZOWNxQnhFTFVqb29UcnI5V08xQU43RkVjNHV4NldCaTI0V052MHdIRnlrT1h6UTIyMG9oYXdTVEZMQ3BxS3RRbG5GQjRURHNlWG5QeVg4U0hqYVlNM0NDRnBRekFlbFRGa2JIYnpTSjNjMTZtQk5sMV9DNmR3?oc=5",
+          "published_at": "2026-11-30T01:02:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFhzdG5JRVV3QVdIdkRWZ2M2aW9BaWZJZmxVbUtZOWNxQnhFTFVqb29UcnI5V08xQU43RkVjNHV4NldCaTI0V052MHdIRnlrT1h6UTIyMG9oYXdTVEZMQ3BxS3RRbG5GQjRURHNlWG5QeVg4U0hqYVlNM0NDRnBRekFlbFRGa2JIYnpTSjNjMTZtQk5sMV9DNmR3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf0b62dd46484a7a9cdc9467",
+      "remembered_at": "2026-11-30T02:32:16.828787+00:00",
+      "event_date": "2026-11-30T01:03:31+00:00",
+      "last_update": "2026-11-30T01:03:31+00:00",
+      "event": "Pakistani forces leave to shore up Saudi defences",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "defences",
+        "forces",
+        "leave",
+        "pakistani",
+        "saudi",
+        "shore"
+      ],
+      "source_excerpt": "Pakistani forces leave to shore up Saudi defences Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamxRQWpCaXhmRHl0WHBwY2pHeDdxaUlUX0kzUUF5QVctMkNJUUd1c1dPc1BWZl84REc5aE56VEx3aWI0d3EtMzVQRWxjMWRoTjQ0S3JaOEVUc1RkM0tiNzQ4cUxHeFlPWDFsaWR0NGxfOERWOHFxWklDVDNxVjV5NkFNR0lFNE45a2NJ?oc=5",
+          "published_at": "2026-11-30T01:03:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamxRQWpCaXhmRHl0WHBwY2pHeDdxaUlUX0kzUUF5QVctMkNJUUd1c1dPc1BWZl84REc5aE56VEx3aWI0d3EtMzVQRWxjMWRoTjQ0S3JaOEVUc1RkM0tiNzQ4cUxHeFlPWDFsaWR0NGxfOERWOHFxWklDVDNxVjV5NkFNR0lFNE45a2NJ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-30T01:10:33.174772+00:00"
+  "updated_at": "2026-11-30T02:32:16.828787+00:00"
 }
