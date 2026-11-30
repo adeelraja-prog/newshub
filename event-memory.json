@@ -216208,7 +216208,610 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f351cac70d05bf664c6a581b",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-29T21:22:13+00:00",
+      "last_update": "2026-11-30T02:50:05+00:00",
+      "event": "Zeeshan comes back after conquering ‘final frontier’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "back",
+        "comes",
+        "conquering",
+        "dawn",
+        "final",
+        "frontier",
+        "zeeshan"
+      ],
+      "source_excerpt": "Zeeshan comes back after conquering ‘final frontier’ Dawn",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/11/30/pakistani-astronaut-safely-returns-to-earth-after-historic-space-mission/",
+          "published_at": "2026-11-29T21:22:13+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5",
+          "published_at": "2026-11-30T01:03:31+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048069/zeeshan-ali-returns-to-earth-after-conquering-final-frontier",
+          "published_at": "2026-11-30T02:28:24+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048069/pakistans-first-astronaut-zeeshan-ali-returns-to-earth-after-conquering-final-frontier",
+          "published_at": "2026-11-30T02:30:52+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTnJwRDdyTnA0UDJkUDlwUnZRLVdoS0otMlpVVHVoOTZWRlFEdS1SbnVoX2NWZnV2ZWQ5OHJWdmJOVmpmWnJyS19zdkM1ajhaOE1kWEc4ZmhmcXg0aUlGOGwtWDFPdlhmNDc3UzVSQVlqQTMzWVUtbjQzYTFka2ZqUTlmS3hXSV9WTVZKZzZFWVluYTVQWFdfb0NMbXNVRWZWZWRRbTVoTTdybHhiQVp4SW95WFNKWTRTSmpHbFNLNTFOWG8tSThWZDFR?oc=5",
+          "published_at": "2026-11-30T02:50:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JfME5oR3FrVzJrcFo4RWVBbFgwcm91OGE1TmxHaHA3ZnFDTVpLdGE5UlJTWXZpY3RndXZDMVBQcjJwVlU3T19uR1VoV0tEUjFrVUp6Sm1LaUxab3N2d2xiQnZaQWN5TFZlT1Ric0gtT3VodFJiWG55R3hqZFI5R2NUWVdYdEdEay0tdg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d70e1f44360ee7264c319c51",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T02:39:00+00:00",
+      "last_update": "2026-11-30T02:39:27+00:00",
+      "event": "FPCCI urges PM Shehbaz to scrap proposed fuel cost adjustment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adjustment",
+        "cost",
+        "fpcci",
+        "fuel",
+        "proposed",
+        "scrap",
+        "shehbaz",
+        "urges"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment",
+          "published_at": "2026-11-30T02:39:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1a1l4d0tGSlBvbmdlYlZpbUR4VkZfV2ZtQ3JUQVl6RTg0RVVzVE1nZU1PS25Xd1Rxa0d0MFM2OGxucktFbDUtVw?oc=5",
+          "published_at": "2026-11-30T02:39:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment",
+        "publisher_url": "https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05a1f6a19d659eff7bd652e7",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T01:04:28+00:00",
+      "last_update": "2026-11-30T03:04:44+00:00",
+      "event": "Dwindling demand shrinking gold market",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "demand",
+        "dwindling",
+        "gold",
+        "market",
+        "shrinking"
+      ],
+      "source_excerpt": "Dwindling demand shrinking gold market Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRMGtjSXB4cEUySUxINDRUM1ZwQk1RVVVZYXg1eTMtclhpQm9ZeFM4NFV2X1BYZUFnVTBWX0llZDh3c2Z3VUZfN0hJc2ppY1puaGZNVmpTUDhHM05VR2xtdXBaQnJfc2tMb3FWZkdJT2ZteHdkbUVWaHN5RnE?oc=5",
+          "published_at": "2026-11-30T01:04:28+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048079/pakistans-gold-market-in-defiance-sharp-fall-in-prices-does-not-translate-to-high-demand",
+          "published_at": "2026-11-30T03:04:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRMGtjSXB4cEUySUxINDRUM1ZwQk1RVVVZYXg1eTMtclhpQm9ZeFM4NFV2X1BYZUFnVTBWX0llZDh3c2Z3VUZfN0hJc2ppY1puaGZNVmpTUDhHM05VR2xtdXBaQnJfc2tMb3FWZkdJT2ZteHdkbUVWaHN5RnE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "323f7e67d6aaf875d8f41031",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T01:04:28+00:00",
+      "last_update": "2026-11-30T03:12:37+00:00",
+      "event": "41 ways to die, yet no insurance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "die",
+        "insurance",
+        "ways",
+        "yet"
+      ],
+      "source_excerpt": "41 ways to die, yet no insurance Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xeGFxeUtzY3VrS1RvSnlranlIR1gzUjRTaXRGNW1HRGc4YmFHVm5fN3NTY1NFRXpPUktVX3VRTzI3eGRyZEswempjb0psU2lodGxvd01ZbERFVGlMOHd6T0ZmbTV6NzlibV8xSHVBRUd6UUU?oc=5",
+          "published_at": "2026-11-30T01:04:28+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2047967/41-ways-to-die-yet-no-insurance",
+          "published_at": "2026-11-30T03:12:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xeGFxeUtzY3VrS1RvSnlranlIR1gzUjRTaXRGNW1HRGc4YmFHVm5fN3NTY1NFRXpPUktVX3VRTzI3eGRyZEswempjb0psU2lodGxvd01ZbERFVGlMOHd6T0ZmbTV6NzlibV8xSHVBRUd6UUU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8921fddc686cb18cd5bce0ac",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T03:27:15+00:00",
+      "last_update": "2026-11-30T03:27:15+00:00",
+      "event": "Pakistan needs a new industrial policy, with the state's focus on facilitation rather than intervention",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "facilitation",
+        "focus",
+        "industrial",
+        "intervention",
+        "needs",
+        "new",
+        "pakistan",
+        "policy",
+        "rather",
+        "state",
+        "than",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048081/pakistan-needs-a-new-industrial-policy-with-the-states-focus-on-facilitation-rather-than-intervention",
+          "published_at": "2026-11-30T03:27:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048081/pakistan-needs-a-new-industrial-policy-with-the-states-focus-on-facilitation-rather-than-intervention",
+        "publisher_url": "https://www.dawn.com/news/2048081/pakistan-needs-a-new-industrial-policy-with-the-states-focus-on-facilitation-rather-than-intervention",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f4986bc3d85f4bb52a8a65ae",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T02:47:17+00:00",
+      "last_update": "2026-11-30T02:47:17+00:00",
+      "event": "Solving Punjab's water crisis requires a fundamental change in the province's water resource management",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "change",
+        "crisis",
+        "fundamental",
+        "management",
+        "province",
+        "punjab",
+        "requires",
+        "resource",
+        "solving",
+        "the",
+        "water"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048073/solving-punjabs-water-crisis-requires-a-fundamental-change-in-the-provinces-water-resource-management",
+          "published_at": "2026-11-30T02:47:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048073/solving-punjabs-water-crisis-requires-a-fundamental-change-in-the-provinces-water-resource-management",
+        "publisher_url": "https://www.dawn.com/news/2048073/solving-punjabs-water-crisis-requires-a-fundamental-change-in-the-provinces-water-resource-management",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a588e8eaa754019c88ffc84",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T03:42:07+00:00",
+      "last_update": "2026-11-30T03:42:07+00:00",
+      "event": "Pakistan’s Zeeshan Ali safely returns to earth as Shenzhou-23 Mission concludes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "concludes",
+        "earth",
+        "mission",
+        "pakistan",
+        "returns",
+        "safely",
+        "shenzhou",
+        "zeeshan"
+      ],
+      "source_excerpt": "Pakistan’s Zeeshan Ali safely returns to earth as Shenzhou-23 Mission concludes",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistans-zeeshan-ali-safely-returns-to-earth-as-shenzhou-23-mission-concludes",
+          "published_at": "2026-11-30T03:42:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistans-zeeshan-ali-safely-returns-to-earth-as-shenzhou-23-mission-concludes",
+        "publisher_url": "https://arynews.tv/pakistans-zeeshan-ali-safely-returns-to-earth-as-shenzhou-23-mission-concludes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c995a3804ea8cca175967498",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T03:38:59+00:00",
+      "last_update": "2026-11-30T03:38:59+00:00",
+      "event": "Peshawar chokes as AQI hits 443",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "443",
+        "aqi",
+        "chokes",
+        "express",
+        "hits",
+        "peshawar",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar chokes as AQI hits 443 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JdmdvTFNLNHhmVUVfMDNmVVBBZlNjYzl3MXFQNFlSRm91Um5UaUNkb1FoYXIyd2h6LXBLeEU2OHdlX1AwNFoxQ25hNFlha3pOdHhJVXhwWGJsNm5TaDVpcUJ6WUxOaUFSMmRVM3A4RWRHXzRNODNj0gF_QVVfeXFMUF9yOGpmUzRIVzJuNm1aZjlJaDZ0YVo1U1dvcElMd0I1dEVPRVViSk1Ya1l2cTRDZkFDeVdfd0xPSENacDB2OFF2ZzhaT0VhQWRTbWFnRWNhRjFXblY4eTVmb2djOFhoN3h0TFA3T0Q1MXp4LUdPNDNiYmN1b18xQQ?oc=5",
+          "published_at": "2026-11-30T03:38:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JdmdvTFNLNHhmVUVfMDNmVVBBZlNjYzl3MXFQNFlSRm91Um5UaUNkb1FoYXIyd2h6LXBLeEU2OHdlX1AwNFoxQ25hNFlha3pOdHhJVXhwWGJsNm5TaDVpcUJ6WUxOaUFSMmRVM3A4RWRHXzRNODNj0gF_QVVfeXFMUF9yOGpmUzRIVzJuNm1aZjlJaDZ0YVo1U1dvcElMd0I1dEVPRVViSk1Ya1l2cTRDZkFDeVdfd0xPSENacDB2OFF2ZzhaT0VhQWRTbWFnRWNhRjFXblY4eTVmb2djOFhoN3h0TFA3T0Q1MXp4LUdPNDNiYmN1b18xQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f07a38bca4115c6b35caac7d",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T02:36:11+00:00",
+      "last_update": "2026-11-30T02:36:11+00:00",
+      "event": "Nationalist march rejects division of Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "division",
+        "express",
+        "march",
+        "nationalist",
+        "rejects",
+        "sindh",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Nationalist march rejects division of Sindh The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGhRY2tpZTN6WktITTJKNmFuWHR3blF4TVI5QmZyS2x6YlMzZWFGYjEyVlFocHNnRnhwNk5ySmk4cEpzU256ODBYcnhjQmVPMVIxclY1SGN6dE5wUUFiTDZkWklVdWtUSzJnSzQ1UWR4VFJPanEwZlJ4STN2QW9VY25KOVlOOVnSAY8BQVVfeXFMTllYdlRSRUR3QU9QRUVqVDBlXy05WllHeDAzNF9XR2hNSlpDXzROODhlUWFUcEUxM0RMaGM0QVVhbnBNaUtDaHVmMmdGdnhPU3Q2NXVVem9NRDRpN25WX0RsRm5NZElsWWpaOWhzVERIb1BLa1FOZXFWakxYUWVVNGRtVjRDZWFidElRNFFnVWM?oc=5",
+          "published_at": "2026-11-30T02:36:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGhRY2tpZTN6WktITTJKNmFuWHR3blF4TVI5QmZyS2x6YlMzZWFGYjEyVlFocHNnRnhwNk5ySmk4cEpzU256ODBYcnhjQmVPMVIxclY1SGN6dE5wUUFiTDZkWklVdWtUSzJnSzQ1UWR4VFJPanEwZlJ4STN2QW9VY25KOVlOOVnSAY8BQVVfeXFMTllYdlRSRUR3QU9QRUVqVDBlXy05WllHeDAzNF9XR2hNSlpDXzROODhlUWFUcEUxM0RMaGM0QVVhbnBNaUtDaHVmMmdGdnhPU3Q2NXVVem9NRDRpN25WX0RsRm5NZElsWWpaOWhzVERIb1BLa1FOZXFWakxYUWVVNGRtVjRDZWFidElRNFFnVWM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "528460602f96e8103b665cf2",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T02:10:00+00:00",
+      "last_update": "2026-11-30T02:10:00+00:00",
+      "event": "Kate Flannery reveals secret fling with member of The Monkees",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "flannery",
+        "fling",
+        "geo",
+        "kate",
+        "member",
+        "monkees",
+        "news",
+        "reveals",
+        "secret",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Kate Flannery reveals secret fling with member of The Monkees Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHA1OF8tUjFEd04zUkFGNHVrMnZVSHJtQWdkcTBDNjZLUDlkNzZmWjlvUXdmSGdpVWNJRm44SC1fVnpmNU9jeVlfTHVpVnVnSjZlYnk2b21rOWtuenhpem93Qi11OFgtcEpuLXo4M182Y0txUUZsei1SeVVGdXdLQTlZekM4OTNhNWRuTWZ1aDdlNThyUnBNQ1lR?oc=5",
+          "published_at": "2026-11-30T02:10:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693156-kate-flannery-reveals-secret-fling-with-member-of-the-monkees",
+          "published_at": "2026-11-30T02:10:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHA1OF8tUjFEd04zUkFGNHVrMnZVSHJtQWdkcTBDNjZLUDlkNzZmWjlvUXdmSGdpVWNJRm44SC1fVnpmNU9jeVlfTHVpVnVnSjZlYnk2b21rOWtuenhpem93Qi11OFgtcEpuLXo4M182Y0txUUZsei1SeVVGdXdLQTlZekM4OTNhNWRuTWZ1aDdlNThyUnBNQ1lR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6c8f2ad8c3edd980a7139fb",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T02:20:35+00:00",
+      "last_update": "2026-11-30T02:20:36+00:00",
+      "event": "News Archives for Sp Supplements - 2026-11-30",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "archives",
+        "dawn",
+        "for",
+        "news",
+        "supplements"
+      ],
+      "source_excerpt": "News Archives for Sp Supplements - 2026-11-30 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neWZUWm5OU0tLTDNhOHBLRWVXRjZVODlMQ1RKMUdHaGJQYUVhNEhQanZPanJlREF6dDdXQVk4THpOVWJjbHNjbHJCWEdEMUhGUEdraWwyRjFrTFBscHUtLVZjT1J3czJDcUVsZw?oc=5",
+          "published_at": "2026-11-30T02:20:35+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOSmxMdEx3cFN3S0pZal9tNUlBakJINGN0dkg3WUp4UklBbHU1UHJidEZIaTNrVjl2T0h6ZE9TeFJlSUYyZFh2V0d3cEJqQW9nZVVSUlh1UDlGRXVsX25maVdObUJXS2lwbnc?oc=5",
+          "published_at": "2026-11-30T02:20:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neWZUWm5OU0tLTDNhOHBLRWVXRjZVODlMQ1RKMUdHaGJQYUVhNEhQanZPanJlREF6dDdXQVk4THpOVWJjbHNjbHJCWEdEMUhGUEdraWwyRjFrTFBscHUtLVZjT1J3czJDcUVsZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4196fd01195ca866729df346",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T01:48:32+00:00",
+      "last_update": "2026-11-30T01:48:32+00:00",
+      "event": "Hospitals face ventilator shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "face",
+        "hospitals",
+        "shortage",
+        "the",
+        "tribune",
+        "ventilator"
+      ],
+      "source_excerpt": "Hospitals face ventilator shortage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zT3hxRzVkdExNTXcwTmFsS2Z2NzZ2SXRZMkJRLUVNYXhyOFlUN3RvZFBWSkl2MXByTl9tVjF0ZUhBbHVjYlpYejBXRjI5aEtEX0JfUjRQZ0JmVjFHczZ1NVRDSjVOLXdvdkRxZ1VBbW9DMG04S0dYSW1pa9IBgwFBVV95cUxNMEZNU19HbFk2T21PdkIwM3NPRmJ5QVI1SGVuZW9fVElpU1pZc2p5cWVPWWUxLVk0a19VNVZZRnJIYmEtNmtUbWZCRTUydUhjVGFlLTlDaHZjcjJVQVFRVllHcGFFdS1WbzVYT3ZFODFiVTZSeVF0bzZMUmJhOXFQWWVJOA?oc=5",
+          "published_at": "2026-11-30T01:48:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zT3hxRzVkdExNTXcwTmFsS2Z2NzZ2SXRZMkJRLUVNYXhyOFlUN3RvZFBWSkl2MXByTl9tVjF0ZUhBbHVjYlpYejBXRjI5aEtEX0JfUjRQZ0JmVjFHczZ1NVRDSjVOLXdvdkRxZ1VBbW9DMG04S0dYSW1pa9IBgwFBVV95cUxNMEZNU19HbFk2T21PdkIwM3NPRmJ5QVI1SGVuZW9fVElpU1pZc2p5cWVPWWUxLVk0a19VNVZZRnJIYmEtNmtUbWZCRTUydUhjVGFlLTlDaHZjcjJVQVFRVllHcGFFdS1WbzVYT3ZFODFiVTZSeVF0bzZMUmJhOXFQWWVJOA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "470efa13c5f3f38e9120cca0",
+      "remembered_at": "2026-11-30T03:45:57.596323+00:00",
+      "event_date": "2026-11-30T01:51:00+00:00",
+      "last_update": "2026-11-30T01:51:00+00:00",
+      "event": "Leonardo DiCaprio said no to Cliff Booth. Here's why",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "adventures",
+        "before",
+        "booth",
+        "cliff",
+        "dalton",
+        "david",
+        "dicaprio",
+        "director",
+        "fincher",
+        "further",
+        "here",
+        "leonardo",
+        "mis",
+        "out",
+        "over",
+        "padding",
+        "pulling",
+        "required",
+        "return",
+        "rick",
+        "role",
+        "said",
+        "set",
+        "speaking",
+        "sticking",
+        "the",
+        "was",
+        "why"
+      ],
+      "source_excerpt": "Leonardo DiCaprio said no to Cliff Booth. Here's why Leonardo DiCaprio was set to return as Rick Dalton in The Further Mis-Adventures of Cliff Booth before pulling out over the padding the role required, according to David Fincher. Speaking to GQ, the director said the sticking...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693154-leonardo-dicaprio-said-no-to-cliff-booth-heres-why",
+          "published_at": "2026-11-30T01:51:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693154-leonardo-dicaprio-said-no-to-cliff-booth-heres-why",
+        "publisher_url": "https://www.geo.tv/latest/693154-leonardo-dicaprio-said-no-to-cliff-booth-heres-why",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-30T02:32:16.828787+00:00"
+  "updated_at": "2026-11-30T03:45:57.596323+00:00"
 }
