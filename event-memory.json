@@ -218779,7 +218779,1560 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d8dab67f1f6b494fb4ef3981",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:46:41+00:00",
+      "last_update": "2026-12-01T05:26:58+00:00",
+      "event": "Gold prices latest update: Dec 1, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dec",
+        "gold",
+        "latest",
+        "prices",
+        "samaa",
+        "update"
+      ],
+      "source_excerpt": "Gold prices latest update: Dec 1, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjg3NGt6Z3QxNGpoSXlETHVRNGZuMGhsRWpqRHdadWdEd3cycTJrU1BrVG9iM1kxTWdOSHBHZF82UDdmSE5UNmZKUXBhS0xtMmRZYm5uSXF3MjBJRVFYZGxqV0dmODN3OGgwR3Y5NnNwU05GOWZmeDJ6R1d4NjNqemRHLTNvYVN0cExEdkViS1J4ZVlPSnpKdkp4SEluQTA?oc=5",
+          "published_at": "2026-12-01T04:46:41+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/gold-silver-price-update-for-today-01-dec-2026/",
+          "published_at": "2026-12-01T05:01:21+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5",
+          "published_at": "2026-12-01T05:26:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9086b267233e062d7c926c6",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:59:36+00:00",
+      "last_update": "2026-12-01T04:59:36+00:00",
+      "event": "Islamabad Electric Supply Company expands digital services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "company",
+        "dawn",
+        "digital",
+        "electric",
+        "expands",
+        "islamabad",
+        "services",
+        "supply"
+      ],
+      "source_excerpt": "Islamabad Electric Supply Company expands digital services Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5",
+          "published_at": "2026-12-01T04:59:36+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048166/islamabad-electric-supply-company-expands-digital-services",
+          "published_at": "2026-12-01T04:59:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e0f977af99c0abab1f1c7aa",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:56:25+00:00",
+      "last_update": "2026-12-01T04:56:25+00:00",
+      "event": "Rapists of 10-year-old sentenced to life imprisonment in Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abdul",
+        "additional",
+        "afzal",
+        "and",
+        "assault",
+        "child",
+        "circulating",
+        "convicting",
+        "court",
+        "district",
+        "down",
+        "for",
+        "gang",
+        "handed",
+        "has",
+        "imprisonment",
+        "islamabad",
+        "judge",
+        "kabir",
+        "life",
+        "majoka",
+        "men",
+        "muhammad",
+        "old",
+        "raping",
+        "rapists",
+        "recording",
+        "sentenced",
+        "sessions",
+        "the",
+        "two",
+        "und",
+        "verdict",
+        "video",
+        "wahab",
+        "year"
+      ],
+      "source_excerpt": "ISLAMABAD: An Islamabad district court has sentenced two men to life imprisonment for gang-raping a 10-year-old child and recording and circulating a video of the assault. Additional District and Sessions Judge Muhammad Afzal Majoka handed down the verdict, convicting Abdul Wahab and Kabir Wahab und",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad",
+          "published_at": "2026-12-01T04:56:25+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0lsYmJnZEk3MndTbjJRRkVUbGZTcHF6SEJyZE13MzUwd2s0d01leFZSdzVWTmFGYmdWWGJjY2JPcEptUEdyR3dnUWNkSlVOSGJRc1BsZ3BnTVVRcmdqWE5xV2RTczBWMW1nTExEZjdyalB6a1EwVzF3Z1paQXAzbndrRzExYjBTQURqd1Q2ZjNwcmpzazlrVURZYlJLWTRocWc?oc=5",
+          "published_at": "2026-12-01T04:56:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a32775d2fa69ccf61680de6e",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:41:05+00:00",
+      "last_update": "2026-12-01T06:41:05+00:00",
+      "event": "Geo Headlines 8AM | 01 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8am",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo Headlines 8AM | 01 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXBudVl6NGhLRjN5U0JyRzFIZUdoTDBVRHZXTEFPb1QzSjhvV2UtTnhhbzB0ZWptNDdmRHpYd3JHRjloX043V0lzOEJETVdINl9GTERnYWRiNFVBbmxIOGthTVJaSFVxQkxLbVBKVGxRajh2WDgwbkdOR2NvcUpiRjkzVFdWSDA?oc=5",
+          "published_at": "2026-12-01T06:41:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXBudVl6NGhLRjN5U0JyRzFIZUdoTDBVRHZXTEFPb1QzSjhvV2UtTnhhbzB0ZWptNDdmRHpYd3JHRjloX043V0lzOEJETVdINl9GTERnYWRiNFVBbmxIOGthTVJaSFVxQkxLbVBKVGxRajh2WDgwbkdOR2NvcUpiRjkzVFdWSDA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "548d9fba18c35aca164a8b3e",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:40:38+00:00",
+      "last_update": "2026-12-01T04:40:38+00:00",
+      "event": "Faisalabad accident, smog dominate stormy Punjab Assembly session",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "accident",
+        "also",
+        "amendment",
+        "and",
+        "assembly",
+        "bill",
+        "celebra",
+        "death",
+        "dominate",
+        "emotional",
+        "entire",
+        "faisalabad",
+        "family",
+        "heated",
+        "holy",
+        "house",
+        "lahore",
+        "lawmakers",
+        "marked",
+        "member",
+        "monday",
+        "mourned",
+        "opposition",
+        "passed",
+        "printing",
+        "protests",
+        "punjab",
+        "quran",
+        "recording",
+        "road",
+        "scenes",
+        "session",
+        "smog",
+        "stormy",
+        "the",
+        "tragic"
+      ],
+      "source_excerpt": "LAHORE: Emotional scenes and heated opposition protests marked the Punjab Assembly session on Monday as lawmakers mourned the tragic death of an entire 10-member family in a Faisalabad road accident. The House also passed the Punjab Holy Quran Printing and Recording (Amendment) Bill 2026 and celebra",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session",
+          "published_at": "2026-12-01T04:40:38+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM241N2hjc1RxdXFSU1F4dFFtakhSdXk5M2xoNWRHTDE1cmhLSmZTdEdwc1VYUzJpU0ZmX1RublFzdGVzVVRJbjBWTGhLYVU5OHdHQkFMOUNpakJScVpJUUpMUVF1cFNqX1A5SlNtQUJfbDdYWUpFLVlDdGlTWVhLQ1pmS2Y4QU9BX3cyLVBSRmc5ZXZLTTRkRjdDOV9MM1k?oc=5",
+          "published_at": "2026-12-01T04:40:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session",
+        "publisher_url": "https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de42c7fec07e9105a257b98f",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:33:26+00:00",
+      "last_update": "2026-12-01T04:33:26+00:00",
+      "event": "Punjab Assembly speaker fears crisis if referendum, assembly clash",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assembly",
+        "clash",
+        "crisis",
+        "dawn",
+        "fears",
+        "punjab",
+        "referendum",
+        "speaker"
+      ],
+      "source_excerpt": "Punjab Assembly speaker fears crisis if referendum, assembly clash Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5",
+          "published_at": "2026-12-01T04:33:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048180/punjab-assembly-speaker-fears-crisis-if-referendum-assembly-clash",
+          "published_at": "2026-12-01T04:33:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "50bb374e914233b4aaafdd5e",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:31:21+00:00",
+      "last_update": "2026-12-01T06:31:35+00:00",
+      "event": "Parliament to hold joint session to extend KP Governor’s Rule",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "extend",
+        "governor",
+        "hold",
+        "joint",
+        "parliament",
+        "rule",
+        "samaa",
+        "session"
+      ],
+      "source_excerpt": "Parliament to hold joint session to extend KP Governor’s Rule samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHJaMVc0bC1pUWs2YUtUMm1RNjA4U0JISE96VGxUMDJSdEhoTlFOWEpad0I0Qk12SEdRSjFhRGJhNkR5SVh0NXVzdU1Db1duRW9sbUlHbE9MTGRfUktOZGk1d3BoRmZKcmpOb2V0Tk5MUDVqcVQ5ZnJvM0lLZV80blZRMGFjQjNNSGtoNHJoXzlpVHlZSjJOUg?oc=5",
+          "published_at": "2026-12-01T06:31:21+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/govt-decides-to-call-joint-session-of-parliament-to-approve-governor-rule-in-kp",
+          "published_at": "2026-12-01T06:31:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHJaMVc0bC1pUWs2YUtUMm1RNjA4U0JISE96VGxUMDJSdEhoTlFOWEpad0I0Qk12SEdRSjFhRGJhNkR5SVh0NXVzdU1Db1duRW9sbUlHbE9MTGRfUktOZGk1d3BoRmZKcmpOb2V0Tk5MUDVqcVQ5ZnJvM0lLZV80blZRMGFjQjNNSGtoNHJoXzlpVHlZSjJOUg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e530e85babffb63b6f67873e",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:58:18+00:00",
+      "last_update": "2026-12-01T07:14:43+00:00",
+      "event": "US judge signals Andrew and Tristan Tate are unlikely to be released from jail",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "andrew",
+        "are",
+        "from",
+        "jail",
+        "judge",
+        "released",
+        "signals",
+        "tate",
+        "tristan",
+        "unlikely"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048297/us-judge-signals-andrew-and-tristan-tate-are-unlikely-to-be-released-from-jail",
+          "published_at": "2026-12-01T04:58:18+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEE4MzhHS3RFbEt6ZkVTRmo1Z0hXeWFmQ203ZTRoOXpaNmV0Zm5TdUljQUpiUS1wbkt5b3VoQzd1ZmZYZmNHbW1nN2VJX3pYMEgzSGVjRnVneUN3RDM1cGw5ZFo0VkF1MlRnS19nTk5zamZpTlMxbjRLOVVxZ0UydnFpT3g0dw?oc=5",
+          "published_at": "2026-12-01T07:14:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048297/us-judge-signals-andrew-and-tristan-tate-are-unlikely-to-be-released-from-jail",
+        "publisher_url": "https://www.dawn.com/news/2048297/us-judge-signals-andrew-and-tristan-tate-are-unlikely-to-be-released-from-jail",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dc6fd143e22406175610897",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:47:07+00:00",
+      "last_update": "2026-12-01T06:47:07+00:00",
+      "event": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "delays",
+        "execution",
+        "fort",
+        "hasan",
+        "hood",
+        "judge",
+        "nidal",
+        "shooter"
+      ],
+      "source_excerpt": "US judge delays execution of Fort Hood shooter Nidal Hasan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDZKUFduZUlGMXN6NDFVZ2Z5WHQyYmVyQjRNVXUwWkVyYmpHMzNSTl9wRkRZS1lnaDRYQ3luX0dUdUZlbFJFclJkUnZwZTY3WVhLT0NndV9sTjdkc0lZQzVVbHV0N0pDVjBrVG01QUlGdjEtVjdwcm91blR2TG5IY1FndDdEOXRDQXVTMUVkcEtIM2s4VFYw?oc=5",
+          "published_at": "2026-12-01T06:47:07+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+          "published_at": "2026-12-01T06:47:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDZKUFduZUlGMXN6NDFVZ2Z5WHQyYmVyQjRNVXUwWkVyYmpHMzNSTl9wRkRZS1lnaDRYQ3luX0dUdUZlbFJFclJkUnZwZTY3WVhLT0NndV9sTjdkc0lZQzVVbHV0N0pDVjBrVG01QUlGdjEtVjdwcm91blR2TG5IY1FndDdEOXRDQXVTMUVkcEtIM2s4VFYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a572121177e79001373e216",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:59:26+00:00",
+      "last_update": "2026-12-01T06:18:50+00:00",
+      "event": "Massive aid cuts leave Afghan families going hungry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "aid",
+        "cuts",
+        "dawn",
+        "families",
+        "going",
+        "hungry",
+        "leave",
+        "massive"
+      ],
+      "source_excerpt": "Massive aid cuts leave Afghan families going hungry Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUNsQUlXOEg2bWhCT0I1Mmk5WXI3SXlnOU1lbkt0WEVBMTZ4X1BMZHh3VE9ab0k5T2xyZDlsWXB4dXpwVmMwWW5oaGl2cGQtckF5emRfbGNrLXlOY01WS29SWmRnNFNPeDFBWEk3MGNRSkxiaXFWT2FBUlgycDNEY1ZIMDRxc04yWHU4OVh3?oc=5",
+          "published_at": "2026-12-01T05:59:26+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048302/massive-aid-cuts-leave-afghan-families-going-hungry",
+          "published_at": "2026-12-01T06:18:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUNsQUlXOEg2bWhCT0I1Mmk5WXI3SXlnOU1lbkt0WEVBMTZ4X1BMZHh3VE9ab0k5T2xyZDlsWXB4dXpwVmMwWW5oaGl2cGQtckF5emRfbGNrLXlOY01WS29SWmRnNFNPeDFBWEk3MGNRSkxiaXFWT2FBUlgycDNEY1ZIMDRxc04yWHU4OVh3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c8a92ee1b42da315c5f56d2",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:27:44+00:00",
+      "last_update": "2026-12-01T06:01:55+00:00",
+      "event": "Five minor boys allegedly gang-rape 8-year-old girl in Faisalabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegedly",
+        "boys",
+        "faisalabad",
+        "five",
+        "gang",
+        "girl",
+        "minor",
+        "old",
+        "rape",
+        "year"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048300/five-minor-boys-allegedly-gang-rape-8-year-old-girl-in-faisalabad",
+          "published_at": "2026-12-01T05:27:44+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/five-minors-arrested-for-alleged-rape-of-eight-year-old-girl-in-faisalabad/",
+          "published_at": "2026-12-01T06:01:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048300/five-minor-boys-allegedly-gang-rape-8-year-old-girl-in-faisalabad",
+        "publisher_url": "https://www.dawn.com/news/2048300/five-minor-boys-allegedly-gang-rape-8-year-old-girl-in-faisalabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "393fdb590a52f68f4af047f1",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:36:00+00:00",
+      "last_update": "2026-12-01T06:37:30+00:00",
+      "event": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bangladesh",
+        "cross",
+        "death",
+        "geo",
+        "hasina",
+        "into",
+        "land",
+        "needed",
+        "news",
+        "ready",
+        "risk",
+        "says",
+        "sheikh"
+      ],
+      "source_excerpt": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3dvUkFzd1YxMjlaQVMzRGxneXV4MGk1VzMwdF9jdW81WUhWSGcwZ2lBYkpRdXdlS1lRUE5XZ01Xd1B4bTkxQjUzR05GaU5LT3g3TkdNZ2NWTUxhaE1xNzNROG02aFE5UzVkM0k2RnBNdkVCdGtiTVBXQ2luM2gwbV9OemczTzhGMnRaanlyMmxsZ0VXUzNBVVRBdDRZUWlVVEd0dTNoVGZtQThRaEZ5OQ?oc=5",
+          "published_at": "2026-12-01T05:36:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sheikh-hasina-says-ready-to-risk-death-cross-into-bangladesh-by-land-if-needed",
+          "published_at": "2026-12-01T06:37:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3dvUkFzd1YxMjlaQVMzRGxneXV4MGk1VzMwdF9jdW81WUhWSGcwZ2lBYkpRdXdlS1lRUE5XZ01Xd1B4bTkxQjUzR05GaU5LT3g3TkdNZ2NWTUxhaE1xNzNROG02aFE5UzVkM0k2RnBNdkVCdGtiTVBXQ2luM2gwbV9OemczTzhGMnRaanlyMmxsZ0VXUzNBVVRBdDRZUWlVVEd0dTNoVGZtQThRaEZ5OQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e88eeb8aa83ae98bf27684b",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:13:34+00:00",
+      "last_update": "2026-12-01T05:51:54+00:00",
+      "event": "Trump says Israel shouldn't attack Iran before new govt is formed: report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "before",
+        "dawn",
+        "formed",
+        "govt",
+        "iran",
+        "israel",
+        "new",
+        "report",
+        "says",
+        "shouldn",
+        "trump"
+      ],
+      "source_excerpt": "Trump says Israel shouldn't attack Iran before new govt is formed: report Dawn",
+      "sources": [
+        {
+          "name": "The Nation",
+          "url": "https://www.nation.com.pk/01-Dec-2026/trump-says-israel-shouldn-t-attack-iran-formation-new-govt",
+          "published_at": "2026-12-01T05:13:34+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTZ3QVpJTXprQlhBNFFQV0xnU0h6YzZ5ZkEwdDBSU0tFd2pjdGUyRUp0WHd4YkVKZkJFNF9VTWExZG9fQ3QtUXBXRzJyd2pmcXVBN18wQ24wRS0xUWJUUHliaVdvbm40aDhVN1BldG10NlB0dy1IOFVYSUhnNDl1MXQ0Q2ZVTE9IVTZ4V3dKeU5mc2lKYlFkTWVRZks4YnJZRndudHFQbkE?oc=5",
+          "published_at": "2026-12-01T05:51:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTZ3QVpJTXprQlhBNFFQV0xnU0h6YzZ5ZkEwdDBSU0tFd2pjdGUyRUp0WHd4YkVKZkJFNF9VTWExZG9fQ3QtUXBXRzJyd2pmcXVBN18wQ24wRS0xUWJUUHliaVdvbm40aDhVN1BldG10NlB0dy1IOFVYSUhnNDl1MXQ0Q2ZVTE9IVTZ4V3dKeU5mc2lKYlFkTWVRZks4YnJZRndudHFQbkE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "077efaf4366025f8c2ccd201",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:28:02+00:00",
+      "last_update": "2026-12-01T05:07:00+00:00",
+      "event": "Ronaldo's son takes another step toward playing with his father at Al Nassr",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "alnassr",
+        "alongside",
+        "another",
+        "closer",
+        "competitive",
+        "cristiano",
+        "dream",
+        "eldest",
+        "father",
+        "his",
+        "instagram",
+        "match",
+        "monday",
+        "nassr",
+        "nov",
+        "old",
+        "playing",
+        "pro",
+        "realising",
+        "ronaldo",
+        "senior",
+        "son",
+        "step",
+        "takes",
+        "team",
+        "the",
+        "took",
+        "toward",
+        "trained",
+        "training",
+        "when",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "Cristiano Ronaldo Jr at Al Nassr pro team training, Nov 30, 2026. — Instagram/@alnassr Cristiano Ronaldo's eldest son took a step closer to realising his dream of playing in a competitive match alongside his father on Monday when the 16-year-old trained with the Al Nassr senior...",
+      "sources": [
+        {
+          "name": "Aaj English TV",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDRPSTV4dlhLQnh6MTRmT0NnMWNONmN2TzhDaTd5VllLX0VLRVBVbmhHUWtnYTlodXhPWEVKcVZTNlhpSUtFNUpBUWJLb2MtNC1lRFpXRG5JUk1JMFA5MkJRbzhtUUZxNUQtUnJLUmJwMGZxV045dmk4LUJvcjQtOFZiclpKaVhxSmRCaUU0clVoVWM5ZHBobGVNN1VJbGU2dDY0dTB2RdIBU0FVX3lxTFBPWWdMaVUweU5wcl9XRDRTRzVBM0JHXzZhNWtPTnRna291WTFpX0owSXFnOF9KVWkzYm5HdDh3aHAzbkd4NjNUa3J1a3hrd1k2TGJj?oc=5",
+          "published_at": "2026-12-01T04:28:02+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693303-ronaldos-son-takes-another-step-toward-playing-with-his-father-at-al-nassr",
+          "published_at": "2026-12-01T05:07:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWW5CWkszQlItRGdsR1RGc3lsZnBpVnVPeWxPSkJtNm80TlFrTzBBMWVtZmZ0LUJFUzJkY3VNWWhOMnBZeVlBcEVkb3R0RUZkeGllTmI1NWlqQ1ByRkl5M05jRG1WRE1pSEhhbFcyTFFxVzBGMGw3OHBfR2Y0RnphUElYVWVvQ1hzeDJSNmw4U29SaEw5eFFyNmdJR29BV1I1UG1aTFBIUDBJMTA?oc=5",
+          "published_at": "2026-12-01T05:07:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693303-ronaldos-son-takes-another-step-toward-playing-with-his-father-at-al-nassr",
+        "publisher_url": "https://www.geo.tv/latest/693303-ronaldos-son-takes-another-step-toward-playing-with-his-father-at-al-nassr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "625cad23332fec4e2a03cf73",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:35:03+00:00",
+      "last_update": "2026-12-01T05:35:03+00:00",
+      "event": "Karachi building collapse: Rescue operation ends, 16 dead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "building",
+        "collapse",
+        "dead",
+        "ends",
+        "karachi",
+        "operation",
+        "rescue",
+        "samaa"
+      ],
+      "source_excerpt": "Karachi building collapse: Rescue operation ends, 16 dead samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVhyclpjMkl4SzN5aXFyLUZVWnRiamUwUXM2VThJYXE1OXFTVEstbkFqUl9Qd3dwejdabVRmUEtPakxEckV1UVlEYnZnVWtaQVhHOGNiVlo5czJ2bExmUjhKSV8wVnp4Q0VPQUZiNVhVdHNoUTdoRHFMb3VWSkRUT0sweW1xcy1PUEtWX0MtMW8?oc=5",
+          "published_at": "2026-12-01T05:35:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVhyclpjMkl4SzN5aXFyLUZVWnRiamUwUXM2VThJYXE1OXFTVEstbkFqUl9Qd3dwejdabVRmUEtPakxEckV1UVlEYnZnVWtaQVhHOGNiVlo5czJ2bExmUjhKSV8wVnp4Q0VPQUZiNVhVdHNoUTdoRHFMb3VWSkRUT0sweW1xcy1PUEtWX0MtMW8?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8f29934fa82816dfcdabbe70",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:07:19+00:00",
+      "last_update": "2026-12-01T06:07:19+00:00",
+      "event": "Can this Quetta football club survive with little institutional support?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "club",
+        "football",
+        "institutional",
+        "little",
+        "quetta",
+        "support",
+        "survive",
+        "this",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048304/can-this-quetta-football-club-survive-with-little-institutional-support",
+          "published_at": "2026-12-01T06:07:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048304/can-this-quetta-football-club-survive-with-little-institutional-support",
+        "publisher_url": "https://www.dawn.com/news/2048304/can-this-quetta-football-club-survive-with-little-institutional-support",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06cdfdb4218509f10d5eb3e4",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:58:00+00:00",
+      "last_update": "2026-12-01T06:58:00+00:00",
+      "event": "Four traffic cops injured in drone attack in KP's Khyber: police",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "after",
+        "alert",
+        "along",
+        "attack",
+        "cops",
+        "district",
+        "down",
+        "dpo",
+        "drone",
+        "duty",
+        "factcheckermoibinjured",
+        "for",
+        "four",
+        "high",
+        "highway",
+        "hospital",
+        "injured",
+        "june",
+        "khyber",
+        "pakhtunkhwa",
+        "pakistan",
+        "personnel",
+        "placed",
+        "police",
+        "rudimentary",
+        "security",
+        "shifted",
+        "shot",
+        "the",
+        "traffic",
+        "treatment",
+        "were",
+        "wreckage"
+      ],
+      "source_excerpt": "The wreckage of a rudimentary drone shot down by Pakistan in Khyber district, Khyber Pakhtunkhwa, June 19, 2026. — X/@FactCheckerMoIBInjured personnel shifted to hospital for treatment.Traffic police were on duty along highway: DPO.Security placed on high alert after the attack.<p...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693314-four-traffic-cops-injured-in-drone-attack-in-kps-khyber-police",
+          "published_at": "2026-12-01T06:58:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWZUYWNTOUQ3VWpaV21VQjM2b3V5X191bDN4TjRyY0NYVEdmcklkTEVVWV9DNVVTZE96ZHM3MWljQTVpZjh2c1pWSkQ3U1BrWTYtdnBlQ3dOekhxWVktZjJzYUxEZWZhaTU5YUxKRS12anJaN0NqS2JHQ1o2V003WVFhQWNRVDdseVQ1cEh6UmdNWW1UZC1YeDBLQQ?oc=5",
+          "published_at": "2026-12-01T06:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693314-four-traffic-cops-injured-in-drone-attack-in-kps-khyber-police",
+        "publisher_url": "https://www.geo.tv/latest/693314-four-traffic-cops-injured-in-drone-attack-in-kps-khyber-police",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9e76b281d87d4ad49eb9923",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:55:47+00:00",
+      "last_update": "2026-12-01T06:55:47+00:00",
+      "event": "PM to discuss Pakistan Steel Mills revival during upcoming Russia visit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "discuss",
+        "during",
+        "mills",
+        "pakistan",
+        "revival",
+        "russia",
+        "steel",
+        "upcoming",
+        "visit"
+      ],
+      "source_excerpt": "PM to discuss Pakistan Steel Mills revival during upcoming Russia visit",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pm-to-discuss-pakistan-steel-mills-revival-during-upcoming-russia-visit",
+          "published_at": "2026-12-01T06:55:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pm-to-discuss-pakistan-steel-mills-revival-during-upcoming-russia-visit",
+        "publisher_url": "https://arynews.tv/pm-to-discuss-pakistan-steel-mills-revival-during-upcoming-russia-visit",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5f7328757371ef1a232e7346",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:32:50+00:00",
+      "last_update": "2026-12-01T06:32:50+00:00",
+      "event": "Police register case after firing at MQM-P office in Karachi’s Sohrab Goth",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "case",
+        "firing",
+        "goth",
+        "karachi",
+        "mqm",
+        "office",
+        "police",
+        "register",
+        "sohrab"
+      ],
+      "source_excerpt": "Police register case after firing at MQM-P office in Karachi’s Sohrab Goth",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/police-register-case-after-firing-at-mqm-p-office-in-karachi",
+          "published_at": "2026-12-01T06:32:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/police-register-case-after-firing-at-mqm-p-office-in-karachi",
+        "publisher_url": "https://arynews.tv/police-register-case-after-firing-at-mqm-p-office-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c29d2d160b8b205b5a1f1ed0",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:06:27+00:00",
+      "last_update": "2026-12-01T06:06:27+00:00",
+      "event": "Sindh chief secretary orders evacuation of dangerous buildings",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "buildings",
+        "chief",
+        "dangerous",
+        "evacuation",
+        "orders",
+        "secretary",
+        "sindh"
+      ],
+      "source_excerpt": "Sindh chief secretary orders evacuation of dangerous buildings",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindh-chief-secretary-orders-evacuation-of-dangerous-buildings",
+          "published_at": "2026-12-01T06:06:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindh-chief-secretary-orders-evacuation-of-dangerous-buildings",
+        "publisher_url": "https://arynews.tv/sindh-chief-secretary-orders-evacuation-of-dangerous-buildings",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "679db9ec4733b175da12f24c",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:12:57+00:00",
+      "last_update": "2026-12-01T05:12:57+00:00",
+      "event": "Punjab police arrest man for harassing women after motorcycle crash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arrest",
+        "crash",
+        "for",
+        "harassing",
+        "man",
+        "motorcycle",
+        "police",
+        "punjab",
+        "women"
+      ],
+      "source_excerpt": "Punjab police arrest man for harassing women after motorcycle crash",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-police-arrest-man-for-harassing-women-after-motorcycle-crash",
+          "published_at": "2026-12-01T05:12:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-police-arrest-man-for-harassing-women-after-motorcycle-crash",
+        "publisher_url": "https://arynews.tv/punjab-police-arrest-man-for-harassing-women-after-motorcycle-crash",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ebbf4b2aaf617d066519006",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:50:56+00:00",
+      "last_update": "2026-12-01T04:50:56+00:00",
+      "event": "Shehbaz Sharif Receives Warm Welcome in Russia! Major Diplomatic Visit | Breaking News | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "diplomatic",
+        "dunya",
+        "major",
+        "news",
+        "receives",
+        "russia",
+        "sharif",
+        "shehbaz",
+        "visit",
+        "warm",
+        "welcome"
+      ],
+      "source_excerpt": "Shehbaz Sharif Receives Warm Welcome in Russia! Major Diplomatic Visit | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcGtGb3FqSTc3RmF4Z1BRUzFLdGFLUXZ6OHByVjdBN2Nrc2ZJRTJPaDFvZi1lXzFtc3J6ZUJTbEN4c0FXaDF6YUNVcGhfMV94TTY4QTNETzZoelowZzhFek8yV1d2QzFFa0xvZ3VUZ281UEFMdUZZTzZnaGtxdWxWQ1ZMYkQ3TG0tYXpHTmtvdXpEVXFsVHNRM2pxQVh3UHN3UmRVTUUwelpxMnUwMFFTejhiTDlGajV0ZHBTdWJwb19nVldiLVlabFF1QmF3M3M4T24tMkJoY2kzWnpLcExzUVFHYXpQak55?oc=5",
+          "published_at": "2026-12-01T04:50:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcGtGb3FqSTc3RmF4Z1BRUzFLdGFLUXZ6OHByVjdBN2Nrc2ZJRTJPaDFvZi1lXzFtc3J6ZUJTbEN4c0FXaDF6YUNVcGhfMV94TTY4QTNETzZoelowZzhFek8yV1d2QzFFa0xvZ3VUZ281UEFMdUZZTzZnaGtxdWxWQ1ZMYkQ3TG0tYXpHTmtvdXpEVXFsVHNRM2pxQVh3UHN3UmRVTUUwelpxMnUwMFFTejhiTDlGajV0ZHBTdWJwb19nVldiLVlabFF1QmF3M3M4T24tMkJoY2kzWnpLcExzUVFHYXpQak55?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "49655dd125a35eaad9f5c379",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:45:43+00:00",
+      "last_update": "2026-12-01T04:45:43+00:00",
+      "event": "Next 40 years may pose more complex challenges for Pakistan: Javed Jabbar",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "already",
+        "and",
+        "artificial",
+        "bringing",
+        "challenges",
+        "change",
+        "climate",
+        "complex",
+        "compound",
+        "degradation",
+        "environmental",
+        "fallout",
+        "fluid",
+        "for",
+        "formidable",
+        "global",
+        "growth",
+        "high",
+        "instability",
+        "intelligence",
+        "jabbar",
+        "javed",
+        "karachi",
+        "may",
+        "more",
+        "next",
+        "order",
+        "over",
+        "pakistan",
+        "persistent",
+        "political",
+        "population",
+        "pose",
+        "poverty",
+        "the",
+        "this",
+        "uncertain",
+        "unknown",
+        "will",
+        "years"
+      ],
+      "source_excerpt": "KARACHI: Environmental degradation, climate change, high population growth, persistent poverty, political instability and the unknown fallout of artificial intelligence will compound an already fluid and uncertain global order, bringing formidable challenges for Pakistan over the next 40 years. This",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048202/next-40-years-may-pose-more-complex-challenges-for-pakistan-javed-jabbar",
+          "published_at": "2026-12-01T04:45:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048202/next-40-years-may-pose-more-complex-challenges-for-pakistan-javed-jabbar",
+        "publisher_url": "https://www.dawn.com/news/2048202/next-40-years-may-pose-more-complex-challenges-for-pakistan-javed-jabbar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4017066eb6fd6671968390d1",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:38:05+00:00",
+      "last_update": "2026-12-01T04:38:05+00:00",
+      "event": "Why the absence of KP and Balochistan from the provinces 'debate' should worry us",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absence",
+        "and",
+        "balochistan",
+        "debate",
+        "from",
+        "provinces",
+        "should",
+        "the",
+        "why",
+        "worry"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048293/why-the-absence-of-kp-and-balochistan-from-the-provinces-debate-should-worry-us",
+          "published_at": "2026-12-01T04:38:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048293/why-the-absence-of-kp-and-balochistan-from-the-provinces-debate-should-worry-us",
+        "publisher_url": "https://www.dawn.com/news/2048293/why-the-absence-of-kp-and-balochistan-from-the-provinces-debate-should-worry-us",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1eb14e3befd6a55649cbeb44",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:37:40+00:00",
+      "last_update": "2026-12-01T04:37:40+00:00",
+      "event": "Plan to double Keenjhar Lake storage to secure Karachi’s water supply",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "140",
+        "adjoining",
+        "around",
+        "capacity",
+        "days",
+        "depressions",
+        "developing",
+        "double",
+        "extend",
+        "from",
+        "full",
+        "government",
+        "has",
+        "karachi",
+        "keenjhar",
+        "lake",
+        "linked",
+        "live",
+        "move",
+        "natural",
+        "nearly",
+        "plan",
+        "planned",
+        "secure",
+        "security",
+        "sindh",
+        "storage",
+        "supply",
+        "system",
+        "that",
+        "the",
+        "three",
+        "water",
+        "would"
+      ],
+      "source_excerpt": "KARACHI: The Sindh government has planned to nearly double the live storage capacity of the Keenjhar water system by developing three adjoining natural depressions linked to the lake, a move that would extend Karachi’s water security from around 70 to 140 days at full K-IV supply. Keenjhar Lake, the",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048208/plan-to-double-keenjhar-lake-storage-to-secure-karachis-water-supply",
+          "published_at": "2026-12-01T04:37:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048208/plan-to-double-keenjhar-lake-storage-to-secure-karachis-water-supply",
+        "publisher_url": "https://www.dawn.com/news/2048208/plan-to-double-keenjhar-lake-storage-to-secure-karachis-water-supply",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64ed00467303e36136b65c8d",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T04:36:17+00:00",
+      "last_update": "2026-12-01T04:36:17+00:00",
+      "event": "UHC assessment finds uneven health coverage across Pakistan",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "across",
+        "age",
+        "anno",
+        "assessment",
+        "balochistan",
+        "between",
+        "cover",
+        "coverag",
+        "coverage",
+        "disparities",
+        "federal",
+        "finds",
+        "for",
+        "gap",
+        "health",
+        "healthcare",
+        "islamabad",
+        "kamal",
+        "leads",
+        "minister",
+        "monday",
+        "mustafa",
+        "nced",
+        "nearly",
+        "pakistan",
+        "point",
+        "provinces",
+        "punjab",
+        "results",
+        "revealing",
+        "score",
+        "significant",
+        "the",
+        "uhc",
+        "uneven",
+        "uni",
+        "versal",
+        "with"
+      ],
+      "source_excerpt": "• Nearly 25-point gap between Islamabad, Balochistan • Punjab leads provinces with a score of 64.7 ISLAMABAD: Federal Health Minister Mustafa Kamal on Monday anno­u­nced the results of the Uni­­versal Health Cover­age (UHC) assessment for 2025, revealing significant disparities in healthcare coverag",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048231/uhc-assessment-finds-uneven-health-coverage-across-pakistan",
+          "published_at": "2026-12-01T04:36:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048231/uhc-assessment-finds-uneven-health-coverage-across-pakistan",
+        "publisher_url": "https://www.dawn.com/news/2048231/uhc-assessment-finds-uneven-health-coverage-across-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8d5373efb00ad08740f8517",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T06:33:12+00:00",
+      "last_update": "2026-12-01T06:33:12+00:00",
+      "event": "Madonna makes NSFW confession about her sensual music",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "confession",
+        "geo",
+        "her",
+        "madonna",
+        "makes",
+        "music",
+        "news",
+        "nsfw",
+        "sensual"
+      ],
+      "source_excerpt": "Madonna makes NSFW confession about her sensual music Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkJObDdScWhYMUJqbnFHM2Mwb2pCbGNBanNRLXZMcHItV0RQSVlGVnRpcndRc0ZaVnpWTjlUckZoLWkwQnljVHo2NHVOWnJySmRXOGNkT0FLWDRGdzVlYVBKcDVrbFdZWFJCS1g5dklfODFkYk5ESnlBZEVfOGRacVdzUEZ3Rk1SUExHY1ZhVQ?oc=5",
+          "published_at": "2026-12-01T06:33:12+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693315-madonna-makes-nsfw-confession-about-her-sensual-music",
+          "published_at": "2026-12-01T06:33:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkJObDdScWhYMUJqbnFHM2Mwb2pCbGNBanNRLXZMcHItV0RQSVlGVnRpcndRc0ZaVnpWTjlUckZoLWkwQnljVHo2NHVOWnJySmRXOGNkT0FLWDRGdzVlYVBKcDVrbFdZWFJCS1g5dklfODFkYk5ESnlBZEVfOGRacVdzUEZ3Rk1SUExHY1ZhVQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9ba0b9f16238e719f12c1f7",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T05:39:29+00:00",
+      "last_update": "2026-12-01T05:39:29+00:00",
+      "event": "Kardashian-Jenner family loves Kylie, Kendall's Hollywood boyfriends",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boyfriends",
+        "family",
+        "geo",
+        "hollywood",
+        "jenner",
+        "kardashian",
+        "kendall",
+        "kylie",
+        "loves",
+        "news"
+      ],
+      "source_excerpt": "Kardashian-Jenner family loves Kylie, Kendall's Hollywood boyfriends Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3oxc0o5VDJ0ZkdkNFp1Z28tYlBwcWRsX0NXNlJsQ21LT2ZxTkVSTmYxWjdlRnRJc0RLYWVXSG9iZXN1cC1HcHBheENKSjFtWUk1QnZfLURtNGRBSnJidVo5SnFDaFJSY0NtNzlMWFo3VTZ5SUtIaHJ1bGlQcTQwMEZzaG5SeW1vZTVoODVyYW15aW9GWGZsdkpiYkZweFVk?oc=5",
+          "published_at": "2026-12-01T05:39:29+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693311-kardashian-jenner-family-loves-kylie-kendalls-hollywood-boyfriends",
+          "published_at": "2026-12-01T05:39:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3oxc0o5VDJ0ZkdkNFp1Z28tYlBwcWRsX0NXNlJsQ21LT2ZxTkVSTmYxWjdlRnRJc0RLYWVXSG9iZXN1cC1HcHBheENKSjFtWUk1QnZfLURtNGRBSnJidVo5SnFDaFJSY0NtNzlMWFo3VTZ5SUtIaHJ1bGlQcTQwMEZzaG5SeW1vZTVoODVyYW15aW9GWGZsdkpiYkZweFVk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8174f1321cd9422fdd3fbebf",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T07:11:08+00:00",
+      "last_update": "2026-12-01T07:11:08+00:00",
+      "event": "GTA 6 soundtrack becomes first video game album to top Billboard",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "album",
+        "becomes",
+        "billboard",
+        "first",
+        "game",
+        "gta",
+        "samaa",
+        "soundtrack",
+        "top",
+        "video"
+      ],
+      "source_excerpt": "GTA 6 soundtrack becomes first video game album to top Billboard samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVlzZnRYV3BZb2ttTTRySXR1emhKSlBDSlJGUG9iWVAtQVcxc1VQejRGTEhDUk1fVllVTjRrVHh5aHlOWHZHUlN4OUt0LXZDajFsSXRLdnRjY3RiSkRGOV9ISUNxRlk3di1mdVh4WDYwaXpPYjREZmZic2c4TWx4cWl2RVZwMm8tUWVvaTg2c1JIelZSaXdHZlVIYTU?oc=5",
+          "published_at": "2026-12-01T07:11:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVlzZnRYV3BZb2ttTTRySXR1emhKSlBDSlJGUG9iWVAtQVcxc1VQejRGTEhDUk1fVllVTjRrVHh5aHlOWHZHUlN4OUt0LXZDajFsSXRLdnRjY3RiSkRGOV9ISUNxRlk3di1mdVh4WDYwaXpPYjREZmZic2c4TWx4cWl2RVZwMm8tUWVvaTg2c1JIelZSaXdHZlVIYTU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "47ff25aa98c48d3a5aedb12b",
+      "remembered_at": "2026-12-01T07:21:41.506777+00:00",
+      "event_date": "2026-12-01T07:10:33+00:00",
+      "last_update": "2026-12-01T07:10:33+00:00",
+      "event": "Petroleum jelly can help protect skin from winter dryness and itching",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "can",
+        "dryness",
+        "from",
+        "help",
+        "itching",
+        "jelly",
+        "petroleum",
+        "protect",
+        "samaa",
+        "skin",
+        "winter"
+      ],
+      "source_excerpt": "Petroleum jelly can help protect skin from winter dryness and itching samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQby1vcFJiZ1hGY0tqTHJ3a25ZaXZQbmZPZnpiUmZid0ZCTHRrRjdqQ280YzdlZkIwVzdIWVJOYURObThnek9rMWFmOGYxU0NWNWhHdHdxMVdDaEdqOFQ5MnZrUUNGdUdFcW05Q0t2bTBXQm8xQ24tbWR3Q0Z6c2J3YmVWQ3JCSHN4M0NhcG1PSU1EcDV2amhFU1VBMUhfaDRpalkw?oc=5",
+          "published_at": "2026-12-01T07:10:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQby1vcFJiZ1hGY0tqTHJ3a25ZaXZQbmZPZnpiUmZid0ZCTHRrRjdqQ280YzdlZkIwVzdIWVJOYURObThnek9rMWFmOGYxU0NWNWhHdHdxMVdDaEdqOFQ5MnZrUUNGdUdFcW05Q0t2bTBXQm8xQ24tbWR3Q0Z6c2J3YmVWQ3JCSHN4M0NhcG1PSU1EcDV2amhFU1VBMUhfaDRpalkw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-11-30T16:46:44.733803+00:00"
+  "updated_at": "2026-12-01T07:21:41.506777+00:00"
 }

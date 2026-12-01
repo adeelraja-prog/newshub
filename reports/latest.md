@@ -1,16 +1,16 @@
-# News Hub report - Mon 30 Nov, 09:46 PM PKT
+# News Hub report - Tue 01 Dec, 12:21 PM PKT
 
 ## Collection
-- New items this run: 315 | items in rolling pool: 315
-- Unique story clusters: 267 (duplicates merged: 48)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 29, ARY News 14, TechCrunch 12, Wired 11, TechJuice 11, Jang Urdu 10, Al Jazeera 10, The Verge 9, Engadget 9, ProPakistani 9, Bol News 8
+- New items this run: 259 | items in rolling pool: 259
+- Unique story clusters: 224 (duplicates merged: 35)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 54, Dawn Pakistan 19, Geo News 17, Dawn 14, Wired 14, Al Jazeera 11, Bol News 11, Profit by Pakistan Today 11, samaa tv 9, Dawn Latest 9, ARY News 8, ProPakistani 8
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE IN KP & SINDH? | https://www.youtube.com/watch?v=yQde0JpQ2X8
-- Adeel Raja Shorts: MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CONTROVERSY & POLITICAL SILENCE | https://www.youtube.com/watch?v=I3vgMOxeDrY
+- Adeel Raja: IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWAL WORRIED & MAULANA’S KARMA | https://www.youtube.com/watch?v=MsWPK9ZK0Sc
+- Pakistan Inside Adeel Raja: DR MARYAM NAWAZ’S DAILY OPERATIONS! BILAWAL REMEMBERS THE CONSTITUTION, MAULANA’S HEART | https://www.youtube.com/watch?v=h9VFTlXa9jA
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,141 +26,136 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 113/120 | empty: 2 | failed: 4 | malformed/partial: 5
+- Overall feeds with entries: 118/120 | empty: 2 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: ARY News | HTTP/status=200 | entries=101 | malformed=True
-- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### French Court Upholds Nicolas Sarkozy's Five-Year Jail Term Over Libya Financing  [NORMAL]
-- Poster: فرانسیسی عدالت نے سابق صدر نکولس سارکوزی کی سزا برقرار رکھی / French Court Upholds Sarkozy Jail Term | category politics
-- Alternative headline: Sarkozy Loses Appeal Against Conviction and Prison Sentence in Libya Campaign Case
+### Faisalabad Tragedy and Smog Dominate Stormy Punjab Assembly Session  [NORMAL]
+- Poster: فیصل آباد حادثے اور سموگ پر پنجاب اسمبلی کا ہنگامہ خیز اجلاس / Faisalabad Tragedy & Smog Dominate Assembly | category politics
+- Alternative headline: Opposition Slams Punjab Government Over Fatal Accident and Smog Crisis
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing
-- Supporting coverage: Dawn Latest, Geo News
-- Keywords: Nicolas Sarkozy, French court, Libya financing, prison sentence, appeal | hashtags: #NicolasSarkozy #France #Court #News
-- Scheduled: Mon 30 Nov, 09:46 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Punjab Assembly, Faisalabad accident, smog, Rana Aftab Ahmad Khan, Punjab Holy Quran Bill | hashtags: #PunjabAssembly #Faisalabad #Smog #Pakistan
+- Scheduled: Tue 01 Dec, 12:21 PM PKT
 - Caption:
 ```
-A French appeals court has upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence over illegal campaign financing.
+Lawmakers traded heated protests in the Punjab Assembly over a tragic Faisalabad crash that wiped out an entire 10-member family.
 
-A French appeals court upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence for criminal conspiracy regarding illegal Libyan financing for his 2007 election campaign. The court stated he played a decisive role as the sole beneficiary, though no immediate incarceration order was issued.
+A stormy Punjab Assembly session on Monday witnessed emotional scenes and heated opposition protests over a tragic road accident in Faisalabad that claimed the lives of 10 members of a single family. Lawmakers also discussed smog concerns, passed the Punjab Holy Quran Printing and Recording (Amendment) Bill 2026, and acknowledged the return of Pakistan's first astronaut.
 
-فرانسیسی عدالتِ اپیل نے سابق صدر نکولس سارکوزی کی 2007 کی انتخابی مہم کے لیے لیبیا سے غیر قانونی فنڈنگ حاصل کرنے کے مقدمے میں سزا اور پانچ سال قید کا فیصلہ برقرار رکھا ہے۔ عدالت نے کہا کہ وہ اس اسکیم کے مرکزی کردار تھے۔
+پنجاب اسمبلی کے ہنگامہ خیز اجلاس میں فیصل آباد میں سڑک کے دلخراش حادثے میں ایک ہی خاندان کے 10 افراد جاں بحق ہونے پر شدید احتجاج کیا گیا۔ ایوان میں سموگ کے مسائل پر بھی بات چیت کی گئی اور قرآن پاک پرنٹنگ اینڈ ریکارڈنگ ترمیمی بل 2026 منظور کیا گیا۔
 
-First reported by Dawn Latest; also reported by Geo News
+First reported by Dawn Pakistan.
 
-#NicolasSarkozy #France #Court #News
+#PunjabAssembly #Faisalabad #Smog #Pakistan
 ```
 
-### Committees Formed to Drive Development of Local Currency Bond Market  [NORMAL]
-- Poster: مقامی کرنسی کے بانڈ مارکیٹ کی ترقی کے لیے کمیٹیاں تشکیل / Committees Formed for Bond Market | category economy
-- Alternative headline: Government Steps Up Efforts to Upgrade Local Currency Bond Market
+### Gold and Silver Price Updates Released for December 1, 2026  [NORMAL]
+- Poster: پاکستان میں سونے اور چاندی کی نئی قیمتیں جاری / Gold & Silver Prices Updated | category other
+- Alternative headline: Latest Market Rates for Gold and Silver Across Pakistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxOV3E2bW1uQVlBNUoxSGVjNjJDQ3BqX09uX0dvZVBOUjRPNUdUclFSVlA4eTh3d0hBSm1kZkUxSElCdmEwWkxnR0hUcENHN3dMSVNFc2hVbTUyakFsX2gtX1JnczIxRzd1TTVpVS1ZWlRCX3hKMDB2aTBSbGlOdkUyOXV4MVh2Q3J1S1JaTDZ6R1RxbENwZVduX0ZvV2JyZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxOV3E2bW1uQVlBNUoxSGVjNjJDQ3BqX09uX0dvZVBOUjRPNUdUclFSVlA4eTh3d0hBSm1kZkUxSElCdmEwWkxnR0hUcENHN3dMSVNFc2hVbTUyakFsX2gtX1JnczIxRzd1TTVpVS1ZWlRCX3hKMDB2aTBSbGlOdkUyOXV4MVh2Q3J1S1JaTDZ6R1RxbENwZVduX0ZvV2JyZw?oc=5
-- Supporting coverage: Dawn, Dawn Latest, ProPakistani
-- Keywords: bond market, local currency, committees, development, government | hashtags: #BondMarket #Economy #Pakistan #Finance
-- Scheduled: Mon 30 Nov, 09:56 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5
+- Supporting coverage: Profit by Pakistan Today, TechJuice, samaa tv
+- Keywords: Gold prices, silver price, Pakistan market, December 1 2026 | hashtags: #GoldRate #Silver #PakistanEconomy
+- Scheduled: Tue 01 Dec, 12:31 PM PKT
 - Caption:
 ```
-Special committees have been established to work on the development and upgrading of the local currency bond market.
+Check the latest market updates for gold and silver prices in Pakistan as reported on December 1, 2026.
 
-Committees have been formed to oversee and accelerate the development of the local currency bond market, marking a significant step by authorities to strengthen financial frameworks and improve market operations.
+Latest market updates detailing gold and silver prices across Pakistan were published by media outlets on December 1, 2026. Consumers and investors track these daily rates closely to monitor precious metal market fluctuations.
 
-مقامی کرنسی کے بانڈ مارکیٹ کی ترقی اور بہتری کے لیے خصوصی کمیٹیاں تشکیل دے دی گئی ہیں تاکہ مالیاتی نظام کو مزید مستحکم بنایا جا سکے۔
+یکم دسمبر 2026 کو میڈیا اداروں کی جانب سے پاکستان بھر میں سونے اور چاندی کی قیمتوں کے حوالے سے تازہ ترین مارکیٹ اپ ڈیٹس جاری کی گئیں۔
 
-First reported by Dawn; also reported by ProPakistani
+First reported by samaa tv.
 
-#BondMarket #Economy #Pakistan #Finance
+#GoldRate #Silver #PakistanEconomy
 ```
 
-### Sealing of Fazlur Rehman's Islamabad Residence Challenged in IHC  [NORMAL]
-- Poster: فضل الرحمان کی اسلام آباد رہائش گاہ سیل کرنے کے خلاف عدالت سے رجوع / Fazl Residence Sealing Challenged | category courts
-- Alternative headline: Islamabad High Court Moves to Hear Challenge Against Sealing of Fazl's House
+### Islamabad Electric Supply Company Expands Its Digital Services  [NORMAL]
+- Poster: اسلام آباد الیکٹرک سپلائی کمپنی کا ڈیجیٹل خدمات میں وسعت کا اعلان / IESCO Expands Digital Services | category other
+- Alternative headline: IESCO Rolls Out New Digital Service Enhancements for Consumers
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2dsa0pmdEk5RWFhT2Y4eUFCcklTUWxIM2trZ1RTc0c2UXVpMmo4S0dpWEtKYUpvcmFMN2JrOVgtYTVUNkNVUzVINU9VR2N6TlZHVWFaN0ZOQ01pOERLckd1a2ZEZFppczFRR1dKUGJ5c2lTRE5ablIzZDM1SWxWSnIxZ19DM1RiY1J6YUkyV3BaZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2dsa0pmdEk5RWFhT2Y4eUFCcklTUWxIM2trZ1RTc0c2UXVpMmo4S0dpWEtKYUpvcmFMN2JrOVgtYTVUNkNVUzVINU9VR2N6TlZHVWFaN0ZOQ01pOERLckd1a2ZEZFppczFRR1dKUGJ5c2lTRE5ablIzZDM1SWxWSnIxZ19DM1RiY1J6YUkyV3BaZw?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Fazlur Rehman, Islamabad High Court, residence sealed, CDA, legal challenge | hashtags: #FazlurRehman #IslamabadHighCourt #Politics #Pakistan
-- Scheduled: Mon 30 Nov, 10:06 PM PKT
+- Keywords: IESCO, Islamabad Electric Supply Company, digital services, electricity | hashtags: #IESCO #Islamabad #DigitalServices
+- Scheduled: Tue 01 Dec, 12:41 PM PKT
 - Caption:
 ```
-A legal challenge has been filed in the Islamabad High Court against the recent sealing of JUI-F chief Fazlur Rehman's residence.
+Islamabad Electric Supply Company has announced an expansion of its digital services to improve consumer accessibility.
 
-The sealing of JUI-F chief Fazlur Rehman's Islamabad residence has been officially challenged in the Islamabad High Court. The CDA had previously sealed the property following the cancellation of the owner's CNIC.
+Islamabad Electric Supply Company (IESCO) has taken steps to expand its digital services portfolio, aiming to streamline consumer interactions, bill management, and complaint resolution through online platforms.
 
-اسلام آباد ہائی کورٹ میں جے یو آئی کے سربراہ مولانا فضل الرحمان کی اسلام آباد رہائش گاہ کو سیل کرنے کے اقدام کے خلاف درخواست دائر کر دی گئی ہے۔
+اسلام آباد الیکٹرک سپلائی کمپنی (آئیسکو) نے صارفین کی سہولت کے لیے اپنی ڈیجیٹل خدمات کو وسعت دینے کا اعلان کیا ہے تاکہ آن لائن پلیٹ فارمز کے ذریعے معاملات کو بہتر بنایا جا سکے۔
 
-First reported by Dawn; also reported by Dawn Pakistan
+First reported by Dawn.
 
-#FazlurRehman #IslamabadHighCourt #Politics #Pakistan
+#IESCO #Islamabad #DigitalServices
 ```
 
-### Talha Khan Leads Pakistan's Charge Into Tennis Championships  [NORMAL]
-- Poster: طلحہ خان نے ٹینس چیمپئن شپ میں پاکستان کی نمائندگی سنبھال لی / Talha Khan Leads Tennis Charge | category sports
-- Alternative headline: Talha Khan Qualifies for Main Draw of Prestigious Tennis Championships
+### Islamabad Court Sentences Two Men to Life Imprisonment for Child Rape  [NORMAL]
+- Poster: اسلام آباد میں 10 سالہ بچے سے زیادتی کے مجرموں کو عمر قید / Life Imprisonment for Child Rapists | category courts
+- Alternative headline: Gang-Rapists Convicted and Fined Under PPC and PECA in Islamabad
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimwFBVV95cUxPQm5qQ2U4MlVVc3plcFpLZkU0bDZ4R1cybDVfUHdRcHhsR2RYVGdxT1pHeHZBQ2tweGRBWW1JU1Z0Mm02dVdMdGRReU8wZ212QnotYy1JWTVEbllzS255YjY4RWlBbWhNWjBRNmxaaGhJLWhKRUVydnZHc1JqbU9kRGtwNE9yaThuamNuQlE1cGxaWFhjejUxY1lqMNIBowFBVV95cUxNQmJ6ZHlMMlBBWVdsNWc2TUhyVndsSUtvcG5oLWRRMmRKWkNfYVV4YlNpdjlzcXh6ZXBGTFJITm1FckR2ekxWeHlCRm12Z0hTeXBja2Rfbk9DOUp2bVlrSnEwT0E3UU1BbDk1Y3dSVmxwR084Y1BPWWhGRUJRZEVTZjJyeTh5eGNKaHRDYUMzOFFaQnpqaWcxOFNTdExCejVrTXlz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimwFBVV95cUxPQm5qQ2U4MlVVc3plcFpLZkU0bDZ4R1cybDVfUHdRcHhsR2RYVGdxT1pHeHZBQ2tweGRBWW1JU1Z0Mm02dVdMdGRReU8wZ212QnotYy1JWTVEbllzS255YjY4RWlBbWhNWjBRNmxaaGhJLWhKRUVydnZHc1JqbU9kRGtwNE9yaThuamNuQlE1cGxaWFhjejUxY1lqMNIBowFBVV95cUxNQmJ6ZHlMMlBBWVdsNWc2TUhyVndsSUtvcG5oLWRRMmRKWkNfYVV4YlNpdjlzcXh6ZXBGTFJITm1FckR2ekxWeHlCRm12Z0hTeXBja2Rfbk9DOUp2bVlrSnEwT0E3UU1BbDk1Y3dSVmxwR084Y1BPWWhGRUJRZEVTZjJyeTh5eGNKaHRDYUMzOFFaQnpqaWcxOFNTdExCejVrTXlz?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: Talha Khan, tennis, championships, Pakistan sports, tournament | hashtags: #TalhaKhan #Tennis #PakistanSports #Sports
-- Scheduled: Mon 30 Nov, 10:16 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: child rape conviction, Islamabad court, life imprisonment, PECA, Muhammad Afzal Majoka | hashtags: #Islamabad #Justice #ChildSafety #Court
+- Scheduled: Tue 01 Dec, 12:51 PM PKT
 - Caption:
 ```
-Talha Khan is spearheading Pakistan's campaign as he advances into the tennis championships.
+An Islamabad court sentenced two men to life imprisonment for gang-raping a 10-year-old child and circulating a video of the assault.
 
-Talha Khan has successfully led Pakistan's charge into the tennis championships, showcasing strong performances to secure his place and represent the country at a competitive level.
+An Islamabad district court sentenced Abdul Wahab and Kabir Wahab to life imprisonment for gang-raping a 10-year-old child and recording the assault in June 2025. The judge also imposed additional prison terms and fines under the Pakistan Penal Code and PECA, dismissing a private compromise application.
 
-طلحہ خان نے ٹینس چیمپئن شپ میں شاندار کارکردگی کا مظاہرہ کرتے ہوئے پاکستان کی نمائندگی کو آگے بڑھایا ہے۔
+اسلام آباد کی ضلعی عدالت نے 10 سالہ بچے سے گینگ زیادتی اور اس کی ویڈیو بنانے اور پھیلانے کے جرم میں دو افراد کو عمر قید کی سزا سنا دی۔ عدالت نے ملزمان پر جرمانہ بھی عائد کیا اور صلح کی درخواست مسترد کر دی۔
 
-First reported by The Express Tribune; also reported by Pakistan Today
+First reported by Dawn Pakistan.
 
-#TalhaKhan #Tennis #PakistanSports #Sports
+#Islamabad #Justice #ChildSafety #Court
 ```
 
-### Ahsan Iqbal Stresses Viewing Provincial Debates Through National Welfare Lens  [NORMAL]
-- Poster: صوبوں کی بحث کو ملک و عوام کی بہتری کے لیے دیکھنا چاہیے: احسن اقبال / Ahsan Iqbal on Provincial Debate | category politics
-- Alternative headline: Power Concentration in Provinces Hinders Service Delivery, Says Ahsan Iqbal
+### Punjab Assembly Speaker Warns of Crisis Over Referendum and Assembly Clash  [NORMAL]
+- Poster: پنجاب اسمبلی کے اسپیکر کا ریفرنڈم اور اسمبلی تصادم پر بحران کا خدشہ / Speaker Warns of Political Crisis | category politics
+- Alternative headline: Potential Clash Between Referendum and Assembly Could Spark Crisis: Speaker
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1638083 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1638083
-- Supporting coverage: Jang Urdu, UrduPoint
-- Keywords: Ahsan Iqbal, provinces, district governments, service delivery, federal minister | hashtags: #AhsanIqbal #Government #PakistanPolitics #News
-- Scheduled: Mon 30 Nov, 10:26 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Punjab Assembly speaker, referendum, assembly clash, political crisis | hashtags: #PunjabAssembly #Politics #Pakistan
+- Scheduled: Tue 01 Dec, 01:01 PM PKT
 - Caption:
 ```
-Federal Minister Ahsan Iqbal stated that discussions surrounding provinces should focus purely on the welfare of the country and its citizens.
+The Punjab Assembly speaker has expressed grave concerns over a potential institutional crisis if a referendum and assembly functions clash.
 
-Federal Minister for Planning Ahsan Iqbal stated that debates regarding provinces should prioritize national and public interest. He noted that service delivery is hampered by power concentration in provinces, adding that 160 empowered district governments would have prevented such demands.
+The Punjab Assembly speaker has warned of a looming political and institutional crisis should a direct clash occur between a referendum and the assembly's legislative proceedings, highlighting growing tensions in the provincial political landscape.
 
-وفاقی وزیر منصوبہ بندی احسن اقبال نے کہا ہے کہ صوبوں سے متعلق بحث کو ملک اور عوام کی بہتری کے مفاد میں دیکھنا چاہیے۔ انہوں نے مزید کہا کہ اختیارات کا ارتکاز تسلی بخش سروس ڈلیوری میں بڑی رکاوٹ ہے۔
+پنجاب اسمبلی کے اسپیکر نے خدشہ ظاہر کیا ہے کہ اگر ریفرنڈم اور اسمبلی کے امور کے درمیان تصادم ہوا تو ایک سنگین سیاسی اور ادارہ جاتی بحران پیدا ہو سکتا ہے۔
 
-First reported by Jang Urdu; also reported by UrduPoint
+First reported by Dawn.
 
-#AhsanIqbal #Government #PakistanPolitics #News
+#PunjabAssembly #Politics #Pakistan
 ```
 
-- Indian outlets blocked this run: 18 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 11 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -249,30 +244,32 @@ First reported by Jang Urdu; also reported by UrduPoint
 - [published] normal | Experts propose five-point agenda to reset economic governance in Paki | Mon 30 Nov, 03:10 AM PKT
 - [published] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
 - [published] promo | [YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE I | Mon 30 Nov, 09:46 PM PKT
-- [queued] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
-- [queued] normal | French Court Upholds Nicolas Sarkozy's Five-Year Jail Term Over Libya  | Mon 30 Nov, 09:46 PM PKT
-- [queued] normal | Committees Formed to Drive Development of Local Currency Bond Market | Mon 30 Nov, 09:56 PM PKT
-- [queued] normal | Sealing of Fazlur Rehman's Islamabad Residence Challenged in IHC | Mon 30 Nov, 10:06 PM PKT
-- [queued] normal | Talha Khan Leads Pakistan's Charge Into Tennis Championships | Mon 30 Nov, 10:16 PM PKT
-- [queued] normal | Ahsan Iqbal Stresses Viewing Provincial Debates Through National Welfa | Mon 30 Nov, 10:26 PM PKT
+- [published] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
+- [queued] promo | [YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWA | Tue 01 Dec, 12:21 PM PKT
+- [queued] promo | [YouTube] DR MARYAM NAWAZ’S DAILY OPERATIONS! BILAWAL REMEMBERS THE CO | Tue 01 Dec, 12:21 PM PKT
+- [queued] normal | Faisalabad Tragedy and Smog Dominate Stormy Punjab Assembly Session | Tue 01 Dec, 12:21 PM PKT
+- [queued] normal | Gold and Silver Price Updates Released for December 1, 2026 | Tue 01 Dec, 12:31 PM PKT
+- [queued] normal | Islamabad Electric Supply Company Expands Its Digital Services | Tue 01 Dec, 12:41 PM PKT
+- [queued] normal | Islamabad Court Sentences Two Men to Life Imprisonment for Child Rape | Tue 01 Dec, 12:51 PM PKT
+- [queued] normal | Punjab Assembly Speaker Warns of Crisis Over Referendum and Assembly C | Tue 01 Dec, 01:01 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE IN KP & SINDH?'.
+- Published '[YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CONTROVERSY & POLITICAL SILENCE'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 11406 | output tokens: 6421
+- Calls: 7 | prompt tokens: 13743 | output tokens: 6875
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 60 column 7 (char 3038)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 69 column 7 (char 3295)
