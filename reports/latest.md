@@ -1,16 +1,18 @@
-# News Hub report - Tue 01 Dec, 12:21 PM PKT
+# News Hub report - Wed 02 Dec, 09:54 AM PKT
 
 ## Collection
-- New items this run: 259 | items in rolling pool: 259
-- Unique story clusters: 224 (duplicates merged: 35)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 54, Dawn Pakistan 19, Geo News 17, Dawn 14, Wired 14, Al Jazeera 11, Bol News 11, Profit by Pakistan Today 11, samaa tv 9, Dawn Latest 9, ARY News 8, ProPakistani 8
+- New items this run: 196 | items in rolling pool: 196
+- Unique story clusters: 149 (duplicates merged: 47)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
+- Items per outlet: Dawn 78, Dawn Pakistan 18, Investify 17, Dawn Latest 16, Al Jazeera 15, Geo News 7, Profit by Pakistan Today 7, The Express Tribune 6, ARY News 4, Dunya News 4, TechJuice 4, BBC 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWAL WORRIED & MAULANA’S KARMA | https://www.youtube.com/watch?v=MsWPK9ZK0Sc
-- Pakistan Inside Adeel Raja: DR MARYAM NAWAZ’S DAILY OPERATIONS! BILAWAL REMEMBERS THE CONSTITUTION, MAULANA’S HEART | https://www.youtube.com/watch?v=h9VFTlXa9jA
+- Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE | BARRISTER GOHAR & NATIONAL GOVERNMENT | https://www.youtube.com/watch?v=ssjGAYa06SA
+- Adeel Raja: IMRAN KHAN MESSAGE TO MAULANA | KAMRAN SHAHID DENIES BIG OFFER NEWS | MOHSIN NAQVI | https://www.youtube.com/watch?v=PQ3KCxbhAqc
+- Adeel Raja Shorts: NEW PROVINCES DEBATE IN PAKISTAN: BILAWAL AND MAULANA’S POLITICAL DRAMA EXPOSED! | https://www.youtube.com/watch?v=mo_sda9ZMq4
+- Pakistan Inside Adeel Raja: IS PAKISTAN HEADING TOWARDS A NATIONAL GOVERNMENT? MAULANA FAZLUR REHMAN MYSTERY & SHEHBAZ VISIT | https://www.youtube.com/watch?v=wYs1edoiyeg
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,136 +28,161 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 118/120 | empty: 2 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Faisalabad Tragedy and Smog Dominate Stormy Punjab Assembly Session  [NORMAL]
-- Poster: فیصل آباد حادثے اور سموگ پر پنجاب اسمبلی کا ہنگامہ خیز اجلاس / Faisalabad Tragedy & Smog Dominate Assembly | category politics
-- Alternative headline: Opposition Slams Punjab Government Over Fatal Accident and Smog Crisis
+### Saudi Arabia and Qatar sign landmark defence cooperation agreement  [NORMAL]
+- Poster: سعودی عرب اور قطر کے درمیان دفاعی تعاون کا معاہدہ طے پا گیا / Saudi Arabia, Qatar sign defence pact | category politics
+- Alternative headline: Saudi Arabia and Qatar ink new defence pact
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2048186/faisalabad-accident-smog-dominate-stormy-punjab-assembly-session
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: Punjab Assembly, Faisalabad accident, smog, Rana Aftab Ahmad Khan, Punjab Holy Quran Bill | hashtags: #PunjabAssembly #Faisalabad #Smog #Pakistan
-- Scheduled: Tue 01 Dec, 12:21 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWRGX1pKYlZhZzN6ZFh6WTVyVlBCcnFFUGdLS1R0WUkyMU9pZlJmOGk5clVDR2lUQWF4c2hQOFMyQjA2OUVoWEJyamdqRzFtMzh1Q19RMFNNRTVOd25fUUgzZzhVb0xNZjd4c0drWXB4MnlyODR3UEJHRlNNT28yUnhGRV9hX1V4Q2xmYllJWklmUUJIb3NZZloxNkt3bk1kZHhvMWFqdGQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWRGX1pKYlZhZzN6ZFh6WTVyVlBCcnFFUGdLS1R0WUkyMU9pZlJmOGk5clVDR2lUQWF4c2hQOFMyQjA2OUVoWEJyamdqRzFtMzh1Q19RMFNNRTVOd25fUUgzZzhVb0xNZjd4c0drWXB4MnlyODR3UEJHRlNNT28yUnhGRV9hX1V4Q2xmYllJWklmUUJIb3NZZloxNkt3bk1kZHhvMWFqdGQ?oc=5
+- Supporting coverage: Dawn, Al Jazeera, Al Jazeera, Al Jazeera
+- Keywords: defence cooperation, Saudi Arabia, Qatar, agreement, minister, pact | hashtags: #SaudiArabia #Qatar #Defence #Geopolitics #News
+- Scheduled: Wed 02 Dec, 09:54 AM PKT
 - Caption:
 ```
-Lawmakers traded heated protests in the Punjab Assembly over a tragic Faisalabad crash that wiped out an entire 10-member family.
+In a major regional development, Saudi Arabia and Qatar have signed a new agreement for defence cooperation, according to official reports.
 
-A stormy Punjab Assembly session on Monday witnessed emotional scenes and heated opposition protests over a tragic road accident in Faisalabad that claimed the lives of 10 members of a single family. Lawmakers also discussed smog concerns, passed the Punjab Holy Quran Printing and Recording (Amendment) Bill 2026, and acknowledged the return of Pakistan's first astronaut.
+Saudi Arabia and Qatar have officially signed a new agreement aimed at enhancing defence cooperation between the two nations, a government minister confirmed. The pact marks a significant step in regional diplomatic and security relations.
 
-پنجاب اسمبلی کے ہنگامہ خیز اجلاس میں فیصل آباد میں سڑک کے دلخراش حادثے میں ایک ہی خاندان کے 10 افراد جاں بحق ہونے پر شدید احتجاج کیا گیا۔ ایوان میں سموگ کے مسائل پر بھی بات چیت کی گئی اور قرآن پاک پرنٹنگ اینڈ ریکارڈنگ ترمیمی بل 2026 منظور کیا گیا۔
-
-First reported by Dawn Pakistan.
-
-#PunjabAssembly #Faisalabad #Smog #Pakistan
-```
-
-### Gold and Silver Price Updates Released for December 1, 2026  [NORMAL]
-- Poster: پاکستان میں سونے اور چاندی کی نئی قیمتیں جاری / Gold & Silver Prices Updated | category other
-- Alternative headline: Latest Market Rates for Gold and Silver Across Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMigAFBVV95cUxPMF9qd2FWVTZJOVFXSHNDRDhQRjc0Z1pLa0h3Ym1yemcyRGdaZzNxNFdkdVRidVQxbkR2dEttcGpFZnIwdlF1Z0hIYTJXeG16dXdvNk1qUEp6YW9WSHVkblJkYmRla2Y5Y0haa3hlVV9DNmxnU2tEOTNHQTlzZnl0TQ?oc=5
-- Supporting coverage: Profit by Pakistan Today, TechJuice, samaa tv
-- Keywords: Gold prices, silver price, Pakistan market, December 1 2026 | hashtags: #GoldRate #Silver #PakistanEconomy
-- Scheduled: Tue 01 Dec, 12:31 PM PKT
-- Caption:
-```
-Check the latest market updates for gold and silver prices in Pakistan as reported on December 1, 2026.
-
-Latest market updates detailing gold and silver prices across Pakistan were published by media outlets on December 1, 2026. Consumers and investors track these daily rates closely to monitor precious metal market fluctuations.
-
-یکم دسمبر 2026 کو میڈیا اداروں کی جانب سے پاکستان بھر میں سونے اور چاندی کی قیمتوں کے حوالے سے تازہ ترین مارکیٹ اپ ڈیٹس جاری کی گئیں۔
-
-First reported by samaa tv.
-
-#GoldRate #Silver #PakistanEconomy
-```
-
-### Islamabad Electric Supply Company Expands Its Digital Services  [NORMAL]
-- Poster: اسلام آباد الیکٹرک سپلائی کمپنی کا ڈیجیٹل خدمات میں وسعت کا اعلان / IESCO Expands Digital Services | category other
-- Alternative headline: IESCO Rolls Out New Digital Service Enhancements for Consumers
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9lSWNLY0lZZmNDdk9YaXJBTWNUZlNTSlBVMUIxdTFXdmh1ZUxQdFNrSjFrUHllU2RhMkFpZTlweTg3R3hYQ005U0dOYmVSOVNpbWhVMk1GWHJOWW5hLWkwckpDdHRyS1Y2UFFjcG1xckdYVi1sN1VWRG1KekJHdjdiS1ByeGhoVXAxV0ZmVTBEUW0yMy00?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: IESCO, Islamabad Electric Supply Company, digital services, electricity | hashtags: #IESCO #Islamabad #DigitalServices
-- Scheduled: Tue 01 Dec, 12:41 PM PKT
-- Caption:
-```
-Islamabad Electric Supply Company has announced an expansion of its digital services to improve consumer accessibility.
-
-Islamabad Electric Supply Company (IESCO) has taken steps to expand its digital services portfolio, aiming to streamline consumer interactions, bill management, and complaint resolution through online platforms.
-
-اسلام آباد الیکٹرک سپلائی کمپنی (آئیسکو) نے صارفین کی سہولت کے لیے اپنی ڈیجیٹل خدمات کو وسعت دینے کا اعلان کیا ہے تاکہ آن لائن پلیٹ فارمز کے ذریعے معاملات کو بہتر بنایا جا سکے۔
+سعودی عرب اور قطر کے درمیان دفاعی تعاون کے فروغ کے لیے ایک نئے معاہدے پر دستخط کر دیے گئے ہیں۔ ایک وزیر نے اس پیشرفت کی تصدیق کی ہے جو دونوں ممالک کے درمیان دوطرفہ تعلقات میں اہم اہمیت رکھتی ہے۔
 
 First reported by Dawn.
 
-#IESCO #Islamabad #DigitalServices
+#SaudiArabia #Qatar #Defence #Geopolitics #News
 ```
 
-### Islamabad Court Sentences Two Men to Life Imprisonment for Child Rape  [NORMAL]
-- Poster: اسلام آباد میں 10 سالہ بچے سے زیادتی کے مجرموں کو عمر قید / Life Imprisonment for Child Rapists | category courts
-- Alternative headline: Gang-Rapists Convicted and Fined Under PPC and PECA in Islamabad
+### Legendary investor and billionaire Warren Buffett passes away at 96  [NORMAL]
+- Poster: مشہور سرمایہ کار وارن بفیٹ 96 برس کی عمر میں انتقال کر گئے / Legendary investor Warren Buffett dies at 96 | category other
+- Alternative headline: Billionaire investor Warren Buffett dies at age 96
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2048167/rapists-of-10-year-old-sentenced-to-life-imprisonment-in-islamabad
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: child rape conviction, Islamabad court, life imprisonment, PECA, Muhammad Afzal Majoka | hashtags: #Islamabad #Justice #ChildSafety #Court
-- Scheduled: Tue 01 Dec, 12:51 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96
+- Supporting coverage: Al Jazeera, Profit by Pakistan Today, Dawn Latest, Aaj English TV, ProPakistani, ARY News
+- Keywords: Warren Buffett, investor, billionaire, philanthropist, Berkshire Hathaway, tributes | hashtags: #WarrenBuffett #Investing #Business #News #Legend
+- Scheduled: Wed 02 Dec, 10:04 AM PKT
 - Caption:
 ```
-An Islamabad court sentenced two men to life imprisonment for gang-raping a 10-year-old child and circulating a video of the assault.
+Tributes from corporate leaders worldwide are pouring in following the peaceful death of billionaire investor Warren Buffett at age 96.
 
-An Islamabad district court sentenced Abdul Wahab and Kabir Wahab to life imprisonment for gang-raping a 10-year-old child and recording the assault in June 2025. The judge also imposed additional prison terms and fines under the Pakistan Penal Code and PECA, dismissing a private compromise application.
+Warren Buffett, the renowned billionaire investor, philanthropist, and head of Berkshire Hathaway, has passed away peacefully at the age of 96. Known globally as the Oracle of Omaha, tributes poured in from corporate leaders celebrating his unmatched legacy in American capitalism.
 
-اسلام آباد کی ضلعی عدالت نے 10 سالہ بچے سے گینگ زیادتی اور اس کی ویڈیو بنانے اور پھیلانے کے جرم میں دو افراد کو عمر قید کی سزا سنا دی۔ عدالت نے ملزمان پر جرمانہ بھی عائد کیا اور صلح کی درخواست مسترد کر دی۔
+معروف ارب پتی سرمایہ کار اور برکشائر ہیتھ وے کے سربراہ وارن بفیٹ 96 برس کی عمر میں انتقال کر گئے۔ دنیا بھر کے کاروباری رہنماؤں نے ان کی خدمات اور سرمایہ کاری کی دنیا میں انمٹ نقوش کو خراج تحسین پیش کیا ہے۔
 
-First reported by Dawn Pakistan.
+First reported by Dawn Latest.
 
-#Islamabad #Justice #ChildSafety #Court
+#WarrenBuffett #Investing #Business #News #Legend
 ```
 
-### Punjab Assembly Speaker Warns of Crisis Over Referendum and Assembly Clash  [NORMAL]
-- Poster: پنجاب اسمبلی کے اسپیکر کا ریفرنڈم اور اسمبلی تصادم پر بحران کا خدشہ / Speaker Warns of Political Crisis | category politics
-- Alternative headline: Potential Clash Between Referendum and Assembly Could Spark Crisis: Speaker
+### SECP registers record 5,450 new companies in November  [NORMAL]
+- Poster: ایس ای سی پی نے نومبر میں ریکارڈ 5,450 نئی کمپنیاں رجسٹر کر لیں / SECP registers record 5,450 firms in Nov | category economy
+- Alternative headline: Pakistan corporate sector sees record 5,450 new firm registrations in Nov
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmF2MXFSa1hRQ2MxZk9TUHpCMFoxSl8xLXk0aFBEa2NXM3hYR1BKdG5QdVJyWnRyWXZMMXFHVGcwNWk4R2EwLUIwcEtRYUk4M1NZMXVySGFfTElDc0R4Q3pvdENMV1BWRkZnZk40NU1Oa2NuMHpHSlRIUmY2Z2dEbzlwSXo4VEZXMmZsOVgyNXBhRHdINGJ3Q3FzV2JVRDhU?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Punjab Assembly speaker, referendum, assembly clash, political crisis | hashtags: #PunjabAssembly #Politics #Pakistan
-- Scheduled: Tue 01 Dec, 01:01 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048469/securities-and-exchange-commission-of-pakistan-enrols-record-5450-firms-in-nov | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048469/securities-and-exchange-commission-of-pakistan-enrols-record-5450-firms-in-nov
+- Supporting coverage: Dawn Latest, Dawn, Investify
+- Keywords: SECP, companies, registration, November, business, Pakistan | hashtags: #SECP #Economy #Pakistan #Business #Startups
+- Scheduled: Wed 02 Dec, 10:14 AM PKT
 - Caption:
 ```
-The Punjab Assembly speaker has expressed grave concerns over a potential institutional crisis if a referendum and assembly functions clash.
+The Securities and Exchange Commission of Pakistan registered a record 5,450 new companies in November, marking a 71 percent increase year-on-year.
 
-The Punjab Assembly speaker has warned of a looming political and institutional crisis should a direct clash occur between a referendum and the assembly's legislative proceedings, highlighting growing tensions in the provincial political landscape.
+The Securities and Exchange Commission of Pakistan (SECP) recorded its highest monthly total to date by registering 5,450 new companies in November. This reflects a 71pc increase compared to the previous year, with IT leading the sector registrations.
 
-پنجاب اسمبلی کے اسپیکر نے خدشہ ظاہر کیا ہے کہ اگر ریفرنڈم اور اسمبلی کے امور کے درمیان تصادم ہوا تو ایک سنگین سیاسی اور ادارہ جاتی بحران پیدا ہو سکتا ہے۔
+سیکیورٹیز اینڈ ایکسچینج کمیشن آف پاکستان (ایس ای سی پی) نے نومبر کے مہینے میں 5,450 نئی کمپنیاں رجسٹر کر کے اب تک کا سب سے بڑا ماہانہ ریکارڈ قائم کر لیا ہے۔ گزشتہ سال کے مقابلے میں اس میں 71 فیصد اضافہ دیکھا گیا ہے۔
+
+First reported by Dawn Latest.
+
+#SECP #Economy #Pakistan #Business #Startups
+```
+
+### Four traffic police officers injured in Jamrud quadcopter attack  [NORMAL]
+- Poster: جمرود میں کواڈ کاپٹر حملے کے دوران چار ٹریفک اہلکار زخمی / Four traffic cops hurt in Jamrud attack | category security
+- Alternative headline: Quad copter attack in Jamrud injures four traffic cops
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE15OEtPR0NHbXN5blZ2dW1mODB3S2h4cVZXUWV4LXRMNnFOT3Z1eDdoaGUtN09BNmtLeEV5ZFZmU3NxWHM5TTZPeEVlODlhaEFydVZOeU9VWU1adWhOOUZhd3I1a0ktTFYtREFJVS1TbFp3cjYyUjBEZDlfQ0Z0RjN1M295Q2htNVlXVTlnV1o?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE15OEtPR0NHbXN5blZ2dW1mODB3S2h4cVZXUWV4LXRMNnFOT3Z1eDdoaGUtN09BNmtLeEV5ZFZmU3NxWHM5TTZPeEVlODlhaEFydVZOeU9VWU1adWhOOUZhd3I1a0ktTFYtREFJVS1TbFp3cjYyUjBEZDlfQ0Z0RjN1M295Q2htNVlXVTlnV1o?oc=5
+- Supporting coverage: Dawn, The Express Tribune
+- Keywords: Jamrud attack, traffic police, injured, quadcopter, Khyber, security | hashtags: #Jamrud #Khyber #Security #BreakingNews #Pakistan
+- Scheduled: Wed 02 Dec, 10:24 AM PKT
+- Caption:
+```
+At least four traffic police officers sustained injuries following a quadcopter attack in Khyber's Jamrud area.
+
+Four traffic police officers were injured in a quadcopter attack in Jamrud, according to reports from police and local media outlets. Security forces have initiated investigations into the incident.
+
+جمرود میں کواڈ کاپٹر کے ایک حملے کے نتیجے میں چار ٹریفک پولیس اہلکار زخمی ہو گئے۔ پولیس حکام کے مطابق واقعے کی مزید تفتیش جاری ہے۔
 
 First reported by Dawn.
 
-#PunjabAssembly #Politics #Pakistan
+#Jamrud #Khyber #Security #BreakingNews #Pakistan
 ```
 
-- Indian outlets blocked this run: 2 items
+### Another batch of double-decker buses arrives in Karachi  [NORMAL]
+- Poster: کراچی کے لیے ڈبل ڈیکر بسوں کی نئی کھیپ پہنچ گئی / New batch of double-deckers arrives | category other
+- Alternative headline: New batch of double-deckers reaches the city
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5TbmhZSDc3eDVoZkdrSDBfeW1Hc013SWFOdjU0MFhDUGpDcGdIbEM5X2FxNExWdWxvaXRJVFdwbEpvelBjWmJSMmg5eHRRS3hKbmxCTTVmWEl5WVhwTlJTWm55bUJTenNINzg4dU91ZTRhMjVXbDU5OEhoM25XQTFqbTQza3Ba?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5TbmhZSDc3eDVoZkdrSDBfeW1Hc013SWFOdjU0MFhDUGpDcGdIbEM5X2FxNExWdWxvaXRJVFdwbEpvelBjWmJSMmg5eHRRS3hKbmxCTTVmWEl5WVhwTlJTWm55bUJTenNINzg4dU91ZTRhMjVXbDU5OEhoM25XQTFqbTQza3Ba?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: double-decker buses, Karachi, transport, batch, city, buses | hashtags: #Karachi #PublicTransport #DoubleDecker #News #Pakistan
+- Scheduled: Wed 02 Dec, 10:34 AM PKT
+- Caption:
+```
+Public transport enhancement continues as another fresh batch of double-decker buses arrives in the city.
+
+A new batch of double-decker buses has arrived, adding to the local transport fleet and aiming to improve urban commuting facilities for citizens.
+
+شہر میں پبلک ٹرانسپورٹ کے نظام کو بہتر بنانے کے لیے ڈبل ڈیکر بسوں کی ایک اور نئی کھیپ پہنچ گئی ہے جس سے شہریوں کو سفری سہولیات ملیں گی۔
+
+First reported by Dawn.
+
+#Karachi #PublicTransport #DoubleDecker #News #Pakistan
+```
+
+### Punjab Safe Cities Authority launches automated drone response unit  [NORMAL]
+- Poster: پنجاب سیف سٹیز اتھارٹی کی جانب سے ڈرون رسپانس یونٹ کا آغاز / PSCA launches automated drone unit | category security
+- Alternative headline: PSCA rolls out automated drone response unit
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigwFBVV95cUxNRy03VnhuUFEzVHN3ckRRWXNzenFqRWpyTENKeEF0dEFlUzJadUM5d1hFQkN4U0o4OWF4eV92ckc1NUZpOElHUU01QmxCTm5lZXdrRlNKTkcyUnBhdW4xay1SWmdMMDcwbmFmcEZHLWVsX0RHVkJkbUc5cHVrcU83bFp6dw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMigwFBVV95cUxNRy03VnhuUFEzVHN3ckRRWXNzenFqRWpyTENKeEF0dEFlUzJadUM5d1hFQkN4U0o4OWF4eV92ckc1NUZpOElHUU01QmxCTm5lZXdrRlNKTkcyUnBhdW4xay1SWmdMMDcwbmFmcEZHLWVsX0RHVkJkbUc5cHVrcU83bFp6dw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: PSCA drone unit, Punjab Safe Cities Authority, drone, automated, security, response | hashtags: #PSCA #Punjab #Security #Technology #Drones
+- Scheduled: Wed 02 Dec, 10:44 AM PKT
+- Caption:
+```
+Enhancing surveillance and security operations, the Punjab Safe Cities Authority has officially launched an automated drone response unit.
+
+The Punjab Safe Cities Authority (PSCA) has launched an automated drone response unit to bolster urban surveillance, security monitoring, and emergency response capabilities across the province.
+
+پنجاب سیف سٹیز اتھارٹی (پی ایس سی اے) نے سکیورٹی اور نگرانی کے نظام کو مزید موثر بنانے کے لیے ایک خودکار ڈرون رسپانس یونٹ کا باضابطہ آغاز کر دیا ہے۔
+
+First reported by Dawn.
+
+#PSCA #Punjab #Security #Technology #Drones
+```
+
+- Indian outlets blocked this run: 10 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -245,24 +272,25 @@ First reported by Dawn.
 - [published] normal | Is Pakistan falling behind in the global artificial intelligence race? | Mon 30 Nov, 04:00 AM PKT
 - [published] promo | [YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE I | Mon 30 Nov, 09:46 PM PKT
 - [published] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
-- [queued] promo | [YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWA | Tue 01 Dec, 12:21 PM PKT
+- [published] promo | [YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWA | Tue 01 Dec, 12:21 PM PKT
 - [queued] promo | [YouTube] DR MARYAM NAWAZ’S DAILY OPERATIONS! BILAWAL REMEMBERS THE CO | Tue 01 Dec, 12:21 PM PKT
-- [queued] normal | Faisalabad Tragedy and Smog Dominate Stormy Punjab Assembly Session | Tue 01 Dec, 12:21 PM PKT
-- [queued] normal | Gold and Silver Price Updates Released for December 1, 2026 | Tue 01 Dec, 12:31 PM PKT
-- [queued] normal | Islamabad Electric Supply Company Expands Its Digital Services | Tue 01 Dec, 12:41 PM PKT
-- [queued] normal | Islamabad Court Sentences Two Men to Life Imprisonment for Child Rape | Tue 01 Dec, 12:51 PM PKT
-- [queued] normal | Punjab Assembly Speaker Warns of Crisis Over Referendum and Assembly C | Tue 01 Dec, 01:01 PM PKT
+- [queued] promo | [YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE  | Wed 02 Dec, 09:54 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN MESSAGE TO MAULANA | KAMRAN SHAHID DENIES BIG OFF | Wed 02 Dec, 09:54 AM PKT
+- [queued] promo | [YouTube] NEW PROVINCES DEBATE IN PAKISTAN: BILAWAL AND MAULANA’S POLI | Wed 02 Dec, 09:54 AM PKT
+- [queued] promo | [YouTube] IS PAKISTAN HEADING TOWARDS A NATIONAL GOVERNMENT? MAULANA F | Wed 02 Dec, 09:54 AM PKT
+- [queued] normal | Saudi Arabia and Qatar sign landmark defence cooperation agreement | Wed 02 Dec, 09:54 AM PKT
+- [queued] normal | Legendary investor and billionaire Warren Buffett passes away at 96 | Wed 02 Dec, 10:04 AM PKT
+- [queued] normal | SECP registers record 5,450 new companies in November | Wed 02 Dec, 10:14 AM PKT
+- [queued] normal | Four traffic police officers injured in Jamrud quadcopter attack | Wed 02 Dec, 10:24 AM PKT
+- [queued] normal | Another batch of double-decker buses arrives in Karachi | Wed 02 Dec, 10:34 AM PKT
+- [queued] normal | Punjab Safe Cities Authority launches automated drone response unit | Wed 02 Dec, 10:44 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CONTROVERSY & POLITICAL SILENCE'.
+- Published '[YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWAL WORRIED & MAULANA’S KARMA'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 13743 | output tokens: 6875
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 6 | prompt tokens: 8831 | output tokens: 3535
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -272,4 +300,7 @@ First reported by Dawn.
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 69 column 7 (char 3295)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
