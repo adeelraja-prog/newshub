@@ -221908,7 +221908,1420 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b79eac79988c3d81e5a1ca23",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T03:42:01+00:00",
+      "last_update": "2026-12-03T04:04:42+00:00",
+      "event": "Houthi missile intercepted over Riyadh, debris hits office tower",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "debris",
+        "geo",
+        "hits",
+        "houthi",
+        "intercepted",
+        "missile",
+        "news",
+        "office",
+        "over",
+        "riyadh",
+        "tower"
+      ],
+      "source_excerpt": "Houthi missile intercepted over Riyadh, debris hits office tower Geo News",
+      "sources": [
+        {
+          "name": "Aaj English TV",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVlBwVFZmS1Q2SjNBT0hrNWpyWVVXVjhtWHYwZGhRRzRpZWEwbElDMEJBcWpheEdDSjVCbW9jRUd0OFFCTFRfVGVFcHp5MnlBVjVLbmxPSUhJQmZLRXh0cWNVR3dZQ0RRbE5GZXJTU2dCUENtQ1BWcV9fMU9aQ1Uyb2stWWFhMkdTSjlxWkZCMmd6cEo3alBDUFBRV2wxYmPSAVNBVV95cUxQd0Z0N2JaXzdEUlFEbU9kX09XRHdNeUJHS3lPY2dNZktfZ3dOVnYyX0hvSzlCTHNkY0RiMWhtT2JYWFJ5TUNzWEFhTG5janNfTnZCcw?oc=5",
+          "published_at": "2026-12-03T03:42:01+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVRMdjNYRXZheDBhUFRoQm1YVU1YVkp6cEZ3enV2WHA1UnpTbWRrQjU0aW9zLW13WllwV3MweC1Mem1zc3dLSEhxdDNTRnE1R3dLMVhLZk41SjI2T2x2bTNIZzI2TkhRUkZ2RGNRMGtOTDFHS3hLWnJmbVROYkQwMnY4c0FoZ1dCWXg5cXc2Wjh1QWZaRDBlUXVpMDNTeFNSTHQ1N0ZxU19jNzhsdzFOdzdDMXJxVGlmdVVqZNIBwgFBVV95cUxOdGE1NHZMbl9VSmx0bDQwc2owRjlKMUZOMElzQ1U3N3h4N250UlU5YW9zRl9tdGJlTGhkamoxcHhXREMtUzd5TjZsVG5NTGxjSlBsaklfd2JHaWE3V1VYLXRkSXBFV2VrRUFiS2J2akhOSlJzdVpnb2dNbWZIbElPMDZnNXQ2aXRRMHd6VmhUdGNLY2d0dTJIb3ZHSTBMUW12WEJNOThkNFFOV1FpVk1tZlRGNk95TXgxbHAyU2tnNlQ2QQ?oc=5",
+          "published_at": "2026-12-03T03:49:45+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5",
+          "published_at": "2026-12-03T04:04:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6d1d88b4ff0cbbed6d287b5",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T02:29:02+00:00",
+      "event": "Pakistan, China open ‘Green Channel’ at Khunjerab border crossing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "border",
+        "channel",
+        "china",
+        "crossing",
+        "dawn",
+        "green",
+        "khunjerab",
+        "open",
+        "pakistan"
+      ],
+      "source_excerpt": "Pakistan, China open ‘Green Channel’ at Khunjerab border crossing Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048676/pakistan-china-open-green-channel-at-khunjerab-border-crossing",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRVFwcUdBM2lUWDJRYnF0enJaeWpIVlBfWW0ySjlEZG5lY05mNzVEWVlLZEFzYTBvTmZTbE1CM3hXbUFvSThTOXg2dXhvYlIxQ29BWFJtQU9NNGZRWkItbndCVUVZcldlNzRJQlhPY294cFBjM0hoMElpRWM5TEZ3a3R1eTM3X00?oc=5",
+          "published_at": "2026-12-03T02:29:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "79bb3e2201051a1f042e8b62",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T03:42:04+00:00",
+      "last_update": "2026-12-03T04:17:37+00:00",
+      "event": "Nvidia’s top lawyer contradicts CEO Huang in interview, US lawmakers say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ceo",
+        "contradicts",
+        "huang",
+        "interview",
+        "lawmakers",
+        "lawyer",
+        "nvidia",
+        "say",
+        "top"
+      ],
+      "source_excerpt": "Nvidia’s top lawyer contradicts CEO Huang in interview, US lawmakers say",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say",
+          "published_at": "2026-12-03T03:42:04+00:00"
+        },
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T04:17:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say",
+        "publisher_url": "https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb4a354b2fa081340d52e0b2",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:56+00:00",
+      "last_update": "2026-12-03T02:43:18+00:00",
+      "event": "Shehbaz to reach Iran as ECO summit opens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "eco",
+        "iran",
+        "opens",
+        "reach",
+        "shehbaz",
+        "summit"
+      ],
+      "source_excerpt": "Shehbaz to reach Iran as ECO summit opens Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5",
+          "published_at": "2026-12-03T01:48:56+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048665/shehbaz-to-reach-iran-as-eco-summit-opens",
+          "published_at": "2026-12-03T02:43:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab1ecd6c31d7d354da22d354",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T02:52:07+00:00",
+      "last_update": "2026-12-03T02:52:07+00:00",
+      "event": "Heavy rain floods tents, hospitals in Gaza",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "and",
+        "but",
+        "cairo",
+        "devastated",
+        "displaced",
+        "flooded",
+        "floods",
+        "gaza",
+        "government",
+        "heavy",
+        "hospital",
+        "hospitals",
+        "media",
+        "more",
+        "muddy",
+        "night",
+        "office",
+        "officials",
+        "out",
+        "palestinians",
+        "rain",
+        "reinforcing",
+        "said",
+        "sandbags",
+        "some",
+        "spent",
+        "still",
+        "swamped",
+        "tents",
+        "than",
+        "the",
+        "them",
+        "thousands",
+        "tuesday",
+        "wards",
+        "water",
+        "with",
+        "witnesses",
+        "worn"
+      ],
+      "source_excerpt": "CAIRO: Displaced Palestinians in devastated Gaza spent Tuesday night reinforcing worn-out tents with sandbags, but heavy rain still flooded thousands of them and swamped some hospital wards with muddy water, witnesses and officials said. The Gaza government media office said more than 20,000 tents h",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+          "published_at": "2026-12-03T02:52:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+        "publisher_url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "634a341b7a71e390e7050ffe",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T01:48:32+00:00",
+      "event": "Balochistan secures 57,500 tonnes of wheat to address flour shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "500",
+        "address",
+        "balochistan",
+        "dawn",
+        "flour",
+        "secures",
+        "shortage",
+        "tonnes",
+        "wheat"
+      ],
+      "source_excerpt": "Balochistan secures 57,500 tonnes of wheat to address flour shortage Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048680/balochistan-secures-57500-tonnes-of-wheat-to-address-flour-shortage",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf104b764d7782d75e14f95f",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T03:11:03+00:00",
+      "last_update": "2026-12-03T03:49:08+00:00",
+      "event": "UBL says internal probe launched after US moves against bank’s UAE branches",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "against",
+        "bank",
+        "branches",
+        "dawn",
+        "internal",
+        "launched",
+        "moves",
+        "probe",
+        "says",
+        "uae",
+        "ubl"
+      ],
+      "source_excerpt": "UBL says internal probe launched after US moves against bank’s UAE branches Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlVySU93RnlhSEZrdlladXNHZVZ2NDFkWGdIRjZZZnJqM3hqSm4zbnZRVzVzdFBIanlJd3VOUVhHNGdyMHNIbkxqdG1RVjFJZmhDZ2MzMXlMMnAtLTRfQlRPVXJfN3NMTjZxRjR2NncwR291aGZCc0tqTVBtMFFIOVllVUF2U3gzbUZKMkljeER2YS03b0pJVEY3ZFBOamdHTFJzaUQ5aG9UeEFP?oc=5",
+          "published_at": "2026-12-03T03:11:03+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRQQUp4aVNMY2V4S2pGQWlQUXNyVFlLWHVxMi1rX3VvMU1IUS15QlhGSG5uLTlndEROM21DdG9GdXFGOGxQbGZ2N3F4OWNhZ0tmVGlyc1NjYUNwM1BSalFXU016cEhRbF9SV3FXeVBCYmxVb2kwM2sxbUFCWmdiSkhSRlZfQnRnelRkMWZnTDRYbTI4Smsw?oc=5",
+          "published_at": "2026-12-03T03:18:51+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048721/ubl-says-internal-probe-launched-after-us-moves-against-banks-uae-branches-over-iran-linked-allegations",
+          "published_at": "2026-12-03T03:49:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlVySU93RnlhSEZrdlladXNHZVZ2NDFkWGdIRjZZZnJqM3hqSm4zbnZRVzVzdFBIanlJd3VOUVhHNGdyMHNIbkxqdG1RVjFJZmhDZ2MzMXlMMnAtLTRfQlRPVXJfN3NMTjZxRjR2NncwR291aGZCc0tqTVBtMFFIOVllVUF2U3gzbUZKMkljeER2YS03b0pJVEY3ZFBOamdHTFJzaUQ5aG9UeEFP?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "81e33b8f70b3a1718c2f66fb",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T03:52:12+00:00",
+      "event": "FCCI invited to explore investment avenues in AJK",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "avenues",
+        "dawn",
+        "explore",
+        "fcci",
+        "investment",
+        "invited"
+      ],
+      "source_excerpt": "FCCI invited to explore investment avenues in AJK Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3ZjWldEa3NWMjROb3E1SXZ1S0lnX3hUM2FYbFpOTjdnYm9FZmNYRE1Qb0R3YUlsSkFyUEpJQlZJb1NHMlpPQmkxQ01Pa2p4VlVYRnMtREFVd04xeWVfS3QwMm4wMGdianBaNFNTRFFJWkhwQm1nQUNJN0ctaDd5dU1HVmFnLUpLLXhv?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048672/faisalabad-chamber-of-commerce-and-industry-invited-to-explore-investment-avenues-in-ajk",
+          "published_at": "2026-12-03T03:52:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3ZjWldEa3NWMjROb3E1SXZ1S0lnX3hUM2FYbFpOTjdnYm9FZmNYRE1Qb0R3YUlsSkFyUEpJQlZJb1NHMlpPQmkxQ01Pa2p4VlVYRnMtREFVd04xeWVfS3QwMm4wMGdianBaNFNTRFFJWkhwQm1nQUNJN0ctaDd5dU1HVmFnLUpLLXhv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8fd96103abec3c977f786f79",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:02+00:00",
+      "last_update": "2026-12-03T02:52:49+00:00",
+      "event": "PTA unveils five-year plan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "five",
+        "plan",
+        "pta",
+        "unveils",
+        "year"
+      ],
+      "source_excerpt": "PTA unveils five-year plan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMVllyUUhIcW1xMnFWLTRFNWJPWkJPcDlZdFhfS25BSkQ4SC04RFdvVEtzQk1wV21lc0ZUVGVlUTQybkdtTlZQNDQ2ekluREcyMTZnUmFCeWpfNmx5aUVVekdPcVpERVpMLU1oYw?oc=5",
+          "published_at": "2026-12-03T01:48:02+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks",
+          "published_at": "2026-12-03T02:52:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMVllyUUhIcW1xMnFWLTRFNWJPWkJPcDlZdFhfS25BSkQ4SC04RFdvVEtzQk1wV21lc0ZUVGVlUTQybkdtTlZQNDQ2ekluREcyMTZnUmFCeWpfNmx5aUVVekdPcVpERVpMLU1oYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e04c6d1f89d1bb379d3c7a7",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T02:59:47+00:00",
+      "last_update": "2026-12-03T03:00:48+00:00",
+      "event": "Oil sales dip",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "dip",
+        "oil",
+        "sales"
+      ],
+      "source_excerpt": "Oil sales dip Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FWlVSZHE0azF4OENWNlNjb09UM0ZoZk04UkVmN1JpVE4ySG0weGQ0czBacGtMdjJ6TXBfaVE4amU5Y081Z1k0QVdfYzFPWWszRXVCMkVVNUh3eHc?oc=5",
+          "published_at": "2026-12-03T02:59:47+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048718/oil-sales-dip-10pc-in-november-to-14-million-tonnes",
+          "published_at": "2026-12-03T03:00:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FWlVSZHE0azF4OENWNlNjb09UM0ZoZk04UkVmN1JpVE4ySG0weGQ0czBacGtMdjJ6TXBfaVE4amU5Y081Z1k0QVdfYzFPWWszRXVCMkVVNUh3eHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "747d1218e372e08aa4d06b08",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T04:34:56+00:00",
+      "last_update": "2026-12-03T04:34:56+00:00",
+      "event": "Lahore hospital gets Rs5bn at expense of all others in Punjab",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "450",
+        "about",
+        "across",
+        "additional",
+        "all",
+        "amount",
+        "billion",
+        "expense",
+        "failed",
+        "for",
+        "gets",
+        "government",
+        "has",
+        "hefty",
+        "hospital",
+        "hospitals",
+        "lahore",
+        "last",
+        "make",
+        "month",
+        "others",
+        "per",
+        "period",
+        "procurement",
+        "punjab",
+        "recently",
+        "released",
+        "reports",
+        "rs3",
+        "rs5bn",
+        "short",
+        "single",
+        "teaching",
+        "the",
+        "ventilators",
+        "while",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "LAHORE: The Punjab government failed to make last year’s procurement of 450 ventilators with Rs3 billion while it has recently released a hefty ‘additional amount’ of Rs5bn for a single hospital of Lahore in a short period of about a month. As per the reports, the teaching hospitals across Punjab ha",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048612/lahore-hospital-gets-rs5bn-at-expense-of-all-others-in-punjab",
+          "published_at": "2026-12-03T04:34:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048612/lahore-hospital-gets-rs5bn-at-expense-of-all-others-in-punjab",
+        "publisher_url": "https://www.dawn.com/news/2048612/lahore-hospital-gets-rs5bn-at-expense-of-all-others-in-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a4ad38d5a7bdb20bf3c9379",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T04:24:32+00:00",
+      "last_update": "2026-12-03T04:24:32+00:00",
+      "event": "Sealing of NCA Lahore’s Tollinton Block amid pro-Palestine event triggers protest",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activities",
+        "aimed",
+        "amid",
+        "and",
+        "art",
+        "arts",
+        "block",
+        "college",
+        "cooperation",
+        "eco",
+        "economic",
+        "event",
+        "express",
+        "from",
+        "government",
+        "historic",
+        "involving",
+        "its",
+        "lahore",
+        "member",
+        "national",
+        "nca",
+        "ongoing",
+        "organization",
+        "over",
+        "palestine",
+        "premises",
+        "pro",
+        "protest",
+        "punjab",
+        "related",
+        "sealed",
+        "sealing",
+        "solidarity",
+        "states",
+        "the",
+        "tollinton",
+        "took",
+        "triggers",
+        "universities",
+        "wednesday",
+        "wit"
+      ],
+      "source_excerpt": "LAHORE: The Punjab government took over the historic Tollinton Block of the National College of Arts and sealed its premises on Wednesday amid an ongoing event involving art universities from Economic Cooperation Organization (ECO) member states and related activities aimed to express solidarity wit",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048618/sealing-of-nca-lahores-tollinton-block-amid-pro-palestine-event-triggers-protest",
+          "published_at": "2026-12-03T04:24:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2048618/sealing-of-nca-lahores-tollinton-block-amid-pro-palestine-event-triggers-protest",
+        "publisher_url": "https://www.dawn.com/news/2048618/sealing-of-nca-lahores-tollinton-block-amid-pro-palestine-event-triggers-protest",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab237b9e3418a92a81901138",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T04:22:06+00:00",
+      "last_update": "2026-12-03T04:22:06+00:00",
+      "event": "What Pakistan needs to do as the 1.5°C warming threshold is now inevitable",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "inevitable",
+        "needs",
+        "now",
+        "pakistan",
+        "the",
+        "threshold",
+        "warming",
+        "what"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048723/what-pakistan-needs-to-do-as-the-15c-warming-threshold-is-now-inevitable",
+          "published_at": "2026-12-03T04:22:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048723/what-pakistan-needs-to-do-as-the-15c-warming-threshold-is-now-inevitable",
+        "publisher_url": "https://www.dawn.com/news/2048723/what-pakistan-needs-to-do-as-the-15c-warming-threshold-is-now-inevitable",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9d67bac7f04cb7c17d752391",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T03:46:21+00:00",
+      "last_update": "2026-12-03T03:46:21+00:00",
+      "event": "Editorial: Pakistan, Russia need not be prisoners of history and should improve ties in all spheres",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "and",
+        "editorial",
+        "history",
+        "improve",
+        "need",
+        "not",
+        "pakistan",
+        "prisoners",
+        "russia",
+        "should",
+        "spheres",
+        "ties"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048722/editorial-pakistan-russia-need-not-be-prisoners-of-history-and-should-improve-ties-in-all-spheres",
+          "published_at": "2026-12-03T03:46:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2048722/editorial-pakistan-russia-need-not-be-prisoners-of-history-and-should-improve-ties-in-all-spheres",
+        "publisher_url": "https://www.dawn.com/news/2048722/editorial-pakistan-russia-need-not-be-prisoners-of-history-and-should-improve-ties-in-all-spheres",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cdf30482267e60c43fda8456",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T04:28:12+00:00",
+      "last_update": "2026-12-03T04:28:12+00:00",
+      "event": "Karachi police issue traffic plan ahead of today’s religious procession",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "issue",
+        "karachi",
+        "plan",
+        "police",
+        "procession",
+        "religious",
+        "today",
+        "traffic"
+      ],
+      "source_excerpt": "Karachi police issue traffic plan ahead of today’s religious procession",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-traffic-update-for-3-december-2026",
+          "published_at": "2026-12-03T04:28:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-traffic-update-for-3-december-2026",
+        "publisher_url": "https://arynews.tv/karachi-traffic-update-for-3-december-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef3cfd09c88e245ab2801158",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T03:58:29+00:00",
+      "last_update": "2026-12-03T03:58:29+00:00",
+      "event": "Two suspects arrested in Rs50,000 bank fraud case in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "arrested",
+        "bank",
+        "case",
+        "fraud",
+        "lahore",
+        "rs50",
+        "suspects",
+        "two"
+      ],
+      "source_excerpt": "Two suspects arrested in Rs50,000 bank fraud case in Lahore",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/two-suspects-arrested-in-rs50000-bank-fraud-case-in-lahore",
+          "published_at": "2026-12-03T03:58:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/two-suspects-arrested-in-rs50000-bank-fraud-case-in-lahore",
+        "publisher_url": "https://arynews.tv/two-suspects-arrested-in-rs50000-bank-fraud-case-in-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23ec5e84a9dbe48452f95133",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T02:53:30+00:00",
+      "last_update": "2026-12-03T02:53:30+00:00",
+      "event": "Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVGhpUDVJdzdfdFlfOHI3RXpLNWdaLXVsdzJyNHpqSlk4aEVHQWZMdWV2NmRYSGpxQmtUOFRFVVEwR2xrTk1Fc0cwTTB6QUJY?oc=5",
+          "published_at": "2026-12-03T02:53:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVGhpUDVJdzdfdFlfOHI3RXpLNWdaLXVsdzJyNHpqSlk4aEVHQWZMdWV2NmRYSGpxQmtUOFRFVVEwR2xrTk1Fc0cwTTB6QUJY?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d8bf3c957a808793f910b22",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T01:48:32+00:00",
+      "event": "JUI-F moves BHC against senator’s ‘house arrest’",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "arrest",
+        "bhc",
+        "dawn",
+        "house",
+        "jui",
+        "moves",
+        "senator"
+      ],
+      "source_excerpt": "JUI-F moves BHC against senator’s ‘house arrest’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3VsLTFiSVlLU3FDMThxUUZoM2c1UE1jSzZoSUlMZXBVUnJLSFZLV2dNMnJzcVFVei0zc1I1QTZxTFNhN1lLN1g5TE5fQlR1QjFSVDhIbkNCVFdyblpTaXdsSzl2dFBVaVlscFo3UXJnTEtrbUxoaVRWcEhFV2hIWlZrdjRjQQ?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048681/jui-f-moves-bhc-against-senators-house-arrest",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3VsLTFiSVlLU3FDMThxUUZoM2c1UE1jSzZoSUlMZXBVUnJLSFZLV2dNMnJzcVFVei0zc1I1QTZxTFNhN1lLN1g5TE5fQlR1QjFSVDhIbkNCVFdyblpTaXdsSzl2dFBVaVlscFo3UXJnTEtrbUxoaVRWcEhFV2hIWlZrdjRjQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7aa4c09a4693cc30fe534f8b",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T01:48:32+00:00",
+      "event": "Search for missing Gwadar official yields no clue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clue",
+        "dawn",
+        "for",
+        "gwadar",
+        "missing",
+        "official",
+        "search",
+        "yields"
+      ],
+      "source_excerpt": "Search for missing Gwadar official yields no clue Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclEyV3Q1TElIano5VkUzb0p6cGxTWHQ1eEg3QVJQVXk1U3p0cU1COFpacldwZGRlaG5xZXBMd0tib2c3YVhXV3htY0tzOW5ZYkxnRGlJejNGamhGRkI2ejAzdjZwQTFqdzR0WU9UUVhCbTJLZnVlTnR2YWlodU1IcFNSRHZXTmFPd1dZ?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048671/search-for-missing-gwadar-official-yields-no-clue",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclEyV3Q1TElIano5VkUzb0p6cGxTWHQ1eEg3QVJQVXk1U3p0cU1COFpacldwZGRlaG5xZXBMd0tib2c3YVhXV3htY0tzOW5ZYkxnRGlJejNGamhGRkI2ejAzdjZwQTFqdzR0WU9UUVhCbTJLZnVlTnR2YWlodU1IcFNSRHZXTmFPd1dZ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4356ab9272ce470367999d7e",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:32+00:00",
+      "last_update": "2026-12-03T01:48:32+00:00",
+      "event": "PM felicitates UAE president on 55th Union Day",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "55th",
+        "dawn",
+        "day",
+        "felicitates",
+        "president",
+        "uae",
+        "union"
+      ],
+      "source_excerpt": "PM felicitates UAE president on 55th Union Day Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHZaYlppb2E1dUREODd6NWNESWRPWF8xeDdZUWJ1bGtKNVdVODRiSmktdDgyRF9HN2ozcG1fSHJXNlhfWk40TTliLXJJNzFiN3FQbi03ZmpPZWRVaHZUV1lUTUZtSk1yenp2bXhpLUEySHM1TlhMc2piQTBPUHRCUmV6U29YdE0?oc=5",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2048673/pm-felicitates-uae-president-on-55th-union-day",
+          "published_at": "2026-12-03T01:48:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHZaYlppb2E1dUREODd6NWNESWRPWF8xeDdZUWJ1bGtKNVdVODRiSmktdDgyRF9HN2ozcG1fSHJXNlhfWk40TTliLXJJNzFiN3FQbi03ZmpPZWRVaHZUV1lUTUZtSk1yenp2bXhpLUEySHM1TlhMc2piQTBPUHRCUmV6U29YdE0?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "95e45614be83d22e982115ad",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:02+00:00",
+      "last_update": "2026-12-03T01:48:02+00:00",
+      "event": "Trade gap swells 22pc in July-Nov",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "22pc",
+        "dawn",
+        "gap",
+        "july",
+        "nov",
+        "swells",
+        "trade"
+      ],
+      "source_excerpt": "Trade gap swells 22pc in July-Nov Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRUpXQzlzTC1rRlVYZlBiVExTaDJMSHJIWEl5QmxsLUxMZHdVOTVONEQ1ZjhOcDJ5dDhjdXF1U0NqaHFNQ1IzaU5sZHpQMW4tSmpnbjMxN3BrRXlaamRhdXdRcU82ODJMaklxMldhc2RLMXJsbEE?oc=5",
+          "published_at": "2026-12-03T01:48:02+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov",
+          "published_at": "2026-12-03T01:48:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRUpXQzlzTC1rRlVYZlBiVExTaDJMSHJIWEl5QmxsLUxMZHdVOTVONEQ1ZjhOcDJ5dDhjdXF1U0NqaHFNQ1IzaU5sZHpQMW4tSmpnbjMxN3BrRXlaamRhdXdRcU82ODJMaklxMldhc2RLMXJsbEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d56c9158ec6450678d0e4631",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:52:33+00:00",
+      "last_update": "2026-12-03T01:52:33+00:00",
+      "event": "Ride-hailing biker killed by ‘pillion’ in Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biker",
+        "dawn",
+        "hailing",
+        "islamabad",
+        "killed",
+        "pillion",
+        "ride"
+      ],
+      "source_excerpt": "Ride-hailing biker killed by ‘pillion’ in Islamabad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmxnTXJjaFNmMlZLS1JPMDNpaHJac3A1NTdycUdpMDNGQkNpakRqWTVad1RFbXYwSEUyMktoWTgtS2pRTGdYUE9EQkZhM2oxb3Q4ZFF2Z1BfZDdncm5FTERmcFBkeFVPbXFONXo2WnZnZkhWNDhXSWN5SlNYRXZlZFpjWWMwYkgwQVdj?oc=5",
+          "published_at": "2026-12-03T01:52:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmxnTXJjaFNmMlZLS1JPMDNpaHJac3A1NTdycUdpMDNGQkNpakRqWTVad1RFbXYwSEUyMktoWTgtS2pRTGdYUE9EQkZhM2oxb3Q4ZFF2Z1BfZDdncm5FTERmcFBkeFVPbXFONXo2WnZnZkhWNDhXSWN5SlNYRXZlZFpjWWMwYkgwQVdj?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "53a1efd5d6bc99602a50be0a",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:52:33+00:00",
+      "last_update": "2026-12-03T01:52:33+00:00",
+      "event": "Youth must lead Pakistan’s tech, economic future, says Ahsan Iqbal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "dawn",
+        "economic",
+        "future",
+        "iqbal",
+        "lead",
+        "must",
+        "pakistan",
+        "says",
+        "tech",
+        "youth"
+      ],
+      "source_excerpt": "Youth must lead Pakistan’s tech, economic future, says Ahsan Iqbal Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTlaZTNMRGpvenRlUWhHamVhRUExZ196eFVpdHYyMlQ1TVRYS1lXSjZiLVhSN3gxMHZCbEdFNmEtalJXM1E3cUxabWtwWmY0cVN3Z1lLNVJSdzlqZlJFRG1LUVpxWnBFNXkwYlRvekZVVHQtb2NlYWZrY2l4ZmhmUkJRQ2pPbElGWF9qQ2c5Z2hSX01YUnQ2cmdIMFE5UQ?oc=5",
+          "published_at": "2026-12-03T01:52:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTlaZTNMRGpvenRlUWhHamVhRUExZ196eFVpdHYyMlQ1TVRYS1lXSjZiLVhSN3gxMHZCbEdFNmEtalJXM1E3cUxabWtwWmY0cVN3Z1lLNVJSdzlqZlJFRG1LUVpxWnBFNXkwYlRvekZVVHQtb2NlYWZrY2l4ZmhmUkJRQ2pPbElGWF9qQ2c5Z2hSX01YUnQ2cmdIMFE5UQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "018defe8b52a629e80455f40",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:52:33+00:00",
+      "last_update": "2026-12-03T01:52:33+00:00",
+      "event": "Pakistan, Azerbaijan CJs sign MoU on judicial cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azerbaijan",
+        "cjs",
+        "cooperation",
+        "dawn",
+        "judicial",
+        "mou",
+        "pakistan",
+        "sign"
+      ],
+      "source_excerpt": "Pakistan, Azerbaijan CJs sign MoU on judicial cooperation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFBVWDNpOVZQanA3MEd2NXpYcjJFMTFPS0I2YVF3VTJEd0F1eDY2MW1oU3QwTGpGSnBIZ3FRTmlYay1sUGRYNUFmbW91UnpzZ1k0NXpLcTNlTWx4emcwUzJzX3UwWUdaMlNWMTl4ekNsZS05NFh0WTQ1eEtRWEk0cjZPTi1ISFNjYTZLVzRYLTFlWEll?oc=5",
+          "published_at": "2026-12-03T01:52:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFBVWDNpOVZQanA3MEd2NXpYcjJFMTFPS0I2YVF3VTJEd0F1eDY2MW1oU3QwTGpGSnBIZ3FRTmlYay1sUGRYNUFmbW91UnpzZ1k0NXpLcTNlTWx4emcwUzJzX3UwWUdaMlNWMTl4ekNsZS05NFh0WTQ1eEtRWEk0cjZPTi1ISFNjYTZLVzRYLTFlWEll?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a738f3316c8518a3f4a7035",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:52:14+00:00",
+      "last_update": "2026-12-03T01:52:14+00:00",
+      "event": "Peshawar Museum celebrates legacy of Aurel Stein",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aurel",
+        "celebrates",
+        "dawn",
+        "legacy",
+        "museum",
+        "peshawar",
+        "stein"
+      ],
+      "source_excerpt": "Peshawar Museum celebrates legacy of Aurel Stein Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb01HSXZVVWVmXzVNTFZSbXo2dzN6Tkd3MExoODV0b09Ia1paaGktTUZqaVBBX0hhcVFKeDRwd3RnTFFxLUo3ZUJYcFhaSDFBUWNUQlg1VWtXaEN4M2dfa2RXakl6dzYtR3k4ZV9ETGtySUdscU56MmtLTC1iT19nMzVHMTJaalVKUWc?oc=5",
+          "published_at": "2026-12-03T01:52:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb01HSXZVVWVmXzVNTFZSbXo2dzN6Tkd3MExoODV0b09Ia1paaGktTUZqaVBBX0hhcVFKeDRwd3RnTFFxLUo3ZUJYcFhaSDFBUWNUQlg1VWtXaEN4M2dfa2RXakl6dzYtR3k4ZV9ETGtySUdscU56MmtLTC1iT19nMzVHMTJaalVKUWc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b3a30960b59fb2dd3b8f7e7",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:52:14+00:00",
+      "last_update": "2026-12-03T01:52:14+00:00",
+      "event": "Samar vows to improve Peshawar’s cleanliness, beauty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beauty",
+        "cleanliness",
+        "dawn",
+        "improve",
+        "peshawar",
+        "samar",
+        "vows"
+      ],
+      "source_excerpt": "Samar vows to improve Peshawar’s cleanliness, beauty Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYXFySWJ0enpzTlpmNWpvSlBRLVU3QnUzdl9vQzF3RlpXNmJyTHN0RTJxQ3JjbXQxeWVmTXVxbkc5YTQxSlJ6YnIwY21BdVRRbV9ZVGZidmpSelNxZmZvZU5uTWE2QVYzYTIzaWxlVV9BNHBLQnpGQUFCRVotaGE3SkozeVJoUHpJWnAzVQ?oc=5",
+          "published_at": "2026-12-03T01:52:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYXFySWJ0enpzTlpmNWpvSlBRLVU3QnUzdl9vQzF3RlpXNmJyTHN0RTJxQ3JjbXQxeWVmTXVxbkc5YTQxSlJ6YnIwY21BdVRRbV9ZVGZidmpSelNxZmZvZU5uTWE2QVYzYTIzaWxlVV9BNHBLQnpGQUFCRVotaGE3SkozeVJoUHpJWnAzVQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7faab17b5e36f1a062a29087",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:49:52+00:00",
+      "last_update": "2026-12-03T01:49:52+00:00",
+      "event": "Wapda, Lahore shine at national basketball",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "basketball",
+        "dawn",
+        "lahore",
+        "national",
+        "shine",
+        "wapda"
+      ],
+      "source_excerpt": "Wapda, Lahore shine at national basketball Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcTBNa2t2aDI0TjRBMWlFRjlFVnRZRVBkd0JTdkZHZHh1WmhFY0ZydnRMSnpUejZGelprb0lyZDJQMnZkazNsOWJRWW9rSGhhYmYtVWpFSFlMY0VOVG8yb2o1bEpNQmlFLWNSSTc2X2FjM1RYQlJYMENCRWJDUG1aNQ?oc=5",
+          "published_at": "2026-12-03T01:49:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcTBNa2t2aDI0TjRBMWlFRjlFVnRZRVBkd0JTdkZHZHh1WmhFY0ZydnRMSnpUejZGelprb0lyZDJQMnZkazNsOWJRWW9rSGhhYmYtVWpFSFlMY0VOVG8yb2o1bEpNQmlFLWNSSTc2X2FjM1RYQlJYMENCRWJDUG1aNQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "40ae0e5c74e5942c55b7b013",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:49:52+00:00",
+      "last_update": "2026-12-03T01:49:52+00:00",
+      "event": "All Pakistan players except Muzammil crash out in first round",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "crash",
+        "dawn",
+        "except",
+        "first",
+        "muzammil",
+        "out",
+        "pakistan",
+        "players",
+        "round"
+      ],
+      "source_excerpt": "All Pakistan players except Muzammil crash out in first round Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaV9IQmpPTVJiM3hUYkxOcHhSYlJNVUgtOTFnTlc5TmJveUQzN21xMGtVQmdjRlpTWW13NzJkNjdYZnIwNWltOTlvVWVpQzFBM2UtQTBLWEluRkNKaEtLektfMGdwaF9Ob0tYM0FPSTRra0d3cUhsb2cyY1pxMHJTYXVaeGZ0Z01ONkJLTWR6T0stWWhSbF9oRlZqaw?oc=5",
+          "published_at": "2026-12-03T01:49:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaV9IQmpPTVJiM3hUYkxOcHhSYlJNVUgtOTFnTlc5TmJveUQzN21xMGtVQmdjRlpTWW13NzJkNjdYZnIwNWltOTlvVWVpQzFBM2UtQTBLWEluRkNKaEtLektfMGdwaF9Ob0tYM0FPSTRra0d3cUhsb2cyY1pxMHJTYXVaeGZ0Z01ONkJLTWR6T0stWWhSbF9oRlZqaw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb3629fcde06e75ced8e129b",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:49:25+00:00",
+      "last_update": "2026-12-03T01:49:25+00:00",
+      "event": "JUI-F protests across Sindh, threatens nationwide blockades from 7th",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "7th",
+        "across",
+        "blockades",
+        "dawn",
+        "from",
+        "jui",
+        "nationwide",
+        "protests",
+        "sindh",
+        "threatens"
+      ],
+      "source_excerpt": "JUI-F protests across Sindh, threatens nationwide blockades from 7th Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVktLbVN1U3ZndnpCbHEyMkZWSHYxYW9qeFBvTjhnb3RjQ3RFZGNFLXZfcmVsclpQNlg2aDcxYXMyRTR3ZVFzZ0hDZnJ2NV9KdE12Rl8xUWJVQm5reWVCbUk3d2ZxZVZXdFVhOUVyei15bDZVaWdqMWZEdldQeEVqSF9pODYyY1ZTa09IaFJQcEd4aHRfNGRSX19BOWxvSVdISUd3?oc=5",
+          "published_at": "2026-12-03T01:49:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVktLbVN1U3ZndnpCbHEyMkZWSHYxYW9qeFBvTjhnb3RjQ3RFZGNFLXZfcmVsclpQNlg2aDcxYXMyRTR3ZVFzZ0hDZnJ2NV9KdE12Rl8xUWJVQm5reWVCbUk3d2ZxZVZXdFVhOUVyei15bDZVaWdqMWZEdldQeEVqSF9pODYyY1ZTa09IaFJQcEd4aHRfNGRSX19BOWxvSVdISUd3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1bb023310f399bda50347370",
+      "remembered_at": "2026-12-03T04:46:26.794943+00:00",
+      "event_date": "2026-12-03T01:48:56+00:00",
+      "last_update": "2026-12-03T01:48:56+00:00",
+      "event": "Pakistan climbs human development ladder",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "climbs",
+        "dawn",
+        "development",
+        "human",
+        "ladder",
+        "pakistan"
+      ],
+      "source_excerpt": "Pakistan climbs human development ladder Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS0dpTUMwbHVrWG5XOEt2Qk93NW05STBMRmpjaHNOUkFrTld1RC1Kck5LbXpmaHZSTkJLbXVucEstSV85WVUtSXBzSVFXSU9UcXdsT3FTb1p1SFhlSmFPUFdvVG95Ry1nd1l1ZzRkZkw3TjlHeFZYTExDU0tMZlk?oc=5",
+          "published_at": "2026-12-03T01:48:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS0dpTUMwbHVrWG5XOEt2Qk93NW05STBMRmpjaHNOUkFrTld1RC1Kck5LbXpmaHZSTkJLbXVucEstSV85WVUtSXBzSVFXSU9UcXdsT3FTb1p1SFhlSmFPUFdvVG95Ry1nd1l1ZzRkZkw3TjlHeFZYTExDU0tMZlk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-02T04:54:12.280321+00:00"
+  "updated_at": "2026-12-03T04:46:26.794943+00:00"
 }

@@ -1,18 +1,18 @@
-# News Hub report - Wed 02 Dec, 09:54 AM PKT
+# News Hub report - Thu 03 Dec, 09:46 AM PKT
 
 ## Collection
-- New items this run: 196 | items in rolling pool: 196
-- Unique story clusters: 149 (duplicates merged: 47)
+- New items this run: 175 | items in rolling pool: 175
+- Unique story clusters: 148 (duplicates merged: 27)
 - Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
-- Items per outlet: Dawn 78, Dawn Pakistan 18, Investify 17, Dawn Latest 16, Al Jazeera 15, Geo News 7, Profit by Pakistan Today 7, The Express Tribune 6, ARY News 4, Dunya News 4, TechJuice 4, BBC 2
+- Items per outlet: Dawn 74, Dawn Pakistan 16, Dawn Latest 15, Investify 12, Al Jazeera 10, Geo News 8, Profit by Pakistan Today 7, The News International 4, ARY News 4, Aaj English TV 3, TechCrunch 2, BBC 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE | BARRISTER GOHAR & NATIONAL GOVERNMENT | https://www.youtube.com/watch?v=ssjGAYa06SA
-- Adeel Raja: IMRAN KHAN MESSAGE TO MAULANA | KAMRAN SHAHID DENIES BIG OFFER NEWS | MOHSIN NAQVI | https://www.youtube.com/watch?v=PQ3KCxbhAqc
-- Adeel Raja Shorts: NEW PROVINCES DEBATE IN PAKISTAN: BILAWAL AND MAULANA’S POLITICAL DRAMA EXPOSED! | https://www.youtube.com/watch?v=mo_sda9ZMq4
-- Pakistan Inside Adeel Raja: IS PAKISTAN HEADING TOWARDS A NATIONAL GOVERNMENT? MAULANA FAZLUR REHMAN MYSTERY & SHEHBAZ VISIT | https://www.youtube.com/watch?v=wYs1edoiyeg
+- Adeel Raja: AL-QADIR TRUST CASE: SALMAN SAFDAR DESTROYS NAB’S CASE | IMRAN KHAN RELEASE & PM’S RUSSIA PLAN | https://www.youtube.com/watch?v=F7BIc0t1LJc
+- Adeel Raja: SHER AFZAL MARWAT KA RAAZ KHUL GAYA! ASAD QAISER KA اعتراف | MARYAM NAWAZ KE 795 BILLION ZAYA? | https://www.youtube.com/watch?v=2SZTxwEKy4k
+- Adeel Raja Shorts: PRISONERS’ LAWYER REWARDED! MARYAM NAWAZ CHALLENGED BY HER OWN GOVERNMENT | https://www.youtube.com/watch?v=HOWQIEL0nbU
+- Pakistan Inside Adeel Raja: IMRAN KHAN £190 MILLION CASE: BIG LEGAL QUESTIONS FOR NAB | TODAY’S IHC HEARING EXPLAINED | https://www.youtube.com/watch?v=xADggyaQbCY
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -28,158 +28,159 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Saudi Arabia and Qatar sign landmark defence cooperation agreement  [NORMAL]
-- Poster: سعودی عرب اور قطر کے درمیان دفاعی تعاون کا معاہدہ طے پا گیا / Saudi Arabia, Qatar sign defence pact | category politics
-- Alternative headline: Saudi Arabia and Qatar ink new defence pact
+### Heavy Rains Flood Thousands of Tents and Hospital Wards in Gaza  [NORMAL]
+- Poster: غزہ میں شدید بارشوں سے ہزاروں خیمے اور ہسپتال ڈوب گئے / Heavy Rains Flood Gaza Tents and Hospitals | category disaster
+- Alternative headline: Gaza Floods: Heavy Rains Submerge Tents and Hospitals Amid Severe Crisis
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWRGX1pKYlZhZzN6ZFh6WTVyVlBCcnFFUGdLS1R0WUkyMU9pZlJmOGk5clVDR2lUQWF4c2hQOFMyQjA2OUVoWEJyamdqRzFtMzh1Q19RMFNNRTVOd25fUUgzZzhVb0xNZjd4c0drWXB4MnlyODR3UEJHRlNNT28yUnhGRV9hX1V4Q2xmYllJWklmUUJIb3NZZloxNkt3bk1kZHhvMWFqdGQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWRGX1pKYlZhZzN6ZFh6WTVyVlBCcnFFUGdLS1R0WUkyMU9pZlJmOGk5clVDR2lUQWF4c2hQOFMyQjA2OUVoWEJyamdqRzFtMzh1Q19RMFNNRTVOd25fUUgzZzhVb0xNZjd4c0drWXB4MnlyODR3UEJHRlNNT28yUnhGRV9hX1V4Q2xmYllJWklmUUJIb3NZZloxNkt3bk1kZHhvMWFqdGQ?oc=5
-- Supporting coverage: Dawn, Al Jazeera, Al Jazeera, Al Jazeera
-- Keywords: defence cooperation, Saudi Arabia, Qatar, agreement, minister, pact | hashtags: #SaudiArabia #Qatar #Defence #Geopolitics #News
-- Scheduled: Wed 02 Dec, 09:54 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza
+- Supporting coverage: Dawn Latest
+- Keywords: Gaza floods, rain in gaza, displaced palestinians, gaza tents flooded, gaza weather | hashtags: #Gaza #GazaFloods #Palestine #Weather
+- Scheduled: Thu 03 Dec, 09:46 AM PKT
 - Caption:
 ```
-In a major regional development, Saudi Arabia and Qatar have signed a new agreement for defence cooperation, according to official reports.
+Displaced Palestinians in Gaza faced renewed misery as heavy rains flooded thousands of tents and hospital wards amid damaged infrastructure.
 
-Saudi Arabia and Qatar have officially signed a new agreement aimed at enhancing defence cooperation between the two nations, a government minister confirmed. The pact marks a significant step in regional diplomatic and security relations.
+Heavy rain flooded thousands of worn-out tents and swamped hospital wards with muddy water in Gaza, worsening the crisis for over two million displaced residents. The Gaza government media office reported over 20,000 damaged tents, while damaged drainage infrastructure left health facilities struggling.
 
-سعودی عرب اور قطر کے درمیان دفاعی تعاون کے فروغ کے لیے ایک نئے معاہدے پر دستخط کر دیے گئے ہیں۔ ایک وزیر نے اس پیشرفت کی تصدیق کی ہے جو دونوں ممالک کے درمیان دوطرفہ تعلقات میں اہم اہمیت رکھتی ہے۔
+غزہ میں شدید بارش کے باعث ہزاروں خیمے اور ہسپتالوں کے وارڈز پانی میں ڈوب گئے، جس سے بے گھر فلسطینیوں کی مشکلات میں مزید اضافہ ہوگیا۔ حکام کے مطابق بیس ہزار سے زائد خیمے متاثر ہوئے ہیں۔
 
 First reported by Dawn.
 
-#SaudiArabia #Qatar #Defence #Geopolitics #News
+#Gaza #GazaFloods #Palestine #Weather
 ```
 
-### Legendary investor and billionaire Warren Buffett passes away at 96  [NORMAL]
-- Poster: مشہور سرمایہ کار وارن بفیٹ 96 برس کی عمر میں انتقال کر گئے / Legendary investor Warren Buffett dies at 96 | category other
-- Alternative headline: Billionaire investor Warren Buffett dies at age 96
+### Houthi Missile Intercepted Over Riyadh as Debris Hits Office Tower  [NORMAL]
+- Poster: ریاض میں میزائل کا ملبہ عمارت پر گرنے سے نقصان / Missile Debris Hits Riyadh Tower | category security
+- Alternative headline: Riyadh Office Tower Hit by Debris After Houthi Missile Interception
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96
-- Supporting coverage: Al Jazeera, Profit by Pakistan Today, Dawn Latest, Aaj English TV, ProPakistani, ARY News
-- Keywords: Warren Buffett, investor, billionaire, philanthropist, Berkshire Hathaway, tributes | hashtags: #WarrenBuffett #Investing #Business #News #Legend
-- Scheduled: Wed 02 Dec, 10:04 AM PKT
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5
+- Supporting coverage: Aaj English TV, Al Jazeera, Geo News
+- Keywords: Riyadh missile attack, Houthi missile, Saudi Arabia security, Riyadh tower, missile interception | hashtags: #Riyadh #SaudiArabia #Houthi #Security
+- Scheduled: Thu 03 Dec, 09:56 AM PKT
 - Caption:
 ```
-Tributes from corporate leaders worldwide are pouring in following the peaceful death of billionaire investor Warren Buffett at age 96.
+An intercepted Houthi missile caused debris to strike an office tower in Riyadh, sparking regional condemnation.
 
-Warren Buffett, the renowned billionaire investor, philanthropist, and head of Berkshire Hathaway, has passed away peacefully at the age of 96. Known globally as the Oracle of Omaha, tributes poured in from corporate leaders celebrating his unmatched legacy in American capitalism.
+An incoming Houthi missile was intercepted over the Saudi capital Riyadh, but falling debris struck an office tower, causing damage and injuries. The incident prompted international concern and widespread condemnation of the attack.
 
-معروف ارب پتی سرمایہ کار اور برکشائر ہیتھ وے کے سربراہ وارن بفیٹ 96 برس کی عمر میں انتقال کر گئے۔ دنیا بھر کے کاروباری رہنماؤں نے ان کی خدمات اور سرمایہ کاری کی دنیا میں انمٹ نقوش کو خراج تحسین پیش کیا ہے۔
+ریاض کے اوپر حوثی میزائل کو ناکام بنا دیا گیا تاہم گرنے والے ملبے کی زد میں ایک دفتری عمارت آگئی جس سے نقصان پہنچا۔ اس واقعے کی شدید مذمت کی گئی ہے۔
 
-First reported by Dawn Latest.
+First reported by Geo News.
 
-#WarrenBuffett #Investing #Business #News #Legend
+#Riyadh #SaudiArabia #Houthi #Security
 ```
 
-### SECP registers record 5,450 new companies in November  [NORMAL]
-- Poster: ایس ای سی پی نے نومبر میں ریکارڈ 5,450 نئی کمپنیاں رجسٹر کر لیں / SECP registers record 5,450 firms in Nov | category economy
-- Alternative headline: Pakistan corporate sector sees record 5,450 new firm registrations in Nov
+### Pakistan and China Open Green Channel at Khunjerab Border Crossing  [NORMAL]
+- Poster: پاکستان اور چین نے خنجراب بارڈر پر گرین چینل کھول دیا / Pakistan, China Open Khunjerab Green Channel | category economy
+- Alternative headline: Khunjerab Border Opening: Pakistan and China Launch Green Channel
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048469/securities-and-exchange-commission-of-pakistan-enrols-record-5450-firms-in-nov | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048469/securities-and-exchange-commission-of-pakistan-enrols-record-5450-firms-in-nov
-- Supporting coverage: Dawn Latest, Dawn, Investify
-- Keywords: SECP, companies, registration, November, business, Pakistan | hashtags: #SECP #Economy #Pakistan #Business #Startups
-- Scheduled: Wed 02 Dec, 10:14 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan, Investify
+- Keywords: Khunjerab border, Pakistan China trade, Green Channel Khunjerab, border crossing | hashtags: #Pakistan #China #Khunjerab #Trade
+- Scheduled: Thu 03 Dec, 10:06 AM PKT
 - Caption:
 ```
-The Securities and Exchange Commission of Pakistan registered a record 5,450 new companies in November, marking a 71 percent increase year-on-year.
+Pakistan and China have officially opened a new Green Channel at the Khunjerab border crossing to boost trade flow.
 
-The Securities and Exchange Commission of Pakistan (SECP) recorded its highest monthly total to date by registering 5,450 new companies in November. This reflects a 71pc increase compared to the previous year, with IT leading the sector registrations.
+Pakistan and China have taken a major step to enhance bilateral trade by opening a new 'Green Channel' at the Khunjerab border crossing. The initiative aims to streamline custom procedures and speed up cargo movement between the two countries.
 
-سیکیورٹیز اینڈ ایکسچینج کمیشن آف پاکستان (ایس ای سی پی) نے نومبر کے مہینے میں 5,450 نئی کمپنیاں رجسٹر کر کے اب تک کا سب سے بڑا ماہانہ ریکارڈ قائم کر لیا ہے۔ گزشتہ سال کے مقابلے میں اس میں 71 فیصد اضافہ دیکھا گیا ہے۔
-
-First reported by Dawn Latest.
-
-#SECP #Economy #Pakistan #Business #Startups
-```
-
-### Four traffic police officers injured in Jamrud quadcopter attack  [NORMAL]
-- Poster: جمرود میں کواڈ کاپٹر حملے کے دوران چار ٹریفک اہلکار زخمی / Four traffic cops hurt in Jamrud attack | category security
-- Alternative headline: Quad copter attack in Jamrud injures four traffic cops
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE15OEtPR0NHbXN5blZ2dW1mODB3S2h4cVZXUWV4LXRMNnFOT3Z1eDdoaGUtN09BNmtLeEV5ZFZmU3NxWHM5TTZPeEVlODlhaEFydVZOeU9VWU1adWhOOUZhd3I1a0ktTFYtREFJVS1TbFp3cjYyUjBEZDlfQ0Z0RjN1M295Q2htNVlXVTlnV1o?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE15OEtPR0NHbXN5blZ2dW1mODB3S2h4cVZXUWV4LXRMNnFOT3Z1eDdoaGUtN09BNmtLeEV5ZFZmU3NxWHM5TTZPeEVlODlhaEFydVZOeU9VWU1adWhOOUZhd3I1a0ktTFYtREFJVS1TbFp3cjYyUjBEZDlfQ0Z0RjN1M295Q2htNVlXVTlnV1o?oc=5
-- Supporting coverage: Dawn, The Express Tribune
-- Keywords: Jamrud attack, traffic police, injured, quadcopter, Khyber, security | hashtags: #Jamrud #Khyber #Security #BreakingNews #Pakistan
-- Scheduled: Wed 02 Dec, 10:24 AM PKT
-- Caption:
-```
-At least four traffic police officers sustained injuries following a quadcopter attack in Khyber's Jamrud area.
-
-Four traffic police officers were injured in a quadcopter attack in Jamrud, according to reports from police and local media outlets. Security forces have initiated investigations into the incident.
-
-جمرود میں کواڈ کاپٹر کے ایک حملے کے نتیجے میں چار ٹریفک پولیس اہلکار زخمی ہو گئے۔ پولیس حکام کے مطابق واقعے کی مزید تفتیش جاری ہے۔
+پاکستان اور چین نے دوطرفہ تجارت کو فروغ دینے کے لیے خنجراب بارڈر کراسنگ پر گرین چینل کا افتتاح کر دیا ہے۔ اس اقدام کا مقصد تجارتی سرگرمیوں کو تیز کرنا ہے۔
 
 First reported by Dawn.
 
-#Jamrud #Khyber #Security #BreakingNews #Pakistan
+#Pakistan #China #Khunjerab #Trade
 ```
 
-### Another batch of double-decker buses arrives in Karachi  [NORMAL]
-- Poster: کراچی کے لیے ڈبل ڈیکر بسوں کی نئی کھیپ پہنچ گئی / New batch of double-deckers arrives | category other
-- Alternative headline: New batch of double-deckers reaches the city
+### US Lawmakers Say Nvidia Top Lawyer Contradicted CEO Huang  [NORMAL]
+- Poster: اینڈیا کے وکیل کا سی ای او کے بیان کی نفی کرنے کا دعویٰ / Nvidia Lawyer Contradicts CEO Huang | category tech
+- Alternative headline: Nvidia’s General Counsel Conflicts With CEO Huang’s Testimony, Says Lawmaker
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5TbmhZSDc3eDVoZkdrSDBfeW1Hc013SWFOdjU0MFhDUGpDcGdIbEM5X2FxNExWdWxvaXRJVFdwbEpvelBjWmJSMmg5eHRRS3hKbmxCTTVmWEl5WVhwTlJTWm55bUJTenNINzg4dU91ZTRhMjVXbDU5OEhoM25XQTFqbTQza3Ba?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5TbmhZSDc3eDVoZkdrSDBfeW1Hc013SWFOdjU0MFhDUGpDcGdIbEM5X2FxNExWdWxvaXRJVFdwbEpvelBjWmJSMmg5eHRRS3hKbmxCTTVmWEl5WVhwTlJTWm55bUJTenNINzg4dU91ZTRhMjVXbDU5OEhoM25XQTFqbTQza3Ba?oc=5
+- Original source: published_report - ARY News https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say
+- Supporting coverage: ARY News, BBC Technology
+- Keywords: Nvidia lawyer CEO Huang, Tim Teter Jensen Huang, Nvidia US export curbs, US lawmakers Nvidia | hashtags: #Nvidia #TechNews #USCongress #ArtificialIntelligence
+- Scheduled: Thu 03 Dec, 10:16 AM PKT
+- Caption:
+```
+US lawmakers stated that Nvidia’s top lawyer provided testimony that contradicted statements made by CEO Jensen Huang regarding export curbs.
+
+US lawmakers praised Nvidia’s top lawyer, Tim Teter, for answering questions candidly during a closed-door interview, but noted his statements contradicted testimony given by CEO Jensen Huang. The questioning focused on compliance with US export curbs on advanced AI chips to China.
+
+امریکی قانون سازوں کا کہنا ہے کہ اینڈیا کے چیف لیگل آفیسر نے بند کمرے کے انٹرویو میں ایسے بیانات دیے جو سی ای او جینسن ہانگ کے مؤقف سے مختلف تھے۔
+
+First reported by ARY News.
+
+#Nvidia #TechNews #USCongress #ArtificialIntelligence
+```
+
+### Prime Minister Shehbaz Sharif to Arrive in Iran as ECO Summit Opens  [NORMAL]
+- Poster: وزیراعظم شہباز شریف ای سی او سربراہی اجلاس میں شرکت کیلئے ایران روانہ / Shehbaz to Reach Iran for ECO Summit | category politics
+- Alternative headline: Shehbaz Heads to Iran to Attend Economic Cooperation Organization Summit
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: double-decker buses, Karachi, transport, batch, city, buses | hashtags: #Karachi #PublicTransport #DoubleDecker #News #Pakistan
-- Scheduled: Wed 02 Dec, 10:34 AM PKT
+- Keywords: Shehbaz Sharif Iran, ECO summit, Pakistan Iran relations, Shehbaz Sharif ECO | hashtags: #ShehbazSharif #ECOSummit #Pakistan #Iran
+- Scheduled: Thu 03 Dec, 10:26 AM PKT
 - Caption:
 ```
-Public transport enhancement continues as another fresh batch of double-decker buses arrives in the city.
+Prime Minister Shehbaz Sharif is set to visit Iran as the Economic Cooperation Organization summit officially gets underway.
 
-A new batch of double-decker buses has arrived, adding to the local transport fleet and aiming to improve urban commuting facilities for citizens.
+Prime Minister Shehbaz Sharif is scheduled to arrive in Iran to participate in the Economic Cooperation Organization (ECO) summit. The summit brings together regional leaders to discuss economic collaboration and regional connectivity.
 
-شہر میں پبلک ٹرانسپورٹ کے نظام کو بہتر بنانے کے لیے ڈبل ڈیکر بسوں کی ایک اور نئی کھیپ پہنچ گئی ہے جس سے شہریوں کو سفری سہولیات ملیں گی۔
+وزیراعظم شہباز شریف اقتصادی تعاون تنظیم (ای سی او) کے سربراہی اجلاس میں شرکت کے لیے ایران پہنچ رہے ہیں۔ اجلاس میں علاقائی تجارت اور تعاون پر بات چیت کی جائے گی۔
 
 First reported by Dawn.
 
-#Karachi #PublicTransport #DoubleDecker #News #Pakistan
+#ShehbazSharif #ECOSummit #Pakistan #Iran
 ```
 
-### Punjab Safe Cities Authority launches automated drone response unit  [NORMAL]
-- Poster: پنجاب سیف سٹیز اتھارٹی کی جانب سے ڈرون رسپانس یونٹ کا آغاز / PSCA launches automated drone unit | category security
-- Alternative headline: PSCA rolls out automated drone response unit
+### Balochistan Secures 57,500 Tonnes of Wheat to Tackle Flour Shortage  [NORMAL]
+- Poster: بلوچستان میں آٹے کی قلت دور کرنے کیلئے گندم کا حصول / Balochistan Secures Wheat Supply | category economy
+- Alternative headline: Flour Crisis Relief: Balochistan Obtains 57,500 Tonnes of Wheat
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigwFBVV95cUxNRy03VnhuUFEzVHN3ckRRWXNzenFqRWpyTENKeEF0dEFlUzJadUM5d1hFQkN4U0o4OWF4eV92ckc1NUZpOElHUU01QmxCTm5lZXdrRlNKTkcyUnBhdW4xay1SWmdMMDcwbmFmcEZHLWVsX0RHVkJkbUc5cHVrcU83bFp6dw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMigwFBVV95cUxNRy03VnhuUFEzVHN3ckRRWXNzenFqRWpyTENKeEF0dEFlUzJadUM5d1hFQkN4U0o4OWF4eV92ckc1NUZpOElHUU01QmxCTm5lZXdrRlNKTkcyUnBhdW4xay1SWmdMMDcwbmFmcEZHLWVsX0RHVkJkbUc5cHVrcU83bFp6dw?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: PSCA drone unit, Punjab Safe Cities Authority, drone, automated, security, response | hashtags: #PSCA #Punjab #Security #Technology #Drones
-- Scheduled: Wed 02 Dec, 10:44 AM PKT
+- Keywords: Balochistan wheat, flour shortage Balochistan, wheat supply Pakistan, Balochistan wheat import | hashtags: #Balochistan #Wheat #Economy #Pakistan
+- Scheduled: Thu 03 Dec, 10:36 AM PKT
 - Caption:
 ```
-Enhancing surveillance and security operations, the Punjab Safe Cities Authority has officially launched an automated drone response unit.
+Balochistan has successfully secured 57,500 tonnes of wheat in a move aimed at addressing ongoing flour shortages in the province.
 
-The Punjab Safe Cities Authority (PSCA) has launched an automated drone response unit to bolster urban surveillance, security monitoring, and emergency response capabilities across the province.
+In an effort to counter flour shortages and stabilize prices, Balochistan has secured 57,500 tonnes of wheat. The allocation is expected to ease market pressures and ensure steady flour supply across the province.
 
-پنجاب سیف سٹیز اتھارٹی (پی ایس سی اے) نے سکیورٹی اور نگرانی کے نظام کو مزید موثر بنانے کے لیے ایک خودکار ڈرون رسپانس یونٹ کا باضابطہ آغاز کر دیا ہے۔
+صوبے میں آٹے کی قلت پر قابو پانے کے لیے بلوچستان نے ستاون ہزار پانچ سو ٹن گندم حاصل کر لی ہے۔ اس اقدام سے مارکیٹ میں سپلائی بہتر ہوگی۔
 
 First reported by Dawn.
 
-#PSCA #Punjab #Security #Technology #Drones
+#Balochistan #Wheat #Economy #Pakistan
 ```
 
-- Indian outlets blocked this run: 10 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
 - News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
@@ -273,23 +274,26 @@ First reported by Dawn.
 - [published] promo | [YouTube] MARYAM NAWAZ ANGIOGRAPHY VIDEO CONTROVERSY | GOVERNOR RULE I | Mon 30 Nov, 09:46 PM PKT
 - [published] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
 - [published] promo | [YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWA | Tue 01 Dec, 12:21 PM PKT
-- [queued] promo | [YouTube] DR MARYAM NAWAZ’S DAILY OPERATIONS! BILAWAL REMEMBERS THE CO | Tue 01 Dec, 12:21 PM PKT
-- [queued] promo | [YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE  | Wed 02 Dec, 09:54 AM PKT
+- [published] promo | [YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE  | Wed 02 Dec, 09:54 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN MESSAGE TO MAULANA | KAMRAN SHAHID DENIES BIG OFF | Wed 02 Dec, 09:54 AM PKT
 - [queued] promo | [YouTube] NEW PROVINCES DEBATE IN PAKISTAN: BILAWAL AND MAULANA’S POLI | Wed 02 Dec, 09:54 AM PKT
 - [queued] promo | [YouTube] IS PAKISTAN HEADING TOWARDS A NATIONAL GOVERNMENT? MAULANA F | Wed 02 Dec, 09:54 AM PKT
-- [queued] normal | Saudi Arabia and Qatar sign landmark defence cooperation agreement | Wed 02 Dec, 09:54 AM PKT
-- [queued] normal | Legendary investor and billionaire Warren Buffett passes away at 96 | Wed 02 Dec, 10:04 AM PKT
-- [queued] normal | SECP registers record 5,450 new companies in November | Wed 02 Dec, 10:14 AM PKT
-- [queued] normal | Four traffic police officers injured in Jamrud quadcopter attack | Wed 02 Dec, 10:24 AM PKT
-- [queued] normal | Another batch of double-decker buses arrives in Karachi | Wed 02 Dec, 10:34 AM PKT
-- [queued] normal | Punjab Safe Cities Authority launches automated drone response unit | Wed 02 Dec, 10:44 AM PKT
+- [queued] promo | [YouTube] AL-QADIR TRUST CASE: SALMAN SAFDAR DESTROYS NAB’S CASE | IMR | Thu 03 Dec, 09:46 AM PKT
+- [queued] promo | [YouTube] SHER AFZAL MARWAT KA RAAZ KHUL GAYA! ASAD QAISER KA اعتراف | | Thu 03 Dec, 09:46 AM PKT
+- [queued] promo | [YouTube] PRISONERS’ LAWYER REWARDED! MARYAM NAWAZ CHALLENGED BY HER O | Thu 03 Dec, 09:46 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN £190 MILLION CASE: BIG LEGAL QUESTIONS FOR NAB |  | Thu 03 Dec, 09:46 AM PKT
+- [queued] normal | Heavy Rains Flood Thousands of Tents and Hospital Wards in Gaza | Thu 03 Dec, 09:46 AM PKT
+- [queued] normal | Houthi Missile Intercepted Over Riyadh as Debris Hits Office Tower | Thu 03 Dec, 09:56 AM PKT
+- [queued] normal | Pakistan and China Open Green Channel at Khunjerab Border Crossing | Thu 03 Dec, 10:06 AM PKT
+- [queued] normal | US Lawmakers Say Nvidia Top Lawyer Contradicted CEO Huang | Thu 03 Dec, 10:16 AM PKT
+- [queued] normal | Prime Minister Shehbaz Sharif to Arrive in Iran as ECO Summit Opens | Thu 03 Dec, 10:26 AM PKT
+- [queued] normal | Balochistan Secures 57,500 Tonnes of Wheat to Tackle Flour Shortage | Thu 03 Dec, 10:36 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWAL WORRIED & MAULANA’S KARMA'.
+- Published '[YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE | BARRISTER GOHAR & NATIONAL GOVERNMENT'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8831 | output tokens: 3535
+- Calls: 6 | prompt tokens: 7597 | output tokens: 3596
 - Errors: 4
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -299,7 +303,10 @@ First reported by Dawn.
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
