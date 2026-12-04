@@ -1,18 +1,17 @@
-# News Hub report - Thu 03 Dec, 09:46 AM PKT
+# News Hub report - Fri 04 Dec, 10:37 AM PKT
 
 ## Collection
-- New items this run: 175 | items in rolling pool: 175
-- Unique story clusters: 148 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
-- Items per outlet: Dawn 74, Dawn Pakistan 16, Dawn Latest 15, Investify 12, Al Jazeera 10, Geo News 8, Profit by Pakistan Today 7, The News International 4, ARY News 4, Aaj English TV 3, TechCrunch 2, BBC 1
+- New items this run: 110 | items in rolling pool: 110
+- Unique story clusters: 95 (duplicates merged: 15)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: Investify 17, Geo News 13, Dawn Pakistan 12, Al Jazeera 11, Dawn Latest 8, Profit by Pakistan Today 8, Dawn 4, ARY News 4, ProPakistani 4, ARYnews.tv 3, GSMArena 3, TechJuice 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: AL-QADIR TRUST CASE: SALMAN SAFDAR DESTROYS NAB’S CASE | IMRAN KHAN RELEASE & PM’S RUSSIA PLAN | https://www.youtube.com/watch?v=F7BIc0t1LJc
-- Adeel Raja: SHER AFZAL MARWAT KA RAAZ KHUL GAYA! ASAD QAISER KA اعتراف | MARYAM NAWAZ KE 795 BILLION ZAYA? | https://www.youtube.com/watch?v=2SZTxwEKy4k
-- Adeel Raja Shorts: PRISONERS’ LAWYER REWARDED! MARYAM NAWAZ CHALLENGED BY HER OWN GOVERNMENT | https://www.youtube.com/watch?v=HOWQIEL0nbU
-- Pakistan Inside Adeel Raja: IMRAN KHAN £190 MILLION CASE: BIG LEGAL QUESTIONS FOR NAB | TODAY’S IHC HEARING EXPLAINED | https://www.youtube.com/watch?v=xADggyaQbCY
+- Feed entries checked: 45 | new uploads queued: 3 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: MARYAM NAWAZ’S WHEAT & PASTA FORMULA! MOHSIN NAQVI TARGETS CAPTAIN SAFDAR? | https://www.youtube.com/watch?v=EQe2nCmiIDE
+- Adeel Raja: IMRAN KHAN REFUSES TO BACK DOWN! WHY DOES THE ESTABLISHMENT NEED HIM AGAIN? | REUTERS REPORT | https://www.youtube.com/watch?v=Lzq-R7v1j0I
+- Adeel Raja Shorts: NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMENT? IMRAN KHAN BECOMES THE KEY | https://www.youtube.com/watch?v=H5UGv0BZKmw
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,157 +32,157 @@
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Heavy Rains Flood Thousands of Tents and Hospital Wards in Gaza  [NORMAL]
-- Poster: غزہ میں شدید بارشوں سے ہزاروں خیمے اور ہسپتال ڈوب گئے / Heavy Rains Flood Gaza Tents and Hospitals | category disaster
-- Alternative headline: Gaza Floods: Heavy Rains Submerge Tents and Hospitals Amid Severe Crisis
+### Sindh Greenlights 150,000 Tonnes Wheat Import to Tackle Severe Shortage  [NORMAL]
+- Poster: مہنگائی اور قلت پر قابو پانے کے لیے سندھ میں گندم کی درآمد کی منظوری / Sindh Approves Wheat Import to Curb Shortage | category politics
+- Alternative headline: Sindh Cabinet Approves Additional Wheat Import as Flour Prices Soar
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza
-- Supporting coverage: Dawn Latest
-- Keywords: Gaza floods, rain in gaza, displaced palestinians, gaza tents flooded, gaza weather | hashtags: #Gaza #GazaFloods #Palestine #Weather
-- Scheduled: Thu 03 Dec, 09:46 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2048864/sindh-okays-additional-wheat-import-to-curb-shortage-flour-price-hike | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2048864/sindh-okays-additional-wheat-import-to-curb-shortage-flour-price-hike
+- Supporting coverage: Dawn Pakistan
+- Keywords: Sindh wheat import, flour prices, Murad Ali Shah, TCP wheat, Karachi flour, Ramazan shortage | hashtags: #Sindh #WheatImport #Inflation #Karachi #Pakistan
+- Scheduled: Fri 04 Dec, 10:37 AM PKT
 - Caption:
 ```
-Displaced Palestinians in Gaza faced renewed misery as heavy rains flooded thousands of tents and hospital wards amid damaged infrastructure.
+To combat soaring flour prices and avert a shortage ahead of Ramazan, the Sindh cabinet has approved importing an additional 150,000 tonnes of wheat.
 
-Heavy rain flooded thousands of worn-out tents and swamped hospital wards with muddy water in Gaza, worsening the crisis for over two million displaced residents. The Gaza government media office reported over 20,000 damaged tents, while damaged drainage infrastructure left health facilities struggling.
+The Sindh cabinet, chaired by Chief Minister Murad Ali Shah, has approved the import of 150,000 metric tons of wheat through TCP to address a provincial shortfall of 1.6 million tonnes. Despite previous shipments, flour prices in Karachi remain above Rs200 per kilogram.
 
-غزہ میں شدید بارش کے باعث ہزاروں خیمے اور ہسپتالوں کے وارڈز پانی میں ڈوب گئے، جس سے بے گھر فلسطینیوں کی مشکلات میں مزید اضافہ ہوگیا۔ حکام کے مطابق بیس ہزار سے زائد خیمے متاثر ہوئے ہیں۔
+وزیر اعلیٰ مراد علی شاہ کی زیر صدارت سندھ کابینہ نے صوبے میں گندم کے 16 لاکھ ٹن کے شارٹ فال پر قابو پانے کے لیے ٹی سی پی کے ذریعے مزید 150,000 ٹن گندم درآمد کرنے کی منظوری دے دی ہے۔ کراچی میں آٹے کی قیمت اب بھی 200 روپے فی کلو سے زائد ہے۔
 
-First reported by Dawn.
+First reported by Dawn Pakistan
 
-#Gaza #GazaFloods #Palestine #Weather
+#Sindh #WheatImport #Inflation #Karachi #Pakistan
 ```
 
-### Houthi Missile Intercepted Over Riyadh as Debris Hits Office Tower  [NORMAL]
-- Poster: ریاض میں میزائل کا ملبہ عمارت پر گرنے سے نقصان / Missile Debris Hits Riyadh Tower | category security
-- Alternative headline: Riyadh Office Tower Hit by Debris After Houthi Missile Interception
+### New Mobile App Launched for Safe Commute of Women and Transgender Community in Lahore  [NORMAL]
+- Poster: لاہور میں خواتین اور خواجہ سراؤں کے لیے محفوظ سفر کی نئی ایپ متعارف / New Ride App for Women in Lahore | category other
+- Alternative headline: Lahore Introduces Dedicated Ride-Hailing App to Ensure Safe Travel for Women
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWZac1p6a0lWQTViV3RBNFc5YTFTdjJQWVZIOHFuTU1DNjRzRUVfcThRZkxkeWZ4M3dmTjhHeTEzZzlwa29nVm1sMF9ZdWtQTXF0WFF1YWZ0ZzRmN05wY2hBalh4N1Jid3UtVTRJUTkwWDdFSDc2WVhGNmQyeEFFY3paeFhKLWRGcFNKaWE1ZTdIdm80U1QwekNqX1A?oc=5
-- Supporting coverage: Aaj English TV, Al Jazeera, Geo News
-- Keywords: Riyadh missile attack, Houthi missile, Saudi Arabia security, Riyadh tower, missile interception | hashtags: #Riyadh #SaudiArabia #Houthi #Security
-- Scheduled: Thu 03 Dec, 09:56 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRU9DVnhodlZpaFhIMFhkdzYwMnVxOHJlMW5nVDZGcHJhcl9ydFNGU0JpMG5tY1JURXpMYjBCXzVSTVRiSEgwNFludURZWXBrekl3TUJKWGRZeEdmbjZZc0tucWtZeHV2d3VOY1IzWU1fNm52c1FpZ0J4UTdvbWh2d1BBeHR5TjM1V0xPMV9VNFNZNnB1Ym4xOGlWRzRQS28?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRU9DVnhodlZpaFhIMFhkdzYwMnVxOHJlMW5nVDZGcHJhcl9ydFNGU0JpMG5tY1JURXpMYjBCXzVSTVRiSEgwNFludURZWXBrekl3TUJKWGRZeEdmbjZZc0tucWtZeHV2d3VOY1IzWU1fNm52c1FpZ0J4UTdvbWh2d1BBeHR5TjM1V0xPMV9VNFNZNnB1Ym4xOGlWRzRQS28?oc=5
+- Supporting coverage: Dawn, Dawn Latest, News of Bahrain
+- Keywords: Lahore safe transport app, women safety, transgender community, Lahore rides, transport app | hashtags: #Lahore #WomenSafety #SafeRides #Pakistan
+- Scheduled: Fri 04 Dec, 10:47 AM PKT
 - Caption:
 ```
-An intercepted Houthi missile caused debris to strike an office tower in Riyadh, sparking regional condemnation.
+A new ride-hailing application has been launched in Lahore to provide safer and more secure commuting options for women and the transgender community.
 
-An incoming Houthi missile was intercepted over the Saudi capital Riyadh, but falling debris struck an office tower, causing damage and injuries. The incident prompted international concern and widespread condemnation of the attack.
+A new mobile application has been introduced in Lahore aimed at offering safer transportation services specifically tailored for women and the transgender community, enhancing urban mobility security.
 
-ریاض کے اوپر حوثی میزائل کو ناکام بنا دیا گیا تاہم گرنے والے ملبے کی زد میں ایک دفتری عمارت آگئی جس سے نقصان پہنچا۔ اس واقعے کی شدید مذمت کی گئی ہے۔
+لاہور میں خواتین اور خواجہ سراؤں کے لیے سفر کو محفوظ بنانے کے مقصد سے ایک نئی موبائل ایپلیکیشن متعارف کرائی گئی ہے تاکہ انہیں بہتر ٹرانسپورٹ کی سہولیات مل سکیں۔
 
-First reported by Geo News.
+First reported by Dawn
 
-#Riyadh #SaudiArabia #Houthi #Security
+#Lahore #WomenSafety #SafeRides #Pakistan
 ```
 
-### Pakistan and China Open Green Channel at Khunjerab Border Crossing  [NORMAL]
-- Poster: پاکستان اور چین نے خنجراب بارڈر پر گرین چینل کھول دیا / Pakistan, China Open Khunjerab Green Channel | category economy
-- Alternative headline: Khunjerab Border Opening: Pakistan and China Launch Green Channel
+### US President Signs Energy and Infrastructure Permitting Bill Into Law  [NORMAL]
+- Poster: امریکی صدر نے توانائی اور انفراسٹرکچر کا نیا بل قانون بنا دیا / US Energy Bill Signed Into Law | category other
+- Alternative headline: New US Legislation Aims to Streamline Energy and Infrastructure Projects
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNJUzJaSzZYQUFpTjJxcVJSTFFaTl9oTUp5M3Q5ckE2NFVsNVg5dWNnbDFKd08wUzBPdHQyQ3J6aUpuY2I3WG9YS1NXRmo3elJWX0w3WF84ZHdxc2FBU2haMHZLMzNRZUNfMWEzRWFqanRTN1NLQ25BZE1WZndkU1ZUcWJydUdHd3VhamJCZDJ1RFBPeXhXMXNuc24?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan, Investify
-- Keywords: Khunjerab border, Pakistan China trade, Green Channel Khunjerab, border crossing | hashtags: #Pakistan #China #Khunjerab #Trade
-- Scheduled: Thu 03 Dec, 10:06 AM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU5DM1lnWGZ0c3VVb1R3eEJ5LWM3bXNRQ2psaE5xMmJuaUpZQ3kzMDI2ZjNVT1J1WmxGS0hpbnlFRmhZWl82MWlIVUF5VjFyQ0pMbWFBdktFNWNzVkZETU1sS0hhNVpzZkRveXVvZGxkYWZZVDBLeHZnSzBOaXNLVlRvM1pGWXNx?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU5DM1lnWGZ0c3VVb1R3eEJ5LWM3bXNRQ2psaE5xMmJuaUpZQ3kzMDI2ZjNVT1J1WmxGS0hpbnlFRmhZWl82MWlIVUF5VjFyQ0pMbWFBdktFNWNzVkZETU1sS0hhNVpzZkRveXVvZGxkYWZZVDBLeHZnSzBOaXNLVlRvM1pGWXNx?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: US energy bill, infrastructure permitting, US legislation, energy projects | hashtags: #USEnergy #Infrastructure #DonaldTrump #GlobalNews
+- Scheduled: Fri 04 Dec, 10:57 AM PKT
 - Caption:
 ```
-Pakistan and China have officially opened a new Green Channel at the Khunjerab border crossing to boost trade flow.
+US President Donald Trump has officially signed a significant energy and infrastructure permitting bill into law.
 
-Pakistan and China have taken a major step to enhance bilateral trade by opening a new 'Green Channel' at the Khunjerab border crossing. The initiative aims to streamline custom procedures and speed up cargo movement between the two countries.
+The United States has enacted a new energy and infrastructure permitting bill designed to accelerate project approvals and reform regulatory frameworks.
 
-پاکستان اور چین نے دوطرفہ تجارت کو فروغ دینے کے لیے خنجراب بارڈر کراسنگ پر گرین چینل کا افتتاح کر دیا ہے۔ اس اقدام کا مقصد تجارتی سرگرمیوں کو تیز کرنا ہے۔
+امریکی صدر نے توانائی اور بنیادی ڈھانچے کے پراجیکٹس کی منظوری کو تیز کرنے کے لیے ایک نئے بل پر دستخط کر کے اسے قانون کا حصہ بنا دیا ہے۔
 
-First reported by Dawn.
+First reported by ARYnews.tv
 
-#Pakistan #China #Khunjerab #Trade
+#USEnergy #Infrastructure #DonaldTrump #GlobalNews
 ```
 
-### US Lawmakers Say Nvidia Top Lawyer Contradicted CEO Huang  [NORMAL]
-- Poster: اینڈیا کے وکیل کا سی ای او کے بیان کی نفی کرنے کا دعویٰ / Nvidia Lawyer Contradicts CEO Huang | category tech
-- Alternative headline: Nvidia’s General Counsel Conflicts With CEO Huang’s Testimony, Says Lawmaker
+### KP Governor Faisal Karim Kundi Advocates for Prisoners' Education  [NORMAL]
+- Poster: کے پی کے گورنر کنڈی کا قیدیوں کے لیے تعلیم کی فراہمی پر زور / KP Governor Calls for Prisoner Education | category other
+- Alternative headline: Khyber Pakhtunkhwa Governor Emphasizes Educational Facilities for Inmates
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/nvidias-top-lawyer-contradicts-ceo-huang-in-interview-us-lawmakers-say
-- Supporting coverage: ARY News, BBC Technology
-- Keywords: Nvidia lawyer CEO Huang, Tim Teter Jensen Huang, Nvidia US export curbs, US lawmakers Nvidia | hashtags: #Nvidia #TechNews #USCongress #ArtificialIntelligence
-- Scheduled: Thu 03 Dec, 10:16 AM PKT
-- Caption:
-```
-US lawmakers stated that Nvidia’s top lawyer provided testimony that contradicted statements made by CEO Jensen Huang regarding export curbs.
-
-US lawmakers praised Nvidia’s top lawyer, Tim Teter, for answering questions candidly during a closed-door interview, but noted his statements contradicted testimony given by CEO Jensen Huang. The questioning focused on compliance with US export curbs on advanced AI chips to China.
-
-امریکی قانون سازوں کا کہنا ہے کہ اینڈیا کے چیف لیگل آفیسر نے بند کمرے کے انٹرویو میں ایسے بیانات دیے جو سی ای او جینسن ہانگ کے مؤقف سے مختلف تھے۔
-
-First reported by ARY News.
-
-#Nvidia #TechNews #USCongress #ArtificialIntelligence
-```
-
-### Prime Minister Shehbaz Sharif to Arrive in Iran as ECO Summit Opens  [NORMAL]
-- Poster: وزیراعظم شہباز شریف ای سی او سربراہی اجلاس میں شرکت کیلئے ایران روانہ / Shehbaz to Reach Iran for ECO Summit | category politics
-- Alternative headline: Shehbaz Heads to Iran to Attend Economic Cooperation Organization Summit
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTYxc3pvZTNJMERZeURLVEJabDBXbWN3UEZCUEhwTjg2Rm9oQVREOXZJSXNpdDBLZUxBYTR4RFowWUlBcnRYbDZZb0NUZnZxdy1FR2Zld3pQTUh1VWxiY3ppbk5iMkRaRXNjay0wRUI4QzJ5aDR1NjRBeU5oVlFOQw?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTE91YzZIZW14ODlUa0ZyODZ4ZV9HQlJPVm1PLUl1WlRFRHJWNU9DUVJmZ0Q5N3AxczFjRXNwbDRtOHZUT2h5ZmY4RnN3U3JzLUtEVVZ4RGRGME9MY3A0NzRGZkxtY3dCRHJNTDA0ZXluVGJsQ0JVZGlUbg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTE91YzZIZW14ODlUa0ZyODZ4ZV9HQlJPVm1PLUl1WlRFRHJWNU9DUVJmZ0Q5N3AxczFjRXNwbDRtOHZUT2h5ZmY4RnN3U3JzLUtEVVZ4RGRGME9MY3A0NzRGZkxtY3dCRHJNTDA0ZXluVGJsQ0JVZGlUbg?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Shehbaz Sharif Iran, ECO summit, Pakistan Iran relations, Shehbaz Sharif ECO | hashtags: #ShehbazSharif #ECOSummit #Pakistan #Iran
-- Scheduled: Thu 03 Dec, 10:26 AM PKT
+- Keywords: KP Governor Kundi prisoners education, Faisal Karim Kundi, KP prisons, inmate education | hashtags: #Kpgovernment #Education #Prisons #Pakistan
+- Scheduled: Fri 04 Dec, 11:07 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif is set to visit Iran as the Economic Cooperation Organization summit officially gets underway.
+Khyber Pakhtunkhwa Governor Faisal Karim Kundi has strongly emphasized the urgent need to provide proper educational facilities for prisoners.
 
-Prime Minister Shehbaz Sharif is scheduled to arrive in Iran to participate in the Economic Cooperation Organization (ECO) summit. The summit brings together regional leaders to discuss economic collaboration and regional connectivity.
+Khyber Pakhtunkhwa Governor Faisal Karim Kundi has called for initiatives focused on prisoners' education, highlighting rehabilitation and learning as essential parts of the correctional system.
 
-وزیراعظم شہباز شریف اقتصادی تعاون تنظیم (ای سی او) کے سربراہی اجلاس میں شرکت کے لیے ایران پہنچ رہے ہیں۔ اجلاس میں علاقائی تجارت اور تعاون پر بات چیت کی جائے گی۔
+خیبر پختونخوا کے گورنر فیصل کریم کنڈی نے قیدیوں کے لیے تعلیمی سہولیات کی فراہمی کی ضرورت پر زور دیا ہے تاکہ ان کی اصلاح اور بہتر بحالی کی جا سکے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#ShehbazSharif #ECOSummit #Pakistan #Iran
+#Kpgovernment #Education #Prisons #Pakistan
 ```
 
-### Balochistan Secures 57,500 Tonnes of Wheat to Tackle Flour Shortage  [NORMAL]
-- Poster: بلوچستان میں آٹے کی قلت دور کرنے کیلئے گندم کا حصول / Balochistan Secures Wheat Supply | category economy
-- Alternative headline: Flour Crisis Relief: Balochistan Obtains 57,500 Tonnes of Wheat
+### Nvidia CEO Jensen Huang Faces Intense Bipartisan Criticism Over Personal Scandal  [NORMAL]
+- Poster: اینڈیا کے سی ای او کو ذاتی اسکینڈل پر دونوں جماعتوں کی جانب سے تنقید کا سامنا / Nvidia CEO Faces Bipartisan Rebuke | category other
+- Alternative headline: Both Parties Criticize Nvidia Chief Executive Following Recent Controversy
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXN6ZUp3eG9tYlJlUlJJTFpEQ3otTGpFUGZrRnUwX3VGYzZaUEJrczRQUFl5bFhlY3ZHVUdKSGhCa0ozd2V1cFU5UkRFQmI3c0pMZWFJSXFsa2tkeWdONzYyTEpZSHBvMkNZVzZRT09Dd21OSnNJc0pFcVFBUW9hNE50TGtvODl5SXlIb2xtSy1UT2xJTVU1dmUxUGdyOGNZSWZr?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Balochistan wheat, flour shortage Balochistan, wheat supply Pakistan, Balochistan wheat import | hashtags: #Balochistan #Wheat #Economy #Pakistan
-- Scheduled: Thu 03 Dec, 10:36 AM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMimAFBVV95cUxONXZSZ3dnQV85akZUaGhPV3NRT1JfZTBnTFhiNmtQQVNEZy16TDFEOG9UTGU3YVR2V3FEVXQwcEZmbWgwT29rbWZTMW1TaDR5NXRSUWxneTlxZlNEa0JET2UzdVk4OFM1b1JGYkI1VFpSSXUzX1B3TGdDV0tVZDVEM1M2QUswbWUtcjZzMlI2NnlMd01qbDJEVg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMimAFBVV95cUxONXZSZ3dnQV85akZUaGhPV3NRT1JfZTBnTFhiNmtQQVNEZy16TDFEOG9UTGU3YVR2V3FEVXQwcEZmbWgwT29rbWZTMW1TaDR5NXRSUWxneTlxZlNEa0JET2UzdVk4OFM1b1JGYkI1VFpSSXUzX1B3TGdDV0tVZDVEM1M2QUswbWUtcjZzMlI2NnlMd01qbDJEVg?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Nvidia CEO scandal, Jensen Huang, bipartisan criticism, Nvidia controversy | hashtags: #Nvidia #JensenHuang #TechNews #Controversy
+- Scheduled: Fri 04 Dec, 11:17 AM PKT
 - Caption:
 ```
-Balochistan has successfully secured 57,500 tonnes of wheat in a move aimed at addressing ongoing flour shortages in the province.
+Nvidia CEO Jensen Huang is facing severe ridicule and rebuke from lawmakers across political parties following a recent affair scandal.
 
-In an effort to counter flour shortages and stabilize prices, Balochistan has secured 57,500 tonnes of wheat. The allocation is expected to ease market pressures and ensure steady flour supply across the province.
+Nvidia CEO Jensen Huang has drawn sharp criticism and ridicule from both political parties in the wake of an ongoing affair controversy.
 
-صوبے میں آٹے کی قلت پر قابو پانے کے لیے بلوچستان نے ستاون ہزار پانچ سو ٹن گندم حاصل کر لی ہے۔ اس اقدام سے مارکیٹ میں سپلائی بہتر ہوگی۔
+اینڈیا کے سی ای او جنسن ہانگ کو ایک ذاتی اسکینڈل کے بعد دونوں سیاسی جماعتوں کی جانب سے شدید تنقید اور طنز کا سامنا کرنا پڑ رہا ہے۔
 
-First reported by Dawn.
+First reported by ARYnews.tv
 
-#Balochistan #Wheat #Economy #Pakistan
+#Nvidia #JensenHuang #TechNews #Controversy
 ```
 
-- Indian outlets blocked this run: 2 items
+### Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Dramas  [NORMAL]
+- Poster: ہدایت کار ہنسل مہتا کا پاکستانی ڈراموں پر پابندی کے مطالبے پر ردعمل / Hansal Mehta on Pakistani Drama Ban | category other
+- Alternative headline: Hansal Mehta Weighs In on FWICE Call for Blocking Pakistani Content
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUZUTkJXQUNXSnV3RHdoWWRlUGRPb1dVQXNRT1VhdHpxV2hKMHBvSWhuYkV1Z1JhbXJZOURBRUlreE9FOFozQmZuYmxHOUZ3SFo3VG16QWhTODJtS24zUHVfNlpBY1Z5dC1IeDRwS0lXeG5Meld6Qy12NEwxWjBqR0lEYnNCSjNn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUZUTkJXQUNXSnV3RHdoWWRlUGRPb1dVQXNRT1VhdHpxV2hKMHBvSWhuYkV1Z1JhbXJZOURBRUlreE9FOFozQmZuYmxHOUZ3SFo3VG16QWhTODJtS24zUHVfNlpBY1Z5dC1IeDRwS0lXeG5Meld6Qy12NEwxWjBqR0lEYnNCSjNn?oc=5
+- Supporting coverage: ARYnews.tv
+- Keywords: Hansal Mehta Pakistani dramas, FWICE ban, Pakistani content, Hansal Mehta reaction | hashtags: #HansalMehta #PakistaniDramas #FWICE #Entertainment
+- Scheduled: Fri 04 Dec, 11:27 AM PKT
+- Caption:
+```
+Indian filmmaker Hansal Mehta has publicly reacted to the Federation of Western India Cine Employees' demand to block Pakistani dramas.
+
+Filmmaker Hansal Mehta has shared his perspective following calls from the Federation of Western India Cine Employees (FWICE) to restrict or block Pakistani television dramas.
+
+بھارتی فلم ساز ہنسل مہتا نے مغربی ہند کے سینے ایمپلائیز کی فیڈریشن (FWICE) کی جانب سے پاکستانی ڈراموں پر پابندی عائد کرنے کے مطالبے پر اپنا ردعمل ظاہر کیا ہے۔
+
+First reported by ARYnews.tv
+
+#HansalMehta #PakistaniDramas #FWICE #Entertainment
+```
+
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -275,26 +274,23 @@ First reported by Dawn.
 - [published] promo | [YouTube] MY FAVOURITE POLITICIAN? KHWAJA SAAD RAFIQUE, PRIZE BOND CON | Mon 30 Nov, 09:46 PM PKT
 - [published] promo | [YouTube] IMRAN KHAN’S SECRET 4-HOUR MEETING | ZARDARI FORMULA, BILAWA | Tue 01 Dec, 12:21 PM PKT
 - [published] promo | [YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE  | Wed 02 Dec, 09:54 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN MESSAGE TO MAULANA | KAMRAN SHAHID DENIES BIG OFF | Wed 02 Dec, 09:54 AM PKT
-- [queued] promo | [YouTube] NEW PROVINCES DEBATE IN PAKISTAN: BILAWAL AND MAULANA’S POLI | Wed 02 Dec, 09:54 AM PKT
-- [queued] promo | [YouTube] IS PAKISTAN HEADING TOWARDS A NATIONAL GOVERNMENT? MAULANA F | Wed 02 Dec, 09:54 AM PKT
-- [queued] promo | [YouTube] AL-QADIR TRUST CASE: SALMAN SAFDAR DESTROYS NAB’S CASE | IMR | Thu 03 Dec, 09:46 AM PKT
-- [queued] promo | [YouTube] SHER AFZAL MARWAT KA RAAZ KHUL GAYA! ASAD QAISER KA اعتراف | | Thu 03 Dec, 09:46 AM PKT
-- [queued] promo | [YouTube] PRISONERS’ LAWYER REWARDED! MARYAM NAWAZ CHALLENGED BY HER O | Thu 03 Dec, 09:46 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN £190 MILLION CASE: BIG LEGAL QUESTIONS FOR NAB |  | Thu 03 Dec, 09:46 AM PKT
-- [queued] normal | Heavy Rains Flood Thousands of Tents and Hospital Wards in Gaza | Thu 03 Dec, 09:46 AM PKT
-- [queued] normal | Houthi Missile Intercepted Over Riyadh as Debris Hits Office Tower | Thu 03 Dec, 09:56 AM PKT
-- [queued] normal | Pakistan and China Open Green Channel at Khunjerab Border Crossing | Thu 03 Dec, 10:06 AM PKT
-- [queued] normal | US Lawmakers Say Nvidia Top Lawyer Contradicted CEO Huang | Thu 03 Dec, 10:16 AM PKT
-- [queued] normal | Prime Minister Shehbaz Sharif to Arrive in Iran as ECO Summit Opens | Thu 03 Dec, 10:26 AM PKT
-- [queued] normal | Balochistan Secures 57,500 Tonnes of Wheat to Tackle Flour Shortage | Thu 03 Dec, 10:36 AM PKT
+- [published] promo | [YouTube] MARYAM NAWAZ’S WHEAT & PASTA FORMULA! MOHSIN NAQVI TARGETS C | Fri 04 Dec, 10:37 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN REFUSES TO BACK DOWN! WHY DOES THE ESTABLISHMENT  | Fri 04 Dec, 10:37 AM PKT
+- [queued] promo | [YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMEN | Fri 04 Dec, 10:37 AM PKT
+- [queued] normal | Sindh Greenlights 150,000 Tonnes Wheat Import to Tackle Severe Shortag | Fri 04 Dec, 10:37 AM PKT
+- [queued] normal | New Mobile App Launched for Safe Commute of Women and Transgender Comm | Fri 04 Dec, 10:47 AM PKT
+- [queued] normal | US President Signs Energy and Infrastructure Permitting Bill Into Law | Fri 04 Dec, 10:57 AM PKT
+- [queued] normal | KP Governor Faisal Karim Kundi Advocates for Prisoners' Education | Fri 04 Dec, 11:07 AM PKT
+- [queued] normal | Nvidia CEO Jensen Huang Faces Intense Bipartisan Criticism Over Person | Fri 04 Dec, 11:17 AM PKT
+- [failed] normal | Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Drama | Fri 04 Dec, 11:27 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE | BARRISTER GOHAR & NATIONAL GOVERNMENT'.
+- Published '[YouTube] MARYAM NAWAZ’S WHEAT & PASTA FORMULA! MOHSIN NAQVI TARGETS CAPTAIN SAFDAR?'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7597 | output tokens: 3596
+- Calls: 6 | prompt tokens: 6547 | output tokens: 3398
 - Errors: 4
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -303,11 +299,4 @@ First reported by Dawn.
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
