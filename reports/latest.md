@@ -1,15 +1,15 @@
-# News Hub report - Fri 04 Dec, 07:06 PM PKT
+# News Hub report - Sat 05 Dec, 02:59 AM PKT
 
 ## Collection
-- New items this run: 291 | items in rolling pool: 291
-- Unique story clusters: 265 (duplicates merged: 26)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 27, Al Jazeera 21, ARY News 19, TechJuice 15, samaa tv 11, ProPakistani 10, Jang Urdu 9, Dawn 8, Dawn Pakistan 8, Wired 4, The News International 3
+- New items this run: 130 | items in rolling pool: 134
+- Unique story clusters: 126 (duplicates merged: 8)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: Al Jazeera 19, Pakistan Today 15, Geo News 14, The Express Tribune 14, ARY News 7, BBC World 6, UrduPoint 5, Ars Technica 5, Jang Urdu 4, samaa tv 3, BBC Business 3, Iran International 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTERNAL CHAOS & MARYAM NAWAZ’S SMOG DRAMA | https://www.youtube.com/watch?v=DHgndLbVRZY
+- Adeel Raja: SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & IMRAN KHAN’S SILENCE | https://www.youtube.com/watch?v=cV6sgIXTlH0
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,23 +25,18 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 111/120 | empty: 4 | failed: 5 | malformed/partial: 5
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express Tribune Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: International Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: CNN India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
 - Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -135,16 +130,17 @@
 - [published] promo | [YouTube] NATIONAL ASSEMBLY CENSORED! PPP WANTS BIG SAHIB’S GUARANTEE  | Wed 02 Dec, 09:54 AM PKT
 - [published] promo | [YouTube] MARYAM NAWAZ’S WHEAT & PASTA FORMULA! MOHSIN NAQVI TARGETS C | Fri 04 Dec, 10:37 AM PKT
 - [published] promo | [YouTube] IMRAN KHAN REFUSES TO BACK DOWN! WHY DOES THE ESTABLISHMENT  | Fri 04 Dec, 10:37 AM PKT
-- [queued] promo | [YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMEN | Fri 04 Dec, 10:37 AM PKT
+- [published] promo | [YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMEN | Fri 04 Dec, 10:37 AM PKT
 - [failed] normal | Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Drama | Fri 04 Dec, 11:27 AM PKT
 - [queued] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
+- [queued] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] IMRAN KHAN REFUSES TO BACK DOWN! WHY DOES THE ESTABLISHMENT NEED HIM AGAIN? | REUTERS REPORT'.
+- Published '[YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMENT? IMRAN KHAN BECOMES THE KEY'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 219 | output tokens: 66
-- Errors: 7
+- Calls: 6 | prompt tokens: 223 | output tokens: 51
+- Errors: 6
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -154,9 +150,9 @@
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=6.30432
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapi

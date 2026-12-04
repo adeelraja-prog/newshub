@@ -226629,7 +226629,1449 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca636cfa34052dac1e5af3fe",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:01:59+00:00",
+      "last_update": "2026-12-04T21:35:44+00:00",
+      "event": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adviser",
+        "became",
+        "bolton",
+        "case",
+        "classified",
+        "critic",
+        "documents",
+        "donald",
+        "federal",
+        "five",
+        "for",
+        "former",
+        "friday",
+        "gets",
+        "illegally",
+        "information",
+        "john",
+        "later",
+        "memoir",
+        "months",
+        "national",
+        "persistent",
+        "prepare",
+        "president",
+        "prison",
+        "prosecutors",
+        "retaining",
+        "security",
+        "sentence",
+        "sentenced",
+        "six",
+        "sought",
+        "the",
+        "trump",
+        "turned",
+        "was",
+        "who",
+        "year"
+      ],
+      "source_excerpt": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the US president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir. US prosecutors sought a five-year prison sentence for",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+          "published_at": "2026-12-04T19:01:59+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693891-former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+          "published_at": "2026-12-04T19:46:28+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+          "published_at": "2026-12-04T19:53:03+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T20:13:49+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T21:35:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+        "publisher_url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9e7623f752a2d13276b38f9f",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T20:34:00+00:00",
+      "last_update": "2026-12-04T21:00:52+00:00",
+      "event": "US Supreme Court greenlights Fort Hood shooter's execution: What happens next?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appeal",
+        "army",
+        "convicted",
+        "court",
+        "december",
+        "emergency",
+        "execution",
+        "former",
+        "fort",
+        "friday",
+        "greenlights",
+        "halt",
+        "happens",
+        "hasan",
+        "hood",
+        "killing",
+        "malik",
+        "next",
+        "nidal",
+        "people",
+        "psychiatrist",
+        "rejected",
+        "seeking",
+        "shooter",
+        "supreme",
+        "texas",
+        "the",
+        "what"
+      ],
+      "source_excerpt": "US Supreme Court greenlights Fort Hood shooter’s execution: What happens next? The US Supreme Court on Friday, December 4, rejected an emergency appeal seeking to halt the execution of Nidal Malik Hasan, the former Army psychiatrist convicted of killing 13 people at Fort Hood, Texas, in...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693893-us-supreme-court-greenlights-fort-hood-shooters-execution-what-happens-next",
+          "published_at": "2026-12-04T20:34:00+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T21:00:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693893-us-supreme-court-greenlights-fort-hood-shooters-execution-what-happens-next",
+        "publisher_url": "https://www.geo.tv/latest/693893-us-supreme-court-greenlights-fort-hood-shooters-execution-what-happens-next",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a1970ea4f3f8b628fb32829",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:11:15+00:00",
+      "last_update": "2026-12-04T21:11:15+00:00",
+      "event": "Pakistan eyes $1b KKH deal at JCC",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deal",
+        "express",
+        "eyes",
+        "jcc",
+        "kkh",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan eyes $1b KKH deal at JCC The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vM3RzMjZGU1BuTmZ1aWFKXzUxNkNtOFlidHduN3c4RDd6blpacW5rS2lZWHRmVDl0VE5WZlNsc1hfOWVaMnROb1RPY3BjRE53NDEyMWMxMXp2YjUwNkZ2bmNQRWZBbGVGRjJmZ3JldkZPRnJOYnc4edIBgAFBVV95cUxNS2ZRLS1ZMGFnNlRtMTE2ZzRlQVVIQ3ZOVWx0MVNCdjVmdTZ4UmFuV2phUEhBUUZ5WFVYRENCcFNXTzBLVjdnOUxOZHo1bmtwc0stVUtVc1pfclR1cXRDRFI4WmQxQTBKallyN3ZxZUkyenBMR0tJbTV2VTdHQkpGTQ?oc=5",
+          "published_at": "2026-12-04T21:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vM3RzMjZGU1BuTmZ1aWFKXzUxNkNtOFlidHduN3c4RDd6blpacW5rS2lZWHRmVDl0VE5WZlNsc1hfOWVaMnROb1RPY3BjRE53NDEyMWMxMXp2YjUwNkZ2bmNQRWZBbGVGRjJmZ3JldkZPRnJOYnc4edIBgAFBVV95cUxNS2ZRLS1ZMGFnNlRtMTE2ZzRlQVVIQ3ZOVWx0MVNCdjVmdTZ4UmFuV2phUEhBUUZ5WFVYRENCcFNXTzBLVjdnOUxOZHo1bmtwc0stVUtVc1pfclR1cXRDRFI4WmQxQTBKallyN3ZxZUkyenBMR0tJbTV2VTdHQkpGTQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c316392aec28286c2f351c22",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:53:27+00:00",
+      "last_update": "2026-12-04T19:53:27+00:00",
+      "event": "Rain brings Quetta's food streets to life",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brings",
+        "food",
+        "life",
+        "quetta",
+        "rain",
+        "samaa",
+        "streets"
+      ],
+      "source_excerpt": "Rain brings Quetta's food streets to life samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXlGSlRPWmwwVmMtYXpEN3VTeFJCYWJDQklCcFdmXzhKRUZxcHdHUmlyMXI1SGwxckhTc2pwRHhHd3Q3QkhlQVNuSVNVX0pmNVlnLWRQR0I3NVo0ZmZDWV9CemVORlV2MHVuWTR0VUtnWGlzaU5hcEE2bXZHQ2ZzWFBWemdTSHJMeGpldzk0SVU?oc=5",
+          "published_at": "2026-12-04T19:53:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXlGSlRPWmwwVmMtYXpEN3VTeFJCYWJDQklCcFdmXzhKRUZxcHdHUmlyMXI1SGwxckhTc2pwRHhHd3Q3QkhlQVNuSVNVX0pmNVlnLWRQR0I3NVo0ZmZDWV9CemVORlV2MHVuWTR0VUtnWGlzaU5hcEE2bXZHQ2ZzWFBWemdTSHJMeGpldzk0SVU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f80c7ca740db8bde05575552",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:49:51+00:00",
+      "last_update": "2026-12-04T19:49:51+00:00",
+      "event": "PM Shehbaz Sharif pushes for stronger ECO links at Tehran summit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "eco",
+        "for",
+        "links",
+        "pushes",
+        "sharif",
+        "shehbaz",
+        "stronger",
+        "summit",
+        "tehran"
+      ],
+      "source_excerpt": "PM Shehbaz Sharif pushes for stronger ECO links at Tehran summit",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pm-shehbaz-sharif-pushes-for-stronger-eco-links-at-tehran-summit",
+          "published_at": "2026-12-04T19:49:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pm-shehbaz-sharif-pushes-for-stronger-eco-links-at-tehran-summit",
+        "publisher_url": "https://arynews.tv/pm-shehbaz-sharif-pushes-for-stronger-eco-links-at-tehran-summit",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a117d873e79debc8a725c685",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:19:13+00:00",
+      "last_update": "2026-12-04T19:19:13+00:00",
+      "event": "Smog disrupts Quaid-e-Azam Trophy final in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azam",
+        "disrupts",
+        "final",
+        "lahore",
+        "quaid",
+        "samaa",
+        "smog",
+        "trophy"
+      ],
+      "source_excerpt": "Smog disrupts Quaid-e-Azam Trophy final in Lahore samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUFUUmJFanNBaDZqOXBab01ERW5vTUx5bVNRN1BMR0lnSDl2cjk1d2tEZkswWEJvbUxEM0lqbjFDU3QweVRtUFNJNTlGb0Z3S2xSMnBjYVFJVFZ0SXF6WlVpcmp2a1RRUDhYckR5SUh5WmdmaktQbGt2ZENxZE1UaFJxVDNaSGZuQnpsUkp1VkhraDJrbFhIR1NFdw?oc=5",
+          "published_at": "2026-12-04T19:19:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUFUUmJFanNBaDZqOXBab01ERW5vTUx5bVNRN1BMR0lnSDl2cjk1d2tEZkswWEJvbUxEM0lqbjFDU3QweVRtUFNJNTlGb0Z3S2xSMnBjYVFJVFZ0SXF6WlVpcmp2a1RRUDhYckR5SUh5WmdmaktQbGt2ZENxZE1UaFJxVDNaSGZuQnpsUkp1VkhraDJrbFhIR1NFdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "835ea1608a5c8effe698f9c2",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:15:05+00:00",
+      "last_update": "2026-12-04T19:15:05+00:00",
+      "event": "Pakistan introduces digital platform to report counterfeit medicines",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "counterfeit",
+        "digital",
+        "introduces",
+        "medicines",
+        "pakistan",
+        "platform",
+        "report"
+      ],
+      "source_excerpt": "Pakistan introduces digital platform to report counterfeit medicines",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-introduces-digital-platform-to-report-counterfeit-medicines",
+          "published_at": "2026-12-04T19:15:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-introduces-digital-platform-to-report-counterfeit-medicines",
+        "publisher_url": "https://arynews.tv/pakistan-introduces-digital-platform-to-report-counterfeit-medicines",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42e256cabd6630ee619a2c93",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:02:05+00:00",
+      "last_update": "2026-12-04T19:02:05+00:00",
+      "event": "Punjab Health Department orders probe into guard allegedly stitching patient",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegedly",
+        "department",
+        "guard",
+        "health",
+        "into",
+        "orders",
+        "patient",
+        "probe",
+        "punjab",
+        "stitching"
+      ],
+      "source_excerpt": "Punjab Health Department orders probe into guard allegedly stitching patient",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-health-department-orders-probe-into-guard-allegedly-stitching-patient",
+          "published_at": "2026-12-04T19:02:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-health-department-orders-probe-into-guard-allegedly-stitching-patient",
+        "publisher_url": "https://arynews.tv/punjab-health-department-orders-probe-into-guard-allegedly-stitching-patient",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fedf71d8eb67cea7438422a5",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T18:48:33+00:00",
+      "last_update": "2026-12-04T18:48:33+00:00",
+      "event": "Major anti- encroachment drive launched in Karachi, 200 shops sealed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "200",
+        "anti",
+        "drive",
+        "encroachment",
+        "karachi",
+        "launched",
+        "major",
+        "sealed",
+        "shops"
+      ],
+      "source_excerpt": "Major anti- encroachment drive launched in Karachi, 200 shops sealed",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/major-anti-encroachment-drive-launched-in-karachi-200-shops-sealed",
+          "published_at": "2026-12-04T18:48:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/major-anti-encroachment-drive-launched-in-karachi-200-shops-sealed",
+        "publisher_url": "https://arynews.tv/major-anti-encroachment-drive-launched-in-karachi-200-shops-sealed",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af32a11e1eda4e9b36ae9b8c",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:03:43+00:00",
+      "last_update": "2026-12-04T21:03:43+00:00",
+      "event": "Traffic woes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "the",
+        "traffic",
+        "tribune",
+        "woes"
+      ],
+      "source_excerpt": "Traffic woes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PeFlabVhkMUFDTnlJRGpRSVdZczF1ZXo0NUNZR05wWWNELXRid0lPdjlURGxiT1VDaFhpcnI0RnZwOHdaRE1vaWYtNUxNSG5BbTlfcy1mQnM0S05KbXhUa1BB?oc=5",
+          "published_at": "2026-12-04T21:03:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PeFlabVhkMUFDTnlJRGpRSVdZczF1ZXo0NUNZR05wWWNELXRid0lPdjlURGxiT1VDaFhpcnI0RnZwOHdaRE1vaWYtNUxNSG5BbTlfcy1mQnM0S05KbXhUa1BB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88c229c46c1a5505d15a0b1a",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:03:43+00:00",
+      "last_update": "2026-12-04T21:03:43+00:00",
+      "event": "A stressed society",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "society",
+        "stressed",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "A stressed society The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Qm1Qc2lnOHc2N245UVEwZjlSejhHUFRJdUs0aWlmdmRveU10WVM4WTAwUjd3OTFLSl9FakdDU0xBOE9rTmhMc2pqZndrRG43R0JpZTdEdTdZbDdGbGY3STZlSHB2aGs?oc=5",
+          "published_at": "2026-12-04T21:03:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Qm1Qc2lnOHc2N245UVEwZjlSejhHUFRJdUs0aWlmdmRveU10WVM4WTAwUjd3OTFLSl9FakdDU0xBOE9rTmhMc2pqZndrRG43R0JpZTdEdTdZbDdGbGY3STZlSHB2aGs?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fa97fa3bc93eec60bd25e164",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:03:43+00:00",
+      "last_update": "2026-12-04T21:03:43+00:00",
+      "event": "Beyond punishment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beyond",
+        "express",
+        "punishment",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Beyond punishment The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhM0hmd2ItWHdpVFBKX1ZKSnNnTlQ4QWFlVTdIWV9qb1lYN3Y4N2NmeDVoWXpNYjYzc01pNElQVzNJSkxEVlMxSUhfdHNyR1A1Nm9mMU9LTmhxZHhrWlhJdTBXSVNhUQ?oc=5",
+          "published_at": "2026-12-04T21:03:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhM0hmd2ItWHdpVFBKX1ZKSnNnTlQ4QWFlVTdIWV9qb1lYN3Y4N2NmeDVoWXpNYjYzc01pNElQVzNJSkxEVlMxSUhfdHNyR1A1Nm9mMU9LTmhxZHhrWlhJdTBXSVNhUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c80011e30ebceb03c5c6ecba",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:09:13+00:00",
+      "last_update": "2026-12-04T21:09:13+00:00",
+      "event": "More seats, old fears",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "fears",
+        "more",
+        "old",
+        "seats",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "More seats, old fears The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2cGw2YjFhVlhLWm9nZGdYNG5DWkxzREhxakhFbHRHYUQxOHBkMlYtVV9DbkEzZ3NvQUY1MnFTUWFTY2FBZjdtajJOYlhGMXZPb2syc1hJaFRaNEcwX3k4WE80TWFsYm9y0gFwQVVfeXFMUDRTMUpKNHVhbTVPc1NFVkV3dUFjSXdubkZvVjlJdG1mcUcxalBjNkxtcDdTNXg4cWxpcjVoV2hUcmJGdFB2eHp1aGQ0aHFzeVJKdTd4YUpsS1BKR2w0T2Fra3RqN09SeHhPTEtSY1NLRw?oc=5",
+          "published_at": "2026-12-04T21:09:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2cGw2YjFhVlhLWm9nZGdYNG5DWkxzREhxakhFbHRHYUQxOHBkMlYtVV9DbkEzZ3NvQUY1MnFTUWFTY2FBZjdtajJOYlhGMXZPb2syc1hJaFRaNEcwX3k4WE80TWFsYm9y0gFwQVVfeXFMUDRTMUpKNHVhbTVPc1NFVkV3dUFjSXdubkZvVjlJdG1mcUcxalBjNkxtcDdTNXg4cWxpcjVoV2hUcmJGdFB2eHp1aGQ0aHFzeVJKdTd4YUpsS1BKR2w0T2Fra3RqN09SeHhPTEtSY1NLRw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3d5b8252d5f0612ac82ee957",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:13:09+00:00",
+      "last_update": "2026-12-04T21:13:09+00:00",
+      "event": "Green channel a boon to G-B farmers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boon",
+        "channel",
+        "express",
+        "farmers",
+        "green",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Green channel a boon to G-B farmers The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13bFR4ZWpZSHloY1JuRmNZaUpwQlJ3QTJkXzNrdmxCUWhPVmQ1a1FZUzktUGtaM2hSNGxsM1JxNUhLM1ZtbGY4dHk2ZkFfVURkemtlOXdabzZkMkpUQXF6UGJqcDFTQ1pscU8yOUNDWTBVZnBRNkFWVDZLY0LSAYQBQVVfeXFMTXNCY0g3VUh5dkZ5TUwtek9fbndKaWRyTmhoeTNYektmcW0zOFNVR3lZLW01cTZvRHZjbnlPaHV1elRveUJjUmxqa2NKcFRYR0lnRXBSSVliYVZjZUhnWi1aU0x6SzMwaW4wSEJXd3lpZ0YxVWVGQWFydFg1OWRBUHdHTnc2?oc=5",
+          "published_at": "2026-12-04T21:13:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13bFR4ZWpZSHloY1JuRmNZaUpwQlJ3QTJkXzNrdmxCUWhPVmQ1a1FZUzktUGtaM2hSNGxsM1JxNUhLM1ZtbGY4dHk2ZkFfVURkemtlOXdabzZkMkpUQXF6UGJqcDFTQ1pscU8yOUNDWTBVZnBRNkFWVDZLY0LSAYQBQVVfeXFMTXNCY0g3VUh5dkZ5TUwtek9fbndKaWRyTmhoeTNYektmcW0zOFNVR3lZLW01cTZvRHZjbnlPaHV1elRveUJjUmxqa2NKcFRYR0lnRXBSSVliYVZjZUhnWi1aU0x6SzMwaW4wSEJXd3lpZ0YxVWVGQWFydFg1OWRBUHdHTnc2?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2d832437bab9727132256a6",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:25:43+00:00",
+      "last_update": "2026-12-04T21:25:43+00:00",
+      "event": "London, Paris reject Moscow's claims",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claims",
+        "express",
+        "london",
+        "moscow",
+        "paris",
+        "reject",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "London, Paris reject Moscow's claims The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBObFhIYy02M3NNcUFEWTRBRE1DSHNpdlh0TTVibEtOOEVnZmM4bUhOX3NSUlhsZFVtSmg2VkVmM29jYm9hWjJSenJLUVpSc2l1VGU2Q0toUjJsT1ViOURja3ktdFg2em13Nmlya1NLNUJJeTEwTUF3WllITdIBgwFBVV95cUxOV09IcmhPLVdSN3JBOXd5X25qSnZwUk90VllxOTFqZEpFdU1TRFdfaUVBTk9IUDlGV3paVUU1TlY4WmJ3ZjdoVzJUV0ZfdFktTF9ERm0wUGZlMmg0b0ZXWHhWTlhFZ05oMF9YSnZYcnp3a0FFRWhacmdtc2xRYndDRTcxNA?oc=5",
+          "published_at": "2026-12-04T21:25:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBObFhIYy02M3NNcUFEWTRBRE1DSHNpdlh0TTVibEtOOEVnZmM4bUhOX3NSUlhsZFVtSmg2VkVmM29jYm9hWjJSenJLUVpSc2l1VGU2Q0toUjJsT1ViOURja3ktdFg2em13Nmlya1NLNUJJeTEwTUF3WllITdIBgwFBVV95cUxOV09IcmhPLVdSN3JBOXd5X25qSnZwUk90VllxOTFqZEpFdU1TRFdfaUVBTk9IUDlGV3paVUU1TlY4WmJ3ZjdoVzJUV0ZfdFktTF9ERm0wUGZlMmg0b0ZXWHhWTlhFZ05oMF9YSnZYcnp3a0FFRWhacmdtc2xRYndDRTcxNA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ab3582c7d2e62f541349929",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:40:00+00:00",
+      "last_update": "2026-12-04T21:40:00+00:00",
+      "event": "Jaclyn Smith on life after breast cancer: 'Don't postpone happiness'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "after",
+        "audience",
+        "breast",
+        "cancer",
+        "don",
+        "experience",
+        "happiness",
+        "has",
+        "her",
+        "houston",
+        "jaclyn",
+        "life",
+        "matters",
+        "postpone",
+        "rearranged",
+        "say",
+        "sense",
+        "smith",
+        "spoken",
+        "surviving",
+        "taught",
+        "telling",
+        "that",
+        "the",
+        "what",
+        "would",
+        "your"
+      ],
+      "source_excerpt": "Jaclyn Smith on life after breast cancer: 'Don't postpone happiness' Jaclyn Smith has spoken about what surviving breast cancer taught her, telling an audience in Houston that the experience rearranged her sense of what matters. \"I would say don't postpone happiness, it's your...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693898-jaclyn-smith-on-life-after-breast-cancer-dont-postpone-happiness",
+          "published_at": "2026-12-04T21:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693898-jaclyn-smith-on-life-after-breast-cancer-dont-postpone-happiness",
+        "publisher_url": "https://www.geo.tv/latest/693898-jaclyn-smith-on-life-after-breast-cancer-dont-postpone-happiness",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e921f29edd3ae705409de79",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:18:00+00:00",
+      "last_update": "2026-12-04T21:18:00+00:00",
+      "event": "Amanda Seyfried delivers brutal review of Billy Evans's shower scene",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alongside",
+        "amanda",
+        "and",
+        "asked",
+        "assessment",
+        "billy",
+        "brutal",
+        "can",
+        "delivered",
+        "delivers",
+        "depicted",
+        "discussed",
+        "elizabeth",
+        "evans",
+        "everything",
+        "for",
+        "handle",
+        "harsh",
+        "has",
+        "holmes",
+        "how",
+        "invite",
+        "might",
+        "much",
+        "partner",
+        "party",
+        "review",
+        "rogen",
+        "scene",
+        "see",
+        "seth",
+        "seyfried",
+        "she",
+        "shower",
+        "sort",
+        "speaking",
+        "the",
+        "variety",
+        "was",
+        "you"
+      ],
+      "source_excerpt": "Amanda Seyfried has delivered a harsh assessment of Billy Evans's much-discussed shower scene in You Can See Everything. Speaking alongside Seth Rogen for Variety, she was asked how Elizabeth Holmes's partner might handle a party of the sort depicted in Rogen's Invite, and she...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693897-amanda-seyfried-delivers-brutal-review-of-billy-evanss-shower-scene",
+          "published_at": "2026-12-04T21:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693897-amanda-seyfried-delivers-brutal-review-of-billy-evanss-shower-scene",
+        "publisher_url": "https://www.geo.tv/latest/693897-amanda-seyfried-delivers-brutal-review-of-billy-evanss-shower-scene",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9d53e207606672ad32910c6",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T20:58:00+00:00",
+      "last_update": "2026-12-04T20:58:00+00:00",
+      "event": "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alone",
+        "and",
+        "answers",
+        "around",
+        "back",
+        "cabin",
+        "came",
+        "complained",
+        "conlon",
+        "cruise",
+        "daughter",
+        "demands",
+        "disappearance",
+        "firefighter",
+        "five",
+        "found",
+        "from",
+        "had",
+        "her",
+        "his",
+        "hours",
+        "kristy",
+        "later",
+        "leo",
+        "old",
+        "rest",
+        "returned",
+        "room",
+        "seasickness",
+        "she",
+        "ship",
+        "the",
+        "their",
+        "two",
+        "vanishes",
+        "when",
+        "wife",
+        "year"
+      ],
+      "source_excerpt": "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers Leo Conlon had complained of seasickness and returned to his cabin to rest. When his wife, Kristy, came back around two hours later, she found their five-year-old daughter alone in the room. Her...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693895-leo-conlon-disappearance-firefighter-vanishes-from-cruise-ship-wife-demands-answers",
+          "published_at": "2026-12-04T20:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693895-leo-conlon-disappearance-firefighter-vanishes-from-cruise-ship-wife-demands-answers",
+        "publisher_url": "https://www.geo.tv/latest/693895-leo-conlon-disappearance-firefighter-vanishes-from-cruise-ship-wife-demands-answers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9a5bff9f27bc8233a809049f",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T20:08:00+00:00",
+      "last_update": "2026-12-04T20:08:00+00:00",
+      "event": "Watch: HERO firefighter keeps battling blaze as his own uniform catches fire, helps save 11",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "astana",
+        "battling",
+        "blaze",
+        "body",
+        "building",
+        "burning",
+        "capital",
+        "catches",
+        "clothing",
+        "continued",
+        "december",
+        "engulfing",
+        "fact",
+        "fire",
+        "firefighter",
+        "flames",
+        "footage",
+        "friday",
+        "has",
+        "helps",
+        "hero",
+        "his",
+        "incident",
+        "inside",
+        "kazakh",
+        "kazakhstan",
+        "keeps",
+        "oblivious",
+        "occurred",
+        "own",
+        "protective",
+        "residential",
+        "save",
+        "seemingly",
+        "that",
+        "the",
+        "uniform",
+        "was",
+        "watch",
+        "which",
+        "with"
+      ],
+      "source_excerpt": "With flames engulfing his body, a Kazakh firefighter continued battling a fire inside a residential building, seemingly oblivious to the fact that his own protective clothing was burning. Footage of the incident, which occurred on Friday, December 4, in Kazakhstan's capital Astana, has...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693892-watch-hero-firefighter-keeps-battling-blaze-as-his-own-uniform-catches-fire-helps-save-11",
+          "published_at": "2026-12-04T20:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693892-watch-hero-firefighter-keeps-battling-blaze-as-his-own-uniform-catches-fire-helps-save-11",
+        "publisher_url": "https://www.geo.tv/latest/693892-watch-hero-firefighter-keeps-battling-blaze-as-his-own-uniform-catches-fire-helps-save-11",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a286de4ed87142d8e69a21f4",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:12:24+00:00",
+      "last_update": "2026-12-04T21:12:24+00:00",
+      "event": "ریکوڈک مائننگ منصوبے کے کیمپ پر بھارتی پراکسی فتنہ الہندوستان کے دہشت گردوں کا حملہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "الہندوستان",
+        "بلوچستان",
+        "بھارتی",
+        "تعلق",
+        "حملہ",
+        "حکومت",
+        "دہشت",
+        "رکھنے",
+        "ریکوڈک",
+        "ضلع",
+        "فتنہ",
+        "مائننگ",
+        "منصوبے",
+        "میں",
+        "والے",
+        "پراکسی",
+        "چاغی",
+        "کہا",
+        "کیمپ",
+        "گردوں"
+      ],
+      "source_excerpt": "حکومت بلوچستان نے کہا ہے کہ ضلع چاغی میں ریکوڈک مائننگ منصوبے کے کیمپ پر بھارتی پراکسی فتنہ الہندوستان سے تعلق رکھنے والے دہشت گردوں...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639412",
+          "published_at": "2026-12-04T21:12:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639412",
+        "publisher_url": "https://jang.com.pk/news/1639412",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e6fe6b297548dc8029690b4",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:12:21+00:00",
+      "last_update": "2026-12-04T21:12:21+00:00",
+      "event": "لاہور: ٹرک کی موٹر سائیکل کو ٹکر، 2 افراد جاں بحق",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "افراد",
+        "بحق",
+        "بند",
+        "تیز",
+        "جاں",
+        "حادثہ",
+        "راوی",
+        "روڈ",
+        "سائیکل",
+        "سوار",
+        "قریب",
+        "لاہور",
+        "مطابق",
+        "موٹر",
+        "میں",
+        "ٹرک",
+        "ٹریفک",
+        "ٹکر",
+        "ٹکر،",
+        "پولیس",
+        "گلشن",
+        "ہوگئے۔ترجمان"
+      ],
+      "source_excerpt": "لاہور میں گلشن راوی کے قریب بند روڈ پر ٹرک کی ٹکر سے موٹر سائیکل سوار دو افراد جاں بحق ہوگئے۔ترجمان ٹریفک پولیس کے مطابق حادثہ تیز...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639411",
+          "published_at": "2026-12-04T21:12:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639411",
+        "publisher_url": "https://jang.com.pk/news/1639411",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7560d31077e85c8d19add5a5",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:37:31+00:00",
+      "last_update": "2026-12-04T21:37:31+00:00",
+      "event": "Aaj Shahzeb Khanzada Kay Sath | 4th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "4th",
+        "aaj",
+        "december",
+        "geo",
+        "kay",
+        "khanzada",
+        "news",
+        "sath",
+        "shahzeb"
+      ],
+      "source_excerpt": "Aaj Shahzeb Khanzada Kay Sath | 4th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTdFWlJPWF9yRWVYU1FGenk4UjJvaFN2bXNyOWFVcmR3cXMxdUJkdFFEeFhpcUlGd3RFd3JaZjg0T0FONmtLNTNQZ0dUaldxMDZMU3JidHlZSWl5T2hrSDFfRE92QjJQLWhfMFljZmpUZjRFTTNyNGlrXzRmZHAzU095ZWJCV0NXVjd3N3Jhcm41OVZ1Zm13LW0xblpDeUpWTnNxc2FTUlNKVE9EQi04?oc=5",
+          "published_at": "2026-12-04T21:37:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTdFWlJPWF9yRWVYU1FGenk4UjJvaFN2bXNyOWFVcmR3cXMxdUJkdFFEeFhpcUlGd3RFd3JaZjg0T0FONmtLNTNQZ0dUaldxMDZMU3JidHlZSWl5T2hrSDFfRE92QjJQLWhfMFljZmpUZjRFTTNyNGlrXzRmZHAzU095ZWJCV0NXVjd3N3Jhcm41OVZ1Zm13LW0xblpDeUpWTnNxc2FTUlNKVE9EQi04?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "875ff0abbe3e7eb928eb2c56",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:04:24+00:00",
+      "last_update": "2026-12-04T21:04:24+00:00",
+      "event": "Diplomatic optimism vs hard realities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "diplomatic",
+        "express",
+        "hard",
+        "optimism",
+        "realities",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Diplomatic optimism vs hard realities The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iblAxeUl5bEZnd0NyaUl6ejR6bWZJTjFaYUNnR0VXdFdwZWRObDl6c0x6ZFFwOEk0Qi1XNkh6NTJMYkZOWWF5dENaR1o0V0dwQlBMc2QxQ0ozS0J5VjAxNGVBRkZBVnBwVTIxS2MtYjM0dGNrMERPclBxLTRsX03SAYcBQVVfeXFMTmNGX0ZrSkczOFNvMGRtTnZ3NTFIajEwdk5xc0tiZVg5eU5haDNWTk1PRE1GWW5qRUZCbmNGWVJHWDFRbVV3aXJtLWJfd0QxWGFDTWRmd0VmODdaSnNCRTVjWUp2c19vUEdwWHl1blBVRWpRNnRLU0l5NllvazROZ1pySXJvdzRJ?oc=5",
+          "published_at": "2026-12-04T21:04:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iblAxeUl5bEZnd0NyaUl6ejR6bWZJTjFaYUNnR0VXdFdwZWRObDl6c0x6ZFFwOEk0Qi1XNkh6NTJMYkZOWWF5dENaR1o0V0dwQlBMc2QxQ0ozS0J5VjAxNGVBRkZBVnBwVTIxS2MtYjM0dGNrMERPclBxLTRsX03SAYcBQVVfeXFMTmNGX0ZrSkczOFNvMGRtTnZ3NTFIajEwdk5xc0tiZVg5eU5haDNWTk1PRE1GWW5qRUZCbmNGWVJHWDFRbVV3aXJtLWJfd0QxWGFDTWRmd0VmODdaSnNCRTVjWUp2c19vUEdwWHl1blBVRWpRNnRLU0l5NllvazROZ1pySXJvdzRJ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a657e21850ef4f6e6af99ef6",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:04:24+00:00",
+      "last_update": "2026-12-04T21:04:24+00:00",
+      "event": "Of terror and glass houses",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "express",
+        "glass",
+        "houses",
+        "terror",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Of terror and glass houses The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pS2kzaXdKanZjUzlaTXcxa3IyRTVVemltVWF2M0RNWlBiM1RuRXB2ZXRlSmFPakV6a25PMFZnc2x0SjdNMTkyZ2hENmQySzVZTUpLc1lFY0tFUnp6VThNSExMZ0NjUGVRcXdScjB1MDPSAXhBVV95cUxQWGFsWVV4a255WXdGa1RxQXo0WUtPSkkxeDg1b2cyX0Y2WFIxVk90eHFVMzhncnR5Qkt3MW83cTBtMUFyb2t2OUd3bFI5dWNfQ3lYZkpMdTM3VWw0Ql8yQ180X2lRN0VXQ2ZDcTBYM3Z5SGlPazZPbDA?oc=5",
+          "published_at": "2026-12-04T21:04:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pS2kzaXdKanZjUzlaTXcxa3IyRTVVemltVWF2M0RNWlBiM1RuRXB2ZXRlSmFPakV6a25PMFZnc2x0SjdNMTkyZ2hENmQySzVZTUpLc1lFY0tFUnp6VThNSExMZ0NjUGVRcXdScjB1MDPSAXhBVV95cUxQWGFsWVV4a255WXdGa1RxQXo0WUtPSkkxeDg1b2cyX0Y2WFIxVk90eHFVMzhncnR5Qkt3MW83cTBtMUFyb2t2OUd3bFI5dWNfQ3lYZkpMdTM3VWw0Ql8yQ180X2lRN0VXQ2ZDcTBYM3Z5SGlPazZPbDA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4528a3b6cea83a1232c1012e",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:09:33+00:00",
+      "last_update": "2026-12-04T21:09:33+00:00",
+      "event": "Milk output gap draws Chinese expertise",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chinese",
+        "draws",
+        "expertise",
+        "express",
+        "gap",
+        "milk",
+        "output",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Milk output gap draws Chinese expertise The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUS1MdDNxZFk2LWxrT21PQ2hmUjBnNHQ4bzQ4VHhrVnJldWlEX0ZyV3pwXzRUb2gtZ3ZqLWdpejc5Q015aUpkcnFXWWFFMF9qSE91NEpJd1NIYm9VVldmLS1LUkc0MUFMZ0hwekZxSFZUTG1JUC13SHVidzU5bjVWN1hB0gGKAUFVX3lxTFBLMERMM3FxRS1qcG9xTW9LTEtERkhWaHFCSkswZGJkcExWOFFDanV2WlM5ZU5vV2RWemRLX2FMV0s2eFNrd2N4LVVJV3BsaEJMRXZKaENqXy0wY0lWY1JUOW1FNUwtbU02SHhCOVFCaEszQnZ0MzhmVGk1dDZFV1ByVkMtYUNJdjk2Zw?oc=5",
+          "published_at": "2026-12-04T21:09:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUS1MdDNxZFk2LWxrT21PQ2hmUjBnNHQ4bzQ4VHhrVnJldWlEX0ZyV3pwXzRUb2gtZ3ZqLWdpejc5Q015aUpkcnFXWWFFMF9qSE91NEpJd1NIYm9VVldmLS1LUkc0MUFMZ0hwekZxSFZUTG1JUC13SHVidzU5bjVWN1hB0gGKAUFVX3lxTFBLMERMM3FxRS1qcG9xTW9LTEtERkhWaHFCSkswZGJkcExWOFFDanV2WlM5ZU5vV2RWemRLX2FMV0s2eFNrd2N4LVVJV3BsaEJMRXZKaENqXy0wY0lWY1JUOW1FNUwtbU02SHhCOVFCaEszQnZ0MzhmVGk1dDZFV1ByVkMtYUNJdjk2Zw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f878675dfdd81a6c4c2b969",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:04:24+00:00",
+      "last_update": "2026-12-04T21:04:24+00:00",
+      "event": "ICJ: justice after genocide",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "express",
+        "genocide",
+        "icj",
+        "justice",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "ICJ: justice after genocide The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGclVhbHhmTTctNlp0akQ2N2ZWYnEwbDJ0bnpTMjBnN1hnQWtxZHNGT2RLak00c05Ic01BS2s5dkRkWDF0UVdEZGpobDJMM0haeVpEVmt1VmliaUI0d1ctNjRqTzJsTDRnTHYzOUxXS1HSAXhBVV95cUxNU2wzU2xQaHYtcHpXeVFyMS16aXdJT05XT3hKd1ZzUGpCVzZiRmZRb0x3REYyelRmT2RDVXNzb2d5dFV6RDhUSjVnOE9tWnNuTTlReUU0VnhER0pZYWRMeEx0YjNBbVE0cVRRLWpJNW15MEQ3RlNvU1U?oc=5",
+          "published_at": "2026-12-04T21:04:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGclVhbHhmTTctNlp0akQ2N2ZWYnEwbDJ0bnpTMjBnN1hnQWtxZHNGT2RLak00c05Ic01BS2s5dkRkWDF0UVdEZGpobDJMM0haeVpEVmt1VmliaUI0d1ctNjRqTzJsTDRnTHYzOUxXS1HSAXhBVV95cUxNU2wzU2xQaHYtcHpXeVFyMS16aXdJT05XT3hKd1ZzUGpCVzZiRmZRb0x3REYyelRmT2RDVXNzb2d5dFV6RDhUSjVnOE9tWnNuTTlReUU0VnhER0pZYWRMeEx0YjNBbVE0cVRRLWpJNW15MEQ3RlNvU1U?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36a04fb34c2388686a555dae",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:12:09+00:00",
+      "last_update": "2026-12-04T21:12:09+00:00",
+      "event": "Refineries protest changes to petrol pricing formula",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "changes",
+        "express",
+        "formula",
+        "petrol",
+        "pricing",
+        "protest",
+        "refineries",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Refineries protest changes to petrol pricing formula The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVd1SXBoV1dpNVVuVGxROUd6bzU2UUxOQmhHTWFfY3VyMGdRdlFFWXBaYWR2ZjBBMDhWeHdyRzRWd2JrS0wtclg3SWxWVjV2M1dkZ1hMeEpLTEhMMEZUWjRPU3E1Nkg0VVlWeUdBSDc0U0ladXliakRVNmRtSHJ2a3BzbEVCWUxjUDFVRGhKU3NHRU3SAZsBQVVfeXFMTno4ZzdWYWRIUFBwNFdpZ2oxQmJzRnI3UGdIaFdEQVZidkFkcmNJcUlwR0N3aUo0cDBlT2haVFFqTWxaaEU1Z2dYMEk1aVp0ZDBvRVNvUXRuTDVxWjBIaTl2cjVKQzBBODN6d21kSWVPRmZ1NjhnSU5uM0pvRTlEa0pzS01nTDRZZ1BmYXBKbGUyZTlnUmRRUk9CRm8?oc=5",
+          "published_at": "2026-12-04T21:12:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVd1SXBoV1dpNVVuVGxROUd6bzU2UUxOQmhHTWFfY3VyMGdRdlFFWXBaYWR2ZjBBMDhWeHdyRzRWd2JrS0wtclg3SWxWVjV2M1dkZ1hMeEpLTEhMMEZUWjRPU3E1Nkg0VVlWeUdBSDc0U0ladXliakRVNmRtSHJ2a3BzbEVCWUxjUDFVRGhKU3NHRU3SAZsBQVVfeXFMTno4ZzdWYWRIUFBwNFdpZ2oxQmJzRnI3UGdIaFdEQVZidkFkcmNJcUlwR0N3aUo0cDBlT2haVFFqTWxaaEU1Z2dYMEk1aVp0ZDBvRVNvUXRuTDVxWjBIaTl2cjVKQzBBODN6d21kSWVPRmZ1NjhnSU5uM0pvRTlEa0pzS01nTDRZZ1BmYXBKbGUyZTlnUmRRUk9CRm8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27def90f62dbc97e6ab4c8c3",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:25:43+00:00",
+      "last_update": "2026-12-04T21:25:43+00:00",
+      "event": "UNSC report details Kabul-TTP nexus",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "details",
+        "express",
+        "kabul",
+        "nexus",
+        "report",
+        "the",
+        "tribune",
+        "ttp",
+        "unsc"
+      ],
+      "source_excerpt": "UNSC report details Kabul-TTP nexus The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pZDR1Ty1fZ0RTQVd3QTExS1hLaHEwVmU1VTdPNnE3NEVPTVhzcnNXQlJDbTBCWWcxMzV0d3VMd2dpYi1CNGJSTXpUR0V4aEc4MFdHdDZyMUtaU25MQlBjMjBkZ1BUUl9rQWJHRDFQa1ExelhOLVVacFhzSnLSAYQBQVVfeXFMUHRtdmxSVVBPbFF0NlR0MGh2bGlWelMtUGR0LV9CNTN2NWN4akRFRnk3QUhWT2FrNl9BLUVpdFN0VzY2QThFVE1vTTI4TTA5a1piTk1PM2d2LXVERjBJLVJZWGl3V19GZlFDNmJLZjBYanhScjVZYjJ0RkFra280bjhMaVVZ?oc=5",
+          "published_at": "2026-12-04T21:25:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pZDR1Ty1fZ0RTQVd3QTExS1hLaHEwVmU1VTdPNnE3NEVPTVhzcnNXQlJDbTBCWWcxMzV0d3VMd2dpYi1CNGJSTXpUR0V4aEc4MFdHdDZyMUtaU25MQlBjMjBkZ1BUUl9rQWJHRDFQa1ExelhOLVVacFhzSnLSAYQBQVVfeXFMUHRtdmxSVVBPbFF0NlR0MGh2bGlWelMtUGR0LV9CNTN2NWN4akRFRnk3QUhWT2FrNl9BLUVpdFN0VzY2QThFVE1vTTI4TTA5a1piTk1PM2d2LXVERjBJLVJZWGl3V19GZlFDNmJLZjBYanhScjVZYjJ0RkFra280bjhMaVVZ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "38b09f2049af55469116c6c2",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T21:22:30+00:00",
+      "last_update": "2026-12-04T21:22:30+00:00",
+      "event": "Lebanon's Hezbollah rallies against disarmament push",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "disarmament",
+        "express",
+        "hezbollah",
+        "lebanon",
+        "push",
+        "rallies",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Lebanon's Hezbollah rallies against disarmament push The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXNDd3U4S19vQUNOa3BLWkN2dm4tYUFSTWFRTGQ1V24yRUtjTndzUURyM3pFUG9qaTJmd3pWTkhmR2loX3QyekRkMXZCNV9aQUllU1lQQ3lUZEtzRXFfOGpERXFHX3VWQ1dOSlhDbU1LY1o1Q2w4Qko0cmNRNC1rVGZzS2NDNnRISmx3V3lLVVdzZ9IBmgFBVV95cUxPYXJNLU9BbzZnRjNlZy1SdHIwQnBHX0lmeFhzYTM2MTRmY3FkWEp2dDIwb3dCUXlLTzVjaXU5ZjJGSU1WSjEtdUtDc0RmVk5SMGdLbGYwZTIzTnpSeHp1WG1hU3Y1dEN3SXJlZVlWZ3Zha1JEV1c1VEE3RUNmQVhwNVhKSjlaOF9MMUhoTGZhR3J5bDE2ZVJpVjl3?oc=5",
+          "published_at": "2026-12-04T21:22:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXNDd3U4S19vQUNOa3BLWkN2dm4tYUFSTWFRTGQ1V24yRUtjTndzUURyM3pFUG9qaTJmd3pWTkhmR2loX3QyekRkMXZCNV9aQUllU1lQQ3lUZEtzRXFfOGpERXFHX3VWQ1dOSlhDbU1LY1o1Q2w4Qko0cmNRNC1rVGZzS2NDNnRISmx3V3lLVVdzZ9IBmgFBVV95cUxPYXJNLU9BbzZnRjNlZy1SdHIwQnBHX0lmeFhzYTM2MTRmY3FkWEp2dDIwb3dCUXlLTzVjaXU5ZjJGSU1WSjEtdUtDc0RmVk5SMGdLbGYwZTIzTnpSeHp1WG1hU3Y1dEN3SXJlZVlWZ3Zha1JEV1c1VEE3RUNmQVhwNVhKSjlaOF9MMUhoTGZhR3J5bDE2ZVJpVjl3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c99321b1bea68617c5ef0294",
+      "remembered_at": "2026-12-04T21:59:40.089910+00:00",
+      "event_date": "2026-12-04T19:55:06+00:00",
+      "last_update": "2026-12-04T19:55:06+00:00",
+      "event": "US judge orders return of woman deported to Ghana, urges Congress to rein in ICE",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "congress",
+        "deported",
+        "ghana",
+        "ice",
+        "judge",
+        "orders",
+        "rein",
+        "return",
+        "urges",
+        "woman"
+      ],
+      "source_excerpt": "US judge orders return of woman deported to Ghana, urges Congress to rein in ICE",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-judge-orders-return-of-woman-deported-to-ghana-urges-congress-to-rein-in-ice",
+          "published_at": "2026-12-04T19:55:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/us-judge-orders-return-of-woman-deported-to-ghana-urges-congress-to-rein-in-ice",
+        "publisher_url": "https://arynews.tv/us-judge-orders-return-of-woman-deported-to-ghana-urges-congress-to-rein-in-ice",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-04T14:06:17.121329+00:00"
+  "updated_at": "2026-12-04T21:59:40.089910+00:00"
 }
