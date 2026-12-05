@@ -231128,7 +231128,1575 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27a6670947b0e21e244b1c69",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:24:11+00:00",
+      "last_update": "2026-12-05T20:41:14+00:00",
+      "event": "US executes Fort Hood gunman Nidal Hasan by firing squad 17 years after deadly rampage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2009",
+        "after",
+        "appeals",
+        "army",
+        "attack",
+        "base",
+        "bell",
+        "county",
+        "courts",
+        "deadliest",
+        "deadly",
+        "department",
+        "executes",
+        "filefort",
+        "firing",
+        "former",
+        "fort",
+        "gunman",
+        "hasan",
+        "hood",
+        "killed",
+        "last",
+        "legal",
+        "major",
+        "military",
+        "minute",
+        "nidal",
+        "others",
+        "photo",
+        "provided",
+        "psychiatrist",
+        "rampage",
+        "rejected",
+        "reuters",
+        "sheriff",
+        "shows",
+        "squad",
+        "the",
+        "this",
+        "undated",
+        "was",
+        "wounded",
+        "years"
+      ],
+      "source_excerpt": "This undated photo provided by the Bell County Sheriff’s Department shows former Army psychiatrist Major Nidal Hasan. — Reuters/FileFort Hood attack was deadliest on US military base.Courts rejected Hasan's last-minute legal appeals.Hasan killed 13, wounded 31 others in 2009...",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWndMc0F4WW9oN0s2ZUZkam1QUmRId2JXM2RtSHJBVkg5dVpMeUo5NVd0NzE3alBRbzVBUDVfaW5iZE05MVNoMHJTSk5vbDdxTWlzUjRlTVVsOXc?oc=5",
+          "published_at": "2026-12-05T19:24:11+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-05T19:24:53+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage",
+          "published_at": "2026-12-05T19:32:50+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049250/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+          "published_at": "2026-12-05T19:39:40+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694014-fort-hood-shooter-nidal-hasan-executed-by-firing-squad-after-17-years",
+          "published_at": "2026-12-05T19:41:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0RMWDJKYXJBSnlpczdTSVhvZzZXbHcyaU5KaUpCdlRiVVhuZVk1VmNNbGQtSFVjckFGQndadFlIMm50N3ZSdDBRcGVNTFhxT0U4VG1naFVKMjlIUm9GWUdrV2V5MGhxcEZ5Y2RDVVhKdG1FSlk5c2hOZlpfNnJLd3Y2YnJCdnpRYkpFZ1dFalhHa24tRDdLc2p3ZTloVE5kUmhPRQ?oc=5",
+          "published_at": "2026-12-05T19:41:00+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "published_at": "2026-12-05T20:34:40+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T20:41:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage",
+        "publisher_url": "https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d75b5e0b99f2449d3192575",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T17:48:38+00:00",
+      "last_update": "2026-12-05T20:25:16+00:00",
+      "event": "Govt says 8, including 3 foreigners, martyred in terrorist attack on Reko Diq camp as rescue operation concludes",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "balochistan",
+        "camp",
+        "chagai",
+        "concludes",
+        "diq",
+        "district",
+        "eight",
+        "foreigners",
+        "government",
+        "govt",
+        "including",
+        "killed",
+        "martyred",
+        "media",
+        "mining",
+        "night",
+        "operation",
+        "people",
+        "platform",
+        "post",
+        "project",
+        "reko",
+        "rescue",
+        "said",
+        "saturday",
+        "says",
+        "seven",
+        "social",
+        "terrorist",
+        "terrorists",
+        "that",
+        "the",
+        "three",
+        "were",
+        "while"
+      ],
+      "source_excerpt": "The government said on Saturday that eight people, including three foreigners, were martyred while seven terrorists were killed in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. In a post on the social media platform X, the government said: “On the night of",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFcwd0FIVTNQQWNrR3NybjNqQ0pKODJKd1JwVk9WWDc4cFlIMkkyUnZCZHotY1R3WHBYdGMzc0t4cjEtSndMZnRiaS0tY2FrU3NZY2NMSWdQN2hmcVVyT09iYnU3OEp6MlZQYnc4S1hmSEpDN0J4ZEYycUJPcFhZSWhWUUxMYlJQVk5SY1RlTm1oVHFZanFVOFdnTDhzaFFMOE9RWjdKWTFJY2hJcUFrZFFPWQ?oc=5",
+          "published_at": "2026-12-05T17:48:38+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes",
+          "published_at": "2026-12-05T18:14:02+00:00"
+        },
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlY5aFd1NWpuSEx1UHk1bVF3UEhDd0pkLXFiaTUwU2IxTldNUW9nckhVd2wybFJpZk5McXQxLWYxV2tESHBXQVVxbXZ0OWtGeUJtVTZvV2dzaUotdlpBc0taWEtzRmxOQVhqY1FBUkdVTU5kRl8wejZFaXhmTTJYNmVPX1I4d0gtSWNWMlpzdmdvOVp0TWVqQ0ZEb181UnBYU2FLdS1odWtmMGZJVFpvRmxocXA?oc=5",
+          "published_at": "2026-12-05T19:01:56+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1VrVU9IVndsazB5Ym5ka3RWdnFsZ0o1WHNnQ0I1cTJpS0RhS2tPUmdXSnhZR1U3bjBMcVBnY0MxUG0xUDhQS09icll4M1RFMzRVblotS2dEM08yLWY2Ni1tSEJXMXg4ejZ1Y2JLS0p0Vjk5TGhMWkU5R2U3QUtWT3BwQzJveGN1UnhJNjN6T0RuWEUwVTFyV3FxRDFfd1c0N2dNRElfNWM1UzhSajlQRWxOZkZqV2ZReGIzZGRoU0hoOGs?oc=5",
+          "published_at": "2026-12-05T19:01:56+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeTZIVC1UeGpfUmRaMU15NmozRVozZ0JpZGFWbHJodE5wMjZGcVNUU1JNUGZMSTlCX2Z5dXdibEpyTk80emNiNThTWDRuT2J0VVJuWXNWNUxmeUszaEwxdmZhZTRsUXRWcVVPUzJxMmdIRGhxQnBlaDh4aDV1dm9iVVFxa3JiZ3FJa2x5M1FaY1hnYkZOSVYzZlVWcmM2WWNDMnFxNHVGXzEwQmtFQXA2bm1NWmdwYUlBaVdIZGZ3?oc=5",
+          "published_at": "2026-12-05T19:54:31+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xTFp1TUZmOWRwZXd2ZDUyNWwzZzQ3V1J3Y0t2VTBtakVSV3NnQ0lER3VDcGRxX2phVGMwWHNOd2hvek5Zbm1LcUF2MjRvSGZ0RGZIeFhWd1dKV211c0NUazc4UE1yQdIBbkFVX3lxTE9HUFBTeW9YMVAxUUVLc0FZSExUNWNTSWpFQlN1YWdhb2RkOW1neGFqUGd0TGE4cjZQdHBOVjdXeXFCckQwdWhRNndSSUI0TlA2Qng1ekR5U0VmYndMeUNOWC1FSkZ3dFprbWF6Y2hB?oc=5",
+          "published_at": "2026-12-05T20:25:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes",
+        "publisher_url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "70e556a712e5b3a77c0d7a01",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:15:32+00:00",
+      "last_update": "2026-12-05T19:15:32+00:00",
+      "event": "How Ashleigh Gardner inspired Sydney Sixers’ WBBL triumph",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ashleigh",
+        "gardner",
+        "how",
+        "inspired",
+        "sixers",
+        "sydney",
+        "triumph",
+        "wbbl"
+      ],
+      "source_excerpt": "How Ashleigh Gardner inspired Sydney Sixers’ WBBL triumph",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph",
+          "published_at": "2026-12-05T19:15:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph",
+        "publisher_url": "https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84cee4fdaf3c050c53e0a981",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:06:33+00:00",
+      "last_update": "2026-12-05T19:06:33+00:00",
+      "event": "Schick sends Leverkusen second as Bundesliga chasers slip up",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bundesliga",
+        "chasers",
+        "dawn",
+        "leverkusen",
+        "schick",
+        "second",
+        "sends",
+        "slip"
+      ],
+      "source_excerpt": "Schick sends Leverkusen second as Bundesliga chasers slip up Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5",
+          "published_at": "2026-12-05T19:06:33+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049249/schick-sends-leverkusen-second-as-bundesliga-chasers-slip-up",
+          "published_at": "2026-12-05T19:06:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4220fa28e03c0d6a34523190",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:46:52+00:00",
+      "last_update": "2026-12-05T18:46:52+00:00",
+      "event": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anthropic",
+        "attacks",
+        "cryptography",
+        "dawn",
+        "efforts",
+        "openai",
+        "prevent",
+        "speed"
+      ],
+      "source_excerpt": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5",
+          "published_at": "2026-12-05T18:46:52+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049246/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks",
+          "published_at": "2026-12-05T18:46:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0c6b45195fbbd41f2f1750cf",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:42:44+00:00",
+      "last_update": "2026-12-05T18:42:44+00:00",
+      "event": "Australia coach McDonald says Bancroft in frame for Test selection",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australia",
+        "bancroft",
+        "coach",
+        "dawn",
+        "for",
+        "frame",
+        "mcdonald",
+        "says",
+        "selection",
+        "test"
+      ],
+      "source_excerpt": "Australia coach McDonald says Bancroft in frame for Test selection Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5",
+          "published_at": "2026-12-05T18:42:44+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049244/australia-coach-mcdonald-says-bancroft-in-frame-for-test-selection",
+          "published_at": "2026-12-05T18:42:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b8bfbfa3c5c4cbdf3606b4b",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:21:51+00:00",
+      "last_update": "2026-12-05T19:45:52+00:00",
+      "event": "Report Card | 5th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "5th",
+        "card",
+        "december",
+        "geo",
+        "news",
+        "report"
+      ],
+      "source_excerpt": "Report Card | 5th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DQWZyaTVqZ1RibFg3UHZySTFmLVRGZjVOMTRQN1ZNNVBXVVg0VnR2eDE1VEtXN2ItVFhtcngwbEZYcTgwalU2MWM4NmVaa3ZDZ2N0MWJoUnQzR1dPdzdKcm1sM3V2SHBLVnZWanZuWFFyUnVTMXE3ejY4dS02QQ?oc=5",
+          "published_at": "2026-12-05T19:21:51+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmx1djdGa0ZhcXBZVnB4SDR6ODVvRmg1a1FqRC1NT0d3V0Vkd0VpRjlkdE9DeE1SbWFibDlVVmlPUTkwcE9STWJrSUpWQ3dMQXJWdTJfMUpqQTNUSjJKdThhcFBNRmU4Y0ZaUUFCekxJdjVtRThmRDR5amVpVl9QUnFSS1VmX0ZMZEg0d0pkenlBa0FjVkE?oc=5",
+          "published_at": "2026-12-05T19:23:52+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTmhkVndTa3FRWnBieUMzdkRQWmM0VGdMT2ZnQ2RXTXRhZUhMdFhacnFSUjh3YlRRbmh3b3Z0NDkyRlRwR3RpaVlEV3pxbHlzUnZqclFtQ0l0endmQmItXzA1RjJSdnNnNW9ULUlHZFNlWDJvM0JjSEpZYTR4Zw?oc=5",
+          "published_at": "2026-12-05T19:45:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DQWZyaTVqZ1RibFg3UHZySTFmLVRGZjVOMTRQN1ZNNVBXVVg0VnR2eDE1VEtXN2ItVFhtcngwbEZYcTgwalU2MWM4NmVaa3ZDZ2N0MWJoUnQzR1dPdzdKcm1sM3V2SHBLVnZWanZuWFFyUnVTMXE3ejY4dS02QQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8f60f4c544323d17c55d838",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:13:28+00:00",
+      "last_update": "2026-12-05T19:13:28+00:00",
+      "event": "Rahat Fateh Ali Khan rejects fraud allegations in Karachi case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "allegations",
+        "case",
+        "fateh",
+        "fraud",
+        "karachi",
+        "khan",
+        "rahat",
+        "rejects",
+        "samaa"
+      ],
+      "source_excerpt": "Rahat Fateh Ali Khan rejects fraud allegations in Karachi case Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa1dHS3RVajNfVXZfN0J2MmNVQ2g4NFpjRUI0ZHpPQmx3bDRacEJlZGZIbURsbHNiWHRyT0c3N0hqRF9DLXhIVVVlSWN2YkVpRVJ5azlUazcwM2NOUlFFSXJvc3ZTT0RZY0lRb0NLUmNCNXdDbDk4eGM0VkxYR181OHFSb1ctWFVrU21iODFaVjRqY2prT0R4eEdR?oc=5",
+          "published_at": "2026-12-05T19:13:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa1dHS3RVajNfVXZfN0J2MmNVQ2g4NFpjRUI0ZHpPQmx3bDRacEJlZGZIbURsbHNiWHRyT0c3N0hqRF9DLXhIVVVlSWN2YkVpRVJ5azlUazcwM2NOUlFFSXJvc3ZTT0RZY0lRb0NLUmNCNXdDbDk4eGM0VkxYR181OHFSb1ctWFVrU21iODFaVjRqY2prT0R4eEdR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "499e602e631b6f7f7190124c",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T20:16:26+00:00",
+      "last_update": "2026-12-05T20:16:26+00:00",
+      "event": "57 months later: what changed in Pakistan's Moscow calculus?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calculus",
+        "changed",
+        "express",
+        "later",
+        "months",
+        "moscow",
+        "pakistan",
+        "the",
+        "tribune",
+        "what"
+      ],
+      "source_excerpt": "57 months later: what changed in Pakistan's Moscow calculus? The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGNrS095b1ItVXVndXg0NjFGM2xJVFYzVWlRd2hFV2xVLVRCVlg0b2VMMXZISzJFVWJGVFZFVDZZaWJNc1hxOXdsLW43TXQzWHI2bWN5b3RFQW1jdVdRY04xNFNMTnl3SVdBdEdqamhkcGpBQTRGaEVkNHBuQjNQWk51RnphaE9zT0c5UjdGcnRBYk5KYmN2ZjNB0gGiAUFVX3lxTFBwelJrSXpfbmw2VEl2dERjYlVhdE5VVk83cUlLbWdROGJHeVhuX1QtQkVjZHQyRkJna2IxaXBKZWxMVzBlTFdRTlR4MkxDNkhiM2tzdUVXWlNKbXpPNkpERS1wN3Exc3JOR2gtZ1dtcEduYzV6R3RaZi1EQU9CQTlqT0xwOVNmbGl3X0JzRGJwWlZiUEpBWFZoWnZCV0NzOHhEdw?oc=5",
+          "published_at": "2026-12-05T20:16:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGNrS095b1ItVXVndXg0NjFGM2xJVFYzVWlRd2hFV2xVLVRCVlg0b2VMMXZISzJFVWJGVFZFVDZZaWJNc1hxOXdsLW43TXQzWHI2bWN5b3RFQW1jdVdRY04xNFNMTnl3SVdBdEdqamhkcGpBQTRGaEVkNHBuQjNQWk51RnphaE9zT0c5UjdGcnRBYk5KYmN2ZjNB0gGiAUFVX3lxTFBwelJrSXpfbmw2VEl2dERjYlVhdE5VVk83cUlLbWdROGJHeVhuX1QtQkVjZHQyRkJna2IxaXBKZWxMVzBlTFdRTlR4MkxDNkhiM2tzdUVXWlNKbXpPNkpERS1wN3Exc3JOR2gtZ1dtcEduYzV6R3RaZi1EQU9CQTlqT0xwOVNmbGl3X0JzRGJwWlZiUEpBWFZoWnZCV0NzOHhEdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af6cdb67a7addd50c59dcad6",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:54:30+00:00",
+      "last_update": "2026-12-05T18:54:30+00:00",
+      "event": "Pakistan, Iran reaffirm ties; pledge wider cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cooperation",
+        "iran",
+        "pakistan",
+        "pledge",
+        "reaffirm",
+        "samaa",
+        "ties",
+        "wider"
+      ],
+      "source_excerpt": "Pakistan, Iran reaffirm ties; pledge wider cooperation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdnZFT1NLVzgzUkdPdHlVU1pZWXdYbVJURy02b3lWS1Y4UDNZSmRGNUt6c192aEJOU2NqN25KSzE1S3lud3JlU0lTZTBRV3dSaklmcXh6TVhicVpzTXI2dkdrZl82SVQzZ3JFX1hqelpxOXU1eVU1eGNpZkR4ckM2N19jQVltdFc2RzNKT1VzeTFLaGUyRm9keVN2Ymw0V1U?oc=5",
+          "published_at": "2026-12-05T18:54:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdnZFT1NLVzgzUkdPdHlVU1pZWXdYbVJURy02b3lWS1Y4UDNZSmRGNUt6c192aEJOU2NqN25KSzE1S3lud3JlU0lTZTBRV3dSaklmcXh6TVhicVpzTXI2dkdrZl82SVQzZ3JFX1hqelpxOXU1eVU1eGNpZkR4ckM2N19jQVltdFc2RzNKT1VzeTFLaGUyRm9keVN2Ymw0V1U?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94d2aad801d75267fe31c74c",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T17:55:02+00:00",
+      "last_update": "2026-12-05T17:55:02+00:00",
+      "event": "Pakistan, Saudi Arabia, Turkiye, Egypt reaffirm support for US-Iran mediation efforts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "and",
+        "arabia",
+        "commitment",
+        "consultation",
+        "coordination",
+        "doha",
+        "efforts",
+        "egypt",
+        "for",
+        "foreign",
+        "iran",
+        "islamabad",
+        "joint",
+        "mediation",
+        "ministeria",
+        "office",
+        "pakistan",
+        "reaffirm",
+        "reaffirmed",
+        "region",
+        "said",
+        "saturday",
+        "saudi",
+        "seventh",
+        "strengthening",
+        "support",
+        "tensions",
+        "the",
+        "their",
+        "turkiye",
+        "underscored"
+      ],
+      "source_excerpt": "Pakistan, Saudi Arabia, Turkiye and Egypt on Saturday reaffirmed their support for mediation efforts by Islamabad and Doha to address tensions in the region and underscored their commitment to strengthening joint coordination and consultation, the Foreign Office (FO) said. The seventh R-4 ministeria",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-egypt-reaffirm-support-for-us-iran-mediation-efforts",
+          "published_at": "2026-12-05T17:55:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-egypt-reaffirm-support-for-us-iran-mediation-efforts",
+        "publisher_url": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-egypt-reaffirm-support-for-us-iran-mediation-efforts",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4844a03a2c8ba32d1cb359a8",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:01:56+00:00",
+      "last_update": "2026-12-05T19:01:56+00:00",
+      "event": "Sanaullah pledges public relief through development projects amid rising prices",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "development",
+        "pledges",
+        "prices",
+        "projects",
+        "public",
+        "relief",
+        "rising",
+        "samaa",
+        "sanaullah",
+        "through"
+      ],
+      "source_excerpt": "Sanaullah pledges public relief through development projects amid rising prices samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenFKLWFoY05mVUtxcXhiVzl4aDdnNFM0REJabzRVcU9CZGZNUndvN3ZVWkNNMjRoYUFhWXNnY2pUbzE1TS1YeURZeS1qR0N4QWg0eERRSEcwNEFCcG1RX2hWYmNJZ1J4Z0FXanR6V1c5dzJZYWQ1aWw2THZWTm9qV2FsWVNTREFBRENyamYwOENxRVVKRk9EM0dzRFU4US0xRlNaZEExSUJSZWdndVRGa0YwUklGV1k3OGhnM1hIdEoyS0k?oc=5",
+          "published_at": "2026-12-05T19:01:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenFKLWFoY05mVUtxcXhiVzl4aDdnNFM0REJabzRVcU9CZGZNUndvN3ZVWkNNMjRoYUFhWXNnY2pUbzE1TS1YeURZeS1qR0N4QWg0eERRSEcwNEFCcG1RX2hWYmNJZ1J4Z0FXanR6V1c5dzJZYWQ1aWw2THZWTm9qV2FsWVNTREFBRENyamYwOENxRVVKRk9EM0dzRFU4US0xRlNaZEExSUJSZWdndVRGa0YwUklGV1k3OGhnM1hIdEoyS0k?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "24fb85cfa7ecd13c67204634",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T20:06:15+00:00",
+      "last_update": "2026-12-05T20:06:15+00:00",
+      "event": "When fathers and states mistake fear for respect",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "express",
+        "fathers",
+        "fear",
+        "for",
+        "mistake",
+        "respect",
+        "states",
+        "the",
+        "tribune",
+        "when"
+      ],
+      "source_excerpt": "When fathers and states mistake fear for respect The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNC1hbmtRZWZqM1FoZnZvRGU4VlQtc3hfNlZpWGEyQlNTaUQ1SkpCTjNxVWVYZ01UV0F2ZWozdGRMTzdmWmZ2SmpQNDlTelRzWDBQNFQ5dGYxWm9CYjhVSWIzVkFtTmhCdDhXWnR5SDZpcERHbTdDNXR1QnN4aUY1R01GUTd2RU5SOG1XeUF30gGWAUFVX3lxTE90OTdnNFBFRWlXSnBVeFpZZTMxSGktMzFjajNMb3h3VWh4VkRzVk5saTFxLUxuOGdVbVRGT2NTbHFMcTczRUozelNtV3pCWHdrbG9xVkcwWXBhZ3N2SWhiMXFIMmJRYk94ZmZKeWJTbGFxWEZQWm1nX3d0OFlIclpucUpOOXJvcjRXUEltSmdQM0hRdjhBdw?oc=5",
+          "published_at": "2026-12-05T20:06:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNC1hbmtRZWZqM1FoZnZvRGU4VlQtc3hfNlZpWGEyQlNTaUQ1SkpCTjNxVWVYZ01UV0F2ZWozdGRMTzdmWmZ2SmpQNDlTelRzWDBQNFQ5dGYxWm9CYjhVSWIzVkFtTmhCdDhXWnR5SDZpcERHbTdDNXR1QnN4aUY1R01GUTd2RU5SOG1XeUF30gGWAUFVX3lxTE90OTdnNFBFRWlXSnBVeFpZZTMxSGktMzFjajNMb3h3VWh4VkRzVk5saTFxLUxuOGdVbVRGT2NTbHFMcTczRUozelNtV3pCWHdrbG9xVkcwWXBhZ3N2SWhiMXFIMmJRYk94ZmZKeWJTbGFxWEZQWm1nX3d0OFlIclpucUpOOXJvcjRXUEltSmdQM0hRdjhBdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5fb855a7f958ba1c8b746468",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:53:00+00:00",
+      "last_update": "2026-12-05T19:53:00+00:00",
+      "event": "When is Drake's Fortnite concert? Start time, how to join, rewards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "5th",
+        "account",
+        "artist",
+        "concert",
+        "confirmed",
+        "control",
+        "december",
+        "drake",
+        "event",
+        "for",
+        "fortnite",
+        "going",
+        "happening",
+        "his",
+        "how",
+        "instagram",
+        "join",
+        "live",
+        "once",
+        "only",
+        "out",
+        "rewards",
+        "saturday",
+        "saying",
+        "start",
+        "take",
+        "that",
+        "the",
+        "this",
+        "time",
+        "when"
+      ],
+      "source_excerpt": "When is Drake’s Fortnite concert? Start time, how to join, rewards For the “Out of Time” live event this Saturday, December 5th, Drake is going to take control of Fortnite for a concert that’s only happening once. The artist confirmed this on his Instagram account, saying:...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694015-when-is-drakes-fortnite-concert-start-time-how-to-join-rewards",
+          "published_at": "2026-12-05T19:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694015-when-is-drakes-fortnite-concert-start-time-how-to-join-rewards",
+        "publisher_url": "https://www.geo.tv/latest/694015-when-is-drakes-fortnite-concert-start-time-how-to-join-rewards",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f2ccefd6909b0573359beff",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:23:00+00:00",
+      "last_update": "2026-12-05T19:23:00+00:00",
+      "event": "Scientists discover 77-million-year-old 'dragon dinosaur' named after Tolkien's Smaug",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ago",
+        "and",
+        "appears",
+        "been",
+        "bore",
+        "broken",
+        "canada",
+        "dinosaur",
+        "discover",
+        "dragon",
+        "encounters",
+        "face",
+        "had",
+        "have",
+        "its",
+        "kind",
+        "million",
+        "named",
+        "nasty",
+        "now",
+        "numerous",
+        "old",
+        "own",
+        "ribs",
+        "roamed",
+        "scars",
+        "scientists",
+        "smaug",
+        "some",
+        "survived",
+        "that",
+        "tolkien",
+        "what",
+        "with",
+        "year",
+        "years"
+      ],
+      "source_excerpt": "Scientists discover 77-million-year-old 'dragon dinosaur' named after Tolkien's Smaug A dinosaur that roamed what is now Canada 77 million years ago appears to have survived some nasty encounters with its own kind. Its ribs had been broken, its face bore numerous scars and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694010-scientists-discover-77-million-year-old-dragon-dinosaur-named-after-tolkiens-smaug",
+          "published_at": "2026-12-05T19:23:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694010-scientists-discover-77-million-year-old-dragon-dinosaur-named-after-tolkiens-smaug",
+        "publisher_url": "https://www.geo.tv/latest/694010-scientists-discover-77-million-year-old-dragon-dinosaur-named-after-tolkiens-smaug",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9446e88a8fd77641c3c1a40",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:08:00+00:00",
+      "last_update": "2026-12-05T19:08:00+00:00",
+      "event": "Chernobyl fungus shows unusual radiation tolerance, inspiring new materials",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adaptability",
+        "becoming",
+        "black",
+        "chernobyl",
+        "chornobyl",
+        "doses",
+        "extreme",
+        "fungus",
+        "great",
+        "has",
+        "inspiring",
+        "ionising",
+        "irradiated",
+        "its",
+        "materials",
+        "melanin",
+        "new",
+        "nuclear",
+        "plant",
+        "power",
+        "radiation",
+        "severely",
+        "shown",
+        "shows",
+        "source",
+        "the",
+        "thriving",
+        "tolerance",
+        "unusual",
+        "walls",
+        "with",
+        "within"
+      ],
+      "source_excerpt": "Chernobyl fungus shows unusual radiation tolerance, inspiring new materials A black fungus, thriving within the walls of the severely irradiated Chornobyl Nuclear Power Plant, has shown great adaptability to extreme doses of ionising radiation, with its melanin becoming a source of...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694008-chernobyl-fungus-shows-unusual-radiation-tolerance-inspiring-new-materials",
+          "published_at": "2026-12-05T19:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694008-chernobyl-fungus-shows-unusual-radiation-tolerance-inspiring-new-materials",
+        "publisher_url": "https://www.geo.tv/latest/694008-chernobyl-fungus-shows-unusual-radiation-tolerance-inspiring-new-materials",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41aab1fe064ce51e3a16bab5",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:00:00+00:00",
+      "last_update": "2026-12-05T19:00:00+00:00",
+      "event": "Nvidia co-founder sold all his shares by 2006: How much would he be worth today?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2006",
+        "about",
+        "all",
+        "anniversary",
+        "company",
+        "curtis",
+        "day",
+        "few",
+        "fifth",
+        "founder",
+        "from",
+        "gave",
+        "has",
+        "him",
+        "his",
+        "how",
+        "its",
+        "kept",
+        "much",
+        "nvidia",
+        "omega",
+        "one",
+        "priem",
+        "shares",
+        "sold",
+        "speedmaster",
+        "still",
+        "that",
+        "the",
+        "things",
+        "thinks",
+        "time",
+        "today",
+        "twice",
+        "watch",
+        "wears",
+        "worth",
+        "would"
+      ],
+      "source_excerpt": "Nvidia co-founder sold all his shares by 2006: How much would he be worth today? Curtis Priem still thinks about Nvidia twice a day. He wears an Omega Speedmaster watch that the company gave him on its fifth anniversary. It is one of the few things he has kept from his time at the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694007-nvidia-co-founder-sold-all-his-shares-by-2006-how-much-would-he-be-worth-today",
+          "published_at": "2026-12-05T19:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694007-nvidia-co-founder-sold-all-his-shares-by-2006-how-much-would-he-be-worth-today",
+        "publisher_url": "https://www.geo.tv/latest/694007-nvidia-co-founder-sold-all-his-shares-by-2006-how-much-would-he-be-worth-today",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35eac60e29665409561956b0",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:29:19+00:00",
+      "last_update": "2026-12-05T19:29:19+00:00",
+      "event": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "airspace",
+        "condemns",
+        "cuba",
+        "flies",
+        "havana",
+        "over",
+        "pamphlets",
+        "plane",
+        "scattered",
+        "violation"
+      ],
+      "source_excerpt": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered",
+          "published_at": "2026-12-05T19:29:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered",
+        "publisher_url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "480454eafcf1104e9704ebfa",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:18:10+00:00",
+      "last_update": "2026-12-05T19:18:10+00:00",
+      "event": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cryptographic",
+        "ditch",
+        "google",
+        "move",
+        "mozilla",
+        "nsa",
+        "standard",
+        "used",
+        "warning",
+        "widely"
+      ],
+      "source_excerpt": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+          "published_at": "2026-12-05T19:18:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+        "publisher_url": "https://arynews.tv/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1d636a72d4aab0ed958dcc54",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:01:23+00:00",
+      "last_update": "2026-12-05T19:01:23+00:00",
+      "event": "Ahsan Iqbal calls for human-centric cities, mandatory green standards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "calls",
+        "centric",
+        "cities",
+        "for",
+        "green",
+        "human",
+        "iqbal",
+        "mandatory",
+        "standards"
+      ],
+      "source_excerpt": "Ahsan Iqbal calls for human-centric cities, mandatory green standards",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ahsan-iqbal-calls-for-human-centric-cities-mandatory-green-standards",
+          "published_at": "2026-12-05T19:01:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/ahsan-iqbal-calls-for-human-centric-cities-mandatory-green-standards",
+        "publisher_url": "https://arynews.tv/ahsan-iqbal-calls-for-human-centric-cities-mandatory-green-standards",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c4a31cc97a305239e33f913d",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:57:56+00:00",
+      "last_update": "2026-12-05T18:57:56+00:00",
+      "event": "Minimum wage and legal rights of foreign workers in Qatar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "foreign",
+        "legal",
+        "minimum",
+        "qatar",
+        "rights",
+        "wage",
+        "workers"
+      ],
+      "source_excerpt": "Minimum wage and legal rights of foreign workers in Qatar",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/minimum-wage-and-legal-rights-of-foreign-workers-in-qatar",
+          "published_at": "2026-12-05T18:57:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/minimum-wage-and-legal-rights-of-foreign-workers-in-qatar",
+        "publisher_url": "https://arynews.tv/minimum-wage-and-legal-rights-of-foreign-workers-in-qatar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5d3df205915a1a7185ea86d",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T20:25:16+00:00",
+      "last_update": "2026-12-05T20:25:16+00:00",
+      "event": "Prudence must prevail",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "must",
+        "prevail",
+        "prudence",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Prudence must prevail The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nTk93SUtCSl85bTduaUhaQlkxUktUOVA4UUlqSTNTVGl2Qnl5VHJmOXRfZlBYQXVmb0tOUFJ0cXZ5M2l0eWt6QUl4N2xRQkYwZkYzZTlfNTlFQ0N3MUtIeGtfeU1LX0VEQXfSAXJBVV95cUxQSWNjT1JaRnNkSmNrR3RURUtybnFWSzQ2UWM4MG1kRWd5bWFQeE5YVnlvZkdLbjdlUEYweFhKNUNoZVJiTWszVmYwc2M5T1k5a0JERlR6aWVfZzkwamxzLUFjWmtveW90NUpveWEwZFd6dVE?oc=5",
+          "published_at": "2026-12-05T20:25:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nTk93SUtCSl85bTduaUhaQlkxUktUOVA4UUlqSTNTVGl2Qnl5VHJmOXRfZlBYQXVmb0tOUFJ0cXZ5M2l0eWt6QUl4N2xRQkYwZkYzZTlfNTlFQ0N3MUtIeGtfeU1LX0VEQXfSAXJBVV95cUxQSWNjT1JaRnNkSmNrR3RURUtybnFWSzQ2UWM4MG1kRWd5bWFQeE5YVnlvZkdLbjdlUEYweFhKNUNoZVJiTWszVmYwc2M5T1k5a0JERlR6aWVfZzkwamxzLUFjWmtveW90NUpveWEwZFd6dVE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23efa0706e748abb252b7727",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T20:25:16+00:00",
+      "last_update": "2026-12-05T20:25:16+00:00",
+      "event": "Islamophobia in the US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "islamophobia",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Islamophobia in the US The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZUIwT0l1QnduR3Jvb2pmc2Vodnk3amU1SENaWW9YRjE4azRFV0hKWTFDUTNpR0FzaHYxQWFTajdtakQ0TjhINVh1YU5wYnNmSXh6NFU5dEVtT1JpSEhLR2tEM2gzYW4wNDE4VjhB0gF2QVVfeXFMTVI1TnFueXh3TXJzZlR1UWZHT1YyT19MaTVmM1JyaEJUSDMzal81ZDFLcUdJN3ZsaXZNR2pwa0tObVNqdGFSSzloS1dLaVM1UkQ2OHE2TlJ2VFNoUXMxUE9wS1Q4UXEwbU5GaDY0ang2YXUxaHIyUQ?oc=5",
+          "published_at": "2026-12-05T20:25:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZUIwT0l1QnduR3Jvb2pmc2Vodnk3amU1SENaWW9YRjE4azRFV0hKWTFDUTNpR0FzaHYxQWFTajdtakQ0TjhINVh1YU5wYnNmSXh6NFU5dEVtT1JpSEhLR2tEM2gzYW4wNDE4VjhB0gF2QVVfeXFMTVI1TnFueXh3TXJzZlR1UWZHT1YyT19MaTVmM1JyaEJUSDMzal81ZDFLcUdJN3ZsaXZNR2pwa0tObVNqdGFSSzloS1dLaVM1UkQ2OHE2TlJ2VFNoUXMxUE9wS1Q4UXEwbU5GaDY0ang2YXUxaHIyUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1e95f010bb0cfabb7677943",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T20:11:43+00:00",
+      "last_update": "2026-12-05T20:11:43+00:00",
+      "event": "How do we respond to terror in Reko Diq?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "diq",
+        "express",
+        "how",
+        "reko",
+        "respond",
+        "terror",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "How do we respond to terror in Reko Diq? The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRWp6YUMtbEtiRU1UOXBWSVVjck85RUNaY1lsaFZNc0U2dEt4RjlLdmI1SXUzZnAwWmdSUEFJUkNIZnBKQTlDME0zVksxbVRsT3BkLTdGa2U0WlA5NTRBcTdGeW9QRTlTOHQ5QTFuaEhld2oyamJnVThFWm5kZk9YbHZn0gGKAUFVX3lxTE9SX0R6LWkyNkgycmF6ZXVqOWQxdklaVlVFN1BuMjYySjFpY2laRXpLUDVSTGFzYkNBUWltZVVYXzBzM3RZdGpLbXd3VXNFblRrTjR4bkpYUXhCVGtfYXNtbUpGcVNBSGJCMXFoekMzd3dRZjB3VXhyVHpGdXoxeTkxX19GNU9CTVZyQQ?oc=5",
+          "published_at": "2026-12-05T20:11:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRWp6YUMtbEtiRU1UOXBWSVVjck85RUNaY1lsaFZNc0U2dEt4RjlLdmI1SXUzZnAwWmdSUEFJUkNIZnBKQTlDME0zVksxbVRsT3BkLTdGa2U0WlA5NTRBcTdGeW9QRTlTOHQ5QTFuaEhld2oyamJnVThFWm5kZk9YbHZn0gGKAUFVX3lxTE9SX0R6LWkyNkgycmF6ZXVqOWQxdklaVlVFN1BuMjYySjFpY2laRXpLUDVSTGFzYkNBUWltZVVYXzBzM3RZdGpLbXd3VXNFblRrTjR4bkpYUXhCVGtfYXNtbUpGcVNBSGJCMXFoekMzd3dRZjB3VXhyVHpGdXoxeTkxX19GNU9CTVZyQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2414a4ffdb6ebd03f80af015",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T19:01:56+00:00",
+      "last_update": "2026-12-05T19:01:56+00:00",
+      "event": "Reko Diq rescue operation ends, all seven terrorists killed; eight employees dead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "dead",
+        "diq",
+        "eight",
+        "employees",
+        "ends",
+        "killed",
+        "operation",
+        "reko",
+        "rescue",
+        "samaa",
+        "seven",
+        "terrorists"
+      ],
+      "source_excerpt": "Reko Diq rescue operation ends, all seven terrorists killed; eight employees dead samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOURCakhMNEtlc3ZZTjBZWkhMeVAydngzVkNOTGtGUGt4dkZVbHFoRm9tMG1kNmdYNnlvRXJLNDZLbjBhWGR0Y1QwaHpid01aM2xwU08tRFJ0bFhna2xmS1ZoQ2RoRzVIMTdLcVRQX0EwR3hrajJQbkxIX2RWMUNmdk55eERfRkdvNThLaEpnS29wa1VndGFCcUl5Vm8xS1lwRGxhd1RvRjdfSHIwWS1JVVl5Zi12MVBjaURJY0oxLW5QeTg?oc=5",
+          "published_at": "2026-12-05T19:01:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOURCakhMNEtlc3ZZTjBZWkhMeVAydngzVkNOTGtGUGt4dkZVbHFoRm9tMG1kNmdYNnlvRXJLNDZLbjBhWGR0Y1QwaHpid01aM2xwU08tRFJ0bFhna2xmS1ZoQ2RoRzVIMTdLcVRQX0EwR3hrajJQbkxIX2RWMUNmdk55eERfRkdvNThLaEpnS29wa1VndGFCcUl5Vm8xS1lwRGxhd1RvRjdfSHIwWS1JVVl5Zi12MVBjaURJY0oxLW5QeTg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31c1cb59dee2dca0a6691d85",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:50:50+00:00",
+      "last_update": "2026-12-05T18:50:50+00:00",
+      "event": "Iran, Saudi top diplomats meet in Doha",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "diplomats",
+        "doha",
+        "iran",
+        "meet",
+        "saudi",
+        "top"
+      ],
+      "source_excerpt": "Iran, Saudi top diplomats meet in Doha Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JOFE2ZHhyc3ZPWWJqdmplMjZrSU1FTmpMY1BjWTBBcXRqOUdvdEFwLW13LTRWMThmb0ZKeVJsY3ducGNiMkZhRHZZOGhaVjlfOW9Ib3Q4MGlMTmlKVlQ0b3BhRVA1YWl3dkZiaFVXRUJ2amo3ZUp1NUVMcw?oc=5",
+          "published_at": "2026-12-05T18:50:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JOFE2ZHhyc3ZPWWJqdmplMjZrSU1FTmpMY1BjWTBBcXRqOUdvdEFwLW13LTRWMThmb0ZKeVJsY3ducGNiMkZhRHZZOGhaVjlfOW9Ib3Q4MGlMTmlKVlQ0b3BhRVA1YWl3dkZiaFVXRUJ2amo3ZUp1NUVMcw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02a68824224e5c3014ad9865",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:34:00+00:00",
+      "last_update": "2026-12-05T18:34:00+00:00",
+      "event": "Cardi B adds another feather to her cap amid lawsuit drama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adds",
+        "amid",
+        "another",
+        "cap",
+        "cardi",
+        "drama",
+        "feather",
+        "geo",
+        "her",
+        "lawsuit",
+        "news"
+      ],
+      "source_excerpt": "Cardi B adds another feather to her cap amid lawsuit drama Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmtOSnBxelN6UkFnUGZTekZZZUpXTEVsMmg5c2dlT2FfRzZVTDJidjdUMHYtQ3V1UFBLY2xYUFBHWk1ES2JGTDNReVAyOW1xWENTQVYweTNuaDZ0MUVyQ3RGR0I4S3FONmhabkJlekMxWktQemVRbDRXYUZIa0lJR3ZUakRKV0tjRHAzRUluRk1tbjhBZGc?oc=5",
+          "published_at": "2026-12-05T18:34:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693989-cardi-b-adds-another-feather-to-her-cap-amid-lawsuit-drama",
+          "published_at": "2026-12-05T18:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmtOSnBxelN6UkFnUGZTekZZZUpXTEVsMmg5c2dlT2FfRzZVTDJidjdUMHYtQ3V1UFBLY2xYUFBHWk1ES2JGTDNReVAyOW1xWENTQVYweTNuaDZ0MUVyQ3RGR0I4S3FONmhabkJlekMxWktQemVRbDRXYUZIa0lJR3ZUakRKV0tjRHAzRUluRk1tbjhBZGc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "22ed403fe04844b1a56a2505",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:25:02+00:00",
+      "last_update": "2026-12-05T18:25:02+00:00",
+      "event": "Petroleum dealers propose weekly fuel price revisions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dealers",
+        "fuel",
+        "petroleum",
+        "price",
+        "propose",
+        "revisions",
+        "samaa",
+        "weekly"
+      ],
+      "source_excerpt": "Petroleum dealers propose weekly fuel price revisions samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVFrbG9sREJzYUxzc0dmNUdxSjhYNWo0UF9OQ3BkYlpJcngwYzhsZ3FOSlJqNGo5MVBBajR6VHNsLVdIZGR4eEJUNmJPTnNQbGJuWnlXQ0JYN0hhSjFuaDJVY29BTkhtSVZSUFhaYjZYYmFBWHl2bnhLemFDZXhhSlV3bkNxeVNMUDJtZnppWkY5YmptNTZUQkFVVkJ3bHVa?oc=5",
+          "published_at": "2026-12-05T18:25:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVFrbG9sREJzYUxzc0dmNUdxSjhYNWo0UF9OQ3BkYlpJcngwYzhsZ3FOSlJqNGo5MVBBajR6VHNsLVdIZGR4eEJUNmJPTnNQbGJuWnlXQ0JYN0hhSjFuaDJVY29BTkhtSVZSUFhaYjZYYmFBWHl2bnhLemFDZXhhSlV3bkNxeVNMUDJtZnppWkY5YmptNTZUQkFVVkJ3bHVa?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e6649cec79d7f79889982ea",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:22:00+00:00",
+      "last_update": "2026-12-05T18:22:00+00:00",
+      "event": "Drake concert marks the end of Fortnite Chapter 7",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "also",
+        "and",
+        "chance",
+        "change",
+        "chapter",
+        "collect",
+        "comes",
+        "concert",
+        "december",
+        "drake",
+        "end",
+        "event",
+        "for",
+        "fortnite",
+        "getting",
+        "give",
+        "headline",
+        "major",
+        "marks",
+        "off",
+        "out",
+        "outfits",
+        "part",
+        "players",
+        "rapper",
+        "ready",
+        "send",
+        "set",
+        "the",
+        "time",
+        "will"
+      ],
+      "source_excerpt": "Drake concert marks the end of Fortnite Chapter 7 Fortnite is getting ready for a major change and Drake will be part of the send off. The rapper is set to headline Out of Time on December 5, as Chapter 7 comes to an end. The event will also give players a chance to collect outfits...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694006-drake-concert-marks-the-end-of-fortnite-chapter-7",
+          "published_at": "2026-12-05T18:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694006-drake-concert-marks-the-end-of-fortnite-chapter-7",
+        "publisher_url": "https://www.geo.tv/latest/694006-drake-concert-marks-the-end-of-fortnite-chapter-7",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "75af4db2675f91cc89b116ab",
+      "remembered_at": "2026-12-05T20:56:12.214974+00:00",
+      "event_date": "2026-12-05T18:12:55+00:00",
+      "last_update": "2026-12-05T18:12:55+00:00",
+      "event": "پاسکو گوداموں سے 7 ارب کی گندم چوری کا اسکینڈل ہائی پروفائل قرار",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ارب",
+        "اسٹوریج",
+        "اسکینڈل",
+        "انویسٹی",
+        "ایجنسی",
+        "اینڈ",
+        "ایگلریکلچرل",
+        "سروسز",
+        "فیڈرل",
+        "قرار",
+        "لمیٹڈ",
+        "پاسکو",
+        "پاکستان",
+        "پروفائل",
+        "چوری",
+        "کارپوریشن",
+        "گندم",
+        "گوداموں",
+        "گیشن",
+        "ہائی"
+      ],
+      "source_excerpt": "فیڈرل انویسٹی گیشن ایجنسی نے پاکستان ایگلریکلچرل اسٹوریج اینڈ سروسز کارپوریشن لمیٹڈ گوداموں سے 7 ارب کی گندم چوری کے اسکینڈل کو...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639608",
+          "published_at": "2026-12-05T18:12:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639608",
+        "publisher_url": "https://jang.com.pk/news/1639608",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-05T12:37:19.149258+00:00"
+  "updated_at": "2026-12-05T20:56:12.214974+00:00"
 }

@@ -1,15 +1,15 @@
-# News Hub report - Sat 05 Dec, 05:37 PM PKT
+# News Hub report - Sun 06 Dec, 01:56 AM PKT
 
 ## Collection
-- New items this run: 268 | items in rolling pool: 268
-- Unique story clusters: 236 (duplicates merged: 32)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 28, Al Jazeera 15, ARY News 14, Dawn 11, ProPakistani 10, TechJuice 10, The Current 7, samaa tv 6, Dawn Latest 6, Dunya News 5, Wired 5
+- New items this run: 119 | items in rolling pool: 119
+- Unique story clusters: 98 (duplicates merged: 21)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
+- Items per outlet: Geo News 15, UrduPoint 15, Engadget 14, Al Jazeera 11, ARY News 8, The Express Tribune 7, Pakistan Today 6, samaa tv 5, Dawn 4, Dawn Latest 4, The Verge 3, BBC World 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERNOR RULE & BUSHRA BIBI MEDICAL REPORT | https://www.youtube.com/watch?v=C4k3IxL_zQQ
+- Adeel Raja: REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75 SEATS & NEW PROVINCES? | https://www.youtube.com/watch?v=8aYCQKGS458
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,161 +27,137 @@
 ## Source health
 - Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Al Jazeera India Public Affairs | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Trump Names Michael Waltz As New White House Press Secretary  [NORMAL]
-- Poster: ڈونلڈ ٹرمپ نے مائیکل والٹز کو وائٹ ہاؤس کا پریس سیکریٹری مقرر کر دیا / Trump Appoints Michael Waltz As White House Press Secretary | category us_politics
-- Alternative headline: Donald Trump Appoints Mike Waltz To Serve As White House Spokesman
+### Eight martyred, including three foreigners, in terror attack on Reko Diq camp  [NORMAL]
+- Poster: ریکوڈک کیمپ پر دہشت گرد حملہ: 3 غیر ملکیوں سمیت 8 افراد شہید / Eight martyred in terrorist attack on Reko Diq mining camp | category security
+- Alternative headline: Seven terrorists killed after deadly attack on Reko Diq mining project camp
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5
-- Supporting coverage: BBC World, samaa tv
-- Keywords: Michael Waltz, Donald Trump, White House, Press Secretary, US Politics | hashtags: #Trump #WhiteHouse #MikeWaltz #USPolitics
-- Scheduled: Sat 05 Dec, 05:37 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes
+- Supporting coverage: Pakistan Today, Dawn Pakistan, Samaa TV, samaa tv, Pakistan Today, The Express Tribune
+- Keywords: Reko Diq attack, Chagai, Balochistan, terrorist attack, foreign nationals, hostage rescue | hashtags: #RekoDiq #Balochistan #Chagai #SecurityAlert #Pakistan
+- Scheduled: Sun 06 Dec, 01:56 AM PKT
 - Caption:
 ```
-Donald Trump has appointed Michael Waltz to serve as the new White House press secretary.
+Eight people, including three foreigners, were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai.
 
-US President Donald Trump has named Michael Waltz as the new White House press secretary. The high-profile appointment brings Waltz into the frontline role of leading the administration's communications and daily interactions with the media from Washington.
+Eight people, including three foreign nationals, were martyred and seven terrorists were killed during a militant attack on the Reko Diq mining project camp in Balochistan's Chagai district. Security forces successfully concluded a targeted hostage rescue and clearance operation.
 
-امریکی صدر ڈونلڈ ٹرمپ نے مائیکل والٹز کو وائٹ ہاؤس کا نیا پریس سیکریٹری مقرر کر دیا ہے۔ وہ اب امریکی انتظامیہ کے ترجمان کے فرائض انجام دیں گے اور میڈیا کو بریفنگ فراہم کریں گے۔
+بلوچستان کے ضلع چاغی میں ریکوڈک مائننگ پروجیکٹ کے کیمپ پر دہشت گردوں کے حملے میں 3 غیر ملکیوں سمیت 8 افراد شہید ہوگئے۔ سکیورٹی فورسز کی جوابی کارروائی میں 7 دہشت گرد ہلاک ہوئے جبکہ یرغمالیوں کی بازیابی کا آپریشن مکمل کر لیا گیا۔
 
-First reported by samaa tv; also reported by BBC World
+First reported by Dawn Pakistan
 
-#Trump #WhiteHouse #MikeWaltz #USPolitics
+#RekoDiq #Balochistan #Chagai #SecurityAlert #Pakistan
 ```
 
-### Two Dead In Karachi As First Spell Of Winter Rainfall Hits City  [NORMAL]
-- Poster: کراچی میں موسم سرما کی پہلی بارش، مختلف حادثات میں 2 افراد جاں بحق / Two Killed In Karachi Following First Winter Rain Spell | category disaster
-- Alternative headline: Karachi Rain Leaves Two Dead During Initial Winter Showers
+### Ashleigh Gardner leads Sydney Sixers to thrilling WBBL title victory  [NORMAL]
+- Poster: ایشلے گارڈنر کی شاندار کارکردگی: سڈنی سکسرز نے ڈبلیو بی بی ایل کا ٹائٹل جیت لیا / Sydney Sixers win thrilling WBBL final on penultimate ball | category sports
+- Alternative headline: Sydney Sixers clinch WBBL championship with thrilling final-over victory
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Karachi rain, Karachi winter rain, rain casualties, Sindh weather | hashtags: #KarachiRain #KarachiWeather #WinterRain #Pakistan
-- Scheduled: Sat 05 Dec, 05:47 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph
+- Supporting coverage: ARY News
+- Keywords: Sydney Sixers WBBL, Ashleigh Gardner, WBBL Final, Perth Scorchers, Women's Big Bash League, North Sydney Oval | hashtags: #WBBL #SydneySixers #Cricket #WomensCricket #WBBLFinal
+- Scheduled: Sun 06 Dec, 02:06 AM PKT
 - Caption:
 ```
-At least two people have died in Karachi following the first spell of winter rains across the port city.
+Sydney Sixers clinched the Women’s Big Bash League title after a dramatic final-over chase against Perth Scorchers.
 
-At least two people lost their lives in Karachi as the port city experienced its first spell of winter rainfall. The showers disrupted daily life across several areas, causing localized inundation and fatal incidents reported during the downpour.
+Sydney Sixers won the WBBL championship after chasing down a 124-run target with one ball to spare against Perth Scorchers. Ashleigh Gardner was named Player of the Tournament and Player of the Match after scoring 40 runs and claiming three wickets.
 
-کراچی میں موسم سرما کی پہلی بارش کے نتیجے میں کم از کم دو افراد جاں بحق ہو گئے۔ بارش کے باعث شہر کے مختلف علاقوں میں روزمرہ معمولات متاثر ہوئے اور حادثات پیش آئے۔
+سڈنی سکسرز نے پرتھ اسکارچرز کے خلاف سنسنی خیز فائنل میں ایک گیند قبل 124 رنز کا ہدف حاصل کر کے ویمنز بگ بیش لیگ کا ٹائٹل جیت لیا۔ ایشلے گارڈنر آل راؤنڈ کارکردگی پر میچ اور ٹورنامنٹ کی بہترین کھلاڑی قرار پائیں۔
 
-First reported by Dawn
+First reported by ARY News
 
-#KarachiRain #KarachiWeather #WinterRain #Pakistan
+#WBBL #SydneySixers #Cricket #WomensCricket #WBBLFinal
 ```
 
-### Pakistani Netflix Series 'Jo Bachay Hain Sang Samait Lo' Sparks Mixed Public Reaction  [NORMAL]
-- Poster: نیٹ فلکس پر پہلی پاکستانی سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ پر ملا جلا ردعمل / Mixed Reaction To Pakistan's First Netflix Original Series | category lifestyle
-- Alternative headline: Viewers Divided Over Pakistan's First Netflix Original Show
+### Schick sends Leverkusen second in Bundesliga as top chasers drop points  [NORMAL]
+- Poster: پیٹرک شِک کے گول کی بدولت لیورکوزن بنڈس لیگا میں دوسرے نمبر پر پہنچ گئی / Schick sends Bayer Leverkusen second in Bundesliga table | category sports
+- Alternative headline: Patrik Schick strikes to lift Bayer Leverkusen to second in Bundesliga
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5
 - Supporting coverage: Dawn, Dawn Latest
-- Keywords: Jo Bachay Hain Sang Samait Lo, Netflix Pakistan, Pakistani drama, Netflix original | hashtags: #JoBachayHainSangSamaitLo #Netflix #PakistaniDrama #Entertainment
-- Scheduled: Sat 05 Dec, 05:57 PM PKT
+- Keywords: Leverkusen Bundesliga, Patrik Schick, Bayer Leverkusen, Bundesliga, German football | hashtags: #Leverkusen #Bundesliga #Football #Schick
+- Scheduled: Sun 06 Dec, 02:16 AM PKT
 - Caption:
 ```
-Internet users have shared divided opinions on Pakistan's first-ever Netflix original series, 'Jo Bachay Hain Sang Samait Lo'.
+Patrik Schick lifted Bayer Leverkusen into second spot in the Bundesliga as rival chasing clubs slipped up.
 
-Netizens have voiced mixed reactions to Pakistan's inaugural Netflix original series, 'Jo Bachay Hain Sang Samait Lo'. While many viewers praised the high-profile cast and scale of the production, others offered critical perspectives regarding its adaptation and pacing.
+Patrik Schick helped propel Bayer Leverkusen into second place in the Bundesliga standings as rival contenders dropped vital points in the German top-flight title race.
 
-نیٹ فلکس کی پہلی پاکستانی اوریجنل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ پر شائقین کی جانب سے ملا جلا ردعمل سامنے آیا ہے، جہاں ناظرین نے کاسٹ کی تعریف بھی کی اور تنقید بھی کی۔
+پیٹرک شِک کی شاندار کارکردگی کی بدولت بائر لیورکوزن نے حریف ٹیموں کی ناکامیوں کا فائدہ اٹھاتے ہوئے جرمن بنڈس لیگا پوائنٹس ٹیبل پر دوسری پوزیشن حاصل کر لی۔
 
 First reported by Dawn
 
-#JoBachayHainSangSamaitLo #Netflix #PakistaniDrama #Entertainment
+#Leverkusen #Bundesliga #Football #Schick
 ```
 
-### Rain Washes Out Pakistan England U19 Match Despite Huzaifa And Hasnain Fifties  [NORMAL]
-- Poster: راولپنڈی: بارش کے باعث پاکستان اور انگلینڈ انڈر 19 کا پہلا میچ منسوخ / Rain Forces Abandonment Of Pakistan Vs England U19 Clash | category sports
-- Alternative headline: Pakistan U19 Versus England U19 Opening One-Day Abandoned Due To Rain
+### OpenAI and Anthropic accelerate measures to prevent emerging cryptography attacks  [NORMAL]
+- Poster: اوپن اے آئی اور اینتھروپک کا کرپٹوگرافی حملے روکنے کے لیے حفاظتی اقدامات تیز کرنے کا اعلان / OpenAI and Anthropic step up efforts to stop cryptography attacks | category tech_ai
+- Alternative headline: AI leaders OpenAI and Anthropic intensify defences against cyber cryptography risks
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england
-- Supporting coverage: ProPakistani, ARY News
-- Keywords: Pakistan U19 vs England U19, Huzaifa Ahsan, Hasnain Abbas Dar, Rawalpindi Cricket Stadium, youth cricket | hashtags: #PakistanCricket #U19Cricket #PakvsEng #CricketNews
-- Scheduled: Sat 05 Dec, 06:07 PM PKT
-- Caption:
-```
-Persistent rain in Rawalpindi forced the abandonment of the first youth one-day international between Pakistan U19 and England U19.
-
-Unbroken half-centuries from Huzaifa Ahsan and Hasnain Abbas Dar went in vain as the opening youth one-day match between Pakistan U19 and England U19 was abandoned due to rain in Rawalpindi. Pakistan had reached 239 for four in 40 overs.
-
-راولپنڈی میں بارش کے باعث پاکستان انڈر 19 اور انگلینڈ انڈر 19 کے درمیان پہلا ایک روزہ میچ منسوخ ہو گیا۔ میچ روکے جانے سے قبل پاکستان نے 40 اوورز میں 239 رنز بنائے تھے۔
-
-First reported by ARY News; also reported by ProPakistani
-
-#PakistanCricket #U19Cricket #PakvsEng #CricketNews
-```
-
-### Pakistan UN Envoy Calls For Developing Nations' Greater Role In Global Bodies  [NORMAL]
-- Poster: عالمی مالیاتی اداروں اور سلامتی کونسل میں ترقی پذیر ممالک کو نمائندگی دی جائے: پاکستان / Pakistan Demands Equal Voting Representation For Developing Nations In Global Bodies | category world
-- Alternative headline: Islamabad Urges Realignment Of Voting Powers In Global Institutions At New York Event
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions
-- Supporting coverage: Dawn Latest, Dawn
-- Keywords: Pakistan UN envoy, Syed Haider Shah, UNSC reform, global governance, developing nations | hashtags: #Pakistan #UnitedNations #UNSC #GlobalGovernance
-- Scheduled: Sat 05 Dec, 06:17 PM PKT
-- Caption:
-```
-Pakistan's UN Ambassador Syed Haider Shah has demanded a realignment of global governance to give developing countries a stronger decision-making role.
-
-Speaking in New York, Pakistan's Permanent Representative to the UN, Ambassador Syed Haider Shah, urged reforms across international institutions to reflect modern economic realities. He advocated expanding UNSC non-permanent seats for developing countries while opposing new permanent seats.
-
-اقوام متحدہ میں پاکستان کے مستقل مندوب سفیر سید حیدر شاہ نے نیویارک میں خطاب کرتے ہوئے کہا کہ بین الاقوامی اداروں اور سلامتی کونسل میں ترقی پذیر ممالک کو وسیع نمائندگی اور ووٹنگ کے مساوی حقوق ملنے چاہئیں۔
-
-First reported by Dawn Latest
-
-#Pakistan #UnitedNations #UNSC #GlobalGovernance
-```
-
-### Tragic Blaze In China Expressway Tunnel Leaves 26 Motorists Dead  [NORMAL]
-- Poster: چین: ایکسپریس وے سرنگ میں خوفناک آتشزدگی، 26 مسافر جھلس کر ہلاک / Expressway Tunnel Fire In China Kills 26 Trapped Motorists | category disaster
-- Alternative headline: China Expressway Tunnel Fire Kills 26 Trapped Drivers And Passengers
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5
 - Supporting coverage: Dawn, Dawn Latest
-- Keywords: China tunnel blaze, China expressway fire, highway disaster, motorists killed | hashtags: #China #Disaster #TunnelFire #WorldNews
-- Scheduled: Sat 05 Dec, 06:27 PM PKT
+- Keywords: OpenAI Anthropic cryptography, AI security, cryptography attacks, OpenAI, Anthropic, cybersecurity | hashtags: #OpenAI #Anthropic #ArtificialIntelligence #CyberSecurity #TechNews
+- Scheduled: Sun 06 Dec, 02:26 AM PKT
 - Caption:
 ```
-A massive fire inside an expressway tunnel in China has claimed the lives of 26 trapped motorists.
+OpenAI and Anthropic are accelerating coordinated efforts to prevent advanced cryptography attacks on digital systems.
 
-At least 26 motorists were killed after being trapped in a severe fire that broke out inside an expressway tunnel in China. Emergency services responded to the scene as flames engulfed multiple vehicles inside the infrastructure corridor.
+Leading artificial intelligence companies OpenAI and Anthropic have stepped up efforts to protect security infrastructure and thwart potential cryptography attacks targeting software and data systems.
 
-چین میں ایک ایکسپریس وے سرنگ کے اندر اچانک خوفناک آگ بھڑک اٹھنے سے 26 مسافر سرنگ میں پھنس کر جاں بحق ہو گئے۔ امدادی ٹیموں نے موقع پر پہنچ کر کارروائیاں شروع کیں۔
+مصنوعی ذہانت کی سرکردہ کمپنیوں اوپن اے آئی اور اینتھروپک نے سکیورٹی سسٹمز کو محفوظ بنانے اور کرپٹوگرافی پر مبنی سائبر حملوں کی روک تھام کے لیے اپنی کوششیں تیز کر دی ہیں۔
 
 First reported by Dawn
 
-#China #Disaster #TunnelFire #WorldNews
+#OpenAI #Anthropic #ArtificialIntelligence #CyberSecurity #TechNews
 ```
 
-- Indian outlets blocked this run: 6 items
+### Australia coach McDonald confirms Cameron Bancroft remains in frame for Test recall  [NORMAL]
+- Poster: آسٹریلوی کوچ اینڈریو میکڈونلڈ نے کیمرون بینکرافٹ کے ٹیسٹ اسکواڈ میں واپسی کے امکان کی تصدیق کر دی / Australia coach McDonald confirms Bancroft in contention for Test return | category sports
+- Alternative headline: Andrew McDonald backs Cameron Bancroft for Australia Test selection contention
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Cameron Bancroft Test selection, Andrew McDonald, Australia cricket, Test cricket, Bancroft recall | hashtags: #Cricket #AustraliaCricket #Bancroft #TestCricket
+- Scheduled: Sun 06 Dec, 02:36 AM PKT
+- Caption:
+```
+Australia head coach Andrew McDonald stated opening batter Cameron Bancroft remains firmly in contention for Test team selection.
+
+Australia head coach Andrew McDonald has confirmed that batter Cameron Bancroft remains in contention for national Test selection as selectors evaluate squad options for upcoming international fixtures.
+
+آسٹریلوی کرکٹ ٹیم کے ہیڈ کوچ اینڈریو میکڈونلڈ کا کہنا ہے کہ اوپننگ بیٹر کیمرون بینکرافٹ قومی ٹیسٹ اسکواڈ میں واپسی کے مضبوط امیدواروں میں شامل ہیں۔
+
+First reported by Dawn
+
+#Cricket #AustraliaCricket #Bancroft #TestCricket
+```
+
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -279,17 +255,18 @@ First reported by Dawn
 - [failed] normal | Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Drama | Fri 04 Dec, 11:27 AM PKT
 - [published] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
 - [published] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
-- [queued] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
-- [queued] normal | Trump Names Michael Waltz As New White House Press Secretary | Sat 05 Dec, 05:37 PM PKT
-- [queued] normal | Two Dead In Karachi As First Spell Of Winter Rainfall Hits City | Sat 05 Dec, 05:47 PM PKT
-- [queued] normal | Pakistani Netflix Series 'Jo Bachay Hain Sang Samait Lo' Sparks Mixed  | Sat 05 Dec, 05:57 PM PKT
-- [queued] normal | Rain Washes Out Pakistan England U19 Match Despite Huzaifa And Hasnain | Sat 05 Dec, 06:07 PM PKT
-- [queued] normal | Pakistan UN Envoy Calls For Developing Nations' Greater Role In Global | Sat 05 Dec, 06:17 PM PKT
-- [queued] normal | Tragic Blaze In China Expressway Tunnel Leaves 26 Motorists Dead | Sat 05 Dec, 06:27 PM PKT
+- [published] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
+- [queued] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
+- [queued] normal | Eight martyred, including three foreigners, in terror attack on Reko D | Sun 06 Dec, 01:56 AM PKT
+- [queued] normal | Ashleigh Gardner leads Sydney Sixers to thrilling WBBL title victory | Sun 06 Dec, 02:06 AM PKT
+- [queued] normal | Schick sends Leverkusen second in Bundesliga as top chasers drop point | Sun 06 Dec, 02:16 AM PKT
+- [queued] normal | OpenAI and Anthropic accelerate measures to prevent emerging cryptogra | Sun 06 Dec, 02:26 AM PKT
+- [queued] normal | Australia coach McDonald confirms Cameron Bancroft remains in frame fo | Sun 06 Dec, 02:36 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & IMRAN KHAN’S SILENCE'.
+- Published '[YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERNOR RULE & BUSHRA BIBI MEDICAL REPORT'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 7630 | output tokens: 3683
-- Errors: 0
+- Calls: 3 | prompt tokens: 8248 | output tokens: 4281
+- Errors: 1
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
