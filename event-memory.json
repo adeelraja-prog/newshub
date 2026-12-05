@@ -229563,7 +229563,1572 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "59270db1dd5b50ed2f94c33c",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:04:08+00:00",
+      "last_update": "2026-12-05T11:17:49+00:00",
+      "event": "Trump appoints Michael Waltz as White House press secretary",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appoints",
+        "house",
+        "michael",
+        "press",
+        "samaa",
+        "secretary",
+        "trump",
+        "waltz",
+        "white"
+      ],
+      "source_excerpt": "Trump appoints Michael Waltz as White House press secretary samaa tv",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T10:04:08+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5",
+          "published_at": "2026-12-05T11:17:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3736a3de94d12bfdba4eebed",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:50:05+00:00",
+      "last_update": "2026-12-05T12:25:47+00:00",
+      "event": "2 killed as Karachi witnesses first spell of winter rainfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "first",
+        "karachi",
+        "killed",
+        "rainfall",
+        "spell",
+        "winter",
+        "witnesses"
+      ],
+      "source_excerpt": "2 killed as Karachi witnesses first spell of winter rainfall Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5",
+          "published_at": "2026-12-05T11:50:05+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+          "published_at": "2026-12-05T12:25:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2af073211f3a500869690c4c",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:20:45+00:00",
+      "last_update": "2026-12-05T11:24:54+00:00",
+      "event": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bachay",
+        "dawn",
+        "first",
+        "for",
+        "hain",
+        "mixed",
+        "netflix",
+        "netizens",
+        "original",
+        "pakistan",
+        "reception",
+        "samait",
+        "sang",
+        "show"
+      ],
+      "source_excerpt": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5",
+          "published_at": "2026-12-05T11:20:45+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049213/netizens-show-mixed-reception-for-pakistans-first-netflix-original-jo-bachay-hain-sang-samait-lo",
+          "published_at": "2026-12-05T11:24:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5",
+        "publisher_url": "https://images.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65b74056f6ef49885568912a",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:21:22+00:00",
+      "last_update": "2026-12-05T12:36:03+00:00",
+      "event": "Rain washes out youth one-day between Pakistan and England",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "between",
+        "day",
+        "england",
+        "one",
+        "out",
+        "pakistan",
+        "rain",
+        "washes",
+        "youth"
+      ],
+      "source_excerpt": "Rain washes out youth one-day between Pakistan and England",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/05/rain-washes-out-first-one-day-between-pakistan-and-england-u19/",
+          "published_at": "2026-12-05T11:21:22+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england",
+          "published_at": "2026-12-05T12:36:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england",
+        "publisher_url": "https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76a73c042523a5b4d1653fd9",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:02:38+00:00",
+      "last_update": "2026-12-05T10:02:38+00:00",
+      "event": "Pakistan's UN envoy seeks developing countries' greater say in global institutions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affecting",
+        "and",
+        "called",
+        "countries",
+        "day",
+        "decisions",
+        "developing",
+        "economic",
+        "economy",
+        "envoy",
+        "for",
+        "global",
+        "greater",
+        "has",
+        "institutions",
+        "international",
+        "new",
+        "pakistan",
+        "powers",
+        "present",
+        "realignment",
+        "realities",
+        "reflect",
+        "remain",
+        "representation",
+        "say",
+        "seeking",
+        "seeks",
+        "smaller",
+        "states",
+        "the",
+        "underrepre",
+        "voting",
+        "world",
+        "york"
+      ],
+      "source_excerpt": "NEW YORK: Pakistan has called for a realignment of voting powers in international institutions to reflect present-day global economic realities, seeking greater representation for developing countries in decisions affecting the world economy. Developing countries and smaller states remain underrepre",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions",
+          "published_at": "2026-12-05T10:02:38+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhlZlhUVjlqaERXcU1WbUk1elY0eUdLWHRDMGY3YW1QcFQzSXFQZHFxcjNZWVY2Vk10cGJYREdNekdFcW55TUxrUVY0SmNOUzN6T1pwTGpsTFAtRGE2c0RLUzVLUWRfc3d3YkVUTEVDd0ZpUzVacTJ4Q0hhMjVxU3RNQzV2OFIwSTc5SlBSMVhnLXhScE5LMU1kQW13R1lzRXpNeVBJdURCOHJTclNSRDF3NXU?oc=5",
+          "published_at": "2026-12-05T10:02:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions",
+        "publisher_url": "https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84d7454df12d7c461cc51016",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:45:57+00:00",
+      "last_update": "2026-12-05T11:45:57+00:00",
+      "event": "Blaze in China expressway tunnel kills 26 trapped motorists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blaze",
+        "china",
+        "dawn",
+        "expressway",
+        "kills",
+        "motorists",
+        "trapped",
+        "tunnel"
+      ],
+      "source_excerpt": "Blaze in China expressway tunnel kills 26 trapped motorists Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5",
+          "published_at": "2026-12-05T11:45:57+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049183/blaze-in-china-expressway-tunnel-kills-26-trapped-motorists",
+          "published_at": "2026-12-05T11:45:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eef16fe58e81025779cd293e",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:13:27+00:00",
+      "last_update": "2026-12-05T10:57:00+00:00",
+      "event": "Google, Mozilla move to ditch widely used cryptographic standard after US warning",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "agency",
+        "and",
+        "announced",
+        "browser",
+        "cryptographic",
+        "discoveries",
+        "ditch",
+        "ditching",
+        "driven",
+        "encryption",
+        "enigmatic",
+        "following",
+        "friday",
+        "from",
+        "google",
+        "makers",
+        "move",
+        "mozilla",
+        "national",
+        "posed",
+        "process",
+        "security",
+        "significant",
+        "standard",
+        "that",
+        "the",
+        "they",
+        "threat",
+        "unspecified",
+        "used",
+        "warning",
+        "web",
+        "were",
+        "widely"
+      ],
+      "source_excerpt": "Web browser makers Google and Mozilla announced on Friday ​they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security ‌Agency that unspecified AI-driven discoveries posed a “significant threat” to encryption. The standard is",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049205/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-us-warning",
+          "published_at": "2026-12-05T10:13:27+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693948-google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+          "published_at": "2026-12-05T10:57:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzkzWXFyUHFBcE9lTW9ydjBvdkNoRGlsd0gxZUM5WV9NMWFUMVVsbEtfOW4tZWZXSk5tRkxGSHozUVFhb3dhZGZ4ZVUzSmoyMW9ZQkVfOUI3dmJBZmJpcDZ6VjZRYnAtTGlIM3NHdTFyMHpsOFNLMzI2SzBySUlodDN1YjQ1VmhRUU8zS2xOdWt1dkVvTW8xYlBaTFVOaTRodHJRVTRFNWhYbmQwMFVnaXloUUo?oc=5",
+          "published_at": "2026-12-05T10:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049205/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-us-warning",
+        "publisher_url": "https://www.dawn.com/news/2049205/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-us-warning",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1f8f5ef1fa48906c3cddeb9",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:09:39+00:00",
+      "last_update": "2026-12-05T12:31:00+00:00",
+      "event": "US F-16 shot down by friendly fire near Hormuz, claims Iran military",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "affairs",
+        "afpus",
+        "air",
+        "aircraft",
+        "area",
+        "central",
+        "claims",
+        "command",
+        "december",
+        "down",
+        "falcon",
+        "fighting",
+        "fire",
+        "force",
+        "friendly",
+        "from",
+        "handout",
+        "hormuz",
+        "iran",
+        "its",
+        "location",
+        "military",
+        "mistakenly",
+        "near",
+        "off",
+        "own",
+        "photo",
+        "public",
+        "released",
+        "responsibility",
+        "shot",
+        "takes",
+        "targets",
+        "the",
+        "this",
+        "undisclosed",
+        "within"
+      ],
+      "source_excerpt": "In this US Air Force handout photo released by the US Central Command public affairs, a US Air Force F-16 Fighting Falcon aircraft takes off from an undisclosed location within the US Central Command area of responsibility on December 2, 2026. — AFPUS military \"mistakenly targets\" its own...",
+      "sources": [
+        {
+          "name": "Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1UDZjZ0hUNEtjOExjcHcyVXh1cjdwZ18xQTJmNUVWdE9iMVE0TXFsaURFbkxUemdDc1o3cXg3dWxVNGlGVHJiR2M2NHdyR0F1dHc?oc=5",
+          "published_at": "2026-12-05T10:09:39+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693965-us-f-16-shot-down-by-friendly-fire-near-hormuz-claims-iran-military",
+          "published_at": "2026-12-05T12:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693965-us-f-16-shot-down-by-friendly-fire-near-hormuz-claims-iran-military",
+        "publisher_url": "https://www.geo.tv/latest/693965-us-f-16-shot-down-by-friendly-fire-near-hormuz-claims-iran-military",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "db7106ed454a8571104e73de",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:30:00+00:00",
+      "last_update": "2026-12-05T11:48:37+00:00",
+      "event": "Australia coach says Bancroft remains in Test selection frame despite Sandpapergate tensions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afp",
+        "andrew",
+        "australia",
+        "bancroft",
+        "cameron",
+        "captain",
+        "coach",
+        "contention",
+        "cricketer",
+        "cummins",
+        "despite",
+        "for",
+        "frame",
+        "have",
+        "hosts",
+        "insisted",
+        "mcdonald",
+        "named",
+        "over",
+        "pat",
+        "remains",
+        "sandpapergate",
+        "saturday",
+        "says",
+        "scandal",
+        "selection",
+        "spot",
+        "tensions",
+        "test",
+        "that",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Australia cricketer Cameron Bancroft. — AFP Australia coach Andrew McDonald insisted on Saturday that Cameron Bancroft remains in contention for a Test spot despite tensions with captain Pat Cummins over the \"Sandpapergate\" scandal. The hosts have named a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693943-australia-coach-says-bancroft-remains-in-test-selection-frame-despite-sandpapergate-tensions",
+          "published_at": "2026-12-05T10:30:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHJvRWtVXzVCcG1MQmtEdlpEd2ZvcGtCY2JpZ2NkZnFxa0hZQnQybkt5Z25ZQk0tU0FwT25KM2FQOXA4MDkwUTJpQWw4OEVNM1ppMXZmMmU3dkRZUTNTdlYxc0F4dWREM0RrVmo0YXIxWXNsbExxUWVST0ZQbVYyc1FqSGhTdzdxeGxyTEl5YXZUWUEzNUdyWE5TQ0hNbG1mZUg1YVhESnNmLVVpcC0wLUtKV1QwUW9LY2I5N0xvSElMRVU?oc=5",
+          "published_at": "2026-12-05T10:30:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OVI5ZWVjWjVtejUtNEhURUpoMWJtMWNzYnVCT2pET1Q2RllUZExWaTY5QjItczRCTGx2YlBqUFhlSlpIMEZ4aWdNWWhNWUotRFhBbXFfcVg3VkhTdXhkU3NKY1hIT2RiaThDVjc0SE5nVFRTb1ZzMFZia2p2Z9IBhgFBVV95cUxQVFVRU1oyVG1kbmtYN0lEck02WC1aVzVOcVMtV2N3WkFINVdtZzNvZ080b0lIMDZhdE8wQThZLXEya3B2VktOejA0N1Y0Q2NBMHUyNk5lLW9TRmdHTDhoVW8yMXlTM3o3a2RlWXpwQURKSmpTZ1lFYWV4Y0U5XzItZFZUUTl3dw?oc=5",
+          "published_at": "2026-12-05T11:48:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693943-australia-coach-says-bancroft-remains-in-test-selection-frame-despite-sandpapergate-tensions",
+        "publisher_url": "https://www.geo.tv/latest/693943-australia-coach-says-bancroft-remains-in-test-selection-frame-despite-sandpapergate-tensions",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0923b3769eab3a505678ede4",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:12:54+00:00",
+      "last_update": "2026-12-05T11:40:51+00:00",
+      "event": "سہیل آفریدی، بابر سلیم سواتی اور جنید اکبر کہاں ہیں؟ حکومت جواب دے: شوکت یوسفزئی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آئی",
+        "آفریدی،",
+        "اطلاعات",
+        "اور",
+        "اکبر",
+        "بابر",
+        "جنید",
+        "جواب",
+        "حکومت",
+        "خوا",
+        "خیبر",
+        "سلیم",
+        "سواتی",
+        "سہیل",
+        "سیکریٹری",
+        "شوکت",
+        "فائل",
+        "فوٹوپی",
+        "پختون",
+        "کہاں",
+        "ہیں؟",
+        "یوسفزئی"
+      ],
+      "source_excerpt": "پی ٹی آئی خیبر پختون خوا کے سیکریٹری اطلاعات شوکت یوسفزئی—فائل فوٹوپی ٹی آئی خیبر پختون خوا کے سیکریٹری اطلاعات شوکت یوسفزئی نے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639558",
+          "published_at": "2026-12-05T10:12:54+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5034717",
+          "published_at": "2026-12-05T11:40:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639558",
+        "publisher_url": "https://jang.com.pk/news/1639558",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4d09d6cd1e895a25f7472c9",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:04:48+00:00",
+      "last_update": "2026-12-05T11:04:48+00:00",
+      "event": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+          "published_at": "2026-12-05T11:04:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de69644f38298217e0b62932",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:28:00+00:00",
+      "last_update": "2026-12-05T11:28:00+00:00",
+      "event": "Despite PTI chief's claim, Ali Zafar says party yet to decide on contesting Punjab LG polls",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2023",
+        "ali",
+        "already",
+        "announced",
+        "barrister",
+        "boycott",
+        "challenged",
+        "chief",
+        "claim",
+        "contesting",
+        "court",
+        "decide",
+        "despite",
+        "elections",
+        "extension",
+        "government",
+        "governor",
+        "has",
+        "high",
+        "imran",
+        "invites",
+        "january",
+        "lahore",
+        "law",
+        "local",
+        "media",
+        "oppose",
+        "party",
+        "persons",
+        "polls",
+        "ppisenator",
+        "ppp",
+        "pti",
+        "punjab",
+        "rule",
+        "says",
+        "talking",
+        "yet",
+        "zafar"
+      ],
+      "source_excerpt": "Barrister Ali Zafar talking to media persons at Lahore High Court on January 12, 2023. — PPISenator says party has challenged Punjab's local government law.Zafar says Imran has already announced a boycott of elections.Invites PPP to oppose extension of governor's rule in...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693950-despite-pti-chiefs-claim-ali-zafar-says-party-yet-to-decide-on-contesting-punjab-lg-polls",
+          "published_at": "2026-12-05T11:28:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFBVQmlPSnRqaHVIbUg5UnQxSy1hdy0wZ2trdlE1UklSemF1emplS0taeU5aNF9MUU5VOXNGYkd6dFJwTTBvRWVrak55cUpHM3VPWFhsanJ1NjJ5bEE5Mk45QTlXeHhPVUQwQVoyQUE3UEw0dEp6MEU1NHgtajQwalU0MlFBY2JfUkZYQjM0V2ZKZ2loc3F3YnU3LUwwQ2syMzJYMlNrUTdrdl9WNVY4ZTVfTDRldV95eFRCeC1WSQ?oc=5",
+          "published_at": "2026-12-05T11:28:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693950-despite-pti-chiefs-claim-ali-zafar-says-party-yet-to-decide-on-contesting-punjab-lg-polls",
+        "publisher_url": "https://www.geo.tv/latest/693950-despite-pti-chiefs-claim-ali-zafar-says-party-yet-to-decide-on-contesting-punjab-lg-polls",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cc2ddcad5e0d208a2fa42574",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T12:08:57+00:00",
+      "last_update": "2026-12-05T12:08:57+00:00",
+      "event": "DPM Dar lands in Qatar to share Pakistan's perspective on global developments at Doha Forum",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dar",
+        "developments",
+        "doha",
+        "dpm",
+        "forum",
+        "geo",
+        "global",
+        "lands",
+        "news",
+        "pakistan",
+        "perspective",
+        "qatar",
+        "share"
+      ],
+      "source_excerpt": "DPM Dar lands in Qatar to share Pakistan's perspective on global developments at Doha Forum Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjIzVUktU3VtR2wwdjczazhVRG96ZGVxdzZmcmVWeU1MNmJFMHU1aDJVSXQ2UFpmOTh1bE93d1hEOGZCS3J6bnltSlUxX1ZLMk9rMFAwbkRmZXpiNEgzYVBNRjJSaVNIUjRvVGxPSXp4cVhITXJlM1hja3daQ3NWR1d1TENTVHA5ekdfQ2NQNG5tR2kxdHkzQjduX2VqZHVkZnZTc1hrY2J5QWVsLWc?oc=5",
+          "published_at": "2026-12-05T12:08:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjIzVUktU3VtR2wwdjczazhVRG96ZGVxdzZmcmVWeU1MNmJFMHU1aDJVSXQ2UFpmOTh1bE93d1hEOGZCS3J6bnltSlUxX1ZLMk9rMFAwbkRmZXpiNEgzYVBNRjJSaVNIUjRvVGxPSXp4cVhITXJlM1hja3daQ3NWR1d1TENTVHA5ekdfQ2NQNG5tR2kxdHkzQjduX2VqZHVkZnZTc1hrY2J5QWVsLWc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ecec2091de36a28224c55ce",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:17:49+00:00",
+      "last_update": "2026-12-05T11:17:49+00:00",
+      "event": "12 police officers 'avoiding' joining duty in Balochistan despite orders",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avoiding",
+        "balochistan",
+        "despite",
+        "duty",
+        "joining",
+        "officers",
+        "orders",
+        "police",
+        "samaa"
+      ],
+      "source_excerpt": "12 police officers 'avoiding' joining duty in Balochistan despite orders samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDlMS3gzdE5yYjJsZkgwRGRDX0NqX0htU1lELTdYeHNJeks5ZkJONS01amZMZWt4NC1fRnh4ZVE5T2lidHZjVFM1YlBXS19IUy0xZ2RtZi03LVdhcnlqSnd1R1JWd0txNlQ1aUlJaEl5RUNrWTl3NDFaRXRZNksyMEdtOWZvZXZ0WHZSSGEyVDFQbGhTOVA2ekwwSTFMQTJ1WWxYMw?oc=5",
+          "published_at": "2026-12-05T11:17:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDlMS3gzdE5yYjJsZkgwRGRDX0NqX0htU1lELTdYeHNJeks5ZkJONS01amZMZWt4NC1fRnh4ZVE5T2lidHZjVFM1YlBXS19IUy0xZ2RtZi03LVdhcnlqSnd1R1JWd0txNlQ1aUlJaEl5RUNrWTl3NDFaRXRZNksyMEdtOWZvZXZ0WHZSSGEyVDFQbGhTOVA2ekwwSTFMQTJ1WWxYMw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5c17f271e256502a0437758",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:02:13+00:00",
+      "last_update": "2026-12-05T10:02:13+00:00",
+      "event": "Gold price surges by Rs14,500 per tola in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "500",
+        "dunya",
+        "gold",
+        "news",
+        "pakistan",
+        "per",
+        "price",
+        "rs14",
+        "surges",
+        "tola"
+      ],
+      "source_excerpt": "Gold price surges by Rs14,500 per tola in Pakistan Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXd5UmpubGVJMjJTV1VIQkliaVhodDYzb0tUWWFxQ0tuZVYweG9qQ2gtYjNvVEV5UWNHNnJCVlNQWGRkR1pnSzZMZEFQMW43UXZXd0FYUUdUSWUyZ01TV08zYjZiVkF4dDdBTXZMMmUxdmNvUUtyWnlFRWl4cjZCa1JVNmx3M3Nra2hyZTJvOHdLOXktRldUZmVxZ9IBVkFVX3lxTE1fQmJaU0pHRzVFa1cwckxmaXZvZmtxSEcxTHNVSkFIT2p3MFBVSUFZeFMtdVI5TWRLcmZmalg3Smk2N24wdE5vRWEwNUE2dk16alpQNmpn?oc=5",
+          "published_at": "2026-12-05T10:02:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXd5UmpubGVJMjJTV1VIQkliaVhodDYzb0tUWWFxQ0tuZVYweG9qQ2gtYjNvVEV5UWNHNnJCVlNQWGRkR1pnSzZMZEFQMW43UXZXd0FYUUdUSWUyZ01TV08zYjZiVkF4dDdBTXZMMmUxdmNvUUtyWnlFRWl4cjZCa1JVNmx3M3Nra2hyZTJvOHdLOXktRldUZmVxZ9IBVkFVX3lxTE1fQmJaU0pHRzVFa1cwckxmaXZvZmtxSEcxTHNVSkFIT2p3MFBVSUFZeFMtdVI5TWRLcmZmalg3Smk2N24wdE5vRWEwNUE2dk16alpQNmpn?oc=5",
+        "publisher_url": "https://webpr.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "188205613dabbe4a25256aa8",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T09:57:50+00:00",
+      "last_update": "2026-12-05T09:57:50+00:00",
+      "event": "Only four of 16 transferred police officers report for duty in Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "duty",
+        "for",
+        "four",
+        "officers",
+        "only",
+        "police",
+        "report",
+        "transferred"
+      ],
+      "source_excerpt": "Only four of 16 transferred police officers report for duty in Balochistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/only-four-of-16-transferred-police-officers-report-for-duty-in-balochistan",
+          "published_at": "2026-12-05T09:57:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/only-four-of-16-transferred-police-officers-report-for-duty-in-balochistan",
+        "publisher_url": "https://arynews.tv/only-four-of-16-transferred-police-officers-report-for-duty-in-balochistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9de57e324dc9ea782860b071",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T09:51:39+00:00",
+      "last_update": "2026-12-05T09:51:39+00:00",
+      "event": "CTD arrests four suspected members of proscribed outfit in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrests",
+        "ctd",
+        "express",
+        "four",
+        "karachi",
+        "members",
+        "outfit",
+        "proscribed",
+        "suspected",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "CTD arrests four suspected members of proscribed outfit in Karachi The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWlYTy00dF9LTHBRVkxHeWI3c21QclhRbDgzZWtJc1poLVVidG9xZ2lVcFJyRHhDTkhIYzVtZ2xnbDFPOE1IX3J2Mk5VdWRYakoxZzR3djhFV3JoXzZLY3MweVNlSzBJdUkzSTdPSjRMU3J2aVZRX2wyajV5Tno4WVVHTWNjMXl1Rk81MEl6SDY1SDdkSHJ2Vmw4dURCT1U0eUc5bGJR0gGuAUFVX3lxTE5ZUkdKUUZPbW1RVUk3X3F0bDZQaEFJUWpEalBxRUVlLUItdXlpMTJLMzVnSHhHdmR0T0pvbE5KQzZfc1JBNzdOQVlteC05bXJrbHBPRXpBcVQtdUlUZG9wdEJQWTlkWDFHck9TLTZDdVRjeWZUR2VCeGh4cy01TGNUT0lHajJPZVBWaWhxbnlvT3JKNDVVN2NNQ3NldXEwalRBZlZnSTZkb3Z5S0VzZw?oc=5",
+          "published_at": "2026-12-05T09:51:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWlYTy00dF9LTHBRVkxHeWI3c21QclhRbDgzZWtJc1poLVVidG9xZ2lVcFJyRHhDTkhIYzVtZ2xnbDFPOE1IX3J2Mk5VdWRYakoxZzR3djhFV3JoXzZLY3MweVNlSzBJdUkzSTdPSjRMU3J2aVZRX2wyajV5Tno4WVVHTWNjMXl1Rk81MEl6SDY1SDdkSHJ2Vmw4dURCT1U0eUc5bGJR0gGuAUFVX3lxTE5ZUkdKUUZPbW1RVUk3X3F0bDZQaEFJUWpEalBxRUVlLUItdXlpMTJLMzVnSHhHdmR0T0pvbE5KQzZfc1JBNzdOQVlteC05bXJrbHBPRXpBcVQtdUlUZG9wdEJQWTlkWDFHck9TLTZDdVRjeWZUR2VCeGh4cy01TGNUT0lHajJPZVBWaWhxbnlvT3JKNDVVN2NNQ3NldXEwalRBZlZnSTZkb3Z5S0VzZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4e8f279450e9428ca664903",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T09:47:53+00:00",
+      "last_update": "2026-12-05T09:47:53+00:00",
+      "event": "Four terrorists linked to sectarian target killings held in Karachi: CTD",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ctd",
+        "four",
+        "held",
+        "karachi",
+        "killings",
+        "linked",
+        "sectarian",
+        "target",
+        "terrorists"
+      ],
+      "source_excerpt": "Four terrorists linked to sectarian target killings held in Karachi: CTD",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/four-terrorists-linked-to-sectarian-target-killings-held-in-karachi-ctd",
+          "published_at": "2026-12-05T09:47:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/four-terrorists-linked-to-sectarian-target-killings-held-in-karachi-ctd",
+        "publisher_url": "https://arynews.tv/four-terrorists-linked-to-sectarian-target-killings-held-in-karachi-ctd",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aacc990c1937b7e7d22dd5bf",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T09:45:10+00:00",
+      "last_update": "2026-12-05T09:45:10+00:00",
+      "event": "PCB shifts Quaid-e-Azam Trophy Silver final from Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azam",
+        "final",
+        "from",
+        "lahore",
+        "pcb",
+        "quaid",
+        "shifts",
+        "silver",
+        "trophy"
+      ],
+      "source_excerpt": "PCB shifts Quaid-e-Azam Trophy Silver final from Lahore",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pcb-shifts-quaid-e-azam-trophy-silver-final-from-lahore",
+          "published_at": "2026-12-05T09:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pcb-shifts-quaid-e-azam-trophy-silver-final-from-lahore",
+        "publisher_url": "https://arynews.tv/pcb-shifts-quaid-e-azam-trophy-silver-final-from-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af92be8b04adfc64aff0f06d",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T09:31:54+00:00",
+      "last_update": "2026-12-05T09:31:54+00:00",
+      "event": "Pakistan overhauls economic policymaking system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "economic",
+        "overhauls",
+        "pakistan",
+        "policymaking",
+        "samaa",
+        "system"
+      ],
+      "source_excerpt": "Pakistan overhauls economic policymaking system samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHcycU80Wml2VThwTnRQVm5jYkR4UGlweFViOWI3ZEhYQjY2eGFhWDBIZkhsNUx6OUJ0WnFEbFBLYlBGYWMwVTd2Z3Jqb2tlSW1QUkowRnUwLTZvWkc4ZXBfYk1SY3c4bG9OZlFXd0JYMW0wVzlxRU9LeGs0bnhUdGNnWTlWUQ?oc=5",
+          "published_at": "2026-12-05T09:31:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHcycU80Wml2VThwTnRQVm5jYkR4UGlweFViOWI3ZEhYQjY2eGFhWDBIZkhsNUx6OUJ0WnFEbFBLYlBGYWMwVTd2Z3Jqb2tlSW1QUkowRnUwLTZvWkc4ZXBfYk1SY3c4bG9OZlFXd0JYMW0wVzlxRU9LeGs0bnhUdGNnWTlWUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d60a251b496b14e0aa3ec2e7",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:31:00+00:00",
+      "last_update": "2026-12-05T11:31:00+00:00",
+      "event": "Denis Villeneuve reacts to Florence Pugh's James Bond villain pitch",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "denis",
+        "florence",
+        "geo",
+        "james",
+        "news",
+        "pitch",
+        "pugh",
+        "reacts",
+        "villain",
+        "villeneuve"
+      ],
+      "source_excerpt": "Denis Villeneuve reacts to Florence Pugh's James Bond villain pitch Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjNrd1BFMFZ5RG5zZkxoMHlWWWxPcng2Ump4eC1kbmRYVlYxQi12UXdJUTFaSWlwSHE3S0tPcDhNbVJWX200LWJlUVNsRXJ1TndEbFZOWmV1Wk9SVmk1RTRjdkh5dnJaTXJDMklLQnczbkFSRVVZRmtreEw0SktvdTN3bGlpVlBwUDVQeWk1ZGwyQTduLWJaX1drY1ZDXy1n?oc=5",
+          "published_at": "2026-12-05T11:31:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693954-denis-villeneuve-reacts-to-florence-pughs-james-bond-villain-pitch",
+          "published_at": "2026-12-05T11:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjNrd1BFMFZ5RG5zZkxoMHlWWWxPcng2Ump4eC1kbmRYVlYxQi12UXdJUTFaSWlwSHE3S0tPcDhNbVJWX200LWJlUVNsRXJ1TndEbFZOWmV1Wk9SVmk1RTRjdkh5dnJaTXJDMklLQnczbkFSRVVZRmtreEw0SktvdTN3bGlpVlBwUDVQeWk1ZGwyQTduLWJaX1drY1ZDXy1n?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfbfb93023e7cc8462debc07",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:08:21+00:00",
+      "last_update": "2026-12-05T11:08:21+00:00",
+      "event": "Jane Moore's ex husband Gary Farrow dies as daughter pays tribute to 'PR legend'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "daughter",
+        "dies",
+        "farrow",
+        "gary",
+        "geo",
+        "husband",
+        "jane",
+        "legend",
+        "moore",
+        "news",
+        "pays",
+        "tribute"
+      ],
+      "source_excerpt": "Jane Moore's ex husband Gary Farrow dies as daughter pays tribute to 'PR legend' Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhQmpqN1lrMDRqcHNBcWgzRzlNYzlqVm44SVk4ekpZQXFVWUpJRTAwUkR6WDRQRDF2ZUc3dl9ObjBjcHA4aWl1djNn?oc=5",
+          "published_at": "2026-12-05T11:08:21+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693956-g",
+          "published_at": "2026-12-05T11:08:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhQmpqN1lrMDRqcHNBcWgzRzlNYzlqVm44SVk4ekpZQXFVWUpJRTAwUkR6WDRQRDF2ZUc3dl9ObjBjcHA4aWl1djNn?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aafe7dce35a2caa24097c1df",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T12:28:19+00:00",
+      "last_update": "2026-12-05T12:28:19+00:00",
+      "event": "Bangladesh spinner Aliss Al Islam suspended from international bowling",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aliss",
+        "bangladesh",
+        "bowling",
+        "from",
+        "international",
+        "islam",
+        "samaa",
+        "spinner",
+        "suspended"
+      ],
+      "source_excerpt": "Bangladesh spinner Aliss Al Islam suspended from international bowling samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUxvRkVWNDYwZDg4M3hJUG1XNFhNV3pZZVQ4WC1UY0ZvM3k2V050MC1oRWYxSXhWWkhqUlpXV1ZfaXhxSFBsMVM0NVFPQ0d0UHJoX1d1eGUxYWtfU1J3LTUwd3c3VU5rWTA2UUwwR0FLNnRUOEtsdXJEUEcxZC1wSFJHSVVEdGg1TnczNHhJQ3NQdXhySXhfSDd5Tm9sZGljSFdDWg?oc=5",
+          "published_at": "2026-12-05T12:28:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUxvRkVWNDYwZDg4M3hJUG1XNFhNV3pZZVQ4WC1UY0ZvM3k2V050MC1oRWYxSXhWWkhqUlpXV1ZfaXhxSFBsMVM0NVFPQ0d0UHJoX1d1eGUxYWtfU1J3LTUwd3c3VU5rWTA2UUwwR0FLNnRUOEtsdXJEUEcxZC1wSFJHSVVEdGg1TnczNHhJQ3NQdXhySXhfSDd5Tm9sZGljSFdDWg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "68e05fa6195fd37789080e18",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:17:49+00:00",
+      "last_update": "2026-12-05T11:17:49+00:00",
+      "event": "Houthis attack Saudi Arabia’s Farasan Port with ballistic missile",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "attack",
+        "ballistic",
+        "farasan",
+        "houthis",
+        "missile",
+        "port",
+        "samaa",
+        "saudi",
+        "with"
+      ],
+      "source_excerpt": "Houthis attack Saudi Arabia’s Farasan Port with ballistic missile samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOS1SM2hLXzI1ZEMyZEp2Y242bjVhYXdReFBDT3JJU1l6bnpWY2FuQU04cGV4QmlUZExDUzBWQnBNYkxacy1aNGNDWUdpanVRSDhyclNGSEVUX3JqSU9vbEpvMjZPTUlERWpON1lLaVJiMzJ0ZENaVThrT3h0TXJpX0Ria21uOXQ5M3U4ODB4YVdUNFhMSkt3R1RSbWRCUQ?oc=5",
+          "published_at": "2026-12-05T11:17:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOS1SM2hLXzI1ZEMyZEp2Y242bjVhYXdReFBDT3JJU1l6bnpWY2FuQU04cGV4QmlUZExDUzBWQnBNYkxacy1aNGNDWUdpanVRSDhyclNGSEVUX3JqSU9vbEpvMjZPTUlERWpON1lLaVJiMzJ0ZENaVThrT3h0TXJpX0Ria21uOXQ5M3U4ODB4YVdUNFhMSkt3R1RSbWRCUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b5676048ecdb1d64c1ac42c",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:39:35+00:00",
+      "last_update": "2026-12-05T11:39:35+00:00",
+      "event": "Qatar PM reaffirms Doha's commitment to regional mediation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commitment",
+        "dawn",
+        "doha",
+        "mediation",
+        "qatar",
+        "reaffirms",
+        "regional"
+      ],
+      "source_excerpt": "Qatar PM reaffirms Doha's commitment to regional mediation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTldFUHRlM09kSXhGZjRyUTdnc3JGb3Q5dkwyOWRuTDkydDNxVlBMVGNYNjlQaGJQQlZJYXM4V0duMzFKTGlDT1JuUHlvVDJ0eVFxWmtGRHMxTzhZdWdVNjB3cnlQNzJXM21nNWxsdXJNR3lxLVJ0WU85LUZhaTNWdTBVTHVZS2ItVEZfdjRfb09CMXEyTHc?oc=5",
+          "published_at": "2026-12-05T11:39:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTldFUHRlM09kSXhGZjRyUTdnc3JGb3Q5dkwyOWRuTDkydDNxVlBMVGNYNjlQaGJQQlZJYXM4V0duMzFKTGlDT1JuUHlvVDJ0eVFxWmtGRHMxTzhZdWdVNjB3cnlQNzJXM21nNWxsdXJNR3lxLVJ0WU85LUZhaTNWdTBVTHVZS2ItVEZfdjRfb09CMXEyTHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ac0904dc0d377318b2361b4",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T10:53:40+00:00",
+      "last_update": "2026-12-05T10:53:40+00:00",
+      "event": "Iran will never submit to bullying or coercion, says President Pezeshkian",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bullying",
+        "coercion",
+        "dawn",
+        "iran",
+        "never",
+        "pezeshkian",
+        "president",
+        "says",
+        "submit",
+        "will"
+      ],
+      "source_excerpt": "Iran will never submit to bullying or coercion, says President Pezeshkian Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmZERkpxTDRHNGZNeWxTblRfV2JfOUdHVFlTcVlyTTdzZmwwNTFncXNpTGNEYkgwOTZUemJWVkc2emJzc3dHcllHSkpoUGdGa3ZRV2NyWGxxb0NjcUtOUGxBZlJ2UGJWb2NWemJNUG1JdEdTdHlOZTJGME5VU0U5ODFRbUZESW12X2FiZGFjVUs2ZzBtLXRaalgyUEIwa0U4eFIxWXhGQUJnQQ?oc=5",
+          "published_at": "2026-12-05T10:53:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmZERkpxTDRHNGZNeWxTblRfV2JfOUdHVFlTcVlyTTdzZmwwNTFncXNpTGNEYkgwOTZUemJWVkc2emJzc3dHcllHSkpoUGdGa3ZRV2NyWGxxb0NjcUtOUGxBZlJ2UGJWb2NWemJNUG1JdEdTdHlOZTJGME5VU0U5ODFRbUZESW12X2FiZGFjVUs2ZzBtLXRaalgyUEIwa0U4eFIxWXhGQUJnQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0339a9ef53f9d1b3f6fa106",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T11:25:48+00:00",
+      "last_update": "2026-12-05T11:25:48+00:00",
+      "event": "Equal chances",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chances",
+        "dawn",
+        "equal"
+      ],
+      "source_excerpt": "Equal chances Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Xa0FKSHFXTHFGTFI2OW9IS0drU3ZxNHZqbDIzWTJ4Tm9GckxVZWMzLXNvdHpPMzQ1WXZjME1kX29qejFQSUJsZg?oc=5",
+          "published_at": "2026-12-05T11:25:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Xa0FKSHFXTHFGTFI2OW9IS0drU3ZxNHZqbDIzWTJ4Tm9GckxVZWMzLXNvdHpPMzQ1WXZjME1kX29qejFQSUJsZg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a2b215af7a061fb3e543393",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T12:15:31+00:00",
+      "last_update": "2026-12-05T12:15:31+00:00",
+      "event": "Dar in Qatar for Doha Forum; meets Egypt, Kuwait and Qatar foreign ministers on sidelines",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "24th",
+        "and",
+        "arrived",
+        "attending",
+        "bring",
+        "dar",
+        "deputy",
+        "doha",
+        "egypt",
+        "for",
+        "foreign",
+        "forum",
+        "gathering",
+        "government",
+        "invitation",
+        "ishaq",
+        "kuwait",
+        "meets",
+        "met",
+        "minister",
+        "ministers",
+        "participate",
+        "platform",
+        "prime",
+        "qatar",
+        "qatari",
+        "saturday",
+        "sidelines",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Deputy Prime Minister and Foreign Minister Ishaq Dar on Saturday arrived in Doha to participate in the 24th Doha Forum and met with the foreign ministers of Egypt, Kuwait and Qatar on the sidelines of the gathering. Dar is attending the forum at the Qatari government’s invitation. The platform bring",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-kuwait-and-qatar-foreign-ministers-on-sidelines",
+          "published_at": "2026-12-05T12:15:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-kuwait-and-qatar-foreign-ministers-on-sidelines",
+        "publisher_url": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-kuwait-and-qatar-foreign-ministers-on-sidelines",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "16db60c19db12e5afcfab9da",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T12:18:10+00:00",
+      "last_update": "2026-12-05T12:18:10+00:00",
+      "event": "At least 5 people, including security official, martyred in terrorist attack on Reko Diq mining camp; clearance operation underway: govt",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "and",
+        "attack",
+        "balochistan",
+        "belonging",
+        "camp",
+        "chagai",
+        "civilians",
+        "clearance",
+        "diq",
+        "district",
+        "exchange",
+        "fire",
+        "fitna",
+        "forces",
+        "four",
+        "government",
+        "govt",
+        "including",
+        "least",
+        "martyred",
+        "mining",
+        "official",
+        "operation",
+        "people",
+        "project",
+        "reko",
+        "said",
+        "saturday",
+        "security",
+        "subsequent",
+        "terrorist",
+        "terrorists",
+        "that",
+        "the",
+        "underway",
+        "were"
+      ],
+      "source_excerpt": "The Balochistan government said on Saturday that a security forces official and four civilians were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai district and the subsequent exchange of fire. “Clearance operation by security forces against terrorists belonging to Fitna",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
+          "published_at": "2026-12-05T12:18:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
+        "publisher_url": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3414e1844f478b4d3bc82cc2",
+      "remembered_at": "2026-12-05T12:37:19.149258+00:00",
+      "event_date": "2026-12-05T12:03:28+00:00",
+      "last_update": "2026-12-05T12:03:28+00:00",
+      "event": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agency",
+        "and",
+        "became",
+        "between",
+        "britain",
+        "called",
+        "catastrophic",
+        "chief",
+        "china",
+        "control",
+        "cooperation",
+        "ensure",
+        "evolving",
+        "fast",
+        "for",
+        "head",
+        "her",
+        "humans",
+        "mi6",
+        "only",
+        "peril",
+        "posed",
+        "potentially",
+        "public",
+        "remain",
+        "remarks",
+        "risks",
+        "saturday",
+        "second",
+        "she",
+        "since",
+        "spy",
+        "technology",
+        "the",
+        "warned",
+        "warns",
+        "west"
+      ],
+      "source_excerpt": "The head of Britain’s MI6 spy agency warned on Saturday of the “potentially catastrophic risks” AI posed and called for cooperation between the West and China to ensure humans remain in control of the fast-evolving technology. In only her second public remarks since she became MI6 chief, the head of",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+          "published_at": "2026-12-05T12:03:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+        "publisher_url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-05T03:34:10.502421+00:00"
+  "updated_at": "2026-12-05T12:37:19.149258+00:00"
 }

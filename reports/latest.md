@@ -1,14 +1,15 @@
-# News Hub report - Sat 05 Dec, 08:34 AM PKT
+# News Hub report - Sat 05 Dec, 05:37 PM PKT
 
 ## Collection
-- New items this run: 82 | items in rolling pool: 176
-- Unique story clusters: 149 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 5; unchanged since last analysis: 0
-- Items per outlet: Dawn 14, Investify 12, Geo News 9, The Express Tribune 9, Al Jazeera 6, Dawn Latest 5, Dawn Pakistan 4, Iran International 2, The New York Times 2, GSMArena 2, Gulf News 2, Reuters 1
+- New items this run: 268 | items in rolling pool: 268
+- Unique story clusters: 236 (duplicates merged: 32)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Geo News 28, Al Jazeera 15, ARY News 14, Dawn 11, ProPakistani 10, TechJuice 10, The Current 7, samaa tv 6, Dawn Latest 6, Dunya News 5, Wired 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERNOR RULE & BUSHRA BIBI MEDICAL REPORT | https://www.youtube.com/watch?v=C4k3IxL_zQQ
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,18 +25,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Al Jazeera India Public Affairs | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-- Indian outlets blocked this run: 2 items
+### Trump Names Michael Waltz As New White House Press Secretary  [NORMAL]
+- Poster: ڈونلڈ ٹرمپ نے مائیکل والٹز کو وائٹ ہاؤس کا پریس سیکریٹری مقرر کر دیا / Trump Appoints Michael Waltz As White House Press Secretary | category us_politics
+- Alternative headline: Donald Trump Appoints Mike Waltz To Serve As White House Spokesman
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNPeWlULU9iWXZodG9MUXpleXU5eWIwcnA1UWQwUC1UUDU2WXJ4Nm1QXzBoVks3c2VremRHbzhTeTIwNHE5VHMxVV96aGxIeU9kc2ozLURuYnI4TzRZSFJPSVp0ZnNSbVY2ck1YTW5lRnlHdlhkTnVQZVloTU9nMDVtZFdzYUF4SDg0aDR0SXRoWmxJcEE?oc=5
+- Supporting coverage: BBC World, samaa tv
+- Keywords: Michael Waltz, Donald Trump, White House, Press Secretary, US Politics | hashtags: #Trump #WhiteHouse #MikeWaltz #USPolitics
+- Scheduled: Sat 05 Dec, 05:37 PM PKT
+- Caption:
+```
+Donald Trump has appointed Michael Waltz to serve as the new White House press secretary.
+
+US President Donald Trump has named Michael Waltz as the new White House press secretary. The high-profile appointment brings Waltz into the frontline role of leading the administration's communications and daily interactions with the media from Washington.
+
+امریکی صدر ڈونلڈ ٹرمپ نے مائیکل والٹز کو وائٹ ہاؤس کا نیا پریس سیکریٹری مقرر کر دیا ہے۔ وہ اب امریکی انتظامیہ کے ترجمان کے فرائض انجام دیں گے اور میڈیا کو بریفنگ فراہم کریں گے۔
+
+First reported by samaa tv; also reported by BBC World
+
+#Trump #WhiteHouse #MikeWaltz #USPolitics
+```
+
+### Two Dead In Karachi As First Spell Of Winter Rainfall Hits City  [NORMAL]
+- Poster: کراچی میں موسم سرما کی پہلی بارش، مختلف حادثات میں 2 افراد جاں بحق / Two Killed In Karachi Following First Winter Rain Spell | category disaster
+- Alternative headline: Karachi Rain Leaves Two Dead During Initial Winter Showers
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUVF0eXd2VGdRZnQxM2lGZ095VE9VN2Z5bFdWRG1qTkcySVlvTmhZQzRfSWc1ZC1yWTUxcVRjYk5JMHlNdW9rUg?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Karachi rain, Karachi winter rain, rain casualties, Sindh weather | hashtags: #KarachiRain #KarachiWeather #WinterRain #Pakistan
+- Scheduled: Sat 05 Dec, 05:47 PM PKT
+- Caption:
+```
+At least two people have died in Karachi following the first spell of winter rains across the port city.
+
+At least two people lost their lives in Karachi as the port city experienced its first spell of winter rainfall. The showers disrupted daily life across several areas, causing localized inundation and fatal incidents reported during the downpour.
+
+کراچی میں موسم سرما کی پہلی بارش کے نتیجے میں کم از کم دو افراد جاں بحق ہو گئے۔ بارش کے باعث شہر کے مختلف علاقوں میں روزمرہ معمولات متاثر ہوئے اور حادثات پیش آئے۔
+
+First reported by Dawn
+
+#KarachiRain #KarachiWeather #WinterRain #Pakistan
+```
+
+### Pakistani Netflix Series 'Jo Bachay Hain Sang Samait Lo' Sparks Mixed Public Reaction  [NORMAL]
+- Poster: نیٹ فلکس پر پہلی پاکستانی سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ پر ملا جلا ردعمل / Mixed Reaction To Pakistan's First Netflix Original Series | category lifestyle
+- Alternative headline: Viewers Divided Over Pakistan's First Netflix Original Show
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxOSExJbkpaYUVoRm1iNFV2OXlvaGFhRGFyZlFkN05kVi1iWUY1c3JqdkxiczdiOHQzOVdWa0xuNGZtbEVpNG9Ba3hqbHFwR0VJTUdaaE5yRmo3SFNXQ05CMGowNHY0SkluRFVidHFDWDJ1aWdhYzlkazFGanY3YUxuOGY1Tmg0R1pIRllTMmxfY2MtcjBBTFcxLWNMV3paNmZxd3pkdzNPc1VybmdoQmI2WndoVnJoSmdZMTNuV3BWc2h0TmxOendVWXg4T0xrQQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Jo Bachay Hain Sang Samait Lo, Netflix Pakistan, Pakistani drama, Netflix original | hashtags: #JoBachayHainSangSamaitLo #Netflix #PakistaniDrama #Entertainment
+- Scheduled: Sat 05 Dec, 05:57 PM PKT
+- Caption:
+```
+Internet users have shared divided opinions on Pakistan's first-ever Netflix original series, 'Jo Bachay Hain Sang Samait Lo'.
+
+Netizens have voiced mixed reactions to Pakistan's inaugural Netflix original series, 'Jo Bachay Hain Sang Samait Lo'. While many viewers praised the high-profile cast and scale of the production, others offered critical perspectives regarding its adaptation and pacing.
+
+نیٹ فلکس کی پہلی پاکستانی اوریجنل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ پر شائقین کی جانب سے ملا جلا ردعمل سامنے آیا ہے، جہاں ناظرین نے کاسٹ کی تعریف بھی کی اور تنقید بھی کی۔
+
+First reported by Dawn
+
+#JoBachayHainSangSamaitLo #Netflix #PakistaniDrama #Entertainment
+```
+
+### Rain Washes Out Pakistan England U19 Match Despite Huzaifa And Hasnain Fifties  [NORMAL]
+- Poster: راولپنڈی: بارش کے باعث پاکستان اور انگلینڈ انڈر 19 کا پہلا میچ منسوخ / Rain Forces Abandonment Of Pakistan Vs England U19 Clash | category sports
+- Alternative headline: Pakistan U19 Versus England U19 Opening One-Day Abandoned Due To Rain
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england
+- Supporting coverage: ProPakistani, ARY News
+- Keywords: Pakistan U19 vs England U19, Huzaifa Ahsan, Hasnain Abbas Dar, Rawalpindi Cricket Stadium, youth cricket | hashtags: #PakistanCricket #U19Cricket #PakvsEng #CricketNews
+- Scheduled: Sat 05 Dec, 06:07 PM PKT
+- Caption:
+```
+Persistent rain in Rawalpindi forced the abandonment of the first youth one-day international between Pakistan U19 and England U19.
+
+Unbroken half-centuries from Huzaifa Ahsan and Hasnain Abbas Dar went in vain as the opening youth one-day match between Pakistan U19 and England U19 was abandoned due to rain in Rawalpindi. Pakistan had reached 239 for four in 40 overs.
+
+راولپنڈی میں بارش کے باعث پاکستان انڈر 19 اور انگلینڈ انڈر 19 کے درمیان پہلا ایک روزہ میچ منسوخ ہو گیا۔ میچ روکے جانے سے قبل پاکستان نے 40 اوورز میں 239 رنز بنائے تھے۔
+
+First reported by ARY News; also reported by ProPakistani
+
+#PakistanCricket #U19Cricket #PakvsEng #CricketNews
+```
+
+### Pakistan UN Envoy Calls For Developing Nations' Greater Role In Global Bodies  [NORMAL]
+- Poster: عالمی مالیاتی اداروں اور سلامتی کونسل میں ترقی پذیر ممالک کو نمائندگی دی جائے: پاکستان / Pakistan Demands Equal Voting Representation For Developing Nations In Global Bodies | category world
+- Alternative headline: Islamabad Urges Realignment Of Voting Powers In Global Institutions At New York Event
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions
+- Supporting coverage: Dawn Latest, Dawn
+- Keywords: Pakistan UN envoy, Syed Haider Shah, UNSC reform, global governance, developing nations | hashtags: #Pakistan #UnitedNations #UNSC #GlobalGovernance
+- Scheduled: Sat 05 Dec, 06:17 PM PKT
+- Caption:
+```
+Pakistan's UN Ambassador Syed Haider Shah has demanded a realignment of global governance to give developing countries a stronger decision-making role.
+
+Speaking in New York, Pakistan's Permanent Representative to the UN, Ambassador Syed Haider Shah, urged reforms across international institutions to reflect modern economic realities. He advocated expanding UNSC non-permanent seats for developing countries while opposing new permanent seats.
+
+اقوام متحدہ میں پاکستان کے مستقل مندوب سفیر سید حیدر شاہ نے نیویارک میں خطاب کرتے ہوئے کہا کہ بین الاقوامی اداروں اور سلامتی کونسل میں ترقی پذیر ممالک کو وسیع نمائندگی اور ووٹنگ کے مساوی حقوق ملنے چاہئیں۔
+
+First reported by Dawn Latest
+
+#Pakistan #UnitedNations #UNSC #GlobalGovernance
+```
+
+### Tragic Blaze In China Expressway Tunnel Leaves 26 Motorists Dead  [NORMAL]
+- Poster: چین: ایکسپریس وے سرنگ میں خوفناک آتشزدگی، 26 مسافر جھلس کر ہلاک / Expressway Tunnel Fire In China Kills 26 Trapped Motorists | category disaster
+- Alternative headline: China Expressway Tunnel Fire Kills 26 Trapped Drivers And Passengers
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RkFxVGJnQVMwNVlsTVpGazdqVWhBcDY0U3hmRHp3ejR2ZFRwZVcwVGZXMlZoUU9CajMtT3hDeTloNnR2eHBjeA?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: China tunnel blaze, China expressway fire, highway disaster, motorists killed | hashtags: #China #Disaster #TunnelFire #WorldNews
+- Scheduled: Sat 05 Dec, 06:27 PM PKT
+- Caption:
+```
+A massive fire inside an expressway tunnel in China has claimed the lives of 26 trapped motorists.
+
+At least 26 motorists were killed after being trapped in a severe fire that broke out inside an expressway tunnel in China. Emergency services responded to the scene as flames engulfed multiple vehicles inside the infrastructure corridor.
+
+چین میں ایک ایکسپریس وے سرنگ کے اندر اچانک خوفناک آگ بھڑک اٹھنے سے 26 مسافر سرنگ میں پھنس کر جاں بحق ہو گئے۔ امدادی ٹیموں نے موقع پر پہنچ کر کارروائیاں شروع کیں۔
+
+First reported by Dawn
+
+#China #Disaster #TunnelFire #WorldNews
+```
+
+- Indian outlets blocked this run: 6 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -132,16 +278,18 @@
 - [published] promo | [YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMEN | Fri 04 Dec, 10:37 AM PKT
 - [failed] normal | Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Drama | Fri 04 Dec, 11:27 AM PKT
 - [published] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
-- [queued] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
+- [published] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
+- [queued] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
+- [queued] normal | Trump Names Michael Waltz As New White House Press Secretary | Sat 05 Dec, 05:37 PM PKT
+- [queued] normal | Two Dead In Karachi As First Spell Of Winter Rainfall Hits City | Sat 05 Dec, 05:47 PM PKT
+- [queued] normal | Pakistani Netflix Series 'Jo Bachay Hain Sang Samait Lo' Sparks Mixed  | Sat 05 Dec, 05:57 PM PKT
+- [queued] normal | Rain Washes Out Pakistan England U19 Match Despite Huzaifa And Hasnain | Sat 05 Dec, 06:07 PM PKT
+- [queued] normal | Pakistan UN Envoy Calls For Developing Nations' Greater Role In Global | Sat 05 Dec, 06:17 PM PKT
+- [queued] normal | Tragic Blaze In China Expressway Tunnel Leaves 26 Motorists Dead | Sat 05 Dec, 06:27 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTERNAL CHAOS & MARYAM NAWAZ’S SMOG DRAMA'.
+- Published '[YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & IMRAN KHAN’S SILENCE'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 11325 | output tokens: 2790
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 2 | prompt tokens: 7630 | output tokens: 3683
+- Errors: 0
