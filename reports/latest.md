@@ -1,15 +1,14 @@
-# News Hub report - Sat 05 Dec, 02:59 AM PKT
+# News Hub report - Sat 05 Dec, 08:34 AM PKT
 
 ## Collection
-- New items this run: 130 | items in rolling pool: 134
-- Unique story clusters: 126 (duplicates merged: 8)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: Al Jazeera 19, Pakistan Today 15, Geo News 14, The Express Tribune 14, ARY News 7, BBC World 6, UrduPoint 5, Ars Technica 5, Jang Urdu 4, samaa tv 3, BBC Business 3, Iran International 2
+- New items this run: 82 | items in rolling pool: 176
+- Unique story clusters: 149 (duplicates merged: 27)
+- Clusters dropped as already published/queued: 5; unchanged since last analysis: 0
+- Items per outlet: Dawn 14, Investify 12, Geo News 9, The Express Tribune 9, Al Jazeera 6, Dawn Latest 5, Dawn Pakistan 4, Iran International 2, The New York Times 2, GSMArena 2, Gulf News 2, Reuters 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & IMRAN KHAN’S SILENCE | https://www.youtube.com/watch?v=cV6sgIXTlH0
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,10 +32,10 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -132,27 +131,17 @@
 - [published] promo | [YouTube] IMRAN KHAN REFUSES TO BACK DOWN! WHY DOES THE ESTABLISHMENT  | Fri 04 Dec, 10:37 AM PKT
 - [published] promo | [YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMEN | Fri 04 Dec, 10:37 AM PKT
 - [failed] normal | Filmmaker Hansal Mehta Responds to FWICE Demand to Ban Pakistani Drama | Fri 04 Dec, 11:27 AM PKT
-- [queued] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
+- [published] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
 - [queued] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] NAWAZ SHARIF’S CAR STORY! PPP BLOCKS CONSTITUTIONAL AMENDMENT? IMRAN KHAN BECOMES THE KEY'.
+- Published '[YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTERNAL CHAOS & MARYAM NAWAZ’S SMOG DRAMA'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 223 | output tokens: 51
-- Errors: 6
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 3 | prompt tokens: 11325 | output tokens: 2790
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapi

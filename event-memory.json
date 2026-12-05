@@ -228071,7 +228071,1499 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "456601cf9af6d10de45ba9bd",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-04T21:28:18+00:00",
+      "last_update": "2026-12-05T03:27:02+00:00",
+      "event": "Militants attack Reko Diq project, take several people hostage, including foreigners",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "diq",
+        "foreigners",
+        "geo",
+        "hostage",
+        "including",
+        "militants",
+        "news",
+        "people",
+        "project",
+        "reko",
+        "several",
+        "take"
+      ],
+      "source_excerpt": "Militants attack Reko Diq project, take several people hostage, including foreigners Geo News",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+          "published_at": "2026-12-04T21:28:18+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMFU4bW5WalFOeUF4ZjlnZy0ydmVDb2xMM29ZS1VMTHN1U2ZUQUJTbHdDWEFoS2VET1hMRUdoOTJlUE9rQVFJajNacGE1TU1jTGpaQzZxd0FmOGI2RU5RSnRzWWVfNTVWb185T2RzTUtsNHd0dnB4N2FJMnoyNVZlVUlZUElJXzVDRVR1SUhtYVZadG9EWktLM01zVXB1RTg?oc=5",
+          "published_at": "2026-12-05T02:31:23+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWhlZ2lrT2loekFfQnJKdVRIUVpXc1h2R1NjcmdLeXgyMkEzdjVoOExrWERRaFd6dHE5dGNGT1hyVDhOdnNXV24wMFAyOWJyaUFod0RmYmF6aGs5YlgzdzAzNHd6cHBwd2M0Q1NQckxEbGNTSU5wb1EweEpKTFpTcl81am9BNFI1NjV6cTViV0FWRzlVX1gxRWdaZmFXQ3lDZzZEN2pONlB6WDg1V3BnMlpLSmVkUQ?oc=5",
+          "published_at": "2026-12-05T02:46:35+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdWRNc2NXUnhTM2hGMHJuT1hvaVFLOXJCaUhjM0p2MHZtcXdqLWRRaTNiVkRIX0VpNFlKUHlPeXpiUENkcmx3TUN3X3A5RjZfYUpHQmotZW9vbloyclZJQlRLOUpYS05fQXR5V1FiMUtWNTdjNUVzS28ydGZGSzU1Qmh1cl9kUXFkVEsxWkRSczVGZmczYnJXQUpkaHB4UWo5Um1ZZ3NTRHpYeFZwWTByZG9WYVNEV1RxeHhz?oc=5",
+          "published_at": "2026-12-05T02:57:48+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRVVncmYta2NCTmIxQlYwdlA5dXFVeXVWUTF0Y25hTXlZQ2sxaHJXOXM2ZjZGbUdkQTRmbmoxTmtuWjMzOG5XdFlOWExZcVhMNEZId2RNeWJubUhQX0VxWTlRQjVTVHJ2V3owUnp0QWpmX0tSMG9tZE5UWFFlSjFyaDRwNlVpeXNGeFJJcmMwUFloUFo1a3NsT1BWbXNvZw?oc=5",
+          "published_at": "2026-12-05T03:27:02+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
+          "published_at": "2026-12-05T03:27:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMFU4bW5WalFOeUF4ZjlnZy0ydmVDb2xMM29ZS1VMTHN1U2ZUQUJTbHdDWEFoS2VET1hMRUdoOTJlUE9rQVFJajNacGE1TU1jTGpaQzZxd0FmOGI2RU5RSnRzWWVfNTVWb185T2RzTUtsNHd0dnB4N2FJMnoyNVZlVUlZUElJXzVDRVR1SUhtYVZadG9EWktLM01zVXB1RTg?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "87571e43ef56109c02149d4e",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T00:45:25+00:00",
+      "last_update": "2026-12-05T02:59:13+00:00",
+      "event": "US F-16 likely shot down by Iran near Strait of Hormuz, pilot rescued by drone boat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "135",
+        "2026",
+        "air",
+        "amid",
+        "april",
+        "before",
+        "boat",
+        "comment",
+        "corsair",
+        "declines",
+        "down",
+        "drone",
+        "during",
+        "epic",
+        "falcon",
+        "fighting",
+        "force",
+        "from",
+        "fury",
+        "hormuz",
+        "iran",
+        "likely",
+        "location",
+        "mission",
+        "near",
+        "operation",
+        "pilot",
+        "recovery",
+        "refuels",
+        "rescued",
+        "reuterspilot",
+        "saronic",
+        "shot",
+        "strait",
+        "stratotanker",
+        "supporting",
+        "tehran",
+        "the",
+        "undisclosed",
+        "usaf",
+        "war"
+      ],
+      "source_excerpt": "A US Air Force F-16 Fighting Falcon refuels from a KC-135 Stratotanker during a mission supporting Operation Epic Fury amid the Iran war at an undisclosed location, April 2, 2026. —ReutersPilot rescued by Saronic Corsair drone boat before USAF recovery.US declines comment as Tehran...",
+      "sources": [
+        {
+          "name": "Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kRXcycHZldmVFOEI0RHBmVWJHeFdJeWpPU2tEdG4zVDdSLWtzNlRDcjhQOUpWeXl1LTIxT1NRZDJUTS1KUUxpNjhweXNhd2RkMlE?oc=5",
+          "published_at": "2026-12-05T00:45:25+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693907-us-f-16-likely-shot-down-by-iran-near-hormuz-pilot-rescued-by-drone-boat",
+          "published_at": "2026-12-05T01:03:18+00:00"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFFuWTd3VGRqVUt0S292RERmTzNXOUp5VFJTcm5TWlhseEY3NWY5VHJkNjFJX0tOR0VlVjgwVGdrTVlpalY1S3NYQTA2NDBHQ1Zmc2xGUXVtU0FPMngxVkVtbUJXYldZa3V1MkpVYnRRZE9heXRQdTB1NFlFY3lBQm5HYnB0MXN0dkRsMtIBjAFBVV95cUxPcVBNVEFPNnliZHloWTNXd1pabGtZb2w0ZWRPdGRwV1g3emRyWkVCS1htdHd0YV94NV9QNnZoYmlWTWgxYU4tUkY5RlZRNnFxaktkSExrX0hoQWJPaW85ekl6Rm1ralpFb3BlbkRUVjA4WGNFa3ROc2NQS0F3M2dYWjU4TjA2TnJPM2x4aw?oc=5",
+          "published_at": "2026-12-05T01:25:22+00:00"
+        },
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzE1RTMxUGNyWnJtRU1VZzlOR0l6SlJBY3pIbEgxSWZPV2pKRnFYaHc5WjVIZGJCWGdQTWpJWTVId3Fld2h6cHFyNHljVUxRckI0OWw4LTFLem0xZzBFZ2QzanJGUjg1NmlZM0tqM2ZaRWtqMm5LNjF0RnpETEFGWG1LNHFrWE9mSEFrRlUxVGNBT1ZfTTJibVln?oc=5",
+          "published_at": "2026-12-05T01:45:43+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
+          "published_at": "2026-12-05T02:21:17+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+          "published_at": "2026-12-05T02:24:36+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
+          "published_at": "2026-12-05T02:59:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693907-us-f-16-likely-shot-down-by-iran-near-hormuz-pilot-rescued-by-drone-boat",
+        "publisher_url": "https://www.geo.tv/latest/693907-us-f-16-likely-shot-down-by-iran-near-hormuz-pilot-rescued-by-drone-boat",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d02524906d755f98a0ae7b76",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-04T19:46:28+00:00",
+      "last_update": "2026-12-04T21:35:44+00:00",
+      "event": "Ex-Trump adviser John Bolton jailed for six months over mishandling classified records",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "adviser",
+        "arrives",
+        "bolton",
+        "classified",
+        "court",
+        "december",
+        "district",
+        "for",
+        "former",
+        "greenbelt",
+        "guilty",
+        "his",
+        "house",
+        "information",
+        "jailed",
+        "john",
+        "maryland",
+        "mishandling",
+        "months",
+        "national",
+        "over",
+        "pleaded",
+        "records",
+        "retaining",
+        "reutersbolton",
+        "security",
+        "sentencing",
+        "six",
+        "the",
+        "trump",
+        "unlawfully",
+        "white"
+      ],
+      "source_excerpt": "Former White House national security adviser John Bolton arrives for his sentencing for mishandling classified information, at US District Court for the District of Maryland in Greenbelt, Maryland, US, December 4, 2026. — ReutersBolton pleaded guilty to unlawfully retaining national...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693891-former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+          "published_at": "2026-12-04T19:46:28+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+          "published_at": "2026-12-04T19:53:03+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T20:13:49+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T21:35:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693891-former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+        "publisher_url": "https://www.geo.tv/latest/693891-former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ac094943544d4d1bf7f5d29",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:03:45+00:00",
+      "last_update": "2026-12-05T03:03:45+00:00",
+      "event": "FAO adds Pakistan to its ‘Global Emergency and Resilience Appeal’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "adds",
+        "agriculture",
+        "and",
+        "annual",
+        "appeal",
+        "community",
+        "emergency",
+        "fao",
+        "food",
+        "for",
+        "from",
+        "funds",
+        "global",
+        "has",
+        "humanitaria",
+        "included",
+        "international",
+        "islamabad",
+        "its",
+        "livelihoods",
+        "nations",
+        "organisation",
+        "pakistan",
+        "production",
+        "protect",
+        "reduce",
+        "resilience",
+        "restore",
+        "second",
+        "seeking",
+        "sustain",
+        "the",
+        "united"
+      ],
+      "source_excerpt": "ISLAMABAD: The Food and Agriculture Organisation (FAO) of the United Nations has included Pakistan in its second annual ‘Global Emergency and Resilience Appeal for 2027’, seeking funds from the international community to protect and restore food production, sustain livelihoods and reduce humanitaria",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049087/fao-adds-pakistan-to-its-global-emergency-and-resilience-appeal",
+          "published_at": "2026-12-05T03:03:45+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2hnclNrcFVDczhvWjM0SVd0d3N1ci04aHJxWUFrYnM4ckt6ZC1GMVZmWlN3dkQtNmgxRmxOeW9CN3pNU3hEa1lvMFZzNHg0ZlFoZkxrUUxwWWNFRTFnc3hRQzR2ajdrY2FjS2ljQVBrcnZsR3BpR3hFQ1Ewc01qRHIzU2RRd0NxTmVwbFlyY2d2TGUzcHk4Y1pqTG1adw?oc=5",
+          "published_at": "2026-12-05T03:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049087/fao-adds-pakistan-to-its-global-emergency-and-resilience-appeal",
+        "publisher_url": "https://www.dawn.com/news/2049087/fao-adds-pakistan-to-its-global-emergency-and-resilience-appeal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfd4a1ac03fb5151fa1246f7",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T00:37:15+00:00",
+      "last_update": "2026-12-05T01:46:43+00:00",
+      "event": "Cartoon: 5 December, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "cartoon",
+        "dawn",
+        "december"
+      ],
+      "source_excerpt": "Cartoon: 5 December, 2026 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0a0xvTFdnUEFmMTdDRHgtbUJCX0FQeFBqTG5Ecy1oa3hsZElVTkxaYXU0YzZONjlXc3ZoLTQyMHd2a3lnWWlDWXI0aHVRU3Bna1RvdDRPUWZaTEUxb054Zl8xR2xBdnla?oc=5",
+          "published_at": "2026-12-05T00:37:15+00:00"
+        },
+        {
+          "name": "Critical Threats",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxYzFCLXNXZlZIMTZtOHRza3JFN3dyYjVQMEpRallOZ1RNTzQtNjA4Qjh3a2xFLUpDYlBGTUZyTVpjN0xHMVI3M2VWVjB0SmxrNGZxQzdGWmc0cVFsM1plYXdNX1MwN3ZXWWppVnZqRUo4ZU5wTWJB?oc=5",
+          "published_at": "2026-12-05T01:46:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0a0xvTFdnUEFmMTdDRHgtbUJCX0FQeFBqTG5Ecy1oa3hsZElVTkxaYXU0YzZONjlXc3ZoLTQyMHd2a3lnWWlDWXI0aHVRU3Bna1RvdDRPUWZaTEUxb054Zl8xR2xBdnla?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba33fe6d8950f6669400e4f9",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-04T21:07:26+00:00",
+      "last_update": "2026-12-05T02:09:57+00:00",
+      "event": "PM renews offer to host US-Iran talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "host",
+        "iran",
+        "offer",
+        "renews",
+        "talks",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM renews offer to host US-Iran talks The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGdmUmh6R2M5VGpuSXJXRWh5Rk1sSGkzUENibWdGQUJMWXJhZ1NUVW9wamZuUkRKT3ZlNWc2U1pwWi0zOFAteW9qX0hvR05YOXFYWENDQzkwY0J2ckgyVFJtOWhjSEZjd2RZNE1IVXdnNmJyM0VsaU9CT0UtUzNxSzAzdVRxTDhmalNpdEQzUUJaZzVkaFNfUmZFbENWTW1hUWFmbWlmSDdwVWd1WkRnZWNaT29DbmwtOWZTNVVPNlk2MlZl?oc=5",
+          "published_at": "2026-12-04T21:07:26+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ralBfMndDSW05OTJCZ3JRdERSd3dEcV9KRzU0ZEhobTZtbW45dkItckMyM20tc0pUQ1BfS1JxbDVkQTlCMVVhVTJGdHdmdVBOMDBUbUhJYzdHMGx6X2lNUlhkYU90UzQwWVJib0EyS1JXdVJJWVh3ZVA1M2dQdHPSAYcBQVVfeXFMUDZLUVdhcFJmOUd5VzBEa3FyX2ozSHdnOGoydU9vMVlnemFXUEFxMHNlTUJVOURjeWw3bnEzMTZMSmFac1ZRVWdPbC1yRjNHX0RLZ01DR3dOcnQ4UTlmWmNGZXllbkdMZ3RDTHJSUVRrWm5VMXpkRk9jMjBadnVJbDh0cmp0Zkww?oc=5",
+          "published_at": "2026-12-05T02:09:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ralBfMndDSW05OTJCZ3JRdERSd3dEcV9KRzU0ZEhobTZtbW45dkItckMyM20tc0pUQ1BfS1JxbDVkQTlCMVVhVTJGdHdmdVBOMDBUbUhJYzdHMGx6X2lNUlhkYU90UzQwWVJib0EyS1JXdVJJWVh3ZVA1M2dQdHPSAYcBQVVfeXFMUDZLUVdhcFJmOUd5VzBEa3FyX2ozSHdnOGoydU9vMVlnemFXUEFxMHNlTUJVOURjeWw3bnEzMTZMSmFac1ZRVWdPbC1yRjNHX0RLZ01DR3dOcnQ4UTlmWmNGZXllbkdMZ3RDTHJSUVRrWm5VMXpkRk9jMjBadnVJbDh0cmp0Zkww?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "532dedccf2fcb45dcad05a3f",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:08:15+00:00",
+      "last_update": "2026-12-05T03:08:15+00:00",
+      "event": "Auto part vendors decry gift scheme misuse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "auto",
+        "dawn",
+        "decry",
+        "gift",
+        "misuse",
+        "part",
+        "scheme",
+        "vendors"
+      ],
+      "source_excerpt": "Auto part vendors decry gift scheme misuse Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhqUWdJNkFqa3BURVJhX3VUTXZrVmhwRUp5LUVfS09ROGJhR3BzdzYtVTIzd3JROTFwSU9nSW5LdFZWU2tjNEJJVHp5aXVyLV9UR1I4X3F5NFVvamE2VWRSTENFZ21YYjVhcUpJYWRHRWJDdzA0Zlp0a3FMellveUtn?oc=5",
+          "published_at": "2026-12-05T03:08:15+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049149/auto-part-vendors-decry-gift-scheme-misuse",
+          "published_at": "2026-12-05T03:08:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhqUWdJNkFqa3BURVJhX3VUTXZrVmhwRUp5LUVfS09ROGJhR3BzdzYtVTIzd3JROTFwSU9nSW5LdFZWU2tjNEJJVHp5aXVyLV9UR1I4X3F5NFVvamE2VWRSTENFZ21YYjVhcUpJYWRHRWJDdzA0Zlp0a3FMellveUtn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb06b93300227be655bd30f2",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:07:39+00:00",
+      "last_update": "2026-12-05T02:07:39+00:00",
+      "event": "Pakistan walks tightrope over Saudi deployment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deployment",
+        "express",
+        "over",
+        "pakistan",
+        "saudi",
+        "the",
+        "tightrope",
+        "tribune",
+        "walks"
+      ],
+      "source_excerpt": "Pakistan walks tightrope over Saudi deployment The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RURVFzeWlGLXMzQ1RLR0wtQUhjeGNZd0lLelpJYWlhZEMtTWw1ZmxnUVl0UEI1a3NvaTFqQlJaMXRmWmJoZGRFWGw1bXF5aWctR0l0MjhJV1F3bUhLa0Zyak5SWE9OVWRQT2NoQ2pYVEpSZGNrTTIyQ05wbkh3Q0RTWk95TmpsbWRR0gGTAUFVX3lxTE4zRTFDRGs0emo0QjNJelJlek5nakxjUWhTYUt0OHFMdW5RX2Z4dzVIMXBCS2dMYndyVmVQQnF3X05fNU5SMnNPRExxTW8xUjluR2FILUpnSVRPbjduemRjU2dnbmRoU0Z1elhoeXFsQW9JNmJFYUxUNDVxQ05EY1JZYW0ydkxqZDUzcElBZ0JkUUQwUQ?oc=5",
+          "published_at": "2026-12-05T02:07:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RURVFzeWlGLXMzQ1RLR0wtQUhjeGNZd0lLelpJYWlhZEMtTWw1ZmxnUVl0UEI1a3NvaTFqQlJaMXRmWmJoZGRFWGw1bXF5aWctR0l0MjhJV1F3bUhLa0Zyak5SWE9OVWRQT2NoQ2pYVEpSZGNrTTIyQ05wbkh3Q0RTWk95TmpsbWRR0gGTAUFVX3lxTE4zRTFDRGs0emo0QjNJelJlek5nakxjUWhTYUt0OHFMdW5RX2Z4dzVIMXBCS2dMYndyVmVQQnF3X05fNU5SMnNPRExxTW8xUjluR2FILUpnSVRPbjduemRjU2dnbmRoU0Z1elhoeXFsQW9JNmJFYUxUNDVxQ05EY1JZYW0ydkxqZDUzcElBZ0JkUUQwUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84400f727b661c060931ad07",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:03:45+00:00",
+      "last_update": "2026-12-05T02:03:45+00:00",
+      "event": "Pakistan, Russian varsity sign MoU",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "mou",
+        "pakistan",
+        "russian",
+        "sign",
+        "the",
+        "tribune",
+        "varsity"
+      ],
+      "source_excerpt": "Pakistan, Russian varsity sign MoU The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oeVFjckkzTHJ1TXU0UVFfRVlYMEJNbEVrX2loYmdFS2FFQmxsUEUzb3N2cm1tbTFidHE2MV90c29DTmNmVmcyOHUyQ1JjUnp6VkVDcENSMk1peDdIWjRUMDZYN1Z3VkRsY2ZJY0JuZnR5MXFQSDlHOXZR0gGCAUFVX3lxTE1aSjBNVk1FWTY5WHFZYk1YR2lRTVBQYUtrSHEySDBCOWhOcnZnLXNWb1NGbDJIdFdKZ0swYzc2dGxpaUlYZHFNUk44QjBnNzJFRWZwalV4YjhrMHU3RE9xY1hxNDJTR3Atclh5TUZZbDdrdWxoSTVMS3E2MXpldXlRTVE?oc=5",
+          "published_at": "2026-12-05T02:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oeVFjckkzTHJ1TXU0UVFfRVlYMEJNbEVrX2loYmdFS2FFQmxsUEUzb3N2cm1tbTFidHE2MV90c29DTmNmVmcyOHUyQ1JjUnp6VkVDcENSMk1peDdIWjRUMDZYN1Z3VkRsY2ZJY0JuZnR5MXFQSDlHOXZR0gGCAUFVX3lxTE1aSjBNVk1FWTY5WHFZYk1YR2lRTVBQYUtrSHEySDBCOWhOcnZnLXNWb1NGbDJIdFdKZ0swYzc2dGxpaUlYZHFNUk44QjBnNzJFRWZwalV4YjhrMHU3RE9xY1hxNDJTR3Atclh5TUZZbDdrdWxoSTVMS3E2MXpldXlRTVE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "74fd0610f532eaade5427ca4",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T01:10:17+00:00",
+      "last_update": "2026-12-05T01:10:17+00:00",
+      "event": "Balochistan bans public from hazard zones",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "bans",
+        "express",
+        "from",
+        "hazard",
+        "public",
+        "the",
+        "tribune",
+        "zones"
+      ],
+      "source_excerpt": "Balochistan bans public from hazard zones The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnBIWk1mam1CNm1FQVBrWEljd3ZlSkdISk1vS0E4dE5BMEV6aXBXZENBaERJYW1nZERldUd4allLSVF5aExIbFJBQ3h6TmMtMWVPOEswYnFYQkloU2NJZzhCVmFSdlZiTzdkQzZtQnZCYnA0ZjduS3FQalpnU3VKLTR5Ym_SAYwBQVVfeXFMTU16S3hqa0Z1YXBQSkN4Y3FwMlZ1Uloya0lFQmdwc1cwZDhobFNXT3BXMGMyYjZJYmNWMWRqSzhteWlFS1hhVmNCMVpOc1AwVERSN1VwQWZGVFpSSmZxdnVXLUxCMjdkSVR4Z2FuYjRiWDVLVDlGMnJXUkZ4RXJvaVJmRGc4Z00yUFRQcnU?oc=5",
+          "published_at": "2026-12-05T01:10:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnBIWk1mam1CNm1FQVBrWEljd3ZlSkdISk1vS0E4dE5BMEV6aXBXZENBaERJYW1nZERldUd4allLSVF5aExIbFJBQ3h6TmMtMWVPOEswYnFYQkloU2NJZzhCVmFSdlZiTzdkQzZtQnZCYnA0ZjduS3FQalpnU3VKLTR5Ym_SAYwBQVVfeXFMTU16S3hqa0Z1YXBQSkN4Y3FwMlZ1Uloya0lFQmdwc1cwZDhobFNXT3BXMGMyYjZJYmNWMWRqSzhteWlFS1hhVmNCMVpOc1AwVERSN1VwQWZGVFpSSmZxdnVXLUxCMjdkSVR4Z2FuYjRiWDVLVDlGMnJXUkZ4RXJvaVJmRGc4Z00yUFRQcnU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76b80ebd74598891cef581cf",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:09:28+00:00",
+      "last_update": "2026-12-05T02:09:28+00:00",
+      "event": "News Archives for Sp Supplements - 2026-12-05",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "archives",
+        "dawn",
+        "for",
+        "news",
+        "supplements"
+      ],
+      "source_excerpt": "News Archives for Sp Supplements - 2026-12-05 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50QVZtYVBQYTBkX05vam9MclQ1MWt4VURfcTFxamVDczg4dVBWTnNmRkdISjB6YmZxUVZFVW9CeU1jR1NZeWQyOXgwOW5FRFFVQnJ3VTdIQXpQMXZXVGNWRXVoLUxJN0UzRHVkdQ?oc=5",
+          "published_at": "2026-12-05T02:09:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50QVZtYVBQYTBkX05vam9MclQ1MWt4VURfcTFxamVDczg4dVBWTnNmRkdISjB6YmZxUVZFVW9CeU1jR1NZeWQyOXgwOW5FRFFVQnJ3VTdIQXpQMXZXVGNWRXVoLUxJN0UzRHVkdQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6c40dfc0742391604c166494",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T01:40:40+00:00",
+      "last_update": "2026-12-05T01:40:40+00:00",
+      "event": "Wheat import delay raises fears of flour crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crisis",
+        "delay",
+        "express",
+        "fears",
+        "flour",
+        "import",
+        "raises",
+        "the",
+        "tribune",
+        "wheat"
+      ],
+      "source_excerpt": "Wheat import delay raises fears of flour crisis The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWhkTHJ4QTdKNWI3am84aUhtTkJ1Mm5XMk1EUDlTTlhLZEhadWVFUVZHSkx5ai1udVpoSFRudXlIU3ZPZHJsYThhNnBOb0JKZElhZnhhaFp3Zml4a1REdF82NTBfSTZ5Z0JKb3hfYVd6R3ZWOUdxQm9IOTE3YXVSbnVmVGlYRzBHQVNEV9IBlAFBVV95cUxOSXFuQUYwSkh5Uy1IbmtKYUFCR2xHRFBYZHUyYlRYWmJTSHFXVXBOd2xIRTBLTDBRQVIzVFRiUXBLVjliZ3RxSTRJQkpTOWwtSW1qS0JRdjRuZTJ5TFBPOUJGZHVmZFgzQlZsSkJ1X1hYQ0Vfbmx3ajhVQTdSci1HYkh1ZHVER25KQTFyM082X3JkU1RO?oc=5",
+          "published_at": "2026-12-05T01:40:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWhkTHJ4QTdKNWI3am84aUhtTkJ1Mm5XMk1EUDlTTlhLZEhadWVFUVZHSkx5ai1udVpoSFRudXlIU3ZPZHJsYThhNnBOb0JKZElhZnhhaFp3Zml4a1REdF82NTBfSTZ5Z0JKb3hfYVd6R3ZWOUdxQm9IOTE3YXVSbnVmVGlYRzBHQVNEV9IBlAFBVV95cUxOSXFuQUYwSkh5Uy1IbmtKYUFCR2xHRFBYZHUyYlRYWmJTSHFXVXBOd2xIRTBLTDBRQVIzVFRiUXBLVjliZ3RxSTRJQkpTOWwtSW1qS0JRdjRuZTJ5TFBPOUJGZHVmZFgzQlZsSkJ1X1hYQ0Vfbmx3ajhVQTdSci1HYkh1ZHVER25KQTFyM082X3JkU1RO?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e7ab7e0b20ed1d8c854a879",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:37:04+00:00",
+      "last_update": "2026-12-05T02:37:04+00:00",
+      "event": "Bilawal says pitting politicians against one another derails system after each decade",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addressing",
+        "after",
+        "aga",
+        "agai",
+        "against",
+        "and",
+        "another",
+        "are",
+        "bhutto",
+        "bilawal",
+        "ceremony",
+        "chairman",
+        "cycle",
+        "decade",
+        "derails",
+        "dismantling",
+        "each",
+        "every",
+        "friday",
+        "imposition",
+        "inauguration",
+        "inst",
+        "karachi",
+        "nst",
+        "one",
+        "pakistan",
+        "party",
+        "peo",
+        "pitted",
+        "pitting",
+        "ples",
+        "politicians",
+        "recurring",
+        "resulting",
+        "said",
+        "says",
+        "system",
+        "the",
+        "warned",
+        "where",
+        "zardari"
+      ],
+      "source_excerpt": "KARACHI: Pakistan Peo­­ples Party Chairman Bilawal Bhutto-Zardari on Friday warned aga­inst a recurring cycle where, he said, politicians are pitted agai­nst one another every decade, resulting in the dismantling of one system and the imposition of another. Addressing the inauguration ceremony of th",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049101/bilawal-says-pitting-politicians-against-one-another-derails-system-after-each-decade",
+          "published_at": "2026-12-05T02:37:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049101/bilawal-says-pitting-politicians-against-one-another-derails-system-after-each-decade",
+        "publisher_url": "https://www.dawn.com/news/2049101/bilawal-says-pitting-politicians-against-one-another-derails-system-after-each-decade",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4bd1495e071a3e225bcf4a29",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:45:24+00:00",
+      "last_update": "2026-12-05T02:45:24+00:00",
+      "event": "IHC seeks govt reply on State Life Insurance Corporation privatisation",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "challenging",
+        "corporation",
+        "court",
+        "federal",
+        "fixing",
+        "from",
+        "government",
+        "govt",
+        "has",
+        "hearing",
+        "high",
+        "hussai",
+        "ihc",
+        "insurance",
+        "isla",
+        "islamabad",
+        "jan",
+        "justice",
+        "khadim",
+        "life",
+        "mabad",
+        "other",
+        "petition",
+        "petitioner",
+        "privatisation",
+        "process",
+        "replies",
+        "reply",
+        "request",
+        "respondents",
+        "seeks",
+        "slic",
+        "sought",
+        "state",
+        "suspend",
+        "the",
+        "while"
+      ],
+      "source_excerpt": "ISLAMABAD: The Isla­mabad High Court has sought replies from the federal government and other respondents to a petition challenging the privatisation of State Life Insurance Corporation (SLIC), while fixing a hearing on Jan 12 on the petitioner’s request to suspend the process. Justice Khadim Hussai",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049098/ihc-seeks-govt-reply-on-state-life-insurance-corporation-privatisation",
+          "published_at": "2026-12-05T02:45:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049098/ihc-seeks-govt-reply-on-state-life-insurance-corporation-privatisation",
+        "publisher_url": "https://www.dawn.com/news/2049098/ihc-seeks-govt-reply-on-state-life-insurance-corporation-privatisation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5443b1443c2292d0a835085",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:52:52+00:00",
+      "last_update": "2026-12-05T02:52:52+00:00",
+      "event": "Aurangzeb wraps up key economic meetings in US",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aurangzeb",
+        "backing",
+        "bessent",
+        "borrowers",
+        "chair",
+        "climate",
+        "critical",
+        "discusses",
+        "early",
+        "economic",
+        "energy",
+        "february",
+        "finance",
+        "financing",
+        "for",
+        "forum",
+        "head",
+        "highlights",
+        "hosting",
+        "imf",
+        "key",
+        "meeting",
+        "meetings",
+        "minerals",
+        "minister",
+        "muhammad",
+        "outlines",
+        "priorities",
+        "proposes",
+        "secretariat",
+        "talks",
+        "technical",
+        "thanks",
+        "washington",
+        "with",
+        "wraps"
+      ],
+      "source_excerpt": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington for IMF backing WASHINGTON: Finance Minister Muhammad Aurangzeb",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
+          "published_at": "2026-12-05T02:52:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
+        "publisher_url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f085eb3bc5c425dc54d4dab",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:14:39+00:00",
+      "last_update": "2026-12-05T03:14:39+00:00",
+      "event": "King Charles brings tech giants together to unveil ‘human-centred’ AI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accountability",
+        "and",
+        "artificial",
+        "biggest",
+        "brings",
+        "brought",
+        "centre",
+        "centred",
+        "charles",
+        "companies",
+        "dee",
+        "developed",
+        "development",
+        "for",
+        "framework",
+        "friday",
+        "future",
+        "giants",
+        "google",
+        "human",
+        "intelligence",
+        "its",
+        "king",
+        "lay",
+        "london",
+        "nvidia",
+        "openai",
+        "out",
+        "placing",
+        "principles",
+        "responsibility",
+        "some",
+        "tech",
+        "technology",
+        "the",
+        "together",
+        "unveil",
+        "with",
+        "world"
+      ],
+      "source_excerpt": "LONDON: King Charles brought together some of the world’s biggest technology companies on Friday to lay out principles for the development of artificial intelligence, placing human responsibility and accountability at the centre of its future. The framework, developed with Nvidia, OpenAI, Google Dee",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049129/king-charles-brings-tech-giants-together-to-unveil-human-centred-ai",
+          "published_at": "2026-12-05T03:14:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049129/king-charles-brings-tech-giants-together-to-unveil-human-centred-ai",
+        "publisher_url": "https://www.dawn.com/news/2049129/king-charles-brings-tech-giants-together-to-unveil-human-centred-ai",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76bd19619a4f10f69a6d2eb0",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:20:06+00:00",
+      "last_update": "2026-12-05T03:20:06+00:00",
+      "event": "Beijing warns against tech ‘iron curtain’ of export controls",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accused",
+        "against",
+        "and",
+        "are",
+        "beijing",
+        "china",
+        "controls",
+        "countries",
+        "creating",
+        "curtain",
+        "develop",
+        "dominance",
+        "each",
+        "export",
+        "for",
+        "friday",
+        "have",
+        "increasingly",
+        "iron",
+        "other",
+        "powerful",
+        "racing",
+        "restrictions",
+        "sector",
+        "states",
+        "tech",
+        "technological",
+        "technologies",
+        "the",
+        "through",
+        "two",
+        "united",
+        "vie",
+        "warned",
+        "warns"
+      ],
+      "source_excerpt": "BEIJING: Beijing warned on Friday against creating a “technological iron curtain” through export controls and restrictions, as China and the United States vie for dominance in the sector. The two countries are racing to develop increasingly powerful AI technologies, and have accused each other of th",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049132/beijing-warns-against-tech-iron-curtain-of-export-controls",
+          "published_at": "2026-12-05T03:20:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049132/beijing-warns-against-tech-iron-curtain-of-export-controls",
+        "publisher_url": "https://www.dawn.com/news/2049132/beijing-warns-against-tech-iron-curtain-of-export-controls",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "788d9f66cea0b5f8bfdb5b73",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:06:21+00:00",
+      "last_update": "2026-12-05T03:06:21+00:00",
+      "event": "Nepra rejects costly coal deal at Port Qasim plant",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adjustments",
+        "amid",
+        "asked",
+        "authority",
+        "bills",
+        "coal",
+        "company",
+        "consumers",
+        "correct",
+        "cost",
+        "costly",
+        "currently",
+        "deal",
+        "electric",
+        "electricity",
+        "fcas",
+        "fuel",
+        "growing",
+        "has",
+        "high",
+        "impacting",
+        "islamabad",
+        "its",
+        "let",
+        "national",
+        "nepra",
+        "plant",
+        "port",
+        "power",
+        "pqepc",
+        "process",
+        "procurement",
+        "qasim",
+        "regulatory",
+        "rejects",
+        "scrutiny",
+        "the",
+        "which"
+      ],
+      "source_excerpt": "ISLAMABAD: Amid growing scrutiny of high fuel cost adjustments (FCAs) in power bills, the National Electric Power Regulatory Authority (Nepra) has asked the Port Qasim Electric Power Company (PQEPC) to correct its coal procurement process, which is currently impacting electricity consumers. In a let",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049152/nepra-rejects-costly-coal-deal-at-port-qasim-plant",
+          "published_at": "2026-12-05T03:06:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049152/nepra-rejects-costly-coal-deal-at-port-qasim-plant",
+        "publisher_url": "https://www.dawn.com/news/2049152/nepra-rejects-costly-coal-deal-at-port-qasim-plant",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff612cd26998d8c8933efbc4",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:13:12+00:00",
+      "last_update": "2026-12-05T03:13:12+00:00",
+      "event": "Big surprise expected on December 8 amid talks of new provinces, referendum and local govt polls",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "and",
+        "big",
+        "december",
+        "expected",
+        "geo",
+        "govt",
+        "local",
+        "new",
+        "news",
+        "polls",
+        "provinces",
+        "referendum",
+        "surprise",
+        "talks"
+      ],
+      "source_excerpt": "Big surprise expected on December 8 amid talks of new provinces, referendum and local govt polls Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlVMM0lZSFByV0ZtM3RaamIxdzVYNnVsUVQzR2RLZ2lUM2hYWlRNdUpXN3l3bmtFcVpTendPT2xUUW5pY3U1dkFXRXdsM2dxWTZoMHVOcm5mTDdwUnJmUHo2dnpFa19RRzZ6aU9zcC1QTVhpTVZ4WHN0YzdCYVd4emp2WVdTMTUtTXdCZVJ4N2tYeHRaQUpuY25aQ3VoMDh0elV4dnhmby1zSDY2NTJXbC04cHRWd1RFUDdVT0xNdVJkdXBtVVZMYnZycTV2MURCZjRrNkNHS00?oc=5",
+          "published_at": "2026-12-05T03:13:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlVMM0lZSFByV0ZtM3RaamIxdzVYNnVsUVQzR2RLZ2lUM2hYWlRNdUpXN3l3bmtFcVpTendPT2xUUW5pY3U1dkFXRXdsM2dxWTZoMHVOcm5mTDdwUnJmUHo2dnpFa19RRzZ6aU9zcC1QTVhpTVZ4WHN0YzdCYVd4emp2WVdTMTUtTXdCZVJ4N2tYeHRaQUpuY25aQ3VoMDh0elV4dnhmby1zSDY2NTJXbC04cHRWd1RFUDdVT0xNdVJkdXBtVVZMYnZycTV2MURCZjRrNkNHS00?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a148207a4f71514236dc688f",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T03:15:12+00:00",
+      "last_update": "2026-12-05T03:15:12+00:00",
+      "event": "Mohsin Naqvi's latest statement causes a stir",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "causes",
+        "geo",
+        "latest",
+        "mohsin",
+        "naqvi",
+        "news",
+        "statement",
+        "stir"
+      ],
+      "source_excerpt": "Mohsin Naqvi's latest statement causes a stir Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT3B2TGZ3R1VSMTJfT21nQTNGdmk1ZDlRRGZHT1A5WHJPVWtEUldqZ3pHT0NVNEEwTjcyVlZIczhWejZueW01enVsM2RmTFU5bENDWTdVMXVaQmFNb0NDTHh6Z0JVSnY4OURsVWxYdzlsRG96Ujd3cFp6QU9NNFV3X04wNk9hbVhnWkE2bTNiel9SUQ?oc=5",
+          "published_at": "2026-12-05T03:15:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT3B2TGZ3R1VSMTJfT21nQTNGdmk1ZDlRRGZHT1A5WHJPVWtEUldqZ3pHT0NVNEEwTjcyVlZIczhWejZueW01enVsM2RmTFU5bENDWTdVMXVaQmFNb0NDTHh6Z0JVSnY4OURsVWxYdzlsRG96Ujd3cFp6QU9NNFV3X04wNk9hbVhnWkE2bTNiel9SUQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "955463694047c4a532af5f6f",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:03:45+00:00",
+      "last_update": "2026-12-05T02:03:45+00:00",
+      "event": "Interior minister highlights drug-free Hajj seasons",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "drug",
+        "express",
+        "free",
+        "hajj",
+        "highlights",
+        "interior",
+        "minister",
+        "seasons",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Interior minister highlights drug-free Hajj seasons The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmlyVnJ5NWRfaGQ2ZXFwemhtaEQ4ODhlTllKMkdMbERUVVNlUFZOR0JGLUFsNW03ald3YTYzZ1BkOGZsUklyclFlczRub3lNN19NeFVlTDB3ejh0Z3doMWxJRzduLUFNaFRZeHViWmNEa2pUbV93aDJZNVZWbzhxeDltTXJRUDgzckNBS3dKWXdRUdIBmgFBVV95cUxPWUdUcXRLMmwtRXhjRlBCMkpreG1hMTZTQy1ONXp5cG1MMlZpZTJPSGtkRDNRcExIWE53aWJkclNPWHgxOU9MQXRibEwzcm1OWWY3X0p2WkIxVTNFTEhBSzVyTlJaYzdmc3I1U0V5akx1Z2ktNy0tQXFKV3dOVGhmczZsb21rM3FHUnNrYjJZSW81NmtxTW5aSUp3?oc=5",
+          "published_at": "2026-12-05T02:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmlyVnJ5NWRfaGQ2ZXFwemhtaEQ4ODhlTllKMkdMbERUVVNlUFZOR0JGLUFsNW03ald3YTYzZ1BkOGZsUklyclFlczRub3lNN19NeFVlTDB3ejh0Z3doMWxJRzduLUFNaFRZeHViWmNEa2pUbV93aDJZNVZWbzhxeDltTXJRUDgzckNBS3dKWXdRUdIBmgFBVV95cUxPWUdUcXRLMmwtRXhjRlBCMkpreG1hMTZTQy1ONXp5cG1MMlZpZTJPSGtkRDNRcExIWE53aWJkclNPWHgxOU9MQXRibEwzcm1OWWY3X0p2WkIxVTNFTEhBSzVyTlJaYzdmc3I1U0V5akx1Z2ktNy0tQXFKV3dOVGhmczZsb21rM3FHUnNrYjJZSW81NmtxTW5aSUp3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae83e0eb2c1ff7eab715370e",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T02:06:58+00:00",
+      "last_update": "2026-12-05T02:06:58+00:00",
+      "event": "Opposition explores grand alliance to unseat PM",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alliance",
+        "explores",
+        "express",
+        "grand",
+        "opposition",
+        "the",
+        "tribune",
+        "unseat"
+      ],
+      "source_excerpt": "Opposition explores grand alliance to unseat PM The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFU2R2YxZk5jZmJ6bGVGR3RsWWRiMUNwZGFXLVIwNDNwQUxybW9XSk14aTRXT3A0RngwX2VWZ3M1MEJ3UEdnS2ZCMU1Qcm4zQW5SYmVGdElsTzNZUWstazU0TmNIMktXTEpUcEVPeFh3QUYtMXU1RWRQT1ptdGhlb2xNbU5SdjdWWXdzSdIBlAFBVV95cUxQcjV6VGV1TDZYQ2wyWHdrWEhtOFh3emdDdG5kdmlEaHJDRElPVWxUek1lekprUU9LTi1iMVVpdndMbVdkTFRDOHlUNkNxajdYeGRRUlI2MjhwUV84cHQtWllUa0tlNmJTMTBpaVhUMks1RTBwb2FBc3lBZE1rSTFTalQtTEl0MmdpVVBLdnZLa1d3MjN1?oc=5",
+          "published_at": "2026-12-05T02:06:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFU2R2YxZk5jZmJ6bGVGR3RsWWRiMUNwZGFXLVIwNDNwQUxybW9XSk14aTRXT3A0RngwX2VWZ3M1MEJ3UEdnS2ZCMU1Qcm4zQW5SYmVGdElsTzNZUWstazU0TmNIMktXTEpUcEVPeFh3QUYtMXU1RWRQT1ptdGhlb2xNbU5SdjdWWXdzSdIBlAFBVV95cUxQcjV6VGV1TDZYQ2wyWHdrWEhtOFh3emdDdG5kdmlEaHJDRElPVWxUek1lekprUU9LTi1iMVVpdndMbVdkTFRDOHlUNkNxajdYeGRRUlI2MjhwUV84cHQtWllUa0tlNmJTMTBpaVhUMks1RTBwb2FBc3lBZE1rSTFTalQtTEl0MmdpVVBLdnZLa1d3MjN1?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e995171fc15e367621a02a0",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T01:26:04+00:00",
+      "last_update": "2026-12-05T01:26:04+00:00",
+      "event": "Man held for robbery hoax",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "for",
+        "held",
+        "hoax",
+        "man",
+        "robbery",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Man held for robbery hoax The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Db2ZXc3hZNG51SGszbGNOVEt4TmpxLURfRGN6d1BnVldBMUlXYzdKRHhVbUVybHZ1TjlUZFp2ZWxqenUwVkNOWlNjS1lUVHFzZmdyMGtvQ3JMQjM4X2FNUUJoYmRWUDREQWVDTm8wUdIBd0FVX3lxTE5nRzNGVEg3anR4U1ZwM3NDVWJmbnFiUTV3MjhEM3NwLXROb1BPWlJyV1JLbVJUWC1nb0pEVHpfVkVIbEc5MU9RUlhoQ19zc3NuVVRHNXBhTHZTZlRYN3MwOUhrWnIzMG42RndINy11YTlFajhnN3BZ?oc=5",
+          "published_at": "2026-12-05T01:26:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Db2ZXc3hZNG51SGszbGNOVEt4TmpxLURfRGN6d1BnVldBMUlXYzdKRHhVbUVybHZ1TjlUZFp2ZWxqenUwVkNOWlNjS1lUVHFzZmdyMGtvQ3JMQjM4X2FNUUJoYmRWUDREQWVDTm8wUdIBd0FVX3lxTE5nRzNGVEg3anR4U1ZwM3NDVWJmbnFiUTV3MjhEM3NwLXROb1BPWlJyV1JLbVJUWC1nb0pEVHpfVkVIbEc5MU9RUlhoQ19zc3NuVVRHNXBhTHZTZlRYN3MwOUhrWnIzMG42RndINy11YTlFajhnN3BZ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4cf0e1ffc5ad115a2a9a31dd",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T01:14:12+00:00",
+      "last_update": "2026-12-05T01:14:12+00:00",
+      "event": "N Waziristan relieves six absentee doctors",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absentee",
+        "doctors",
+        "express",
+        "relieves",
+        "six",
+        "the",
+        "tribune",
+        "waziristan"
+      ],
+      "source_excerpt": "N Waziristan relieves six absentee doctors The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGY4YXN3LS1BZmNQZUliR3h0dy16SUxTRUhiUk80ZTZTelczRGZRZ0RsbXRtRDU2eEhuR1dnUWNWOXA2dEdWTU5IWVBIV09KdzZNeC1iTlFyNXRjdmFhQUNlNWVCRG9VRUNTbk5Fb3Raa0hiWWtNcE16M2hTeThIZmNsZzYxQdIBjgFBVV95cUxQMmRPbW0zRWp6a3FZRGZna2hoOTZzYW4tdlFMb3hLblNMU18xbXpsOVhNRVQzcU83S2kyNDZfRjFZaGR5TUdXTXQ5cUlLNlBNZjVTZEp6NE5RMGFCVXR4c1o5MENycC1RMTc3YTVUR0M4UzZESGYyeG0xYjBHcFJfa2luUEFtT0d5TjFuV0hB?oc=5",
+          "published_at": "2026-12-05T01:14:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGY4YXN3LS1BZmNQZUliR3h0dy16SUxTRUhiUk80ZTZTelczRGZRZ0RsbXRtRDU2eEhuR1dnUWNWOXA2dEdWTU5IWVBIV09KdzZNeC1iTlFyNXRjdmFhQUNlNWVCRG9VRUNTbk5Fb3Raa0hiWWtNcE16M2hTeThIZmNsZzYxQdIBjgFBVV95cUxQMmRPbW0zRWp6a3FZRGZna2hoOTZzYW4tdlFMb3hLblNMU18xbXpsOVhNRVQzcU83S2kyNDZfRjFZaGR5TUdXTXQ5cUlLNlBNZjVTZEp6NE5RMGFCVXR4c1o5MENycC1RMTc3YTVUR0M4UzZESGYyeG0xYjBHcFJfa2luUEFtT0d5TjFuV0hB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43c51617945442d592a4bd38",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T00:47:00+00:00",
+      "last_update": "2026-12-05T00:47:00+00:00",
+      "event": "Jim Curtis opens up about sister's cancer battle",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "aggressive",
+        "art",
+        "basel",
+        "battle",
+        "cancer",
+        "curtis",
+        "disease",
+        "event",
+        "fighting",
+        "first",
+        "for",
+        "form",
+        "has",
+        "his",
+        "jim",
+        "miami",
+        "opens",
+        "people",
+        "publicly",
+        "shared",
+        "she",
+        "sister",
+        "spoken",
+        "struggling",
+        "telling",
+        "that",
+        "the",
+        "time",
+        "very",
+        "with"
+      ],
+      "source_excerpt": "Jim Curtis opens up about sister's cancer battle Jim Curtis has spoken publicly about his sister's cancer for the first time. Telling PEOPLE at an Art Basel event in Miami, he shared that she is fighting an aggressive form of the disease. \"My sister is struggling with a very...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693905-jim-curtis-opens-up-about-sisters-cancer-battle",
+          "published_at": "2026-12-05T00:47:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/693905-jim-curtis-opens-up-about-sisters-cancer-battle",
+        "publisher_url": "https://www.geo.tv/latest/693905-jim-curtis-opens-up-about-sisters-cancer-battle",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ebc57927a76c00e70babadc",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T00:42:47+00:00",
+      "last_update": "2026-12-05T00:42:47+00:00",
+      "event": "New demographic compact",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "compact",
+        "dawn",
+        "demographic",
+        "new"
+      ],
+      "source_excerpt": "New demographic compact Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CN1NreHlxc3FSTm11b1NuRDB3dUVqdzJzSUFLSVZpdmpWcHdSVkN1NktJVzRXTnRaX0xGZUpIOGZMNVVhRmR6TzJKSlRiVWtYOFpsUDE4ZG5PXzVURTRUMlBpSEdmN2tP?oc=5",
+          "published_at": "2026-12-05T00:42:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CN1NreHlxc3FSTm11b1NuRDB3dUVqdzJzSUFLSVZpdmpWcHdSVkN1NktJVzRXTnRaX0xGZUpIOGZMNVVhRmR6TzJKSlRiVWtYOFpsUDE4ZG5PXzVURTRUMlBpSEdmN2tP?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6531b2770145cdfeb2263a8b",
+      "remembered_at": "2026-12-05T03:34:10.502421+00:00",
+      "event_date": "2026-12-05T00:42:47+00:00",
+      "last_update": "2026-12-05T00:42:47+00:00",
+      "event": "Eternal political instability",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "eternal",
+        "instability",
+        "political"
+      ],
+      "source_excerpt": "Eternal political instability Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRFkyTGFXYUVyeS1VYTQ1SkFnM2tzRUtiaHBYdF9fRzVGbURnNk1VZFc4WFE1ek5Kd0E0cF9nb1V4M3lrdXY4VF90d2pzaXE4ck91NDRWdXBNLW5mWXFraWJLblFwWVVFYTlOZWVOQ08?oc=5",
+          "published_at": "2026-12-05T00:42:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRFkyTGFXYUVyeS1VYTQ1SkFnM2tzRUtiaHBYdF9fRzVGbURnNk1VZFc4WFE1ek5Kd0E0cF9nb1V4M3lrdXY4VF90d2pzaXE4ck91NDRWdXBNLW5mWXFraWJLblFwWVVFYTlOZWVOQ08?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-04T21:59:40.089910+00:00"
+  "updated_at": "2026-12-05T03:34:10.502421+00:00"
 }
