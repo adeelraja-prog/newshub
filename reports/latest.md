@@ -1,15 +1,14 @@
-# News Hub report - Sun 06 Dec, 01:56 AM PKT
+# News Hub report - Sun 06 Dec, 07:12 AM PKT
 
 ## Collection
-- New items this run: 119 | items in rolling pool: 119
-- Unique story clusters: 98 (duplicates merged: 21)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
-- Items per outlet: Geo News 15, UrduPoint 15, Engadget 14, Al Jazeera 11, ARY News 8, The Express Tribune 7, Pakistan Today 6, samaa tv 5, Dawn 4, Dawn Latest 4, The Verge 3, BBC World 3
+- New items this run: 119 | items in rolling pool: 217
+- Unique story clusters: 190 (duplicates merged: 27)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 1
+- Items per outlet: Dawn 76, Al Jazeera 11, Engadget 8, The Express Tribune 5, Geo News 4, Dawn Latest 4, The Guardian 3, BBC Business 2, The News International 1, Britannica 1, GSMArena 1, BBC Technology 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75 SEATS & NEW PROVINCES? | https://www.youtube.com/watch?v=8aYCQKGS458
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,139 +24,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Eight martyred, including three foreigners, in terror attack on Reko Diq camp  [NORMAL]
-- Poster: ریکوڈک کیمپ پر دہشت گرد حملہ: 3 غیر ملکیوں سمیت 8 افراد شہید / Eight martyred in terrorist attack on Reko Diq mining camp | category security
-- Alternative headline: Seven terrorists killed after deadly attack on Reko Diq mining project camp
+### Tributes Paid to Jailed PTI Workers Across the Country  [NORMAL]
+- Poster: قید پی ٹی آئی کارکنان کو خراج تحسین پیش / Tributes paid to jailed PTI workers | category politics
+- Alternative headline: Nationwide Tributes Pour In for Imprisoned PTI Workers
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes
-- Supporting coverage: Pakistan Today, Dawn Pakistan, Samaa TV, samaa tv, Pakistan Today, The Express Tribune
-- Keywords: Reko Diq attack, Chagai, Balochistan, terrorist attack, foreign nationals, hostage rescue | hashtags: #RekoDiq #Balochistan #Chagai #SecurityAlert #Pakistan
-- Scheduled: Sun 06 Dec, 01:56 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTFAyTGJ1YldOQ2VtMUJuTGtrdTMzMHk1R1lJTUF5RGxhRmNyRjFENHc3SkdhVERtNkJMRF9HbEkxdTZTTkljLXZkOHpnY0liaTZqdVJqanhRRUtfUGwtTGFxUGx6RmZFaFRzMzI5dUxkb3B2Z1ZJNExWSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTFAyTGJ1YldOQ2VtMUJuTGtrdTMzMHk1R1lJTUF5RGxhRmNyRjFENHc3SkdhVERtNkJMRF9HbEkxdTZTTkljLXZkOHpnY0liaTZqdVJqanhRRUtfUGwtTGFxUGx6RmZFaFRzMzI5dUxkb3B2Z1ZJNExWSQ?oc=5
+- Supporting coverage: Dawn
+- Keywords: PTI workers, jail, tributes, Dawn, politics, Pakistan | hashtags: #PTI #Pakistan #DawnNews #Politics
+- Scheduled: Sun 06 Dec, 07:12 AM PKT
 - Caption:
 ```
-Eight people, including three foreigners, were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai.
+Tributes have been paid to jailed PTI workers as reported by Dawn.
 
-Eight people, including three foreign nationals, were martyred and seven terrorists were killed during a militant attack on the Reko Diq mining project camp in Balochistan's Chagai district. Security forces successfully concluded a targeted hostage rescue and clearance operation.
+Tributes were paid to jailed Pakistan Tehreek-e-Insaf (PTI) workers, highlighting their struggles and ongoing detentions as reported by Dawn.
 
-بلوچستان کے ضلع چاغی میں ریکوڈک مائننگ پروجیکٹ کے کیمپ پر دہشت گردوں کے حملے میں 3 غیر ملکیوں سمیت 8 افراد شہید ہوگئے۔ سکیورٹی فورسز کی جوابی کارروائی میں 7 دہشت گرد ہلاک ہوئے جبکہ یرغمالیوں کی بازیابی کا آپریشن مکمل کر لیا گیا۔
+ڈان کی رپورٹ کے مطابق جیل میں بند پاکستان تحریک انصاف (PTI) کے کارکنوں کو خراج تحسین پیش کیا گیا، جو ان کی جدوجہد اور قید کو ظاہر کرتا ہے۔
 
-First reported by Dawn Pakistan
+First reported by Dawn.
 
-#RekoDiq #Balochistan #Chagai #SecurityAlert #Pakistan
+#PTI #Pakistan #DawnNews #Politics
 ```
 
-### Ashleigh Gardner leads Sydney Sixers to thrilling WBBL title victory  [NORMAL]
-- Poster: ایشلے گارڈنر کی شاندار کارکردگی: سڈنی سکسرز نے ڈبلیو بی بی ایل کا ٹائٹل جیت لیا / Sydney Sixers win thrilling WBBL final on penultimate ball | category sports
-- Alternative headline: Sydney Sixers clinch WBBL championship with thrilling final-over victory
+### US Army Executes Fort Hood Gunman Nidal Hasan by Firing Squad  [NORMAL]
+- Poster: فورٹ ہڈ کے حملہ آور نضال حسن کو فائرنگ اسکواڈ کے ذریعے پھانسی دے دی گئی / Fort Hood gunman Nidal Hasan executed by firing squad | category other
+- Alternative headline: Fort Hood Shooter Nidal Hasan Executed After 17 Years
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph
-- Supporting coverage: ARY News
-- Keywords: Sydney Sixers WBBL, Ashleigh Gardner, WBBL Final, Perth Scorchers, Women's Big Bash League, North Sydney Oval | hashtags: #WBBL #SydneySixers #Cricket #WomensCricket #WBBLFinal
-- Scheduled: Sun 06 Dec, 02:06 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage
+- Supporting coverage: BBC, Al Jazeera, Geo News, Dawn Latest, Geo News, Geo News
+- Keywords: Nidal Hasan, Fort Hood, firing squad, US military, execution, Texas | hashtags: #NidalHasan #FortHood #USMilitary #Execution
+- Scheduled: Sun 06 Dec, 07:22 AM PKT
 - Caption:
 ```
-Sydney Sixers clinched the Women’s Big Bash League title after a dramatic final-over chase against Perth Scorchers.
+The US military has executed Fort Hood gunman Nidal Hasan by firing squad, 17 years after his deadly 2009 shooting rampage.
 
-Sydney Sixers won the WBBL championship after chasing down a 124-run target with one ball to spare against Perth Scorchers. Ashleigh Gardner was named Player of the Tournament and Player of the Match after scoring 40 runs and claiming three wickets.
+The US military executed Fort Hood gunman Nidal Hasan by firing squad on Saturday for a 2009 shooting rampage that killed 13 people. This marks the first time the US Army has used a firing squad since World War Two and the first military execution in 65 years.
 
-سڈنی سکسرز نے پرتھ اسکارچرز کے خلاف سنسنی خیز فائنل میں ایک گیند قبل 124 رنز کا ہدف حاصل کر کے ویمنز بگ بیش لیگ کا ٹائٹل جیت لیا۔ ایشلے گارڈنر آل راؤنڈ کارکردگی پر میچ اور ٹورنامنٹ کی بہترین کھلاڑی قرار پائیں۔
+امریکی فوج نے 2009 میں 13 افراد کو ہلاک کرنے والے فورٹ ہڈ کے حملہ آور نضال حسن کو فائرنگ اسکواڈ کے ذریعے سزائے موت دے دی ہے۔ دوسری جنگ عظیم کے بعد امریکی فوج کی طرف سے یہ پہلا فائرنگ اسکواڈ کا استعمال ہے۔
 
-First reported by ARY News
+First reported by Geo News; also reported by BBC, Al Jazeera, and Dawn Latest.
 
-#WBBL #SydneySixers #Cricket #WomensCricket #WBBLFinal
+#NidalHasan #FortHood #USMilitary #Execution
 ```
 
-### Schick sends Leverkusen second in Bundesliga as top chasers drop points  [NORMAL]
-- Poster: پیٹرک شِک کے گول کی بدولت لیورکوزن بنڈس لیگا میں دوسرے نمبر پر پہنچ گئی / Schick sends Bayer Leverkusen second in Bundesliga table | category sports
-- Alternative headline: Patrik Schick strikes to lift Bayer Leverkusen to second in Bundesliga
+### R-4 Backs Islamabad and Doha Diplomatic Push  [NORMAL]
+- Poster: آر فور نے اسلام آباد اور دوحہ کی سفارتی کوششوں کی حمایت کر دی / R-4 backs Islamabad, Doha diplomatic push | category other
+- Alternative headline: Diplomatic Push by Islamabad and Doha Backed by R-4
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjRzQnlZRDBuSVF3MzBlTnAzYlRJOXFCU1U1VGRoUng0RTNQQXF4N2NFMHVWSG1yU1RORTR4SzZSdEVSWkc1R0JzcHNrMVVrMU84bHlOS09KVlEyMHhJaWIza0duWTdZWVduZDNFcTYwZl9FZ2txYkhuYjFqSWNPWnFxRDZqZGdTNm1zOEpmNU1EZFdaeE1yc093?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Leverkusen Bundesliga, Patrik Schick, Bayer Leverkusen, Bundesliga, German football | hashtags: #Leverkusen #Bundesliga #Football #Schick
-- Scheduled: Sun 06 Dec, 02:16 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxONXZDTTVHUTIzZ2FQTGo4ZUc3WmRnc0FuY1RtZ2x5bGlPTmpNSHVxVl81Q0ZZQ21vQjB6MDA4ZkcwNC1HZ2pmVFIyUjlfQjVUUklGY2lkcDgzWlA5dV82bzNsTFRlNkVrTDNkcERHYlIwOExoS1VlUDFzYlQyb0xkMllHSdIBiwFBVV95cUxOc21JejJpeG85UGN0VkdKS0lRT0dmUVBGUC1UeS1Bc25nNzRiSmdGdkVWMGVQX1hCZ0UtN19MaFV1OHdFempWUjVGM2U5alE4TmxTMjJkbl9xdW5FVmFzanRENnFxTDF2WHBMcnM0d3lucVN4SXpHRlpNSnYwRDl0Q0NHUVRqaTRmVDZv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxONXZDTTVHUTIzZ2FQTGo4ZUc3WmRnc0FuY1RtZ2x5bGlPTmpNSHVxVl81Q0ZZQ21vQjB6MDA4ZkcwNC1HZ2pmVFIyUjlfQjVUUklGY2lkcDgzWlA5dV82bzNsTFRlNkVrTDNkcERHYlIwOExoS1VlUDFzYlQyb0xkMllHSdIBiwFBVV95cUxOc21JejJpeG85UGN0VkdKS0lRT0dmUVBGUC1UeS1Bc25nNzRiSmdGdkVWMGVQX1hCZ0UtN19MaFV1OHdFempWUjVGM2U5alE4TmxTMjJkbl9xdW5FVmFzanRENnFxTDF2WHBMcnM0d3lucVN4SXpHRlpNSnYwRDl0Q0NHUVRqaTRmVDZv?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: R-4, Islamabad, Doha, diplomacy, The Express Tribune | hashtags: #Islamabad #Doha #Diplomacy #ExpressTribune
+- Scheduled: Sun 06 Dec, 07:32 AM PKT
 - Caption:
 ```
-Patrik Schick lifted Bayer Leverkusen into second spot in the Bundesliga as rival chasing clubs slipped up.
+The R-4 has voiced support for the joint diplomatic efforts of Islamabad and Doha, according to The Express Tribune.
 
-Patrik Schick helped propel Bayer Leverkusen into second place in the Bundesliga standings as rival contenders dropped vital points in the German top-flight title race.
+The R-4 has expressed backing for the diplomatic push initiated by Islamabad and Doha, as reported by The Express Tribune, highlighting ongoing regional and international diplomatic engagements.
 
-پیٹرک شِک کی شاندار کارکردگی کی بدولت بائر لیورکوزن نے حریف ٹیموں کی ناکامیوں کا فائدہ اٹھاتے ہوئے جرمن بنڈس لیگا پوائنٹس ٹیبل پر دوسری پوزیشن حاصل کر لی۔
+ایکسپریس ٹریبیون کی رپورٹ کے مطابق، آر فور نے اسلام آباد اور دوحہ کی طرف سے شروع کی گئی سفارتی کوششوں کی حمایت کا اظہار کیا ہے۔
 
-First reported by Dawn
+First reported by The Express Tribune.
 
-#Leverkusen #Bundesliga #Football #Schick
+#Islamabad #Doha #Diplomacy #ExpressTribune
 ```
 
-### OpenAI and Anthropic accelerate measures to prevent emerging cryptography attacks  [NORMAL]
-- Poster: اوپن اے آئی اور اینتھروپک کا کرپٹوگرافی حملے روکنے کے لیے حفاظتی اقدامات تیز کرنے کا اعلان / OpenAI and Anthropic step up efforts to stop cryptography attacks | category tech_ai
-- Alternative headline: AI leaders OpenAI and Anthropic intensify defences against cyber cryptography risks
+### Exploring Pakistan's Position in the Evolving Global Order  [NORMAL]
+- Poster: پاکستان اور بدلتا ہوا عالمی نظام / Pakistan and the global order | category other
+- Alternative headline: Pakistan and the Global Order: An Analytical Overview
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlwMVptTy1sYmFRd01pTFY3WnhtREpuaFNqOWQtSkhEd2pjRWQ2QnZ5MDlCVERyNk9aOXRmcXd3X1RVUWNadWlXRElKYUo4U2hzeDY3ZkpTajZzOVZseFgzdFlPV2xJRE1SUUhQWW5qQnVURzVSTnJMN05JaWs4R25Bbk14a1BHYWlwTVAzOVp6S2k2OVJIMjkyLXFpMmE4?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: OpenAI Anthropic cryptography, AI security, cryptography attacks, OpenAI, Anthropic, cybersecurity | hashtags: #OpenAI #Anthropic #ArtificialIntelligence #CyberSecurity #TechNews
-- Scheduled: Sun 06 Dec, 02:26 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cUxEV013MjYtVHBpSXVpbWJYRmlZYkJSc2t3ZHlobzdkYnBDTWxjcFcwRWVfQldBRU03Y0daSnVXMldXN3pSNGVPMVhfTGRIQTV1S3dodzVOeDEwaVZ3eFJ4bWlnVFBKdUphN0lPb2E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cUxEV013MjYtVHBpSXVpbWJYRmlZYkJSc2t3ZHlobzdkYnBDTWxjcFcwRWVfQldBRU03Y0daSnVXMldXN3pSNGVPMVhfTGRIQTV1S3dodzVOeDEwaVZ3eFJ4bWlnVFBKdUphN0lPb2E?oc=5
+- Supporting coverage: Dawn
+- Keywords: global order, Pakistan, foreign policy, Dawn, geopolitics | hashtags: #Pakistan #GlobalOrder #ForeignPolicy #DawnNews
+- Scheduled: Sun 06 Dec, 07:42 AM PKT
 - Caption:
 ```
-OpenAI and Anthropic are accelerating coordinated efforts to prevent advanced cryptography attacks on digital systems.
+An analysis by Dawn examines Pakistan's evolving role and standing within the shifting global order.
 
-Leading artificial intelligence companies OpenAI and Anthropic have stepped up efforts to protect security infrastructure and thwart potential cryptography attacks targeting software and data systems.
+Dawn has published an analysis focusing on Pakistan and the global order, discussing the country's strategic positioning, foreign policy challenges, and interactions within the international community amidst changing geopolitical dynamics.
 
-مصنوعی ذہانت کی سرکردہ کمپنیوں اوپن اے آئی اور اینتھروپک نے سکیورٹی سسٹمز کو محفوظ بنانے اور کرپٹوگرافی پر مبنی سائبر حملوں کی روک تھام کے لیے اپنی کوششیں تیز کر دی ہیں۔
+ڈان نے پاکستان اور عالمی نظام پر ایک تجزیہ شائع کیا ہے جس میں بدلتی ہوئی جغرافیائی سیاسی حرکیات کے درمیان ملک کی اسٹریٹجک پوزیشننگ اور خارجہ پالیسی کے چیلنجز پر بحث کی گئی ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#OpenAI #Anthropic #ArtificialIntelligence #CyberSecurity #TechNews
+#Pakistan #GlobalOrder #ForeignPolicy #DawnNews
 ```
 
-### Australia coach McDonald confirms Cameron Bancroft remains in frame for Test recall  [NORMAL]
-- Poster: آسٹریلوی کوچ اینڈریو میکڈونلڈ نے کیمرون بینکرافٹ کے ٹیسٹ اسکواڈ میں واپسی کے امکان کی تصدیق کر دی / Australia coach McDonald confirms Bancroft in contention for Test return | category sports
-- Alternative headline: Andrew McDonald backs Cameron Bancroft for Australia Test selection contention
+### Spotlight: Taking Pakistan to the World Stage  [NORMAL]
+- Poster: اسپاٹ لائٹ: پاکستان کو دنیا کے سامنے پیش کرنا / Taking Pakistan to the world | category other
+- Alternative headline: Showcasing Pakistan Globally: A Spotlight Feature
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3l2UFdfQzBXVWFKUjB0SEpyNXRlcnJTTHp2NlQ5TlpuR2RkVWh6T0Y4UXk3ODZUNEEwdXRHSy1TMkQxd3F2cFNyeXhybWVLdGtjMW5yaWNhSFJkZmRQTG43czYzTEVPaWk5YXlkRVpRMzEtb3dSTl9heGJmM0ljbUJ1SERmVW0yd0lnTlR6cDR5Yl9BSWxFV1IyamhHNFIzTmc?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Cameron Bancroft Test selection, Andrew McDonald, Australia cricket, Test cricket, Bancroft recall | hashtags: #Cricket #AustraliaCricket #Bancroft #TestCricket
-- Scheduled: Sun 06 Dec, 02:36 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE9hci1DZ1N6Tm05RU1mT2ZkMUNucGJ1M195SkxKTzRFdC1WRVhmanRVdDJLa3ItbW01SHBMaXNHck1jcGNaM2t0c0FJZHZHWlNlcUFHQlhkYUFORE9lRGdteEotRzBMWjNhVGZvTFh5bWNQZGVucHdwdmxaV0s?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE9hci1DZ1N6Tm05RU1mT2ZkMUNucGJ1M195SkxKTzRFdC1WRVhmanRVdDJLa3ItbW01SHBMaXNHck1jcGNaM2t0c0FJZHZHWlNlcUFHQlhkYUFORE9lRGdteEotRzBMWjNhVGZvTFh5bWNQZGVucHdwdmxaV0s?oc=5
+- Supporting coverage: Dawn
+- Keywords: Pakistan, spotlight, global, Dawn, culture | hashtags: #Pakistan #Spotlight #DawnNews #GlobalImage
+- Scheduled: Sun 06 Dec, 07:52 AM PKT
 - Caption:
 ```
-Australia head coach Andrew McDonald stated opening batter Cameron Bancroft remains firmly in contention for Test team selection.
+A new spotlight feature by Dawn explores efforts to take Pakistan's narrative and potential to the world.
 
-Australia head coach Andrew McDonald has confirmed that batter Cameron Bancroft remains in contention for national Test selection as selectors evaluate squad options for upcoming international fixtures.
+Dawn's spotlight feature focuses on 'Taking Pakistan to the World', examining cultural, economic, and diplomatic initiatives aimed at projecting the country's positive image and potential on the international stage.
 
-آسٹریلوی کرکٹ ٹیم کے ہیڈ کوچ اینڈریو میکڈونلڈ کا کہنا ہے کہ اوپننگ بیٹر کیمرون بینکرافٹ قومی ٹیسٹ اسکواڈ میں واپسی کے مضبوط امیدواروں میں شامل ہیں۔
+ڈان کے اسپاٹ لائٹ فیچر میں پاکستان کو دنیا کے سامنے پیش کرنے پر روشنی ڈالی گئی ہے، جس میں بین الاقوامی سطح پر ملک کے مثبت تشخص کو اجاگر کرنے کے اقدامات کا جائزہ لیا گیا ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#Cricket #AustraliaCricket #Bancroft #TestCricket
+#Pakistan #Spotlight #DawnNews #GlobalImage
+```
+
+### Minister Proposes Establishment of Pakistan-Turkiye Knowledge Corridor  [NORMAL]
+- Poster: وزیر کی جانب سے پاکستان اور ترکیہ کے درمیان نالج کوریڈور قائم کرنے کی تجویز / Minister proposes Pakistan-Turkiye knowledge corridor | category politics
+- Alternative headline: Pakistan-Turkiye Knowledge Corridor Proposed by Government Minister
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPQk9iRTVweEhFUXF2WF9wSFE0c25HcTRvbVNpOWZyMkUtNGhHcUNiQzI0WHVQb2pYTmdQeE11dEJEMGNuZUVaX3prUE9IYlNzNm5CX1p1eG4wT2J0OWRxZ0Zkb2lJN3E3UVZuOGhEdjNVMDJjNjVOLVlSVDYyenNVR0hIOEt0Mm5DcGo3MDNtM18?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPQk9iRTVweEhFUXF2WF9wSFE0c25HcTRvbVNpOWZyMkUtNGhHcUNiQzI0WHVQb2pYTmdQeE11dEJEMGNuZUVaX3prUE9IYlNzNm5CX1p1eG4wT2J0OWRxZ0Zkb2lJN3E3UVZuOGhEdjNVMDJjNjVOLVlSVDYyenNVR0hIOEt0Mm5DcGo3MDNtM18?oc=5
+- Supporting coverage: Dawn
+- Keywords: knowledge corridor, Pakistan, Turkiye, education, minister, Dawn | hashtags: #Pakistan #Turkiye #KnowledgeCorridor #Education
+- Scheduled: Sun 06 Dec, 08:02 AM PKT
+- Caption:
+```
+A government minister has proposed establishing a Pakistan-Turkiye knowledge corridor to enhance educational and academic cooperation.
+
+A government minister has proposed the creation of a Pakistan-Turkiye knowledge corridor, aiming to foster closer academic ties, higher education exchanges, and collaborative research between institutions in both countries, as reported by Dawn.
+
+ڈان کی رپورٹ کے مطابق، ایک وزیر نے پاکستان اور ترکیہ کے درمیان تعلیمی تعاون کو فروغ دینے کے لیے نالج کوریڈور قائم کرنے کی تجویز پیش کی ہے۔
+
+First reported by Dawn.
+
+#Pakistan #Turkiye #KnowledgeCorridor #Education
 ```
 
 - Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -256,17 +278,24 @@ First reported by Dawn
 - [published] promo | [YouTube] BUSHRA BIBI REFUSES SURGERY! IMRAN KHAN IN JAIL, PTI’S INTER | Fri 04 Dec, 07:06 PM PKT
 - [published] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
 - [published] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
-- [queued] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
+- [published] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
 - [queued] normal | Eight martyred, including three foreigners, in terror attack on Reko D | Sun 06 Dec, 01:56 AM PKT
 - [queued] normal | Ashleigh Gardner leads Sydney Sixers to thrilling WBBL title victory | Sun 06 Dec, 02:06 AM PKT
 - [queued] normal | Schick sends Leverkusen second in Bundesliga as top chasers drop point | Sun 06 Dec, 02:16 AM PKT
 - [queued] normal | OpenAI and Anthropic accelerate measures to prevent emerging cryptogra | Sun 06 Dec, 02:26 AM PKT
 - [queued] normal | Australia coach McDonald confirms Cameron Bancroft remains in frame fo | Sun 06 Dec, 02:36 AM PKT
+- [queued] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
+- [queued] normal | US Army Executes Fort Hood Gunman Nidal Hasan by Firing Squad | Sun 06 Dec, 07:22 AM PKT
+- [queued] normal | R-4 Backs Islamabad and Doha Diplomatic Push | Sun 06 Dec, 07:32 AM PKT
+- [queued] normal | Exploring Pakistan's Position in the Evolving Global Order | Sun 06 Dec, 07:42 AM PKT
+- [queued] normal | Spotlight: Taking Pakistan to the World Stage | Sun 06 Dec, 07:52 AM PKT
+- [queued] normal | Minister Proposes Establishment of Pakistan-Turkiye Knowledge Corridor | Sun 06 Dec, 08:02 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERNOR RULE & BUSHRA BIBI MEDICAL REPORT'.
+- Published '[YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75 SEATS & NEW PROVINCES?'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8248 | output tokens: 4281
-- Errors: 1
+- Calls: 3 | prompt tokens: 6801 | output tokens: 2874
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
