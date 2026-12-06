@@ -1,5 +1,8 @@
 name: news-hub
 on:
+  push:
+    paths:
+      - ".github/restore-posters.trigger"
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
