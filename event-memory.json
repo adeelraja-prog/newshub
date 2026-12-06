@@ -235360,7 +235360,1413 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3059a92dbb3a18fb5ce5f2a0",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T03:13:20+00:00",
+      "last_update": "2026-12-06T09:05:06+00:00",
+      "event": "Saudi Arabia intercepts Houthi missile targeting Riyadh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "dawn",
+        "houthi",
+        "intercepts",
+        "missile",
+        "riyadh",
+        "saudi",
+        "targeting"
+      ],
+      "source_excerpt": "Saudi Arabia intercepts Houthi missile targeting Riyadh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5",
+          "published_at": "2026-12-06T03:13:20+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOME51Umc0dDJYR3BlX21HMVkyaUxmUWNMaDdzcUdCa29oQUdmV1MwM0gwYTgwZWpxQ3BscHBpSWs2RkhBTGZONElQUHkySTA3NDBSei03b1YyMUxJbXBGRTNJQWkwd1gtOEI1U3FzQW1xc2ZyQUtUUVN1X09hOUs1VElGbnQyQ0gxcjk3bVFreUttMkU3YlhIcFZMaDlmR1p5WGNkY0VNWQ?oc=5",
+          "published_at": "2026-12-06T05:18:01+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS25fTFV5em5TcFgxMGFOMkRvNmg1eS1JeEdVTVFIY3N0aC1zeENTSm1jSktuNjlqX3Jlak5reG00Nlh2RTNNZTV1ZEVzcFNMYy1EZTRkNTM1U3N0X1VxMXhFUWNIMThMV0FBVHlQY1ZhNFprbnJZQ194bmVTbjRGUGViLWVHa2VsVmxj?oc=5",
+          "published_at": "2026-12-06T05:20:05+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0pDYXBoWnJRY3dveUhmTThMeTVKaFh4YVNnaVZtMGJQVDZNMGxxSmZKVWxrYUk5dFp6anQwN2lpV3BUY3BHaHpFODJEQ0JWWVIybGR2MVZoRFlLa3VxMHV3clBuVC1wTmctbndFYzBWRGJtbkl5Sm9NNHgwb3JLM2oxN2FfM094dFZ6dWZfVUJIQndLbXVtQmVpQmpQRWNBWkFQN2ZpWjhkZw?oc=5",
+          "published_at": "2026-12-06T07:41:08+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGlKVTVZT3ZJQ0Z4U2ZzY0VKYThxVzcxQWpKYjkwZnZXVnZZOS12ZXFNbHczUVF6aE1uM2kwLUlQa0lnTmR1aXJJQ0Y3em5vOW40OU0xYmdwc3JIRXpWRFFHOWJ5aWEyMWFQdXRacE1ld3ZyZk9iaHl2aUM4dWlHTS1aYnlaYlZFdkRTcHdSRzIxek1TTmsxdE94eFg3XzdEaXlYc0xJWQ?oc=5",
+          "published_at": "2026-12-06T09:05:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "270a372bd8ecd1f695ef4a9a",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:53:38+00:00",
+      "last_update": "2026-12-06T09:05:44+00:00",
+      "event": "US condemns Reko Diq attack, backs Pakistan against terrorism",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "attack",
+        "backs",
+        "condemns",
+        "diq",
+        "pakistan",
+        "reko",
+        "samaa",
+        "terrorism"
+      ],
+      "source_excerpt": "US condemns Reko Diq attack, backs Pakistan against terrorism samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5",
+          "published_at": "2026-12-06T08:53:38+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-condemns-reko-diq-attack-expresses-solidarity-with-pakistan",
+          "published_at": "2026-12-06T09:05:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42c79f250fde3bffe83c2fbf",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:26:54+00:00",
+      "last_update": "2026-12-06T08:26:54+00:00",
+      "event": "German FM terms close collaboration between E4 and R4 countries, including Pakistan, of ‘highest importance’",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arrived",
+        "between",
+        "brief",
+        "close",
+        "collaboration",
+        "conflicts",
+        "countries",
+        "deput",
+        "for",
+        "foreign",
+        "german",
+        "germany",
+        "highest",
+        "importance",
+        "including",
+        "johann",
+        "last",
+        "minister",
+        "ministry",
+        "night",
+        "ongoing",
+        "pakistan",
+        "responding",
+        "said",
+        "sunday",
+        "terms",
+        "that",
+        "the",
+        "visit",
+        "wadephul",
+        "was",
+        "welcomed",
+        "who"
+      ],
+      "source_excerpt": "Germany’s Foreign Minister Johann Wadephul on Sunday said that close collaboration between E4 and R4 countries was of the “highest importance” for responding to ongoing conflicts. The German minister, who arrived in Pakistan last night on a brief visit , was welcomed at the foreign ministry by Deput",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance",
+          "published_at": "2026-12-06T08:26:54+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVRSR1ZBVVhsNVF5NEdpX2l2T0RXRTdSOFQzTmFSRUdaS2hPZHhBdi1RZTZQbHE4REVuTVlwMldnQTlTbVNuX2NTblFMSFFQU0tCY0pZY0tsQ280dVV2R0Fxakp2RndIYW9qVHk1QmlpUm9sclJoel9XQUlqYmJkZFQtUEpWNk1fUUFCdEstT3B5QmE3Sjdsa0FlSVc0bkFCSWNmdExGbElRb3NRNG5HN3BWUkMxR2VxSUE3V3dTS1dHZU91WVpRcmZkdGNoenEwS1BTeA?oc=5",
+          "published_at": "2026-12-06T08:26:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance",
+        "publisher_url": "https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dd4ea8fdcb5550a6027b5dc",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T10:21:41+00:00",
+      "last_update": "2026-12-06T10:21:41+00:00",
+      "event": "Shanghai heat shatters December record as snowstorm hits Beijing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beijing",
+        "dawn",
+        "december",
+        "heat",
+        "hits",
+        "record",
+        "shanghai",
+        "shatters",
+        "snowstorm"
+      ],
+      "source_excerpt": "Shanghai heat shatters December record as snowstorm hits Beijing Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5",
+          "published_at": "2026-12-06T10:21:41+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049426/shanghai-heat-shatters-december-record-as-snowstorm-hits-beijing",
+          "published_at": "2026-12-06T10:21:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "231f63ad563eca40f3bb40fe",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:00:41+00:00",
+      "last_update": "2026-12-06T09:40:08+00:00",
+      "event": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accounts",
+        "australia",
+        "ban",
+        "first",
+        "hit",
+        "media",
+        "meta",
+        "million",
+        "says",
+        "social",
+        "teen",
+        "year"
+      ],
+      "source_excerpt": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+          "published_at": "2026-12-06T08:00:41+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694044-meta-says-australia-social-media-ban-hit-15m-teen-accounts-in-first-year",
+          "published_at": "2026-12-06T09:40:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+        "publisher_url": "https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23edd653d6d6ff368649300d",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:12:55+00:00",
+      "last_update": "2026-12-06T09:25:10+00:00",
+      "event": "کراچی: بی آر ٹی ریڈ لائن منصوبے میں صفورا فلائی اوور کا لیول ون کھول دیا گیا",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اوور",
+        "آر",
+        "تحت",
+        "دیا",
+        "ریڈ",
+        "صفورا",
+        "فائل",
+        "فلائی",
+        "فوٹوکراچی",
+        "لائن",
+        "لیول",
+        "لیے",
+        "مرحلے",
+        "منصوبے",
+        "میں",
+        "ٹریفک",
+        "پہلا",
+        "پہلے",
+        "کراچی",
+        "کھول",
+        "گیا",
+        "گیا۔فلائی"
+      ],
+      "source_excerpt": "—فائل فوٹوکراچی میں ریڈ لائن بی آر ٹی منصوبے کے تحت صفورا فلائی اوور کا پہلا لیول ٹریفک کے لیے کھول دیا گیا۔فلائی اوور کے پہلے مرحلے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639798",
+          "published_at": "2026-12-06T08:12:55+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5035608",
+          "published_at": "2026-12-06T09:25:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639798",
+        "publisher_url": "https://jang.com.pk/news/1639798",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "139ede8f7610a50bb97126a0",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:49:29+00:00",
+      "last_update": "2026-12-06T08:49:29+00:00",
+      "event": "Germany, Pakistan seek closer cooperation on global conflicts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "closer",
+        "conflicts",
+        "cooperation",
+        "germany",
+        "global",
+        "pakistan",
+        "samaa",
+        "seek"
+      ],
+      "source_excerpt": "Germany, Pakistan seek closer cooperation on global conflicts samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOFd1aTQxaHlpbDdlQmxhV09QWjR0Wm9JOW9TY0ZtT3FTLVZGazI2Nm12TWV4cHJmZEJvUS1CdFVBbVZIYllvWURraW05WVVHQU9NTWE1amFMVE8wd0t0eVZJTGNoU0VtT2FhZ2Iyeldxd1czbG1BSEhJOE1ubFpGSnJaQTBoV3ExOFFuVnZ5d1hFc2VkSXIw?oc=5",
+          "published_at": "2026-12-06T08:49:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOFd1aTQxaHlpbDdlQmxhV09QWjR0Wm9JOW9TY0ZtT3FTLVZGazI2Nm12TWV4cHJmZEJvUS1CdFVBbVZIYllvWURraW05WVVHQU9NTWE1amFMVE8wd0t0eVZJTGNoU0VtT2FhZ2Iyeldxd1czbG1BSEhJOE1ubFpGSnJaQTBoV3ExOFFuVnZ5d1hFc2VkSXIw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "73beaa8f3821c102c10e4120",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:33:38+00:00",
+      "last_update": "2026-12-06T09:33:38+00:00",
+      "event": "New Era in Pakistan Germany Relations! Deputy PM Delivers Important Message | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "delivers",
+        "deputy",
+        "dunya",
+        "era",
+        "germany",
+        "important",
+        "message",
+        "new",
+        "news",
+        "pakistan",
+        "relations"
+      ],
+      "source_excerpt": "New Era in Pakistan Germany Relations! Deputy PM Delivers Important Message | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFloejR0VllXZUtLRnlZZDN0bllfclNOdUNneVkwU0h0c0hKdEpUWG9RZ0NtMGZHV1Z1YmVOTEp3ZDZJSEpkT3VYcHRjSXlJZmVIa3lROVlxYWVxUjMzUmxRNmJQcEJPN2RSZjJtaHkxbUFIMC04czFsNF9acWNUZlBNUXRXZzRzOU9OS29MVDNPM1V5YXZwdldSRU1ORG56dlRKSWROSWVxUF81OGdnT3BpbmZCTEtqTVFSMUU5Y0REenJ0WGF2QnlXVmVsZDVUX0FrYnBrUkd4NG8?oc=5",
+          "published_at": "2026-12-06T09:33:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFloejR0VllXZUtLRnlZZDN0bllfclNOdUNneVkwU0h0c0hKdEpUWG9RZ0NtMGZHV1Z1YmVOTEp3ZDZJSEpkT3VYcHRjSXlJZmVIa3lROVlxYWVxUjMzUmxRNmJQcEJPN2RSZjJtaHkxbUFIMC04czFsNF9acWNUZlBNUXRXZzRzOU9OS29MVDNPM1V5YXZwdldSRU1ORG56dlRKSWROSWVxUF81OGdnT3BpbmZCTEtqTVFSMUU5Y0REenJ0WGF2QnlXVmVsZDVUX0FrYnBrUkd4NG8?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1bdc503c8d753b41644770c5",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T10:34:35+00:00",
+      "last_update": "2026-12-06T10:34:35+00:00",
+      "event": "Balochistan CM, Interior minister address press conference after Reko Diq attack",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "addressing",
+        "after",
+        "and",
+        "are",
+        "attack",
+        "balochistan",
+        "bugti",
+        "camp",
+        "chagai",
+        "chief",
+        "comes",
+        "conference",
+        "day",
+        "diq",
+        "district",
+        "eight",
+        "foreigners",
+        "including",
+        "interior",
+        "killed",
+        "mining",
+        "minister",
+        "mohsin",
+        "naqvi",
+        "people",
+        "press",
+        "presser",
+        "project",
+        "reko",
+        "sarfaraz",
+        "terrorist",
+        "the",
+        "three",
+        "were"
+      ],
+      "source_excerpt": "Balochistan Chief Minister Sarfaraz Bugti and Interior Minister Mohsin Naqvi are addressing a press conference. The presser comes a day after a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. Eight people, including three foreigners, were killed after terrorist",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049428/balochistan-cm-interior-minister-address-press-conference-after-reko-diq-attack",
+          "published_at": "2026-12-06T10:34:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049428/balochistan-cm-interior-minister-address-press-conference-after-reko-diq-attack",
+        "publisher_url": "https://www.dawn.com/news/2049428/balochistan-cm-interior-minister-address-press-conference-after-reko-diq-attack",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5003bffe5f65472d7dc2c8c6",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:12:00+00:00",
+      "last_update": "2026-12-06T09:12:00+00:00",
+      "event": "Int'l community denounces deadly attack on Reko Diq mine, offers Pakistan support against terrorism",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "american",
+        "army",
+        "attack",
+        "balochistan",
+        "canada",
+        "chagai",
+        "china",
+        "citizen",
+        "community",
+        "company",
+        "condemns",
+        "copper",
+        "deadly",
+        "denounces",
+        "diq",
+        "district",
+        "expresses",
+        "file",
+        "fileus",
+        "for",
+        "gold",
+        "int",
+        "mine",
+        "mining",
+        "offers",
+        "pak",
+        "pakistan",
+        "pakistani",
+        "people",
+        "photo",
+        "project",
+        "reko",
+        "saved",
+        "says",
+        "shows",
+        "site",
+        "solidarity",
+        "support",
+        "swift",
+        "terrorism",
+        "tethyan",
+        "thanks",
+        "the",
+        "undated",
+        "with"
+      ],
+      "source_excerpt": "An undated file photo shows the Reko Diq copper-gold mining project site in Chagai district, Balochistan, Pakistan. — Tethyan Copper Company/FileUS thanks Pak Army for swift action, says op saved American citizen.China condemns attack, expresses solidarity with Pakistani people.Canada...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694041-intl-community-denounces-deadly-attack-on-reko-diq-mine-offers-pakistan-support-against-terrorism",
+          "published_at": "2026-12-06T09:12:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFRMUUFDc2gyRjlzRE5hSjc4NF9kZmdvRzY3c3NoSkpqdVZTbDNvTVR2aHpWNzRoZEkzR3hQRnR4YklpTTg4QnNGNFZsUmlSaFhoZkhoamVQN0d5Ukd0NkxmNkV5YmJRX2RrMWV6Y2FpR1NJQ2tmVmtKN1V5X0NBUElPdlZYQVJuOUFIXzhaMm96RjNEWmhCbVd1VUwyREowY1drS3VGb0ZTNUM5d1B0SGg3X1o5LUFZbXRral8xRk5LdTZvaUF4UWJ3?oc=5",
+          "published_at": "2026-12-06T09:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694041-intl-community-denounces-deadly-attack-on-reko-diq-mine-offers-pakistan-support-against-terrorism",
+        "publisher_url": "https://www.geo.tv/latest/694041-intl-community-denounces-deadly-attack-on-reko-diq-mine-offers-pakistan-support-against-terrorism",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a24c4fc8eb8baf8229d5a601",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T10:23:14+00:00",
+      "last_update": "2026-12-06T10:23:14+00:00",
+      "event": "Four arrested outside KPC amid Sindhi Culture Day security arrangements",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "arrangements",
+        "arrested",
+        "culture",
+        "day",
+        "four",
+        "kpc",
+        "outside",
+        "security",
+        "sindhi"
+      ],
+      "source_excerpt": "Four arrested outside KPC amid Sindhi Culture Day security arrangements",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/four-arrested-outside-kpc-amid-sindhi-culture-day-security-arrangements",
+          "published_at": "2026-12-06T10:23:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/four-arrested-outside-kpc-amid-sindhi-culture-day-security-arrangements",
+        "publisher_url": "https://arynews.tv/four-arrested-outside-kpc-amid-sindhi-culture-day-security-arrangements",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e20ec02b1aac8c2210c36e8",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:40:55+00:00",
+      "last_update": "2026-12-06T09:40:55+00:00",
+      "event": "PTI core committee backs participation in Punjab LG polls",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backs",
+        "committee",
+        "core",
+        "participation",
+        "polls",
+        "pti",
+        "punjab"
+      ],
+      "source_excerpt": "PTI core committee backs participation in Punjab LG polls",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pti-core-committee-backs-participation-in-punjab-lg-polls",
+          "published_at": "2026-12-06T09:40:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pti-core-committee-backs-participation-in-punjab-lg-polls",
+        "publisher_url": "https://arynews.tv/pti-core-committee-backs-participation-in-punjab-lg-polls",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f1d2859d8e9fce25a15518b",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:56:37+00:00",
+      "last_update": "2026-12-06T08:56:37+00:00",
+      "event": "PM Shehbaz briefs Nawaz on Russia, Iran visits and Reko Diq attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "attack",
+        "briefs",
+        "diq",
+        "iran",
+        "nawaz",
+        "reko",
+        "russia",
+        "samaa",
+        "shehbaz",
+        "visits"
+      ],
+      "source_excerpt": "PM Shehbaz briefs Nawaz on Russia, Iran visits and Reko Diq attack samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkYteVI0bTR3MW5wZUUyblVxUVhYYnhRUEMzYjQzVEw0ZEQwMGZvVXRvOVNPTDlRVXFZdTlZbnU1R2Z4dGlqQVlNeUhmS2FaX2VCbWFNdEpxZk5scjNGMWlFRGd0WGtPTlBLNGo4SzlEM3pETlBUd2Z5b0NSd2E2aTBWRGowdktNY2VLYnN6RXl3OHlKdllfSDM2MmZsQQ?oc=5",
+          "published_at": "2026-12-06T08:56:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkYteVI0bTR3MW5wZUUyblVxUVhYYnhRUEMzYjQzVEw0ZEQwMGZvVXRvOVNPTDlRVXFZdTlZbnU1R2Z4dGlqQVlNeUhmS2FaX2VCbWFNdEpxZk5scjNGMWlFRGd0WGtPTlBLNGo4SzlEM3pETlBUd2Z5b0NSd2E2aTBWRGowdktNY2VLYnN6RXl3OHlKdllfSDM2MmZsQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1ff8f40da7d2b4a3e20d563",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:30:00+00:00",
+      "last_update": "2026-12-06T08:30:00+00:00",
+      "event": "Pakistan seeks German, EU cooperation against terrorist groups, support networks",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "against",
+        "and",
+        "cooperation",
+        "dar",
+        "david",
+        "december",
+        "delegation",
+        "deputy",
+        "foreign",
+        "foreignofficepkdpm",
+        "german",
+        "groups",
+        "hands",
+        "hold",
+        "ishaq",
+        "islamabad",
+        "johann",
+        "level",
+        "minister",
+        "ministry",
+        "networks",
+        "pakistan",
+        "prime",
+        "seeks",
+        "shakes",
+        "support",
+        "talks",
+        "terrorist",
+        "the",
+        "wadephul",
+        "with"
+      ],
+      "source_excerpt": "Deputy Prime Minister and Foreign Minister Ishaq Dar shakes hands with German Foreign Minister Johann David Wadephul at the foreign ministry in Islamabad, December 6, 2026. — X/@ForeignOfficePkDPM Dar, German foreign minister hold delegation-level talks: FO.Pakistan to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694038-pakistan-seeks-german-eu-cooperation-against-terrorist-groups-support-networks",
+          "published_at": "2026-12-06T08:30:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGZaSmV6cEdhZWs4OFU4TmY2R0tMSGNxVG5BZ21raFJPT01BNWFyNTZSaUJrakpVR1I0T1VieGU4S3ZwVzFJZ3pJdGZmQVVIcWRuX2dGcU9ZdHcydkJwZWxsTXg4LWdMR0JjUDM1Mmk5Z0piMk1iRTBudGFzczZTdjgyZEkxU1ZYajNiZ05sNDljUlFzZ0l4c2tCbWpuNEJGU21kQzBoak9XZnRQc18tcA?oc=5",
+          "published_at": "2026-12-06T08:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694038-pakistan-seeks-german-eu-cooperation-against-terrorist-groups-support-networks",
+        "publisher_url": "https://www.geo.tv/latest/694038-pakistan-seeks-german-eu-cooperation-against-terrorist-groups-support-networks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "607cbeffc288c27a299a5632",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:25:50+00:00",
+      "last_update": "2026-12-06T08:25:50+00:00",
+      "event": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "african",
+        "ahmad",
+        "ambassador",
+        "and",
+        "asim",
+        "attack",
+        "australian",
+        "balochistan",
+        "camp",
+        "chagai",
+        "condolences",
+        "conveyed",
+        "conveys",
+        "deaths",
+        "deepest",
+        "diplomats",
+        "diq",
+        "district",
+        "eight",
+        "foreign",
+        "foreigne",
+        "foreigners",
+        "has",
+        "iftikhar",
+        "including",
+        "mining",
+        "nationals",
+        "over",
+        "pakistan",
+        "people",
+        "project",
+        "reko",
+        "secretary",
+        "south",
+        "terrorist",
+        "the",
+        "their",
+        "three"
+      ],
+      "source_excerpt": "Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. Eight people, including three foreigne",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+          "published_at": "2026-12-06T08:25:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+        "publisher_url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5147361e9824535795c1c418",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:08:30+00:00",
+      "last_update": "2026-12-06T08:08:30+00:00",
+      "event": "Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tcktvWk5CZVVTVUlaT0hEYWVxUHExdUl5Wi01MWw3azhvLXFoLTdya21GLTFMcm9QY0Q2VUNibmRGdUtXUmNXMVlkdDVrSktuSTBPaUdxVHZxcHVVTFE?oc=5",
+          "published_at": "2026-12-06T08:08:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tcktvWk5CZVVTVUlaT0hEYWVxUHExdUl5Wi01MWw3azhvLXFoLTdya21GLTFMcm9QY0Q2VUNibmRGdUtXUmNXMVlkdDVrSktuSTBPaUdxVHZxcHVVTFE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9ce5b25e822809739af0567",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T07:26:00+00:00",
+      "last_update": "2026-12-06T07:26:00+00:00",
+      "event": "Police officers refusing Balochistan postings risk losing jobs, warns security czar",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "addressing",
+        "april",
+        "balochistan",
+        "compliant",
+        "could",
+        "czar",
+        "defying",
+        "event",
+        "forced",
+        "geo",
+        "govt",
+        "interior",
+        "jobs",
+        "karachi",
+        "lose",
+        "losing",
+        "minister",
+        "mohsin",
+        "naqvi",
+        "newsnaqvi",
+        "non",
+        "not",
+        "officers",
+        "one",
+        "orders",
+        "police",
+        "postings",
+        "refusing",
+        "resign",
+        "risk",
+        "says",
+        "screengrab",
+        "security",
+        "serve",
+        "their",
+        "tolerate",
+        "transfer",
+        "via",
+        "warns",
+        "will"
+      ],
+      "source_excerpt": "Interior Minister Mohsin Naqvi is addressing an event in Karachi on April 14, 2026. — Screengrab via Geo NewsNaqvi says govt will not tolerate officers defying transfer orders.Warns non-compliant officers could lose their jobs or resign.Security czar says no one is forced to serve in...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694034-police-officers-refusing-balochistan-postings-risk-losing-jobs-warns-security-czar",
+          "published_at": "2026-12-06T07:26:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHRtU1JKcldfVXl5SHRiaDk3aVlvLVVsdS1HNmcxd3ZKUEpWcWk0ek50Rk1HM3diX0RndFZtSEZTdlBmb19WYzFqQWU3RFFqTFNOaWwtV3hPZ3lEa1B1U0RfZnl3R1dfSzdaNU5wc2lpVTVBTzBCS1JwSTNrVy1nbFczZTV4R1pZRU5xa3hOZGQ0azQ5SkdpLVZld3JrckhYX3FfV0FUOElVeER3R0NMclREUmozQQ?oc=5",
+          "published_at": "2026-12-06T07:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694034-police-officers-refusing-balochistan-postings-risk-losing-jobs-warns-security-czar",
+        "publisher_url": "https://www.geo.tv/latest/694034-police-officers-refusing-balochistan-postings-risk-losing-jobs-warns-security-czar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed97d25a4c6e1b77fbd5c691",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:42:00+00:00",
+      "last_update": "2026-12-06T08:42:00+00:00",
+      "event": "King Charles to assign important new role amid Palace shakeup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "assign",
+        "charles",
+        "geo",
+        "important",
+        "king",
+        "new",
+        "news",
+        "palace",
+        "role",
+        "shakeup"
+      ],
+      "source_excerpt": "King Charles to assign important new role amid Palace shakeup Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWm5zUE5pVlZWSUtTT3ZJRGVQSVgzdmVnM1dGY19DZGIzZU5RV3RQT3Nya1Ftd2ZVM051TEdIcFdUNXZoSGlkSzh4a2FMaXFMd0pLUmR6WlpmWGhrZ0loUzFySENFLVpXcVZvc0pMdi1SQzJ6Q3kzVDdjRXFwbDl2RzU1WGc5bG5JTGhEMmxMOXoyVzZTZEFtQTJ3?oc=5",
+          "published_at": "2026-12-06T08:42:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694040-king-charles-to-assign-important-new-role-amid-palace-shakeup",
+          "published_at": "2026-12-06T08:42:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWm5zUE5pVlZWSUtTT3ZJRGVQSVgzdmVnM1dGY19DZGIzZU5RV3RQT3Nya1Ftd2ZVM051TEdIcFdUNXZoSGlkSzh4a2FMaXFMd0pLUmR6WlpmWGhrZ0loUzFySENFLVpXcVZvc0pMdi1SQzJ6Q3kzVDdjRXFwbDl2RzU1WGc5bG5JTGhEMmxMOXoyVzZTZEFtQTJ3?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ddfa9c7b6f3f815b68f9fa41",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:54:34+00:00",
+      "last_update": "2026-12-06T09:54:34+00:00",
+      "event": "OpenAI, Anthropic accelerate AI safeguards against cyber threats",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accelerate",
+        "against",
+        "anthropic",
+        "cyber",
+        "openai",
+        "safeguards",
+        "samaa",
+        "threats"
+      ],
+      "source_excerpt": "OpenAI, Anthropic accelerate AI safeguards against cyber threats samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN1JabndNT0d4TUVRNmN5aGEyRUoxUkp4ZmFqclRmTmZ3b0lFQ3kyTXZhUE5YQnlOVjFlSHRZTkJoWDA0RnZ3clZxR0lBZEVxSWhITk5ud2RtQmg0SUxYTkc3dWV1Rmk3dmdWME9Fa1o1MUtxbnhJQ2g2TWs3WmNQN3UtZngzc2FrTUhDbGRvTjUzemU5UFdHWS1Kdw?oc=5",
+          "published_at": "2026-12-06T09:54:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN1JabndNT0d4TUVRNmN5aGEyRUoxUkp4ZmFqclRmTmZ3b0lFQ3kyTXZhUE5YQnlOVjFlSHRZTkJoWDA0RnZ3clZxR0lBZEVxSWhITk5ud2RtQmg0SUxYTkc3dWV1Rmk3dmdWME9Fa1o1MUtxbnhJQ2g2TWs3WmNQN3UtZngzc2FrTUhDbGRvTjUzemU5UFdHWS1Kdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "38e59f8d9264fd0f127f23bd",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:54:34+00:00",
+      "last_update": "2026-12-06T09:54:34+00:00",
+      "event": "Italian health workers protest over low pay, staff shortages",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "health",
+        "italian",
+        "low",
+        "over",
+        "pay",
+        "protest",
+        "samaa",
+        "shortages",
+        "staff",
+        "workers"
+      ],
+      "source_excerpt": "Italian health workers protest over low pay, staff shortages samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmRtOXJ6QVlDREg3WDRFa0VoNGlLbUFBSjdpLXJRc0phYUFJWUR4Q2JaenhPbXpTTnREbmhudHY1SjdoRjFRWkw3TDdENmZpWnhQQlAtdURKYWdQaHZGaW9ZWEhkbzg5ZDQyMDVILWNmWWlvOW5xWEE5Slg2WUM3QlhkWnN5d1NQYmJObEM5V2ZpcFZJb0E?oc=5",
+          "published_at": "2026-12-06T09:54:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmRtOXJ6QVlDREg3WDRFa0VoNGlLbUFBSjdpLXJRc0phYUFJWUR4Q2JaenhPbXpTTnREbmhudHY1SjdoRjFRWkw3TDdENmZpWnhQQlAtdURKYWdQaHZGaW9ZWEhkbzg5ZDQyMDVILWNmWWlvOW5xWEE5Slg2WUM3QlhkWnN5d1NQYmJObEM5V2ZpcFZJb0E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "622f5077ad847eb3acfd92a4",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:33:20+00:00",
+      "last_update": "2026-12-06T09:33:20+00:00",
+      "event": "Wars in Iran, Ukraine ‘demonstrate limits of military power’: Norway FM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "demonstrate",
+        "iran",
+        "limits",
+        "military",
+        "norway",
+        "power",
+        "ukraine",
+        "wars"
+      ],
+      "source_excerpt": "Wars in Iran, Ukraine ‘demonstrate limits of military power’: Norway FM Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMF83VWQ2THRkamthQXBXeUtvLWt0UGNmR000aWdtU0JvdExGUF9xcHJENDd2Vm9CMTY5ZXhFNTRVM3pLODhTLVdfd1RTcHIyVDgwZDBVVlJQbXZlTlhVSU5zTlpiTnFTX201MVFOSVF0VXBiODBOd2xuVGRzaU1vcUtpMHR1MUphMmRWY1M5WU1XanNZM3pvSGp4dTNnSWVRSmNR?oc=5",
+          "published_at": "2026-12-06T09:33:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMF83VWQ2THRkamthQXBXeUtvLWt0UGNmR000aWdtU0JvdExGUF9xcHJENDd2Vm9CMTY5ZXhFNTRVM3pLODhTLVdfd1RTcHIyVDgwZDBVVlJQbXZlTlhVSU5zTlpiTnFTX201MVFOSVF0VXBiODBOd2xuVGRzaU1vcUtpMHR1MUphMmRWY1M5WU1XanNZM3pvSGp4dTNnSWVRSmNR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84f4d8a4c0c6f09f81f78818",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T08:53:57+00:00",
+      "last_update": "2026-12-06T08:53:57+00:00",
+      "event": "Iranian president says January riots orchestrated to overthrow govt",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "govt",
+        "iranian",
+        "january",
+        "orchestrated",
+        "overthrow",
+        "president",
+        "riots",
+        "says"
+      ],
+      "source_excerpt": "Iranian president says January riots orchestrated to overthrow govt Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFp6NmNFZmMwdmNjUnVFZklXNkpGSmdlVGJyRzZYSEFBSHphM1VjLTZMcDI2UU01MFRRTWxOampfSFBoVFI5eGFXRG1hN0VTSEx6TnRINGxMd3hpYXJLZzdTWE9EZTlKbnlPV1R2bVBCazVGcnNoZFM4M2NwSjRkLXRISFZFTXpvY200Nk5WVi1QQ3p0Y0ptTlNtVmJZb01MV3ZV?oc=5",
+          "published_at": "2026-12-06T08:53:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFp6NmNFZmMwdmNjUnVFZklXNkpGSmdlVGJyRzZYSEFBSHphM1VjLTZMcDI2UU01MFRRTWxOampfSFBoVFI5eGFXRG1hN0VTSEx6TnRINGxMd3hpYXJLZzdTWE9EZTlKbnlPV1R2bVBCazVGcnNoZFM4M2NwSjRkLXRISFZFTXpvY200Nk5WVi1QQ3p0Y0ptTlNtVmJZb01MV3ZV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb03456794bc544f951347bb",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:03:00+00:00",
+      "last_update": "2026-12-06T09:03:00+00:00",
+      "event": "Jesse Eisenberg reveals Hollywood star who left him 'disgusted'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disgusted",
+        "eisenberg",
+        "him",
+        "hollywood",
+        "international",
+        "jesse",
+        "left",
+        "news",
+        "reveals",
+        "star",
+        "the",
+        "who"
+      ],
+      "source_excerpt": "Jesse Eisenberg reveals Hollywood star who left him 'disgusted' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ09iVFFZZlR6SDVOT1pFd3paMGdDNlFVQWxGTUtsN0tYMnpUZjgtWnNnNVd6WExaQjlxQUxLRjI5YlVnTUJFVWo2UDlwa0NoMXNmdkFwUmpTSGlDR1dPWkd0Umx0VjBPZ3Rqb2h1X3dZM25vTkM2alV5LTQyamFveFZPQjZha2hUUERpSUwxRWlTZmVIN0Q3cG5jUkxnSlpsSzRTbWxR0gGmAUFVX3lxTE9DT2JUUVlmVHpINU5PWkV3elowZ0M2UVVBbEZNS2w3S1gyelRmOC1ac2c1V3pYTFpCOXFBTEtGMjliVWdNQkVVajZQOXBrQ2gxc2Z2QXBSalNIaUNHV09aR3RSbHRWME9ndGpvaHVfd1kzbm9OQzZqVXktNDJqYW94Vk9CNmFraFRQRGlJTDFFaVNmZUg3RDdwbmNSTGdKWmxLNFNtbFE?oc=5",
+          "published_at": "2026-12-06T09:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ09iVFFZZlR6SDVOT1pFd3paMGdDNlFVQWxGTUtsN0tYMnpUZjgtWnNnNVd6WExaQjlxQUxLRjI5YlVnTUJFVWo2UDlwa0NoMXNmdkFwUmpTSGlDR1dPWkd0Umx0VjBPZ3Rqb2h1X3dZM25vTkM2alV5LTQyamFveFZPQjZha2hUUERpSUwxRWlTZmVIN0Q3cG5jUkxnSlpsSzRTbWxR0gGmAUFVX3lxTE9DT2JUUVlmVHpINU5PWkV3elowZ0M2UVVBbEZNS2w3S1gyelRmOC1ac2c1V3pYTFpCOXFBTEtGMjliVWdNQkVVajZQOXBrQ2gxc2Z2QXBSalNIaUNHV09aR3RSbHRWME9ndGpvaHVfd1kzbm9OQzZqVXktNDJqYW94Vk9CNmFraFRQRGlJTDFFaVNmZUg3RDdwbmNSTGdKWmxLNFNtbFE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "627f867add1f4c574561cbdb",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:12:00+00:00",
+      "last_update": "2026-12-06T09:12:00+00:00",
+      "event": "Victoria Beckham turns petrified: ‘What if they find out what was spilled emotionally!’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beckham",
+        "emotionally",
+        "find",
+        "international",
+        "news",
+        "out",
+        "petrified",
+        "spilled",
+        "the",
+        "they",
+        "turns",
+        "victoria",
+        "was",
+        "what"
+      ],
+      "source_excerpt": "Victoria Beckham turns petrified: ‘What if they find out what was spilled emotionally!’ The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlpjR3JnRU12cG1HeXdUbWgzVVJIX1FzX0dKckYxaUZpYU1BOHFIc2F2eFlqdVNRT2J3VGVWTVoycWpLOGF4ZXJpNHRGanlWQ0o5MFZBcGJEaFIzbGpMMWZmOVB6dGhJTnU1ZUZnYk1TT1FLdUp4bzdoVkctRzFmdmZIRy1XaEphazktTThkbFI3ZThjdURvQktBOUhJQVFRcVNSVTFfWURncDM0VlRGZ0dUUl9tcnVwQmJBNDRTa9IBvwFBVV95cUxQSlpjR3JnRU12cG1HeXdUbWgzVVJIX1FzX0dKckYxaUZpYU1BOHFIc2F2eFlqdVNRT2J3VGVWTVoycWpLOGF4ZXJpNHRGanlWQ0o5MFZBcGJEaFIzbGpMMWZmOVB6dGhJTnU1ZUZnYk1TT1FLdUp4bzdoVkctRzFmdmZIRy1XaEphazktTThkbFI3ZThjdURvQktBOUhJQVFRcVNSVTFfWURncDM0VlRGZ0dUUl9tcnVwQmJBNDRTaw?oc=5",
+          "published_at": "2026-12-06T09:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlpjR3JnRU12cG1HeXdUbWgzVVJIX1FzX0dKckYxaUZpYU1BOHFIc2F2eFlqdVNRT2J3VGVWTVoycWpLOGF4ZXJpNHRGanlWQ0o5MFZBcGJEaFIzbGpMMWZmOVB6dGhJTnU1ZUZnYk1TT1FLdUp4bzdoVkctRzFmdmZIRy1XaEphazktTThkbFI3ZThjdURvQktBOUhJQVFRcVNSVTFfWURncDM0VlRGZ0dUUl9tcnVwQmJBNDRTa9IBvwFBVV95cUxQSlpjR3JnRU12cG1HeXdUbWgzVVJIX1FzX0dKckYxaUZpYU1BOHFIc2F2eFlqdVNRT2J3VGVWTVoycWpLOGF4ZXJpNHRGanlWQ0o5MFZBcGJEaFIzbGpMMWZmOVB6dGhJTnU1ZUZnYk1TT1FLdUp4bzdoVkctRzFmdmZIRy1XaEphazktTThkbFI3ZThjdURvQktBOUhJQVFRcVNSVTFfWURncDM0VlRGZ0dUUl9tcnVwQmJBNDRTaw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9addb2c1cd91039e5971d2aa",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:29:54+00:00",
+      "last_update": "2026-12-06T09:29:54+00:00",
+      "event": "Britney Spears gets sweet birthday request from Paris Hilton’s son",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "birthday",
+        "britney",
+        "from",
+        "gets",
+        "hilton",
+        "international",
+        "news",
+        "paris",
+        "request",
+        "son",
+        "spears",
+        "sweet",
+        "the"
+      ],
+      "source_excerpt": "Britney Spears gets sweet birthday request from Paris Hilton’s son The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzZvV25DUzhZVVVYR25HMVJtQ1Z2NVFRV2I3dUFQandJcXllcXZCVjJab0tqcy1meEVtb3E5TFBJaEt1QnhnR1Vrbl9KUVZ1X0VPU19vbEFkRk5ZUjlnNlVueXdCVTUwazluZlJWZGk1aU05SERDczktSnZjcUxoanZkeVFzbENZVFhkcGE2X0tqSE9TQVlodld2Vk5CbmtYWTl5LWN6WdIBpwFBVV95cUxOZzZvV25DUzhZVVVYR25HMVJtQ1Z2NVFRV2I3dUFQandJcXllcXZCVjJab0tqcy1meEVtb3E5TFBJaEt1QnhnR1Vrbl9KUVZ1X0VPU19vbEFkRk5ZUjlnNlVueXdCVTUwazluZlJWZGk1aU05SERDczktSnZjcUxoanZkeVFzbENZVFhkcGE2X0tqSE9TQVlodld2Vk5CbmtYWTl5LWN6WQ?oc=5",
+          "published_at": "2026-12-06T09:29:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzZvV25DUzhZVVVYR25HMVJtQ1Z2NVFRV2I3dUFQandJcXllcXZCVjJab0tqcy1meEVtb3E5TFBJaEt1QnhnR1Vrbl9KUVZ1X0VPU19vbEFkRk5ZUjlnNlVueXdCVTUwazluZlJWZGk1aU05SERDczktSnZjcUxoanZkeVFzbENZVFhkcGE2X0tqSE9TQVlodld2Vk5CbmtYWTl5LWN6WdIBpwFBVV95cUxOZzZvV25DUzhZVVVYR25HMVJtQ1Z2NVFRV2I3dUFQandJcXllcXZCVjJab0tqcy1meEVtb3E5TFBJaEt1QnhnR1Vrbl9KUVZ1X0VPU19vbEFkRk5ZUjlnNlVueXdCVTUwazluZlJWZGk1aU05SERDczktSnZjcUxoanZkeVFzbENZVFhkcGE2X0tqSE9TQVlodld2Vk5CbmtYWTl5LWN6WQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3aa671ab88a711ea878a4b2",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T09:36:00+00:00",
+      "last_update": "2026-12-06T09:36:00+00:00",
+      "event": "Miley Cyrus breaks into tears while remembering late godmother Dolly Parton",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaks",
+        "cyrus",
+        "dolly",
+        "godmother",
+        "international",
+        "into",
+        "late",
+        "miley",
+        "news",
+        "parton",
+        "remembering",
+        "tears",
+        "the",
+        "while"
+      ],
+      "source_excerpt": "Miley Cyrus breaks into tears while remembering late godmother Dolly Parton The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNldCTWMtVFZUMkdmdHQtT192S1R0VEI2eFBsQXppT0o1Um84OVZ6VTdHQ25kM2NXNTRsdTJibnJ0SUdGMWZmYUQ2NzNmNWltNGNzODhfSzVfY3lOaTBab1Nza01Udk9hQ1NQMzU0dFpxMTdadGRrbTlYcmgzSGtMbFNHbUljZGJic0plLTFLTVVEUWE4cFJ2eEFWd1dxSnA1WGtndFJ5U3kxeEg2Y3dfOWxSZm3SAbQBQVVfeXFMUDZXQk1jLVRWVDJHZnR0LU9fdktUdFRCNnhQbEF6aU9KNVJvODlWelU3R0NuZDNjVzU0bHUyYm5ydElHRjFmZmFENjczZjVpbTRjczg4X0s1X2N5TmkwWm9Tc2tNVHZPYUNTUDM1NHRacTE3WnRka205WHJoM0hrTGxTR21JY2RiYnNKZS0xS01VRFFhOHBSdnhBVndXcUpwNVhrZ3RSeVN5MXhINmN3XzlsUmZt?oc=5",
+          "published_at": "2026-12-06T09:36:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNldCTWMtVFZUMkdmdHQtT192S1R0VEI2eFBsQXppT0o1Um84OVZ6VTdHQ25kM2NXNTRsdTJibnJ0SUdGMWZmYUQ2NzNmNWltNGNzODhfSzVfY3lOaTBab1Nza01Udk9hQ1NQMzU0dFpxMTdadGRrbTlYcmgzSGtMbFNHbUljZGJic0plLTFLTVVEUWE4cFJ2eEFWd1dxSnA1WGtndFJ5U3kxeEg2Y3dfOWxSZm3SAbQBQVVfeXFMUDZXQk1jLVRWVDJHZnR0LU9fdktUdFRCNnhQbEF6aU9KNVJvODlWelU3R0NuZDNjVzU0bHUyYm5ydElHRjFmZmFENjczZjVpbTRjczg4X0s1X2N5TmkwWm9Tc2tNVHZPYUNTUDM1NHRacTE3WnRka205WHJoM0hrTGxTR21JY2RiYnNKZS0xS01VRFFhOHBSdnhBVndXcUpwNVhrZ3RSeVN5MXhINmN3XzlsUmZt?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67cd9943c04a29fc154cc014",
+      "remembered_at": "2026-12-06T10:35:26.976663+00:00",
+      "event_date": "2026-12-06T10:34:21+00:00",
+      "last_update": "2026-12-06T10:34:21+00:00",
+      "event": "Stories from Irene Velez Torres",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "from",
+        "irene",
+        "stories",
+        "the",
+        "torres",
+        "tribune",
+        "velez"
+      ],
+      "source_excerpt": "Stories from Irene Velez Torres The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZ0UteDlhb2s5c2dmclVhVzdtSVotRnhfakhSOFZKTmJDa19abGNCbnBFVjBieklCNkgyMXZDNDl1SVVVWEtjZWxiOWVWTWpGQlhJT1ZYNEpuVXFrck5UTnpHYXo?oc=5",
+          "published_at": "2026-12-06T10:34:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZ0UteDlhb2s5c2dmclVhVzdtSVotRnhfakhSOFZKTmJDa19abGNCbnBFVjBieklCNkgyMXZDNDl1SVVVWEtjZWxiOWVWTWpGQlhJT1ZYNEpuVXFrck5UTnpHYXo?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-06T05:51:23.914017+00:00"
+  "updated_at": "2026-12-06T10:35:26.976663+00:00"
 }

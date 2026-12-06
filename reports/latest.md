@@ -1,10 +1,10 @@
-# News Hub report - Sun 06 Dec, 10:51 AM PKT
+# News Hub report - Sun 06 Dec, 03:35 PM PKT
 
 ## Collection
-- New items this run: 98 | items in rolling pool: 217
-- Unique story clusters: 182 (duplicates merged: 35)
-- Clusters dropped as already published/queued: 10; unchanged since last analysis: 2
-- Items per outlet: Dawn Pakistan 20, samaa tv 13, Geo News 11, Dawn 10, Dawn Latest 8, The Express Tribune 3, ARY News 3, Jang Urdu 3, Al Jazeera 3, Investify 3, PhoneWorld 2, CNN 2
+- New items this run: 206 | items in rolling pool: 304
+- Unique story clusters: 264 (duplicates merged: 40)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 4
+- Items per outlet: UrduPoint 100, Geo News 16, ARY News 11, Al Jazeera 8, ProPakistani 8, samaa tv 7, Dawn 6, The News International 6, The Express Tribune 5, Dawn Pakistan 4, Jang Urdu 3, Dunya News 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -32,130 +32,154 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### PTI demands judicial probe into recent Chagai attack  [NORMAL]
-- Poster: پی ٹی آئی کا چاغی حملے کی شفاف تحقیقات کا مطالبہ / PTI demands probe into Chagai attack | category politics
-- Alternative headline: PTI calls for transparent inquiry into Chagai incident
+### German FM hails Pakistan's diplomatic role as 'highest importance'  [NORMAL]
+- Poster: جرمن وزیرِ خارجہ کا پاکستان کے ساتھ تعاون کو انتہائی اہم قرار دینے کا اعلان / German FM terms Pakistan collaboration of highest importance | category politics
+- Alternative headline: Germany calls Pakistan collaboration vital for regional conflict resolution
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiekFVX3lxTE13X19OMTB4OGN5bngzNDNpT2VuSlNhM1kzQlBDVHhqVGJRNnNHVDdwVjlIc0pCY1gyQzExS0tqOUh3OXJiTEprOFRPUVFLVFNjd0VYd19PczdSdVo2TVliTm1YdHp1X1o0YlI3ajFGWk9fSEFiS0VlOW1R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiekFVX3lxTE13X19OMTB4OGN5bngzNDNpT2VuSlNhM1kzQlBDVHhqVGJRNnNHVDdwVjlIc0pCY1gyQzExS0tqOUh3OXJiTEprOFRPUVFLVFNjd0VYd19PczdSdVo2TVliTm1YdHp1X1o0YlI3ajFGWk9fSEFiS0VlOW1R?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Chagai attack, PTI, probe, Balochistan, security, politics | hashtags: #PTI #Chagai #PakistanNews #Politics
-- Scheduled: Sun 06 Dec, 10:51 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: German FM, Ishaq Dar, Pakistan Germany talks, R4 group, E4 bloc, Johann Wadephul | hashtags: #GermanFM #IshaqDar #PakistanGermany #Diplomacy #ForeignOffice
+- Scheduled: Sun 06 Dec, 03:35 PM PKT
 - Caption:
 ```
-The Pakistan Tehreek-e-Insaf has formally demanded a thorough and transparent probe into the recent security incident in Chagai.
+German Foreign Minister Johann Wadephul praised Pakistan's diplomatic mediation efforts during talks with Deputy Prime Minister Ishaq Dar in Islamabad.
 
-The Pakistan Tehreek-e-Insaf (PTI) has demanded a comprehensive judicial probe into the recent attack in Chagai. The party emphasized the need to uncover the facts behind the security breach and ensure accountability, according to reports published by Dawn.
+German Foreign Minister Johann Wadephul praised Pakistan's diplomatic efforts and role as a communication channel between Washington and Tehran during talks with Deputy Prime Minister Ishaq Dar in Islamabad. Wadephul emphasized that close collaboration between E4 and R4 countries is of the highest importance for resolving ongoing global conflicts.
 
-پاکستان تحریک انصاف (پی ٹی آئی) نے چاغی میں ہونے والے حالیہ حملے کی جامع تحقیقات کا مطالبہ کیا ہے۔ ڈان کی رپورٹ کے مطابق پارٹی نے سکیورٹی صورتحال اور واقعہ کے حقائق سامنے لانے پر زور دیا ہے۔
+جرمن وزیرِ خارجہ یوہان واڈیپول نے اسلام آباد میں نائب وزیرِ اعظم اسحاق ڈار سے ملاقات کے دوران پاکستان کی سفارتی کوششوں اور واشنگتن اور تہران کے درمیان ثالثی کے کردار کو سراہا۔ واڈیپول نے زور دیا کہ جاری تنازعات کے حل کے لیے ای فور اور آر فور ممالک کے درمیان قریبی تعاون انتہائی اہمیت کا حامل ہے۔
 
-First reported by Dawn
+First reported by Dawn Pakistan; also reported by Google News
 
-#PTI #Chagai #PakistanNews #Politics
+#GermanFM #IshaqDar #PakistanGermany #Diplomacy #ForeignOffice
 ```
 
-### Khyber uplift projects stalled as development funds are withheld  [NORMAL]
-- Poster: فنڈز کی بندش سے خیبر میں ترقیاتی منصوبے رک گئے / Khyber uplift projects stalled as funds withheld | category other
-- Alternative headline: Development projects in Khyber come to a halt amid fund withholding
+### Saudi-led coalition intercepts Houthi missile targeting Riyadh  [NORMAL]
+- Poster: سعودی عرب نے ریاض کو نشانہ بنانے والا حوثی میزائل ناکام بنا دیا / Saudi Arabia intercepts Houthi missile targeting Riyadh | category security
+- Alternative headline: Saudi air defense intercepts Houthi projectile aimed at capital
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGhjYUY5ejdUUDROZVRXNzc4eFRkTVZNaWIwSUhDS2JhSkhaeWhrekRJUXRQZWdXMG44XzFDaTdmYjdhUDNQZ1l3anAtMEo5MUhFVGhwRVNYTmFFc0tmUERIWlNkOTFwLS1YZHZzbzI4QTFNTVNjWHp6d0p1dmxrb3NXNlNvQnVkLXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGhjYUY5ejdUUDROZVRXNzc4eFRkTVZNaWIwSUhDS2JhSkhaeWhrekRJUXRQZWdXMG44XzFDaTdmYjdhUDNQZ1l3anAtMEo5MUhFVGhwRVNYTmFFc0tmUERIWlNkOTFwLS1YZHZzbzI4QTFNTVNjWHp6d0p1dmxrb3NXNlNvQnVkLXc?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Khyber development funds, uplift projects, funds withheld, Khyber, infrastructure | hashtags: #Khyber #Development #PakistanNews
-- Scheduled: Sun 06 Dec, 11:01 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5
+- Supporting coverage: Dawn, Dawn, samaa tv, Dawn, The Express Tribune
+- Keywords: Houthi missile, Saudi Arabia, Riyadh, Saudi-led coalition, intercepted missile, Yemen conflict | hashtags: #SaudiArabia #Riyadh #Houthi #Security #MiddleEast
+- Scheduled: Sun 06 Dec, 03:45 PM PKT
 - Caption:
 ```
-Important development and uplift projects across Khyber have reportedly come to a standstill due to the withholding of allocated funds.
+Saudi air defenses successfully intercepted a ballistic missile launched by Houthi rebels toward the capital city of Riyadh.
 
-Khyber uplift projects have been stalled as essential development funds remain withheld. According to Dawn, the delay in fund release has severely impacted ongoing infrastructure and community work in the region, raising concerns among local stakeholders.
+Saudi Arabia's air defense forces successfully intercepted and destroyed a Houthi missile and drones targeting the capital city of Riyadh. The attack prompted widespread condemnations from regional allies, highlighting ongoing security tensions in the kingdom.
 
-فنڈز روکے جانے کے باعث خیبر میں ترقیاتی منصوبے تعطل کا شکار ہو گئے ہیں۔ ڈان کی رپورٹ کے مطابق فنڈز کی فراہمی میں تاخیر سے علاقے میں جاری بنیادی ڈھانچے کے کام متاثر ہوئے ہیں۔
+سعودی عرب کی فضائی دفاعی افواج نے دارالحکومت ریاض کو نشانہ بنانے والے حوثی میزائل اور ڈرونز کو کامیابی سے ناکام بنا دیا۔ اس حملے پر علاقائی حلیفوں کی طرف سے شدید مذمت کی گئی ہے، جو مملکت میں جاری سکیورٹی کشیدگی کو ظاہر کرتی ہے۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Samaa TV and The Express Tribune
 
-#Khyber #Development #PakistanNews
+#SaudiArabia #Riyadh #Houthi #Security #MiddleEast
 ```
 
-### Rawalpindi Ring Road nears completion as commissioner reviews progress  [NORMAL]
-- Poster: راولپنڈی رنگ روڈ کی تکمیل قریب، کمشنر کا دورہ / Ring Road nears completion, commissioner reviews progress | category other
-- Alternative headline: Commissioner inspects final stages of Rawalpindi Ring Road project
+### Karachi announces traffic diversions for Sindh Culture Day  [NORMAL]
+- Poster: سندھ کلچر ڈے: کراچی میں ٹریفک کی روانی کے لیے متبادل راستوں کا اعلان / Sindh Culture Day: Karachi traffic diversions announced | category other
+- Alternative headline: Road closures and diversions announced across Karachi for Culture Day rallies
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Rawalpindi Ring Road, commissioner, completion, infrastructure, Rawalpindi | hashtags: #Rawalpindi #RingRoad #Infrastructure #PakistanNews
-- Scheduled: Sun 06 Dec, 11:11 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures
+- Supporting coverage: Geo News, Geo News, Dawn Pakistan
+- Keywords: Sindh Culture Day, Karachi traffic, road closures, traffic diversions, Press Club Chowk, Sharea Faisal | hashtags: #SindhCultureDay #KarachiTraffic #RoadClosure #Karachi #CultureDay
+- Scheduled: Sun 06 Dec, 03:55 PM PKT
 - Caption:
 ```
-The much-anticipated Rawalpindi Ring Road project is nearing its final completion stages as local authorities review ongoing work.
+Karachi traffic police announced comprehensive road closures and diversion routes across key city points to manage Sindh Culture Day rallies.
 
-The Rawalpindi Ring Road project is nearing completion, with the commissioner recently reviewing site progress. According to Dawn, authorities are closely monitoring the remaining construction work to ensure timely finalization and opening of the major bypass.
+Karachi traffic police announced extensive road closures and alternative diversion routes across several parts of the metropolis for Sindh Culture Day celebrations. Key locations including Press Club Chowk, Sharea Faisal at Nursery, and surrounding areas of Mazar-e-Quaid faced temporary closures.
 
-راولپنڈی رنگ روڈ کا منصوبہ تکمیل کے آخری مراحل میں داخل ہو گیا ہے، کمشنر نے پیش رفت کا جائزہ لیا ہے۔ ڈان کے مطابق حکام باقی ماندہ تعمیراتی کام کی جلد تکمیل کو یقینی بنا رہے ہیں۔
+کراچی ٹریفک پولیس نے سندھ کلچر ڈے کی تقریبات اور ریلیوں کے سلسلے میں شہر کے مختلف حصوں میں سڑکوں کی بندش اور متبادل ٹریفک کے راستوں کا اعلان کیا۔ پریس کلب چوک، نرسری پر شاہراہ فیصل اور مزارِ قائد کے گردونواح سمیت اہم مقامات عارضی طور پر بند رہے۔
 
-First reported by Dawn
+First reported by Geo News; also reported by Dawn Pakistan
 
-#Rawalpindi #RingRoad #Infrastructure #PakistanNews
+#SindhCultureDay #KarachiTraffic #RoadClosure #Karachi #CultureDay
 ```
 
-### German FM Johann Wadephul arrives in Pakistan for official visit  [NORMAL]
-- Poster: جرمن وزیر خارجہ جوہান واڈپھول پاکستان پہنچ گئے / German FM arrives in Pakistan | category world
-- Alternative headline: German Foreign Minister lands in Pakistan for high-level meetings
+### US strongly condemns Reko Diq attack and backs Pakistan  [NORMAL]
+- Poster: امریکہ کی ریکوڈک حملے کی شدید مذمت، پاکستان کے ساتھ یکجہتی کا اظہار / US condemns Reko Diq attack and backs Pakistan | category security
+- Alternative headline: United States expresses solidarity with Pakistan following Reko Diq incident
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: German FM Pakistan visit, Johann Wadephul, Germany, diplomacy, foreign minister | hashtags: #Germany #Pakistan #Diplomacy #ForeignOffice
-- Scheduled: Sun 06 Dec, 11:21 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5
+- Supporting coverage: samaa tv, ARY News
+- Keywords: Reko Diq attack, US condemnation, Pakistan terrorism, solidarity, security | hashtags: #RekoDiq #US #Pakistan #CounterTerrorism #Solidarity
+- Scheduled: Sun 06 Dec, 04:05 PM PKT
 - Caption:
 ```
-German Foreign Minister Johann Wadephul has arrived in Pakistan for a series of diplomatic and official engagements.
+The United States strongly condemned the attack in Reko Diq, reiterating firm support and solidarity with Pakistan against terrorism.
 
-German Foreign Minister Johann Wadephul has arrived in Pakistan on an official visit. According to Dawn, his agenda includes high-level discussions with Pakistani leadership aimed at strengthening bilateral ties and regional cooperation.
+The United States strongly condemned the recent attack in Reko Diq, expressing firm solidarity with Pakistan in its ongoing fight against terrorism. Washington reiterated its commitment to supporting regional security and stability alongside Pakistani authorities.
 
-جرمن وزیر خارجہ جوہان واڈپھول سرکاری دورے پر پاکستان پہنچ گئے ہیں۔ ڈان کی رپورٹ کے مطابق ان کے دورے کا مقصد دوطرفہ تعلقات کو مضبوط بنانا اور باہمی امور پر تبادلہ خیال کرنا ہے۔
+امریکہ نے ریکوڈک میں ہونے والے حالیہ حملے کی شدید مذمت کرتے ہوئے دہشت گردی کے خلاف جنگ میں پاکستان کے ساتھ مکمل یکجہتی کا اظہار کیا۔ واشنگٹن نے پاکستانی حکام کے ساتھ علاقائی سلامتی اور استحکام کے لیے تعاون کے عزم کا اعادہ کیا۔
 
-First reported by Dawn
+First reported by Samaa TV; also reported by ARY News
 
-#Germany #Pakistan #Diplomacy #ForeignOffice
+#RekoDiq #US #Pakistan #CounterTerrorism #Solidarity
 ```
 
-### Competition Commission of Pakistan imposes Rs15m fine on tractor maker  [NORMAL]
-- Poster: مساابقتی کمیشن کا ٹریکٹر ساز ادارے پر 1.5 کروڑ روپے جرمانہ / CCP imposes Rs15m fine on tractor maker | category economy
-- Alternative headline: CCP slaps Rs15m penalty on tractor manufacturing company
+### Shanghai shatters December heat record as snowstorm hits Beijing  [NORMAL]
+- Poster: شنگھائی میں دسمبر کی گرمی کا ریکارڈ ٹوٹ گیا، بیجنگ میں برفباری / Shanghai breaks December heat record as snowstorm hits Beijing | category weather
+- Alternative headline: Extreme weather in China: record heat in Shanghai, snow in Beijing
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5
-- Supporting coverage: Dawn, Investify
-- Keywords: CCP fine tractor maker, Competition Commission, tractor, fine, economy, CCP | hashtags: #CCP #Economy #PakistanNews #Business
-- Scheduled: Sun 06 Dec, 11:31 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Shanghai heat record, Beijing snowstorm, China weather, December heat, extreme weather | hashtags: #Shanghai #Beijing #ChinaWeather #Snowstorm #Climate
+- Scheduled: Sun 06 Dec, 04:15 PM PKT
 - Caption:
 ```
-The Competition Commission of Pakistan has taken regulatory action by imposing a heavy fine on a major tractor manufacturer.
+Extreme weather conditions gripped China as Shanghai recorded unprecedented December warmth while a severe snowstorm struck Beijing.
 
-The Competition Commission of Pakistan (CCP) has imposed a fine of Rs15 million on a tractor manufacturer for regulatory violations. According to Dawn, the action was taken following findings of anti-competitive practices within the market.
+China experienced extreme weather contrasts as Shanghai shattered its historical December temperature record, while a heavy snowstorm simultaneously struck the capital city of Beijing. The contrasting climate events highlight unusual weather patterns across the region.
 
-کمپیٹیشن کمیشن آف پاکستان (سی سی پی) نے قواعد کی خلاف ورزی پر ایک ٹریکٹر ساز ادارے پر 1 کروڑ 50 لاکھ روپے کا جرمانہ عائد کیا ہے۔ ڈان کی رپورٹ کے مطابق یہ کارروائی مارکیٹ میں قواعد کی خلاف ورزی پر کی گئی۔
+چین میں موسم کی شدید تضاد کیفیت دیکھنے میں آئی جہاں شنگھائی میں دسمبر کا گرمی کا پرانا ریکارڈ ٹوٹ گیا، جبکہ دارالحکومت بیجنگ میں شدید برفباری نے نظام زندگی کو متاثر کیا۔ موسمیاتی تبدیلیوں کے یہ واقعات پورے خطے میں غیر معمولی موسمی صورتحال کو ظاہر کرتے ہیں۔
 
 First reported by Dawn
 
-#CCP #Economy #PakistanNews #Business
+#Shanghai #Beijing #ChinaWeather #Snowstorm #Climate
 ```
 
-- Indian outlets blocked this run: 6 items
+### Meta removes 1.5 million teen accounts under Australia social media ban  [NORMAL]
+- Poster: میٹا نے آسٹریلیا میں پابندی کے بعد ڈیڑھ لاکھ سے زائد نو عمر اکاؤنٹس بند کر دیے / Meta removes 1.5m teen accounts in Australia social media ban | category tech
+- Alternative headline: Australia social media ban hits 1.5 million teen accounts in first year: Meta
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year
+- Supporting coverage: ARY News, Geo News
+- Keywords: Australia social media ban, Meta teen accounts, Facebook Instagram ban, under-16 ban, Antigone Davis | hashtags: #Meta #Australia #SocialMediaBan #Teens #TechNews
+- Scheduled: Sun 06 Dec, 04:25 PM PKT
+- Caption:
+```
+Meta reported removing over 1.5 million Australian teen accounts during the first year of the country's landmark social media ban.
+
+Meta announced that it has removed over 1.5 million Australian teenager accounts from Facebook and Instagram during the first year of the country's landmark social media ban for under-16s. Despite compliance efforts using proactive AI enforcement, regulators noted that many teens continue to find ways around restrictions.
+
+میٹا نے اعلان کیا ہے کہ اس نے 16 سال سے کم عمر افراد کے لیے آسٹریلیا کی تاریخی سوشل میڈیا پابندی کے پہلے سال کے دوران فیس بک اور انسٹاگرام سے 15 لاکھ سے زائد نو عمر اکاؤنٹس ہٹا دیے۔ مصنوعی ذہانت کے نفاذ کے باوجود، ریگولیٹرز کا کہنا ہے کہ بہت سے نوجوان پابندیوں سے بچنے کے طریقے ڈھونڈ رہے ہیں۔
+
+First reported by ARY News; also reported by Geo News and Reuters
+
+#Meta #Australia #SocialMediaBan #Teens #TechNews
+```
+
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -256,24 +280,28 @@ First reported by Dawn
 - [published] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
 - [published] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
 - [published] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
-- [queued] normal | US Army Executes Fort Hood Gunman Nidal Hasan by Firing Squad | Sun 06 Dec, 07:22 AM PKT
-- [queued] normal | R-4 Backs Islamabad and Doha Diplomatic Push | Sun 06 Dec, 07:32 AM PKT
-- [queued] normal | Exploring Pakistan's Position in the Evolving Global Order | Sun 06 Dec, 07:42 AM PKT
-- [queued] normal | Spotlight: Taking Pakistan to the World Stage | Sun 06 Dec, 07:52 AM PKT
-- [queued] normal | Minister Proposes Establishment of Pakistan-Turkiye Knowledge Corridor | Sun 06 Dec, 08:02 AM PKT
-- [queued] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
+- [published] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
 - [queued] normal | Khyber uplift projects stalled as development funds are withheld | Sun 06 Dec, 11:01 AM PKT
 - [queued] normal | Rawalpindi Ring Road nears completion as commissioner reviews progress | Sun 06 Dec, 11:11 AM PKT
 - [queued] normal | German FM Johann Wadephul arrives in Pakistan for official visit | Sun 06 Dec, 11:21 AM PKT
 - [queued] normal | Competition Commission of Pakistan imposes Rs15m fine on tractor maker | Sun 06 Dec, 11:31 AM PKT
+- [queued] normal | German FM hails Pakistan's diplomatic role as 'highest importance' | Sun 06 Dec, 03:35 PM PKT
+- [queued] normal | Saudi-led coalition intercepts Houthi missile targeting Riyadh | Sun 06 Dec, 03:45 PM PKT
+- [queued] normal | Karachi announces traffic diversions for Sindh Culture Day | Sun 06 Dec, 03:55 PM PKT
+- [queued] normal | US strongly condemns Reko Diq attack and backs Pakistan | Sun 06 Dec, 04:05 PM PKT
+- [queued] normal | Shanghai shatters December heat record as snowstorm hits Beijing | Sun 06 Dec, 04:15 PM PKT
+- [queued] normal | Meta removes 1.5 million teen accounts under Australia social media ba | Sun 06 Dec, 04:25 PM PKT
 
 ## Publishing this run
-- Published 'Tributes Paid to Jailed PTI Workers Across the Country'.
+- Published 'PTI demands judicial probe into recent Chagai attack'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 4478 | output tokens: 3251
+- Calls: 3 | prompt tokens: 8910 | output tokens: 3652
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
