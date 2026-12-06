@@ -1,14 +1,15 @@
-# News Hub report - Sun 06 Dec, 03:35 PM PKT
+# News Hub report - Sun 06 Dec, 11:52 PM PKT
 
 ## Collection
-- New items this run: 206 | items in rolling pool: 304
-- Unique story clusters: 264 (duplicates merged: 40)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 4
-- Items per outlet: UrduPoint 100, Geo News 16, ARY News 11, Al Jazeera 8, ProPakistani 8, samaa tv 7, Dawn 6, The News International 6, The Express Tribune 5, Dawn Pakistan 4, Jang Urdu 3, Dunya News 2
+- New items this run: 156 | items in rolling pool: 156
+- Unique story clusters: 143 (duplicates merged: 13)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 39, Pakistan Today 17, Engadget 15, Al Jazeera 12, ARY News 11, samaa tv 7, Geo News 6, Jang Urdu 5, BBC World 5, Dawn 3, Dawn Pakistan 3, Dawn Latest 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL? | https://www.youtube.com/watch?v=6lcU8A0ifRs
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -32,154 +33,154 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### German FM hails Pakistan's diplomatic role as 'highest importance'  [NORMAL]
-- Poster: جرمن وزیرِ خارجہ کا پاکستان کے ساتھ تعاون کو انتہائی اہم قرار دینے کا اعلان / German FM terms Pakistan collaboration of highest importance | category politics
-- Alternative headline: Germany calls Pakistan collaboration vital for regional conflict resolution
+### US Senate Democratic Leader Chuck Schumer to Retire in 2028  [NORMAL]
+- Poster: امریکی سینیٹ کے رہنما چک شمر 2028 میں ریٹائر ہو جائیں گے / US Senate leader Chuck Schumer to retire in 2028 | category us_politics
+- Alternative headline: Chuck Schumer Announces He Will Not Seek Re-election in 2028
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: German FM, Ishaq Dar, Pakistan Germany talks, R4 group, E4 bloc, Johann Wadephul | hashtags: #GermanFM #IshaqDar #PakistanGermany #Diplomacy #ForeignOffice
-- Scheduled: Sun 06 Dec, 03:35 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career
+- Supporting coverage: BBC World, Dawn Latest
+- Keywords: Chuck Schumer, US Senate, Democrats, retire, New York Times, Congress | hashtags: #ChuckSchumer #USPolitics #Senate #Democrats
+- Scheduled: Sun 06 Dec, 11:52 PM PKT
 - Caption:
 ```
-German Foreign Minister Johann Wadephul praised Pakistan's diplomatic mediation efforts during talks with Deputy Prime Minister Ishaq Dar in Islamabad.
+US Senate Democratic leader Chuck Schumer has announced he will not seek re-election in 2028, concluding a nearly five-decade career in Congress.
 
-German Foreign Minister Johann Wadephul praised Pakistan's diplomatic efforts and role as a communication channel between Washington and Tehran during talks with Deputy Prime Minister Ishaq Dar in Islamabad. Wadephul emphasized that close collaboration between E4 and R4 countries is of the highest importance for resolving ongoing global conflicts.
+US Senator Chuck Schumer announced he will not seek re-election in 2028, ending a nearly five-decade congressional career. Speaking to the New York Times, he stated it is time to pass the torch. Schumer, 76, will assume the role of Senate majority leader in January.
 
-جرمن وزیرِ خارجہ یوہان واڈیپول نے اسلام آباد میں نائب وزیرِ اعظم اسحاق ڈار سے ملاقات کے دوران پاکستان کی سفارتی کوششوں اور واشنگتن اور تہران کے درمیان ثالثی کے کردار کو سراہا۔ واڈیپول نے زور دیا کہ جاری تنازعات کے حل کے لیے ای فور اور آر فور ممالک کے درمیان قریبی تعاون انتہائی اہمیت کا حامل ہے۔
+امریکی سینیٹر چک شمر نے اعلان کیا ہے کہ وہ 2028 میں دوبارہ انتخاب نہیں لڑیں گے، جس سے ان کا تقریباً پانچ دہائیوں پر محیط پارلیمانی کیریئر ختم ہو جائے گا۔ انہوں نے کہاکہ اب ذمہ داری دوسروں کو سونپنے کا وقت ہے۔
 
-First reported by Dawn Pakistan; also reported by Google News
+First reported by Dawn.
 
-#GermanFM #IshaqDar #PakistanGermany #Diplomacy #ForeignOffice
+#ChuckSchumer #USPolitics #Senate #Democrats
 ```
 
-### Saudi-led coalition intercepts Houthi missile targeting Riyadh  [NORMAL]
-- Poster: سعودی عرب نے ریاض کو نشانہ بنانے والا حوثی میزائل ناکام بنا دیا / Saudi Arabia intercepts Houthi missile targeting Riyadh | category security
-- Alternative headline: Saudi air defense intercepts Houthi projectile aimed at capital
+### Quetta Corps Commander Reviews Security at Reko Diq After Attack  [NORMAL]
+- Poster: کوئٹہ کور کمانڈر کا ریکوڈک میں سیکیورٹی کا جائزہ / Quetta Corps commander reviews Reko Diq security | category other
+- Alternative headline: Commander Quetta Corps Inspects Security Arrangements Following Reko Diq Incident
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDVrZFg4NTFNVl9USkE0QXRzaXBTWVpiUDhhWXFMYTIxZndtaWo1cnV4d0ZCaEY3eWFDYlNLeEJ1RzBSbGZVWTRzMDQxbTd5QTF2cUR3dTBUWmJvQVplWVdJQjBDbFhiMHRqUVFsdER5MTBFOTRjT3lMMjlpZi1CZnlkcnFPTkNfLV9WNTRxR0tyMEk?oc=5
-- Supporting coverage: Dawn, Dawn, samaa tv, Dawn, The Express Tribune
-- Keywords: Houthi missile, Saudi Arabia, Riyadh, Saudi-led coalition, intercepted missile, Yemen conflict | hashtags: #SaudiArabia #Riyadh #Houthi #Security #MiddleEast
-- Scheduled: Sun 06 Dec, 03:45 PM PKT
-- Caption:
-```
-Saudi air defenses successfully intercepted a ballistic missile launched by Houthi rebels toward the capital city of Riyadh.
-
-Saudi Arabia's air defense forces successfully intercepted and destroyed a Houthi missile and drones targeting the capital city of Riyadh. The attack prompted widespread condemnations from regional allies, highlighting ongoing security tensions in the kingdom.
-
-سعودی عرب کی فضائی دفاعی افواج نے دارالحکومت ریاض کو نشانہ بنانے والے حوثی میزائل اور ڈرونز کو کامیابی سے ناکام بنا دیا۔ اس حملے پر علاقائی حلیفوں کی طرف سے شدید مذمت کی گئی ہے، جو مملکت میں جاری سکیورٹی کشیدگی کو ظاہر کرتی ہے۔
-
-First reported by Dawn; also reported by Samaa TV and The Express Tribune
-
-#SaudiArabia #Riyadh #Houthi #Security #MiddleEast
-```
-
-### Karachi announces traffic diversions for Sindh Culture Day  [NORMAL]
-- Poster: سندھ کلچر ڈے: کراچی میں ٹریفک کی روانی کے لیے متبادل راستوں کا اعلان / Sindh Culture Day: Karachi traffic diversions announced | category other
-- Alternative headline: Road closures and diversions announced across Karachi for Culture Day rallies
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures
-- Supporting coverage: Geo News, Geo News, Dawn Pakistan
-- Keywords: Sindh Culture Day, Karachi traffic, road closures, traffic diversions, Press Club Chowk, Sharea Faisal | hashtags: #SindhCultureDay #KarachiTraffic #RoadClosure #Karachi #CultureDay
-- Scheduled: Sun 06 Dec, 03:55 PM PKT
-- Caption:
-```
-Karachi traffic police announced comprehensive road closures and diversion routes across key city points to manage Sindh Culture Day rallies.
-
-Karachi traffic police announced extensive road closures and alternative diversion routes across several parts of the metropolis for Sindh Culture Day celebrations. Key locations including Press Club Chowk, Sharea Faisal at Nursery, and surrounding areas of Mazar-e-Quaid faced temporary closures.
-
-کراچی ٹریفک پولیس نے سندھ کلچر ڈے کی تقریبات اور ریلیوں کے سلسلے میں شہر کے مختلف حصوں میں سڑکوں کی بندش اور متبادل ٹریفک کے راستوں کا اعلان کیا۔ پریس کلب چوک، نرسری پر شاہراہ فیصل اور مزارِ قائد کے گردونواح سمیت اہم مقامات عارضی طور پر بند رہے۔
-
-First reported by Geo News; also reported by Dawn Pakistan
-
-#SindhCultureDay #KarachiTraffic #RoadClosure #Karachi #CultureDay
-```
-
-### US strongly condemns Reko Diq attack and backs Pakistan  [NORMAL]
-- Poster: امریکہ کی ریکوڈک حملے کی شدید مذمت، پاکستان کے ساتھ یکجہتی کا اظہار / US condemns Reko Diq attack and backs Pakistan | category security
-- Alternative headline: United States expresses solidarity with Pakistan following Reko Diq incident
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFVOZmh6V24yMXBMd0xPbUpMQmVUdlFTZ2FFSHowYzNKeVRkdzE0a2x2TXpGMlZpYVJpeHVkT1c4Y3I3b05IM1gxZ3FUNG5UY1V6cVhrNUJSYXY4b2dLTkh0bjdiWjEzR1JRSWJiclBPRTZzXzJhVUo4Mlo1eHBfVmhCUFB6UUlPQm5HalZQdDlxS1dMNUN3?oc=5
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5
 - Supporting coverage: samaa tv, ARY News
-- Keywords: Reko Diq attack, US condemnation, Pakistan terrorism, solidarity, security | hashtags: #RekoDiq #US #Pakistan #CounterTerrorism #Solidarity
-- Scheduled: Sun 06 Dec, 04:05 PM PKT
+- Keywords: Reko Diq, Quetta Corps Commander, security, Balochistan, terrorist attack | hashtags: #RekoDiq #Quetta #Balochistan #Security
+- Scheduled: Mon 07 Dec, 12:02 AM PKT
 - Caption:
 ```
-The United States strongly condemned the attack in Reko Diq, reiterating firm support and solidarity with Pakistan against terrorism.
+The Quetta Corps commander has reviewed security arrangements at the Reko Diq project following a recent terrorist attack.
 
-The United States strongly condemned the recent attack in Reko Diq, expressing firm solidarity with Pakistan in its ongoing fight against terrorism. Washington reiterated its commitment to supporting regional security and stability alongside Pakistani authorities.
+The Quetta Corps commander visited and reviewed security arrangements at the Reko Diq project following a recent terrorist attack in the area, as authorities work to strengthen measures and maintain stability in Balochistan.
 
-امریکہ نے ریکوڈک میں ہونے والے حالیہ حملے کی شدید مذمت کرتے ہوئے دہشت گردی کے خلاف جنگ میں پاکستان کے ساتھ مکمل یکجہتی کا اظہار کیا۔ واشنگٹن نے پاکستانی حکام کے ساتھ علاقائی سلامتی اور استحکام کے لیے تعاون کے عزم کا اعادہ کیا۔
+کوئٹہ کے کور کمانڈر نے دہشت گردانہ حملے کے بعد ریکوڈک منصوبے پر سیکیورٹی کے انتظامات کا جائزہ لیا ہے، تاکہ علاقے میں حفاظتی اقدامات کو مزید مؤثر بنایا جا سکے۔
 
-First reported by Samaa TV; also reported by ARY News
+First reported by samaa tv; also reported by ARY News.
 
-#RekoDiq #US #Pakistan #CounterTerrorism #Solidarity
+#RekoDiq #Quetta #Balochistan #Security
 ```
 
-### Shanghai shatters December heat record as snowstorm hits Beijing  [NORMAL]
-- Poster: شنگھائی میں دسمبر کی گرمی کا ریکارڈ ٹوٹ گیا، بیجنگ میں برفباری / Shanghai breaks December heat record as snowstorm hits Beijing | category weather
-- Alternative headline: Extreme weather in China: record heat in Shanghai, snow in Beijing
+### Iran Strongly Condemns Terrorist Attack on Reko Diq Project  [NORMAL]
+- Poster: ایران کی ریکوڈک میں دہشت گرد حملے کی شدید مذمت / Iran condemns terrorist attack on Reko Diq | category other
+- Alternative headline: Iran Foreign Ministry Condemns Reko Diq Attack and Expresses Condolences
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWt0azYtRllkcDRuOGNwRU53NFJWdExkRWF3TzJZNUdYaFo4bzBBU1BDMGJVZzVYLVFmWDgyNThaTnNoQ2lORzhFNTFUdkIzYnkxX3NwWGE2bl9INWZ2WHBLWVlGZGY2ei14VVFNc25FM1dObGVweEVzTnNqLUxSU0ZsRi1jZjZwZ3BEZ0pGdzZFSWMxZWpWbWFZY2loVVk?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Shanghai heat record, Beijing snowstorm, China weather, December heat, extreme weather | hashtags: #Shanghai #Beijing #ChinaWeather #Snowstorm #Climate
-- Scheduled: Sun 06 Dec, 04:15 PM PKT
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1639847 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1639847
+- Supporting coverage: UrduPoint, UrduPoint, UrduPoint, Jang Urdu
+- Keywords: Iran, Reko Diq, condemnation, terrorist attack, Esmaeil Baghaei | hashtags: #Iran #RekoDiq #Pakistan #Condemnation
+- Scheduled: Mon 07 Dec, 12:12 AM PKT
 - Caption:
 ```
-Extreme weather conditions gripped China as Shanghai recorded unprecedented December warmth while a severe snowstorm struck Beijing.
+Iran has strongly condemned the terrorist attack in Balochistan's Reko Diq, offering condolences to the victims' families and the Pakistani government.
 
-China experienced extreme weather contrasts as Shanghai shattered its historical December temperature record, while a heavy snowstorm simultaneously struck the capital city of Beijing. The contrasting climate events highlight unusual weather patterns across the region.
+Iran has strongly condemned the terrorist attack at Reko Diq in Balochistan, expressing condolences to the victims' families and the Pakistani government. Iranian Foreign Ministry spokesperson Esmaeil Baghaei emphasized the need for regional cooperation against terrorism.
 
-چین میں موسم کی شدید تضاد کیفیت دیکھنے میں آئی جہاں شنگھائی میں دسمبر کا گرمی کا پرانا ریکارڈ ٹوٹ گیا، جبکہ دارالحکومت بیجنگ میں شدید برفباری نے نظام زندگی کو متاثر کیا۔ موسمیاتی تبدیلیوں کے یہ واقعات پورے خطے میں غیر معمولی موسمی صورتحال کو ظاہر کرتے ہیں۔
+ایران نے بلوچستان کے علاقے ریکوڈک میں دہشت گرد حملے کی شدید الفاظ میں مذمت کی ہے اور متاثرین کے اہل خانہ سے دلی تعزیت کا اظہار کیا ہے۔ ایرانی وزارت خارجہ کے ترجمان نے دہشت گردی کے خلاف علاقائی تعاون کی ضرورت پر زور دیا ہے۔
 
-First reported by Dawn
+First reported by Jang Urdu; also reported by UrduPoint.
 
-#Shanghai #Beijing #ChinaWeather #Snowstorm #Climate
+#Iran #RekoDiq #Pakistan #Condemnation
 ```
 
-### Meta removes 1.5 million teen accounts under Australia social media ban  [NORMAL]
-- Poster: میٹا نے آسٹریلیا میں پابندی کے بعد ڈیڑھ لاکھ سے زائد نو عمر اکاؤنٹس بند کر دیے / Meta removes 1.5m teen accounts in Australia social media ban | category tech
-- Alternative headline: Australia social media ban hits 1.5 million teen accounts in first year: Meta
+### Sit-ins in AJK's Poonch Come to an End After Six Months  [NORMAL]
+- Poster: آزاد کشمیر کے ضلع پونچھ میں چھ ماہ بعد دھرنے ختم / Sit-ins in AJK's Poonch end after 6 months | category other
+- Alternative headline: Protest Sit-ins in Azad Kashmir's Poonch Finally Conclude After 6 Months
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Poonch, AJK, sit-ins, protest, Azad Kashmir | hashtags: #Poonch #AJK #Protest #Kashmir
+- Scheduled: Mon 07 Dec, 12:22 AM PKT
+- Caption:
+```
+Protest sit-ins in Azad Jammu and Kashmir's Poonch district have officially ended after lasting for six months.
+
+Protest sit-ins in Azad Jammu and Kashmir's Poonch district have concluded after continuing for six months, bringing an end to the prolonged demonstrations in the region.
+
+آزاد کشمیر کے ضلع پونچھ میں چھ ماہ تک جاری رہنے والے احتجاجی دھرنے بالآخر ختم ہو گئے ہیں، جس سے علاقے میں طویل عرصے سے جاری دھرنوں کا سلسلہ تھم گیا ہے۔
+
+First reported by Dawn.
+
+#Poonch #AJK #Protest #Kashmir
+```
+
+### Nobel Laureates Say AI Can Open New Frontiers for Science  [NORMAL]
+- Poster: مصنوعی ذہانت سائنس کے لیے نیا آغاز ثابت ہو سکتی ہے: نوبل انعام یافتہ / AI can be new beginning for science: Nobel laureates | category science
+- Alternative headline: AI Can Be a New Beginning for Science, Nobel Medicine Laureates State
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates
 - Supporting coverage: ARY News, Geo News
-- Keywords: Australia social media ban, Meta teen accounts, Facebook Instagram ban, under-16 ban, Antigone Davis | hashtags: #Meta #Australia #SocialMediaBan #Teens #TechNews
-- Scheduled: Sun 06 Dec, 04:25 PM PKT
+- Keywords: Artificial Intelligence, Nobel Prize, medicine, science, discoveries | hashtags: #AI #NobelPrize #Science #Technology
+- Scheduled: Mon 07 Dec, 12:32 AM PKT
 - Caption:
 ```
-Meta reported removing over 1.5 million Australian teen accounts during the first year of the country's landmark social media ban.
+Nobel medicine laureates have stated that artificial intelligence can represent a new beginning for science, provided it is used as a tool.
 
-Meta announced that it has removed over 1.5 million Australian teenager accounts from Facebook and Instagram during the first year of the country's landmark social media ban for under-16s. Despite compliance efforts using proactive AI enforcement, regulators noted that many teens continue to find ways around restrictions.
+Artificial intelligence can represent a new beginning for science and unlock new discoveries if researchers use it as a tool rather than relying on it completely, two winners of the 2026 Nobel medicine prize said. They emphasized that human scrutiny remains essential.
 
-میٹا نے اعلان کیا ہے کہ اس نے 16 سال سے کم عمر افراد کے لیے آسٹریلیا کی تاریخی سوشل میڈیا پابندی کے پہلے سال کے دوران فیس بک اور انسٹاگرام سے 15 لاکھ سے زائد نو عمر اکاؤنٹس ہٹا دیے۔ مصنوعی ذہانت کے نفاذ کے باوجود، ریگولیٹرز کا کہنا ہے کہ بہت سے نوجوان پابندیوں سے بچنے کے طریقے ڈھونڈ رہے ہیں۔
+2026 کے طب کے نوبل انعام یافتہ سائنسدانوں کا کہنا ہے کہ اگر مصنوعی ذہانت کو مکمل انحصار کے بجائے ایک اوزار کے طور پر استعمال کیا جائے تو یہ سائنس میں ایک نئے آغاز اور اہم دریافتوں کا ذریعہ بن سکتی ہے۔
 
-First reported by ARY News; also reported by Geo News and Reuters
+First reported by ARY News; also reported by Geo News.
 
-#Meta #Australia #SocialMediaBan #Teens #TechNews
+#AI #NobelPrize #Science #Technology
 ```
 
-- Indian outlets blocked this run: 5 items
+### Iran Condemns Attack on Pakistan's Reko Diq Project  [NORMAL]
+- Poster: ایران کی پاکستان کے ریکوڈک منصوبے پر حملے کی مذمت / Iran condemns attack on Pakistan's Reko Diq project | category other
+- Alternative headline: Iran Issues Strong Condemnation Over Reko Diq Attack in Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Reko Diq, Iran, condemnation, Pakistan, attack | hashtags: #Iran #RekoDiq #Pakistan #Security
+- Scheduled: Mon 07 Dec, 12:42 AM PKT
+- Caption:
+```
+Iran has issued an official condemnation regarding the recent attack on Pakistan's Reko Diq project.
+
+Iran has formally condemned the recent attack on Pakistan's Reko Diq project, echoing regional concerns over security and expressing solidarity with the affected authorities and people.
+
+ایران نے پاکستان کے ریکوڈک منصوبے پر ہونے والے حملے کی باضابطہ مذمت کی ہے اور سیکیورٹی کی صورتحال پر تشویش کا اظہار کرتے ہوئے متاثرہ حکام اور عوام کے ساتھ یکجہتی کا اظہار کیا ہے۔
+
+First reported by samaa tv.
+
+#Iran #RekoDiq #Pakistan #Security
+```
+
+- Indian outlets blocked this run: 13 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -281,28 +282,24 @@ First reported by ARY News; also reported by Geo News and Reuters
 - [published] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
 - [published] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
 - [published] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
-- [queued] normal | Khyber uplift projects stalled as development funds are withheld | Sun 06 Dec, 11:01 AM PKT
-- [queued] normal | Rawalpindi Ring Road nears completion as commissioner reviews progress | Sun 06 Dec, 11:11 AM PKT
-- [queued] normal | German FM Johann Wadephul arrives in Pakistan for official visit | Sun 06 Dec, 11:21 AM PKT
-- [queued] normal | Competition Commission of Pakistan imposes Rs15m fine on tractor maker | Sun 06 Dec, 11:31 AM PKT
-- [queued] normal | German FM hails Pakistan's diplomatic role as 'highest importance' | Sun 06 Dec, 03:35 PM PKT
-- [queued] normal | Saudi-led coalition intercepts Houthi missile targeting Riyadh | Sun 06 Dec, 03:45 PM PKT
-- [queued] normal | Karachi announces traffic diversions for Sindh Culture Day | Sun 06 Dec, 03:55 PM PKT
-- [queued] normal | US strongly condemns Reko Diq attack and backs Pakistan | Sun 06 Dec, 04:05 PM PKT
-- [queued] normal | Shanghai shatters December heat record as snowstorm hits Beijing | Sun 06 Dec, 04:15 PM PKT
-- [queued] normal | Meta removes 1.5 million teen accounts under Australia social media ba | Sun 06 Dec, 04:25 PM PKT
+- [published] promo | [YouTube] PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL | Sun 06 Dec, 11:52 PM PKT
+- [queued] normal | US Senate Democratic Leader Chuck Schumer to Retire in 2028 | Sun 06 Dec, 11:52 PM PKT
+- [queued] normal | Quetta Corps Commander Reviews Security at Reko Diq After Attack | Mon 07 Dec, 12:02 AM PKT
+- [queued] normal | Iran Strongly Condemns Terrorist Attack on Reko Diq Project | Mon 07 Dec, 12:12 AM PKT
+- [queued] normal | Sit-ins in AJK's Poonch Come to an End After Six Months | Mon 07 Dec, 12:22 AM PKT
+- [queued] normal | Nobel Laureates Say AI Can Open New Frontiers for Science | Mon 07 Dec, 12:32 AM PKT
+- [queued] normal | Iran Condemns Attack on Pakistan's Reko Diq Project | Mon 07 Dec, 12:42 AM PKT
 
 ## Publishing this run
-- Published 'PTI demands judicial probe into recent Chagai attack'.
+- Published '[YouTube] PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL?'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8910 | output tokens: 3652
-- Errors: 2
+- Calls: 6 | prompt tokens: 7439 | output tokens: 3466
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

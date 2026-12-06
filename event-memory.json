@@ -236766,7 +236766,1547 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6425c3c726c96be8e06b25c3",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:02:44+00:00",
+      "last_update": "2026-12-06T18:04:17+00:00",
+      "event": "US Senate Democratic leader Chuck Schumer to retire in 2028 after a nearly 5-decade career",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2028",
+        "after",
+        "and",
+        "capping",
+        "career",
+        "chuck",
+        "confirmed",
+        "congress",
+        "decade",
+        "decision",
+        "democrat",
+        "democratic",
+        "disclosed",
+        "election",
+        "ending",
+        "five",
+        "his",
+        "initially",
+        "leader",
+        "majority",
+        "nearly",
+        "new",
+        "next",
+        "not",
+        "retire",
+        "schumer",
+        "seek",
+        "senate",
+        "senator",
+        "spokesperson",
+        "sunday",
+        "the",
+        "two",
+        "what",
+        "will",
+        "with",
+        "years",
+        "york"
+      ],
+      "source_excerpt": "US Senator Chuck Schumer, a New York Democrat, will not seek re-election in 2028, a spokesperson confirmed on Sunday, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majority leader. Schumer initially disclosed his decision to not seek a s",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:02:44+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career",
+          "published_at": "2026-12-06T18:04:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career",
+        "publisher_url": "https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "99607988920064a2fee76d1c",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:09:17+00:00",
+      "last_update": "2026-12-06T17:07:07+00:00",
+      "event": "Quetta corps commander reviews security at Reko Diq after terrorist attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attack",
+        "commander",
+        "corps",
+        "diq",
+        "quetta",
+        "reko",
+        "reviews",
+        "samaa",
+        "security",
+        "terrorist"
+      ],
+      "source_excerpt": "Quetta corps commander reviews security at Reko Diq after terrorist attack samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5",
+          "published_at": "2026-12-06T16:09:17+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/reko-diq-attack-commander-quetta-corps-reviews-security-arrangements",
+          "published_at": "2026-12-06T17:07:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3ad1f5a3a3750ce453bbf8ef",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:05:06+00:00",
+      "last_update": "2026-12-06T18:12:41+00:00",
+      "event": "ایران کی ریکوڈک میں دہشت گرد حملے کی شدید مذمت",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اظہار",
+        "الفاظ",
+        "اور",
+        "اہل",
+        "ایران",
+        "بلوچستان",
+        "تعزیت",
+        "حملے",
+        "خانہ",
+        "دہشت",
+        "ریکوڈک",
+        "شدید",
+        "عوام",
+        "متاثرین",
+        "مذمت",
+        "میں",
+        "کرتے",
+        "کیا",
+        "گرد",
+        "ہوئے"
+      ],
+      "source_excerpt": "ایران نے بلوچستان میں ریکوڈک میں دہشت گرد حملے کی شدید الفاظ میں مذمت کرتے ہوئے متاثرین کے اہل خانہ اور عوام سے تعزیت کا اظہار کیا...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5035889",
+          "published_at": "2026-12-06T16:05:06+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5035901",
+          "published_at": "2026-12-06T16:07:02+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5035906",
+          "published_at": "2026-12-06T16:47:04+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639847",
+          "published_at": "2026-12-06T18:12:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639847",
+        "publisher_url": "https://jang.com.pk/news/1639847",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27810fe3a50372b438ed2449",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:16:42+00:00",
+      "last_update": "2026-12-06T18:09:31+00:00",
+      "event": "Sit-ins in AJK's Poonch end after 6 months",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ajk",
+        "dawn",
+        "end",
+        "ins",
+        "months",
+        "poonch",
+        "sit"
+      ],
+      "source_excerpt": "Sit-ins in AJK's Poonch end after 6 months Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5",
+          "published_at": "2026-12-06T17:16:42+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049439/sit-ins-in-ajks-poonch-end-after-6-months",
+          "published_at": "2026-12-06T18:09:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1eebfd1c12def0b501efe58",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:00:52+00:00",
+      "last_update": "2026-12-06T17:28:00+00:00",
+      "event": "AI can be new beginning for science, say Nobel medicine laureates",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beginning",
+        "can",
+        "for",
+        "laureates",
+        "medicine",
+        "new",
+        "nobel",
+        "say",
+        "science"
+      ],
+      "source_excerpt": "AI can be new beginning for science, say Nobel medicine laureates",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates",
+          "published_at": "2026-12-06T17:00:52+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694079-ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates",
+          "published_at": "2026-12-06T17:28:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates",
+        "publisher_url": "https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d7e2a3eaba2999535f599e1b",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:35:02+00:00",
+      "last_update": "2026-12-06T18:35:02+00:00",
+      "event": "Iran condemns attack on Pakistan’s Reko Diq project",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "condemns",
+        "diq",
+        "iran",
+        "pakistan",
+        "project",
+        "reko",
+        "samaa"
+      ],
+      "source_excerpt": "Iran condemns attack on Pakistan’s Reko Diq project samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5",
+          "published_at": "2026-12-06T18:35:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8bf6aa35c01802c7519755de",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:20:17+00:00",
+      "last_update": "2026-12-06T17:20:17+00:00",
+      "event": "OIC, China condemn attack on Reko Diq workers’ camp in Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "balochistan",
+        "camp",
+        "china",
+        "condemn",
+        "diq",
+        "oic",
+        "reko",
+        "samaa",
+        "workers"
+      ],
+      "source_excerpt": "OIC, China condemn attack on Reko Diq workers’ camp in Balochistan samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVTZCaEpOYUdmN1RDMGJUZ3RXLVZCVkVZWU01Sk5tb3VOZ1RpaUpNemEzb09CMGlXQjYxbVd1MENFVW9EdkRjWTU4VHZlQXFXSVY4X2luZ2lnNm5CWk41UzRRMTk4R0dEeDR5NEVVVnh4Ujk0ZFpQNWxPUnJPZ1huU19CSEdXUGJkZUdpQ0x0M3p2MEZneGJjT2Nhc3NMM0xQVUdrTm81ZUtsSG0wdk5V?oc=5",
+          "published_at": "2026-12-06T17:20:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVTZCaEpOYUdmN1RDMGJUZ3RXLVZCVkVZWU01Sk5tb3VOZ1RpaUpNemEzb09CMGlXQjYxbVd1MENFVW9EdkRjWTU4VHZlQXFXSVY4X2luZ2lnNm5CWk41UzRRMTk4R0dEeDR5NEVVVnh4Ujk0ZFpQNWxPUnJPZ1huU19CSEdXUGJkZUdpQ0x0M3p2MEZneGJjT2Nhc3NMM0xQVUdrTm81ZUtsSG0wdk5V?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9dd88904497b2ad25f22a70a",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:41:45+00:00",
+      "last_update": "2026-12-06T18:41:45+00:00",
+      "event": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "camp",
+        "condolences",
+        "conveys",
+        "dawn",
+        "deaths",
+        "deepest",
+        "diq",
+        "foreigners",
+        "over",
+        "pakistan",
+        "reko"
+      ],
+      "source_excerpt": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Wcm41cmJiWGtTVmVraEF5dWlOS000QWZKR3NKTlNpTE85RjBLc3hpb2FBQkh4em5FVzBtcVBNU3JjaHlFcDZsSg?oc=5",
+          "published_at": "2026-12-06T18:41:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Wcm41cmJiWGtTVmVraEF5dWlOS000QWZKR3NKTlNpTE85RjBLc3hpb2FBQkh4em5FVzBtcVBNU3JjaHlFcDZsSg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d15fa6ce4f077773f65d9cf",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:24:26+00:00",
+      "last_update": "2026-12-06T17:24:26+00:00",
+      "event": "Authorities begin reopening roads in Karachi as Sindh Culture Day rallies end",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "authorities",
+        "began",
+        "begin",
+        "bot",
+        "citing",
+        "city",
+        "closed",
+        "closure",
+        "concluded",
+        "culture",
+        "day",
+        "din",
+        "end",
+        "far",
+        "for",
+        "hours",
+        "karachi",
+        "long",
+        "mohammad",
+        "night",
+        "particularly",
+        "rallies",
+        "reason",
+        "red",
+        "remained",
+        "reopening",
+        "road",
+        "roads",
+        "routes",
+        "security",
+        "several",
+        "sindh",
+        "sindhi",
+        "sunday",
+        "the",
+        "wafai",
+        "with",
+        "zone"
+      ],
+      "source_excerpt": "Authorities began reopening roads in Karachi after rallies for Sindhi Culture Day concluded on Sunday night after hours-long closure. Several routes, particularly in the city’s Red Zone, remained closed for hours, with authorities citing “security” as the reason. So far, Din Mohammad Wafai Road (bot",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049412/authorities-begin-reopening-roads-in-karachi-as-sindh-culture-day-rallies-end",
+          "published_at": "2026-12-06T17:24:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049412/authorities-begin-reopening-roads-in-karachi-as-sindh-culture-day-rallies-end",
+        "publisher_url": "https://www.dawn.com/news/2049412/authorities-begin-reopening-roads-in-karachi-as-sindh-culture-day-rallies-end",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b5c586ad47c9dc5527723a3b",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:42:32+00:00",
+      "last_update": "2026-12-06T16:42:32+00:00",
+      "event": "Violence, anti-Pakistan slogans reported during Sindh Culture Day in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anti",
+        "culture",
+        "day",
+        "during",
+        "karachi",
+        "pakistan",
+        "reported",
+        "sindh",
+        "slogans",
+        "violence"
+      ],
+      "source_excerpt": "Violence, anti-Pakistan slogans reported during Sindh Culture Day in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/violence-anti-pakistan-slogans-reported-during-sindh-culture-day-in-karachi",
+          "published_at": "2026-12-06T16:42:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/violence-anti-pakistan-slogans-reported-during-sindh-culture-day-in-karachi",
+        "publisher_url": "https://arynews.tv/violence-anti-pakistan-slogans-reported-during-sindh-culture-day-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a7f3a5c1edf1f0fc2577d1b",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T15:49:19+00:00",
+      "last_update": "2026-12-06T15:49:19+00:00",
+      "event": "Pakistan won't compromise on security, Balochistan’s development: PM Shehbaz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "compromise",
+        "development",
+        "pakistan",
+        "samaa",
+        "security",
+        "shehbaz",
+        "won"
+      ],
+      "source_excerpt": "Pakistan won't compromise on security, Balochistan’s development: PM Shehbaz samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVkyVWY2dDB4NHk3UG1HNzBObDVXNHdKMGVsc2c0dDhZMjZvcEx4WkItQnZsXy1MaXVnWXM0YWxyVE5rRl9WY2ZWTW1kdGpKZEwzVVNJTlN5eTVkQUttb0VYU2lZNmZmM0xSdEVfSDhGMmNMVFFqY19pVkU3dUxMLURZdFBlcDczdzlyQ0hHcFVZS0VIZENna3Zhc25UcEhEY3VVV21PVWQwLTBIX0lBcHYweUZzMmhnZGp6bw?oc=5",
+          "published_at": "2026-12-06T15:49:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVkyVWY2dDB4NHk3UG1HNzBObDVXNHdKMGVsc2c0dDhZMjZvcEx4WkItQnZsXy1MaXVnWXM0YWxyVE5rRl9WY2ZWTW1kdGpKZEwzVVNJTlN5eTVkQUttb0VYU2lZNmZmM0xSdEVfSDhGMmNMVFFqY19pVkU3dUxMLURZdFBlcDczdzlyQ0hHcFVZS0VIZENna3Zhc25UcEhEY3VVV21PVWQwLTBIX0lBcHYweUZzMmhnZGp6bw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "97970874e126806e9a884178",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:02:00+00:00",
+      "last_update": "2026-12-06T17:02:00+00:00",
+      "event": "Amanda Seyfried join celebrity dating app after split",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "amanda",
+        "app",
+        "celebrity",
+        "dating",
+        "geo",
+        "join",
+        "news",
+        "seyfried",
+        "split"
+      ],
+      "source_excerpt": "Amanda Seyfried join celebrity dating app after split Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhnLWx6MG5IWDh6WUozRTI4YVNkelhfTGxOTFA3SFhYYmw5SXlVX00xWmttenVvbHh5czJkMTFDa1VJQnVXYzNsamhZMWZ3eVUwMnNGcmdRdDhqd0lPZHo1WW5yaTU2ZXh4d0lJWWtVRlg1VjdZd1NTWXJRVFFDS0RrNHBGRlN5cS1HQzZScw?oc=5",
+          "published_at": "2026-12-06T17:02:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694082-amanda-seyfried-joins-celebrity-dating-app-after-split",
+          "published_at": "2026-12-06T17:02:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhnLWx6MG5IWDh6WUozRTI4YVNkelhfTGxOTFA3SFhYYmw5SXlVX00xWmttenVvbHh5czJkMTFDa1VJQnVXYzNsamhZMWZ3eVUwMnNGcmdRdDhqd0lPZHo1WW5yaTU2ZXh4d0lJWWtVRlg1VjdZd1NTWXJRVFFDS0RrNHBGRlN5cS1HQzZScw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d50d761ff69d0c308db1dc08",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:01:33+00:00",
+      "last_update": "2026-12-06T18:01:33+00:00",
+      "event": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "drone",
+        "faisaliah",
+        "houthi",
+        "riyadh",
+        "samaa",
+        "struck",
+        "tower"
+      ],
+      "source_excerpt": "Riyadh's Faisaliah Tower struck by drone in Houthi attack samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0hlZ2d4WUlaUkZTbWxOUVJub2o0X2ZSeG1tdEFkT2RRbVo3SnlmSjZLWGdTeWRLcXdQMG9lVmhSendHTkNCbUhaTWJnUWcwUFAxbzI0Z0tiMlE2UW52VURMaTd5dWNKTkV5eTFNQ1E2SDg5VzdBaWJ3emFXZHg0OGJ1TF9ORnpvbW0xZ1VPSVBZczQ?oc=5",
+          "published_at": "2026-12-06T18:01:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0hlZ2d4WUlaUkZTbWxOUVJub2o0X2ZSeG1tdEFkT2RRbVo3SnlmSjZLWGdTeWRLcXdQMG9lVmhSendHTkNCbUhaTWJnUWcwUFAxbzI0Z0tiMlE2UW52VURMaTd5dWNKTkV5eTFNQ1E2SDg5VzdBaWJ3emFXZHg0OGJ1TF9ORnpvbW0xZ1VPSVBZczQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf3ac83579eea232c552148a",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:00:52+00:00",
+      "last_update": "2026-12-06T18:00:52+00:00",
+      "event": "JAAC announces end to sit-ins in Rawalakot",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "end",
+        "ins",
+        "jaac",
+        "rawalakot",
+        "samaa",
+        "sit"
+      ],
+      "source_excerpt": "JAAC announces end to sit-ins in Rawalakot samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VjhZN3gtOWlQUDBxSkV4YzdZTVA3QkxmVC1MZ3BtUTNsc3RNcUhnUnBVTWZUMm9DZVdPN29hTWlaRVZwX2gyTEVxT2RxLXRRZWRGaHBzeXZmWndSRFhQZnJTZHhENlhJMjJOSFgtWDFGYlJISkRNSW1CbDZyMkU?oc=5",
+          "published_at": "2026-12-06T18:00:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VjhZN3gtOWlQUDBxSkV4YzdZTVA3QkxmVC1MZ3BtUTNsc3RNcUhnUnBVTWZUMm9DZVdPN29hTWlaRVZwX2gyTEVxT2RxLXRRZWRGaHBzeXZmWndSRFhQZnJTZHhENlhJMjJOSFgtWDFGYlJISkRNSW1CbDZyMkU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ed98fc405d77d395d60122e",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:26:07+00:00",
+      "last_update": "2026-12-06T18:26:07+00:00",
+      "event": "Iranian authorities says women can apply for motorcycle licences, must wear hijab",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "apply",
+        "authorities",
+        "been",
+        "but",
+        "can",
+        "chief",
+        "code",
+        "country",
+        "dress",
+        "explicitly",
+        "first",
+        "for",
+        "from",
+        "had",
+        "have",
+        "hijab",
+        "iranian",
+        "law",
+        "licences",
+        "line",
+        "motorcycle",
+        "motorcycles",
+        "must",
+        "not",
+        "now",
+        "only",
+        "police",
+        "prohibited",
+        "riding",
+        "said",
+        "says",
+        "scooters",
+        "stipulating",
+        "sunday",
+        "that",
+        "the",
+        "they",
+        "time",
+        "until",
+        "wear",
+        "with",
+        "women"
+      ],
+      "source_excerpt": "Iranian women can now apply for motorcycle licences for the first time, the police chief said on Sunday, stipulating that they wear hijab in line with the country’s dress code. Iranian law had not explicitly prohibited women from riding motorcycles and scooters, but until now licences have only been",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049442/iranian-authorities-says-women-can-apply-for-motorcycle-licences-must-wear-hijab",
+          "published_at": "2026-12-06T18:26:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049442/iranian-authorities-says-women-can-apply-for-motorcycle-licences-must-wear-hijab",
+        "publisher_url": "https://www.dawn.com/news/2049442/iranian-authorities-says-women-can-apply-for-motorcycle-licences-must-wear-hijab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "186562fbc0d4333a93c4100e",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:59:08+00:00",
+      "last_update": "2026-12-06T17:59:08+00:00",
+      "event": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "also",
+        "apartment",
+        "armed",
+        "attack",
+        "building",
+        "chief",
+        "city",
+        "commanders",
+        "gaza",
+        "group",
+        "had",
+        "hamas",
+        "head",
+        "israel",
+        "israeli",
+        "its",
+        "killed",
+        "kills",
+        "local",
+        "military",
+        "nafez",
+        "overnight",
+        "palestinian",
+        "residents",
+        "said",
+        "sbeih",
+        "strike",
+        "struck",
+        "sunday",
+        "the",
+        "three",
+        "wing"
+      ],
+      "source_excerpt": "Israel’s military said on Sunday it had killed the head of Hamas’s armed wing, Nafez Sbeih, in an overnight air strike on Gaza City. The Palestinian group said the strike had also killed three of its commanders. Local residents said the overnight attack had struck an apartment building in the city,",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+          "published_at": "2026-12-06T17:59:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+        "publisher_url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "410bf8178c6534e50fb441e6",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:51:00+00:00",
+      "last_update": "2026-12-06T18:51:00+00:00",
+      "event": "KATSEYE is 'excited' for 'our leader' Sophia to return after hiatus",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accepted",
+        "after",
+        "and",
+        "award",
+        "back",
+        "can",
+        "december",
+        "excited",
+        "for",
+        "frontwoman",
+        "group",
+        "have",
+        "hiatus",
+        "hitmakers",
+        "jeung",
+        "katseye",
+        "lara",
+        "leader",
+        "long",
+        "megan",
+        "members",
+        "months",
+        "our",
+        "raj",
+        "return",
+        "saturday",
+        "skiendiel",
+        "sophia",
+        "the",
+        "their",
+        "variety",
+        "wait",
+        "year",
+        "yoonchae"
+      ],
+      "source_excerpt": "KATSEYE is 'excited' for 'our leader' Sophia to return after hiatus KATSEYE can’t wait to have their frontwoman back after a months-long hiatus. Members Megan Skiendiel and Lara Raj accepted the Variety Hitmakers Group of the Year award on Saturday, December 5. Yoonchae Jeung and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694084-katseye-is-excited-for-our-leader-sophia-to-return-after-hiatus",
+          "published_at": "2026-12-06T18:51:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694084-katseye-is-excited-for-our-leader-sophia-to-return-after-hiatus",
+        "publisher_url": "https://www.geo.tv/latest/694084-katseye-is-excited-for-our-leader-sophia-to-return-after-hiatus",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1974ab923a36591eceb870e5",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:00:00+00:00",
+      "last_update": "2026-12-06T17:00:00+00:00",
+      "event": "Olivia Rodrigo on writing 'non-cheesy' love songs: 'I learned so much'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advanced",
+        "album",
+        "cheesy",
+        "for",
+        "girl",
+        "her",
+        "how",
+        "journey",
+        "latest",
+        "learned",
+        "love",
+        "much",
+        "non",
+        "olivia",
+        "particularly",
+        "pop",
+        "pretty",
+        "proud",
+        "reflected",
+        "rodrigo",
+        "sad",
+        "seem",
+        "she",
+        "songs",
+        "songwriter",
+        "songwriting",
+        "star",
+        "the",
+        "writing",
+        "you"
+      ],
+      "source_excerpt": "Olivia Rodrigo on writing 'non-cheesy' love songs: 'I learned so much' Olivia Rodrigo is proud of her latest album, you seem pretty sad for a girl so in love, particularly for how much it advanced her as a songwriter. The pop star, 23, reflected on her songwriting journey as she...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694081-olivia-rodrigo-on-writing-non-cheesy-love-songs-i-learned-so-much",
+          "published_at": "2026-12-06T17:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694081-olivia-rodrigo-on-writing-non-cheesy-love-songs-i-learned-so-much",
+        "publisher_url": "https://www.geo.tv/latest/694081-olivia-rodrigo-on-writing-non-cheesy-love-songs-i-learned-so-much",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa613610701fad3092df3151",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:48:58+00:00",
+      "last_update": "2026-12-06T18:48:58+00:00",
+      "event": "Wall Street gears up for 23/5 trading: What investors need to know",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "for",
+        "gears",
+        "investors",
+        "know",
+        "need",
+        "street",
+        "trading",
+        "wall",
+        "what"
+      ],
+      "source_excerpt": "Wall Street gears up for 23/5 trading: What investors need to know",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/wall-street-gears-up-for-23-5-trading-what-investors-need-to-know",
+          "published_at": "2026-12-06T18:48:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/wall-street-gears-up-for-23-5-trading-what-investors-need-to-know",
+        "publisher_url": "https://arynews.tv/wall-street-gears-up-for-23-5-trading-what-investors-need-to-know",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b648dddde7dc6e5276a5b342",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:43:37+00:00",
+      "last_update": "2026-12-06T18:43:37+00:00",
+      "event": "Kuldeep Yadav reveals ‘strategist’ behind 2019 Babar Azam dismissal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2019",
+        "azam",
+        "babar",
+        "behind",
+        "dismissal",
+        "kuldeep",
+        "reveals",
+        "strategist",
+        "yadav"
+      ],
+      "source_excerpt": "Kuldeep Yadav reveals ‘strategist’ behind 2019 Babar Azam dismissal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kuldeep-yadav-reveals-strategist-behind-2019-babar-azam-dismissal",
+          "published_at": "2026-12-06T18:43:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kuldeep-yadav-reveals-strategist-behind-2019-babar-azam-dismissal",
+        "publisher_url": "https://arynews.tv/kuldeep-yadav-reveals-strategist-behind-2019-babar-azam-dismissal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "32faeb93270c78d2a2f73cf8",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:34:42+00:00",
+      "last_update": "2026-12-06T18:34:42+00:00",
+      "event": "Three men kill friend with brick attacks in Faisalabad, police say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "brick",
+        "faisalabad",
+        "friend",
+        "kill",
+        "men",
+        "police",
+        "say",
+        "three",
+        "with"
+      ],
+      "source_excerpt": "Three men kill friend with brick attacks in Faisalabad, police say",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/three-men-kill-friend-with-brick-attacks-in-faisalabad-police-say",
+          "published_at": "2026-12-06T18:34:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/three-men-kill-friend-with-brick-attacks-in-faisalabad-police-say",
+        "publisher_url": "https://arynews.tv/three-men-kill-friend-with-brick-attacks-in-faisalabad-police-say",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af18e2682f95f394df59adfb",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T18:18:24+00:00",
+      "last_update": "2026-12-06T18:18:24+00:00",
+      "event": "Zaheer Abbas urges BCCI to step in over Gautam Gambhir’s sharp tone",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abbas",
+        "bcci",
+        "gambhir",
+        "gautam",
+        "over",
+        "sharp",
+        "step",
+        "tone",
+        "urges",
+        "zaheer"
+      ],
+      "source_excerpt": "Zaheer Abbas urges BCCI to step in over Gautam Gambhir’s sharp tone",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/zaheer-abbas-urges-bcci-to-step-in-over-gautam-gambhirs-sharp-tone",
+          "published_at": "2026-12-06T18:18:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/zaheer-abbas-urges-bcci-to-step-in-over-gautam-gambhirs-sharp-tone",
+        "publisher_url": "https://arynews.tv/zaheer-abbas-urges-bcci-to-step-in-over-gautam-gambhirs-sharp-tone",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5130c6598b435def22bd4177",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:15:18+00:00",
+      "last_update": "2026-12-06T17:15:18+00:00",
+      "event": "Qatar Central Bank launches open banking rules to reshape digital finance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bank",
+        "banking",
+        "central",
+        "digital",
+        "finance",
+        "launches",
+        "open",
+        "qatar",
+        "reshape",
+        "rules"
+      ],
+      "source_excerpt": "Qatar Central Bank launches open banking rules to reshape digital finance",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/qatar-central-bank-launches-open-banking-rules-to-reshape-digital-finance",
+          "published_at": "2026-12-06T17:15:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/qatar-central-bank-launches-open-banking-rules-to-reshape-digital-finance",
+        "publisher_url": "https://arynews.tv/qatar-central-bank-launches-open-banking-rules-to-reshape-digital-finance",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f0e4aaa1d162a7def241fdd",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:12:09+00:00",
+      "last_update": "2026-12-06T17:12:09+00:00",
+      "event": "راولاکوٹ میں نام نہاد دھرنے کے خاتمے کا خیر مقدم کرتے ہیں: ڈی سی پونچھ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "تنظیم",
+        "خاتمے",
+        "خیر",
+        "دھرنے",
+        "راولاکوٹ",
+        "لیے",
+        "مقدم",
+        "میں",
+        "نام",
+        "نہاد",
+        "پونچھ",
+        "ڈپٹی",
+        "کالعدم",
+        "کرتے",
+        "کمشنر",
+        "کیا",
+        "ہیں",
+        "ہے۔ڈی"
+      ],
+      "source_excerpt": "ڈپٹی کمشنر پونچھ نے راولاکوٹ میں کالعدم تنظیم کے نام نہاد دھرنے کے خاتمے کا خیر مقدم کیا ہے۔ڈی سی پونچھ نے دھرنے کے خاتمے کے لیے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639846",
+          "published_at": "2026-12-06T17:12:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639846",
+        "publisher_url": "https://jang.com.pk/news/1639846",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "026c0b04f27f061eaa11d9fc",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T17:12:41+00:00",
+      "last_update": "2026-12-06T17:12:41+00:00",
+      "event": "پاکستان کا بھارت میں اقلیتوں کے استحصال کے خاتمے کا مطالبہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "استحصال",
+        "اقلیتوں",
+        "اور",
+        "آباد",
+        "برداشت",
+        "بھارت",
+        "خاتمے",
+        "خارجہ",
+        "خلاف",
+        "دفتر",
+        "دیگر",
+        "عدم",
+        "مسلمانوں",
+        "مطالبہ",
+        "میں",
+        "پاکستان",
+        "کیا",
+        "ہے۔اسلام"
+      ],
+      "source_excerpt": "پاکستان نے بھارت میں مسلمانوں اور دیگر اقلیتوں کے خلاف عدم برداشت اور استحصال کے خاتمے کا مطالبہ کیا ہے۔اسلام آباد سے دفتر خارجہ نے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639845",
+          "published_at": "2026-12-06T17:12:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639845",
+        "publisher_url": "https://jang.com.pk/news/1639845",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04569029f4b146a838b8dd12",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:44:43+00:00",
+      "last_update": "2026-12-06T16:44:43+00:00",
+      "event": "Man City appeal ruling set for next year as Premier League releases full judgement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appeal",
+        "city",
+        "for",
+        "full",
+        "judgement",
+        "league",
+        "man",
+        "next",
+        "premier",
+        "releases",
+        "ruling",
+        "set",
+        "year"
+      ],
+      "source_excerpt": "Man City appeal ruling set for next year as Premier League releases full judgement",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/man-city-appeal-ruling-set-for-next-year-as-premier-league-releases-full-judgement",
+          "published_at": "2026-12-06T16:44:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/man-city-appeal-ruling-set-for-next-year-as-premier-league-releases-full-judgement",
+        "publisher_url": "https://arynews.tv/man-city-appeal-ruling-set-for-next-year-as-premier-league-releases-full-judgement",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "097e74764cb810184fdfca72",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:43:33+00:00",
+      "last_update": "2026-12-06T16:43:33+00:00",
+      "event": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "and",
+        "areas",
+        "army",
+        "asim",
+        "bilateral",
+        "cdf",
+        "chief",
+        "commitment",
+        "cooperation",
+        "defence",
+        "field",
+        "forces",
+        "german",
+        "germany",
+        "made",
+        "marshal",
+        "media",
+        "mee",
+        "meets",
+        "military",
+        "munir",
+        "pakistan",
+        "particularly",
+        "pledges",
+        "reiterated",
+        "remarks",
+        "security",
+        "staff",
+        "strengthen",
+        "strengthening",
+        "sunday",
+        "the",
+        "were",
+        "wing",
+        "with"
+      ],
+      "source_excerpt": "Chief of Defence Forces (CDF) and Chief of the Army Staff Field Marshal Asim Munir on Sunday reiterated Pakistan’s commitment to strengthening bilateral cooperation with Germany, particularly in the areas of defence and security, according to the military’s media wing. The remarks were made in a mee",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
+          "published_at": "2026-12-06T16:43:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
+        "publisher_url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d392bd17b695acd706f7ba75",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:26:42+00:00",
+      "last_update": "2026-12-06T16:26:42+00:00",
+      "event": "Man City claim full ruling backs club's position",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backs",
+        "city",
+        "claim",
+        "club",
+        "express",
+        "full",
+        "man",
+        "position",
+        "ruling",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Man City claim full ruling backs club's position The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0xGZDF2Ty1SOTN5VXlDQy1nOXdST1J6VE9WUWdXSUVRU1BPR29lc0N0UHBpZXFxVHBZLVlqNlpSbzgxb3ZfaGZwc0JScU5YdXR2QXp3YmdIX3prR2N2YjJTZTNUNjFVMldoZ1ZXMHNfZTdnUFNpdktIR0xFT0dMdmhwMUtfZy01TzdjVXZjSUF1QdIBrAFBVV95cUxOeHkwTjhET21qX3c3TFU2aElIOFhPdUJKVW1peTQ4OHhfRkFyXzdnN09uMkJ1Ym43TGhtOFNDUHFSOFM1em1zQ2FVeFItODlGMjVNUTB3OFVEM0ktRERpWWRLZVFtYzhJQjZ4Ukw3MGVyMTVoMFA4cVFUaUFiT2x2MXVzbVh5Ylh3ZHVPcnlUaVJHVjhrSHBQb2dPNF85djlKRUdPT0dmSW5ieHJG?oc=5",
+          "published_at": "2026-12-06T16:26:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0xGZDF2Ty1SOTN5VXlDQy1nOXdST1J6VE9WUWdXSUVRU1BPR29lc0N0UHBpZXFxVHBZLVlqNlpSbzgxb3ZfaGZwc0JScU5YdXR2QXp3YmdIX3prR2N2YjJTZTNUNjFVMldoZ1ZXMHNfZTdnUFNpdktIR0xFT0dMdmhwMUtfZy01TzdjVXZjSUF1QdIBrAFBVV95cUxOeHkwTjhET21qX3c3TFU2aElIOFhPdUJKVW1peTQ4OHhfRkFyXzdnN09uMkJ1Ym43TGhtOFNDUHFSOFM1em1zQ2FVeFItODlGMjVNUTB3OFVEM0ktRERpWWRLZVFtYzhJQjZ4Ukw3MGVyMTVoMFA4cVFUaUFiT2x2MXVzbVh5Ylh3ZHVPcnlUaVJHVjhrSHBQb2dPNF85djlKRUdPT0dmSW5ieHJG?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a4982a9548c61e923a59c38",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:20:25+00:00",
+      "last_update": "2026-12-06T16:20:25+00:00",
+      "event": "CDF Munir, German FM discuss stronger defence and security ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "cdf",
+        "defence",
+        "discuss",
+        "german",
+        "munir",
+        "samaa",
+        "security",
+        "stronger",
+        "ties"
+      ],
+      "source_excerpt": "CDF Munir, German FM discuss stronger defence and security ties samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakJWVmFKejJMam01RFAxVEhGZERlUkhYMGIzcTVaZWNOX1pyTzlwU21rY3dxY0RyazNoZEt6NXBTUXVGdGZSaDlaamI5WWF2eG9CNVQxaW10Tk9McG9naV8zTFRucVY3UkZFVlRYdkRsRWtwQ2tpS0VyZHRvdy1NNnQ0cWhUNm5EdDZ2c1Uybms5ZUxTSE9LWWZxeTFFU183Vy1QM29XclB6NGR6?oc=5",
+          "published_at": "2026-12-06T16:20:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakJWVmFKejJMam01RFAxVEhGZERlUkhYMGIzcTVaZWNOX1pyTzlwU21rY3dxY0RyazNoZEt6NXBTUXVGdGZSaDlaamI5WWF2eG9CNVQxaW10Tk9McG9naV8zTFRucVY3UkZFVlRYdkRsRWtwQ2tpS0VyZHRvdy1NNnQ0cWhUNm5EdDZ2c1Uybms5ZUxTSE9LWWZxeTFFU183Vy1QM29XclB6NGR6?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4193743da143079cc285c999",
+      "remembered_at": "2026-12-06T18:52:37.946328+00:00",
+      "event_date": "2026-12-06T16:12:36+00:00",
+      "last_update": "2026-12-06T16:12:36+00:00",
+      "event": "بلوچستان کی ترقی، خوشحالی پر کوئی سمجھوتہ نہیں کیا جائے گا: وزیراعظم شہباز شریف",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "آئی",
+        "بلوچستان",
+        "ترقی",
+        "ترقی،",
+        "تصویر،",
+        "جائے",
+        "خوشحالی",
+        "سمجھوتہ",
+        "شریف",
+        "شہباز",
+        "نہیں",
+        "وزیراعظم",
+        "ڈیوزیراعظم",
+        "کوئی",
+        "کہا",
+        "کیا",
+        "گا۔وزیراعظم"
+      ],
+      "source_excerpt": "تصویر، پی آئی ڈیوزیراعظم شہباز شریف نے کہا ہے کہ بلوچستان کی ترقی اور خوشحالی پر کوئی سمجھوتہ نہیں کیا جائے گا۔وزیراعظم شہباز شریف...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1639838",
+          "published_at": "2026-12-06T16:12:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1639838",
+        "publisher_url": "https://jang.com.pk/news/1639838",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-06T10:35:26.976663+00:00"
+  "updated_at": "2026-12-06T18:52:37.946328+00:00"
 }
