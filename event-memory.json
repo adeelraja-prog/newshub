@@ -233977,7 +233977,1390 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7afc8df3369a6e6e07b99da8",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:32:57+00:00",
+      "last_update": "2026-12-06T04:33:49+00:00",
+      "event": "Ring Road nears completion, commissioner reviews progress",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commissioner",
+        "completion",
+        "dawn",
+        "nears",
+        "progress",
+        "reviews",
+        "ring",
+        "road"
+      ],
+      "source_excerpt": "Ring Road nears completion, commissioner reviews progress Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5",
+          "published_at": "2026-12-05T23:32:57+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049255/rawalpindis-ring-road-nears-completion-commissioner-reviews-progress",
+          "published_at": "2026-12-06T04:33:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67af876fd2b9f0a00f6aaefc",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:26+00:00",
+      "last_update": "2026-12-06T04:10:40+00:00",
+      "event": "German FM arrives",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrives",
+        "dawn",
+        "german"
+      ],
+      "source_excerpt": "German FM arrives Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5",
+          "published_at": "2026-12-05T23:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049341/german-fm-johann-wadephul-arrives-in-pakistan",
+          "published_at": "2026-12-06T04:10:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f213afcc262716397f24357",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:46+00:00",
+      "last_update": "2026-12-06T02:55:31+00:00",
+      "event": "CCP imposes Rs15m fine on tractor maker",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ccp",
+        "dawn",
+        "fine",
+        "imposes",
+        "maker",
+        "rs15m",
+        "tractor"
+      ],
+      "source_excerpt": "CCP imposes Rs15m fine on tractor maker Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5",
+          "published_at": "2026-12-05T23:31:46+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmxmZ2p2MUdUMWc3OXJlWnhIcXJPNTAtRWt4NzQ3VE53dXFWbUEwdWNaeFNzZFMzaXV3Nll3YVJqN1R4ZHRqbEVsbXJjclA4a19ZRjFNZ3dSVkhta2xpb2pHRlptLVRqQnNWaWVOS2lxRmZlN3NjQTk0MFdFcmZ1MDUyTlFETGhDRkVDS1lEcVBPVC1xNC1Gbk1VR0ZySGVYNHBSUFFtcUE1NXI0ZjM4YklDQQ?oc=5",
+          "published_at": "2026-12-06T02:55:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c4e5939fa334d9d3af9ae47",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:46+00:00",
+      "last_update": "2026-12-06T02:48:17+00:00",
+      "event": "Exports to Europe fall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "europe",
+        "exports",
+        "fall"
+      ],
+      "source_excerpt": "Exports to Europe fall Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SXkxREFvWnB0eHhadVQxbnNScDkzTW9wVGlsMDM0ZTZRdTR1aVc3V2tralJWdkdsQ3pVS2sxNVdfdzYxSjdITnpBNkJqS2ktNEpoRmxQM1BHaHlKbWlCNTIyR19taFk?oc=5",
+          "published_at": "2026-12-05T23:31:46+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049394/pakistans-exports-to-europe-fall-264pc-yoy-in-first-four-months-of-fy27",
+          "published_at": "2026-12-06T02:48:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SXkxREFvWnB0eHhadVQxbnNScDkzTW9wVGlsMDM0ZTZRdTR1aVc3V2tralJWdkdsQ3pVS2sxNVdfdzYxSjdITnpBNkJqS2ktNEpoRmxQM1BHaHlKbWlCNTIyR19taFk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5db05e1ce2ceb07b30ccc945",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T02:41:40+00:00",
+      "last_update": "2026-12-06T02:41:40+00:00",
+      "event": "2050 master plan of Lahore division gets LDA’s nod",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2050",
+        "address",
+        "agricultural",
+        "aims",
+        "and",
+        "approved",
+        "authority",
+        "awaited",
+        "billed",
+        "body",
+        "cha",
+        "country",
+        "development",
+        "digital",
+        "division",
+        "environmental",
+        "first",
+        "gets",
+        "governing",
+        "growth",
+        "interactive",
+        "lahore",
+        "land",
+        "lda",
+        "long",
+        "master",
+        "nod",
+        "plan",
+        "protect",
+        "regulate",
+        "saturday",
+        "the",
+        "urban"
+      ],
+      "source_excerpt": "LAHORE: The governing body of the Lahore Development Authority (LDA) on Saturday approved the long-awaited Lahore Division Master Plan-2050 , billed as the country’s first digital interactive master plan. The plan aims to regulate urban growth, protect agricultural land and address environmental cha",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+          "published_at": "2026-12-06T02:41:40+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDhLeVFka1FhNUJxRHFzQ3BSaHdBNFBPUGtDRVlaN2pVaTBJWUJQSUFoRTIxd1VhVU9tcUl4aE1PWkRGbzdpOFpzUnQ2QXJpZVpSTG5zRDNGTENoYmI4eDVjclkzNnVWS21ORHV4OEl3bHYtVU82TWtNTWxQRkhWTzB1eHNNeENkVk5N?oc=5",
+          "published_at": "2026-12-06T02:41:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+        "publisher_url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e7c9cc4e8c26fb51b595ae9",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:32:43+00:00",
+      "last_update": "2026-12-06T04:22:00+00:00",
+      "event": "Online education reaches KP’s remote regions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "education",
+        "online",
+        "reaches",
+        "regions",
+        "remote"
+      ],
+      "source_excerpt": "Online education reaches KP’s remote regions Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakY4UHZBWWhtNXNfTy1zYlpLOE5UX3lvUHFnUVU4Y1U4SnYwRlN1aUw4T1NzajhGNzhzYUdXT3F4RVhKRGFlTDNnM0Y0cHVlYmJMY2dMTVVKaUVUNW9ldUh6MFdibE42WDU3VzFpOEpUUUg1U0tuTDRFZ0NKYkRrOGdvcw?oc=5",
+          "published_at": "2026-12-05T23:32:43+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049283/online-education-reaches-kps-remote-regions",
+          "published_at": "2026-12-06T04:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakY4UHZBWWhtNXNfTy1zYlpLOE5UX3lvUHFnUVU4Y1U4SnYwRlN1aUw4T1NzajhGNzhzYUdXT3F4RVhKRGFlTDNnM0Y0cHVlYmJMY2dMTVVKaUVUNW9ldUh6MFdibE42WDU3VzFpOEpUUUg1U0tuTDRFZ0NKYkRrOGdvcw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "63566554037911a60f570749",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:32:43+00:00",
+      "last_update": "2026-12-06T04:27:30+00:00",
+      "event": "Govt cuts MTIs monthly budget by over 40pc",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "40pc",
+        "budget",
+        "cuts",
+        "dawn",
+        "govt",
+        "monthly",
+        "mtis",
+        "over"
+      ],
+      "source_excerpt": "Govt cuts MTIs monthly budget by over 40pc Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUxqOXlfVmg2ckp4N3R1QjBuZHFPbWhIZ09RQzQ0OE5RNjBRVmxyZU83MGJSXzIxbEV1NDNCTUJtbXlVQWE5WmRNbDhvZTBhb0h2VUZoXzJIdE5heE9ZTUJKTDk1WE92eEJadDZOMVdxbS10MWVzMjFKQnJlcFRNWnBn?oc=5",
+          "published_at": "2026-12-05T23:32:43+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049280/kp-govt-cuts-medical-teaching-institutions-monthly-budget-by-over-40pc",
+          "published_at": "2026-12-06T04:27:30+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGNYaEh4VWx1REVaazE4SU9UZTdHa2JFN2lkT0FDNk1RME8yNXVlcWxTZGRBRUVSdTR0bHdxMWpZdEpLcUs0bFd4VW1IbTV1NkpPN0lGbkIzM0kxSHd6R0pwaEZKOWNxdjIxTlVQTFh0d3NYWlFxMmUtNTRyeVpaQlZmVDdhUFlKQW9PcnM0ck9sVHcxRGdSRlhpRXdoQ0Y5TmdBMWtkZw?oc=5",
+          "published_at": "2026-12-06T04:27:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUxqOXlfVmg2ckp4N3R1QjBuZHFPbWhIZ09RQzQ0OE5RNjBRVmxyZU83MGJSXzIxbEV1NDNCTUJtbXlVQWE5WmRNbDhvZTBhb0h2VUZoXzJIdE5heE9ZTUJKTDk1WE92eEJadDZOMVdxbS10MWVzMjFKQnJlcFRNWnBn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c49d0d59c7100ec35c23ff7",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:26+00:00",
+      "last_update": "2026-12-06T04:15:39+00:00",
+      "event": "President hails Pak-Finland relations",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "finland",
+        "hails",
+        "pak",
+        "president",
+        "relations"
+      ],
+      "source_excerpt": "President hails Pak-Finland relations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kajFxU2NEaWNFWTk5ZUpFeUNPbnVHLVlRWVRDTElBRGhlOXhjcW5zaXBfdmxFMjdSZmR4TndyVl9JdHJJOWNORU1tYWFXTUVtUDZTVDQ2dDQtWHJiZll6TWg1eVZmMzZRU1h3Ynd4dXhjeGVlY2VRa210cw?oc=5",
+          "published_at": "2026-12-05T23:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049344/president-hails-pak-finland-relations",
+          "published_at": "2026-12-06T04:15:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kajFxU2NEaWNFWTk5ZUpFeUNPbnVHLVlRWVRDTElBRGhlOXhjcW5zaXBfdmxFMjdSZmR4TndyVl9JdHJJOWNORU1tYWFXTUVtUDZTVDQ2dDQtWHJiZll6TWg1eVZmMzZRU1h3Ynd4dXhjeGVlY2VRa210cw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fe9f0249ab2e3881718033a1",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:26+00:00",
+      "last_update": "2026-12-06T04:18:51+00:00",
+      "event": "EOBI challenges acquittal of former officials in IHC",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acquittal",
+        "challenges",
+        "dawn",
+        "eobi",
+        "former",
+        "ihc",
+        "officials"
+      ],
+      "source_excerpt": "EOBI challenges acquittal of former officials in IHC Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU2NXeUozZ2p3YnRXTjd5ZjNXQWV5TEgzUmVROVQyRWg5LTVjY2d4UXR2M2ZsNDZEc1EtSzVidzd3a3pMclUwcjZnZ1FTRERLWlVXaHkzVVhKNnd4V2Q4RzF5VFd1MWtDNFJkem1tRTJwQ0sxcVRwRDl0ckxpd0F1dGh6ZzktbGdpTHZpZWw0WQ?oc=5",
+          "published_at": "2026-12-05T23:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049345/eobi-challenges-acquittal-of-former-officials-in-ihc",
+          "published_at": "2026-12-06T04:18:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU2NXeUozZ2p3YnRXTjd5ZjNXQWV5TEgzUmVROVQyRWg5LTVjY2d4UXR2M2ZsNDZEc1EtSzVidzd3a3pMclUwcjZnZ1FTRERLWlVXaHkzVVhKNnd4V2Q4RzF5VFd1MWtDNFJkem1tRTJwQ0sxcVRwRDl0ckxpd0F1dGh6ZzktbGdpTHZpZWw0WQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "464d10a639ad80a1aadcee6b",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T04:22:36+00:00",
+      "last_update": "2026-12-06T04:22:36+00:00",
+      "event": "Bilawal urges Sindh people to reject politics of division",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "140",
+        "aahe",
+        "amid",
+        "article",
+        "asad",
+        "bilawa",
+        "bilawal",
+        "celebrate",
+        "chairman",
+        "changes",
+        "creation",
+        "cultural",
+        "culture",
+        "day",
+        "debate",
+        "dharti",
+        "division",
+        "embraces",
+        "identity",
+        "islamabad",
+        "karachi",
+        "losing",
+        "maa",
+        "new",
+        "ongoing",
+        "others",
+        "people",
+        "politics",
+        "ppp",
+        "province",
+        "provinces",
+        "reject",
+        "rejects",
+        "says",
+        "seeks",
+        "sindh",
+        "the",
+        "theme",
+        "umar",
+        "urges",
+        "with",
+        "without",
+        "zardari"
+      ],
+      "source_excerpt": "• PPP to celebrate Culture Day with the theme of Dharti Maa Aahe; Zardari says province embraces others without losing cultural identity • Asad Umar rejects Sindh’s division, seeks changes to Article 140-A ISLAMABAD / KARACHI: Amid the ongoing debate on creation of new provinces, PPP Chairman Bilawa",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049347/bilawal-urges-sindh-people-to-reject-politics-of-division",
+          "published_at": "2026-12-06T04:22:36+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnVrckI4bGNydjlfV3dDbGx2aVJUcFJYMm03MzhWTVRNLWJoaE5vem9SN1ExMmtaWUJqbnV6MVF3TlRrcjdKYVYxUmN6dDVSYUo1MWNOZlNIQXd1cFZrdTJqUUpGMTEwQXJMdS1fbUpmTU5XMnJSTmExSndlQm90WkpnZkI5MzJHWDgxMlJ3T3RwVVFtOGc?oc=5",
+          "published_at": "2026-12-06T04:22:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049347/bilawal-urges-sindh-people-to-reject-politics-of-division",
+        "publisher_url": "https://www.dawn.com/news/2049347/bilawal-urges-sindh-people-to-reject-politics-of-division",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0829dc4fa1b73808fcc18c9c",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:32:21+00:00",
+      "last_update": "2026-12-06T03:43:21+00:00",
+      "event": "Pregnant woman dies 25 days after torture by husband",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "dawn",
+        "days",
+        "dies",
+        "husband",
+        "pregnant",
+        "torture",
+        "woman"
+      ],
+      "source_excerpt": "Pregnant woman dies 25 days after torture by husband Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcl9nQTRObnVGWmg1V3VIc1ZLZFVGWW5nNml2VEpxTHRRX2dhV21nS2hQaHdGN1JzSFhNWXpCMmhKdlNxclZRc3JnV2dwSngzRGRveTFrd2JxMHlMM2tUS2pMXzFpSEYycTBlX1lNdmdoOE95Q1BMX3RETHo5Z1VsWWZsVU55X0NreDR2VW0wNA?oc=5",
+          "published_at": "2026-12-05T23:32:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049292/pregnant-woman-in-pakpattan-dies-25-days-after-torture-by-husband",
+          "published_at": "2026-12-06T03:43:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcl9nQTRObnVGWmg1V3VIc1ZLZFVGWW5nNml2VEpxTHRRX2dhV21nS2hQaHdGN1JzSFhNWXpCMmhKdlNxclZRc3JnV2dwSngzRGRveTFrd2JxMHlMM2tUS2pMXzFpSEYycTBlX1lNdmdoOE95Q1BMX3RETHo5Z1VsWWZsVU55X0NreDR2VW0wNA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2fb33410c5ef24ed4b5ef42a",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:32:21+00:00",
+      "last_update": "2026-12-06T03:39:30+00:00",
+      "event": "Two police officials booked for registering fake case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "booked",
+        "case",
+        "dawn",
+        "fake",
+        "for",
+        "officials",
+        "police",
+        "registering",
+        "two"
+      ],
+      "source_excerpt": "Two police officials booked for registering fake case Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTBjTlFKRy01NUNkZVlyREo0eXVEbml5QkNWQXVsYWVYVkFlUUNCeS1oWm55RDRwbkp0WFNiRlRBVFVMV0hCYkxEZTRoVXVEYmEwaS1Ec3o1RkRtVFV6a1QzOTA5N0l2OXBxZjRvSXg4SC11cTcwNE5KNlNZRlRpYXdNRExHbzVldjVnZXZtQ1c?oc=5",
+          "published_at": "2026-12-05T23:32:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049294/two-faisalabad-police-officials-booked-for-registering-fake-case",
+          "published_at": "2026-12-06T03:39:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTBjTlFKRy01NUNkZVlyREo0eXVEbml5QkNWQXVsYWVYVkFlUUNCeS1oWm55RDRwbkp0WFNiRlRBVFVMV0hCYkxEZTRoVXVEYmEwaS1Ec3o1RkRtVFV6a1QzOTA5N0l2OXBxZjRvSXg4SC11cTcwNE5KNlNZRlRpYXdNRExHbzVldjVnZXZtQ1c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f692a28009d5374c5b70a22b",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:26+00:00",
+      "last_update": "2026-12-06T03:20:46+00:00",
+      "event": "Spanish national pays $294,000 to hunt markhor in Gilgit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "294",
+        "dawn",
+        "gilgit",
+        "hunt",
+        "markhor",
+        "national",
+        "pays",
+        "spanish"
+      ],
+      "source_excerpt": "Spanish national pays $294,000 to hunt markhor in Gilgit Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2tjNGVob05XbHladU9iUmtmYjVyaFE1SmptbE5OYWVhVUdtSGZHS2xnLWlHWjZwRVh2RUJfQTh2b0lIb0ltOEhuMC03SWtsX0wtcWFReGNhQ1F4MzJxeFI3RnFjRVAtMDdqR3puTGJJRWE4SE5DUHA3TVdsbFk2ZTFXd29oNGh3bWtZWUtXR3BQQQ?oc=5",
+          "published_at": "2026-12-05T23:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049346/spanish-national-pays-294000-to-hunt-markhor-in-gilgit",
+          "published_at": "2026-12-06T03:20:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2tjNGVob05XbHladU9iUmtmYjVyaFE1SmptbE5OYWVhVUdtSGZHS2xnLWlHWjZwRVh2RUJfQTh2b0lIb0ltOEhuMC03SWtsX0wtcWFReGNhQ1F4MzJxeFI3RnFjRVAtMDdqR3puTGJJRWE4SE5DUHA3TVdsbFk2ZTFXd29oNGh3bWtZWUtXR3BQQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9d28ea44983c74a1661098de",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:26+00:00",
+      "last_update": "2026-12-06T03:17:37+00:00",
+      "event": "Fresh snowfall brings misery for GB residents",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brings",
+        "dawn",
+        "for",
+        "fresh",
+        "misery",
+        "residents",
+        "snowfall"
+      ],
+      "source_excerpt": "Fresh snowfall brings misery for GB residents Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeE5kSWpOWmxSOGFXNHZTMGlCVzBYdndzRFVweGZQa1dIOUtrTHNRVHVZTVZybEtKdDJ5OVZXalowQTNrU1BrNk9TbFNGU3MxNnd1UmtmQmdxT09UbzBHT2ZRVVJuN3c5R1VER19Va1IwZ0ZtMlh5Rm9GOEZqZXZ6R2IzT2xoQQ?oc=5",
+          "published_at": "2026-12-05T23:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049340/fresh-snowfall-brings-misery-for-gb-residents",
+          "published_at": "2026-12-06T03:17:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeE5kSWpOWmxSOGFXNHZTMGlCVzBYdndzRFVweGZQa1dIOUtrTHNRVHVZTVZybEtKdDJ5OVZXalowQTNrU1BrNk9TbFNGU3MxNnd1UmtmQmdxT09UbzBHT2ZRVVJuN3c5R1VER19Va1IwZ0ZtMlh5Rm9GOEZqZXZ6R2IzT2xoQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9052c73665fd06978a7f9d40",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-05T23:31:36+00:00",
+      "last_update": "2026-12-06T03:07:40+00:00",
+      "event": "‘Iran will never submit to bullying’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bullying",
+        "dawn",
+        "iran",
+        "never",
+        "submit",
+        "will"
+      ],
+      "source_excerpt": "‘Iran will never submit to bullying’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjMzgyd1hESXdhcjhuQVhsak1fZGRVWXl3aFdXWTlqZl83c3NjRmVBS1FKeklMQjlkVFBGdTh2MnpmTEphM3dodjBHdldqMlpFRnlMR0lzOEFNOXRUR2FmUVJyUkpYYVUwdVhWYkNvYngzY1RVOHhv?oc=5",
+          "published_at": "2026-12-05T23:31:36+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049400/iran-will-never-submit-to-bullying-pezeshkian",
+          "published_at": "2026-12-06T03:07:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjMzgyd1hESXdhcjhuQVhsak1fZGRVWXl3aFdXWTlqZl83c3NjRmVBS1FKeklMQjlkVFBGdTh2MnpmTEphM3dodjBHdldqMlpFRnlMR0lzOEFNOXRUR2FmUVJyUkpYYVUwdVhWYkNvYngzY1RVOHhv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d53daf45df48a3d07b47684",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T04:25:49+00:00",
+      "last_update": "2026-12-06T05:29:56+00:00",
+      "event": "US Federal Reserve expected to raise rates as inflation bites",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bites",
+        "dawn",
+        "expected",
+        "federal",
+        "inflation",
+        "raise",
+        "rates",
+        "reserve"
+      ],
+      "source_excerpt": "US Federal Reserve expected to raise rates as inflation bites Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDlZbW5ZZFc3NjEwWU5UdW1KaS1PYWhuUDQtTXVLZVROMWxqNTRXN2tpMWxMZFhVS3RINXdtb1lQdTJ1WDJqdFhnNEowMDBfQkI0V1ZPYXhhTXA3aHh4cF9fd1dQX0VUdWxUbFNDQkdVbnlhQ0tVbm1raWQ5TlB5NVYwMENIS2gzeXhhcGk3QTZ2bkR6d0l5cm9yYw?oc=5",
+          "published_at": "2026-12-06T04:25:49+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHl5MkJWWFBZSk5pTFR1dXBBZGc4VHBhQUNtT0U5NjNBc1Brd0JyX2J3SjVIMXhvRXNZOU93NWpKanVKeENHWnpaaWJNOTVLb2pEdS1vWlFER1FNLXdkeDk1RHBORmpYYlNSM3VyNUVFTEhZR245SklwNFVaS3lSMnBlbFVfeFIyTkQ0VFp5bw?oc=5",
+          "published_at": "2026-12-06T05:29:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDlZbW5ZZFc3NjEwWU5UdW1KaS1PYWhuUDQtTXVLZVROMWxqNTRXN2tpMWxMZFhVS3RINXdtb1lQdTJ1WDJqdFhnNEowMDBfQkI0V1ZPYXhhTXA3aHh4cF9fd1dQX0VUdWxUbFNDQkdVbnlhQ0tVbm1raWQ5TlB5NVYwMENIS2gzeXhhcGk3QTZ2bkR6d0l5cm9yYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b213c04bef9d5edd6999b39",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T05:00:01+00:00",
+      "last_update": "2026-12-06T05:00:01+00:00",
+      "event": "Broken record: A monstrous plan, protection of minorities and meeting Truman",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "broken",
+        "dawn",
+        "meeting",
+        "minorities",
+        "monstrous",
+        "plan",
+        "protection",
+        "record",
+        "truman"
+      ],
+      "source_excerpt": "Broken record: A monstrous plan, protection of minorities and meeting Truman Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODJ3RnpRNHFhNzN6N3JkTGNOVlYxVTJTSHV6M0pjTER0ZWpRT0JVSmdqbVRyakpXOUltQTZ4d25ZUWlmSTlDVmpicmYxLWd1YUJpaS1RdTBuRHNXNFRlYndNVjRwMVZ4MWJfdXVVbVdPVVZyblctSjJSRERpeEl6U2dVYWM4Z3A1WTJvaTRKd0dUdXVqZy0zb0ppYVpZRENiRVFBRWxoQzF6M0Zt?oc=5",
+          "published_at": "2026-12-06T05:00:01+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049245/broken-record-a-monstrous-plan-protection-of-minorities-and-meeting-truman",
+          "published_at": "2026-12-06T05:00:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODJ3RnpRNHFhNzN6N3JkTGNOVlYxVTJTSHV6M0pjTER0ZWpRT0JVSmdqbVRyakpXOUltQTZ4d25ZUWlmSTlDVmpicmYxLWd1YUJpaS1RdTBuRHNXNFRlYndNVjRwMVZ4MWJfdXVVbVdPVVZyblctSjJSRERpeEl6U2dVYWM4Z3A1WTJvaTRKd0dUdXVqZy0zb0ppYVpZRENiRVFBRWxoQzF6M0Zt?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "514f11d8f2ee4e4667fe0b2e",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T05:26:15+00:00",
+      "last_update": "2026-12-06T05:26:15+00:00",
+      "event": "'Jo Bachay Hain Sang Samait Lo' bus scene sparks Karachi debate",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bachay",
+        "bus",
+        "debate",
+        "hain",
+        "karachi",
+        "samaa",
+        "samait",
+        "sang",
+        "scene",
+        "sparks"
+      ],
+      "source_excerpt": "'Jo Bachay Hain Sang Samait Lo' bus scene sparks Karachi debate samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPajhYQ2tzbHkyN00wQ2xEVkx4SDlKc3BGejlQV3RVV1VFaHZZcmRRX3BKNms2ajk5dE1rallCT0d3X3lreDlPYTIwZkxzcmdXWTNQd0VSQVFWU0pLRUFLQVgtM3laY19QOE1Na0ZnQmdtNV90Vm81RW93S0Q3YTJuMk9uY3g1ZVc0d0FzdllvX3JnZHRNSGZ0QQ?oc=5",
+          "published_at": "2026-12-06T05:26:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPajhYQ2tzbHkyN00wQ2xEVkx4SDlKc3BGejlQV3RVV1VFaHZZcmRRX3BKNms2ajk5dE1rallCT0d3X3lreDlPYTIwZkxzcmdXWTNQd0VSQVFWU0pLRUFLQVgtM3laY19QOE1Na0ZnQmdtNV90Vm81RW93S0Q3YTJuMk9uY3g1ZVc0d0FzdllvX3JnZHRNSGZ0QQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7869b4ce37296b107fe932ab",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T03:59:35+00:00",
+      "last_update": "2026-12-06T03:59:35+00:00",
+      "event": "How Pakistan can make use of the multipolar global order and turn it into lasting advantage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advantage",
+        "and",
+        "can",
+        "global",
+        "how",
+        "into",
+        "lasting",
+        "make",
+        "multipolar",
+        "order",
+        "pakistan",
+        "the",
+        "turn",
+        "use"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049404/how-pakistan-can-make-use-of-the-multipolar-global-order-and-turn-it-into-lasting-advantage",
+          "published_at": "2026-12-06T03:59:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049404/how-pakistan-can-make-use-of-the-multipolar-global-order-and-turn-it-into-lasting-advantage",
+        "publisher_url": "https://www.dawn.com/news/2049404/how-pakistan-can-make-use-of-the-multipolar-global-order-and-turn-it-into-lasting-advantage",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a5eaeaf7f86c74b13c43c22",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T03:57:00+00:00",
+      "last_update": "2026-12-06T03:57:00+00:00",
+      "event": "Sindh Culture Day: Karachi police announce traffic diversions, road closures",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2024",
+        "across",
+        "and",
+        "announce",
+        "announced",
+        "city",
+        "closures",
+        "connection",
+        "culture",
+        "day",
+        "december",
+        "diversions",
+        "drigh",
+        "due",
+        "faisal",
+        "jam",
+        "karachi",
+        "massive",
+        "mwm",
+        "online",
+        "parts",
+        "police",
+        "protest",
+        "road",
+        "several",
+        "sharea",
+        "sindh",
+        "sunday",
+        "the",
+        "traffic",
+        "view",
+        "with"
+      ],
+      "source_excerpt": "A view of massive traffic jam at Karachi's Sharea Faisal at Drigh Road, due to a MWM protest on December 28, 2024. — Online Karachi traffic police on Sunday announced road closures and diversions across several parts of the city in connection with Sindh Culture Day...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+          "published_at": "2026-12-06T03:57:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3RmeDVWX3JaRFMtTUtQQW5KV1poZDBJbno0ek9HNEVhbFlvNkpkMTRGbmtyUkZkWjlEa0dtZXFWSm9MQUZsR2VCWGx2TTBhRlZaQ1RpSDFJWmJTQ1hrcE9uWlVhZWotLXVUemQwMDBsdnFnNFoxNjkxRHlJTkZrWHdTcmJJcEp5amthSGdNNE1BTF9lb3ZOM2E3SUJYeW9MWVpXVThHRmgzd0k?oc=5",
+          "published_at": "2026-12-06T03:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+        "publisher_url": "https://www.geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6622a2e653b50d8a42505470",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T05:09:22+00:00",
+      "last_update": "2026-12-06T05:09:22+00:00",
+      "event": "President Zardari greets people on Sindhi Culture Day",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "culture",
+        "day",
+        "greets",
+        "people",
+        "president",
+        "sindhi",
+        "zardari"
+      ],
+      "source_excerpt": "President Zardari greets people on Sindhi Culture Day",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/president-zardari-greets-people-on-sindhi-culture-day",
+          "published_at": "2026-12-06T05:09:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/president-zardari-greets-people-on-sindhi-culture-day",
+        "publisher_url": "https://arynews.tv/president-zardari-greets-people-on-sindhi-culture-day",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dc58a655a360cf7ffb0d0ea",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T05:07:29+00:00",
+      "last_update": "2026-12-06T05:07:29+00:00",
+      "event": "Sindhi Culture Day being celebrated with zeal and zest",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "being",
+        "celebrated",
+        "culture",
+        "day",
+        "sindhi",
+        "with",
+        "zeal",
+        "zest"
+      ],
+      "source_excerpt": "Sindhi Culture Day being celebrated with zeal and zest",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindhi-culture-day-being-celebrated-with-zeal-and-zest",
+          "published_at": "2026-12-06T05:07:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindhi-culture-day-being-celebrated-with-zeal-and-zest",
+        "publisher_url": "https://arynews.tv/sindhi-culture-day-being-celebrated-with-zeal-and-zest",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1ff2b2a1f1003820c7f133aa",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T03:48:41+00:00",
+      "last_update": "2026-12-06T03:48:41+00:00",
+      "event": "K-IV pipeline-laying work on Karachi's University Road remains incomplete even after a year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "after",
+        "and",
+        "began",
+        "between",
+        "chowrangi",
+        "cites",
+        "deadline",
+        "dec",
+        "delays",
+        "even",
+        "excavation",
+        "for",
+        "ground",
+        "hassan",
+        "incomplete",
+        "karachi",
+        "kwssip",
+        "laid",
+        "latest",
+        "laying",
+        "lines",
+        "main",
+        "missed",
+        "months",
+        "nipa",
+        "nov",
+        "official",
+        "pipeline",
+        "project",
+        "reason",
+        "relocation",
+        "remains",
+        "road",
+        "set",
+        "situation",
+        "square",
+        "suggests",
+        "two",
+        "university",
+        "utility",
+        "were",
+        "when",
+        "work",
+        "year"
+      ],
+      "source_excerpt": "• Lines between Nipa Chowrangi and Hassan Square were to be laid in two months when excavation began in Nov 2025 • Situation on ground suggests project’s latest deadline of Dec 31 is set to be missed • KWSSIP official cites relocation of utility lines as main reason for delays in work KARACHI: Even",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049306/k-iv-pipeline-laying-work-on-karachis-university-road-remains-incomplete-even-after-a-year",
+          "published_at": "2026-12-06T03:48:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049306/k-iv-pipeline-laying-work-on-karachis-university-road-remains-incomplete-even-after-a-year",
+        "publisher_url": "https://www.dawn.com/news/2049306/k-iv-pipeline-laying-work-on-karachis-university-road-remains-incomplete-even-after-a-year",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "424bbb1571f4d19ac05ee401",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T03:41:43+00:00",
+      "last_update": "2026-12-06T03:41:43+00:00",
+      "event": "Editorial: With Iran showing interest, US should take up Pakistan's offer to renew peace talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "editorial",
+        "interest",
+        "iran",
+        "offer",
+        "pakistan",
+        "peace",
+        "renew",
+        "should",
+        "showing",
+        "take",
+        "talks",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049402/editorial-with-iran-showing-interest-us-should-take-up-pakistans-offer-to-renew-peace-talks",
+          "published_at": "2026-12-06T03:41:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049402/editorial-with-iran-showing-interest-us-should-take-up-pakistans-offer-to-renew-peace-talks",
+        "publisher_url": "https://www.dawn.com/news/2049402/editorial-with-iran-showing-interest-us-should-take-up-pakistans-offer-to-renew-peace-talks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "759508dfc98023bbea8e2044",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T03:13:52+00:00",
+      "last_update": "2026-12-06T03:13:52+00:00",
+      "event": "PPP concerned over potential creation of new provinces within Sindh",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "concerned",
+        "creation",
+        "geo",
+        "new",
+        "news",
+        "over",
+        "potential",
+        "ppp",
+        "provinces",
+        "sindh",
+        "within"
+      ],
+      "source_excerpt": "PPP concerned over potential creation of new provinces within Sindh Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUUzYl9mZEZiWlVzMWxEYVBLTTBMQlcwc2xQeHZrN0ZsN0I4amRFUnlTSExlVFEwNVlUMFlOMnBCc19GZ2NvSEdFMlZ1QjBPZlFLLTJkYWhVdng4c1ZqY1MxVkxCR3l6LU5Cdks2MHFoUUotdFkzUDNlaXZ0aUZxeGFOX0VQUnZrNi1PTUdXTzZuZXI1RXJBY1paN2ZZWnNIUVZwS3Rxbzl6SGhMeW1aQw?oc=5",
+          "published_at": "2026-12-06T03:13:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUUzYl9mZEZiWlVzMWxEYVBLTTBMQlcwc2xQeHZrN0ZsN0I4amRFUnlTSExlVFEwNVlUMFlOMnBCc19GZ2NvSEdFMlZ1QjBPZlFLLTJkYWhVdng4c1ZqY1MxVkxCR3l6LU5Cdks2MHFoUUotdFkzUDNlaXZ0aUZxeGFOX0VQUnZrNi1PTUdXTzZuZXI1RXJBY1paN2ZZWnNIUVZwS3Rxbzl6SGhMeW1aQw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7cd4c76f0cefb4fec578eb71",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T02:56:50+00:00",
+      "last_update": "2026-12-06T02:56:50+00:00",
+      "event": "Despite being a major wheat producer, Pakistan faces a troubling shortage. How did it reach this point?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "being",
+        "despite",
+        "did",
+        "faces",
+        "how",
+        "major",
+        "pakistan",
+        "point",
+        "producer",
+        "reach",
+        "shortage",
+        "this",
+        "troubling",
+        "wheat"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049396/despite-being-a-major-wheat-producer-pakistan-faces-a-troubling-shortage-how-did-it-reach-this-point",
+          "published_at": "2026-12-06T02:56:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049396/despite-being-a-major-wheat-producer-pakistan-faces-a-troubling-shortage-how-did-it-reach-this-point",
+        "publisher_url": "https://www.dawn.com/news/2049396/despite-being-a-major-wheat-producer-pakistan-faces-a-troubling-shortage-how-did-it-reach-this-point",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e542f2d52fecc34c2ec46075",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T02:46:21+00:00",
+      "last_update": "2026-12-06T02:46:21+00:00",
+      "event": "Karachi must become a province to fix broken system: Kamal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "become",
+        "broken",
+        "express",
+        "fix",
+        "kamal",
+        "karachi",
+        "must",
+        "province",
+        "system",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Karachi must become a province to fix broken system: Kamal The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1J2cWdJbUJna0ZkMVd3WGdtR3pjcFZILWdkOURXMFNpdjhNelBlSkJPeXo0YVdmRUViVWcyaFQ0YUlpR3ROUmUzQmJ3a0NCeGZiQ3JKSlFtcVpFelI2RXhBczFXUUdWd0JHWnJLYjlYOUIwSnd1T3FxZmkzNDFUMDl1eXhfTnVWWUNVSDdZdDlxd2FKNzJDYTB30gGiAUFVX3lxTE9RZ3MyY0FKSnhKajV3bzhCMDNxU3pKcUh1aVA4REJYRVd0SnlQMXMta1F0WFBjZ2ttb2NTY2NWb2VDSG1aTG1yZVluNjluWE5Dc1VLODE0b2NDamh5YW5odnlSWWZLMmNONy04LU8xaG1yVFZJTFJyU25IUG1SVWczYzM2UEEzTlhNb1JEY3V6aXQyTEFONjgzVl9QWHZHRDBaUQ?oc=5",
+          "published_at": "2026-12-06T02:46:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1J2cWdJbUJna0ZkMVd3WGdtR3pjcFZILWdkOURXMFNpdjhNelBlSkJPeXo0YVdmRUViVWcyaFQ0YUlpR3ROUmUzQmJ3a0NCeGZiQ3JKSlFtcVpFelI2RXhBczFXUUdWd0JHWnJLYjlYOUIwSnd1T3FxZmkzNDFUMDl1eXhfTnVWWUNVSDdZdDlxd2FKNzJDYTB30gGiAUFVX3lxTE9RZ3MyY0FKSnhKajV3bzhCMDNxU3pKcUh1aVA4REJYRVd0SnlQMXMta1F0WFBjZ2ttb2NTY2NWb2VDSG1aTG1yZVluNjluWE5Dc1VLODE0b2NDamh5YW5odnlSWWZLMmNONy04LU8xaG1yVFZJTFJyU25IUG1SVWczYzM2UEEzTlhNb1JEY3V6aXQyTEFONjgzVl9QWHZHRDBaUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5dafacb61117887f35959bb2",
+      "remembered_at": "2026-12-06T05:51:23.914017+00:00",
+      "event_date": "2026-12-06T05:39:00+00:00",
+      "last_update": "2026-12-06T05:39:00+00:00",
+      "event": "Nepra hikes power tariff by Rs1.19 per unit for all consumers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "consumers",
+        "for",
+        "geo",
+        "hikes",
+        "nepra",
+        "news",
+        "per",
+        "power",
+        "rs1",
+        "tariff",
+        "unit"
+      ],
+      "source_excerpt": "Nepra hikes power tariff by Rs1.19 per unit for all consumers Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEJlZXFSbXVreWlSdXg0YU8wSDhtREVwVG1fZ2swemtuM3dhZlFCbUVha1hWOGVLQVdJQ2xOdm1hVkpQTF9hZm5rUlNVc1dYU3Q1dUlxOTJWT2QybDZDNFQzYnpDemlJV3UzUTZtMG14VVhxVTd2dTljNVRfSldqNWxfdkswT1g5Y3lGaHM2UGx1U1llT1d2emVB?oc=5",
+          "published_at": "2026-12-06T05:39:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694027-nepra-raises-power-tariff-by-rs119-per-unit-for-all-consumers",
+          "published_at": "2026-12-06T05:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEJlZXFSbXVreWlSdXg0YU8wSDhtREVwVG1fZ2swemtuM3dhZlFCbUVha1hWOGVLQVdJQ2xOdm1hVkpQTF9hZm5rUlNVc1dYU3Q1dUlxOTJWT2QybDZDNFQzYnpDemlJV3UzUTZtMG14VVhxVTd2dTljNVRfSldqNWxfdkswT1g5Y3lGaHM2UGx1U1llT1d2emVB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-06T02:12:42.724005+00:00"
+  "updated_at": "2026-12-06T05:51:23.914017+00:00"
 }

@@ -1,10 +1,10 @@
-# News Hub report - Sun 06 Dec, 07:12 AM PKT
+# News Hub report - Sun 06 Dec, 10:51 AM PKT
 
 ## Collection
-- New items this run: 119 | items in rolling pool: 217
-- Unique story clusters: 190 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 1
-- Items per outlet: Dawn 76, Al Jazeera 11, Engadget 8, The Express Tribune 5, Geo News 4, Dawn Latest 4, The Guardian 3, BBC Business 2, The News International 1, Britannica 1, GSMArena 1, BBC Technology 1
+- New items this run: 98 | items in rolling pool: 217
+- Unique story clusters: 182 (duplicates merged: 35)
+- Clusters dropped as already published/queued: 10; unchanged since last analysis: 2
+- Items per outlet: Dawn Pakistan 20, samaa tv 13, Geo News 11, Dawn 10, Dawn Latest 8, The Express Tribune 3, ARY News 3, Jang Urdu 3, Al Jazeera 3, Investify 3, PhoneWorld 2, CNN 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -32,154 +32,130 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### Tributes Paid to Jailed PTI Workers Across the Country  [NORMAL]
-- Poster: قید پی ٹی آئی کارکنان کو خراج تحسین پیش / Tributes paid to jailed PTI workers | category politics
-- Alternative headline: Nationwide Tributes Pour In for Imprisoned PTI Workers
+### PTI demands judicial probe into recent Chagai attack  [NORMAL]
+- Poster: پی ٹی آئی کا چاغی حملے کی شفاف تحقیقات کا مطالبہ / PTI demands probe into Chagai attack | category politics
+- Alternative headline: PTI calls for transparent inquiry into Chagai incident
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTFAyTGJ1YldOQ2VtMUJuTGtrdTMzMHk1R1lJTUF5RGxhRmNyRjFENHc3SkdhVERtNkJMRF9HbEkxdTZTTkljLXZkOHpnY0liaTZqdVJqanhRRUtfUGwtTGFxUGx6RmZFaFRzMzI5dUxkb3B2Z1ZJNExWSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMieEFVX3lxTFAyTGJ1YldOQ2VtMUJuTGtrdTMzMHk1R1lJTUF5RGxhRmNyRjFENHc3SkdhVERtNkJMRF9HbEkxdTZTTkljLXZkOHpnY0liaTZqdVJqanhRRUtfUGwtTGFxUGx6RmZFaFRzMzI5dUxkb3B2Z1ZJNExWSQ?oc=5
-- Supporting coverage: Dawn
-- Keywords: PTI workers, jail, tributes, Dawn, politics, Pakistan | hashtags: #PTI #Pakistan #DawnNews #Politics
-- Scheduled: Sun 06 Dec, 07:12 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiekFVX3lxTE13X19OMTB4OGN5bngzNDNpT2VuSlNhM1kzQlBDVHhqVGJRNnNHVDdwVjlIc0pCY1gyQzExS0tqOUh3OXJiTEprOFRPUVFLVFNjd0VYd19PczdSdVo2TVliTm1YdHp1X1o0YlI3ajFGWk9fSEFiS0VlOW1R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiekFVX3lxTE13X19OMTB4OGN5bngzNDNpT2VuSlNhM1kzQlBDVHhqVGJRNnNHVDdwVjlIc0pCY1gyQzExS0tqOUh3OXJiTEprOFRPUVFLVFNjd0VYd19PczdSdVo2TVliTm1YdHp1X1o0YlI3ajFGWk9fSEFiS0VlOW1R?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Chagai attack, PTI, probe, Balochistan, security, politics | hashtags: #PTI #Chagai #PakistanNews #Politics
+- Scheduled: Sun 06 Dec, 10:51 AM PKT
 - Caption:
 ```
-Tributes have been paid to jailed PTI workers as reported by Dawn.
+The Pakistan Tehreek-e-Insaf has formally demanded a thorough and transparent probe into the recent security incident in Chagai.
 
-Tributes were paid to jailed Pakistan Tehreek-e-Insaf (PTI) workers, highlighting their struggles and ongoing detentions as reported by Dawn.
+The Pakistan Tehreek-e-Insaf (PTI) has demanded a comprehensive judicial probe into the recent attack in Chagai. The party emphasized the need to uncover the facts behind the security breach and ensure accountability, according to reports published by Dawn.
 
-ڈان کی رپورٹ کے مطابق جیل میں بند پاکستان تحریک انصاف (PTI) کے کارکنوں کو خراج تحسین پیش کیا گیا، جو ان کی جدوجہد اور قید کو ظاہر کرتا ہے۔
+پاکستان تحریک انصاف (پی ٹی آئی) نے چاغی میں ہونے والے حالیہ حملے کی جامع تحقیقات کا مطالبہ کیا ہے۔ ڈان کی رپورٹ کے مطابق پارٹی نے سکیورٹی صورتحال اور واقعہ کے حقائق سامنے لانے پر زور دیا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#PTI #Pakistan #DawnNews #Politics
+#PTI #Chagai #PakistanNews #Politics
 ```
 
-### US Army Executes Fort Hood Gunman Nidal Hasan by Firing Squad  [NORMAL]
-- Poster: فورٹ ہڈ کے حملہ آور نضال حسن کو فائرنگ اسکواڈ کے ذریعے پھانسی دے دی گئی / Fort Hood gunman Nidal Hasan executed by firing squad | category other
-- Alternative headline: Fort Hood Shooter Nidal Hasan Executed After 17 Years
+### Khyber uplift projects stalled as development funds are withheld  [NORMAL]
+- Poster: فنڈز کی بندش سے خیبر میں ترقیاتی منصوبے رک گئے / Khyber uplift projects stalled as funds withheld | category other
+- Alternative headline: Development projects in Khyber come to a halt amid fund withholding
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/694012-us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-17-years-after-deadly-rampage
-- Supporting coverage: BBC, Al Jazeera, Geo News, Dawn Latest, Geo News, Geo News
-- Keywords: Nidal Hasan, Fort Hood, firing squad, US military, execution, Texas | hashtags: #NidalHasan #FortHood #USMilitary #Execution
-- Scheduled: Sun 06 Dec, 07:22 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGhjYUY5ejdUUDROZVRXNzc4eFRkTVZNaWIwSUhDS2JhSkhaeWhrekRJUXRQZWdXMG44XzFDaTdmYjdhUDNQZ1l3anAtMEo5MUhFVGhwRVNYTmFFc0tmUERIWlNkOTFwLS1YZHZzbzI4QTFNTVNjWHp6d0p1dmxrb3NXNlNvQnVkLXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGhjYUY5ejdUUDROZVRXNzc4eFRkTVZNaWIwSUhDS2JhSkhaeWhrekRJUXRQZWdXMG44XzFDaTdmYjdhUDNQZ1l3anAtMEo5MUhFVGhwRVNYTmFFc0tmUERIWlNkOTFwLS1YZHZzbzI4QTFNTVNjWHp6d0p1dmxrb3NXNlNvQnVkLXc?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Khyber development funds, uplift projects, funds withheld, Khyber, infrastructure | hashtags: #Khyber #Development #PakistanNews
+- Scheduled: Sun 06 Dec, 11:01 AM PKT
 - Caption:
 ```
-The US military has executed Fort Hood gunman Nidal Hasan by firing squad, 17 years after his deadly 2009 shooting rampage.
+Important development and uplift projects across Khyber have reportedly come to a standstill due to the withholding of allocated funds.
 
-The US military executed Fort Hood gunman Nidal Hasan by firing squad on Saturday for a 2009 shooting rampage that killed 13 people. This marks the first time the US Army has used a firing squad since World War Two and the first military execution in 65 years.
+Khyber uplift projects have been stalled as essential development funds remain withheld. According to Dawn, the delay in fund release has severely impacted ongoing infrastructure and community work in the region, raising concerns among local stakeholders.
 
-امریکی فوج نے 2009 میں 13 افراد کو ہلاک کرنے والے فورٹ ہڈ کے حملہ آور نضال حسن کو فائرنگ اسکواڈ کے ذریعے سزائے موت دے دی ہے۔ دوسری جنگ عظیم کے بعد امریکی فوج کی طرف سے یہ پہلا فائرنگ اسکواڈ کا استعمال ہے۔
+فنڈز روکے جانے کے باعث خیبر میں ترقیاتی منصوبے تعطل کا شکار ہو گئے ہیں۔ ڈان کی رپورٹ کے مطابق فنڈز کی فراہمی میں تاخیر سے علاقے میں جاری بنیادی ڈھانچے کے کام متاثر ہوئے ہیں۔
 
-First reported by Geo News; also reported by BBC, Al Jazeera, and Dawn Latest.
+First reported by Dawn
 
-#NidalHasan #FortHood #USMilitary #Execution
+#Khyber #Development #PakistanNews
 ```
 
-### R-4 Backs Islamabad and Doha Diplomatic Push  [NORMAL]
-- Poster: آر فور نے اسلام آباد اور دوحہ کی سفارتی کوششوں کی حمایت کر دی / R-4 backs Islamabad, Doha diplomatic push | category other
-- Alternative headline: Diplomatic Push by Islamabad and Doha Backed by R-4
+### Rawalpindi Ring Road nears completion as commissioner reviews progress  [NORMAL]
+- Poster: راولپنڈی رنگ روڈ کی تکمیل قریب، کمشنر کا دورہ / Ring Road nears completion, commissioner reviews progress | category other
+- Alternative headline: Commissioner inspects final stages of Rawalpindi Ring Road project
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxONXZDTTVHUTIzZ2FQTGo4ZUc3WmRnc0FuY1RtZ2x5bGlPTmpNSHVxVl81Q0ZZQ21vQjB6MDA4ZkcwNC1HZ2pmVFIyUjlfQjVUUklGY2lkcDgzWlA5dV82bzNsTFRlNkVrTDNkcERHYlIwOExoS1VlUDFzYlQyb0xkMllHSdIBiwFBVV95cUxOc21JejJpeG85UGN0VkdKS0lRT0dmUVBGUC1UeS1Bc25nNzRiSmdGdkVWMGVQX1hCZ0UtN19MaFV1OHdFempWUjVGM2U5alE4TmxTMjJkbl9xdW5FVmFzanRENnFxTDF2WHBMcnM0d3lucVN4SXpHRlpNSnYwRDl0Q0NHUVRqaTRmVDZv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxONXZDTTVHUTIzZ2FQTGo4ZUc3WmRnc0FuY1RtZ2x5bGlPTmpNSHVxVl81Q0ZZQ21vQjB6MDA4ZkcwNC1HZ2pmVFIyUjlfQjVUUklGY2lkcDgzWlA5dV82bzNsTFRlNkVrTDNkcERHYlIwOExoS1VlUDFzYlQyb0xkMllHSdIBiwFBVV95cUxOc21JejJpeG85UGN0VkdKS0lRT0dmUVBGUC1UeS1Bc25nNzRiSmdGdkVWMGVQX1hCZ0UtN19MaFV1OHdFempWUjVGM2U5alE4TmxTMjJkbl9xdW5FVmFzanRENnFxTDF2WHBMcnM0d3lucVN4SXpHRlpNSnYwRDl0Q0NHUVRqaTRmVDZv?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: R-4, Islamabad, Doha, diplomacy, The Express Tribune | hashtags: #Islamabad #Doha #Diplomacy #ExpressTribune
-- Scheduled: Sun 06 Dec, 07:32 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnBIUDR0Y0JqNVpiYldMOGpCQTNSUzBLTDduLXF5V2haMGh5NE1HMzFDaHMzUU5ZaEFCOS1IYjhBUXNmWHI1M0VwTE5EV3NvbUVnQVBJcWJiTW1sV3lvWHh4QTVkbHJETVJfTlN6eDhwSG9jd0pMWlo2QVhhQUFxcDVvRThhUWZHYXVOTjBKOW5pZnNS?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Rawalpindi Ring Road, commissioner, completion, infrastructure, Rawalpindi | hashtags: #Rawalpindi #RingRoad #Infrastructure #PakistanNews
+- Scheduled: Sun 06 Dec, 11:11 AM PKT
 - Caption:
 ```
-The R-4 has voiced support for the joint diplomatic efforts of Islamabad and Doha, according to The Express Tribune.
+The much-anticipated Rawalpindi Ring Road project is nearing its final completion stages as local authorities review ongoing work.
 
-The R-4 has expressed backing for the diplomatic push initiated by Islamabad and Doha, as reported by The Express Tribune, highlighting ongoing regional and international diplomatic engagements.
+The Rawalpindi Ring Road project is nearing completion, with the commissioner recently reviewing site progress. According to Dawn, authorities are closely monitoring the remaining construction work to ensure timely finalization and opening of the major bypass.
 
-ایکسپریس ٹریبیون کی رپورٹ کے مطابق، آر فور نے اسلام آباد اور دوحہ کی طرف سے شروع کی گئی سفارتی کوششوں کی حمایت کا اظہار کیا ہے۔
+راولپنڈی رنگ روڈ کا منصوبہ تکمیل کے آخری مراحل میں داخل ہو گیا ہے، کمشنر نے پیش رفت کا جائزہ لیا ہے۔ ڈان کے مطابق حکام باقی ماندہ تعمیراتی کام کی جلد تکمیل کو یقینی بنا رہے ہیں۔
 
-First reported by The Express Tribune.
+First reported by Dawn
 
-#Islamabad #Doha #Diplomacy #ExpressTribune
+#Rawalpindi #RingRoad #Infrastructure #PakistanNews
 ```
 
-### Exploring Pakistan's Position in the Evolving Global Order  [NORMAL]
-- Poster: پاکستان اور بدلتا ہوا عالمی نظام / Pakistan and the global order | category other
-- Alternative headline: Pakistan and the Global Order: An Analytical Overview
+### German FM Johann Wadephul arrives in Pakistan for official visit  [NORMAL]
+- Poster: جرمن وزیر خارجہ جوہান واڈپھول پاکستان پہنچ گئے / German FM arrives in Pakistan | category world
+- Alternative headline: German Foreign Minister lands in Pakistan for high-level meetings
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cUxEV013MjYtVHBpSXVpbWJYRmlZYkJSc2t3ZHlobzdkYnBDTWxjcFcwRWVfQldBRU03Y0daSnVXMldXN3pSNGVPMVhfTGRIQTV1S3dodzVOeDEwaVZ3eFJ4bWlnVFBKdUphN0lPb2E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cUxEV013MjYtVHBpSXVpbWJYRmlZYkJSc2t3ZHlobzdkYnBDTWxjcFcwRWVfQldBRU03Y0daSnVXMldXN3pSNGVPMVhfTGRIQTV1S3dodzVOeDEwaVZ3eFJ4bWlnVFBKdUphN0lPb2E?oc=5
-- Supporting coverage: Dawn
-- Keywords: global order, Pakistan, foreign policy, Dawn, geopolitics | hashtags: #Pakistan #GlobalOrder #ForeignPolicy #DawnNews
-- Scheduled: Sun 06 Dec, 07:42 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zejdJMjVDZkhQdW1zU0d0NFQ2OGxpWG96cEk1ajJCYnlBSXJXcHZHZERGQUd4MXNNbWttdmMwS2lzOTRUOFp3TVhfN2NfNjI0LWo3c0g0cWVScXZ5bWpRcg?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: German FM Pakistan visit, Johann Wadephul, Germany, diplomacy, foreign minister | hashtags: #Germany #Pakistan #Diplomacy #ForeignOffice
+- Scheduled: Sun 06 Dec, 11:21 AM PKT
 - Caption:
 ```
-An analysis by Dawn examines Pakistan's evolving role and standing within the shifting global order.
+German Foreign Minister Johann Wadephul has arrived in Pakistan for a series of diplomatic and official engagements.
 
-Dawn has published an analysis focusing on Pakistan and the global order, discussing the country's strategic positioning, foreign policy challenges, and interactions within the international community amidst changing geopolitical dynamics.
+German Foreign Minister Johann Wadephul has arrived in Pakistan on an official visit. According to Dawn, his agenda includes high-level discussions with Pakistani leadership aimed at strengthening bilateral ties and regional cooperation.
 
-ڈان نے پاکستان اور عالمی نظام پر ایک تجزیہ شائع کیا ہے جس میں بدلتی ہوئی جغرافیائی سیاسی حرکیات کے درمیان ملک کی اسٹریٹجک پوزیشننگ اور خارجہ پالیسی کے چیلنجز پر بحث کی گئی ہے۔
+جرمن وزیر خارجہ جوہان واڈپھول سرکاری دورے پر پاکستان پہنچ گئے ہیں۔ ڈان کی رپورٹ کے مطابق ان کے دورے کا مقصد دوطرفہ تعلقات کو مضبوط بنانا اور باہمی امور پر تبادلہ خیال کرنا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#Pakistan #GlobalOrder #ForeignPolicy #DawnNews
+#Germany #Pakistan #Diplomacy #ForeignOffice
 ```
 
-### Spotlight: Taking Pakistan to the World Stage  [NORMAL]
-- Poster: اسپاٹ لائٹ: پاکستان کو دنیا کے سامنے پیش کرنا / Taking Pakistan to the world | category other
-- Alternative headline: Showcasing Pakistan Globally: A Spotlight Feature
+### Competition Commission of Pakistan imposes Rs15m fine on tractor maker  [NORMAL]
+- Poster: مساابقتی کمیشن کا ٹریکٹر ساز ادارے پر 1.5 کروڑ روپے جرمانہ / CCP imposes Rs15m fine on tractor maker | category economy
+- Alternative headline: CCP slaps Rs15m penalty on tractor manufacturing company
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE9hci1DZ1N6Tm05RU1mT2ZkMUNucGJ1M195SkxKTzRFdC1WRVhmanRVdDJLa3ItbW01SHBMaXNHck1jcGNaM2t0c0FJZHZHWlNlcUFHQlhkYUFORE9lRGdteEotRzBMWjNhVGZvTFh5bWNQZGVucHdwdmxaV0s?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE9hci1DZ1N6Tm05RU1mT2ZkMUNucGJ1M195SkxKTzRFdC1WRVhmanRVdDJLa3ItbW01SHBMaXNHck1jcGNaM2t0c0FJZHZHWlNlcUFHQlhkYUFORE9lRGdteEotRzBMWjNhVGZvTFh5bWNQZGVucHdwdmxaV0s?oc=5
-- Supporting coverage: Dawn
-- Keywords: Pakistan, spotlight, global, Dawn, culture | hashtags: #Pakistan #Spotlight #DawnNews #GlobalImage
-- Scheduled: Sun 06 Dec, 07:52 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNThCZGFza05WR0NaMmJPWS02T29lV3JHMUVJcHhKWWFuY3JNcE9paWNRYkU3bFlwV0lMajFPU2h5SHZoalZvTXpNUS1VeE5NLUVWZjVmaUZfaWVQUEJ0MWFaTVB5RHI1OVZfOFN4aVNKZXdJeWFILWR6YzNaQQ?oc=5
+- Supporting coverage: Dawn, Investify
+- Keywords: CCP fine tractor maker, Competition Commission, tractor, fine, economy, CCP | hashtags: #CCP #Economy #PakistanNews #Business
+- Scheduled: Sun 06 Dec, 11:31 AM PKT
 - Caption:
 ```
-A new spotlight feature by Dawn explores efforts to take Pakistan's narrative and potential to the world.
+The Competition Commission of Pakistan has taken regulatory action by imposing a heavy fine on a major tractor manufacturer.
 
-Dawn's spotlight feature focuses on 'Taking Pakistan to the World', examining cultural, economic, and diplomatic initiatives aimed at projecting the country's positive image and potential on the international stage.
+The Competition Commission of Pakistan (CCP) has imposed a fine of Rs15 million on a tractor manufacturer for regulatory violations. According to Dawn, the action was taken following findings of anti-competitive practices within the market.
 
-ڈان کے اسپاٹ لائٹ فیچر میں پاکستان کو دنیا کے سامنے پیش کرنے پر روشنی ڈالی گئی ہے، جس میں بین الاقوامی سطح پر ملک کے مثبت تشخص کو اجاگر کرنے کے اقدامات کا جائزہ لیا گیا ہے۔
+کمپیٹیشن کمیشن آف پاکستان (سی سی پی) نے قواعد کی خلاف ورزی پر ایک ٹریکٹر ساز ادارے پر 1 کروڑ 50 لاکھ روپے کا جرمانہ عائد کیا ہے۔ ڈان کی رپورٹ کے مطابق یہ کارروائی مارکیٹ میں قواعد کی خلاف ورزی پر کی گئی۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#Pakistan #Spotlight #DawnNews #GlobalImage
+#CCP #Economy #PakistanNews #Business
 ```
 
-### Minister Proposes Establishment of Pakistan-Turkiye Knowledge Corridor  [NORMAL]
-- Poster: وزیر کی جانب سے پاکستان اور ترکیہ کے درمیان نالج کوریڈور قائم کرنے کی تجویز / Minister proposes Pakistan-Turkiye knowledge corridor | category politics
-- Alternative headline: Pakistan-Turkiye Knowledge Corridor Proposed by Government Minister
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPQk9iRTVweEhFUXF2WF9wSFE0c25HcTRvbVNpOWZyMkUtNGhHcUNiQzI0WHVQb2pYTmdQeE11dEJEMGNuZUVaX3prUE9IYlNzNm5CX1p1eG4wT2J0OWRxZ0Zkb2lJN3E3UVZuOGhEdjNVMDJjNjVOLVlSVDYyenNVR0hIOEt0Mm5DcGo3MDNtM18?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPQk9iRTVweEhFUXF2WF9wSFE0c25HcTRvbVNpOWZyMkUtNGhHcUNiQzI0WHVQb2pYTmdQeE11dEJEMGNuZUVaX3prUE9IYlNzNm5CX1p1eG4wT2J0OWRxZ0Zkb2lJN3E3UVZuOGhEdjNVMDJjNjVOLVlSVDYyenNVR0hIOEt0Mm5DcGo3MDNtM18?oc=5
-- Supporting coverage: Dawn
-- Keywords: knowledge corridor, Pakistan, Turkiye, education, minister, Dawn | hashtags: #Pakistan #Turkiye #KnowledgeCorridor #Education
-- Scheduled: Sun 06 Dec, 08:02 AM PKT
-- Caption:
-```
-A government minister has proposed establishing a Pakistan-Turkiye knowledge corridor to enhance educational and academic cooperation.
-
-A government minister has proposed the creation of a Pakistan-Turkiye knowledge corridor, aiming to foster closer academic ties, higher education exchanges, and collaborative research between institutions in both countries, as reported by Dawn.
-
-ڈان کی رپورٹ کے مطابق، ایک وزیر نے پاکستان اور ترکیہ کے درمیان تعلیمی تعاون کو فروغ دینے کے لیے نالج کوریڈور قائم کرنے کی تجویز پیش کی ہے۔
-
-First reported by Dawn.
-
-#Pakistan #Turkiye #KnowledgeCorridor #Education
-```
-
-- Indian outlets blocked this run: 5 items
+- Indian outlets blocked this run: 6 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -279,23 +255,26 @@ First reported by Dawn.
 - [published] promo | [YouTube] SHAHBAZ SHARIF’S YES SIR POLITICS! AYAZ SADIQ’S CENSORSHIP & | Sat 05 Dec, 02:59 AM PKT
 - [published] promo | [YouTube] BALOCHISTAN UNDER ATTACK! RIKO DIQ HOSTAGE CRISIS, KP GOVERN | Sat 05 Dec, 05:37 PM PKT
 - [published] promo | [YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75  | Sun 06 Dec, 01:56 AM PKT
-- [queued] normal | Eight martyred, including three foreigners, in terror attack on Reko D | Sun 06 Dec, 01:56 AM PKT
-- [queued] normal | Ashleigh Gardner leads Sydney Sixers to thrilling WBBL title victory | Sun 06 Dec, 02:06 AM PKT
-- [queued] normal | Schick sends Leverkusen second in Bundesliga as top chasers drop point | Sun 06 Dec, 02:16 AM PKT
-- [queued] normal | OpenAI and Anthropic accelerate measures to prevent emerging cryptogra | Sun 06 Dec, 02:26 AM PKT
-- [queued] normal | Australia coach McDonald confirms Cameron Bancroft remains in frame fo | Sun 06 Dec, 02:36 AM PKT
-- [queued] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
+- [published] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
 - [queued] normal | US Army Executes Fort Hood Gunman Nidal Hasan by Firing Squad | Sun 06 Dec, 07:22 AM PKT
 - [queued] normal | R-4 Backs Islamabad and Doha Diplomatic Push | Sun 06 Dec, 07:32 AM PKT
 - [queued] normal | Exploring Pakistan's Position in the Evolving Global Order | Sun 06 Dec, 07:42 AM PKT
 - [queued] normal | Spotlight: Taking Pakistan to the World Stage | Sun 06 Dec, 07:52 AM PKT
 - [queued] normal | Minister Proposes Establishment of Pakistan-Turkiye Knowledge Corridor | Sun 06 Dec, 08:02 AM PKT
+- [queued] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
+- [queued] normal | Khyber uplift projects stalled as development funds are withheld | Sun 06 Dec, 11:01 AM PKT
+- [queued] normal | Rawalpindi Ring Road nears completion as commissioner reviews progress | Sun 06 Dec, 11:11 AM PKT
+- [queued] normal | German FM Johann Wadephul arrives in Pakistan for official visit | Sun 06 Dec, 11:21 AM PKT
+- [queued] normal | Competition Commission of Pakistan imposes Rs15m fine on tractor maker | Sun 06 Dec, 11:31 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] REKO DIQ ATTACK | BUSHRA BIBI EYE SURGERY | IMRAN KHAN'S 75 SEATS & NEW PROVINCES?'.
+- Published 'Tributes Paid to Jailed PTI Workers Across the Country'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6801 | output tokens: 2874
+- Calls: 3 | prompt tokens: 4478 | output tokens: 3251
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
