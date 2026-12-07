@@ -1,15 +1,14 @@
-# News Hub report - Mon 07 Dec, 06:05 AM PKT
+# News Hub report - Mon 07 Dec, 02:47 PM PKT
 
 ## Collection
-- New items this run: 130 | items in rolling pool: 197
-- Unique story clusters: 176 (duplicates merged: 21)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 2
-- Items per outlet: Dawn 69, Engadget 10, Al Jazeera 9, Geo News 8, The Express Tribune 5, Dawn Latest 4, BBC Health 3, BBC World 3, BBC Business 2, DW.com 2, The News International 1, Jang Urdu 1
+- New items this run: 287 | items in rolling pool: 287
+- Unique story clusters: 256 (duplicates merged: 31)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, samaa tv 19, The Express Tribune 19, ARY News 18, Geo News 17, Al Jazeera 15, TechJuice 12, ProPakistani 10, Dawn 9, Dawn Latest 9, Investify 7, The Current 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MISSING & RAWALAKOT DEAL EXPOSED | https://www.youtube.com/watch?v=TBCb2RiF5CA
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,18 +24,168 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 110/120 | empty: 4 | failed: 6 | malformed/partial: 6
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: Geo News Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Security Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Pakistan Today Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-- Indian outlets blocked this run: 3 items
+### Safety of foreign nationals is Pakistan’s top priority, Dar tells Canada FM  [NORMAL]
+- Poster: غیر ملکی شہریوں کی سکیورٹی حکومت کی اولین ترجیح ہے: اسحاق ڈار / Security of foreign nationals top priority: Dar | category security
+- Alternative headline: Pakistan reaffirms security commitment to foreign workers after Reko Diq attack
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049629/safety-of-all-foreign-nationals-working-in-pakistan-govts-top-priority-dar-tells-canada-fm | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049629/safety-of-all-foreign-nationals-working-in-pakistan-govts-top-priority-dar-tells-canada-fm
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Ishaq Dar, foreign nationals, Canada FM, Reko Diq, security, Pakistan | hashtags: #IshaqDar #Pakistan #Canada #RekoDiq #Security
+- Scheduled: Mon 07 Dec, 02:47 PM PKT
+- Caption:
+```
+Deputy Prime Minister Ishaq Dar reaffirmed that protecting foreign nationals remains a top priority during a phone call with Canada's Foreign Minister.
+
+During a telephone conversation with Canadian counterpart Anita Anand, Deputy Prime Minister and Foreign Minister Ishaq Dar reaffirmed that the safety and security of all foreign nationals working and residing in Pakistan is the government's top priority. The call followed a terrorist attack on the Reko Diq mining camp in Balochistan, where eight people, including three foreigners, were killed.
+
+نائب وزیراعظم اور وزیر خارجہ اسحاق ڈار نے کینیڈین ہم منصب انیتا آنند سے ٹیلیفونک گفتگو میں کہا کہ پاکستان میں کام کرنے والے تمام غیر ملکی شہریوں کی حفاظت حکومت کی اولین ترجیح ہے۔ یہ گفتگو بلوچستان میں ریکوڈک کان کنی کے کیمپ پر دہشت گردانہ حملے کے بعد ہوئی جس میں تین غیر ملکیوں سمیت آٹھ افراد جاں بحق ہوئے تھے۔
+
+According to a statement issued by the Foreign Office
+
+#IshaqDar #Pakistan #Canada #RekoDiq #Security
+```
+
+### New Covid variant not detected in Pakistan, confirms NIH  [NORMAL]
+- Poster: پاکستان میں کورونا کی نئی قسم کا کوئی کیس رپورٹ نہیں ہوا: این آئی ایچ / No new Covid variant detected in Pakistan: NIH | category health
+- Alternative headline: NIH says no cases of new COVID-19 variant reported in Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2VSVkZ1cVM5a2FUZTRxVi1HTDhCbmdZaDdMS1cydWNHSWxuM3VFTWhQVlI2ZjVTdE1ocU40V243WmpGU2VaZEFpMkxMU1hMbHM2dFp3Wjd5UU80eFh6N2xBV0RPUDYwbW1TdkMwZ2pGSmxkZXEwMW02M2tSeHFlQmNxdUxpaHlfOWFSZQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2VSVkZ1cVM5a2FUZTRxVi1HTDhCbmdZaDdMS1cydWNHSWxuM3VFTWhQVlI2ZjVTdE1ocU40V243WmpGU2VaZEFpMkxMU1hMbHM2dFp3Wjd5UU80eFh6N2xBV0RPUDYwbW1TdkMwZ2pGSmxkZXEwMW02M2tSeHFlQmNxdUxpaHlfOWFSZQ?oc=5
+- Supporting coverage: Geo News, Geo News, Dawn, ARY News, Dawn Pakistan
+- Keywords: NIH, Covid variant, Pakistan, health, coronavirus | hashtags: #NIH #Covid19 #Pakistan #Health
+- Scheduled: Mon 07 Dec, 02:57 PM PKT
+- Caption:
+```
+The National Institute of Health has confirmed that the new Covid-19 variant has not been detected anywhere in Pakistan so far.
+
+The National Institute of Health (NIH) has officially stated that the new Covid-19 variant has not been detected in Pakistan so far. Health authorities are monitoring the situation closely, assuring the public that no cases related to the new strain have been reported in the country.
+
+نیشنل انسٹی ٹیوٹ آف ہیلتھ (این آئی ایچ) نے باضابطہ طور پر تصدیق کی ہے کہ پاکستان میں اب تک کورونا کی نئی قسم کا کوئی کیس سامنے نہیں آیا ہے۔ صحت کے حکام صورتحال پر گہری نظر رکھے ہوئے ہیں۔
+
+First reported by Geo News; also reported by Dawn and ARY News
+
+#NIH #Covid19 #Pakistan #Health
+```
+
+### Four students injured as govt school ceiling collapses in Karachi  [NORMAL]
+- Poster: کراچی کے سرکاری اسکول کی چھت گرنے سے چار طالبعلم زخمی / Four students injured in Karachi school ceiling collapse | category disaster
+- Alternative headline: Ceiling plaster falls at Karachi government school, injuring four children
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/four-students-injured-as-govt-school-ceiling-collapses-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/four-students-injured-as-govt-school-ceiling-collapses-in-karachi
+- Supporting coverage: ARY News, Geo News, Dawn Pakistan, The Express Tribune
+- Keywords: school ceiling collapse, Karachi, injured students, government school, Saddar Town | hashtags: #Karachi #SchoolCollapse #BreakingNews #SindhSchools
+- Scheduled: Mon 07 Dec, 03:07 PM PKT
+- Caption:
+```
+At least four young students sustained injuries when a classroom ceiling collapsed at a government school in Karachi's Saddar Town.
+
+At least four students were injured on Monday when a portion of a classroom ceiling collapsed at Government Girls Secondary School T.K. Jiswani in Karachi's Saddar Town. The injured children, aged between four and five years, were shifted to Civil Hospital for treatment, where officials confirmed they are out of danger.
+
+کراچی کے صدر ٹاؤن میں واقع گورنمنٹ گرلز سیکنڈری اسکول میں کلاس روم کی چھت کا حصہ گرنے سے کم از کم چار طالبعلم زخمی ہو گئے۔ چار سے پانچ سال کی عمر کے ان بچوں کو طبی امداد کے لیے سول اسپتال منتقل کر دیا گیا جہاں ان کی حالت خطرے سے باہر بتائی جاتی ہے۔
+
+First reported by ARY News
+
+#Karachi #SchoolCollapse #BreakingNews #SindhSchools
+```
+
+### Bodies of three foreigners killed in Reko Diq attack flown to Karachi  [NORMAL]
+- Poster: ریکوڈک حملے میں جاں بحق تین غیر ملکیوں کی لاشیں کراچی منتقل / Bodies of three foreigners killed in Reko Diq attack flown to Karachi | category security
+- Alternative headline: Foreign victims of Reko Diq attack transported to Karachi
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3V5SmNBamViVGROcV9LTlE4NjViX0g5cGFXVzJNNVZTdDllaHNGMGh5eG0tZG1JT2NxTVliYzdocXdVYW5hLTJEOGwtTExsTVFRWm56OUFCY011aFpKaGtyOXpPR0ZuTFhoQWdkRW9QaDhZcVdYY19DVmlqc3dBal9pU1ZWT3lXbXZ4bUY4SGNmQXdoNFFXSFJlcl9OcTVFN0VEc2tfSlZWQdIBsgFBVV95cUxPanJaX0dLVUFybjdqZkZ4N3lqeXotalVSOWVHUEpoSDhFUTJ6TzFoUWtUdUpMem9WRlpGS0NSTWtYa2o3NlF6aTBwZzZGWFE3dXlhZ083d3UxRE5rbzZqRmhGWkgtTVZBRkxUNWItOVY2Q2tnbnMyR2otLVV2bUFSa0R5RHdiSHRSdnNiRXgtQzdrRjZ2amx4NDZMRElDZXROLXVQNXF0LWYwTXd3Q01qRFhB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3V5SmNBamViVGROcV9LTlE4NjViX0g5cGFXVzJNNVZTdDllaHNGMGh5eG0tZG1JT2NxTVliYzdocXdVYW5hLTJEOGwtTExsTVFRWm56OUFCY011aFpKaGtyOXpPR0ZuTFhoQWdkRW9QaDhZcVdYY19DVmlqc3dBal9pU1ZWT3lXbXZ4bUY4SGNmQXdoNFFXSFJlcl9OcTVFN0VEc2tfSlZWQdIBsgFBVV95cUxPanJaX0dLVUFybjdqZkZ4N3lqeXotalVSOWVHUEpoSDhFUTJ6TzFoUWtUdUpMem9WRlpGS0NSTWtYa2o3NlF6aTBwZzZGWFE3dXlhZ083d3UxRE5rbzZqRmhGWkgtTVZBRkxUNWItOVY2Q2tnbnMyR2otLVV2bUFSa0R5RHdiSHRSdnNiRXgtQzdrRjZ2amx4NDZMRElDZXROLXVQNXF0LWYwTXd3Q01qRFhB?oc=5
+- Supporting coverage: Reuters, The Express Tribune
+- Keywords: Reko Diq attack, foreigners, Karachi, bodies, Balochistan | hashtags: #RekoDiq #Balochistan #Karachi #Pakistan
+- Scheduled: Mon 07 Dec, 03:17 PM PKT
+- Caption:
+```
+The bodies of three foreign nationals killed during the terrorist attack on the Reko Diq camp have been flown to Karachi.
+
+The bodies of three foreign nationals who lost their lives in the terrorist attack on the Reko Diq mining camp in Balochistan have been flown to Karachi. The attack had targeted the copper-and-gold project camp, resulting in casualties before security forces cleared the area.
+
+بلوچستان میں ریکوڈک مائننگ کیمپ پر دہشت گردانہ حملے میں جاں بحق ہونے والے تین غیر ملکی شہریوں کی لاشیں کراچی منتقل کر دی گئی ہیں۔ اس حملے میں سکیورٹی فورسز نے کارروائی کرتے ہوئے تمام دہشت گردوں کو ہلاک کر دیا تھا۔
+
+First reported by The Express Tribune
+
+#RekoDiq #Balochistan #Karachi #Pakistan
+```
+
+### Australia refocuses as 'Sandpapergate' hangs over New Zealand Tests  [NORMAL]
+- Poster: نیوزی لینڈ کیخلاف ٹیسٹ سیریز سے قبل آسٹریلیا کی ٹیم کی توجہ کا مرکز / Australia refocuses ahead of New Zealand Tests | category sports
+- Alternative headline: Sandpapergate shadow looms over Australia ahead of New Zealand series
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ZQVlRmdHZQamxRbVhKeHA2WkEzUmxOcjB6VmkxdmlERnVLWTdMaVR5dlI3b2V3djhZWHFmUHNKRkJPSFl6S2pvSXZOeHFwWXJXOEFaYVg0Nk5Fd2R2LUt6TEZ6TTV5MGozNEQtSXBwOXROSU5oNHJ0Y3pPX0RXLURTZUFnMVNxM05Rd2h0MFNIMTNPRmJmZGp5ckFhTWFWRVHSAaoBQVVfeXFMTkVZQkVYSWdJM09qYjVZVVcxNmdhQXMwZmt1NUNzYVlkMDdkUS1aTXc1QTVTZFlwV0laa25hRl9yRGpfSXJPZXE3RXBreU00Z2RJdHBiOFpIeVhvek56ajVQVTYtTnZaTU5OMUR5Qkl5WE9lOFMwbXVBVmwtV3BkcmdiUTRiQWRuRGw5dWdtVU4zRUNXSkhPeFdfODBnQXpuU0E1TGlHdlJWWFE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ZQVlRmdHZQamxRbVhKeHA2WkEzUmxOcjB6VmkxdmlERnVLWTdMaVR5dlI3b2V3djhZWHFmUHNKRkJPSFl6S2pvSXZOeHFwWXJXOEFaYVg0Nk5Fd2R2LUt6TEZ6TTV5MGozNEQtSXBwOXROSU5oNHJ0Y3pPX0RXLURTZUFnMVNxM05Rd2h0MFNIMTNPRmJmZGp5ckFhTWFWRVHSAaoBQVVfeXFMTkVZQkVYSWdJM09qYjVZVVcxNmdhQXMwZmt1NUNzYVlkMDdkUS1aTXc1QTVTZFlwV0laa25hRl9yRGpfSXJPZXE3RXBreU00Z2RJdHBiOFpIeVhvek56ajVQVTYtTnZaTU5OMUR5Qkl5WE9lOFMwbXVBVmwtV3BkcmdiUTRiQWRuRGw5dWdtVU4zRUNXSkhPeFdfODBnQXpuU0E1TGlHdlJWWFE?oc=5
+- Supporting coverage: The Express Tribune, Dawn, Dawn Latest, ARY News
+- Keywords: Sandpapergate, Australia, New Zealand, cricket, Test series | hashtags: #Cricket #Australia #NewZealand #Sandpapergate
+- Scheduled: Mon 07 Dec, 03:27 PM PKT
+- Caption:
+```
+The Australian cricket team attempts to refocus on the upcoming New Zealand Tests amidst lingering discussions surrounding Sandpapergate.
+
+The Australian cricket team is striving to refocus its attention on the upcoming Test series against New Zealand as discussions and questions regarding the historical 'Sandpapergate' controversy continue to linger over the squad.
+
+آسٹریلوی کرکٹ ٹیم نیوزی لینڈ کے خلاف آنے والی ٹیسٹ سیریز پر توجہ مرکوز کرنے کی کوشش کر رہی ہے جبکہ اس دوران 'سینڈ پیپر گیٹ' کے تنازع کی بازگشت بھی برقرار ہے۔
+
+First reported by The Express Tribune
+
+#Cricket #Australia #NewZealand #Sandpapergate
+```
+
+### Pakistan’s first Netflix original series enters global top 10  [NORMAL]
+- Poster: پاکستان کی پہلی نیٹ فلکس سیریز عالمی سطح پر ٹاپ 10 میں شامل / Pakistan's first Netflix series enters global top 10 | category other
+- Alternative headline: Jo Bachay Hain Sang Samait Lo enters Netflix global top 10
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlGbzhTeXdCT3RWUmxlUHl3UGczRUNNbEpWaXVfZG1Rbk1uQVp2RmJjQzlsVU1Yb3A5OWNwZGVDZHlmSGtnMzBMWXlsSS1nVzRCZTB6MGI4eGlEZUhVekxsaExNblEtcUVLcnJSbVd5OHU2NFptRmFuaHlnbDV3R0dRc0c4M21xSXZoeXNsX3R5eTRuUzJUcQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlGbzhTeXdCT3RWUmxlUHl3UGczRUNNbEpWaXVfZG1Rbk1uQVp2RmJjQzlsVU1Yb3A5OWNwZGVDZHlmSGtnMzBMWXlsSS1nVzRCZTB6MGI4eGlEZUhVekxsaExNblEtcUVLcnJSbVd5OHU2NFptRmFuaHlnbDV3R0dRc0c4M21xSXZoeXNsX3R5eTRuUzJUcQ?oc=5
+- Supporting coverage: samaa tv, The Current
+- Keywords: Netflix original, Jo Bachay Hain Sang Samait Lo, Pakistan, global top 10, streaming | hashtags: #Netflix #JoBachayHainSangSamaitLo #PakistaniDramas #GlobalTop10
+- Scheduled: Mon 07 Dec, 03:37 PM PKT
+- Caption:
+```
+Pakistan's pioneering Netflix original series has successfully made its way into the global top 10 charts shortly after release.
+
+Pakistan’s first Netflix original series, 'Jo Bachay Hain Sang Samait Lo', has officially entered the platform's global top 10 charts within days of its premiere, marking a major milestone for Pakistani television and digital streaming.
+
+پاکستان کی پہلی نیٹ فلکس اورجنل سیریز 'جو بچے ہیں سنگ سمیٹ لو' ریلیز کے چند دنوں کے اندر ہی عالمی سطح پر ٹاپ 10 میں شامل ہو گئی ہے، جو پاکستانی میڈیا انڈسٹری کے لیے ایک بڑا اعزاز ہے۔
+
+First reported by Samaa TV
+
+#Netflix #JoBachayHainSangSamaitLo #PakistaniDramas #GlobalTop10
+```
+
+- Indian outlets blocked this run: 9 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -139,27 +288,22 @@
 - [published] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
 - [published] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
 - [published] promo | [YouTube] PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL | Sun 06 Dec, 11:52 PM PKT
-- [queued] normal | Iran Strongly Condemns Terrorist Attack on Reko Diq Project | Mon 07 Dec, 12:12 AM PKT
-- [queued] normal | Sit-ins in AJK's Poonch Come to an End After Six Months | Mon 07 Dec, 12:22 AM PKT
-- [queued] normal | Nobel Laureates Say AI Can Open New Frontiers for Science | Mon 07 Dec, 12:32 AM PKT
-- [queued] normal | Iran Condemns Attack on Pakistan's Reko Diq Project | Mon 07 Dec, 12:42 AM PKT
 - [published] promo | [YouTube] WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MIS | Mon 07 Dec, 06:05 AM PKT
+- [published] normal | Safety of foreign nationals is Pakistan’s top priority, Dar tells Cana | Mon 07 Dec, 02:47 PM PKT
+- [queued] normal | New Covid variant not detected in Pakistan, confirms NIH | Mon 07 Dec, 02:57 PM PKT
+- [queued] normal | Four students injured as govt school ceiling collapses in Karachi | Mon 07 Dec, 03:07 PM PKT
+- [queued] normal | Bodies of three foreigners killed in Reko Diq attack flown to Karachi | Mon 07 Dec, 03:17 PM PKT
+- [queued] normal | Australia refocuses as 'Sandpapergate' hangs over New Zealand Tests | Mon 07 Dec, 03:27 PM PKT
+- [queued] normal | Pakistan’s first Netflix original series enters global top 10 | Mon 07 Dec, 03:37 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MISSING & RAWALAKOT DEAL EXPOSED'.
+- Published 'Safety of foreign nationals is Pakistan’s top priority, Dar tells Canada FM'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 15525 | output tokens: 7040
-- Errors: 7
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 3 | prompt tokens: 9343 | output tokens: 3233
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 179 column 7 (char 7641)
-  - Gemini gemini-3.5-flash-lite: Expecting value: line 239 column 28 (char 9546)

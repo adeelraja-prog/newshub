@@ -239536,7 +239536,1390 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23388d46bc7f123807dcbc2f",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:29:00+00:00",
+      "last_update": "2026-12-07T09:37:50+00:00",
+      "event": "New Covid variant not detected in Pakistan, says NIH",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "covid",
+        "detected",
+        "geo",
+        "new",
+        "news",
+        "nih",
+        "not",
+        "pakistan",
+        "says",
+        "variant"
+      ],
+      "source_excerpt": "New Covid variant not detected in Pakistan, says NIH Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2VSVkZ1cVM5a2FUZTRxVi1HTDhCbmdZaDdMS1cydWNHSWxuM3VFTWhQVlI2ZjVTdE1ocU40V243WmpGU2VaZEFpMkxMU1hMbHM2dFp3Wjd5UU80eFh6N2xBV0RPUDYwbW1TdkMwZ2pGSmxkZXEwMW02M2tSeHFlQmNxdUxpaHlfOWFSZQ?oc=5",
+          "published_at": "2026-12-07T07:29:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694121-new-covid-variant-not-detected-in-pakistan-says-nih",
+          "published_at": "2026-12-07T07:29:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFdsNm1rS3VLeG9BN2U4SWZhSWZmcmI2dHRqSWpjY2xGSXJ0a0FGWUFkUU1nVmJDaWc5X2x0RVFPbkVYSXBvOVM3cTdWd3RCRko3X0tVdERvZ3BSOFQ1OUxTNmJ3dFBVUGxaWTFUQW5DZ3NZMzlQQXlqX3gwdHU1RkZJcF9hZDFOU0g3eEpkRnVQWmxKaVRyLVNNR251VWY0Ym9ZSHhSNnMxQQ?oc=5",
+          "published_at": "2026-12-07T09:25:58+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/no-case-of-new-covid-19-variant-pj-2-1-reported-in-pakistan-so-far-nih",
+          "published_at": "2026-12-07T09:37:45+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+          "published_at": "2026-12-07T09:37:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2VSVkZ1cVM5a2FUZTRxVi1HTDhCbmdZaDdMS1cydWNHSWxuM3VFTWhQVlI2ZjVTdE1ocU40V243WmpGU2VaZEFpMkxMU1hMbHM2dFp3Wjd5UU80eFh6N2xBV0RPUDYwbW1TdkMwZ2pGSmxkZXEwMW02M2tSeHFlQmNxdUxpaHlfOWFSZQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df8e36ca369ea25b1e7d1709",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:38:27+00:00",
+      "last_update": "2026-12-07T09:40:22+00:00",
+      "event": "Four students injured as govt school ceiling collapses in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ceiling",
+        "collapses",
+        "four",
+        "govt",
+        "injured",
+        "karachi",
+        "school",
+        "students"
+      ],
+      "source_excerpt": "Four students injured as govt school ceiling collapses in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/four-students-injured-as-govt-school-ceiling-collapses-in-karachi",
+          "published_at": "2026-12-07T07:38:27+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694130-four-children-injured-as-ceiling-plaster-falls-off-at-karachi-govt-school",
+          "published_at": "2026-12-07T08:05:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049631/4-children-injured-as-ceiling-plaster-falls-in-school-near-karachis-jama-cloth-market",
+          "published_at": "2026-12-07T09:36:51+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzZXMFZPTFVTRTdfR2U2TW1JMnF1M3ZMRWs1N2IydG9wbS1qODFxLUVFMUJLb0pHcUVYbUNuTi0tQ3JTc3hVTW1rWFY1R0pYTC16T2toc1l5aEh3RmlZTjBMX3V6SlUyNklQLWZnLW5jbnNoRnp3TDBDajhxWmpXNHhiS1RUVDJMZ1E3aXh4clR2eWpVYlZIaGpHYjhVcnVoMlJn0gGrAUFVX3lxTE1GTWNCMnZYellFbnV2Y1RqdzBKeFJfTkNuX1pjMXNSRjViV3NrRThYb2NuUktfWndFNkc5TXVQcDd4TG1xdmF2dU5QbDNnQkdmRGxMOE5XbXBLUlNWWmEyRktnd0pKSTkxY3c5c01ZNmlVUWJwQks1TC04bXIwWHZ0Mkp2YmhkVVFmN1JQZklQc0E0Wm5HWUVXcTBMbHNrUDVIMTE5U1JBT0ZlMA?oc=5",
+          "published_at": "2026-12-07T09:40:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/four-students-injured-as-govt-school-ceiling-collapses-in-karachi",
+        "publisher_url": "https://arynews.tv/four-students-injured-as-govt-school-ceiling-collapses-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7e2df5afcde9d58c962a739",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:28:53+00:00",
+      "last_update": "2026-12-07T08:31:08+00:00",
+      "event": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "bodies",
+        "diq",
+        "express",
+        "flown",
+        "foreigners",
+        "karachi",
+        "killed",
+        "reko",
+        "the",
+        "three",
+        "tribune"
+      ],
+      "source_excerpt": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi The Express Tribune",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
+          "published_at": "2026-12-07T08:28:53+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3V5SmNBamViVGROcV9LTlE4NjViX0g5cGFXVzJNNVZTdDllaHNGMGh5eG0tZG1JT2NxTVliYzdocXdVYW5hLTJEOGwtTExsTVFRWm56OUFCY011aFpKaGtyOXpPR0ZuTFhoQWdkRW9QaDhZcVdYY19DVmlqc3dBal9pU1ZWT3lXbXZ4bUY4SGNmQXdoNFFXSFJlcl9OcTVFN0VEc2tfSlZWQdIBsgFBVV95cUxPanJaX0dLVUFybjdqZkZ4N3lqeXotalVSOWVHUEpoSDhFUTJ6TzFoUWtUdUpMem9WRlpGS0NSTWtYa2o3NlF6aTBwZzZGWFE3dXlhZ083d3UxRE5rbzZqRmhGWkgtTVZBRkxUNWItOVY2Q2tnbnMyR2otLVV2bUFSa0R5RHdiSHRSdnNiRXgtQzdrRjZ2amx4NDZMRElDZXROLXVQNXF0LWYwTXd3Q01qRFhB?oc=5",
+          "published_at": "2026-12-07T08:31:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3V5SmNBamViVGROcV9LTlE4NjViX0g5cGFXVzJNNVZTdDllaHNGMGh5eG0tZG1JT2NxTVliYzdocXdVYW5hLTJEOGwtTExsTVFRWm56OUFCY011aFpKaGtyOXpPR0ZuTFhoQWdkRW9QaDhZcVdYY19DVmlqc3dBal9pU1ZWT3lXbXZ4bUY4SGNmQXdoNFFXSFJlcl9OcTVFN0VEc2tfSlZWQdIBsgFBVV95cUxPanJaX0dLVUFybjdqZkZ4N3lqeXotalVSOWVHUEpoSDhFUTJ6TzFoUWtUdUpMem9WRlpGS0NSTWtYa2o3NlF6aTBwZzZGWFE3dXlhZ083d3UxRE5rbzZqRmhGWkgtTVZBRkxUNWItOVY2Q2tnbnMyR2otLVV2bUFSa0R5RHdiSHRSdnNiRXgtQzdrRjZ2amx4NDZMRElDZXROLXVQNXF0LWYwTXd3Q01qRFhB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f9b222678a44a8fca5bb4fc",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:42:04+00:00",
+      "last_update": "2026-12-07T09:42:44+00:00",
+      "event": "Australia refocus as 'Sandpapergate' hangs over New Zealand Tests",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australia",
+        "express",
+        "hangs",
+        "new",
+        "over",
+        "refocus",
+        "sandpapergate",
+        "tests",
+        "the",
+        "tribune",
+        "zealand"
+      ],
+      "source_excerpt": "Australia refocus as 'Sandpapergate' hangs over New Zealand Tests The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ZQVlRmdHZQamxRbVhKeHA2WkEzUmxOcjB6VmkxdmlERnVLWTdMaVR5dlI3b2V3djhZWHFmUHNKRkJPSFl6S2pvSXZOeHFwWXJXOEFaYVg0Nk5Fd2R2LUt6TEZ6TTV5MGozNEQtSXBwOXROSU5oNHJ0Y3pPX0RXLURTZUFnMVNxM05Rd2h0MFNIMTNPRmJmZGp5ckFhTWFWRVHSAaoBQVVfeXFMTkVZQkVYSWdJM09qYjVZVVcxNmdhQXMwZmt1NUNzYVlkMDdkUS1aTXc1QTVTZFlwV0laa25hRl9yRGpfSXJPZXE3RXBreU00Z2RJdHBiOFpIeVhvek56ajVQVTYtTnZaTU5OMUR5Qkl5WE9lOFMwbXVBVmwtV3BkcmdiUTRiQWRuRGw5dWdtVU4zRUNXSkhPeFdfODBnQXpuU0E1TGlHdlJWWFE?oc=5",
+          "published_at": "2026-12-07T07:42:04+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWlSMUw3R2VIaXVGUnBfSm8tSGR4LXRiS2JIZi16eTdfR3BERWxpMm5vR05QUFB5WFFxanMyM1M4NmxkbVBpUVBvX21vVG1pdlViaHRWYUhaSDNJLTN6QVBQXzRXbnczYXd4SW5GQUVCeUQtbkI0MEhqalB3VUYtTnRQR2dUUFlNcDNHa3F2THpmcTQtTnYzbW1adm9WZw?oc=5",
+          "published_at": "2026-12-07T08:49:36+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049643/australia-refocus-as-sandpapergate-hangs-over-new-zealand-tests",
+          "published_at": "2026-12-07T08:49:36+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/australia-refocus-as-sandpapergate-hangs-over-new-zealand-tests",
+          "published_at": "2026-12-07T09:42:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ZQVlRmdHZQamxRbVhKeHA2WkEzUmxOcjB6VmkxdmlERnVLWTdMaVR5dlI3b2V3djhZWHFmUHNKRkJPSFl6S2pvSXZOeHFwWXJXOEFaYVg0Nk5Fd2R2LUt6TEZ6TTV5MGozNEQtSXBwOXROSU5oNHJ0Y3pPX0RXLURTZUFnMVNxM05Rd2h0MFNIMTNPRmJmZGp5ckFhTWFWRVHSAaoBQVVfeXFMTkVZQkVYSWdJM09qYjVZVVcxNmdhQXMwZmt1NUNzYVlkMDdkUS1aTXc1QTVTZFlwV0laa25hRl9yRGpfSXJPZXE3RXBreU00Z2RJdHBiOFpIeVhvek56ajVQVTYtTnZaTU5OMUR5Qkl5WE9lOFMwbXVBVmwtV3BkcmdiUTRiQWRuRGw5dWdtVU4zRUNXSkhPeFdfODBnQXpuU0E1TGlHdlJWWFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e38a7e50bc76c173795f9b1",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:13:01+00:00",
+      "last_update": "2026-12-07T08:58:13+00:00",
+      "event": "Pakistan’s first Netflix original series enters global top 10",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "enters",
+        "first",
+        "global",
+        "netflix",
+        "original",
+        "pakistan",
+        "samaa",
+        "series",
+        "top"
+      ],
+      "source_excerpt": "Pakistan’s first Netflix original series enters global top 10 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlGbzhTeXdCT3RWUmxlUHl3UGczRUNNbEpWaXVfZG1Rbk1uQVp2RmJjQzlsVU1Yb3A5OWNwZGVDZHlmSGtnMzBMWXlsSS1nVzRCZTB6MGI4eGlEZUhVekxsaExNblEtcUVLcnJSbVd5OHU2NFptRmFuaHlnbDV3R0dRc0c4M21xSXZoeXNsX3R5eTRuUzJUcQ?oc=5",
+          "published_at": "2026-12-07T08:13:01+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/pakistans-first-netflix-original-jo-bachay-hain-sang-samait-lo-enters-netflix-top-10-two-days-after-release/",
+          "published_at": "2026-12-07T08:58:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlGbzhTeXdCT3RWUmxlUHl3UGczRUNNbEpWaXVfZG1Rbk1uQVp2RmJjQzlsVU1Yb3A5OWNwZGVDZHlmSGtnMzBMWXlsSS1nVzRCZTB6MGI4eGlEZUhVekxsaExNblEtcUVLcnJSbVd5OHU2NFptRmFuaHlnbDV3R0dRc0c4M21xSXZoeXNsX3R5eTRuUzJUcQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b89438e73ddd8ab07839f59",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:37:31+00:00",
+      "last_update": "2026-12-07T08:37:31+00:00",
+      "event": "Safety of all foreign nationals working in Pakistan govt’s top priority, Dar tells Canada FM",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "all",
+        "anand",
+        "and",
+        "anita",
+        "canada",
+        "canadian",
+        "conversation",
+        "counterpart",
+        "dar",
+        "deputy",
+        "during",
+        "foreign",
+        "government",
+        "govt",
+        "his",
+        "ishaq",
+        "minister",
+        "monday",
+        "nationals",
+        "pakistan",
+        "prime",
+        "priority",
+        "reaffirmed",
+        "remained",
+        "residing",
+        "safety",
+        "security",
+        "statement",
+        "telephone",
+        "tells",
+        "that",
+        "the",
+        "top",
+        "with",
+        "working"
+      ],
+      "source_excerpt": "Deputy Prime Minister and Foreign Minister Ishaq Dar on Monday reaffirmed that the safety and security of all foreign nationals working and residing in Pakistan remained the government’s top priority during a telephone conversation with his Canadian counterpart, Anita Anand. According to a statement",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049629/safety-of-all-foreign-nationals-working-in-pakistan-govts-top-priority-dar-tells-canada-fm",
+          "published_at": "2026-12-07T08:37:31+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUxodFJqbk9mX2NHUGJhYWpsVmZIdnVFNWVObmY4WkZ0YXEtaGk4b2tPQ2hGcnVSZzIwTXlKRXRORFFrQjI4LXBvT2hoTWZyemUtcWQ5NDVOOEtWTVVNTlAxZ1gzdEpxdWhMNERsekFrcC1EbVpMQ3pCbnJNbzZ0dWpNN0g2b0pvQnBnd0pWU09mNU84V2hUV2tTT3NkVXVCWWY5Y3lmUmtPNkwxdEdhdXJmOExTT0hLQWpSTHd2WVY2Zw?oc=5",
+          "published_at": "2026-12-07T08:37:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049629/safety-of-all-foreign-nationals-working-in-pakistan-govts-top-priority-dar-tells-canada-fm",
+        "publisher_url": "https://www.dawn.com/news/2049629/safety-of-all-foreign-nationals-working-in-pakistan-govts-top-priority-dar-tells-canada-fm",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c56102fc239f5a4fc42ae5b2",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T06:55:22+00:00",
+      "last_update": "2026-12-07T07:48:52+00:00",
+      "event": "‘Sub shauq se shock hon gey’: Jo Bachay Hain Sang Samait Lo challenges what the world thinks Pakistani TV can be",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bachay",
+        "can",
+        "challenges",
+        "dawn",
+        "gey",
+        "hain",
+        "hon",
+        "pakistani",
+        "samait",
+        "sang",
+        "shauq",
+        "shock",
+        "sub",
+        "the",
+        "thinks",
+        "what",
+        "world"
+      ],
+      "source_excerpt": "‘Sub shauq se shock hon gey’: Jo Bachay Hain Sang Samait Lo challenges what the world thinks Pakistani TV can be Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1JvSldRUHB3eU8yd2puUXVFM2hjaHhFQnBmNWJ5ajVaOUFkRFk5NlNwWWc0dVoybVdrMXBDd1RoNmFpQ3paZTkzX1NyV3Jvb1lGUUFwUFNzcVAycDVQMDJWTHhVa01lVFAwQWJ1WVBUUlNqSG9iblRXQVphZUE5QWUxQjE4TUtvVnJHTTJuVG9uVjlUODRXX25DWml0S1NsRVFIc0tnajJXa0NuSXdVOXZSZDNOU0ZIMDRHdEhTeFBON1E4aDJiVW9tdkNwRlBEZXFuWGRNRDd1bXltMXJR?oc=5",
+          "published_at": "2026-12-07T06:55:22+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049630/sub-shauq-se-shock-hon-gey-jo-bachay-hain-sang-samait-lo-challenges-what-the-world-thinks-pakistani-tv-can-be",
+          "published_at": "2026-12-07T07:48:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1JvSldRUHB3eU8yd2puUXVFM2hjaHhFQnBmNWJ5ajVaOUFkRFk5NlNwWWc0dVoybVdrMXBDd1RoNmFpQ3paZTkzX1NyV3Jvb1lGUUFwUFNzcVAycDVQMDJWTHhVa01lVFAwQWJ1WVBUUlNqSG9iblRXQVphZUE5QWUxQjE4TUtvVnJHTTJuVG9uVjlUODRXX25DWml0S1NsRVFIc0tnajJXa0NuSXdVOXZSZDNOU0ZIMDRHdEhTeFBON1E4aDJiVW9tdkNwRlBEZXFuWGRNRDd1bXltMXJR?oc=5",
+        "publisher_url": "https://images.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84934d0a90d8b47ba4539089",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:06:57+00:00",
+      "last_update": "2026-12-07T07:06:57+00:00",
+      "event": "US F-16 downed by friendly fire near Iran: CENTCOM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "centcom",
+        "downed",
+        "fire",
+        "friendly",
+        "iran",
+        "near",
+        "samaa"
+      ],
+      "source_excerpt": "US F-16 downed by friendly fire near Iran: CENTCOM samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVNNSFlvdnRPS1JzOExwaWJxV2dxeFN0enZ1aEczOUlweDNXVjRkSTlWN2kwRzBnZTdYSXk3Y0ZNdFVCV2ppMlJqVTNZdXlkQzc2Wi14UnJ6M3E3SWticUhULWRoM3R3WGE3cTlwdVIxd2lybncyREVSY1FkY3dZWXg2N3ZsQndDY05XZ0JXR2Y?oc=5",
+          "published_at": "2026-12-07T07:06:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVNNSFlvdnRPS1JzOExwaWJxV2dxeFN0enZ1aEczOUlweDNXVjRkSTlWN2kwRzBnZTdYSXk3Y0ZNdFVCV2ppMlJqVTNZdXlkQzc2Wi14UnJ6M3E3SWticUhULWRoM3R3WGE3cTlwdVIxd2lybncyREVSY1FkY3dZWXg2N3ZsQndDY05XZ0JXR2Y?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "762456a889a7fb3aee1aa550",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:18:23+00:00",
+      "last_update": "2026-12-07T09:22:30+00:00",
+      "event": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "barrel",
+        "concerns",
+        "dawn",
+        "oil",
+        "over",
+        "rises",
+        "supply",
+        "tanker"
+      ],
+      "source_excerpt": "Oil rises over $1 a barrel on supply concerns, tanker attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2Rva0c1a05ubzR3dThic2xjOWVJV2N5NG9QZmliODhzTFFOQ0pZQ2tKQzA3OUY1d2syY0xncXBlMkNiZlhjWGdveU14Nl9wdEhrV0M3WHBqYUkySzZ6cklXck9DRXpLNC03aVpMTllialVUdU1ZYlJlVk4tdU5qUVZiY1k0MzdaQnFQSFB0X1ZYWFJVU1Q3bg?oc=5",
+          "published_at": "2026-12-07T07:18:23+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVA2SmdzTzV6a0VwWWdCd2pPUy1CS0JoSGEtVjhXejI0Umh1T2FjbnhPZGZWT1pUSVNqTkNmZS1uMGRXdVRoWWRRNElKSlp1dk8xZW5lal9wSnVrR21MOUJRMGFacEJnYnBSR2JmeW9NdDd6a1lld091SnFTRmNlRVQ1YnJEYXBsUmVlOG9KMUR5TEVCaWVKSjFKaTXSAaQBQVVfeXFMTUhnb2g0SGFQb3BwRU1UUEIxUk5CeXl5d2dmQVVzM2ZiZXlXZlp0UG9oUENZbXhGQTVEa3RKQ1hOVVp6R2FQSTFNcEpCNjB3RXZpb3JRV0pVLXJJY0FsQThSM0w4UTZlcGU3WVhfNGI2WjBmY2gxdlVlcVpMRUZ5dlNBSTQyOGR1dDdJQlZKRXk3b05TOEdLV2E2YnFLdUg3N2tUX0M?oc=5",
+          "published_at": "2026-12-07T09:22:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2Rva0c1a05ubzR3dThic2xjOWVJV2N5NG9QZmliODhzTFFOQ0pZQ2tKQzA3OUY1d2syY0xncXBlMkNiZlhjWGdveU14Nl9wdEhrV0M3WHBqYUkySzZ6cklXck9DRXpLNC03aVpMTllialVUdU1ZYlJlVk4tdU5qUVZiY1k0MzdaQnFQSFB0X1ZYWFJVU1Q3bg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "55a9bfe74c57de5771894818",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:02:37+00:00",
+      "last_update": "2026-12-07T08:36:46+00:00",
+      "event": "PSX opens week in red, with some midday recovery",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "midday",
+        "opens",
+        "psx",
+        "recovery",
+        "red",
+        "some",
+        "week",
+        "with"
+      ],
+      "source_excerpt": "PSX opens week in red, with some midday recovery Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0RjWndKOWZUeE9HVy1YUV81VkZqcXRSOGVGcHIyVjUwMDgtUTVHZzN0MS12cUNFVjEwQnlqRDRieF9jdl9HRVpsajc5RlZOUXhTUFl6YzNlMUxjdk5tVnhURDk5NW1SbjhWVUpsVUxzTGZaVnpiU1k0WTdWZFRHOXF6Qjl2b19x?oc=5",
+          "published_at": "2026-12-07T07:02:37+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049628/psx-opens-week-in-red-stages-partial-recovery-by-midday",
+          "published_at": "2026-12-07T08:36:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0RjWndKOWZUeE9HVy1YUV81VkZqcXRSOGVGcHIyVjUwMDgtUTVHZzN0MS12cUNFVjEwQnlqRDRieF9jdl9HRVpsajc5RlZOUXhTUFl6YzNlMUxjdk5tVnhURDk5NW1SbjhWVUpsVUxzTGZaVnpiU1k0WTdWZFRHOXF6Qjl2b19x?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31c82a09a9265842e00c08a8",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:45:57+00:00",
+      "last_update": "2026-12-07T07:45:57+00:00",
+      "event": "Anthropic boss backs global AI pause if China included",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anthropic",
+        "backs",
+        "boss",
+        "china",
+        "dawn",
+        "global",
+        "included",
+        "pause"
+      ],
+      "source_excerpt": "Anthropic boss backs global AI pause if China included Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0ZqR084UklHYV9CRl84cUJFRC11VVphQWVKbDJmVUdId3BleU5VLXFQdjcwTTU0d2JHSUxDTVJFLVd1MWY2VTBKQ0NRQkR6aElHWHlUNzRfUm5OWXBod0tDc2pCWjY4Y0YwOHF1UTl5Q3NBWkc4WDNMUTVETW5PRHNNZzRucF9SUGVMRXpkR2lJQQ?oc=5",
+          "published_at": "2026-12-07T07:45:57+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049638/anthropic-boss-backs-global-ai-pause-if-china-included",
+          "published_at": "2026-12-07T07:45:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0ZqR084UklHYV9CRl84cUJFRC11VVphQWVKbDJmVUdId3BleU5VLXFQdjcwTTU0d2JHSUxDTVJFLVd1MWY2VTBKQ0NRQkR6aElHWHlUNzRfUm5OWXBod0tDc2pCWjY4Y0YwOHF1UTl5Q3NBWkc4WDNMUTVETW5PRHNNZzRucF9SUGVMRXpkR2lJQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7350e211031b9d27f538afd",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:03:03+00:00",
+      "last_update": "2026-12-07T08:03:03+00:00",
+      "event": "Sa​​im Ayub's wedding celebrations begin in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ayub",
+        "begin",
+        "celebrations",
+        "karachi",
+        "samaa",
+        "wedding"
+      ],
+      "source_excerpt": "Sa​​im Ayub's wedding celebrations begin in Karachi samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzRYYXFwZDUybk5fX201VnZSdXg0eW1OYlBhZXpYTnZfanlvemU2aW0xeVV0Q2RoTWo5cU1QRWtud1RWZndFQ1c5cW54bUdEcGhoNVZDZ3ZDNThhQmh4SGpudzNjaU1XZUo5SUt2cml4bjllMEVzN1J0NjdnTVhRejd2TThmMDJXbG82TVpjaTNfREhfRXBWRDhOTE4?oc=5",
+          "published_at": "2026-12-07T08:03:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzRYYXFwZDUybk5fX201VnZSdXg0eW1OYlBhZXpYTnZfanlvemU2aW0xeVV0Q2RoTWo5cU1QRWtud1RWZndFQ1c5cW54bUdEcGhoNVZDZ3ZDNThhQmh4SGpudzNjaU1XZUo5SUt2cml4bjllMEVzN1J0NjdnTVhRejd2TThmMDJXbG82TVpjaTNfREhfRXBWRDhOTE4?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bbf15dae09435ec64086b455",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:02:01+00:00",
+      "last_update": "2026-12-07T08:02:01+00:00",
+      "event": "Hammad shines as Pakistan Under-19 restrict England to 210",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "210",
+        "england",
+        "express",
+        "hammad",
+        "pakistan",
+        "restrict",
+        "shines",
+        "the",
+        "tribune",
+        "under"
+      ],
+      "source_excerpt": "Hammad shines as Pakistan Under-19 restrict England to 210 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTFjemxKNnBpVVBUa0JCQ0g0Rk5tektnLWp4R0h4ajBVVk5nRTZITTV4TDhIOHN6eUIyamhwb3E3T0h5QTRYRl9FVElxVTFBMmNsMmQyZE5RWVo0SzBSNXJyamRid3YtV3RIN1hrRHlvQzVkUEgyNHpHSXE3V2tGNHFtLUprYlJyWHl4b3oyLVUzcjVhN0xCWlVQb9IBowFBVV95cUxNbDhxQUUwN1Z1dGtRRnhyNnRNbkVzMnZXaXNwUGNzS2g0Yzgzc29aMGwyTEpqYU15WlJYNXVXUS1aS0dwWWR1U3E5cGwzdXRVdEJBbmI5RUdsRHVKdWxCbzdmcFJHYmN1YXNEaDRTOG1XajBGd0NpWFJsTmlxeTljTXBzb2J0RkU4bUF1akpncVdWQklBMjBFRnhjTXdVNHUtTldv?oc=5",
+          "published_at": "2026-12-07T08:02:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTFjemxKNnBpVVBUa0JCQ0g0Rk5tektnLWp4R0h4ajBVVk5nRTZITTV4TDhIOHN6eUIyamhwb3E3T0h5QTRYRl9FVElxVTFBMmNsMmQyZE5RWVo0SzBSNXJyamRid3YtV3RIN1hrRHlvQzVkUEgyNHpHSXE3V2tGNHFtLUprYlJyWHl4b3oyLVUzcjVhN0xCWlVQb9IBowFBVV95cUxNbDhxQUUwN1Z1dGtRRnhyNnRNbkVzMnZXaXNwUGNzS2g0Yzgzc29aMGwyTEpqYU15WlJYNXVXUS1aS0dwWWR1U3E5cGwzdXRVdEJBbmI5RUdsRHVKdWxCbzdmcFJHYmN1YXNEaDRTOG1XajBGd0NpWFJsTmlxeTljTXBzb2J0RkU4bUF1akpncVdWQklBMjBFRnhjTXdVNHUtTldv?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4954598b62c612ffce50f4a0",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T09:35:13+00:00",
+      "last_update": "2026-12-07T09:35:13+00:00",
+      "event": "Salman Akram Raja comes under fire at PTI meeting",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "akram",
+        "comes",
+        "fire",
+        "meeting",
+        "pti",
+        "raja",
+        "salman",
+        "under"
+      ],
+      "source_excerpt": "Salman Akram Raja comes under fire at PTI meeting",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/salman-akram-raja-comes-under-fire-at-pti-meeting",
+          "published_at": "2026-12-07T09:35:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/salman-akram-raja-comes-under-fire-at-pti-meeting",
+        "publisher_url": "https://arynews.tv/salman-akram-raja-comes-under-fire-at-pti-meeting",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01eea3bb09007cbda9c9c740",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T09:14:55+00:00",
+      "last_update": "2026-12-07T09:14:55+00:00",
+      "event": "Over 40 flour mills sealed in Karachi over price dispute",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dispute",
+        "flour",
+        "karachi",
+        "mills",
+        "over",
+        "price",
+        "sealed"
+      ],
+      "source_excerpt": "Over 40 flour mills sealed in Karachi over price dispute",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/over-40-flour-mills-sealed-in-karachi-over-price-dispute",
+          "published_at": "2026-12-07T09:14:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/over-40-flour-mills-sealed-in-karachi-over-price-dispute",
+        "publisher_url": "https://arynews.tv/over-40-flour-mills-sealed-in-karachi-over-price-dispute",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e5698e96f4ed7b84ef987ce",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:38:41+00:00",
+      "last_update": "2026-12-07T08:38:41+00:00",
+      "event": "Unplanned solarisation strained Pakistan’s power sector, says Leghari",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "leghari",
+        "pakistan",
+        "power",
+        "says",
+        "sector",
+        "solarisation",
+        "strained",
+        "unplanned"
+      ],
+      "source_excerpt": "Unplanned solarisation strained Pakistan’s power sector, says Leghari",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/unplanned-solarisation-strained-pakistans-power-sector-says-leghari",
+          "published_at": "2026-12-07T08:38:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/unplanned-solarisation-strained-pakistans-power-sector-says-leghari",
+        "publisher_url": "https://arynews.tv/unplanned-solarisation-strained-pakistans-power-sector-says-leghari",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a97b66547461d3f93ba132a2",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:36:53+00:00",
+      "last_update": "2026-12-07T08:36:53+00:00",
+      "event": "Gold prices decline in Pakistan as dollar firms",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "decline",
+        "dollar",
+        "firms",
+        "gold",
+        "pakistan",
+        "prices"
+      ],
+      "source_excerpt": "Gold prices decline in Pakistan as dollar firms",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gold-prices-decline-in-pakistan-as-dollar-firms",
+          "published_at": "2026-12-07T08:36:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gold-prices-decline-in-pakistan-as-dollar-firms",
+        "publisher_url": "https://arynews.tv/gold-prices-decline-in-pakistan-as-dollar-firms",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43b8d32345ccb274629268cd",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:59:18+00:00",
+      "last_update": "2026-12-07T07:59:18+00:00",
+      "event": "New immigration counters activated at Lahore Airport, ending long queue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activated",
+        "airport",
+        "counters",
+        "ending",
+        "immigration",
+        "lahore",
+        "long",
+        "new",
+        "queue"
+      ],
+      "source_excerpt": "New immigration counters activated at Lahore Airport, ending long queue",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/new-immigration-counters-activated-at-lahore-airport-ending-long-queue",
+          "published_at": "2026-12-07T07:59:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/new-immigration-counters-activated-at-lahore-airport-ending-long-queue",
+        "publisher_url": "https://arynews.tv/new-immigration-counters-activated-at-lahore-airport-ending-long-queue",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "876f8731e3b63354c2a8d557",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:35:12+00:00",
+      "last_update": "2026-12-07T07:35:12+00:00",
+      "event": "Pakistan to ensure Reko Diq project’s completion despite terrorism, Khawaja Asif says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asif",
+        "completion",
+        "despite",
+        "diq",
+        "ensure",
+        "khawaja",
+        "pakistan",
+        "project",
+        "reko",
+        "says",
+        "terrorism"
+      ],
+      "source_excerpt": "Pakistan to ensure Reko Diq project’s completion despite terrorism, Khawaja Asif says",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-to-ensure-reko-diq-projects-completion-despite-terrorism-khawaja-asif-says",
+          "published_at": "2026-12-07T07:35:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-to-ensure-reko-diq-projects-completion-despite-terrorism-khawaja-asif-says",
+        "publisher_url": "https://arynews.tv/pakistan-to-ensure-reko-diq-projects-completion-despite-terrorism-khawaja-asif-says",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9dc85aa198821ced8da24db",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:28:50+00:00",
+      "last_update": "2026-12-07T07:28:50+00:00",
+      "event": "Rawalpindi's historic libraries struggle to attract visitors as interest in reading fades",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attract",
+        "fades",
+        "historic",
+        "interest",
+        "libraries",
+        "rawalpindi",
+        "reading",
+        "struggle",
+        "visitors"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049635/rawalpindis-historic-libraries-struggle-to-attract-visitors-as-interest-in-reading-fades",
+          "published_at": "2026-12-07T07:28:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049635/rawalpindis-historic-libraries-struggle-to-attract-visitors-as-interest-in-reading-fades",
+        "publisher_url": "https://www.dawn.com/news/2049635/rawalpindis-historic-libraries-struggle-to-attract-visitors-as-interest-in-reading-fades",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "52dc12dbdcf930b333a9f4e3",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:24:22+00:00",
+      "last_update": "2026-12-07T07:24:22+00:00",
+      "event": "FIR lodged after viral video shows national flag removed from Jinnah artwork in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "artwork",
+        "fir",
+        "flag",
+        "from",
+        "jinnah",
+        "karachi",
+        "lodged",
+        "national",
+        "removed",
+        "shows",
+        "video",
+        "viral"
+      ],
+      "source_excerpt": "FIR lodged after viral video shows national flag removed from Jinnah artwork in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/fir-lodged-after-viral-video-shows-national-flag-removed-from-jinnah-artwork-in-karachi",
+          "published_at": "2026-12-07T07:24:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/fir-lodged-after-viral-video-shows-national-flag-removed-from-jinnah-artwork-in-karachi",
+        "publisher_url": "https://arynews.tv/fir-lodged-after-viral-video-shows-national-flag-removed-from-jinnah-artwork-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a750c9c1899506574de5fca5",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T06:51:45+00:00",
+      "last_update": "2026-12-07T06:51:45+00:00",
+      "event": "Karachi police arrest KMC employee for circulating unverified video of Bagh-e-Jinnah incident",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "bagh",
+        "circulating",
+        "employee",
+        "for",
+        "incident",
+        "jinnah",
+        "karachi",
+        "kmc",
+        "police",
+        "unverified",
+        "video"
+      ],
+      "source_excerpt": "Karachi police arrest KMC employee for circulating unverified video of Bagh-e-Jinnah incident",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-police-arrest-kmc-employee-for-circulating-unverified-video-of-bagh-e-jinnah-incident",
+          "published_at": "2026-12-07T06:51:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-police-arrest-kmc-employee-for-circulating-unverified-video-of-bagh-e-jinnah-incident",
+        "publisher_url": "https://arynews.tv/karachi-police-arrest-kmc-employee-for-circulating-unverified-video-of-bagh-e-jinnah-incident",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5abe31a9b57417cfd886b131",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T06:38:43+00:00",
+      "last_update": "2026-12-07T06:38:43+00:00",
+      "event": "SHC orders demolition of encroachments at Karachi’s Mauripur truck Adda",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adda",
+        "demolition",
+        "encroachments",
+        "karachi",
+        "mauripur",
+        "orders",
+        "shc",
+        "truck"
+      ],
+      "source_excerpt": "SHC orders demolition of encroachments at Karachi’s Mauripur truck Adda",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/shc-orders-demolition-of-encroachments-at-karachis-mauripur-truck-adda",
+          "published_at": "2026-12-07T06:38:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/shc-orders-demolition-of-encroachments-at-karachis-mauripur-truck-adda",
+        "publisher_url": "https://arynews.tv/shc-orders-demolition-of-encroachments-at-karachis-mauripur-truck-adda",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b1dd05209faa0470d305e719",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:53:26+00:00",
+      "last_update": "2026-12-07T07:53:26+00:00",
+      "event": "Israel's Eisenkot announces new govt, set to unseat Netanyahu",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "eisenkot",
+        "govt",
+        "israel",
+        "netanyahu",
+        "new",
+        "samaa",
+        "set",
+        "unseat"
+      ],
+      "source_excerpt": "Israel's Eisenkot announces new govt, set to unseat Netanyahu samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNVJOMzBtbjY3UGdDNUgxVVhYZmN3RVBXM1ZYXy1LbXZIcl9pVFZ1WlBSRTR2M3YzWUdpYjVrZU5NR3lreWFuc1VpX1Z1N096Ymw3OHFpYUxxVkJJd1RkNGtsT3ZlMy0zZVVwR3NsVEt5dk9jVEtKMGZwMklfM0doNVJiT2lqLU51YzVZRlVkNTFpbUp4SnNV?oc=5",
+          "published_at": "2026-12-07T07:53:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNVJOMzBtbjY3UGdDNUgxVVhYZmN3RVBXM1ZYXy1LbXZIcl9pVFZ1WlBSRTR2M3YzWUdpYjVrZU5NR3lreWFuc1VpX1Z1N096Ymw3OHFpYUxxVkJJd1RkNGtsT3ZlMy0zZVVwR3NsVEt5dk9jVEtKMGZwMklfM0doNVJiT2lqLU51YzVZRlVkNTFpbUp4SnNV?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c10016dc96360ea9bedff980",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:58:45+00:00",
+      "last_update": "2026-12-07T08:58:45+00:00",
+      "event": "UAE could test AI-discovered treatments within two years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "could",
+        "discovered",
+        "samaa",
+        "test",
+        "treatments",
+        "two",
+        "uae",
+        "within",
+        "years"
+      ],
+      "source_excerpt": "UAE could test AI-discovered treatments within two years samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHhlOEtLSzkzMHFIeWNLc00wMXd4R3hTYmJ2Q0FSX0tfMXItTUxySzlhRlFIc2NkS2c2aWkwUk1kTU9YeDhmT2hsNE9oVnd3YVpvc0JhTFUyVkRMRk91RUIybnpsTHZtcnZ5Q0FTM0c3ZXdyYTVjWjIyVDN0MENzLVR3SXc0YkVNSUlyT2lxWEVXdw?oc=5",
+          "published_at": "2026-12-07T08:58:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHhlOEtLSzkzMHFIeWNLc00wMXd4R3hTYmJ2Q0FSX0tfMXItTUxySzlhRlFIc2NkS2c2aWkwUk1kTU9YeDhmT2hsNE9oVnd3YVpvc0JhTFUyVkRMRk91RUIybnpsTHZtcnZ5Q0FTM0c3ZXdyYTVjWjIyVDN0MENzLVR3SXc0YkVNSUlyT2lxWEVXdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7eda493b720a01483e4136f3",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:59:18+00:00",
+      "last_update": "2026-12-07T07:59:18+00:00",
+      "event": "Nadia Afgan praises Sheheryar Munawar’s dual role in ‘Dar-e-Nijaat’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afgan",
+        "dar",
+        "dual",
+        "munawar",
+        "nadia",
+        "nijaat",
+        "praises",
+        "role",
+        "samaa",
+        "sheheryar"
+      ],
+      "source_excerpt": "Nadia Afgan praises Sheheryar Munawar’s dual role in ‘Dar-e-Nijaat’ samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1ZYTlgxc0FzeEhTSGdIU3pUNjRFWHpqTTJaNXhMTE9jTWY3VWsxN0tVczR6c3VqZUUxcnNaLVpod2syTU5Bd2RiTzlFb3hBX3F4Z3VITUgxdVo4bURoVTRCaE9hRVlEN2VvQWg4MjdIQVk3NUdVZVNraUdubldwMTUxTVg0YjZ5UkpLeG94RzZsMmkyZ0FsaFVQSFF4UQ?oc=5",
+          "published_at": "2026-12-07T07:59:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1ZYTlgxc0FzeEhTSGdIU3pUNjRFWHpqTTJaNXhMTE9jTWY3VWsxN0tVczR6c3VqZUUxcnNaLVpod2syTU5Bd2RiTzlFb3hBX3F4Z3VITUgxdVo4bURoVTRCaE9hRVlEN2VvQWg4MjdIQVk3NUdVZVNraUdubldwMTUxTVg0YjZ5UkpLeG94RzZsMmkyZ0FsaFVQSFF4UQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7f28e54798ac3a1fcc5d700d",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T09:27:09+00:00",
+      "last_update": "2026-12-07T09:27:09+00:00",
+      "event": "Malaika Arora, Karan Johar’s restaurants lose food licences",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arora",
+        "food",
+        "johar",
+        "karan",
+        "licences",
+        "lose",
+        "malaika",
+        "restaurants",
+        "samaa"
+      ],
+      "source_excerpt": "Malaika Arora, Karan Johar’s restaurants lose food licences samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0hDZkkxSWlCWlk2a0ZFSkdtOXpDOTBDSFdsWDlrd1hrVGRmVHZ4WnpERzVfckROWVc2cTlwQlhwNmVaNFhMNHlZWWpjY19URlZuS3BONzh6THIzU3o2akRDWmFPb1Q3VGVkYkxDOFo3aHE4MU5lVE9oVzV4UTl4Q1JTX3VlTkxyd0NEZ1ZWWlBaRFZD?oc=5",
+          "published_at": "2026-12-07T09:27:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0hDZkkxSWlCWlk2a0ZFSkdtOXpDOTBDSFdsWDlrd1hrVGRmVHZ4WnpERzVfckROWVc2cTlwQlhwNmVaNFhMNHlZWWpjY19URlZuS3BONzh6THIzU3o2akRDWmFPb1Q3VGVkYkxDOFo3aHE4MU5lVE9oVzV4UTl4Q1JTX3VlTkxyd0NEZ1ZWWlBaRFZD?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aefc755851840e4956144e22",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:48:47+00:00",
+      "last_update": "2026-12-07T07:48:47+00:00",
+      "event": "Houthis strike landmark Al Faisaliah tower in Riyadh, causing minor damage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "causing",
+        "damage",
+        "faisaliah",
+        "houthis",
+        "landmark",
+        "minor",
+        "riyadh",
+        "samaa",
+        "strike",
+        "tower"
+      ],
+      "source_excerpt": "Houthis strike landmark Al Faisaliah tower in Riyadh, causing minor damage samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0tOSzg3RVJVYVVhNjJsSlhmNUd0cjB3VXhzM09HUmVubTR1Sl9KRTFPNk8yY1M1RklkLUg0eXlxV2g4UEM3aG80aVZ1SkJJcVpnUUR4Ry0wdVhqM2Z3bnByVXg3TVdWSU9nVEZ3c04yOHVSdHE1cDd6RXZsQnEtSHR6QzFZV0NtR0E1MG51ZFZScS1ZNkF6aHFfYlVtN1lfRGZSb0gyT08?oc=5",
+          "published_at": "2026-12-07T07:48:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0tOSzg3RVJVYVVhNjJsSlhmNUd0cjB3VXhzM09HUmVubTR1Sl9KRTFPNk8yY1M1RklkLUg0eXlxV2g4UEM3aG80aVZ1SkJJcVpnUUR4Ry0wdVhqM2Z3bnByVXg3TVdWSU9nVEZ3c04yOHVSdHE1cDd6RXZsQnEtSHR6QzFZV0NtR0E1MG51ZFZScS1ZNkF6aHFfYlVtN1lfRGZSb0gyT08?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1f030a697052266772645f7",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T07:48:47+00:00",
+      "last_update": "2026-12-07T07:48:47+00:00",
+      "event": "Eight BLF terrorists involved in Reko Diq attack killed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "blf",
+        "diq",
+        "eight",
+        "involved",
+        "killed",
+        "reko",
+        "samaa",
+        "terrorists"
+      ],
+      "source_excerpt": "Eight BLF terrorists involved in Reko Diq attack killed samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNldSd0JfUUdXTEZpNGJnQlhzZEZlajY1dTBpbFJ0aW9lQWpaNGZtUjRWU1B1TFRMdlZ4QnROZmpHT201MW5yOTdETV9jdXM3WWl3MjlsRUNXUXd6SERjUjF5ZDJfNTBwaTJqQUdGWmFaYnpCaUpzbFZjV01GVDljWWhZZGgtejlzb09NWW1yY1U?oc=5",
+          "published_at": "2026-12-07T07:48:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNldSd0JfUUdXTEZpNGJnQlhzZEZlajY1dTBpbFJ0aW9lQWpaNGZtUjRWU1B1TFRMdlZ4QnROZmpHT201MW5yOTdETV9jdXM3WWl3MjlsRUNXUXd6SERjUjF5ZDJfNTBwaTJqQUdGWmFaYnpCaUpzbFZjV01GVDljWWhZZGgtejlzb09NWW1yY1U?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb8adc669d90984c9f5df5e1",
+      "remembered_at": "2026-12-07T09:47:17.466525+00:00",
+      "event_date": "2026-12-07T08:52:51+00:00",
+      "last_update": "2026-12-07T08:52:51+00:00",
+      "event": "Iran fears neither war nor talks: Spokesperson Baghaei",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baghaei",
+        "fears",
+        "iran",
+        "neither",
+        "nor",
+        "samaa",
+        "spokesperson",
+        "talks",
+        "war"
+      ],
+      "source_excerpt": "Iran fears neither war nor talks: Spokesperson Baghaei samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbHlobDlHYmF4cVR5NFBsWklQaEE4WTV6alNkSXRTd3JWamVESWtyZlF4MWk4OThUNWVxMklvRzB3MHNUNTN5ZnJwQk9pbXlyd2prMnRTcHVESGNyc1Q2WEI2aWVZenNwc2FSZFFqTmRpSVRyQno2T0dZNnp3Tnh3Ri15dGlOTnJvOGFfTzJ3?oc=5",
+          "published_at": "2026-12-07T08:52:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbHlobDlHYmF4cVR5NFBsWklQaEE4WTV6alNkSXRTd3JWamVESWtyZlF4MWk4OThUNWVxMklvRzB3MHNUNTN5ZnJwQk9pbXlyd2prMnRTcHVESGNyc1Q2WEI2aWVZenNwc2FSZFFqTmRpSVRyQno2T0dZNnp3Tnh3Ri15dGlOTnJvOGFfTzJ3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-07T01:05:15.169078+00:00"
+  "updated_at": "2026-12-07T09:47:17.466525+00:00"
 }
