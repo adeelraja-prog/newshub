@@ -1,15 +1,15 @@
-# News Hub report - Sun 06 Dec, 11:52 PM PKT
+# News Hub report - Mon 07 Dec, 06:05 AM PKT
 
 ## Collection
-- New items this run: 156 | items in rolling pool: 156
-- Unique story clusters: 143 (duplicates merged: 13)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 39, Pakistan Today 17, Engadget 15, Al Jazeera 12, ARY News 11, samaa tv 7, Geo News 6, Jang Urdu 5, BBC World 5, Dawn 3, Dawn Pakistan 3, Dawn Latest 3
+- New items this run: 130 | items in rolling pool: 197
+- Unique story clusters: 176 (duplicates merged: 21)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 2
+- Items per outlet: Dawn 69, Engadget 10, Al Jazeera 9, Geo News 8, The Express Tribune 5, Dawn Latest 4, BBC Health 3, BBC World 3, BBC Business 2, DW.com 2, The News International 1, Jang Urdu 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL? | https://www.youtube.com/watch?v=6lcU8A0ifRs
+- Adeel Raja: WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MISSING & RAWALAKOT DEAL EXPOSED | https://www.youtube.com/watch?v=TBCb2RiF5CA
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +33,10 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-### US Senate Democratic Leader Chuck Schumer to Retire in 2028  [NORMAL]
-- Poster: امریکی سینیٹ کے رہنما چک شمر 2028 میں ریٹائر ہو جائیں گے / US Senate leader Chuck Schumer to retire in 2028 | category us_politics
-- Alternative headline: Chuck Schumer Announces He Will Not Seek Re-election in 2028
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career
-- Supporting coverage: BBC World, Dawn Latest
-- Keywords: Chuck Schumer, US Senate, Democrats, retire, New York Times, Congress | hashtags: #ChuckSchumer #USPolitics #Senate #Democrats
-- Scheduled: Sun 06 Dec, 11:52 PM PKT
-- Caption:
-```
-US Senate Democratic leader Chuck Schumer has announced he will not seek re-election in 2028, concluding a nearly five-decade career in Congress.
-
-US Senator Chuck Schumer announced he will not seek re-election in 2028, ending a nearly five-decade congressional career. Speaking to the New York Times, he stated it is time to pass the torch. Schumer, 76, will assume the role of Senate majority leader in January.
-
-امریکی سینیٹر چک شمر نے اعلان کیا ہے کہ وہ 2028 میں دوبارہ انتخاب نہیں لڑیں گے، جس سے ان کا تقریباً پانچ دہائیوں پر محیط پارلیمانی کیریئر ختم ہو جائے گا۔ انہوں نے کہاکہ اب ذمہ داری دوسروں کو سونپنے کا وقت ہے۔
-
-First reported by Dawn.
-
-#ChuckSchumer #USPolitics #Senate #Democrats
-```
-
-### Quetta Corps Commander Reviews Security at Reko Diq After Attack  [NORMAL]
-- Poster: کوئٹہ کور کمانڈر کا ریکوڈک میں سیکیورٹی کا جائزہ / Quetta Corps commander reviews Reko Diq security | category other
-- Alternative headline: Commander Quetta Corps Inspects Security Arrangements Following Reko Diq Incident
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMivAFBVV95cUxON19vLXVqRjJGVmxYZ2NqSGJJX0d0ZHpXb1o3VUl1aDY1aUZvb0ZuRW9CRTB0dGRQMTZ3cGp4YW13MkZXd0tLaHEyUTl0NGcxMWhJb0tSUTdWb1dwenpsY09QQ0hqbHQ4aE1GUHZLZGZRSklfUE9VVzdsYTJqNEZDbzM2dE1TWWtsSmVWV3ZYb2oydFdqWTlQN093aUVHQ3QyMVpBN0I4NldNcjBVd0NVTHhIYjA3RGRaMkdxQw?oc=5
-- Supporting coverage: samaa tv, ARY News
-- Keywords: Reko Diq, Quetta Corps Commander, security, Balochistan, terrorist attack | hashtags: #RekoDiq #Quetta #Balochistan #Security
-- Scheduled: Mon 07 Dec, 12:02 AM PKT
-- Caption:
-```
-The Quetta Corps commander has reviewed security arrangements at the Reko Diq project following a recent terrorist attack.
-
-The Quetta Corps commander visited and reviewed security arrangements at the Reko Diq project following a recent terrorist attack in the area, as authorities work to strengthen measures and maintain stability in Balochistan.
-
-کوئٹہ کے کور کمانڈر نے دہشت گردانہ حملے کے بعد ریکوڈک منصوبے پر سیکیورٹی کے انتظامات کا جائزہ لیا ہے، تاکہ علاقے میں حفاظتی اقدامات کو مزید مؤثر بنایا جا سکے۔
-
-First reported by samaa tv; also reported by ARY News.
-
-#RekoDiq #Quetta #Balochistan #Security
-```
-
-### Iran Strongly Condemns Terrorist Attack on Reko Diq Project  [NORMAL]
-- Poster: ایران کی ریکوڈک میں دہشت گرد حملے کی شدید مذمت / Iran condemns terrorist attack on Reko Diq | category other
-- Alternative headline: Iran Foreign Ministry Condemns Reko Diq Attack and Expresses Condolences
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1639847 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1639847
-- Supporting coverage: UrduPoint, UrduPoint, UrduPoint, Jang Urdu
-- Keywords: Iran, Reko Diq, condemnation, terrorist attack, Esmaeil Baghaei | hashtags: #Iran #RekoDiq #Pakistan #Condemnation
-- Scheduled: Mon 07 Dec, 12:12 AM PKT
-- Caption:
-```
-Iran has strongly condemned the terrorist attack in Balochistan's Reko Diq, offering condolences to the victims' families and the Pakistani government.
-
-Iran has strongly condemned the terrorist attack at Reko Diq in Balochistan, expressing condolences to the victims' families and the Pakistani government. Iranian Foreign Ministry spokesperson Esmaeil Baghaei emphasized the need for regional cooperation against terrorism.
-
-ایران نے بلوچستان کے علاقے ریکوڈک میں دہشت گرد حملے کی شدید الفاظ میں مذمت کی ہے اور متاثرین کے اہل خانہ سے دلی تعزیت کا اظہار کیا ہے۔ ایرانی وزارت خارجہ کے ترجمان نے دہشت گردی کے خلاف علاقائی تعاون کی ضرورت پر زور دیا ہے۔
-
-First reported by Jang Urdu; also reported by UrduPoint.
-
-#Iran #RekoDiq #Pakistan #Condemnation
-```
-
-### Sit-ins in AJK's Poonch Come to an End After Six Months  [NORMAL]
-- Poster: آزاد کشمیر کے ضلع پونچھ میں چھ ماہ بعد دھرنے ختم / Sit-ins in AJK's Poonch end after 6 months | category other
-- Alternative headline: Protest Sit-ins in Azad Kashmir's Poonch Finally Conclude After 6 Months
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVFMYkJTSGNWaVNfbFZSSFI3MmxTSGxxYlBWNjRMWWNadFE1ajlhVTFXS2VzQXNyZHJOTFk5dzVRQ0x0WExzQXBndFJMTGNxTkIweDlkVnppb3l1ZUF1ZnM0cHVramNwVGozUEdoeFh6amN2UklHdG1tdGNSQ29KbQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Poonch, AJK, sit-ins, protest, Azad Kashmir | hashtags: #Poonch #AJK #Protest #Kashmir
-- Scheduled: Mon 07 Dec, 12:22 AM PKT
-- Caption:
-```
-Protest sit-ins in Azad Jammu and Kashmir's Poonch district have officially ended after lasting for six months.
-
-Protest sit-ins in Azad Jammu and Kashmir's Poonch district have concluded after continuing for six months, bringing an end to the prolonged demonstrations in the region.
-
-آزاد کشمیر کے ضلع پونچھ میں چھ ماہ تک جاری رہنے والے احتجاجی دھرنے بالآخر ختم ہو گئے ہیں، جس سے علاقے میں طویل عرصے سے جاری دھرنوں کا سلسلہ تھم گیا ہے۔
-
-First reported by Dawn.
-
-#Poonch #AJK #Protest #Kashmir
-```
-
-### Nobel Laureates Say AI Can Open New Frontiers for Science  [NORMAL]
-- Poster: مصنوعی ذہانت سائنس کے لیے نیا آغاز ثابت ہو سکتی ہے: نوبل انعام یافتہ / AI can be new beginning for science: Nobel laureates | category science
-- Alternative headline: AI Can Be a New Beginning for Science, Nobel Medicine Laureates State
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/ai-can-be-new-beginning-for-science-say-nobel-medicine-laureates
-- Supporting coverage: ARY News, Geo News
-- Keywords: Artificial Intelligence, Nobel Prize, medicine, science, discoveries | hashtags: #AI #NobelPrize #Science #Technology
-- Scheduled: Mon 07 Dec, 12:32 AM PKT
-- Caption:
-```
-Nobel medicine laureates have stated that artificial intelligence can represent a new beginning for science, provided it is used as a tool.
-
-Artificial intelligence can represent a new beginning for science and unlock new discoveries if researchers use it as a tool rather than relying on it completely, two winners of the 2026 Nobel medicine prize said. They emphasized that human scrutiny remains essential.
-
-2026 کے طب کے نوبل انعام یافتہ سائنسدانوں کا کہنا ہے کہ اگر مصنوعی ذہانت کو مکمل انحصار کے بجائے ایک اوزار کے طور پر استعمال کیا جائے تو یہ سائنس میں ایک نئے آغاز اور اہم دریافتوں کا ذریعہ بن سکتی ہے۔
-
-First reported by ARY News; also reported by Geo News.
-
-#AI #NobelPrize #Science #Technology
-```
-
-### Iran Condemns Attack on Pakistan's Reko Diq Project  [NORMAL]
-- Poster: ایران کی پاکستان کے ریکوڈک منصوبے پر حملے کی مذمت / Iran condemns attack on Pakistan's Reko Diq project | category other
-- Alternative headline: Iran Issues Strong Condemnation Over Reko Diq Attack in Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJlLXd3LTNaSVM2aDhSOEVHTGlBaXkwZ1hGOUFwZ0tTTWppQXhWQU9jTmNJaXBYT29mZmduSjg2NVhtejZfZHJpMEFCY1haSkU2dzBtUzhtSTZQLVZyT2dmeXhkNFA5V3Z1bU0zSzZIMlVSdFNDQTl1NEZoNE80M3YzamRWRFZWZjRV?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Reko Diq, Iran, condemnation, Pakistan, attack | hashtags: #Iran #RekoDiq #Pakistan #Security
-- Scheduled: Mon 07 Dec, 12:42 AM PKT
-- Caption:
-```
-Iran has issued an official condemnation regarding the recent attack on Pakistan's Reko Diq project.
-
-Iran has formally condemned the recent attack on Pakistan's Reko Diq project, echoing regional concerns over security and expressing solidarity with the affected authorities and people.
-
-ایران نے پاکستان کے ریکوڈک منصوبے پر ہونے والے حملے کی باضابطہ مذمت کی ہے اور سیکیورٹی کی صورتحال پر تشویش کا اظہار کرتے ہوئے متاثرہ حکام اور عوام کے ساتھ یکجہتی کا اظہار کیا ہے۔
-
-First reported by samaa tv.
-
-#Iran #RekoDiq #Pakistan #Security
-```
-
-- Indian outlets blocked this run: 13 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -283,23 +139,27 @@ First reported by samaa tv.
 - [published] normal | Tributes Paid to Jailed PTI Workers Across the Country | Sun 06 Dec, 07:12 AM PKT
 - [published] normal | PTI demands judicial probe into recent Chagai attack | Sun 06 Dec, 10:51 AM PKT
 - [published] promo | [YouTube] PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL | Sun 06 Dec, 11:52 PM PKT
-- [queued] normal | US Senate Democratic Leader Chuck Schumer to Retire in 2028 | Sun 06 Dec, 11:52 PM PKT
-- [queued] normal | Quetta Corps Commander Reviews Security at Reko Diq After Attack | Mon 07 Dec, 12:02 AM PKT
 - [queued] normal | Iran Strongly Condemns Terrorist Attack on Reko Diq Project | Mon 07 Dec, 12:12 AM PKT
 - [queued] normal | Sit-ins in AJK's Poonch Come to an End After Six Months | Mon 07 Dec, 12:22 AM PKT
 - [queued] normal | Nobel Laureates Say AI Can Open New Frontiers for Science | Mon 07 Dec, 12:32 AM PKT
 - [queued] normal | Iran Condemns Attack on Pakistan's Reko Diq Project | Mon 07 Dec, 12:42 AM PKT
+- [published] promo | [YouTube] WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MIS | Mon 07 Dec, 06:05 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] PAKISTAN’S MEDIA: WHY ARE JOURNALISTS STILL SEEKING APPROVAL?'.
+- Published '[YouTube] WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MISSING & RAWALAKOT DEAL EXPOSED'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7439 | output tokens: 3466
-- Errors: 4
+- Calls: 7 | prompt tokens: 15525 | output tokens: 7040
+- Errors: 7
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 179 column 7 (char 7641)
+  - Gemini gemini-3.5-flash-lite: Expecting value: line 239 column 28 (char 9546)

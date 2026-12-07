@@ -238306,7 +238306,1237 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8f3993971910c366d1691c4d",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T18:00:11+00:00",
+      "last_update": "2026-12-07T00:21:50+00:00",
+      "event": "Iran launches motorcycle licensing for women",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "iran",
+        "launches",
+        "licensing",
+        "motorcycle",
+        "women"
+      ],
+      "source_excerpt": "Iran launches motorcycle licensing for women Dawn",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+          "published_at": "2026-12-06T18:00:11+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGJ0bjdobmZXM0pwcjdWZGNDRzNRd3RfR2w3Z1l3NzA2aW1VYXRxWnQ1STh1MWdwRGU3RXBzSWIzSDN4cXNZdksxcGlWUVh0WDFKa3FzdzNHNHR1Z3FuT2JkazVUOXZyS3QwTUhJWmd4UXd1QzNES2RDbUx5Nlp1aXdydnVlX3JQVW96MzhwSG1VdEw3Y1k1UNIBngFBVV95cUxPSEpuMEoxRlZFaFFXdGxKUlVTeVAxUHhMSU00MVFNNTgzS3g4ZVRGT2pKR3ZCVDJDNW9EQzF3b3JRZTZYOTVZUDZaTjJuRFNyaGJRSmh6eUpwMEdiTTNsRGNlVXpqcnI5UUVvWldyS3c1d0Y3V2psVm9OTUtMTmlHSUtfVG1SNVR6aHgybHZraWN3WWFJdFVRX282QjNadw?oc=5",
+          "published_at": "2026-12-06T18:00:43+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXd4VU1LUl9hdl91R2JySDZlR3lKa0ZiVmdrUWZqMEN4WXZEV0doYXBQNUNWNXVhUDlYcXlpY2VqYlBUV2Q5NlNBZ28yN1U4ZFo0Rm5xcHNjM2VtQzBDUzVWSlUtRXd2b2l1ekJnUTFGNS16am9jcE93Q0FfaGVsN1lvSDI?oc=5",
+          "published_at": "2026-12-07T00:21:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXd4VU1LUl9hdl91R2JySDZlR3lKa0ZiVmdrUWZqMEN4WXZEV0doYXBQNUNWNXVhUDlYcXlpY2VqYlBUV2Q5NlNBZ28yN1U4ZFo0Rm5xcHNjM2VtQzBDUzVWSlUtRXd2b2l1ekJnUTFGNS16am9jcE93Q0FfaGVsN1lvSDI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e1294aa9abf1f12de868cd3b",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T18:41:51+00:00",
+      "last_update": "2026-12-06T22:59:14+00:00",
+      "event": "Pakistan calls for accountability, religious freedom on Babri Masjid demolition anniversary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accountability",
+        "anniversary",
+        "babri",
+        "calls",
+        "demolition",
+        "for",
+        "freedom",
+        "geo",
+        "masjid",
+        "news",
+        "pakistan",
+        "religious"
+      ],
+      "source_excerpt": "Pakistan calls for accountability, religious freedom on Babri Masjid demolition anniversary Geo News",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXljcFB1aUFaaWdvaHVzY1VNWkQxZW1OMDZ5NlFBWWVfUFc3UTZIZDZFMV90SE16MTByQ3ZFaXlDVF9vM05WbXVlY2Y1YnYxbTZrYWNmSkNuUDRyUlBpRkluWmE1amYyV01hcTdPY2U0ZS1kYmx3Y00tSHhxNW5nVWRhUy1BZldVZTJ1aVhqZi1mSHVTZXFUSUhfUnZIOVF2VzZBTzRxSnAyYl85VkxvLUZvSnpUbFBFLWc1cFRGR1VRV0ZrTFBv?oc=5",
+          "published_at": "2026-12-06T18:41:51+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1gwcUhLX1hPQjFvWFpPZjZkd0xQRFBNajUxR3h2Zm5PeXJWbGJsVXFSYnU2bW1IeUxwT0VaSFNuVmdEQ20zVU1lTkxYUnJxQ3UwRmw5c1ZOdERSRUN5OGdIdWhIRWJxWlN0M1JmYlBETTdWOW5YbndHbTBHQzl0bHlvR09FekZqY1BBemNBdDQyMjAzd3BaRGhsdVJKbmhvN2JOWnJiNDh3WHB6Z2x2ZzNWcllLUW90aVl5TUYyc2NzbzV3V25MQ1dvSQ?oc=5",
+          "published_at": "2026-12-06T22:59:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1gwcUhLX1hPQjFvWFpPZjZkd0xQRFBNajUxR3h2Zm5PeXJWbGJsVXFSYnU2bW1IeUxwT0VaSFNuVmdEQ20zVU1lTkxYUnJxQ3UwRmw5c1ZOdERSRUN5OGdIdWhIRWJxWlN0M1JmYlBETTdWOW5YbndHbTBHQzl0bHlvR09FekZqY1BBemNBdDQyMjAzd3BaRGhsdVJKbmhvN2JOWnJiNDh3WHB6Z2x2ZzNWcllLUW90aVl5TUYyc2NzbzV3V25MQ1dvSQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dfedabef3c955e34b8ecdb1",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T23:20:22+00:00",
+      "last_update": "2026-12-06T23:20:22+00:00",
+      "event": "Lazio battle back in Atalanta draw as Milan edge Parma in Serie A",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "atalanta",
+        "back",
+        "battle",
+        "before",
+        "down",
+        "draw",
+        "edge",
+        "fou",
+        "fought",
+        "franck",
+        "from",
+        "gattuso",
+        "gennaro",
+        "goals",
+        "ground",
+        "header",
+        "home",
+        "hosts",
+        "inside",
+        "keeping",
+        "kessie",
+        "krstovic",
+        "lazio",
+        "leaders",
+        "league",
+        "milan",
+        "minutes",
+        "nikola",
+        "out",
+        "over",
+        "parma",
+        "penalty",
+        "put",
+        "serie",
+        "sunday",
+        "the",
+        "two",
+        "unbeaten",
+        "while",
+        "win"
+      ],
+      "source_excerpt": "Lazio fought back from two goals down to draw 2-2 at home to Atalanta on Sunday, keeping Gennaro Gattuso’s league leaders unbeaten in Serie A, while AC Milan ground out a 1-0 win over Parma. Franck Kessie’s penalty and a Nikola Krstovic header put Atalanta 2-0 inside 30 minutes, before the hosts fou",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049551/lazio-battle-back-in-atalanta-draw-as-milan-edge-parma-in-serie-a",
+          "published_at": "2026-12-06T23:20:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049551/lazio-battle-back-in-atalanta-draw-as-milan-edge-parma-in-serie-a",
+        "publisher_url": "https://www.dawn.com/news/2049551/lazio-battle-back-in-atalanta-draw-as-milan-edge-parma-in-serie-a",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5194dd9fc3c7005181c4e1bb",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:06+00:00",
+      "last_update": "2026-12-07T00:21:06+00:00",
+      "event": "Six injured in Quetta gas blast",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blast",
+        "dawn",
+        "gas",
+        "injured",
+        "quetta",
+        "six"
+      ],
+      "source_excerpt": "Six injured in Quetta gas blast Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KNHlGbGJkczd3MFlsN19ZaVY3TGlUNHVRTk12d3NyNllreWNFQUs5Ry02ZWFuUlUzVm5tZU1mZ1p6YTBwbGVGVG8zNWFvSmItSWxHUnhQNXhYRXNRSWpEX2dJNDFDSkM5Mkltb2kyb2ZDOFE?oc=5",
+          "published_at": "2026-12-07T00:21:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KNHlGbGJkczd3MFlsN19ZaVY3TGlUNHVRTk12d3NyNllreWNFQUs5Ry02ZWFuUlUzVm5tZU1mZ1p6YTBwbGVGVG8zNWFvSmItSWxHUnhQNXhYRXNRSWpEX2dJNDFDSkM5Mkltb2kyb2ZDOFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f391072aac1ae10c25799c9",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:06+00:00",
+      "last_update": "2026-12-07T00:21:06+00:00",
+      "event": "Shehbaz, Nawaz discuss security situation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "discuss",
+        "nawaz",
+        "security",
+        "shehbaz",
+        "situation"
+      ],
+      "source_excerpt": "Shehbaz, Nawaz discuss security situation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pYTVmT0pYbGVoNU9fOHE5QlotbFM2a2FscEhJNUc3d2tDRC1sLXlFMGtnM1dEcFlsclRUYWhWR1lNYWZBMm9SZDBRUXQySldBbUx0LWlQa3JjdE1TSkI2OWU4N1hfRnc2WkNsdGlQQmtVanFfd1B5OTM3NU5TQTA?oc=5",
+          "published_at": "2026-12-07T00:21:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pYTVmT0pYbGVoNU9fOHE5QlotbFM2a2FscEhJNUc3d2tDRC1sLXlFMGtnM1dEcFlsclRUYWhWR1lNYWZBMm9SZDBRUXQySldBbUx0LWlQa3JjdE1TSkI2OWU4N1hfRnc2WkNsdGlQQmtVanFfd1B5OTM3NU5TQTA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2d6195b8f2d3fb9bc3174703",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:13+00:00",
+      "last_update": "2026-12-07T00:22:13+00:00",
+      "event": "Police devise security plan for 159 churches in Rawalpindi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "159",
+        "churches",
+        "dawn",
+        "devise",
+        "for",
+        "plan",
+        "police",
+        "rawalpindi",
+        "security"
+      ],
+      "source_excerpt": "Police devise security plan for 159 churches in Rawalpindi Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTYxQnFXRWhMeFBrY1hDYUFQbUVNQXg0ZkZXcjl2bm83VkN1N1dscHVYUVNHZGZJZkF0UWRpclFtRXdkcUFxWGgtMlZNdF83S1R6LXZWd1FtUVI3a1Z0UFBzWjRwa2RGbzlQdXNLakJReVQ2SnplVkJTdGVHdjZVRUh2Z0MybW9GOFBXN01qUlBSNkRpX0VV?oc=5",
+          "published_at": "2026-12-07T00:22:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTYxQnFXRWhMeFBrY1hDYUFQbUVNQXg0ZkZXcjl2bm83VkN1N1dscHVYUVNHZGZJZkF0UWRpclFtRXdkcUFxWGgtMlZNdF83S1R6LXZWd1FtUVI3a1Z0UFBzWjRwa2RGbzlQdXNLakJReVQ2SnplVkJTdGVHdjZVRUh2Z0MybW9GOFBXN01qUlBSNkRpX0VV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb6d03f2cc5efc50f9aaf306",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:00+00:00",
+      "last_update": "2026-12-07T00:22:00+00:00",
+      "event": "Sindh will remain one, thousands pledge on Sindhi Culture Day",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "culture",
+        "dawn",
+        "day",
+        "one",
+        "pledge",
+        "remain",
+        "sindh",
+        "sindhi",
+        "thousands",
+        "will"
+      ],
+      "source_excerpt": "Sindh will remain one, thousands pledge on Sindhi Culture Day Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc29ZbUlwZlFyeEpqb3BKcUR4UDBmRVFvdVBQUnV4eXVZMEYyQ1FQdHBPQV9ES2I1TXE2RjR1M3dHZmFJT1BQUjhiUTFzbzgxdU02SVBjV1U3MEcxR2dQTUZjNjJ1Q2pqdFN2dlV5VnBiQ1B5ZmRWZzV1LVBJUG9kNVZac1ltZUFUR3B5ZnZoV0l5RGZGYUdaaHh3?oc=5",
+          "published_at": "2026-12-07T00:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc29ZbUlwZlFyeEpqb3BKcUR4UDBmRVFvdVBQUnV4eXVZMEYyQ1FQdHBPQV9ES2I1TXE2RjR1M3dHZmFJT1BQUjhiUTFzbzgxdU02SVBjV1U3MEcxR2dQTUZjNjJ1Q2pqdFN2dlV5VnBiQ1B5ZmRWZzV1LVBJUG9kNVZac1ltZUFUR3B5ZnZoV0l5RGZGYUdaaHh3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8bc105ef895680e2f77877c9",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:28+00:00",
+      "last_update": "2026-12-07T00:21:28+00:00",
+      "event": "US, Pakistan to resume dialogue after a decade",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "dawn",
+        "decade",
+        "dialogue",
+        "pakistan",
+        "resume"
+      ],
+      "source_excerpt": "US, Pakistan to resume dialogue after a decade Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObFF2TDU4S1FqTFNINlBKSm94Q0ZjTUs0S1hwTmxWSFFkVjdsVmd4UXludXdMSF9xYlY3RkYzZFlxSUdRUDRnbUFyV0l5dUpYOExjaTc5UzU5MUxOUlNVeEhjWk9sMU1MOHhITVUzRGJDTFpOZllaWnZtM2hOM0d5V1U0c2R1dw?oc=5",
+          "published_at": "2026-12-07T00:21:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObFF2TDU4S1FqTFNINlBKSm94Q0ZjTUs0S1hwTmxWSFFkVjdsVmd4UXludXdMSF9xYlY3RkYzZFlxSUdRUDRnbUFyV0l5dUpYOExjaTc5UzU5MUxOUlNVeEhjWk9sMU1MOHhITVUzRGJDTFpOZllaWnZtM2hOM0d5V1U0c2R1dw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2058e13d5e4e13db645deeed",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:13+00:00",
+      "last_update": "2026-12-07T00:22:13+00:00",
+      "event": "CDA rejects Pakistan Railways’ plan for I-9 warehouses",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cda",
+        "dawn",
+        "for",
+        "pakistan",
+        "plan",
+        "railways",
+        "rejects",
+        "warehouses"
+      ],
+      "source_excerpt": "CDA rejects Pakistan Railways’ plan for I-9 warehouses Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWp5MklhbUpXOW5CSEZUWFNOM19xb1Z0VV83S0hYaE5fZkdzX1c1eFJUUjBhbF83QjltWnRLX0JHNEdkRWpmQ3IyMG4yTEdDeEFENHJoVnQxZzM5djJpV3E0UWtMdWg0ell3UlhBN3J5TmhobDVtb0pRR0s0VmFETy02MElydTZtWDlmSlZOOEY?oc=5",
+          "published_at": "2026-12-07T00:22:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWp5MklhbUpXOW5CSEZUWFNOM19xb1Z0VV83S0hYaE5fZkdzX1c1eFJUUjBhbF83QjltWnRLX0JHNEdkRWpmQ3IyMG4yTEdDeEFENHJoVnQxZzM5djJpV3E0UWtMdWg0ell3UlhBN3J5TmhobDVtb0pRR0s0VmFETy02MElydTZtWDlmSlZOOEY?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5497d489889a554ef981cdc8",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T23:56:34+00:00",
+      "last_update": "2026-12-06T23:56:34+00:00",
+      "event": "Islamabad presses EU to proscribe terror outfits",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "islamabad",
+        "outfits",
+        "presses",
+        "proscribe",
+        "terror",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Islamabad presses EU to proscribe terror outfits The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNpMXBfX290TTBqdFlSdGQ1T2FRaGpOSXV1RU83ckh0aXppdFQxazBxaFdpR1pFbmpUWWtoTUsxam52cWRfUHk3U002aGQyYlk1a0xEU0V5Qi16eXc3RFB1eFJBT3REZndWUWR4SXlQQ3dfNDVkLVFnYWg3MHRkbDdjVTJFRC1KS1dmTVhn0gGWAUFVX3lxTFBmUjRyOVROaXpubkFVUkY4NHdvVUM1dU4zWENSN21WOFFmNVZBdjV2X3ZBeTdrc0ZqNmZSaHhFc1dkbjBRSGk2RTRPU1J0TDJDNVcxYms3UVJMbmFjbnF4emRVREw0UE9QdzJKeW5JQ21mbVJfMWlqUUVRN0M5NnJoMmRUVC1pcEd6ZC1pbGtqanVYS3dzZw?oc=5",
+          "published_at": "2026-12-06T23:56:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNpMXBfX290TTBqdFlSdGQ1T2FRaGpOSXV1RU83ckh0aXppdFQxazBxaFdpR1pFbmpUWWtoTUsxam52cWRfUHk3U002aGQyYlk1a0xEU0V5Qi16eXc3RFB1eFJBT3REZndWUWR4SXlQQ3dfNDVkLVFnYWg3MHRkbDdjVTJFRC1KS1dmTVhn0gGWAUFVX3lxTFBmUjRyOVROaXpubkFVUkY4NHdvVUM1dU4zWENSN21WOFFmNVZBdjV2X3ZBeTdrc0ZqNmZSaHhFc1dkbjBRSGk2RTRPU1J0TDJDNVcxYms3UVJMbmFjbnF4emRVREw0UE9QdzJKeW5JQ21mbVJfMWlqUUVRN0M5NnJoMmRUVC1pcEd6ZC1pbGtqanVYS3dzZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "594d5428de7923873608cd53",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T23:28:16+00:00",
+      "last_update": "2026-12-06T23:28:16+00:00",
+      "event": "Asim Khan leads Pakistan charge at Sindh Open",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asim",
+        "charge",
+        "express",
+        "khan",
+        "leads",
+        "open",
+        "pakistan",
+        "sindh",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Asim Khan leads Pakistan charge at Sindh Open The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHlnZFp2UkZ4SlFUbjZhLVk5RWFOTG5nTHU0QUllQ0lTa2JxT18yRWc5enM5UTBCY0NsYjNkcmdXYnB3MlU1UDdWdnplWlYxMktjeEpWZE1RaGhUNzN0S093aU02b0ZTaHljN1k3MjM4bDJ2ZS1ESHVzRzFFRDYzM19QZXZvSVpYZjNr?oc=5",
+          "published_at": "2026-12-06T23:28:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHlnZFp2UkZ4SlFUbjZhLVk5RWFOTG5nTHU0QUllQ0lTa2JxT18yRWc5enM5UTBCY0NsYjNkcmdXYnB3MlU1UDdWdnplWlYxMktjeEpWZE1RaGhUNzN0S093aU02b0ZTaHljN1k3MjM4bDJ2ZS1ESHVzRzFFRDYzM19QZXZvSVpYZjNr?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6c26dbc3348208b95321d0dd",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-06T23:53:00+00:00",
+      "last_update": "2026-12-06T23:53:00+00:00",
+      "event": "Shawn Levy on directing Robin Williams months before his death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "before",
+        "death",
+        "directing",
+        "geo",
+        "his",
+        "levy",
+        "months",
+        "news",
+        "robin",
+        "shawn",
+        "williams"
+      ],
+      "source_excerpt": "Shawn Levy on directing Robin Williams months before his death Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDJWd181NDRhTnJaN3E0NzU4R3oyV1lScDNvcFNoT3NwSFBodHFoMVJVSUZhTFZLZnhad0pjYUZpZEgzMlFNM1ljZWhNMWJFa1BfdktNU0lpeDFlQlJhUDFQdjNaZVN3Yi1CWUJVbVBOSjkxaU9RWnBocDhsZnF1V05hLVZoaWpiWVpOSHdsbVBiVE4xcHI4NFJ2aw?oc=5",
+          "published_at": "2026-12-06T23:53:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694101-shawn-levy-on-directing-robin-williams-months-before-his-death",
+          "published_at": "2026-12-06T23:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDJWd181NDRhTnJaN3E0NzU4R3oyV1lScDNvcFNoT3NwSFBodHFoMVJVSUZhTFZLZnhad0pjYUZpZEgzMlFNM1ljZWhNMWJFa1BfdktNU0lpeDFlQlJhUDFQdjNaZVN3Yi1CWUJVbVBOSjkxaU9RWnBocDhsZnF1V05hLVZoaWpiWVpOSHdsbVBiVE4xcHI4NFJ2aw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "12fd087ecf812f562a21577e",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:39:00+00:00",
+      "last_update": "2026-12-07T00:39:00+00:00",
+      "event": "Tinashe reacts to Grammy nominations for first time",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "first",
+        "for",
+        "geo",
+        "grammy",
+        "news",
+        "nominations",
+        "reacts",
+        "time",
+        "tinashe"
+      ],
+      "source_excerpt": "Tinashe reacts to Grammy nominations for first time Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5seTlwaXh0LVA2MDBvOUJidFVCNGpqNzFrbVRHM05yQWxhbTl1QkZNQTRCR1UxOURKemdvSG1qX0xWTHRPcWFiOGU3cVZZNWtuTVpjVUNnTnFNclhNYlhn?oc=5",
+          "published_at": "2026-12-07T00:39:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694102-tinashe-reacts-to",
+          "published_at": "2026-12-07T00:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5seTlwaXh0LVA2MDBvOUJidFVCNGpqNzFrbVRHM05yQWxhbTl1QkZNQTRCR1UxOURKemdvSG1qX0xWTHRPcWFiOGU3cVZZNWtuTVpjVUNnTnFNclhNYlhn?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ccce2f5006364d6efade2a68",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:20:53+00:00",
+      "last_update": "2026-12-07T00:20:53+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Bare majority",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "bare",
+        "dawn",
+        "fifty",
+        "from",
+        "majority",
+        "pages",
+        "past",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Bare majority Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVdKVUtWZlNwZ3lKdEZ5WXJvVWNuRTR1dXdNLV9pRHRzY01ObGxxbThpV0JUR2xDaUhyUGhqUnpqYUZHQnNGVXI5eU9fcjE0OEFvdFpnUEN5alJxTV9SMjJUakpCc01ZZmVvV2ltQVNFTzJsQk1TdHdaQjJjWWtaUldYUnpiOFFDQ01ka2lHRDBQSHpGY3pockxDemw?oc=5",
+          "published_at": "2026-12-07T00:20:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVdKVUtWZlNwZ3lKdEZ5WXJvVWNuRTR1dXdNLV9pRHRzY01ObGxxbThpV0JUR2xDaUhyUGhqUnpqYUZHQnNGVXI5eU9fcjE0OEFvdFpnUEN5alJxTV9SMjJUakpCc01ZZmVvV2ltQVNFTzJsQk1TdHdaQjJjWWtaUldYUnpiOFFDQ01ka2lHRDBQSHpGY3pockxDemw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "691c723a65802b520380a289",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:20:53+00:00",
+      "last_update": "2026-12-07T00:20:53+00:00",
+      "event": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: Libyan State",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1951",
+        "ago",
+        "dawn",
+        "five",
+        "from",
+        "libyan",
+        "pages",
+        "past",
+        "seventy",
+        "state",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: Libyan State Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmNwRkpFTWtVcF9HeTlWNWFnMzZQazdrZmdhajdRSDVJQWVzYzN1TE9OMC1KWndpcmx0YWQ5dTktTkRlSmg2RU1wZnU1R0RpWEsxdTBpLWRhTnltRGVrMGN3V3pDSnkxRlhKeEd0U2VvRzBSWjdIXzNNX1Z1MGd4dkN5RXg4a2ZfanNoYnplb055OWtMRHc5TkczMDJRRGczdDRQNA?oc=5",
+          "published_at": "2026-12-07T00:20:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmNwRkpFTWtVcF9HeTlWNWFnMzZQazdrZmdhajdRSDVJQWVzYzN1TE9OMC1KWndpcmx0YWQ5dTktTkRlSmg2RU1wZnU1R0RpWEsxdTBpLWRhTnltRGVrMGN3V3pDSnkxRlhKeEd0U2VvRzBSWjdIXzNNX1Z1MGd4dkN5RXg4a2ZfanNoYnplb055OWtMRHc5TkczMDJRRGczdDRQNA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec9e646a28428061d4259656",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:34+00:00",
+      "last_update": "2026-12-07T00:22:34+00:00",
+      "event": "Two killed in Lakki car-coach collision",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "car",
+        "coach",
+        "collision",
+        "dawn",
+        "killed",
+        "lakki",
+        "two"
+      ],
+      "source_excerpt": "Two killed in Lakki car-coach collision Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hN0xrVGVxdFB4TXF6U2ZzeVFSZHhEbFdyZTcxbmpaRVZ5engxMm9IMF9GcGZJTkdkalczc1pjSW16TU5ySERMWldtNXVDeWJ6eW9STXhKcm5aTURkOFVmMWF6bWJ6V19xRGh6U3puLUpnQ2dmbVVKWldlVldWZw?oc=5",
+          "published_at": "2026-12-07T00:22:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hN0xrVGVxdFB4TXF6U2ZzeVFSZHhEbFdyZTcxbmpaRVZ5engxMm9IMF9GcGZJTkdkalczc1pjSW16TU5ySERMWldtNXVDeWJ6eW9STXhKcm5aTURkOFVmMWF6bWJ6V19xRGh6U3puLUpnQ2dmbVVKWldlVldWZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfa01a6c5ce583f38c97331d",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:34+00:00",
+      "last_update": "2026-12-07T00:22:34+00:00",
+      "event": "Kalam-Mahodand Road cleared of glacier debris",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cleared",
+        "dawn",
+        "debris",
+        "glacier",
+        "kalam",
+        "mahodand",
+        "road"
+      ],
+      "source_excerpt": "Kalam-Mahodand Road cleared of glacier debris Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2tlM1NRQ296dnNjVG9QWGd5ZDc1WkdUWVo0YmYwVXVLRUlQMzNWSDJfMVlEajV1WU5PRzJkZ0FCVFpQeDRGcjdQTk1qOGNtTS02YnpHcXd6aTMwdXpxZHdlUTFCS0lYdjZmczVUbVMwbHgyM19LU1J6N3o5LVlIU3k5ZTdPUQ?oc=5",
+          "published_at": "2026-12-07T00:22:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2tlM1NRQ296dnNjVG9QWGd5ZDc1WkdUWVo0YmYwVXVLRUlQMzNWSDJfMVlEajV1WU5PRzJkZ0FCVFpQeDRGcjdQTk1qOGNtTS02YnpHcXd6aTMwdXpxZHdlUTFCS0lYdjZmczVUbVMwbHgyM19LU1J6N3o5LVlIU3k5ZTdPUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8e191240a9379bdffee7c64",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:23+00:00",
+      "last_update": "2026-12-07T00:22:23+00:00",
+      "event": "Veterinary facility opens in Hafizabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "facility",
+        "hafizabad",
+        "opens",
+        "veterinary"
+      ],
+      "source_excerpt": "Veterinary facility opens in Hafizabad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyMVFiM3ZOTGplRThHZHZRVDBSa0I5aXdORUdZMnJWcm1scnVoZXZONG5hcDFoRncwQjZhdUY3T1d4b0hDOVVuZXF5LUJORUtoTnoxMGlFd3hhNThXQk4yWF81bDlZQ0xXbDZsbnk5R0dZRVB2Ykp0TExDOVY?oc=5",
+          "published_at": "2026-12-07T00:22:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyMVFiM3ZOTGplRThHZHZRVDBSa0I5aXdORUdZMnJWcm1scnVoZXZONG5hcDFoRncwQjZhdUY3T1d4b0hDOVVuZXF5LUJORUtoTnoxMGlFd3hhNThXQk4yWF81bDlZQ0xXbDZsbnk5R0dZRVB2Ykp0TExDOVY?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e4724eee73ebe7a94245662",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:34+00:00",
+      "last_update": "2026-12-07T00:22:34+00:00",
+      "event": "Disruption in internet service resented",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "disruption",
+        "internet",
+        "resented",
+        "service"
+      ],
+      "source_excerpt": "Disruption in internet service resented Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzQUlIQTF3ODAya2xlbUFRNF9MazZjV0Q2VGJGYTRHYTVjYUs5b0FBU01XajJnanFiMWlwaUwxTE5jV2JwWVdjaWMxbmlRbE9adnQ2MHhPUUtidjZOTXdOSkgxaXEwejVvZlVGQTFNTTgzZ291S3VKRkRyR2Z4dw?oc=5",
+          "published_at": "2026-12-07T00:22:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzQUlIQTF3ODAya2xlbUFRNF9MazZjV0Q2VGJGYTRHYTVjYUs5b0FBU01XajJnanFiMWlwaUwxTE5jV2JwWVdjaWMxbmlRbE9adnQ2MHhPUUtidjZOTXdOSkgxaXEwejVvZlVGQTFNTTgzZ291S3VKRkRyR2Z4dw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5734d98d55fc00adca475067",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:19:52+00:00",
+      "last_update": "2026-12-07T00:19:52+00:00",
+      "event": "Strait squeeze",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "squeeze",
+        "strait"
+      ],
+      "source_excerpt": "Strait squeeze Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5cGQ2V2tTVXZJTTVZQ3VrQlBvUmstSzQ4RXJyekdvXzhLQkpRYUZpVzdzeEZ5cGUyd3ZiOWdJQVY1Tk9WcXk4RlFxMEh5SF9MSTFwTXNnTUJiOUVG?oc=5",
+          "published_at": "2026-12-07T00:19:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5cGQ2V2tTVXZJTTVZQ3VrQlBvUmstSzQ4RXJyekdvXzhLQkpRYUZpVzdzeEZ5cGUyd3ZiOWdJQVY1Tk9WcXk4RlFxMEh5SF9MSTFwTXNnTUJiOUVG?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b10452dd439d23ac3fbbf4b",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:19:52+00:00",
+      "last_update": "2026-12-07T00:19:52+00:00",
+      "event": "Crude intelligence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crude",
+        "dawn",
+        "intelligence"
+      ],
+      "source_excerpt": "Crude intelligence Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ybzJzYVRoN042QnlVbV9IUlh4MnhNS0IwbE9TSjdsTFRmUUJDTmdRb1BDcWZtVzlKc1duNHpvOEhrZ3hfX3BOc2x2cW1PeTVfNld4cUlQbEp2WHoxOW01MHFR?oc=5",
+          "published_at": "2026-12-07T00:19:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ybzJzYVRoN042QnlVbV9IUlh4MnhNS0IwbE9TSjdsTFRmUUJDTmdRb1BDcWZtVzlKc1duNHpvOEhrZ3hfX3BOc2x2cW1PeTVfNld4cUlQbEp2WHoxOW01MHFR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ec2c07a718fe8a37758c5f0",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:34+00:00",
+      "last_update": "2026-12-07T00:22:34+00:00",
+      "event": "Chitralis resent closure of PIA sales office",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chitralis",
+        "closure",
+        "dawn",
+        "office",
+        "pia",
+        "resent",
+        "sales"
+      ],
+      "source_excerpt": "Chitralis resent closure of PIA sales office Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU9iOUFTdHRUbEQ4WGFtWGdyWldmdzc0VklLcnZ0ckRqOFp5ZXNQaF9TTUtGOE1XNms4Zk1FQ09uQVRuZjVsTEFFOXgxeDhCVUxhaWJmT3dqTkZFeHlZVE15NEpYWFNqQ0hfTlRUWXJpMWpFU1pmSklmUkZnbUJyQnMyblA?oc=5",
+          "published_at": "2026-12-07T00:22:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU9iOUFTdHRUbEQ4WGFtWGdyWldmdzc0VklLcnZ0ckRqOFp5ZXNQaF9TTUtGOE1XNms4Zk1FQ09uQVRuZjVsTEFFOXgxeDhCVUxhaWJmT3dqTkZFeHlZVE15NEpYWFNqQ0hfTlRUWXJpMWpFU1pmSklmUkZnbUJyQnMyblA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60f93adbf8b03a36ec1dd4a1",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:20:53+00:00",
+      "last_update": "2026-12-07T00:20:53+00:00",
+      "event": "News stories for Farrukh Shad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "farrukh",
+        "for",
+        "news",
+        "shad",
+        "stories"
+      ],
+      "source_excerpt": "News stories for Farrukh Shad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnaXJqVjAwUXZuSTZmUkkzZ1JPNkh6dUpSc2E3Z28tWnV4RjZta09kQXVHNG9IY1Z4OTFwU3pFYjdfT2o0UE5nSmppOWJ2ZzNjZFdzVGotTW1GbWs?oc=5",
+          "published_at": "2026-12-07T00:20:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnaXJqVjAwUXZuSTZmUkkzZ1JPNkh6dUpSc2E3Z28tWnV4RjZta09kQXVHNG9IY1Z4OTFwU3pFYjdfT2o0UE5nSmppOWJ2ZzNjZFdzVGotTW1GbWs?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4056b403dee6269612086828",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:06+00:00",
+      "last_update": "2026-12-07T00:21:06+00:00",
+      "event": "Five teams to ascend Broad Peak, Rakaposhi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ascend",
+        "broad",
+        "dawn",
+        "five",
+        "peak",
+        "rakaposhi",
+        "teams"
+      ],
+      "source_excerpt": "Five teams to ascend Broad Peak, Rakaposhi Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2NzcXhGeGptMUF6djhlN1pjbzNhLTRnXzA5ZThTZTlfN0g4NlByVEdaeDREbkVwMVBENk5ZRmpCMjRydzJVZXFoTTFnLWdsOWxEc0YwdUU5VjQ1cjFQS0tQOEZYR180ZDNXazdBZUNOaDhaSGxwTnNDVkM2b1F6Wg?oc=5",
+          "published_at": "2026-12-07T00:21:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2NzcXhGeGptMUF6djhlN1pjbzNhLTRnXzA5ZThTZTlfN0g4NlByVEdaeDREbkVwMVBENk5ZRmpCMjRydzJVZXFoTTFnLWdsOWxEc0YwdUU5VjQ1cjFQS0tQOEZYR180ZDNXazdBZUNOaDhaSGxwTnNDVkM2b1F6Wg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "49c230f0a0f0380fd9f434cc",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:20:53+00:00",
+      "last_update": "2026-12-07T00:20:53+00:00",
+      "event": "Theoretical clarity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clarity",
+        "dawn",
+        "theoretical"
+      ],
+      "source_excerpt": "Theoretical clarity Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NaFlreXBvMzFIaXhSbEdmeVk5NjZHUlZ1b0cyd0pXbFJLSkV1V2JRbUpLbHpaVXVMS1RPZ2tyWDU3azkxQVVGSVR6NWVROExMSk1Mc18tbkxiVTRYVWhzREJ2WQ?oc=5",
+          "published_at": "2026-12-07T00:20:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NaFlreXBvMzFIaXhSbEdmeVk5NjZHUlZ1b0cyd0pXbFJLSkV1V2JRbUpLbHpaVXVMS1RPZ2tyWDU3azkxQVVGSVR6NWVROExMSk1Mc18tbkxiVTRYVWhzREJ2WQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1c6245d7c3554c1b12adfd8",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:23+00:00",
+      "last_update": "2026-12-07T00:22:23+00:00",
+      "event": "Labourer dies, two injured in roof collapse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "collapse",
+        "dawn",
+        "dies",
+        "injured",
+        "labourer",
+        "roof",
+        "two"
+      ],
+      "source_excerpt": "Labourer dies, two injured in roof collapse Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkhMVzBnMHprRWRLcHplZ1U0SDFmVmpLZVJQRU5fdzZnTHBJOXg0dkJZOWUyMlpudV9SaXVYOTFObUhKNUZHcTV6aXFfY2VidUd1VFhnMEUtMXFVZ2h0Mm8zSVktWnNtaE9XempZWHFDLVo1OUZuT3Y4bk9SblU1VzFB?oc=5",
+          "published_at": "2026-12-07T00:22:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkhMVzBnMHprRWRLcHplZ1U0SDFmVmpLZVJQRU5fdzZnTHBJOXg0dkJZOWUyMlpudV9SaXVYOTFObUhKNUZHcTV6aXFfY2VidUd1VFhnMEUtMXFVZ2h0Mm8zSVktWnNtaE9XempZWHFDLVo1OUZuT3Y4bk9SblU1VzFB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6430240c003a6d07eefe5966",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:22:23+00:00",
+      "last_update": "2026-12-07T00:22:23+00:00",
+      "event": "Quack arrested for rape of minor patient girl",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "dawn",
+        "for",
+        "girl",
+        "minor",
+        "patient",
+        "quack",
+        "rape"
+      ],
+      "source_excerpt": "Quack arrested for rape of minor patient girl Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVJ6Y0tkcEdpVWU0R0hLQmhna2kxMjc4dXVPaGtwT0F1djd0NDlLRWRiazJ5M3gtQnhOQlJBVWFsVmoxaXhwQWRxLV9GeDBjRjc3OW0wQzlHdXpmUGRVeklaMGRoNW5TSGlaR3hFME8wSDRhdl8tNXNxOENxUmlvWEctRzNXZw?oc=5",
+          "published_at": "2026-12-07T00:22:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVJ6Y0tkcEdpVWU0R0hLQmhna2kxMjc4dXVPaGtwT0F1djd0NDlLRWRiazJ5M3gtQnhOQlJBVWFsVmoxaXhwQWRxLV9GeDBjRjc3OW0wQzlHdXpmUGRVeklaMGRoNW5TSGlaR3hFME8wSDRhdl8tNXNxOENxUmlvWEctRzNXZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1edaf168ac26184f78f5b21e",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:39+00:00",
+      "last_update": "2026-12-07T00:21:39+00:00",
+      "event": "Weatherald added to Australia squad for NZ Tests",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "added",
+        "australia",
+        "dawn",
+        "for",
+        "squad",
+        "tests",
+        "weatherald"
+      ],
+      "source_excerpt": "Weatherald added to Australia squad for NZ Tests Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHY3Z1hSN1JhZHloTm1oVmluOTQ3NUlfR05GLS1KenEzODd5QThWTzItRUxFcVJtQzJrZFlDVlVJaFVQemFabFlaeFNXclhYeHhQN0tYU2pBSkp1UkQ4VXJBR2ZvMVJHVzhWaWJOa0d5SFF0U1NZb3pwbGxNS1A1VVNYazhHY0ZYY0E?oc=5",
+          "published_at": "2026-12-07T00:21:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHY3Z1hSN1JhZHloTm1oVmluOTQ3NUlfR05GLS1KenEzODd5QThWTzItRUxFcVJtQzJrZFlDVlVJaFVQemFabFlaeFNXclhYeHhQN0tYU2pBSkp1UkQ4VXJBR2ZvMVJHVzhWaWJOa0d5SFF0U1NZb3pwbGxNS1A1VVNYazhHY0ZYY0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e983c0fed85dbaddf773f81",
+      "remembered_at": "2026-12-07T01:05:15.169078+00:00",
+      "event_date": "2026-12-07T00:21:06+00:00",
+      "last_update": "2026-12-07T00:21:06+00:00",
+      "event": "‘Ending protracted litigation serves public interest’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "ending",
+        "interest",
+        "litigation",
+        "protracted",
+        "public",
+        "serves"
+      ],
+      "source_excerpt": "‘Ending protracted litigation serves public interest’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkpERWpuMDh2YU1aaDhuNzVwMWdsQnpfWkhwZ2p3SmJOdE5SN1JVU3dZQWdDYmhaUVV0OFptVnhXVmFJQnJ2cUgwWWtzZnotQWUzLWdvV09CbkNVOW9PbkYtdGppcnBPZG95ejB5Z0RndWU1SVhNYXBJNDFXa0RoRE1oVVRhQVJ2UnVoVGtR?oc=5",
+          "published_at": "2026-12-07T00:21:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkpERWpuMDh2YU1aaDhuNzVwMWdsQnpfWkhwZ2p3SmJOdE5SN1JVU3dZQWdDYmhaUVV0OFptVnhXVmFJQnJ2cUgwWWtzZnotQWUzLWdvV09CbkNVOW9PbkYtdGppcnBPZG95ejB5Z0RndWU1SVhNYXBJNDFXa0RoRE1oVVRhQVJ2UnVoVGtR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-06T18:52:37.946328+00:00"
+  "updated_at": "2026-12-07T01:05:15.169078+00:00"
 }
