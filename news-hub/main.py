@@ -1004,32 +1004,18 @@ def has_explicit_breaking_publisher_item(cluster):
 
 
 def analyse(clusters, defer_ordinary=False):
-    direct_clusters = [c for c in clusters if is_direct_publisher_cluster(c)]
-    regular_clusters = [c for c in clusters if not is_direct_publisher_cluster(c)]
-    direct_stories = []
-    for cluster in direct_clusters:
-        try:
-            direct_stories.append(make_direct_publisher_story(cluster))
-        except Exception as ex:
-            print(f"[publisher-fast-lane] malformed publisher item retained for retry: {ex}")
-            if isinstance(cluster.get("hist"), dict):
-                cluster["hist"]["analysed_n"] = None
-    if direct_stories:
-        print(f"[publisher-fast-lane] {len(direct_stories)} stories bypass AI assessment, scoring and second-source checks")
-    # When trusted stories need buffer space, or a trusted breaking item arrives,
-    # do not wait for optional AI work on unrelated publishers before queuing them.
-    if direct_stories and regular_clusters and defer_ordinary:
-        print(f"[publisher-fast-lane] deferred {len(regular_clusters)} ordinary AI assessments so trusted stories can queue immediately")
-        return direct_stories
-    # The regular AI lane is optional: its outage must never discard trusted-publisher stories.
-    ordinary_stories = []
-    if regular_clusters:
-        try:
-            ordinary_stories = analyse_ai(regular_clusters)
-        except Exception as ex:
-            print(f"[editorial] AI assessment unavailable for non-fast-lane items; trusted publisher lane continues: {ex}")
-            USAGE["errors"].append(str(ex)[:140])
-    return direct_stories + ordinary_stories
+    """Every candidate, including trusted-publisher reports, receives the same editorial assessment."""
+    if not clusters:
+        return []
+    try:
+        assessed = analyse_ai(clusters)
+        print(f"[editorial] assessed {len(assessed)} stories from {len(clusters)} clusters; no publisher bypass")
+        return assessed
+    except Exception as ex:
+        print(f"[editorial] AI assessment unavailable; no stories queued: {ex}")
+        USAGE["errors"].append(str(ex)[:140])
+        USAGE["ai_unavailable"] = True
+        return []
 
 
 def analyse_ai(clusters):
@@ -1349,17 +1335,11 @@ def fact_check(stories, written):
     """Trusted publishers use the fast lane; other publishers receive the additional AI source check."""
     if not written:
         return written, []
-    fast_lane, check_written = {}, {}
-    for n, w in written.items():
-        story = stories[n - 1]
-        if story.get("direct_source") or is_trusted_publisher_story(story):
-            fast_lane[n] = w
-            source_name = (story.get("original_source") or {}).get("name") or "trusted publisher"
-            print(f"[fact-check] fast lane: {source_name} — original published report; skipping second-source AI check")
-        else:
-            check_written[n] = w
+    # Publisher reputation is a source-quality signal, not a substitute for checking
+    # the generated Urdu/English copy, numbers, attribution and claims against evidence.
+    fast_lane, check_written = {}, dict(written)
     if not check_written:
-        return fast_lane, []
+        return {}, []
     written = check_written
     blocks = {}
     for n, w in written.items():
@@ -1436,7 +1416,7 @@ def fact_check(stories, written):
         except Exception as ex:
             print(f"[warn] fact-check batch failed: {ex}")
             USAGE["errors"].append(str(ex)[:140])
-    ok, failed = dict(fast_lane), []
+    ok, failed = {}, []
     for n, w in written.items():
         ck = verdicts.get(n)
         if ck is None:
