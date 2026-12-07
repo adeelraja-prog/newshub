@@ -240919,7 +240919,1381 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6d6138a1fb0fca3dff6bd14",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:54:11+00:00",
+      "last_update": "2026-12-07T22:54:11+00:00",
+      "event": "Naim century not enough as South Africa beat Bangladesh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "bangladesh",
+        "beat",
+        "century",
+        "dawn",
+        "enough",
+        "naim",
+        "not",
+        "south"
+      ],
+      "source_excerpt": "Naim century not enough as South Africa beat Bangladesh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUt1MUxMUEJqdklCWTJYNnpqdEdBVVk2LTVFVGxodnh1clpPYVU4Wk5PMlc4c014SkRxVlBiVFdVSmFNWmxxWC1oQ3l6ZmRfUjc2d1Q3dnBsTUhDY1ZZNTdlcGk4d1JCT2Rra0paVEZWSmJ6TUcwSXY3V2ROZWxQcTE4M1U5VEJpMVh4OU16MUVBTms?oc=5",
+          "published_at": "2026-12-07T22:54:11+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049792/naim-century-not-enough-as-south-africa-beat-bangladesh",
+          "published_at": "2026-12-07T22:54:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUt1MUxMUEJqdklCWTJYNnpqdEdBVVk2LTVFVGxodnh1clpPYVU4Wk5PMlc4c014SkRxVlBiVFdVSmFNWmxxWC1oQ3l6ZmRfUjc2d1Q3dnBsTUhDY1ZZNTdlcGk4d1JCT2Rra0paVEZWSmJ6TUcwSXY3V2ROZWxQcTE4M1U5VEJpMVh4OU16MUVBTms?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9e62f39a8c6976bf46659986",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:05:58+00:00",
+      "last_update": "2026-12-07T22:05:58+00:00",
+      "event": "TW1 undersea cable maintenance announced as Pakistan faces internet disruptions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2015",
+        "announced",
+        "baltic",
+        "being",
+        "bottom",
+        "brehat",
+        "cable",
+        "disruptions",
+        "faces",
+        "finland",
+        "helsinki",
+        "ile",
+        "internet",
+        "laid",
+        "lion1",
+        "maintenance",
+        "monitor",
+        "network",
+        "october",
+        "operations",
+        "pakistan",
+        "peace",
+        "pta",
+        "reuters",
+        "says",
+        "sea",
+        "ship",
+        "shore",
+        "submarine",
+        "telecommunications",
+        "the",
+        "throughout",
+        "tw1",
+        "undersea",
+        "will"
+      ],
+      "source_excerpt": "The C-Lion1 submarine telecommunications cable is being laid to the bottom of the Baltic Sea by the cable ship Ile de Brehat on the shore of Helsinki, Finland, on October 12, 2015. — Reuters PTA says it will monitor network operations throughout maintenance.PEACE cable...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+          "published_at": "2026-12-07T22:05:58+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWZIM1VXdXdmUEdmZzBXY1UwQlVpZWNvSXNPR2FKTmZyWmowUEhDN0ZPbGVYb0l2dGtxY3AzR1hXVnRXQm9ZdUI1TjBFOXJVYlJHcEI2MlBkLTNZak4xQkpFeVNobEFnM1BwOS1fcDE4SEFuQVpLdFNudHpKTzhCaUM3V1NKdkhQWFpERHR6T0RuUDRFT3pRQlhlSGVEZGtrWEJUajZR?oc=5",
+          "published_at": "2026-12-07T22:05:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+        "publisher_url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a41acb2450d4973abe65efde",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:24:22+00:00",
+      "last_update": "2026-12-07T21:24:22+00:00",
+      "event": "Pakistan, Türkiye explore AI-driven agri-cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agri",
+        "cooperation",
+        "driven",
+        "explore",
+        "express",
+        "pakistan",
+        "rkiye",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan, Türkiye explore AI-driven agri-cooperation The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlFpNWxhSDlJcWpTaEdfTE9EdzJxWWYyeUFMY1E4X0Q3Q2Z6WmRBYlkwemlwZzgtQnhTanB0RG9JTUNNZm1mTmROc2wtUzc0WHRjR0h2anp4WWhQLThyMXdQM1hrS29MWVBfWHRJb3E1UF8wYXpXRXFmYzRKb21abldaZ1dNRG9PN1hBOUV1emhBQdIBmgFBVV95cUxOazFDekdxSTZtNGlmRkJaVkV0aDFEZFhDU3I3cWk0eXFXaG0zX0lpMk9CN3huRUVtMlNZVVBIaDZyZzZ2Tm0tYVhmb3hwOHktekhsQVBJYTY3TEJFcmtFREFiVWNJSkRoUmdLRl9qMXdMR2JIYVFGUGt2SzJ0NGs1el9zN0pweHhxWWtpR1RweHhBT1RBc1JYNjl3?oc=5",
+          "published_at": "2026-12-07T21:24:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlFpNWxhSDlJcWpTaEdfTE9EdzJxWWYyeUFMY1E4X0Q3Q2Z6WmRBYlkwemlwZzgtQnhTanB0RG9JTUNNZm1mTmROc2wtUzc0WHRjR0h2anp4WWhQLThyMXdQM1hrS29MWVBfWHRJb3E1UF8wYXpXRXFmYzRKb21abldaZ1dNRG9PN1hBOUV1emhBQdIBmgFBVV95cUxOazFDekdxSTZtNGlmRkJaVkV0aDFEZFhDU3I3cWk0eXFXaG0zX0lpMk9CN3huRUVtMlNZVVBIaDZyZzZ2Tm0tYVhmb3hwOHktekhsQVBJYTY3TEJFcmtFREFiVWNJSkRoUmdLRl9qMXdMR2JIYVFGUGt2SzJ0NGs1el9zN0pweHhxWWtpR1RweHhBT1RBc1JYNjl3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "313c2f9ada30d64576ec52ec",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:05:41+00:00",
+      "last_update": "2026-12-07T21:05:41+00:00",
+      "event": "PTI open to cooperation with PPP if it votes against KP governor's rule extension: Qaiser",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "cooperation",
+        "extension",
+        "geo",
+        "governor",
+        "news",
+        "open",
+        "ppp",
+        "pti",
+        "qaiser",
+        "rule",
+        "votes",
+        "with"
+      ],
+      "source_excerpt": "PTI open to cooperation with PPP if it votes against KP governor's rule extension: Qaiser Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJ5VWJXTWtZYmhwZUh3OU4zQU9lVTB0aWdWRkFqWDN1MzNvNFcydjZ3ZE82SlRhWm1TVFhEZ0xrUUdfeTdKTVE2cV9ZalhEc0U1c0FLVDlORG9HVFNQTWFVcXZOSjAyckNjZ0N2b0oxWW9LMXU3MFpkU3hPcUVNbHV1TXI5am0zOUZKdy1TT1VTNl8xaTJvUzcyNjRoS1N2TVE?oc=5",
+          "published_at": "2026-12-07T21:05:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJ5VWJXTWtZYmhwZUh3OU4zQU9lVTB0aWdWRkFqWDN1MzNvNFcydjZ3ZE82SlRhWm1TVFhEZ0xrUUdfeTdKTVE2cV9ZalhEc0U1c0FLVDlORG9HVFNQTWFVcXZOSjAyckNjZ0N2b0oxWW9LMXU3MFpkU3hPcUVNbHV1TXI5am0zOUZKdy1TT1VTNl8xaTJvUzcyNjRoS1N2TVE?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bad1ed7fc81804eba35cb568",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:44:52+00:00",
+      "last_update": "2026-12-07T21:44:52+00:00",
+      "event": "CPEC not a 'magic wand'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cpec",
+        "express",
+        "magic",
+        "not",
+        "the",
+        "tribune",
+        "wand"
+      ],
+      "source_excerpt": "CPEC not a 'magic wand' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNWlQeVQyZnE3VjE0ZFBWNC01Y21JU05NLWlHeWRLbUZ2QkxRMXdwV3VSZko3aFU2MEFraG55RVUxbS1uaXNnNHhrYlNkUWxPTjJ5NUhmR3l4SHlJRk5RU1k3MnZUdHU3bkHSAXJBVV95cUxNczgybXhTS0VwZUhrN2hHd2VmQlVKYnZ3LXVSYkE5ekg2U0tvQ1poTWZ0RlhkeTRlbGt0RHpITDNVTnZlaXUxTVJzNDgteEJHUF9mM2pPRENNWXFHcWdzal9zdnVqY0ttMDRqZ00zUkR5UXc?oc=5",
+          "published_at": "2026-12-07T21:44:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNWlQeVQyZnE3VjE0ZFBWNC01Y21JU05NLWlHeWRLbUZ2QkxRMXdwV3VSZko3aFU2MEFraG55RVUxbS1uaXNnNHhrYlNkUWxPTjJ5NUhmR3l4SHlJRk5RU1k3MnZUdHU3bkHSAXJBVV95cUxNczgybXhTS0VwZUhrN2hHd2VmQlVKYnZ3LXVSYkE5ekg2U0tvQ1poTWZ0RlhkeTRlbGt0RHpITDNVTnZlaXUxTVJzNDgteEJHUF9mM2pPRENNWXFHcWdzal9zdnVqY0ttMDRqZ00zUkR5UXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f2abc70cb9b28562f6c79d1",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:05:27+00:00",
+      "last_update": "2026-12-07T22:05:27+00:00",
+      "event": "Cabinet objects to govt's contract revocation right",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cabinet",
+        "contract",
+        "express",
+        "govt",
+        "objects",
+        "revocation",
+        "right",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Cabinet objects to govt's contract revocation right The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWZ4TElMX3hjNzZBY2FnSlNqQ0V2ZDAxRkc4eDFPQkNTX1FjeG1KT0ZGeV9PLVJxRkIyc1lwWG1mTHphLWVraVd1dzRqeUY4N0g2WjNyMXUtcy1MYlBoOWFRc1VkM3JGSHN5eEItWlVUcnJMWmlUR1IxM0tLVVBuNzdDRkZyZjBSSW1vaVpFQ1_SAZgBQVVfeXFMUEk3eXM2Qzl6UGF0U0VlaG0tSTdwNEJiZl9jSUkwZ2FLOUh5NGZ2Y09UU2JOckdzZEwyVTl4ZWVMemgzd3JGVHEtV2t4TnRzNVJFUWlUeWxwQlpTcTdkNy1SSkNSWjJfV1ZDZVdlekY0TzRnbmM1U0FLVi1EeFdVQ2tIbzE0N0drWDlPN2JEUWZPV0VQTFQtSjA?oc=5",
+          "published_at": "2026-12-07T22:05:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWZ4TElMX3hjNzZBY2FnSlNqQ0V2ZDAxRkc4eDFPQkNTX1FjeG1KT0ZGeV9PLVJxRkIyc1lwWG1mTHphLWVraVd1dzRqeUY4N0g2WjNyMXUtcy1MYlBoOWFRc1VkM3JGSHN5eEItWlVUcnJMWmlUR1IxM0tLVVBuNzdDRkZyZjBSSW1vaVpFQ1_SAZgBQVVfeXFMUEk3eXM2Qzl6UGF0U0VlaG0tSTdwNEJiZl9jSUkwZ2FLOUh5NGZ2Y09UU2JOckdzZEwyVTl4ZWVMemgzd3JGVHEtV2t4TnRzNVJFUWlUeWxwQlpTcTdkNy1SSkNSWjJfV1ZDZVdlekY0TzRnbmM1U0FLVi1EeFdVQ2tIbzE0N0drWDlPN2JEUWZPV0VQTFQtSjA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c5972ada16b7c4c7e75a7242",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:35:32+00:00",
+      "last_update": "2026-12-07T22:35:32+00:00",
+      "event": "Bushra confirms eye treatment refusal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bushra",
+        "confirms",
+        "express",
+        "eye",
+        "refusal",
+        "the",
+        "treatment",
+        "tribune"
+      ],
+      "source_excerpt": "Bushra confirms eye treatment refusal The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WHM0TVFtWVRxa195S0Q2dk1LSFM4d0hWal9HSEdycHRqdzQwb3hENm1qN2V2UEpycGUwZmYxOWsxQ2JENTB1WWExLXV2am16bzltZ0RXa3BWd2txbFBzdTJDaUJDemRyUzVwM3JtWFFUamVjY0d5UXBWQ2dxbE3SAYcBQVVfeXFMTmlpVTJiYzlMUVZuTEZBd0dwLWl5U0ZwNlBfWUNVUlNsYUMxYTZ4RmhXX0NMcFJ1bWExVmIwYVh6aXMzYnRvbXVZQ2JUMlktb2pxT1RqamsyN01CRjNWZ185bTlSVzRzRThLbXhzbU1GTFNZU3BFNllKQ1B1OHFvUUV3S2QtdHZn?oc=5",
+          "published_at": "2026-12-07T22:35:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WHM0TVFtWVRxa195S0Q2dk1LSFM4d0hWal9HSEdycHRqdzQwb3hENm1qN2V2UEpycGUwZmYxOWsxQ2JENTB1WWExLXV2am16bzltZ0RXa3BWd2txbFBzdTJDaUJDemRyUzVwM3JtWFFUamVjY0d5UXBWQ2dxbE3SAYcBQVVfeXFMTmlpVTJiYzlMUVZuTEZBd0dwLWl5U0ZwNlBfWUNVUlNsYUMxYTZ4RmhXX0NMcFJ1bWExVmIwYVh6aXMzYnRvbXVZQ2JUMlktb2pxT1RqamsyN01CRjNWZ185bTlSVzRzRThLbXhzbU1GTFNZU3BFNllKQ1B1OHFvUUV3S2QtdHZn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83a4355ab375ff242ed03ade",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T23:03:45+00:00",
+      "last_update": "2026-12-07T23:03:45+00:00",
+      "event": "Aleem, ASF official get reprieve as senators accept apologies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accept",
+        "aleem",
+        "apologies",
+        "asf",
+        "express",
+        "get",
+        "official",
+        "reprieve",
+        "senators",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Aleem, ASF official get reprieve as senators accept apologies The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkRMRFdaTUNMZ3lDWHpfWmxsaGczLURoRHZUNHBNcm5HYlRwaGVCdC1TUlNlZGhZeHZ4NXVjZWpKeGcwOU5qWVQyVW5UcGp4MmVwY1IxdkJIdkprSG0wSDdpb1NTNjdFNm1TS2lPNTZhdmdENDk4RlgyUjFEckdZWGx1dG5INEx0WEZMc1EzRjdPQ3RIeC10cWNMaHFtd9IBpgFBVV95cUxOTnRCWUNROG9TVHRIQW9oUDNGLV95NFFMdG5VcU1xY1AwMHFUelZKek45eVMtUHF0R3dUdUFYMXBwWjZuSVRMaU5RblY3WlIwVGY0Zmw1UDh0SGg4OE1NbUttZjdfajRrNXlnZzRhUWpxYVNqWWxVTEtlOXZQQnRqZG5MMi1xU2Vka2ZmWHg3NUtqajBWWEJYM2xLSy1kc08tdFJxOHln?oc=5",
+          "published_at": "2026-12-07T23:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkRMRFdaTUNMZ3lDWHpfWmxsaGczLURoRHZUNHBNcm5HYlRwaGVCdC1TUlNlZGhZeHZ4NXVjZWpKeGcwOU5qWVQyVW5UcGp4MmVwY1IxdkJIdkprSG0wSDdpb1NTNjdFNm1TS2lPNTZhdmdENDk4RlgyUjFEckdZWGx1dG5INEx0WEZMc1EzRjdPQ3RIeC10cWNMaHFtd9IBpgFBVV95cUxOTnRCWUNROG9TVHRIQW9oUDNGLV95NFFMdG5VcU1xY1AwMHFUelZKek45eVMtUHF0R3dUdUFYMXBwWjZuSVRMaU5RblY3WlIwVGY0Zmw1UDh0SGg4OE1NbUttZjdfajRrNXlnZzRhUWpxYVNqWWxVTEtlOXZQQnRqZG5MMi1xU2Vka2ZmWHg3NUtqajBWWEJYM2xLSy1kc08tdFJxOHln?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec5b580fcb307958fe75f47c",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:42:13+00:00",
+      "last_update": "2026-12-07T21:42:13+00:00",
+      "event": "Oil slips despite ME tanker attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "despite",
+        "express",
+        "oil",
+        "slips",
+        "tanker",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Oil slips despite ME tanker attacks The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QSS1WSGxTOXJOX1dVcmJyUUs1Vk5fSDREcTNRbE1iT2FMMmdwZzhLbUNCaVJyeElHY0RfMlhrV2I2WkdUY3B6aWFhdF9hN256Wmx2Mk1BTzQtaGZWMzVJTDJlcEVxVWdmT3VnNkpXZHpWUHpUTzNoU1hSbFXSAYQBQVVfeXFMTi0xSFJGM0hCbkNaRVE0aGk4YlNWcFNJVy1pMkJzOUUxYmVtdU5oUnNEc2hTb2Z0OFpDQ3NEdE5QeXVoWU5sb0JnOW56Tk1ZVjF3N3lkQ1p4eXVKcHIzNF9mMFpJbzZxRlZ6dURiMkFCbUZRUGJPY1AzTVcyVktFWmlvTTVG?oc=5",
+          "published_at": "2026-12-07T21:42:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QSS1WSGxTOXJOX1dVcmJyUUs1Vk5fSDREcTNRbE1iT2FMMmdwZzhLbUNCaVJyeElHY0RfMlhrV2I2WkdUY3B6aWFhdF9hN256Wmx2Mk1BTzQtaGZWMzVJTDJlcEVxVWdmT3VnNkpXZHpWUHpUTzNoU1hSbFXSAYQBQVVfeXFMTi0xSFJGM0hCbkNaRVE0aGk4YlNWcFNJVy1pMkJzOUUxYmVtdU5oUnNEc2hTb2Z0OFpDQ3NEdE5QeXVoWU5sb0JnOW56Tk1ZVjF3N3lkQ1p4eXVKcHIzNF9mMFpJbzZxRlZ6dURiMkFCbUZRUGJPY1AzTVcyVktFWmlvTTVG?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e244e0e4ab9177d1212a1f2a",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:09:52+00:00",
+      "last_update": "2026-12-07T22:09:52+00:00",
+      "event": "Heavy selling pulls PSX down by 1,954 points",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "954",
+        "down",
+        "express",
+        "heavy",
+        "points",
+        "psx",
+        "pulls",
+        "selling",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Heavy selling pulls PSX down by 1,954 points The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEdBVXVpX3NOZWxRZEJOUjNveGZvTUlnSEJCdkREUU9xcjdXcTVscW92YTBzdUxBZUtYajlnaTB1WncwWFM1YVpyT3ZDZWZVVm41dXItYjBaRkRmVUVaT0JiMTIzWmZVc3prVkx6LW5Zdk9sMjY3U1Q3M243Um0tWHpRcDRuNU3SAY8BQVVfeXFMTnZ1bHhObHViVTBuQWt4cC1ZSm5QYjBYMVhJZTFZY2NfVVYySk5lMW1RN2xuLW5NMk1VSDBOOWJNUGg2cEhsOGVZY3VkbVFLUUpfX2N5ekc4dzVtcjNBbUlDNFVhWmdVQl9UazlGUUpqUTRWVjE2UkRmZW5tMVZrVnN0UGNtUGVwc291cHlKcjQ?oc=5",
+          "published_at": "2026-12-07T22:09:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEdBVXVpX3NOZWxRZEJOUjNveGZvTUlnSEJCdkREUU9xcjdXcTVscW92YTBzdUxBZUtYajlnaTB1WncwWFM1YVpyT3ZDZWZVVm41dXItYjBaRkRmVUVaT0JiMTIzWmZVc3prVkx6LW5Zdk9sMjY3U1Q3M243Um0tWHpRcDRuNU3SAY8BQVVfeXFMTnZ1bHhObHViVTBuQWt4cC1ZSm5QYjBYMVhJZTFZY2NfVVYySk5lMW1RN2xuLW5NMk1VSDBOOWJNUGg2cEhsOGVZY3VkbVFLUUpfX2N5ekc4dzVtcjNBbUlDNFVhWmdVQl9UazlGUUpqUTRWVjE2UkRmZW5tMVZrVnN0UGNtUGVwc291cHlKcjQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "436ed46d71bbc003ca2742f2",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:35:02+00:00",
+      "last_update": "2026-12-07T21:35:02+00:00",
+      "event": "Smartphone import bill crosses $726.5m",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "726",
+        "bill",
+        "crosses",
+        "express",
+        "import",
+        "smartphone",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Smartphone import bill crosses $726.5m The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FbzRnaG43ZU9CS3RoZkRzYW04aXdTX0VfZDlRT0xPbUU5RjRHYWFSMnIwd3laYU8ybnI1LWdDTUVVMnRSMFhjcVNSd1NDVGJCMzV0T3h6bkVVWFpzLUYtSU5GNXV3ZDNGR3pnSkdPU3hscDZUNVNMaml4NVREQdIBhgFBVV95cUxOV1E1dDAySDZGV3ZKSXZoMzdFOGw5OEVYWVFDZWFBM3dqZGFnRVBkbUUycjNteTdETko2LXdOQW80V3JEdlBhbF9VRmY1bTJHcXJqeTB0U3VfMldVWnF1V3dyQmhZQ3Rlc0doc3RHWEZqT1FQMEowOTVPaHA5N0ZjbEVpT2MzQQ?oc=5",
+          "published_at": "2026-12-07T21:35:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FbzRnaG43ZU9CS3RoZkRzYW04aXdTX0VfZDlRT0xPbUU5RjRHYWFSMnIwd3laYU8ybnI1LWdDTUVVMnRSMFhjcVNSd1NDVGJCMzV0T3h6bkVVWFpzLUYtSU5GNXV3ZDNGR3pnSkdPU3hscDZUNVNMaml4NVREQdIBhgFBVV95cUxOV1E1dDAySDZGV3ZKSXZoMzdFOGw5OEVYWVFDZWFBM3dqZGFnRVBkbUUycjNteTdETko2LXdOQW80V3JEdlBhbF9VRmY1bTJHcXJqeTB0U3VfMldVWnF1V3dyQmhZQ3Rlc0doc3RHWEZqT1FQMEowOTVPaHA5N0ZjbEVpT2MzQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "350eb3782c6c4d377b6f2e3a",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:33:41+00:00",
+      "last_update": "2026-12-07T22:33:41+00:00",
+      "event": "JUI-F, PML-N trade barbs in Senate",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barbs",
+        "express",
+        "jui",
+        "pml",
+        "senate",
+        "the",
+        "trade",
+        "tribune"
+      ],
+      "source_excerpt": "JUI-F, PML-N trade barbs in Senate The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAySXd5U2xMdkUySnlxRVJLcVBad1dZSkJYa01ET1k0QUhYTlpXN2FiUk5KOWkxOWRsTmZIUWIwNFM1U0ZFMkpWZGdvRkpJSEFmdVUxZXNjVXFnYm5hc0FuQWdQZVk4LTRoUHZjYXNzNU1iMEMwekRETnhn0gGCAUFVX3lxTFBOZTFOM3hxVnBHOHNsb3daNzRXUUNTZzBsWVdEd1phVDk5OEN5OEZ0cThRSlhCZGwzQ3V6a3N5aHY1Uzc1TGxSempkdTJkeDRZOXpXTWxuQ1pyRDdHS0ZqTDR5QURTZy16Q3hpWE9SNEJXeTRjNWlGYUs4b1lTcHR2R2c?oc=5",
+          "published_at": "2026-12-07T22:33:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAySXd5U2xMdkUySnlxRVJLcVBad1dZSkJYa01ET1k0QUhYTlpXN2FiUk5KOWkxOWRsTmZIUWIwNFM1U0ZFMkpWZGdvRkpJSEFmdVUxZXNjVXFnYm5hc0FuQWdQZVk4LTRoUHZjYXNzNU1iMEMwekRETnhn0gGCAUFVX3lxTFBOZTFOM3hxVnBHOHNsb3daNzRXUUNTZzBsWVdEd1phVDk5OEN5OEZ0cThRSlhCZGwzQ3V6a3N5aHY1Uzc1TGxSempkdTJkeDRZOXpXTWxuQ1pyRDdHS0ZqTDR5QURTZy16Q3hpWE9SNEJXeTRjNWlGYUs4b1lTcHR2R2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "606149151f351a0d93d24a82",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T23:03:45+00:00",
+      "last_update": "2026-12-07T23:03:45+00:00",
+      "event": "LHC extends relief for Afghan medical students",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "express",
+        "extends",
+        "for",
+        "lhc",
+        "medical",
+        "relief",
+        "students",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "LHC extends relief for Afghan medical students The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZTVNUTVlNV85bGVTS3RFaElmTjJjbVdSS3JGZ1J0OGY2cWtDTENDNlA0dGsza3p1VE1VaG54OGdsdEttaTJFWGR1b0RoNXVOZTVPMWYxb3hSaWNFZkt6ZkpXaGhKdjFUMU55bjZueC1ENFNnMk85N1E4RG1SWjJ1elJNV1V5OURYTGtj0gGTAUFVX3lxTE1HR1VhRmM3Y0c1Yy0yQ1RMdVJPVTBjZ2RxdXNMdndaZ0FndldOaGNyUGdWNDFDdXVyUjFiYXAwNXNEMkktT2hJNHdZQnJXUklpMmNISmxFV0dDSnJ2Tk84OW53ajBkRzBhU3BkMDFRM0ZTVVd5VmRrR3djZjBGRWtmWFgxak5zTnVOR3FKdktraWxmUQ?oc=5",
+          "published_at": "2026-12-07T23:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZTVNUTVlNV85bGVTS3RFaElmTjJjbVdSS3JGZ1J0OGY2cWtDTENDNlA0dGsza3p1VE1VaG54OGdsdEttaTJFWGR1b0RoNXVOZTVPMWYxb3hSaWNFZkt6ZkpXaGhKdjFUMU55bjZueC1ENFNnMk85N1E4RG1SWjJ1elJNV1V5OURYTGtj0gGTAUFVX3lxTE1HR1VhRmM3Y0c1Yy0yQ1RMdVJPVTBjZ2RxdXNMdndaZ0FndldOaGNyUGdWNDFDdXVyUjFiYXAwNXNEMkktT2hJNHdZQnJXUklpMmNISmxFV0dDSnJ2Tk84OW53ajBkRzBhU3BkMDFRM0ZTVVd5VmRrR3djZjBGRWtmWFgxak5zTnVOR3FKdktraWxmUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b1cefdb81e86ff5a2c205ef4",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:30:42+00:00",
+      "last_update": "2026-12-07T21:30:42+00:00",
+      "event": "Gold prices retreat as investors await Fed policy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "await",
+        "express",
+        "fed",
+        "gold",
+        "investors",
+        "policy",
+        "prices",
+        "retreat",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Gold prices retreat as investors await Fed policy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblFXRmt6cXJBTjRvOEhIa1FHeDZ2dVpxdVJzQVZmZGRRdkhyWEk1THZMT3ZqT0QtV3UwOE1LTEJWWldsQVBKWGVRX05SdF9hNHo2bUJ6d3ZZZ2FnRjN4Vm5jZGFsbG1qUkhDemhKUkRwcHdBXzdLaGRoQmhSTzFqdkpiQ1lkRzh6bWNKbjNnNNIBlwFBVV95cUxNTlBHbzZzODd0ZUdxUnBiNTF3LTVFQ2xVaVVLMW9wLU5EYUx4M0FTc1VxcFZReUJubDJ5T1ZudlFNWDhYSHgwUDc2Tk5TQ1RhVHBmLVJ2WmZEbDlGZ2pKaU1JR1l3TTU4NXB1V2NlbGtjbE1CQzAtak1tOVQxYTdjYk9COTJKTk9CeXk5OXJTTmt6c1JsSXFn?oc=5",
+          "published_at": "2026-12-07T21:30:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblFXRmt6cXJBTjRvOEhIa1FHeDZ2dVpxdVJzQVZmZGRRdkhyWEk1THZMT3ZqT0QtV3UwOE1LTEJWWldsQVBKWGVRX05SdF9hNHo2bUJ6d3ZZZ2FnRjN4Vm5jZGFsbG1qUkhDemhKUkRwcHdBXzdLaGRoQmhSTzFqdkpiQ1lkRzh6bWNKbjNnNNIBlwFBVV95cUxNTlBHbzZzODd0ZUdxUnBiNTF3LTVFQ2xVaVVLMW9wLU5EYUx4M0FTc1VxcFZReUJubDJ5T1ZudlFNWDhYSHgwUDc2Tk5TQ1RhVHBmLVJ2WmZEbDlGZ2pKaU1JR1l3TTU4NXB1V2NlbGtjbE1CQzAtak1tOVQxYTdjYk9COTJKTk9CeXk5OXJTTmt6c1JsSXFn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "95cca8aeaa5e5a121adceced",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:12:22+00:00",
+      "last_update": "2026-12-07T22:12:22+00:00",
+      "event": "Meeting reviews hurdles to fruit, vegetable exports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exports",
+        "express",
+        "fruit",
+        "hurdles",
+        "meeting",
+        "reviews",
+        "the",
+        "tribune",
+        "vegetable"
+      ],
+      "source_excerpt": "Meeting reviews hurdles to fruit, vegetable exports The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3pleWd2QUdneDk1MzhHU0RiYkU5STVjcnVzZ1hxUWZOY1N3R0lSbmZRSDdXeFotWTZLUEp3dng3YXZNcGRtQVRMV1VsMHdtaHhWUDZOUkRCVW1oNDJ4RTh4RnQ5TzZhQ3g5WEV4ME9PYWVRM19OZnNZSzA1dWpWaG1oQ0NQaTh2eWZCdlM0anjSAZgBQVVfeXFMTnBpd1hoa0dNcFh2Ym94UHBHUS1aNVNQZmdhNmhVLWJNSjJzWE5pOFBxQThoN0o5NWtuLW9FeDhIenNQN2xkTHlYd0NlSTFjQkpkOWVaOU90emwwVm5JWElGZTV5V0lBaUlSY0oxSm91RjkzeDZyMGIwQ1hoeHdzS0hkRWN2VkpjWFE2cTJucG00T1F4ZVdxLUw?oc=5",
+          "published_at": "2026-12-07T22:12:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3pleWd2QUdneDk1MzhHU0RiYkU5STVjcnVzZ1hxUWZOY1N3R0lSbmZRSDdXeFotWTZLUEp3dng3YXZNcGRtQVRMV1VsMHdtaHhWUDZOUkRCVW1oNDJ4RTh4RnQ5TzZhQ3g5WEV4ME9PYWVRM19OZnNZSzA1dWpWaG1oQ0NQaTh2eWZCdlM0anjSAZgBQVVfeXFMTnBpd1hoa0dNcFh2Ym94UHBHUS1aNVNQZmdhNmhVLWJNSjJzWE5pOFBxQThoN0o5NWtuLW9FeDhIenNQN2xkTHlYd0NlSTFjQkpkOWVaOU90emwwVm5JWElGZTV5V0lBaUlSY0oxSm91RjkzeDZyMGIwQ1hoeHdzS0hkRWN2VkpjWFE2cTJucG00T1F4ZVdxLUw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f08879230c3815d12f35b9c1",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:07:30+00:00",
+      "last_update": "2026-12-07T22:07:30+00:00",
+      "event": "Mariah Carey awarded $600,000 after judge rejects Christmas song copyright claim",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "600",
+        "after",
+        "awarded",
+        "carey",
+        "christmas",
+        "claim",
+        "copyright",
+        "express",
+        "judge",
+        "mariah",
+        "rejects",
+        "song",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Mariah Carey awarded $600,000 after judge rejects Christmas song copyright claim The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUU4Ql9ERkxkVDRhb3l3X0pTNDQ2TGQ2bFhUVE9KQVY5S3B0SzdNaVlBNnJNTVRBM2FfcmNOU1l4WVBlS1FrNHgxdjFmcnd1dXZyZlFCYURNaWxlY1ZKaFVZS3pMTUtFU04yWUJYLXlLc215S0dTMURVWkpEb3oxTklSUG9QLWdLb3NBRkwxU3NIaEllWGxIQUtsZHRBaW9rZE9wQXhRd0xWcHVPZzJUQUFWLUMyZ9IBvgFBVV95cUxOZTRlZEdORnNRWWdXN1J4VjZIMUcxNmQ4dVZyY1BHU05JOERzUGhFczNmTHJaeVZpQjRTM1pKS05Hc01yYjM1Z1k3SmNhaGZYcHA2UHBveGxwNjNJbHJzVGVuc1ZNOXdpTmt4VDgzdjJXRWdxQWxwSmpYZTQ4UTNKRmVhelVqVFhIS3ViMmpZWVk3eFVyX2hScmZQTEEyU2JxN3FpMU5BYk9YNHItOUpsLTAxdGtjaHE0WmVkVmlB?oc=5",
+          "published_at": "2026-12-07T22:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUU4Ql9ERkxkVDRhb3l3X0pTNDQ2TGQ2bFhUVE9KQVY5S3B0SzdNaVlBNnJNTVRBM2FfcmNOU1l4WVBlS1FrNHgxdjFmcnd1dXZyZlFCYURNaWxlY1ZKaFVZS3pMTUtFU04yWUJYLXlLc215S0dTMURVWkpEb3oxTklSUG9QLWdLb3NBRkwxU3NIaEllWGxIQUtsZHRBaW9rZE9wQXhRd0xWcHVPZzJUQUFWLUMyZ9IBvgFBVV95cUxOZTRlZEdORnNRWWdXN1J4VjZIMUcxNmQ4dVZyY1BHU05JOERzUGhFczNmTHJaeVZpQjRTM1pKS05Hc01yYjM1Z1k3SmNhaGZYcHA2UHBveGxwNjNJbHJzVGVuc1ZNOXdpTmt4VDgzdjJXRWdxQWxwSmpYZTQ4UTNKRmVhelVqVFhIS3ViMmpZWVk3eFVyX2hScmZQTEEyU2JxN3FpMU5BYk9YNHItOUpsLTAxdGtjaHE0WmVkVmlB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "81eebc7b3cb776ef45ef746e",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:45:00+00:00",
+      "last_update": "2026-12-07T21:45:00+00:00",
+      "event": "Halle Berry accused of mocking son's evidence at Thanksgiving dinner",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "accused",
+        "back",
+        "berry",
+        "court",
+        "custody",
+        "dinner",
+        "documents",
+        "evidence",
+        "filed",
+        "gave",
+        "halle",
+        "has",
+        "her",
+        "joint",
+        "laughing",
+        "martinez",
+        "mocking",
+        "new",
+        "obtained",
+        "old",
+        "olivier",
+        "over",
+        "papers",
+        "son",
+        "stop",
+        "thanksgiving",
+        "the",
+        "their",
+        "tmz",
+        "winning",
+        "year"
+      ],
+      "source_excerpt": "Halle Berry accused of mocking son's evidence at Thanksgiving dinner Olivier Martinez has accused Halle Berry of laughing at their 13-year-old son over the evidence he gave in court, in new papers filed to stop her winning back joint custody. According to documents obtained by TMZ...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694230-halle-berry-accused-of-mocking-sons-evidence-at-thanksgiving-dinner",
+          "published_at": "2026-12-07T21:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694230-halle-berry-accused-of-mocking-sons-evidence-at-thanksgiving-dinner",
+        "publisher_url": "https://www.geo.tv/latest/694230-halle-berry-accused-of-mocking-sons-evidence-at-thanksgiving-dinner",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ca6861ee07e87fed5fa209a",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T20:23:14+00:00",
+      "last_update": "2026-12-07T21:27:43+00:00",
+      "event": "Zardari, Bilawal seek parliamentary briefing on KP security before governor's rule extension",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "and",
+        "asif",
+        "before",
+        "bhutto",
+        "bilawal",
+        "briefing",
+        "chairman",
+        "confidence",
+        "considers",
+        "day",
+        "during",
+        "extension",
+        "facebook",
+        "governor",
+        "held",
+        "house",
+        "into",
+        "joint",
+        "lawmakers",
+        "meeting",
+        "naudero",
+        "parliamentary",
+        "party",
+        "ppp",
+        "ppppbalochistancentre",
+        "reached",
+        "rule",
+        "say",
+        "security",
+        "seek",
+        "sitting",
+        "sources",
+        "take",
+        "understanding",
+        "zardari"
+      ],
+      "source_excerpt": "PPP Chairman Bilawal Bhutto-Zardari and PPP Co-chairman Asif Ali Zardari. — Facebook/@ppppbalochistanCentre, KP governor to take lawmakers into confidence, say party sources.Understanding reached during meeting at Bhutto House in Naudero.Meeting held a day before joint sitting considers...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694228-zardari-bilawal-seek-parliamentary-briefing-on-kp-security-before-governors-rule-extension",
+          "published_at": "2026-12-07T20:23:14+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1N0eVlOemM4TzRtdzgtQ29SakdvRFJNOTY0LTlVeE1lY0NqeGtSY2FHS3FUenlrMWtScDk5V0Y5RlFwSFBEQlYtNnZwUXFiX29fZHR6QmRPZ1doSF9NT0FlZDlfZnI1Zm5teUp0a0QtUU42U0dKRHF2ZHlNRUFTTE9TQ3lhUXBBN3pfenAyZDIwNjJIVXhLb1BnUExteFYzSEx5cy1haDJreklTS0xxQW5hdEQ1SDRYWTd1UVFhclk?oc=5",
+          "published_at": "2026-12-07T21:27:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694228-zardari-bilawal-seek-parliamentary-briefing-on-kp-security-before-governors-rule-extension",
+        "publisher_url": "https://www.geo.tv/latest/694228-zardari-bilawal-seek-parliamentary-briefing-on-kp-security-before-governors-rule-extension",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b933221f487c45a6b118802f",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T22:12:10+00:00",
+      "last_update": "2026-12-07T22:12:10+00:00",
+      "event": "ریکوڈک میں دہشتگردی: یورپی یونین کی مذمت، پاکستان سے اظہار یکجہتی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اظہار",
+        "الفاظ",
+        "حوالے",
+        "دہشتگردی",
+        "ریکوڈک",
+        "ساتھ",
+        "شدید",
+        "مذمت",
+        "مذمت،",
+        "مکمل",
+        "میں",
+        "واقعے",
+        "پاکستان",
+        "کرتے",
+        "کیا",
+        "ہوئے",
+        "ہے۔",
+        "یورپی",
+        "یونین",
+        "یکجہتی"
+      ],
+      "source_excerpt": "یورپی یونین نے ریکوڈک میں دہشتگردی کے واقعے پر شدید الفاظ میں مذمت کرتے ہوئے پاکستان کے ساتھ مکمل یکجہتی کا اظہار کیا ہے۔ اس حوالے سے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1640196",
+          "published_at": "2026-12-07T22:12:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1640196",
+        "publisher_url": "https://jang.com.pk/news/1640196",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "851443f91e1dc34d572fa5cb",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:23:36+00:00",
+      "last_update": "2026-12-07T21:23:36+00:00",
+      "event": "David Harbour teams up with ‘Obsession’ filmmaker for new paranormal comedy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "comedy",
+        "david",
+        "express",
+        "filmmaker",
+        "for",
+        "harbour",
+        "new",
+        "obsession",
+        "paranormal",
+        "teams",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "David Harbour teams up with ‘Obsession’ filmmaker for new paranormal comedy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUi1IQ01nZDFVazVyRWVJT2JmU3NHeUI2SEZUQ1RqZGpkVXJZYWlOMGk1VzZ4bVQyMnppZlplUzB4cTNOMUM0ZmszamJkbGhCUUNiX1RMbWhOUzdYeTNOUi15eF9vT2JYS1ZRQ0lGbjRia29BTHdRSGRvRzVUUTB3YUxHMDFJcTY4Tk5QSXQtZFlBMEhORE43WkRuZW5oRk14R2trWWtNQ3c2aXRTT25Z0gG3AUFVX3lxTFBHRkxFUVhMdHZ3cC1XUHQycXFwZGkxU2pfWWV5cDRacXBOeUh6ZnZ1RVdaMzVELWswX0JPUTZGSDliaVpvU3RrNVU3WHNDUG5iVm1HZUQyY1VvemhaRjBJdzdiVHo1X0dFRVZmNklseUNkeDByMl9rY292blVjV243MXhPbEZlVm1ybU9GZHBMZ3ZnMEk4WURiWXVRazBOejNXeXFXak9USjBDN2pCSXZHcTVETGYzbw?oc=5",
+          "published_at": "2026-12-07T21:23:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUi1IQ01nZDFVazVyRWVJT2JmU3NHeUI2SEZUQ1RqZGpkVXJZYWlOMGk1VzZ4bVQyMnppZlplUzB4cTNOMUM0ZmszamJkbGhCUUNiX1RMbWhOUzdYeTNOUi15eF9vT2JYS1ZRQ0lGbjRia29BTHdRSGRvRzVUUTB3YUxHMDFJcTY4Tk5QSXQtZFlBMEhORE43WkRuZW5oRk14R2trWWtNQ3c2aXRTT25Z0gG3AUFVX3lxTFBHRkxFUVhMdHZ3cC1XUHQycXFwZGkxU2pfWWV5cDRacXBOeUh6ZnZ1RVdaMzVELWswX0JPUTZGSDliaVpvU3RrNVU3WHNDUG5iVm1HZUQyY1VvemhaRjBJdzdiVHo1X0dFRVZmNklseUNkeDByMl9rY292blVjV243MXhPbEZlVm1ybU9GZHBMZ3ZnMEk4WURiWXVRazBOejNXeXFXak9USjBDN2pCSXZHcTVETGYzbw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "364cb9c07f8e21a83d967700",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:22:49+00:00",
+      "last_update": "2026-12-07T21:22:49+00:00",
+      "event": "Brazilian man devours 1.37kg steak in 10 minutes to win global contest",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "37kg",
+        "brazilian",
+        "contest",
+        "devours",
+        "dunya",
+        "global",
+        "man",
+        "minutes",
+        "news",
+        "steak",
+        "win"
+      ],
+      "source_excerpt": "Brazilian man devours 1.37kg steak in 10 minutes to win global contest Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZyWm5MSC12VG0tMlVLM0VlQU9rV1R1dHQ4ang5X3djM3lCaFh4aEpHeWZxd21CZVBNLW5mVnl3dmZJUzFxYUVjY3BmeHB4d09XVEZrbUdoWmZNdWRKdUJHRFRqOUs4OW8tcGZnWkJyQ0NzdFh5dnZDSHZLdlUzNmozYTNHVURidG5hVlFacEV3amtCTGtJZ2xNSExZbFJYOV9jSVhySmNRa2ljMl800gFWQVVfeXFMTmVhQlR3bFhVS3FweWtGcFB2TDRrRUFOUGFObFM2UGFoaVhhZGo3d3pGalpyYl8wM2dlaEpVZXI2VmQ3SzFlRFJaYnkzZXpvTXpZVXZXMVE?oc=5",
+          "published_at": "2026-12-07T21:22:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZyWm5MSC12VG0tMlVLM0VlQU9rV1R1dHQ4ang5X3djM3lCaFh4aEpHeWZxd21CZVBNLW5mVnl3dmZJUzFxYUVjY3BmeHB4d09XVEZrbUdoWmZNdWRKdUJHRFRqOUs4OW8tcGZnWkJyQ0NzdFh5dnZDSHZLdlUzNmozYTNHVURidG5hVlFacEV3amtCTGtJZ2xNSExZbFJYOV9jSVhySmNRa2ljMl800gFWQVVfeXFMTmVhQlR3bFhVS3FweWtGcFB2TDRrRUFOUGFObFM2UGFoaVhhZGo3d3pGalpyYl8wM2dlaEpVZXI2VmQ3SzFlRFJaYnkzZXpvTXpZVXZXMVE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5dfb487d8b1bab5a86f4c948",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:21:51+00:00",
+      "last_update": "2026-12-07T21:21:51+00:00",
+      "event": "Geo News Headlines 12 AM | 8th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8th",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo News Headlines 12 AM | 8th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1VFZC1DOHJ0RGlXeHNPVXpTMi1rN0VTTXh0NVVYc3JUZTlwZkZjSGRuX0JZYzVFQ09FLUY1amhxaEc5UU9RZ3pTRUp1a2o5RTQ0UDl0SWdFLVFoNjJmUFJUTjJKZDh1ZTZDX0FtYVNFSWdER1RCZ1VwWjU2RUx5blhzVW1fUGRHRlVlbGNQYkEzZw?oc=5",
+          "published_at": "2026-12-07T21:21:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1VFZC1DOHJ0RGlXeHNPVXpTMi1rN0VTTXh0NVVYc3JUZTlwZkZjSGRuX0JZYzVFQ09FLUY1amhxaEc5UU9RZ3pTRUp1a2o5RTQ0UDl0SWdFLVFoNjJmUFJUTjJKZDh1ZTZDX0FtYVNFSWdER1RCZ1VwWjU2RUx5blhzVW1fUGRHRlVlbGNQYkEzZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae6664659592c72717481f98",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:14:42+00:00",
+      "last_update": "2026-12-07T21:14:42+00:00",
+      "event": "Textile exporters seek 4.5% refinance rate",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exporters",
+        "express",
+        "rate",
+        "refinance",
+        "seek",
+        "textile",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Textile exporters seek 4.5% refinance rate The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjRxTnZ5SWpIYW5UV1l3YTZTMllEVHJOUTd0U2xEUEJjYng3UlFPTDZ4Rld5RWE1OWlUZEdtUlJUd3FudG4tRWxjWGxZRlVjQ3pqVGFpTnRQQmhSSkxxYWwwR2Q5OEVYWkNSbUVEeXA0MmJmbXNCVjY4V0NxV1daMWp3b9IBiwFBVV95cUxQaVdjM3JDVXdVbkMyTWlLYkk2eUliM2tNNWNfMV9HQXA0VG9Id04tT0ZIMWdaYmtmblVYRnZOa1NveDZ5MjVua2tCd3ltMmVwamoxSTNhN3YwbnhtcFNRQnZFUEFEVHU2Y09TYUNWcXl2UC1mYWR2MXAxeFpxWDZZcWY1V1lrSkRQRVh3?oc=5",
+          "published_at": "2026-12-07T21:14:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjRxTnZ5SWpIYW5UV1l3YTZTMllEVHJOUTd0U2xEUEJjYng3UlFPTDZ4Rld5RWE1OWlUZEdtUlJUd3FudG4tRWxjWGxZRlVjQ3pqVGFpTnRQQmhSSkxxYWwwR2Q5OEVYWkNSbUVEeXA0MmJmbXNCVjY4V0NxV1daMWp3b9IBiwFBVV95cUxQaVdjM3JDVXdVbkMyTWlLYkk2eUliM2tNNWNfMV9HQXA0VG9Id04tT0ZIMWdaYmtmblVYRnZOa1NveDZ5MjVua2tCd3ltMmVwamoxSTNhN3YwbnhtcFNRQnZFUEFEVHU2Y09TYUNWcXl2UC1mYWR2MXAxeFpxWDZZcWY1V1lrSkRQRVh3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "52ecdb94f8aeb36be0587427",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:12:12+00:00",
+      "last_update": "2026-12-07T21:12:12+00:00",
+      "event": "اڈیالہ جیل میں بانی پی ٹی آئی کی بشریٰ بی بی سے ملاقات کرادی گئی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آئی",
+        "آئی",
+        "اڈیالہ",
+        "اہلیہ",
+        "بانی",
+        "بشریٰ",
+        "جیل",
+        "ذرائع",
+        "روم",
+        "مطابق",
+        "ملاقات",
+        "میں",
+        "کانفرنس",
+        "کرا",
+        "کرائی",
+        "کرادی",
+        "گئی",
+        "گئی۔"
+      ],
+      "source_excerpt": "اڈیالہ جیل میں بانی پی ٹی آئی سے ان کی اہلیہ بشریٰ بی بی کی ملاقات کرا دی گئی۔ جیل ذرائع کے مطابق ملاقات جیل کے کانفرنس روم میں کرائی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1640169",
+          "published_at": "2026-12-07T21:12:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1640169",
+        "publisher_url": "https://jang.com.pk/news/1640169",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8984af326d8b2227103b634b",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:06:26+00:00",
+      "last_update": "2026-12-07T21:06:26+00:00",
+      "event": "Aaj Shahzeb Khanzada Kay Sath | 7th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "7th",
+        "aaj",
+        "december",
+        "geo",
+        "kay",
+        "khanzada",
+        "news",
+        "sath",
+        "shahzeb"
+      ],
+      "source_excerpt": "Aaj Shahzeb Khanzada Kay Sath | 7th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29ZR3JSVEx2TUdXVEdqVGlsYl9YX3A2ZWRic3BQVXk1UHI0VmltREw0TGNfY0U1QjM5elZvYkRMZEt0MnItQ0k2U0YtN3g5bVBDTkhCcXhaUjZYSkp5SjVpU2ZSYldSSnhfV3FId012dm1vNGZwWlhjVmFaejZUamFHY21vNm85ZV96TWJsZDRmengzLXBjcjZxRnR6M1pGYW4wT1Y5OXg5OHg1QlpV?oc=5",
+          "published_at": "2026-12-07T21:06:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29ZR3JSVEx2TUdXVEdqVGlsYl9YX3A2ZWRic3BQVXk1UHI0VmltREw0TGNfY0U1QjM5elZvYkRMZEt0MnItQ0k2U0YtN3g5bVBDTkhCcXhaUjZYSkp5SjVpU2ZSYldSSnhfV3FId012dm1vNGZwWlhjVmFaejZUamFHY21vNm85ZV96TWJsZDRmengzLXBjcjZxRnR6M1pGYW4wT1Y5OXg5OHg1QlpV?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "91e966b46849a27706046e88",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T21:00:37+00:00",
+      "last_update": "2026-12-07T21:00:37+00:00",
+      "event": "Youth unemployment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "the",
+        "tribune",
+        "unemployment",
+        "youth"
+      ],
+      "source_excerpt": "Youth unemployment The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQU01dHZ3U1NWYWFTbEl0SUdPanBNR1FYU2Z5SFlhcGtWWWpQdU5RcVdDOXk5SGltY0lqQjlxZ0g4RFNrNWptaFdGdktWWGpfNVhRcFlvNFJHTzh2djRrNHk4RmF5aDJib3c?oc=5",
+          "published_at": "2026-12-07T21:00:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQU01dHZ3U1NWYWFTbEl0SUdPanBNR1FYU2Z5SFlhcGtWWWpQdU5RcVdDOXk5SGltY0lqQjlxZ0g4RFNrNWptaFdGdktWWGpfNVhRcFlvNFJHTzh2djRrNHk4RmF5aDJib3c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e0c6f9696399f3cb21d44c1",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T20:55:27+00:00",
+      "last_update": "2026-12-07T20:55:27+00:00",
+      "event": "Discarded phones",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "discarded",
+        "express",
+        "phones",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Discarded phones The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jT2R4VUgzNWJWdks2V1VaOWJKVUFId2lneUNWSFpmNERrY0o0RGdEOHRibVN1WVJEUU5JWURKdzUwU3pITzBhR0l4bzVlOGNwYUpZd1lleGpXdmpkTE5tTlVnM0Y?oc=5",
+          "published_at": "2026-12-07T20:55:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jT2R4VUgzNWJWdks2V1VaOWJKVUFId2lneUNWSFpmNERrY0o0RGdEOHRibVN1WVJEUU5JWURKdzUwU3pITzBhR0l4bzVlOGNwYUpZd1lleGpXdmpkTE5tTlVnM0Y?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "373dfce7ebbf038e7e66ccfd",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T20:55:27+00:00",
+      "last_update": "2026-12-07T20:55:27+00:00",
+      "event": "Neglecting mental health",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "health",
+        "mental",
+        "neglecting",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Neglecting mental health The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMl8tVWpOYlRQeGJtSWY3UDNTSkVGM1VjR3J2UE1nWV9wamlTeTYzLTFhX3NzUmJnLWlqZHlNejVKY3RvbG1wOUJqaFVTcFU0ZTNQcEtldWU3YmpYM3VkU2l1dzY1dEdSclhwcnFIaw?oc=5",
+          "published_at": "2026-12-07T20:55:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMl8tVWpOYlRQeGJtSWY3UDNTSkVGM1VjR3J2UE1nWV9wamlTeTYzLTFhX3NzUmJnLWlqZHlNejVKY3RvbG1wOUJqaFVTcFU0ZTNQcEtldWU3YmpYM3VkU2l1dzY1dEdSclhwcnFIaw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1dfc366b2539683be5588588",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T20:52:12+00:00",
+      "last_update": "2026-12-07T20:52:12+00:00",
+      "event": "Cindy Crawford shares how she is coping with devastating loss of son Presley Gerber",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cindy",
+        "coping",
+        "crawford",
+        "devastating",
+        "express",
+        "gerber",
+        "how",
+        "loss",
+        "presley",
+        "shares",
+        "she",
+        "son",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "Cindy Crawford shares how she is coping with devastating loss of son Presley Gerber The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclBkOHc0UV9JVXlFWWRqOERTUV83clFseEZadHcyU1hOYXUwQlc3NTJvYWxGTlNBa2hIUlRWdTE3M3B6UFgtNU1tRklPRmt3TERqSmttcnVoc2k5ZzZuZTJZNG9GSWpMbTdlYS00WS0xbXRWbzBXdlhuS1V5dExIS2FJM3pwWHQwSU1scDJrazNvTzFTR1BWZWNYZDRfSXBHWGc2SHNDdDIySk02Ml9rZ2FDd0ljR0Y1bVZnLdIBxAFBVV95cUxPNnZhLTE2YlNXSVB0RkpaRFpRT05SUHJST3ZRSmJiMlZabFZzT3YxRVB4YW5GZ0ZfRkF2NTFMNWp3MW9YS0QyQmRtLVk4cGQwT05nVzlaQ1ZNTjZFNEdScFlWT0RvNmNoal9VdGd0U3hhdldHMTRneU9GSU5jRGhlOVhPNENWUXhPeHF5VktuTTd4WmppOHlBMkgyOWduWENZUjkyenFLQjRsVHMtNi1EMzU1TmwtOE1mSC1PQnlDRU8zTUJV?oc=5",
+          "published_at": "2026-12-07T20:52:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclBkOHc0UV9JVXlFWWRqOERTUV83clFseEZadHcyU1hOYXUwQlc3NTJvYWxGTlNBa2hIUlRWdTE3M3B6UFgtNU1tRklPRmt3TERqSmttcnVoc2k5ZzZuZTJZNG9GSWpMbTdlYS00WS0xbXRWbzBXdlhuS1V5dExIS2FJM3pwWHQwSU1scDJrazNvTzFTR1BWZWNYZDRfSXBHWGc2SHNDdDIySk02Ml9rZ2FDd0ljR0Y1bVZnLdIBxAFBVV95cUxPNnZhLTE2YlNXSVB0RkpaRFpRT05SUHJST3ZRSmJiMlZabFZzT3YxRVB4YW5GZ0ZfRkF2NTFMNWp3MW9YS0QyQmRtLVk4cGQwT05nVzlaQ1ZNTjZFNEdScFlWT0RvNmNoal9VdGd0U3hhdldHMTRneU9GSU5jRGhlOVhPNENWUXhPeHF5VktuTTd4WmppOHlBMkgyOWduWENZUjkyenFLQjRsVHMtNi1EMzU1TmwtOE1mSC1PQnlDRU8zTUJV?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "20e0db602fdd8edf4f6423ba",
+      "remembered_at": "2026-12-07T23:24:47.655469+00:00",
+      "event_date": "2026-12-07T20:50:54+00:00",
+      "last_update": "2026-12-07T20:50:54+00:00",
+      "event": "Walk the talk",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "talk",
+        "the",
+        "tribune",
+        "walk"
+      ],
+      "source_excerpt": "Walk the talk The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HekJRMHYyY2tjX1ZGaU50clpHYkhIbExpYlJXeGFCbnRDMnpEWm1fZ0hfbHRQQ1B6X1paV3M5TnhKOUgxXzFIR1lRa2lCcEZYOFNZM3p2clRjMnVrenE5MHFn0gFqQVVfeXFMTXpRQjlwLXFnT01nenVNWjRpQ2d5UERHWDI1SlBGTl9HZHJOMDA5S2JiTGphTDVvUVBTLUoyQzRCVjZFTk9ia3NGTnJDMVVlRzRXUHNNUnVQZnk5YTlQUVpqU2gtNWN0U3RrUQ?oc=5",
+          "published_at": "2026-12-07T20:50:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HekJRMHYyY2tjX1ZGaU50clpHYkhIbExpYlJXeGFCbnRDMnpEWm1fZ0hfbHRQQ1B6X1paV3M5TnhKOUgxXzFIR1lRa2lCcEZYOFNZM3p2clRjMnVrenE5MHFn0gFqQVVfeXFMTXpRQjlwLXFnT01nenVNWjRpQ2d5UERHWDI1SlBGTl9HZHJOMDA5S2JiTGphTDVvUVBTLUoyQzRCVjZFTk9ia3NGTnJDMVVlRzRXUHNNUnVQZnk5YTlQUVpqU2gtNWN0U3RrUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-07T09:47:17.466525+00:00"
+  "updated_at": "2026-12-07T23:24:47.655469+00:00"
 }
