@@ -1,14 +1,18 @@
-# News Hub report - Tue 08 Dec, 01:30 PM PKT
+# News Hub report - Wed 09 Dec, 01:49 AM PKT
 
 ## Collection
-- New items this run: 305 | items in rolling pool: 305
-- Unique story clusters: 257 (duplicates merged: 48)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 88, Geo News 23, samaa tv 20, The Express Tribune 16, ARY News 15, Wired 15, Al Jazeera 11, TechJuice 11, Dawn 10, ProPakistani 10, Dawn Pakistan 9, The Current 9
+- New items this run: 127 | items in rolling pool: 127
+- Unique story clusters: 125 (duplicates merged: 2)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 1
+- Items per outlet: ARY News 13, Al Jazeera 13, samaa tv 9, Engadget 9, UrduPoint 8, The Verge 8, Ars Technica 7, Geo News 6, TechCrunch 6, Pakistan Today 6, TechJuice 4, Dawn 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: Big Offer to Imran Khan’s Sisters? | https://www.youtube.com/watch?v=4I3Xiqf1WVA
+- Adeel Raja: PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION? | https://www.youtube.com/watch?v=K7v-_9O5liA
+- Adeel Raja: PPP KI ASLI AUQAT EXPOSED! WHO IS TRAPPING IMRAN KHAN IN THE NAME OF COOPERATION? | https://www.youtube.com/watch?v=JeViXmi6RVM
+- Adeel Raja Shorts: BILAWAL’S HYPOCRISY EXPOSED! PPP AND PML-N ON THE SAME PAGE? | https://www.youtube.com/watch?v=V3L_uVWfDBQ
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,141 +28,138 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 113/120 | empty: 4 | failed: 3 | malformed/partial: 3
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Federal cabinet approves two-month extension of KP governor’s rule  [NORMAL]
-- Poster: خیبر پختونخوا میں گورنر راج کی مدت میں دو ماہ کی توسیع / KP governor's rule extended for two months | category politics
-- Alternative headline: Parliament joint session today to take up KP governor’s rule extension
+### No immediate release for PTI founder, says Barrister Saif  [NORMAL]
+- Poster: عمران خان کی رہائی کا کوئی فوری امکان نہیں، بیرسٹر سیف / No immediate release for PTI founder: Barrister Saif | category politics
+- Alternative headline: Barrister Saif rules out early release for Imran Khan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5
-- Supporting coverage: samaa tv, samaa tv, Geo News, Geo News, Daily Times
-- Keywords: KP Governor's Rule, federal cabinet, parliament joint session, Khyber Pakhtunkhwa, governor rule extension | hashtags: #KPK #GovernorsRule #PakistanPolitics #Parliament
-- Scheduled: Tue 08 Dec, 01:30 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/no-immediate-possibility-of-founder-pti-release-says-barrister-saif | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/no-immediate-possibility-of-founder-pti-release-says-barrister-saif
+- Supporting coverage: ARY News
+- Keywords: Barrister Saif, PTI, Imran Khan, release, government, dialogue | hashtags: #PTI #ImranKhan #BarristerSaif #PakistanPolitics #ARYNews
+- Scheduled: Wed 09 Dec, 01:49 AM PKT
 - Caption:
 ```
-The federal cabinet has greenlit a two-month extension of governor's rule in Khyber Pakhtunkhwa ahead of today's joint session of Parliament.
+PTI leader Barrister Saif has stated there is no immediate possibility of former prime minister Imran Khan's release from prison.
 
-The federal cabinet has approved a two-month extension of governor's rule in Khyber Pakhtunkhwa. The matter is set to be presented during a joint session of Parliament called today to discuss and formalize the continuation of the arrangement.
+Pakistan Tehreek-e-Insaf leader Barrister Saif stated that there is no immediate possibility of former prime minister Imran Khan being released from prison. Speaking on television, he accused the federal government and PPP of lacking a willingness for dialogue and keeping him behind bars.
 
-وفاقی کابینہ نے خیبر پختونخوا میں گورنر راج کی مدت میں دو ماہ کی توسیع کی منظوری دے دی ہے۔ اس معاملے کو آگے بڑھانے کے لیے آج پارلیمنٹ کا مشترکہ اجلاس طلب کیا گیا ہے۔
+پاکستان تحریک انصاف کے رہنما بیرسٹر سیف نے کہا ہے کہ سابق وزیر اعظم عمران خان کی جیل سے رہائی کا فی الحال کوئی امکان نہیں۔ انہوں نے الزام عائد کیا کہ وفاقی حکومت اور پیپلز پارٹی بات چیت پر یقین نہیں رکھتی۔
 
-First reported by samaa tv
+First reported by ARY News.
 
-#KPK #GovernorsRule #PakistanPolitics #Parliament
+#PTI #ImranKhan #BarristerSaif #PakistanPolitics #ARYNews
 ```
 
-### LHC directs Pemra to decide petition on Dar-e-Nijaat ban  [NORMAL]
-- Poster: ڈار نجات پر پابندی کی درخواست پر پیمرا کو فیصلہ کا حکم / LHC directs Pemra to decide on Dar-e-Nijaat ban petition | category courts
-- Alternative headline: Lahore High Court orders Pemra to rule on Dar-e-Nijaat petition in 30 days
+### Pakistan wins gold at Special Olympics Asia-Pacific 3x3 Basketball  [NORMAL]
+- Poster: پاکستان نے اسپیشل اولمپکس ایشیا پیسیفک باسکٹ بال میں گولڈ جیت لیا / Pakistan wins Special Olympics 3x3 basketball gold | category sports
+- Alternative headline: Pakistan triumphs over Singapore to win Special Olympics basketball gold
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5
-- Supporting coverage: Dawn, Dawn Latest, The Current, ProPakistani
-- Keywords: Dar-e-Nijaat, LHC, Pemra, Gujjar community, ban petition | hashtags: #LHC #PEMRA #DareNijaat #LahoreHighCourt
-- Scheduled: Tue 08 Dec, 01:40 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship
+- Supporting coverage: ARY News
+- Keywords: Special Olympics, Pakistan, basketball, gold, Manila, Singapore | hashtags: #SpecialOlympics #PakistanBasketball #GoldMedal #Manila #Sports
+- Scheduled: Wed 09 Dec, 01:59 AM PKT
 - Caption:
 ```
-The Lahore High Court has directed Pemra to decide within 30 days on a petition seeking a ban on 'Dar-e-Nijaat'.
+Pakistan won gold at the Special Olympics Asia-Pacific 3×3 Basketball Championship in Manila after defeating Singapore in the final.
 
-The Lahore High Court has ordered Pemra to review and decide upon a petition seeking a ban on the show 'Dar-e-Nijaat'. The petition argues the program features a derogatory portrayal of the Gujjar community.
+Pakistan secured the gold medal at the Special Olympics Asia-Pacific 3×3 Basketball Championship held in Manila. The national team triumphed over India in the semi-finals and defeated Singapore in the final match, featuring athletes from Sindh supported by the provincial government.
 
-لاہور ہائیکورٹ نے پیمرا کو ہدایت کی ہے کہ ڈار نجات پر پابندی کی درخواست پر تیس دن کے اندر فیصلہ کیا جائے۔ درخواست میں گجر کمیونٹی کی مبینہ طور پر توہین آمیز عکاسی کا الزام لگایا گیا ہے۔
+پاکستان نے منیلا میں ہونے والی اسپیشل اولمپکس ایشیا پیسیفک 3x3 باسکٹ بال چیمپئن شپ میں گولڈ میڈل جیت لیا ہے۔ قومی ٹیم نے سیمی فائنل میں بھارت اور فائنل میں سنگاپور کو شکست دی۔
 
-First reported by Dawn
+First reported by ARY News.
 
-#LHC #PEMRA #DareNijaat #LahoreHighCourt
+#SpecialOlympics #PakistanBasketball #GoldMedal #Manila #Sports
 ```
 
-### Apple Pay officially launches in Pakistan, announces IT minister  [NORMAL]
-- Poster: پاکستان میں ایپل پے کی باضابطہ سروس کا آغاز / Apple Pay officially launched in Pakistan | category tech
-- Alternative headline: Apple Pay makes its official entry into Pakistan digital market
+### Pakistan vows to bring Reko Diq attack perpetrators to justice  [NORMAL]
+- Poster: ریکوڈک حملے کے ذمہ داران کو کٹہرے میں لائیں گے، وزیراعظم / Pakistan vows to punish Reko Diq attackers: PM | category security
+- Alternative headline: PM Shehbaz Sharif vows strict action over Reko Diq attack
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5
-- Supporting coverage: The Express Tribune, Geo News, Geo News, ARY News
-- Keywords: Apple Pay Pakistan, Shaza Fatima, IT ministry, digital payments, tech launch | hashtags: #ApplePay #Pakistan #DigitalPakistan #TechNews
-- Scheduled: Tue 08 Dec, 01:50 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says
+- Supporting coverage: ARY News
+- Keywords: Reko Diq, Shehbaz Sharif, attack, Balochistan, justice, terrorism | hashtags: #RekoDiq #ShehbazSharif #Balochistan #CounterTerrorism #Pakistan
+- Scheduled: Wed 09 Dec, 02:09 AM PKT
 - Caption:
 ```
-Apple Pay has officially launched in Pakistan, marking a major milestone for digital payments in the country.
+Prime Minister Shehbaz Sharif has vowed that his government will pursue all perpetrators and facilitators of the Reko Diq attack.
 
-Apple Pay has officially been launched in Pakistan, according to an announcement by the IT minister. The digital payment service will allow users in the country to conduct secure transactions using their Apple devices.
+Prime Minister Shehbaz Sharif stated that the government will ensure all perpetrators, facilitators, and supporters of the terrorist attack on the Reko Diq mining project in Balochistan are brought to justice. He claimed the assault involved backing from foreign elements.
 
-وزیرِ مملکت برائے انفارمیشن ٹیکنالوجی نے پاکستان میں ایپل پے کی باضابطہ سروس شروع کرنے کا اعلان کر دیا ہے، جس سے ڈیجیٹل ادائیگیوں کو فروغ ملے گا۔
+وزیر اعظم شہباز شریف نے عزم ظاہر کیا ہے کہ حکومت بلوچستان میں ریکوڈک کان کنی کے منصوبے پر حملے میں ملوث تمام افراد اور ان کے سہولت کاروں کو انصاف کے کٹہرے میں لائے گی۔
 
-First reported by The Express Tribune
+First reported by ARY News.
 
-#ApplePay #Pakistan #DigitalPakistan #TechNews
+#RekoDiq #ShehbazSharif #Balochistan #CounterTerrorism #Pakistan
 ```
 
-### Pentagon drafts order to halt US aid to Ukraine if govt shuts down  [NORMAL]
-- Poster: امریکی شٹ ڈاؤن پر یوکرین امداد بند اور فوج کے انخلا کا مسودہ تیار / US may halt Ukraine aid and pull troops on shutdown | category world
-- Alternative headline: Hegseth prepares plans to pull US troops from Europe on shutdown
+### No international guarantor for PTI founder, says Barrister Saif  [NORMAL]
+- Poster: عمران خان کے لیے کوئی بین الاقوامی ضمانت دینے والا نہیں، بیرسٹر سیف / No international guarantor for PTI founder: Barrister Saif | category politics
+- Alternative headline: Barrister Saif highlights lack of guarantors for Imran Khan talks
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5
-- Supporting coverage: BBC World, The Express Tribune
-- Keywords: US aid to Ukraine, Pentagon, Hegseth, government shutdown, US troops Europe | hashtags: #USAid #Ukraine #Pentagon #WorldNews
-- Scheduled: Tue 08 Dec, 02:00 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/no-national-or-international-guarantor-to-ensure-pti-founder-honours-commitments-says-barrister-saif | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/no-national-or-international-guarantor-to-ensure-pti-founder-honours-commitments-says-barrister-saif
+- Supporting coverage: ARY News
+- Keywords: Barrister Saif, PTI, Imran Khan, guarantor, negotiations, politics | hashtags: #BarristerSaif #PTI #ImranKhan #Islamabad #PoliticalTalks
+- Scheduled: Wed 09 Dec, 02:19 AM PKT
 - Caption:
 ```
-Reports indicate a draft order has been prepared to halt US aid to Ukraine and pull troops from Europe during a government shutdown.
+Barrister Saif has stated there is currently no international guarantor to ensure the PTI founder honors political commitments.
 
-Reports reveal that an order has been drafted to halt US aid to Ukraine and withdraw American troops from Europe if a US government shutdown occurs. The contingency measures reflect potential drastic shifts in foreign policy priorities.
+PTI leader Barrister Saif stated that no international guarantor is currently available to ensure that former prime minister Imran Khan would honor commitments made during political negotiations. He noted that the party faces challenges in effective dialogue and bargaining.
 
-رپورٹس کے مطابق امریکی حکومت کی بندش کی صورت میں یوکرین کی امداد روکنے اور یورپ سے امریکی فوجیوں کے انخلا کے لیے ایک حکم نامے کا مسودہ تیار کر لیا گیا ہے۔
+پی ٹی آئی رہنما بیرسٹر سیف نے کہا ہے کہ اس وقت عمران خان کے لیے کوئی بین الاقوامی ضمانت موجود نہیں ہے جو یہ یقین دہانی کرا سکے کہ وہ سیاسی مذاکرات کے دوران کیے گئے وعدوں پر عمل کریں گے۔
 
-First reported by The Express Tribune
+First reported by ARY News.
 
-#USAid #Ukraine #Pentagon #WorldNews
+#BarristerSaif #PTI #ImranKhan #Islamabad #PoliticalTalks
 ```
 
-### Shehbaz assures Albanese of foreign nationals' security in Pakistan  [NORMAL]
-- Poster: شہباز شریف کی آسٹریلوی ہم منصب کو غیر ملکیوں کی سیکیورٹی کی یقین دہانی / Shehbaz assures Albanese of foreign nationals' security | category politics
-- Alternative headline: PM Shehbaz offers condolences to Australian PM over national's death
+### Pakistan and Saudi Arabia agree to deepen oil and LPG cooperation  [NORMAL]
+- Poster: پاکستان اور سعودی عرب کا تیل اور ایل پی جی کے شعبے میں تعاون بڑھانے پر اتفاق / Pakistan, Saudi Arabia to boost oil and LPG cooperation | category economy
+- Alternative headline: Saudi Arabia and Pakistan expand energy sector partnership
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Shehbaz Sharif Anthony Albanese, foreign nationals security, condolences, Pakistan Australia | hashtags: #ShehbazSharif #AnthonyAlbanese #PakistanAustralia #Diplomacy
-- Scheduled: Tue 08 Dec, 02:10 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistan-saudi-arabia-to-deepen-cooperation-in-oil-lpg-sectors | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistan-saudi-arabia-to-deepen-cooperation-in-oil-lpg-sectors
+- Supporting coverage: ARY News
+- Keywords: Saudi Arabia, Pakistan, oil, LPG, energy, cooperation | hashtags: #Pakistan #SaudiArabia #EnergySector #OilAndGas #Economy
+- Scheduled: Wed 09 Dec, 02:29 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif assured Australian counterpart Anthony Albanese of robust security for foreign nationals in Pakistan.
+Pakistan and Saudi Arabia have agreed to strengthen cooperation in the crude oil and liquefied petroleum gas sectors.
 
-Prime Minister Shehbaz Sharif held a conversation with Australian Prime Minister Anthony Albanese, offering condolences over the death of an Australian national and assuring him of comprehensive security measures for all foreign nationals in Pakistan.
+Pakistan and Saudi Arabia have agreed to expand strategic cooperation in the crude oil and LPG sectors. The understanding was reached during a virtual meeting between Pakistan's Petroleum Minister Ali Pervaiz Malik and Saudi Assistant Minister of Energy Muhammad bin Abdulrahman Al-Ibrahim.
 
-وزیراعظم شہباز شریف نے آسٹریلوی ہم منصب انتھونی البانی سے گفتگو کرتے ہوئے ایک آسٹریلوی شہری کی ہلاکت پر تعزیت کا اظہار کیا اور پاکستان میں غیر ملکیوں کی مکمل سیکیورٹی کی یقین دہانی کرائی۔
+پاکستان اور سعودی عرب نے خام تیل اور مائع پیٹرولیم گیس (ایل پی جی) کے شعبوں میں باہمی تعاون کو مزید مضبوط بنانے پر اتفاق کیا ہے۔ یہ فیصلہ دونوں ملکوں کے وزراء کے درمیان مجازی ملاقات میں ہوا۔
 
-First reported by Dawn
+First reported by ARY News.
 
-#ShehbazSharif #AnthonyAlbanese #PakistanAustralia #Diplomacy
+#Pakistan #SaudiArabia #EnergySector #OilAndGas #Economy
 ```
 
-- Indian outlets blocked this run: 13 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -265,25 +266,31 @@ First reported by Dawn
 - [published] normal | Safety of foreign nationals is Pakistan’s top priority, Dar tells Cana | Mon 07 Dec, 02:47 PM PKT
 - [published] promo | [YouTube] GOVERNMENT LOGIC EXPOSED! MOHSIN NAQVI, ATTA TARAR & BUGTI K | Tue 08 Dec, 04:24 AM PKT
 - [published] promo | [YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT  | Tue 08 Dec, 04:24 AM PKT
-- [queued] promo | [YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S | Tue 08 Dec, 04:24 AM PKT
-- [queued] normal | Federal cabinet approves two-month extension of KP governor’s rule | Tue 08 Dec, 01:30 PM PKT
-- [queued] normal | LHC directs Pemra to decide petition on Dar-e-Nijaat ban | Tue 08 Dec, 01:40 PM PKT
-- [queued] normal | Apple Pay officially launches in Pakistan, announces IT minister | Tue 08 Dec, 01:50 PM PKT
-- [queued] normal | Pentagon drafts order to halt US aid to Ukraine if govt shuts down | Tue 08 Dec, 02:00 PM PKT
-- [queued] normal | Shehbaz assures Albanese of foreign nationals' security in Pakistan | Tue 08 Dec, 02:10 PM PKT
+- [published] promo | [YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S | Tue 08 Dec, 04:24 AM PKT
+- [queued] promo | [YouTube] Big Offer to Imran Khan’s Sisters? | Wed 09 Dec, 01:49 AM PKT
+- [queued] promo | [YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION? | Wed 09 Dec, 01:49 AM PKT
+- [queued] promo | [YouTube] PPP KI ASLI AUQAT EXPOSED! WHO IS TRAPPING IMRAN KHAN IN THE | Wed 09 Dec, 01:49 AM PKT
+- [queued] promo | [YouTube] BILAWAL’S HYPOCRISY EXPOSED! PPP AND PML-N ON THE SAME PAGE? | Wed 09 Dec, 01:49 AM PKT
+- [queued] normal | No immediate release for PTI founder, says Barrister Saif | Wed 09 Dec, 01:49 AM PKT
+- [failed] normal | Pakistan wins gold at Special Olympics Asia-Pacific 3x3 Basketball | Wed 09 Dec, 01:59 AM PKT
+- [queued] normal | Pakistan vows to bring Reko Diq attack perpetrators to justice | Wed 09 Dec, 02:09 AM PKT
+- [queued] normal | No international guarantor for PTI founder, says Barrister Saif | Wed 09 Dec, 02:19 AM PKT
+- [queued] normal | Pakistan and Saudi Arabia agree to deepen oil and LPG cooperation | Wed 09 Dec, 02:29 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT & POLITICAL POWER GAME'.
+- Published '[YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S REAL TEST'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 17020 | output tokens: 6809
-- Errors: 3
+- Calls: 7 | prompt tokens: 8142 | output tokens: 3793
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting value: line 62 column 28 (char 2529)
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

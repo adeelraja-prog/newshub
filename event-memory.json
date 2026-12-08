@@ -243886,7 +243886,1382 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a61692f76d65b466d5ab20f6",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:22:12+00:00",
+      "last_update": "2026-12-08T20:22:12+00:00",
+      "event": "Pakistan wins gold at Special Olympics Asia-Pacific 3×3 Basketball Championship",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asia",
+        "basketball",
+        "championship",
+        "gold",
+        "olympics",
+        "pacific",
+        "pakistan",
+        "special",
+        "wins"
+      ],
+      "source_excerpt": "Pakistan wins gold at Special Olympics Asia-Pacific 3×3 Basketball Championship",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship",
+          "published_at": "2026-12-08T20:22:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship",
+        "publisher_url": "https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "944234554afe6c5fa6c32942",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:19:28+00:00",
+      "last_update": "2026-12-08T20:19:28+00:00",
+      "event": "No immediate possibility of founder PTI release, Says Barrister Saif",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barrister",
+        "founder",
+        "immediate",
+        "possibility",
+        "pti",
+        "release",
+        "saif",
+        "says"
+      ],
+      "source_excerpt": "No immediate possibility of founder PTI release, Says Barrister Saif",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/no-immediate-possibility-of-founder-pti-release-says-barrister-saif",
+          "published_at": "2026-12-08T20:19:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/no-immediate-possibility-of-founder-pti-release-says-barrister-saif",
+        "publisher_url": "https://arynews.tv/no-immediate-possibility-of-founder-pti-release-says-barrister-saif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "334c37f003a267dae242f8e1",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:47:02+00:00",
+      "last_update": "2026-12-08T19:47:02+00:00",
+      "event": "Pakistan vows to bring Reko Diq attack perpetrators to justice",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "bring",
+        "diq",
+        "justice",
+        "pakistan",
+        "perpetrators",
+        "reko",
+        "vows"
+      ],
+      "source_excerpt": "Pakistan vows to bring Reko Diq attack perpetrators to justice",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says",
+          "published_at": "2026-12-08T19:47:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says",
+        "publisher_url": "https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "234bc93868f98fb268f834b8",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:35:36+00:00",
+      "last_update": "2026-12-08T19:35:36+00:00",
+      "event": "No national or international guarantor to ensure PTI founder honours commitments, says Barrister Saif",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barrister",
+        "commitments",
+        "ensure",
+        "founder",
+        "guarantor",
+        "honours",
+        "international",
+        "national",
+        "pti",
+        "saif",
+        "says"
+      ],
+      "source_excerpt": "No national or international guarantor to ensure PTI founder honours commitments, says Barrister Saif",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/no-national-or-international-guarantor-to-ensure-pti-founder-honours-commitments-says-barrister-saif",
+          "published_at": "2026-12-08T19:35:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/no-national-or-international-guarantor-to-ensure-pti-founder-honours-commitments-says-barrister-saif",
+        "publisher_url": "https://arynews.tv/no-national-or-international-guarantor-to-ensure-pti-founder-honours-commitments-says-barrister-saif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac4add5e933e53c4a273173f",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:11:21+00:00",
+      "last_update": "2026-12-08T19:11:21+00:00",
+      "event": "Pakistan, Saudi Arabia to deepen cooperation in oil, LPG sectors",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "cooperation",
+        "deepen",
+        "lpg",
+        "oil",
+        "pakistan",
+        "saudi",
+        "sectors"
+      ],
+      "source_excerpt": "Pakistan, Saudi Arabia to deepen cooperation in oil, LPG sectors",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-saudi-arabia-to-deepen-cooperation-in-oil-lpg-sectors",
+          "published_at": "2026-12-08T19:11:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-saudi-arabia-to-deepen-cooperation-in-oil-lpg-sectors",
+        "publisher_url": "https://arynews.tv/pakistan-saudi-arabia-to-deepen-cooperation-in-oil-lpg-sectors",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "75262b793dc116bb019cfb78",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:06:00+00:00",
+      "last_update": "2026-12-08T19:06:00+00:00",
+      "event": "Pakistan grants final two-day extension for Hajj 2027 dues",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "day",
+        "dues",
+        "extension",
+        "final",
+        "for",
+        "grants",
+        "hajj",
+        "pakistan",
+        "two"
+      ],
+      "source_excerpt": "Pakistan grants final two-day extension for Hajj 2027 dues",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-grants-final-two-day-extension-for-hajj-2027-dues",
+          "published_at": "2026-12-08T19:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-grants-final-two-day-extension-for-hajj-2027-dues",
+        "publisher_url": "https://arynews.tv/pakistan-grants-final-two-day-extension-for-hajj-2027-dues",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b042a517aa8c117a65cbe87e",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:07:30+00:00",
+      "last_update": "2026-12-08T19:07:30+00:00",
+      "event": "PTI divided over 28th amendment as Salman Raja says Imran Khan sidelined",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "28th",
+        "amendment",
+        "divided",
+        "imran",
+        "khan",
+        "over",
+        "pti",
+        "raja",
+        "salman",
+        "samaa",
+        "says",
+        "sidelined"
+      ],
+      "source_excerpt": "PTI divided over 28th amendment as Salman Raja says Imran Khan sidelined samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeV9MeUJuREhPcUc4bU5fMFFCNUZ4YWF3ZUswSmpHaTl0cTNlanc2aTZHSDc4MTNpbmEtY1NNeUxudWNoX1RrX1BTTUhJcXdzR3diTjVKTEQ3bjhWeHFxSXdBT0g5eW5jTDFQcVdhcFBOUjlzNER0Q0QxQk4zNmY3N0dDSUo2UlR0MFBJV19ZN24xX0ZIbkE0RU81bmJOR25oTk5XV1NXWEhLWGNLNW1iMENoU24zS18xemc?oc=5",
+          "published_at": "2026-12-08T19:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeV9MeUJuREhPcUc4bU5fMFFCNUZ4YWF3ZUswSmpHaTl0cTNlanc2aTZHSDc4MTNpbmEtY1NNeUxudWNoX1RrX1BTTUhJcXdzR3diTjVKTEQ3bjhWeHFxSXdBT0g5eW5jTDFQcVdhcFBOUjlzNER0Q0QxQk4zNmY3N0dDSUo2UlR0MFBJV19ZN24xX0ZIbkE0RU81bmJOR25oTk5XV1NXWEhLWGNLNW1iMENoU24zS18xemc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "63d8983d2509c583b39a6db8",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:40:59+00:00",
+      "last_update": "2026-12-08T19:40:59+00:00",
+      "event": "Sanaullah warns of Governor's Rule in Balochistan over lack of cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "cooperation",
+        "governor",
+        "lack",
+        "over",
+        "rule",
+        "samaa",
+        "sanaullah",
+        "warns"
+      ],
+      "source_excerpt": "Sanaullah warns of Governor's Rule in Balochistan over lack of cooperation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZRMUl6Nlk0N0lDcUhSSjJteER4R2ZmUU8yalZIU3V3QVdMZ1c4QUJhSElBN2dCOUFhYUdIeGh0SWJVMVZMd3RUUkVFOHRNTUR0cG9iQzNOOC1PLW9ENmN6cjFvM0c4eE9NVy1nTFhTOUxoRF9qNWhKVENVRWR1NE9EaFNoZTBBN3VSUEhRSVdmbXFHZmx0Wk5LVFdKemoxUEJkUTlubzVjWmRXbmxYWkhtQ3RfR3g2LU5Ceg?oc=5",
+          "published_at": "2026-12-08T19:40:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZRMUl6Nlk0N0lDcUhSSjJteER4R2ZmUU8yalZIU3V3QVdMZ1c4QUJhSElBN2dCOUFhYUdIeGh0SWJVMVZMd3RUUkVFOHRNTUR0cG9iQzNOOC1PLW9ENmN6cjFvM0c4eE9NVy1nTFhTOUxoRF9qNWhKVENVRWR1NE9EaFNoZTBBN3VSUEhRSVdmbXFHZmx0Wk5LVFdKemoxUEJkUTlubzVjWmRXbmxYWkhtQ3RfR3g2LU5Ceg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d412025510bb28ad96c37e6",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:41:34+00:00",
+      "last_update": "2026-12-08T18:41:34+00:00",
+      "event": "Ahsan Iqbal orders export roadmap to raise Pakistan’s exports above $100bn",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100bn",
+        "above",
+        "ahsan",
+        "export",
+        "exports",
+        "iqbal",
+        "orders",
+        "pakistan",
+        "raise",
+        "roadmap",
+        "samaa"
+      ],
+      "source_excerpt": "Ahsan Iqbal orders export roadmap to raise Pakistan’s exports above $100bn samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZVNaalMtSFpKVE9LbWFQQUtLS25UcVdyMURFQ1hKSGJuelNxUTQ3aWJiLVBfN1F3MDBlMGpzUUZqOFBSemhSdkhXZTduUktiWVYtYUY3cmhDaUZJY3JQbGFWTnJyTzVwNjJ2MWpKX2pIOXB2WmJ1dnF1dVM3Q2hLNUw3VnJIT2RLRmFoRFg2NEpsb3VmV0ZxRHRIT2F3bHQ2RkI5ajhSYVVkVWhrUWRuZlZobmx3TDBVSGxj?oc=5",
+          "published_at": "2026-12-08T18:41:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZVNaalMtSFpKVE9LbWFQQUtLS25UcVdyMURFQ1hKSGJuelNxUTQ3aWJiLVBfN1F3MDBlMGpzUUZqOFBSemhSdkhXZTduUktiWVYtYUY3cmhDaUZJY3JQbGFWTnJyTzVwNjJ2MWpKX2pIOXB2WmJ1dnF1dVM3Q2hLNUw3VnJIT2RLRmFoRFg2NEpsb3VmV0ZxRHRIT2F3bHQ2RkI5ajhSYVVkVWhrUWRuZlZobmx3TDBVSGxj?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "377b526c4a760c49e796f050",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:52:05+00:00",
+      "last_update": "2026-12-08T18:52:05+00:00",
+      "event": "Capital Talk | Hamid Mir | 8th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8th",
+        "capital",
+        "december",
+        "geo",
+        "hamid",
+        "mir",
+        "news",
+        "talk"
+      ],
+      "source_excerpt": "Capital Talk | Hamid Mir | 8th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGpUOEttdVNoNF9CQlNzNVRXQm1Fc1ZfLUI4TUk2dkhTSnItYm9YOGpnam5wdzJteXdpTFlJSmhVdmpZWUY3eDA0R3kxSXFIbDF2Ukt2eklvajVMTllCTkUydUZtTGJDOU9kZkFnVmtVRzBoVkNjdDBzc3hQZFpLWTdOOFpwcDVMU1dQbkZB?oc=5",
+          "published_at": "2026-12-08T18:52:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGpUOEttdVNoNF9CQlNzNVRXQm1Fc1ZfLUI4TUk2dkhTSnItYm9YOGpnam5wdzJteXdpTFlJSmhVdmpZWUY3eDA0R3kxSXFIbDF2Ukt2eklvajVMTllCTkUydUZtTGJDOU9kZkFnVmtVRzBoVkNjdDBzc3hQZFpLWTdOOFpwcDVMU1dQbkZB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "328864f99378f129ba6a058c",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:37:15+00:00",
+      "last_update": "2026-12-08T19:37:15+00:00",
+      "event": "Saarc marks 42nd Charter Day in Dhaka, calls for regional cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "42nd",
+        "calls",
+        "charter",
+        "cooperation",
+        "day",
+        "dhaka",
+        "for",
+        "marks",
+        "regional",
+        "saarc",
+        "samaa"
+      ],
+      "source_excerpt": "Saarc marks 42nd Charter Day in Dhaka, calls for regional cooperation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDF5eFBBb1FVUUc4d0JtZVo4a0xFSk1UOVhEeTB3c1Q5Z2t3TnlKUTZUVTc0QlNfclhkekJBdUVNa1JGUnVxRUdSUmRwbEFpYmhuX1JHQUNCWnEyTWZ1OGpQeXRrNlRMTWdEaWlSTFVFTzc0M3EzOWJYanpDYkgwWHJicGJUZ3JjSjdTalhNaDRHVEtkcF9DQXpGMHdGNEpIYXhpRHVlMDNWVnBSOTlHMHVKYmw?oc=5",
+          "published_at": "2026-12-08T19:37:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDF5eFBBb1FVUUc4d0JtZVo4a0xFSk1UOVhEeTB3c1Q5Z2t3TnlKUTZUVTc0QlNfclhkekJBdUVNa1JGUnVxRUdSUmRwbEFpYmhuX1JHQUNCWnEyTWZ1OGpQeXRrNlRMTWdEaWlSTFVFTzc0M3EzOWJYanpDYkgwWHJicGJUZ3JjSjdTalhNaDRHVEtkcF9DQXpGMHdGNEpIYXhpRHVlMDNWVnBSOTlHMHVKYmw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4d96ba8d2623e6a44ce3864",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:41:15+00:00",
+      "last_update": "2026-12-08T19:41:15+00:00",
+      "event": "Iran warns US of intense attacks if new war imposed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "imposed",
+        "intense",
+        "iran",
+        "new",
+        "samaa",
+        "war",
+        "warns"
+      ],
+      "source_excerpt": "Iran warns US of intense attacks if new war imposed samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM3hORnVsblljRHhNaEd3aXR6U3JtcWxZX1JpSW42ZVp3X2NENnM3NzlRUjJocnBYeEx1UVB1Zk1ERkZkRi1TVUVrRDhzR3lyeWd1YVV1anRpMjNnSTlTSnpKbzhERmZkZE5UMkZFbWlDeFRxWk0yd3Nmd29TRGI3Tm53VFI2T0VtQVpR?oc=5",
+          "published_at": "2026-12-08T19:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM3hORnVsblljRHhNaEd3aXR6U3JtcWxZX1JpSW42ZVp3X2NENnM3NzlRUjJocnBYeEx1UVB1Zk1ERkZkRi1TVUVrRDhzR3lyeWd1YVV1anRpMjNnSTlTSnpKbzhERmZkZE5UMkZFbWlDeFRxWk0yd3Nmd29TRGI3Tm53VFI2T0VtQVpR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee8dec2be87cca87819f513a",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:01:52+00:00",
+      "last_update": "2026-12-08T19:01:52+00:00",
+      "event": "WATCH: US fighter jet is refuelled during patrol over Middle East",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "during",
+        "east",
+        "fighter",
+        "jet",
+        "middle",
+        "over",
+        "patrol",
+        "refuelled",
+        "watch"
+      ],
+      "source_excerpt": "WATCH: US fighter jet is refuelled during patrol over Middle East Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0JydEhUZjhKWW9ndnNmSENVRDFxR1NSRU5PSUJoTWVyMEhoM0M0eEM1R2VpVlBrUU9pbVlYRXZubkRlNVN5Yk94Y3hrRWZDOHZyZFZ6ODdjbmxCOU5kYS1uWW9CX2VkSmFkVmJCY2JvQ3BKb2VMRDZIaDhJbnM2a1drTGZ1b1FCSVI1T2RLRUFvOXZLTTNEempVMW5nNUU?oc=5",
+          "published_at": "2026-12-08T19:01:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0JydEhUZjhKWW9ndnNmSENVRDFxR1NSRU5PSUJoTWVyMEhoM0M0eEM1R2VpVlBrUU9pbVlYRXZubkRlNVN5Yk94Y3hrRWZDOHZyZFZ6ODdjbmxCOU5kYS1uWW9CX2VkSmFkVmJCY2JvQ3BKb2VMRDZIaDhJbnM2a1drTGZ1b1FCSVI1T2RLRUFvOXZLTTNEempVMW5nNUU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f254382aebb6bf090d51734",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:41:00+00:00",
+      "last_update": "2026-12-08T20:41:00+00:00",
+      "event": "Reese Witherspoon reveals anti-ageing secret",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ageing",
+        "anti",
+        "asked",
+        "closely",
+        "december",
+        "doesn",
+        "episode",
+        "examine",
+        "face",
+        "great",
+        "had",
+        "her",
+        "host",
+        "how",
+        "just",
+        "looks",
+        "mary",
+        "podcast",
+        "reese",
+        "reveals",
+        "says",
+        "secret",
+        "she",
+        "the",
+        "there",
+        "very",
+        "whether",
+        "witherspoon"
+      ],
+      "source_excerpt": "Reese Witherspoon reveals anti-ageing secret Reese Witherspoon says there is no great secret to how she looks at 50, she just doesn't examine her face very closely. Asked on the 8 December episode of the SHE MD Podcast whether she had an anti-ageing secret, after co-host Mary...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694351-reese-witherspoon-reveals-anti-ageing-secret",
+          "published_at": "2026-12-08T20:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694351-reese-witherspoon-reveals-anti-ageing-secret",
+        "publisher_url": "https://www.geo.tv/latest/694351-reese-witherspoon-reveals-anti-ageing-secret",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0e39409208f2240a34e8645",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:21:00+00:00",
+      "last_update": "2026-12-08T20:21:00+00:00",
+      "event": "Britney Spears posts cryptic Justin Bieber photo on social media",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "alien",
+        "alongside",
+        "and",
+        "are",
+        "babies",
+        "bieber",
+        "boyfriend",
+        "britney",
+        "caption",
+        "cryptic",
+        "for",
+        "guitar",
+        "guitars",
+        "has",
+        "her",
+        "holding",
+        "justin",
+        "like",
+        "media",
+        "photo",
+        "photograph",
+        "play",
+        "post",
+        "posted",
+        "posts",
+        "she",
+        "sing",
+        "social",
+        "spears",
+        "used",
+        "who",
+        "wrote"
+      ],
+      "source_excerpt": "Britney Spears posts cryptic Justin Bieber photo on social media Britney Spears has posted a photograph of Justin Bieber holding a guitar, alongside a caption about an ex-boyfriend who used to play and sing for her. \"Guitars to me are like alien babies!!!\" she wrote, in a post...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694349-britney-spears-posts-cryptic-justin-bieber-photo",
+          "published_at": "2026-12-08T20:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694349-britney-spears-posts-cryptic-justin-bieber-photo",
+        "publisher_url": "https://www.geo.tv/latest/694349-britney-spears-posts-cryptic-justin-bieber-photo",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9eed7078286b545f529d204",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:05:00+00:00",
+      "last_update": "2026-12-08T20:05:00+00:00",
+      "event": "Andrew Garfield tells Jesse Eisenberg to 'name' Hollywood bullies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actors",
+        "and",
+        "andrew",
+        "bullied",
+        "bullies",
+        "chat",
+        "cnn",
+        "during",
+        "eisenberg",
+        "film",
+        "for",
+        "garfield",
+        "had",
+        "have",
+        "hollywood",
+        "jesse",
+        "joint",
+        "name",
+        "one",
+        "people",
+        "pressed",
+        "said",
+        "series",
+        "sets",
+        "tells",
+        "the",
+        "two",
+        "variety",
+        "where",
+        "who"
+      ],
+      "source_excerpt": "Andrew Garfield tells Jesse Eisenberg to 'name' Hollywood bullies Andrew Garfield pressed Jesse Eisenberg to name the actors who have bullied people on film sets. During a joint chat for Variety and CNN's Actors on Actors series. Eisenberg had said he'd \"had one or two where...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694348-andrew-garfield-tells-jesse-eisenberg-to-name-hollywood-bullies",
+          "published_at": "2026-12-08T20:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694348-andrew-garfield-tells-jesse-eisenberg-to-name-hollywood-bullies",
+        "publisher_url": "https://www.geo.tv/latest/694348-andrew-garfield-tells-jesse-eisenberg-to-name-hollywood-bullies",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ddcdde74b5111354ef5883b",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:59:23+00:00",
+      "last_update": "2026-12-08T19:59:23+00:00",
+      "event": "Algeria’s Mustapha Berraf becomes first African elected ANOC president",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "african",
+        "algeria",
+        "anoc",
+        "becomes",
+        "berraf",
+        "elected",
+        "first",
+        "mustapha",
+        "president"
+      ],
+      "source_excerpt": "Algeria’s Mustapha Berraf becomes first African elected ANOC president",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/algerias-mustapha-berraf-becomes-first-african-elected-anoc-president",
+          "published_at": "2026-12-08T19:59:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/algerias-mustapha-berraf-becomes-first-african-elected-anoc-president",
+        "publisher_url": "https://arynews.tv/algerias-mustapha-berraf-becomes-first-african-elected-anoc-president",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f449fc57fb90e6b8682c23b2",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:33:30+00:00",
+      "last_update": "2026-12-08T19:33:30+00:00",
+      "event": "Al Nassr rises to fourth with victory over Al Gharafa",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fourth",
+        "gharafa",
+        "nassr",
+        "over",
+        "rises",
+        "victory",
+        "with"
+      ],
+      "source_excerpt": "Al Nassr rises to fourth with victory over Al Gharafa",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/al-nassr-rises-to-fourth-with-victory-over-al-gharafa",
+          "published_at": "2026-12-08T19:33:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/al-nassr-rises-to-fourth-with-victory-over-al-gharafa",
+        "publisher_url": "https://arynews.tv/al-nassr-rises-to-fourth-with-victory-over-al-gharafa",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7c193e8966ed139b64e4bf15",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:31:04+00:00",
+      "last_update": "2026-12-08T19:31:04+00:00",
+      "event": "Saudi women’s basketball team makes history with gulf gold and Asia Cup berth",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "asia",
+        "basketball",
+        "berth",
+        "cup",
+        "gold",
+        "gulf",
+        "history",
+        "makes",
+        "saudi",
+        "team",
+        "with",
+        "women"
+      ],
+      "source_excerpt": "Saudi women’s basketball team makes history with gulf gold and Asia Cup berth",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/saudi-womens-basketball-team-makes-history-with-gulf-gold-and-asia-cup-berth",
+          "published_at": "2026-12-08T19:31:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/saudi-womens-basketball-team-makes-history-with-gulf-gold-and-asia-cup-berth",
+        "publisher_url": "https://arynews.tv/saudi-womens-basketball-team-makes-history-with-gulf-gold-and-asia-cup-berth",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ff1a656bfbed9ab6186c0d1",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T19:29:15+00:00",
+      "last_update": "2026-12-08T19:29:15+00:00",
+      "event": "Governor’s rule in KP extended by two months, Says Tariq Fazal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "extended",
+        "fazal",
+        "governor",
+        "months",
+        "rule",
+        "says",
+        "tariq",
+        "two"
+      ],
+      "source_excerpt": "Governor’s rule in KP extended by two months, Says Tariq Fazal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/governors-rule-in-kp-extended-by-two-months-says-tariq-fazal",
+          "published_at": "2026-12-08T19:29:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/governors-rule-in-kp-extended-by-two-months-says-tariq-fazal",
+        "publisher_url": "https://arynews.tv/governors-rule-in-kp-extended-by-two-months-says-tariq-fazal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "420e10dd8c583f110441f61e",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:57:21+00:00",
+      "last_update": "2026-12-08T18:57:21+00:00",
+      "event": "Car transfer becomes costlier as new fees announced",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announced",
+        "becomes",
+        "car",
+        "costlier",
+        "fees",
+        "new",
+        "transfer"
+      ],
+      "source_excerpt": "Car transfer becomes costlier as new fees announced",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/car-transfer-becomes-costlier-as-new-fees-announced",
+          "published_at": "2026-12-08T18:57:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/car-transfer-becomes-costlier-as-new-fees-announced",
+        "publisher_url": "https://arynews.tv/car-transfer-becomes-costlier-as-new-fees-announced",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "95eec1957a070d0e754b4fc9",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:33:08+00:00",
+      "last_update": "2026-12-08T20:33:08+00:00",
+      "event": "Bilawal reiterates offer to end governor's rule if opposition takes responsibility for KP security",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "end",
+        "for",
+        "geo",
+        "governor",
+        "news",
+        "offer",
+        "opposition",
+        "reiterates",
+        "responsibility",
+        "rule",
+        "security",
+        "takes"
+      ],
+      "source_excerpt": "Bilawal reiterates offer to end governor's rule if opposition takes responsibility for KP security Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLUNlazVVVkxsRDVmWWhIZ0NTTXk1YTA5c2hKM3h4Q1hrb2tUMjNQT3RhSjBwWHUxYTNBN0F2VjlPTXF2bHpSM1NUREVYMXZKWkhPWTFuUmM0VlBYbk9maXpFbkhLOFA1LWlTeG5tOXhtZmpRZXVFQXowaHpocS1qMWNhQ09iM09yeUVTak9IUnBFRXp5aWx4TV9uQ3VhWUhtQnNodWhfanhmR192VkxnempSZ2NKNWlvdGNsMDlDSXdHQ1l0Z1lab09R?oc=5",
+          "published_at": "2026-12-08T20:33:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLUNlazVVVkxsRDVmWWhIZ0NTTXk1YTA5c2hKM3h4Q1hrb2tUMjNQT3RhSjBwWHUxYTNBN0F2VjlPTXF2bHpSM1NUREVYMXZKWkhPWTFuUmM0VlBYbk9maXpFbkhLOFA1LWlTeG5tOXhtZmpRZXVFQXowaHpocS1qMWNhQ09iM09yeUVTak9IUnBFRXp5aWx4TV9uQ3VhWUhtQnNodWhfanhmR192VkxnempSZ2NKNWlvdGNsMDlDSXdHQ1l0Z1lab09R?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8534aaffd6f0985b500fcfa",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:34:24+00:00",
+      "last_update": "2026-12-08T20:34:24+00:00",
+      "event": "Aaj Shahzeb Khanzada Kay Sath | 8th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8th",
+        "aaj",
+        "december",
+        "geo",
+        "kay",
+        "khanzada",
+        "news",
+        "sath",
+        "shahzeb"
+      ],
+      "source_excerpt": "Aaj Shahzeb Khanzada Kay Sath | 8th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1NiTkE1UTVUelJIVFYtcW5lUjdEbHJjbGtpVFViR09kak5rOUF5QUxuTVh5UkUxd1p6T1ZBdnQycnhFckxXSFE2cFY4S0d1MmtodFVmOTRMb0h2MGtfMFE4RXZpQXJrLUJydWIzaGhmd0hwQjBrWHo2XzR6c0lPbHJjUEVkbXY0dloxZ2E5X1IxbFg0RnowV0xaVUN1dGFCUXRySVdNd3FhemJuU2lF?oc=5",
+          "published_at": "2026-12-08T20:34:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1NiTkE1UTVUelJIVFYtcW5lUjdEbHJjbGtpVFViR09kak5rOUF5QUxuTVh5UkUxd1p6T1ZBdnQycnhFckxXSFE2cFY4S0d1MmtodFVmOTRMb0h2MGtfMFE4RXZpQXJrLUJydWIzaGhmd0hwQjBrWHo2XzR6c0lPbHJjUEVkbXY0dloxZ2E5X1IxbFg0RnowV0xaVUN1dGFCUXRySVdNd3FhemJuU2lF?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "be74e90b24d6a3304e4567e6",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T20:15:00+00:00",
+      "last_update": "2026-12-08T20:15:00+00:00",
+      "event": "Space Diplomacy 2.0",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "diplomacy",
+        "express",
+        "space",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Space Diplomacy 2.0 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTTN1a0ZIbV9VQjNGSnRYUm1faHJlLTZrR1lBVFpFM3ZiS2hxSW1CaEZYYkRGQTVPbUdaU1dqS3BicnNNQVZ0WUpmNjdjRnhLUG5OMk54R01IcDVWNVNaQTlxZjNJZ9IBbkFVX3lxTE8zb3FVZ3pTR2x3SWp2eTQyZkxPVktZeU5vTElxRFVWcGY1N0h4VDBTeHlMMUdHSEViZ19pblYwZUZiam5aQVY4R3otbTZIV1lTNWt2bGw5cU1nTkNzeldSTE1wVzkyTWtXeHc3M1ZR?oc=5",
+          "published_at": "2026-12-08T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTTN1a0ZIbV9VQjNGSnRYUm1faHJlLTZrR1lBVFpFM3ZiS2hxSW1CaEZYYkRGQTVPbUdaU1dqS3BicnNNQVZ0WUpmNjdjRnhLUG5OMk54R01IcDVWNVNaQTlxZjNJZ9IBbkFVX3lxTE8zb3FVZ3pTR2x3SWp2eTQyZkxPVktZeU5vTElxRFVWcGY1N0h4VDBTeHlMMUdHSEViZ19pblYwZUZiam5aQVY4R3otbTZIV1lTNWt2bGw5cU1nTkNzeldSTE1wVzkyTWtXeHc3M1ZR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2023afaa4ec4324a8e9861c1",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:26:46+00:00",
+      "last_update": "2026-12-08T18:26:46+00:00",
+      "event": "Oil prices hold near two-week low as economic worries weigh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "economic",
+        "hold",
+        "low",
+        "near",
+        "oil",
+        "prices",
+        "two",
+        "week",
+        "weigh",
+        "worries"
+      ],
+      "source_excerpt": "Oil prices hold near two-week low as economic worries weigh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkdVVjRwckwxSVQzMVU0Q243SFFzRTFHUldVLUgzcG5Uc3RFSEV5eHZMLTBJTnVBZW1hNWhhX290ZW1kdzRreE8tcnl5WHhjdnRPSVRnYlVzb241WWtUVWxaVXhzQ2dhR2VLbG82Q1dkbzJJSldvTHVNTlk0MkFScEJOUnRwQU9vbVFySFNmWU14aGJRZG45OA?oc=5",
+          "published_at": "2026-12-08T18:26:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkdVVjRwckwxSVQzMVU0Q243SFFzRTFHUldVLUgzcG5Uc3RFSEV5eHZMLTBJTnVBZW1hNWhhX290ZW1kdzRreE8tcnl5WHhjdnRPSVRnYlVzb241WWtUVWxaVXhzQ2dhR2VLbG82Q1dkbzJJSldvTHVNTlk0MkFScEJOUnRwQU9vbVFySFNmWU14aGJRZG45OA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1dbee1e62dc291eda99aeb48",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:25:43+00:00",
+      "last_update": "2026-12-08T18:25:43+00:00",
+      "event": "Samsung tests 5,900 mAh battery for Galaxy S28 lineup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "900",
+        "battery",
+        "for",
+        "galaxy",
+        "lineup",
+        "mah",
+        "s28",
+        "samsung",
+        "tests"
+      ],
+      "source_excerpt": "Samsung tests 5,900 mAh battery for Galaxy S28 lineup",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/samsung-tests-5900-mah-battery-for-galaxy-s28-lineup",
+          "published_at": "2026-12-08T18:25:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/samsung-tests-5900-mah-battery-for-galaxy-s28-lineup",
+        "publisher_url": "https://arynews.tv/samsung-tests-5900-mah-battery-for-galaxy-s28-lineup",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "abdd60141e9e796919d8708f",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:12:32+00:00",
+      "last_update": "2026-12-08T18:12:32+00:00",
+      "event": "Bessent threatens Iran with devastating response over attacks on US forces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "bessent",
+        "devastating",
+        "forces",
+        "iran",
+        "over",
+        "response",
+        "samaa",
+        "threatens",
+        "with"
+      ],
+      "source_excerpt": "Bessent threatens Iran with devastating response over attacks on US forces samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHNHTEtnSTN3MjVubUVfVjQ3Y3JsLTZZTnRabld3MVpCcFFEMUpWdTc3U0pnZ2k2ZTVyWXBEYTczQ3YzQkJ5cmNWWWtwSXF4VmRyZndORWxPb2JLNC15TUY2WWRNWldBZF95blFFSXZVeVl5MTB1UkFYX2J5Sy1ta2NLaV9tSDNwOVhVWU90NXUzbTBzVW12T0VCZHhmWWF1N0RwdVBXVzFUZw?oc=5",
+          "published_at": "2026-12-08T18:12:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHNHTEtnSTN3MjVubUVfVjQ3Y3JsLTZZTnRabld3MVpCcFFEMUpWdTc3U0pnZ2k2ZTVyWXBEYTczQ3YzQkJ5cmNWWWtwSXF4VmRyZndORWxPb2JLNC15TUY2WWRNWldBZF95blFFSXZVeVl5MTB1UkFYX2J5Sy1ta2NLaV9tSDNwOVhVWU90NXUzbTBzVW12T0VCZHhmWWF1N0RwdVBXVzFUZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e40f115317012ef25fe6d53",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:06:21+00:00",
+      "last_update": "2026-12-08T18:06:21+00:00",
+      "event": "KP police salaries to exceed those in other provinces: Kundi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exceed",
+        "kundi",
+        "other",
+        "police",
+        "provinces",
+        "salaries",
+        "samaa",
+        "those"
+      ],
+      "source_excerpt": "KP police salaries to exceed those in other provinces: Kundi samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZENTU292ZEV1bXpGRmdkNUwzZzU1cHptVDRQTW8ycFk3cUNfQlZfMUtzeVhMNXJWSV9ESWFtRHd1S2pjTTg5alVOYWdMRTdBNmtSbXFEUlRjdDh4a1RnVVpxVlp0R1Jtc1MzWDRQcGNsbjZyVGRQVnZaWHlZVnZNMnhxQTJiTi1HNC1DZVFCSU94Y0NPZUxjVkV5OEFKMV9RbVlOSjZ6eTA?oc=5",
+          "published_at": "2026-12-08T18:06:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZENTU292ZEV1bXpGRmdkNUwzZzU1cHptVDRQTW8ycFk3cUNfQlZfMUtzeVhMNXJWSV9ESWFtRHd1S2pjTTg5alVOYWdMRTdBNmtSbXFEUlRjdDh4a1RnVVpxVlp0R1Jtc1MzWDRQcGNsbjZyVGRQVnZaWHlZVnZNMnhxQTJiTi1HNC1DZVFCSU94Y0NPZUxjVkV5OEFKMV9RbVlOSjZ6eTA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb2a711c33ff0db815cac9e2",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T18:02:13+00:00",
+      "last_update": "2026-12-08T18:02:13+00:00",
+      "event": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "able",
+        "africa",
+        "african",
+        "and",
+        "assault",
+        "attack",
+        "barrick",
+        "been",
+        "brother",
+        "but",
+        "chain",
+        "copper",
+        "deadly",
+        "diq",
+        "during",
+        "enslin",
+        "explosions",
+        "family",
+        "gold",
+        "gunfire",
+        "had",
+        "hiding",
+        "his",
+        "hostage",
+        "juan",
+        "killed",
+        "launched",
+        "manager",
+        "messages",
+        "mining",
+        "old",
+        "over",
+        "project",
+        "reko",
+        "ripped",
+        "says",
+        "sending",
+        "sent",
+        "south",
+        "supply",
+        "terrorists",
+        "the",
+        "through",
+        "video",
+        "was",
+        "weekend",
+        "where",
+        "year"
+      ],
+      "source_excerpt": "Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barrick Mining’s Reko Diq copper-gold project, where terrorists launched a deadly attack over the weekend. The 38-year-old supply chain manager had been hiding during the assault but was able to s",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
+          "published_at": "2026-12-08T18:02:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
+        "publisher_url": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78158ec5d67ff2d227a9ff6f",
+      "remembered_at": "2026-12-08T20:49:33.843773+00:00",
+      "event_date": "2026-12-08T17:54:11+00:00",
+      "last_update": "2026-12-08T17:54:11+00:00",
+      "event": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "dawn",
+        "evacuation",
+        "for",
+        "houthis",
+        "issue",
+        "kingdom",
+        "saudi",
+        "tower",
+        "warning",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5Lc3ludjYxS2JiV1RNVjhTMWRySTNVaEM4SFZrNEcySmZUTjdBeFNoMnN3R25CUmJuczZ4YzdFODNxLVA0eExIdjZ0VlVuaWdJXy1MVHN6Y0RQaV9WZFAxR2dnNWxERDhON0FkRVpzRjBtdzFFTENLeF9kM1dtNkpvbmVHdWJRNzZQcnVXdVV6a1RSbjI4bXNrcThxd1pVbVVYalFfSGw?oc=5",
+          "published_at": "2026-12-08T17:54:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5Lc3ludjYxS2JiV1RNVjhTMWRySTNVaEM4SFZrNEcySmZUTjdBeFNoMnN3R25CUmJuczZ4YzdFODNxLVA0eExIdjZ0VlVuaWdJXy1MVHN6Y0RQaV9WZFAxR2dnNWxERDhON0FkRVpzRjBtdzFFTENLeF9kM1dtNkpvbmVHdWJRNzZQcnVXdVV6a1RSbjI4bXNrcThxd1pVbVVYalFfSGw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-08T08:30:14.282691+00:00"
+  "updated_at": "2026-12-08T20:49:33.843773+00:00"
 }
