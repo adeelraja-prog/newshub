@@ -242293,7 +242293,1600 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e3d8878c024855285133058",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:28:17+00:00",
+      "last_update": "2026-12-08T07:37:47+00:00",
+      "event": "LHC directs Pemra to decide petition seeking ban on Dar-e-Nijaat over 'derogatory portrayal of Gujjar community'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ban",
+        "community",
+        "dar",
+        "dawn",
+        "decide",
+        "derogatory",
+        "directs",
+        "gujjar",
+        "lhc",
+        "nijaat",
+        "over",
+        "pemra",
+        "petition",
+        "portrayal",
+        "seeking"
+      ],
+      "source_excerpt": "LHC directs Pemra to decide petition seeking ban on Dar-e-Nijaat over 'derogatory portrayal of Gujjar community' Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5",
+          "published_at": "2026-12-08T05:28:17+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049839/lhc-directs-pemra-to-decide-petition-seeking-ban-on-dar-e-nijaat-over-derogatory-portrayal-of-gujjar-community",
+          "published_at": "2026-12-08T05:30:38+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/lahore-high-court-directs-pemra-to-decide-petition-seeking-ban-on-dar-e-nijaat-within-30-days/",
+          "published_at": "2026-12-08T07:36:29+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/08/lhc-directs-pemra-to-decide-on-ban-petition-against-dar-e-nijaat/",
+          "published_at": "2026-12-08T07:37:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "984f976ef6ce1f94069279b8",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:02:04+00:00",
+      "last_update": "2026-12-08T07:17:09+00:00",
+      "event": "At least nine killed, four injured in passenger van accident on Karakoram Highway",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accident",
+        "four",
+        "highway",
+        "injured",
+        "karakoram",
+        "killed",
+        "least",
+        "nine",
+        "passenger",
+        "van"
+      ],
+      "source_excerpt": "At least nine killed, four injured in passenger van accident on Karakoram Highway",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/at-least-nine-killed-four-injured-in-passenger-van-accident-on-karakoram-highway",
+          "published_at": "2026-12-08T06:02:04+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVg4LU5JUFlxLTJKLXJLTG1vd1FJZDlrOUhITWN0S1lLSzQwYTJ6cWg1TUlnQ0ZpMHZrNzJIajRCNS1kaVFQQllPZ0VMZTBlWnZmeDhHckdic21IRVlaVFZ5MnhJa1pRMFZxVWozWlFKcUt0eEw2WkhrRjRtYVZHUzNyVGRyZWtLeXkyT2ZyNFFqU0FKTnY2enNkdw?oc=5",
+          "published_at": "2026-12-08T06:23:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazQ3TU1xT1JyLW1KMjRaWVRjSUF0S3BPQkZsS2dGMWsyMHktZjFZV19fTkk0MklIcXhRX0dOSW5kYTM1b2wzYXBTWG1ueUV0Yndoa3JsYVVENGcxYjhvQ0Qwdi1RUmphRHNxVUVIQ3g4dUNidEQxSnA4NnotajhmbEdac1gzVVkyVzFlT2lkSXdsdjNYR3NyUlAzVXRwTVBFZ0NVWDBDWERyQm5fbmdOUm44TUdHT1VN0gHAAUFVX3lxTE1iLThjc2FGa285N1lYZEU3V2swc19rbXktZUpsNDIwaHd5bVFSWkZ3MVl6dUVFNldNNlhaT1NTT2hvYTFDYndvd19pdG1MdnZOeTRyd3NMaFh3RVYzN09MQWhnclFKNGlIT2pFV2RpdTZYVXRDOW5KMXVnNDlIdXA1R2EzeGpVLURFS2JKMURpRGMtWTlQcmo2SlpGSmxtdFJkemRzN0dDQmNrb01oNEViaFFlS29hclFVOW9pckpzaQ?oc=5",
+          "published_at": "2026-12-08T07:04:56+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049841/9-dead-6-injured-as-vehicle-carrying-wedding-party-plunges-into-ravine-in-kps-lower-kohistan",
+          "published_at": "2026-12-08T07:17:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/at-least-nine-killed-four-injured-in-passenger-van-accident-on-karakoram-highway",
+        "publisher_url": "https://arynews.tv/at-least-nine-killed-four-injured-in-passenger-van-accident-on-karakoram-highway",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa4af6b0ddde7fcbd4b625c8",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:10:18+00:00",
+      "last_update": "2026-12-08T08:29:37+00:00",
+      "event": "KP Governor’s Rule extension: Parliament joint session today",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "extension",
+        "governor",
+        "joint",
+        "parliament",
+        "rule",
+        "samaa",
+        "session",
+        "today"
+      ],
+      "source_excerpt": "KP Governor’s Rule extension: Parliament joint session today samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5",
+          "published_at": "2026-12-08T06:10:18+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZE9pNlk5Tkk2MTdpSlg3SDBnaE5PWlJ6d3RpRFhaWHVTNkV3Rms0bUx6WWtmY1hiOF9SLWg5ZFBNeXRfUnFFMTEzQklKSEZ1bWxKa0tTOWFpUElhYWVvOUVxZWhFa0Q0NUt6UzNCYmNYSnA4MlBRVTg4UnVGNzhzTzRXa1ZpUWE1YUc0?oc=5",
+          "published_at": "2026-12-08T07:30:06+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDVuZDFZWER5VlREcElVSy1nUUVsYUZISWRaMUVPcDFSb2FrU0ppa1JyZnBzeDFGRy13MDItUjdJOFA3VDZkeW9fWHNncm1pNzVTS1FRNWNIUC1UTjVjVjJXUUZVZGE5bVFIbmNVb1pmY2tpdU5fS29yY0U5QmV2X1FMcHR1dW0ycmFTSkJQRThVVDVOd0Y5Tkw4TmRPY2NlT1M4SWFjZVJiSmliNjJjNE9mMjJQUU80S1E?oc=5",
+          "published_at": "2026-12-08T07:45:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694263-cabinet-greenlights-extension-of-kp-governors-rule-ahead-of-parliaments-joint-session",
+          "published_at": "2026-12-08T07:45:00+00:00"
+        },
+        {
+          "name": "Daily Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHNYeG5Pek5TYUJwYnRtOVlBZmM0eS1rbVg0T3dta2c1Z0VWUmV2MFhBT1hxMVUwZGxzWDBQMkJuME5rMzI2WURtU05vUWw2Y0lIOEJJYTdYeFZmamZ2ZEtNc0NlTkVwWGJ2LWpGaTBsaWNZV1Z2SVkwTWpicHZ3RlNHblI2X2dtNEtvZmpOZk1Td1RzNW95U2t5WkR1cWZMVS1xX0RtSnJDYWVQM0FPa3ZmbUg5UWNkLUpv?oc=5",
+          "published_at": "2026-12-08T08:29:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67c2beb0604c7204216ee102",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T07:04:37+00:00",
+      "last_update": "2026-12-08T08:29:49+00:00",
+      "event": "Apple Pay officially launches in Pakistan, announces IT minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "apple",
+        "express",
+        "launches",
+        "minister",
+        "officially",
+        "pakistan",
+        "pay",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Apple Pay officially launches in Pakistan, announces IT minister The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5",
+          "published_at": "2026-12-08T07:04:37+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694267-apple-pay-launches-in-pakistan-heres-how-to-use-it",
+          "published_at": "2026-12-08T08:09:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREdndU5kTEVwdllIMFlyNXFBeGVtc1FBeUJ4RlkxcG05SWdvcmttSzBURThoZWlJaElocGMxaF93am0ydmNlOW05MEFKZ2Q5VmhtRUJLb21VTm9yUGM4UTJIVjU5cWRCWkZPenRzQmR1c19xWmpFd2I3ZXVGM2w0MVFSMzRJUlhKVmpn?oc=5",
+          "published_at": "2026-12-08T08:09:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/apple-pay-officially-launches-in-pakistan-announces-shaza-fatima",
+          "published_at": "2026-12-08T08:29:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "784d8291434d26242eb2b343",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T08:04:14+00:00",
+      "last_update": "2026-12-08T08:14:44+00:00",
+      "event": "Hegseth drafts order to halt US aid to Ukraine, pull troops from Europe if govt shuts down: report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aid",
+        "down",
+        "drafts",
+        "europe",
+        "express",
+        "from",
+        "govt",
+        "halt",
+        "hegseth",
+        "order",
+        "pull",
+        "report",
+        "shuts",
+        "the",
+        "tribune",
+        "troops",
+        "ukraine"
+      ],
+      "source_excerpt": "Hegseth drafts order to halt US aid to Ukraine, pull troops from Europe if govt shuts down: report The Express Tribune",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T08:04:14+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5",
+          "published_at": "2026-12-08T08:14:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e635661d79ea5f54119bb095",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T08:25:54+00:00",
+      "last_update": "2026-12-08T08:26:36+00:00",
+      "event": "Shehbaz assures Albanese of foreign nationals' security, offers condolences over Australian's death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "albanese",
+        "assures",
+        "australian",
+        "condolences",
+        "dawn",
+        "death",
+        "foreign",
+        "nationals",
+        "offers",
+        "over",
+        "security",
+        "shehbaz"
+      ],
+      "source_excerpt": "Shehbaz assures Albanese of foreign nationals' security, offers condolences over Australian's death Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5",
+          "published_at": "2026-12-08T08:25:54+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049859/shehbaz-assures-albanese-of-foreign-nationals-security-offers-condolences-over-australians-death",
+          "published_at": "2026-12-08T08:26:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "141acfa3b59885d2cc7e7609",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T08:11:57+00:00",
+      "last_update": "2026-12-08T08:11:57+00:00",
+      "event": "Apple Pay launches in Pakistan as country moves towards cashless economy",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "added",
+        "after",
+        "and",
+        "apple",
+        "cashless",
+        "confirmed",
+        "country",
+        "describing",
+        "digital",
+        "economy",
+        "fatima",
+        "glad",
+        "its",
+        "khawaja",
+        "launch",
+        "launched",
+        "launches",
+        "milestone",
+        "minister",
+        "moves",
+        "pakistan",
+        "pay",
+        "see",
+        "services",
+        "shaza",
+        "significant",
+        "successful",
+        "the",
+        "this",
+        "towards",
+        "tuesday",
+        "welcome"
+      ],
+      "source_excerpt": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay! Glad to see this added to Apple services in Pakistan after successful launch of Apple TV and",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
+          "published_at": "2026-12-08T08:11:57+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFUtV3g2dDg3WGRnSzBJNU5IV0lpckFTSDd0eTNVV3BuVEd0SEhxQkkxU1ktekNNcE9aT29ybGo5NTljZ0FSbE1ldTFDWXI4TjVuYV92bnpMbzZrR0Zrems3azM5QXdjVkl2YzhmRE9lSkYwanZOVkxFZ2dpbFBxSzJUNmtralUteFJ6NHVTdXd3TlctZEd6cXVTbGlGU3Z5OWYxaGlTX3NLQQ?oc=5",
+          "published_at": "2026-12-08T08:11:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
+        "publisher_url": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "480541383f00e9871707a65c",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:51:06+00:00",
+      "last_update": "2026-12-08T08:28:31+00:00",
+      "event": "Pakistan raises Rs130bn through first rupee-denominated int'l bond",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "denominated",
+        "first",
+        "int",
+        "pakistan",
+        "raises",
+        "rs130bn",
+        "rupee",
+        "samaa",
+        "through"
+      ],
+      "source_excerpt": "Pakistan raises Rs130bn through first rupee-denominated int'l bond samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVN2aC15SU5DbHBUTWlsOGh6R2lhUldsaHhrT2VqM0ZkNFNibXkwVFpNc3pHUkFJcW14d1FOZElhN2VOTFR5ZU1xcEVWYmpQSUxodU5Hd1NYalVWUS1na0tGakNBOHA5TlkyM1BZaVgxOUc2N09WU1FEd3dLS3ZMUUJWS3k5NlV2R1JEYnowUk1MYnB1OVd4Z2MxcnJmM28?oc=5",
+          "published_at": "2026-12-08T06:51:06+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-raises-rs130bn-through-first-rupee-denominated-intl-sovereign-bond",
+          "published_at": "2026-12-08T08:28:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVN2aC15SU5DbHBUTWlsOGh6R2lhUldsaHhrT2VqM0ZkNFNibXkwVFpNc3pHUkFJcW14d1FOZElhN2VOTFR5ZU1xcEVWYmpQSUxodU5Hd1NYalVWUS1na0tGakNBOHA5TlkyM1BZaVgxOUc2N09WU1FEd3dLS3ZMUUJWS3k5NlV2R1JEYnowUk1MYnB1OVd4Z2MxcnJmM28?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7474766bd8de863357007e1",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T07:55:23+00:00",
+      "last_update": "2026-12-08T07:55:23+00:00",
+      "event": "Geo News Headlines 12 PM | 8th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8th",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo News Headlines 12 PM | 8th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFNOdFJUV0xxa1I5eDVZZHpZWHBtZlYzOTA3RGE3SUs3MFJDQ2dwTFJCcmYtMVFPUllXN0U0TW14M1c1OFpITUlYME55ZmdCSWRCNFEtbXpxZHlhV2ZKUnhNVXRjcVBXbzh6SEtrNXlLZUdXcElIQXA4aV84RjB5VTFJY1FiUE0xZGFLOUxSc05MQQ?oc=5",
+          "published_at": "2026-12-08T07:55:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFNOdFJUV0xxa1I5eDVZZHpZWHBtZlYzOTA3RGE3SUs3MFJDQ2dwTFJCcmYtMVFPUllXN0U0TW14M1c1OFpITUlYME55ZmdCSWRCNFEtbXpxZHlhV2ZKUnhNVXRjcVBXbzh6SEtrNXlLZUdXcElIQXA4aV84RjB5VTFJY1FiUE0xZGFLOUxSc05MQQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b683c6cb4b25a58da9a3ba83",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:20:11+00:00",
+      "last_update": "2026-12-08T06:20:11+00:00",
+      "event": "SHC refuses to halt demolition of 10-storey illegal building in Liaquatabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "building",
+        "demolition",
+        "halt",
+        "illegal",
+        "liaquatabad",
+        "refuses",
+        "shc",
+        "storey"
+      ],
+      "source_excerpt": "SHC refuses to halt demolition of 10-storey illegal building in Liaquatabad",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/shc-refuses-to-halt-demolition-of-10-storey-illegal-building-in-liaquatabad",
+          "published_at": "2026-12-08T06:20:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/shc-refuses-to-halt-demolition-of-10-storey-illegal-building-in-liaquatabad",
+        "publisher_url": "https://arynews.tv/shc-refuses-to-halt-demolition-of-10-storey-illegal-building-in-liaquatabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a051533da23b1563b5294b4",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:20:46+00:00",
+      "last_update": "2026-12-08T05:20:46+00:00",
+      "event": "US Navy reports 14 sailor suicides, 124 attempts across 9 carrier strike groups in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "124",
+        "2026",
+        "across",
+        "attempts",
+        "carrier",
+        "express",
+        "groups",
+        "navy",
+        "reports",
+        "sailor",
+        "strike",
+        "suicides",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "US Navy reports 14 sailor suicides, 124 attempts across 9 carrier strike groups in 2026 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaE1FUG5tN3VsZk9tT2FIRHFVNWctN1lJZ0RDUVR0OHhRV3ZtaWtwaTBiS1NJNnhXaVdseU1HZkd4Tkt5Y001T25yUWIweDdRYTJVajNNa3czRUZXR0NHVzN4QzM1WVNHOXNrUkdUcFRPbUJYZU91WXlmdFlWS2FHYXpPc2drdGNXQjZuQmJIRDhpMVZxaXRUWmp2ekNITGJ0TmZ1cWczV1ppWVRINGtFVkgwZFFZcThodTVQa2MteWnSAcgBQVVfeXFMUDEyOXl5SW9FRTcxWGtQZGc5TjVOTWxkRXlwVzN5Y1p3ODJxWGpGRUhpVjZoYXR4dHpNdlM0cmNZTWlnMF8wdXFCNjF1c1VXNFRncy1yTXoxbVc2UUczUjdHdUl2endZaEYtbE9FbmVSNE1ZSVB1X25NYTZWTE9hNllqZjZBNU1VVHBrUW4xd0tqU1ZMejdod3M0Q3NYWjVzNm9xcTZDN05VNGhLcC0zY29VcUE3S1Y2RUVaZHhWZnk0SXFucjh1MkU?oc=5",
+          "published_at": "2026-12-08T05:20:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaE1FUG5tN3VsZk9tT2FIRHFVNWctN1lJZ0RDUVR0OHhRV3ZtaWtwaTBiS1NJNnhXaVdseU1HZkd4Tkt5Y001T25yUWIweDdRYTJVajNNa3czRUZXR0NHVzN4QzM1WVNHOXNrUkdUcFRPbUJYZU91WXlmdFlWS2FHYXpPc2drdGNXQjZuQmJIRDhpMVZxaXRUWmp2ekNITGJ0TmZ1cWczV1ppWVRINGtFVkgwZFFZcThodTVQa2MteWnSAcgBQVVfeXFMUDEyOXl5SW9FRTcxWGtQZGc5TjVOTWxkRXlwVzN5Y1p3ODJxWGpGRUhpVjZoYXR4dHpNdlM0cmNZTWlnMF8wdXFCNjF1c1VXNFRncy1yTXoxbVc2UUczUjdHdUl2endZaEYtbE9FbmVSNE1ZSVB1X25NYTZWTE9hNllqZjZBNU1VVHBrUW4xd0tqU1ZMejdod3M0Q3NYWjVzNm9xcTZDN05VNGhLcC0zY29VcUE3S1Y2RUVaZHhWZnk0SXFucjh1MkU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7988ba61e6024a6e57046ff5",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T07:19:13+00:00",
+      "last_update": "2026-12-08T07:19:13+00:00",
+      "event": "AI sovereignty is an illusion",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "illusion",
+        "sovereignty"
+      ],
+      "source_excerpt": "AI sovereignty is an illusion Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wOVltZEdMekJDck9samhzUjJrUXBoSjFXRlVpSzY0YnJjZTdmd2R4Z0lNMHFTMmRvQ0ptM3M0cC1QOGItdHN2M3paM20tVVB5YnBhZHJNbzBtaGZYNUVEcXVqUk1Zd0xGdUxqbUJrVEI?oc=5",
+          "published_at": "2026-12-08T07:19:13+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049852/ai-sovereignty-is-an-illusion",
+          "published_at": "2026-12-08T07:19:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wOVltZEdMekJDck9samhzUjJrUXBoSjFXRlVpSzY0YnJjZTdmd2R4Z0lNMHFTMmRvQ0ptM3M0cC1QOGItdHN2M3paM20tVVB5YnBhZHJNbzBtaGZYNUVEcXVqUk1Zd0xGdUxqbUJrVEI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e40f6dbba2289545d113d548",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:58:59+00:00",
+      "last_update": "2026-12-08T07:14:37+00:00",
+      "event": "Nasa unveils Nancy Grace Roman Space Telescope's 'magical' first images",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "first",
+        "grace",
+        "images",
+        "magical",
+        "nancy",
+        "nasa",
+        "roman",
+        "space",
+        "telescope",
+        "unveils"
+      ],
+      "source_excerpt": "Nasa unveils Nancy Grace Roman Space Telescope's 'magical' first images Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJZMTVwZXdGN1NObUtYUnlvNW5QZEtsSEFCcVZvMlREVm5qYWF0cEhtdmZkM1BLalI0cnZKcnQ4Y2FGekxMUmtibGZhM1pTekR5N0tTbURtMG81dThNRmdHWk5xZGVCNk1GRDlGU3JZY0lqOGFIdlBwZWJ6MTM1X2FESnZfX3QwUVo0Zk1lQ2ZZSjhzcWdVdTR4akcwXzVHZzdxOQ?oc=5",
+          "published_at": "2026-12-08T06:58:59+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049849/nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images-of-galaxies-far-away",
+          "published_at": "2026-12-08T07:14:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJZMTVwZXdGN1NObUtYUnlvNW5QZEtsSEFCcVZvMlREVm5qYWF0cEhtdmZkM1BLalI0cnZKcnQ4Y2FGekxMUmtibGZhM1pTekR5N0tTbURtMG81dThNRmdHWk5xZGVCNk1GRDlGU3JZY0lqOGFIdlBwZWJ6MTM1X2FESnZfX3QwUVo0Zk1lQ2ZZSjhzcWdVdTR4akcwXzVHZzdxOQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eec18d864d6444a3ce589587",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T07:12:38+00:00",
+      "last_update": "2026-12-08T07:30:39+00:00",
+      "event": "وفاقی کابینہ کی خیبر پختونخوا میں گورنر راج میں 2 ماہ کی توسیع کی منظوری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "234",
+        "آرٹیکل",
+        "تحت",
+        "توسیع",
+        "خیبر",
+        "دی۔وفاقی",
+        "راج",
+        "فائل",
+        "فوٹووفاقی",
+        "ماہ",
+        "منظوری",
+        "میں",
+        "وفاقی",
+        "پختونخوا",
+        "کابینہ",
+        "گورنر"
+      ],
+      "source_excerpt": "---فائل فوٹووفاقی کابینہ نے خیبر پختونخوا میں گورنر راج میں 2 ماہ کی توسیع کی منظوری دے دی۔وفاقی کابینہ نے آرٹیکل 234 کے تحت گورنر راج...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1640362",
+          "published_at": "2026-12-08T07:12:38+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5037218",
+          "published_at": "2026-12-08T07:30:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1640362",
+        "publisher_url": "https://jang.com.pk/news/1640362",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "534136f82b536b9008e0a848",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:39:20+00:00",
+      "last_update": "2026-12-08T07:03:39+00:00",
+      "event": "Tesla ends merger talks with Elon Musk’s SpaceX",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "elon",
+        "ends",
+        "merger",
+        "musk",
+        "samaa",
+        "spacex",
+        "talks",
+        "tesla",
+        "with"
+      ],
+      "source_excerpt": "Tesla ends merger talks with Elon Musk’s SpaceX samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamlQNVQ4ZnFlVkdodlR5ZnVqdmdXQ3dyYUdvS0xTbEdYNkVkcjRYaTRFclF1Y2lBZHBNUi10R1AybTVNRnFZRUU1eUNTTENsYjAxUEVXbmZBMEZGR2dVY00zYkxvemRBQXRLZ3dRLTBoNldqdjFfYVgwVmRvSUJXTGE0VzR0VnJZOTFjZFZqNFAtYU1H?oc=5",
+          "published_at": "2026-12-08T06:39:20+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/08/elon-musks-3-trillion-dream-falls-apart-as-tesla-spacex-merger-talks-collapse/",
+          "published_at": "2026-12-08T07:03:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamlQNVQ4ZnFlVkdodlR5ZnVqdmdXQ3dyYUdvS0xTbEdYNkVkcjRYaTRFclF1Y2lBZHBNUi10R1AybTVNRnFZRUU1eUNTTENsYjAxUEVXbmZBMEZGR2dVY00zYkxvemRBQXRLZ3dRLTBoNldqdjFfYVgwVmRvSUJXTGE0VzR0VnJZOTFjZFZqNFAtYU1H?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78c1a42d2b10cee73cc9dd88",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:19:08+00:00",
+      "last_update": "2026-12-08T06:28:31+00:00",
+      "event": "FIA arrests LESCO official over ‘fraud’ in green meter connection",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrests",
+        "connection",
+        "fia",
+        "fraud",
+        "green",
+        "lesco",
+        "meter",
+        "official",
+        "over"
+      ],
+      "source_excerpt": "FIA arrests LESCO official over ‘fraud’ in green meter connection",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/fia-arrests-lesco-official-over-fraud-in-green-meter-connection",
+          "published_at": "2026-12-08T05:19:08+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/fia-arrests-lesco-sdo-over-forged-green-meter-documents/",
+          "published_at": "2026-12-08T06:28:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/fia-arrests-lesco-official-over-fraud-in-green-meter-connection",
+        "publisher_url": "https://arynews.tv/fia-arrests-lesco-official-over-fraud-in-green-meter-connection",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb8da03ec09b7b2ac6919d3b",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:51:01+00:00",
+      "last_update": "2026-12-08T06:12:04+00:00",
+      "event": "شہباز شریف کا جنوبی افریقا کے صدر اور آسٹریلوی وزیراعظم سے ٹیلیفونک رابطہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آسٹریلوی",
+        "اعظم",
+        "افریقا",
+        "البانیز",
+        "انتھونی",
+        "اور",
+        "جنوبی",
+        "رابطہ",
+        "رامافوسا،",
+        "سیرل",
+        "شریف",
+        "شہباز",
+        "صدر",
+        "فائل",
+        "فوٹو",
+        "وزیراعظم",
+        "وزیرِ",
+        "ٹیلیفونک",
+        "پاکستانی"
+      ],
+      "source_excerpt": "جنوبی افریقا کے صدر سیرل رامافوسا، پاکستانی وزیراعظم شہباز شریف اور آسٹریلوی وزیراعظم انتھونی البانیز — فائل فوٹو وزیرِ اعظم...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5037139",
+          "published_at": "2026-12-08T05:51:01+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1640357",
+          "published_at": "2026-12-08T06:12:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1640357",
+        "publisher_url": "https://jang.com.pk/news/1640357",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d3c1c4834199369194a4939f",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:45:09+00:00",
+      "last_update": "2026-12-08T06:45:09+00:00",
+      "event": "Kulsoom Abdullah, Pakistan's first woman weightlifter, helps open doors for other Muslim women",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abdullah",
+        "doors",
+        "first",
+        "for",
+        "helps",
+        "kulsoom",
+        "muslim",
+        "open",
+        "other",
+        "pakistan",
+        "weightlifter",
+        "woman",
+        "women"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049848/kulsoom-abdullah-pakistans-first-woman-weightlifter-helps-open-doors-for-other-muslim-women",
+          "published_at": "2026-12-08T06:45:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049848/kulsoom-abdullah-pakistans-first-woman-weightlifter-helps-open-doors-for-other-muslim-women",
+        "publisher_url": "https://www.dawn.com/news/2049848/kulsoom-abdullah-pakistans-first-woman-weightlifter-helps-open-doors-for-other-muslim-women",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c045f92a8856122a230e4648",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T07:28:20+00:00",
+      "last_update": "2026-12-08T07:28:20+00:00",
+      "event": "Karachi anti-encroachment drive: SBCA demolishes 108 unauthorized structures since Nov 27",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "108",
+        "anti",
+        "demolishes",
+        "drive",
+        "encroachment",
+        "karachi",
+        "nov",
+        "sbca",
+        "since",
+        "structures",
+        "unauthorized"
+      ],
+      "source_excerpt": "Karachi anti-encroachment drive: SBCA demolishes 108 unauthorized structures since Nov 27",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-anti-encroachment-drive-sbca-demolishes-108-unauthorized-structures-since-nov-27",
+          "published_at": "2026-12-08T07:28:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-anti-encroachment-drive-sbca-demolishes-108-unauthorized-structures-since-nov-27",
+        "publisher_url": "https://arynews.tv/karachi-anti-encroachment-drive-sbca-demolishes-108-unauthorized-structures-since-nov-27",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c37619c905f29b9233eff00",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:59:21+00:00",
+      "last_update": "2026-12-08T06:59:21+00:00",
+      "event": "UNSC calls on all states to help Pakistan bring Reko Diq attackers to justice",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "attackers",
+        "bring",
+        "calls",
+        "diq",
+        "help",
+        "justice",
+        "pakistan",
+        "reko",
+        "states",
+        "unsc"
+      ],
+      "source_excerpt": "UNSC calls on all states to help Pakistan bring Reko Diq attackers to justice",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/unsc-calls-on-states-to-help-pakistan-bring-reko-diq-attackers-to-justice",
+          "published_at": "2026-12-08T06:59:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/unsc-calls-on-states-to-help-pakistan-bring-reko-diq-attackers-to-justice",
+        "publisher_url": "https://arynews.tv/unsc-calls-on-states-to-help-pakistan-bring-reko-diq-attackers-to-justice",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "abf8ba61ef35247346873d0f",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:57:38+00:00",
+      "last_update": "2026-12-08T05:57:38+00:00",
+      "event": "New York City teens charged with murder on subway, China protests killing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "charged",
+        "china",
+        "city",
+        "killing",
+        "murder",
+        "new",
+        "protests",
+        "subway",
+        "teens",
+        "with",
+        "york"
+      ],
+      "source_excerpt": "New York City teens charged with murder on subway, China protests killing ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGpJTWNsbl9nM1ZnandEdDdja1dwR1FPN2ZxNU13NVMtN0N4TFZrZGp1VHp1MDRISDNrbzJsWkVNcjFCZ3BEOEo2RGlOOTdRTXM3MWFxQzl4aE9mMGJFcFZIdF9vZlRHWlZYOUoyaHhLYU1QYldLSWlnSy02azQ2TmJJT1FyVldhcmFkM2RiQzAwbUlqQUE?oc=5",
+          "published_at": "2026-12-08T05:57:38+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/new-york-city-teens-charged-with-murder-on-subway-china-protests-killing",
+          "published_at": "2026-12-08T05:57:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGpJTWNsbl9nM1ZnandEdDdja1dwR1FPN2ZxNU13NVMtN0N4TFZrZGp1VHp1MDRISDNrbzJsWkVNcjFCZ3BEOEo2RGlOOTdRTXM3MWFxQzl4aE9mMGJFcFZIdF9vZlRHWlZYOUoyaHhLYU1QYldLSWlnSy02azQ2TmJJT1FyVldhcmFkM2RiQzAwbUlqQUE?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac6075c85dd8ab427f18d8c7",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T06:15:55+00:00",
+      "last_update": "2026-12-08T06:15:55+00:00",
+      "event": "Nadia Khan breaks down as son Azaan leaves Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azaan",
+        "breaks",
+        "down",
+        "khan",
+        "leaves",
+        "nadia",
+        "pakistan",
+        "samaa",
+        "son"
+      ],
+      "source_excerpt": "Nadia Khan breaks down as son Azaan leaves Pakistan samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGZ3VGJ5ZnJzdDRZS1hyNTN1M1FyMWZUOHJYejh1YUVXMnhtRTdpSkJNd2dsY0ZNSlprUXRiS3ZXQm1UWkhmSWhtbXFuX19VY2VTZTZfcm5zYzlGN081ZU1OSUVCYmtrdXVoTUx0S1BxajZBd3lSMEtNZXVSV0dzaVREX1huOG5TRmNZ?oc=5",
+          "published_at": "2026-12-08T06:15:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGZ3VGJ5ZnJzdDRZS1hyNTN1M1FyMWZUOHJYejh1YUVXMnhtRTdpSkJNd2dsY0ZNSlprUXRiS3ZXQm1UWkhmSWhtbXFuX19VY2VTZTZfcm5zYzlGN081ZU1OSUVCYmtrdXVoTUx0S1BxajZBd3lSMEtNZXVSV0dzaVREX1huOG5TRmNZ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "351c70136a0836b95013ca6c",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:35:45+00:00",
+      "last_update": "2026-12-08T05:35:45+00:00",
+      "event": "ANP rejects division of KP, threatens political resistance",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "against",
+        "also",
+        "and",
+        "announcing",
+        "anp",
+        "any",
+        "attempt",
+        "autonomy",
+        "awami",
+        "control",
+        "demanded",
+        "dividing",
+        "division",
+        "for",
+        "has",
+        "immedia",
+        "khyber",
+        "launch",
+        "move",
+        "national",
+        "pakhtunkhwa",
+        "party",
+        "peshawar",
+        "political",
+        "proposals",
+        "province",
+        "rejected",
+        "rejects",
+        "resistance",
+        "resources",
+        "seize",
+        "such",
+        "that",
+        "the",
+        "threatens",
+        "vigorous",
+        "will"
+      ],
+      "source_excerpt": "PESHAWAR: The Awami National Party has rejected proposals for dividing Khyber Pakhtunkhwa, announcing that it will launch vigorous political resistance against any such move as it is an attempt to seize control of the province’s resources, autonomy and political affairs. It also demanded the immedia",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049732/anp-rejects-division-of-kp-threatens-political-resistance",
+          "published_at": "2026-12-08T05:35:45+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVZScURKRjY3aHBobGl6T3VLRzBKZmpaaDEzV3FwM1N6VnBOcEdRcUdvd0E1NEVEOFBXeUI1ZmtRSE1VSEpEVGF6Tk1rOExwZ0RuM19LOGdjMGhyc0NoVTdUM3hOSWxxdTJ5dEhmcnVLdTMtY2tfazU3TWZSQ2xqZUhDTFJtQnhFNF90cWYtc2t1OHBxWHc?oc=5",
+          "published_at": "2026-12-08T05:35:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049732/anp-rejects-division-of-kp-threatens-political-resistance",
+        "publisher_url": "https://www.dawn.com/news/2049732/anp-rejects-division-of-kp-threatens-political-resistance",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b0cbc3c9b6dd7b78603a5f7c",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:59:00+00:00",
+      "last_update": "2026-12-08T05:59:00+00:00",
+      "event": "Pakistan urges dialogue to resolve Iran nuclear issue, warns against escalation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "actions",
+        "against",
+        "ambassador",
+        "and",
+        "avoiding",
+        "calls",
+        "council",
+        "december",
+        "deliberations",
+        "dialogue",
+        "envoy",
+        "escalation",
+        "for",
+        "haider",
+        "hinder",
+        "iran",
+        "irresponsible",
+        "islamabad",
+        "issue",
+        "nations",
+        "nuclear",
+        "pakistan",
+        "pakistanun_nypakistan",
+        "permanent",
+        "persistent",
+        "representative",
+        "resolve",
+        "restraint",
+        "says",
+        "security",
+        "shah",
+        "speaks",
+        "syed",
+        "tensions",
+        "the",
+        "united",
+        "unsc",
+        "urges",
+        "warns"
+      ],
+      "source_excerpt": "Pakistan's Permanent Representative to the United Nations, Ambassador Syed Haider Shah speaks at UN Security Council on December 7, 2026. — X@PakistanUN_NYPakistan says persistent tensions hinder UNSC deliberations.Envoy calls for restraint and avoiding irresponsible actions.Islamabad...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694248-pakistan-urges-dialogue-to-resolve-iran-nuclear-issue-warns-against-escalation",
+          "published_at": "2026-12-08T05:59:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenlndGstODR4Z1dxN3RkYlNlU2lKM0FxWm5pS3cyZFhwQWdYOUFRM1lONzJUTWRaVHFRTTFLOWR3dFBZSmNGVEdtN1N1MWpocVpFR2w1SWxxVnVPbzBHQllWc3d0RFNDM2V3NkZwT19RNVRyS09nSnNnNk5DX3hORVRNaldJRU5fNTRjcGRDa25jbzBrYmFFb3JKZ29TcGhYWjZsY1JlazZNcGJleWI0UQ?oc=5",
+          "published_at": "2026-12-08T05:59:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694248-pakistan-urges-dialogue-to-resolve-iran-nuclear-issue-warns-against-escalation",
+        "publisher_url": "https://www.geo.tv/latest/694248-pakistan-urges-dialogue-to-resolve-iran-nuclear-issue-warns-against-escalation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "afab2cdf0b370fe27bbb47b7",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:41:44+00:00",
+      "last_update": "2026-12-08T05:41:44+00:00",
+      "event": "Karachi faces water shortage after K-electric power outage at Dhabeji, Gharo, and Pipri",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "dhabeji",
+        "electric",
+        "faces",
+        "gharo",
+        "karachi",
+        "outage",
+        "pipri",
+        "power",
+        "shortage",
+        "water"
+      ],
+      "source_excerpt": "Karachi faces water shortage after K-electric power outage at Dhabeji, Gharo, and Pipri",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-faces-water-shortage-after-k-electric-power-outage-at-dhabeji-gharo-and-pipri",
+          "published_at": "2026-12-08T05:41:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-faces-water-shortage-after-k-electric-power-outage-at-dhabeji-gharo-and-pipri",
+        "publisher_url": "https://arynews.tv/karachi-faces-water-shortage-after-k-electric-power-outage-at-dhabeji-gharo-and-pipri",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "74caa1d4d5b1298de211b24a",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:38:56+00:00",
+      "last_update": "2026-12-08T05:38:56+00:00",
+      "event": "Bank of Khyber suspends digital banking services after cyber attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activity",
+        "after",
+        "and",
+        "attack",
+        "bank",
+        "banking",
+        "bok",
+        "contain",
+        "control",
+        "cyber",
+        "detected",
+        "digital",
+        "had",
+        "here",
+        "immediate",
+        "issued",
+        "its",
+        "khyber",
+        "malicious",
+        "monday",
+        "peshawar",
+        "said",
+        "security",
+        "services",
+        "statement",
+        "steps",
+        "strong",
+        "suspended",
+        "suspends",
+        "systems",
+        "taken",
+        "that",
+        "the",
+        "were"
+      ],
+      "source_excerpt": "PESHAWAR: The Bank of Khyber (BOK) on Monday suspended digital banking services after a cyber attack on its systems. “The bank’s security systems detected malicious activity and immediate steps were taken to contain it,” said a statement issued here. It said that the bank had strong security control",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
+          "published_at": "2026-12-08T05:38:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
+        "publisher_url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86d899646ff49b8864877e5e",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:35:05+00:00",
+      "last_update": "2026-12-08T05:35:05+00:00",
+      "event": "PTA warns of internet outage in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "internet",
+        "outage",
+        "pakistan",
+        "pta",
+        "samaa",
+        "warns"
+      ],
+      "source_excerpt": "PTA warns of internet outage in Pakistan samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhxZEM0a3hLOWRBUFk0bm85MF9iMC1iZmJfUGpvVGwxcm04RDB0YUdJdEZOUVFTWlRxdTBxRzZZbnVvTHQ0QVMyaHBWSkt6dTNGYW82MzY4VElhU25qMVJzVU5YMFZ1cW5WTlF6X1pOYlA0ZWhZcDUyOEJiUXNEaHRaTUFnaW12RWRUOUY5SWg?oc=5",
+          "published_at": "2026-12-08T05:35:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhxZEM0a3hLOWRBUFk0bm85MF9iMC1iZmJfUGpvVGwxcm04RDB0YUdJdEZOUVFTWlRxdTBxRzZZbnVvTHQ0QVMyaHBWSkt6dTNGYW82MzY4VElhU25qMVJzVU5YMFZ1cW5WTlF6X1pOYlA0ZWhZcDUyOEJiUXNEaHRaTUFnaW12RWRUOUY5SWg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f45518b48006fb229a6bf703",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:25:02+00:00",
+      "last_update": "2026-12-08T05:25:02+00:00",
+      "event": "Rawalpindi police take disciplinary action against 91 officials",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "disciplinary",
+        "officials",
+        "police",
+        "rawalpindi",
+        "take"
+      ],
+      "source_excerpt": "Rawalpindi police take disciplinary action against 91 officials",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rawalpindi-police-take-disciplinary-action-against-91-officials",
+          "published_at": "2026-12-08T05:25:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/rawalpindi-police-take-disciplinary-action-against-91-officials",
+        "publisher_url": "https://arynews.tv/rawalpindi-police-take-disciplinary-action-against-91-officials",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "880120e607f35dd271c5a23b",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:24:47+00:00",
+      "last_update": "2026-12-08T05:24:47+00:00",
+      "event": "CDA plans to take back vacant land from International Islamic University Islamabad",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agenda",
+        "approval",
+        "authority",
+        "back",
+        "besides",
+        "capital",
+        "cda",
+        "development",
+        "expressed",
+        "expressway",
+        "federal",
+        "for",
+        "from",
+        "get",
+        "government",
+        "iiui",
+        "intention",
+        "international",
+        "islamabad",
+        "islamic",
+        "ite",
+        "its",
+        "land",
+        "monday",
+        "other",
+        "plans",
+        "reduction",
+        "right",
+        "take",
+        "taking",
+        "the",
+        "underutilised",
+        "university",
+        "vacant",
+        "way"
+      ],
+      "source_excerpt": "ISLAMABAD: The Capital Development Authority (CDA) on Monday expressed its intention to get approval of the federal government for reduction of right of way of Islamabad Expressway besides taking back underutilised land from International Islamic University Islamabad (IIUI). Besides other agenda ite",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049721/cda-plans-to-take-back-vacant-land-from-international-islamic-university-islamabad",
+          "published_at": "2026-12-08T05:24:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049721/cda-plans-to-take-back-vacant-land-from-international-islamic-university-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2049721/cda-plans-to-take-back-vacant-land-from-international-islamic-university-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85bde5047630fc4ec694f8b6",
+      "remembered_at": "2026-12-08T08:30:14.282691+00:00",
+      "event_date": "2026-12-08T05:21:57+00:00",
+      "last_update": "2026-12-08T05:21:57+00:00",
+      "event": "FIA arrests most-wanted woman human trafficker in Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "2025",
+        "accused",
+        "actions",
+        "agency",
+        "and",
+        "anti",
+        "arrested",
+        "arrests",
+        "book",
+        "circles",
+        "citizen",
+        "defrauding",
+        "federal",
+        "fia",
+        "fraud",
+        "human",
+        "investigation",
+        "islamabad",
+        "listed",
+        "made",
+        "man",
+        "monday",
+        "most",
+        "red",
+        "romania",
+        "rs800",
+        "separate",
+        "the",
+        "trafficker",
+        "trafficking",
+        "visa",
+        "wanted",
+        "were",
+        "woman",
+        "work"
+      ],
+      "source_excerpt": "ISLAMABAD: The Federal Investigation Agency (FIA) on Monday arrested a most-wanted woman human trafficker listed in Red Book 2025, and a man accused of defrauding a citizen of Rs800,000 in a Romania work visa fraud. The arrests were made in separate actions by the FIA Anti-Human Trafficking Circles",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049712/fia-arrests-most-wanted-woman-human-trafficker-in-islamabad",
+          "published_at": "2026-12-08T05:21:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049712/fia-arrests-most-wanted-woman-human-trafficker-in-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2049712/fia-arrests-most-wanted-woman-human-trafficker-in-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-07T23:24:47.655469+00:00"
+  "updated_at": "2026-12-08T08:30:14.282691+00:00"
 }

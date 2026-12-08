@@ -1,17 +1,14 @@
-# News Hub report - Tue 08 Dec, 04:24 AM PKT
+# News Hub report - Tue 08 Dec, 01:30 PM PKT
 
 ## Collection
-- New items this run: 111 | items in rolling pool: 111
-- Unique story clusters: 99 (duplicates merged: 12)
-- Clusters dropped as already published/queued: 5; unchanged since last analysis: 1
-- Items per outlet: The Express Tribune 30, Al Jazeera 12, Geo News 10, Jang Urdu 4, The Verge 4, Engadget 4, BBC Technology 4, TechCrunch 3, Ars Technica 3, BBC Science 3, Pakistan Today 3, Anadolu Ajansı 3
+- New items this run: 305 | items in rolling pool: 305
+- Unique story clusters: 257 (duplicates merged: 48)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 88, Geo News 23, samaa tv 20, The Express Tribune 16, ARY News 15, Wired 15, Al Jazeera 11, TechJuice 11, Dawn 10, ProPakistani 10, Dawn Pakistan 9, The Current 9
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 3 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: GOVERNMENT LOGIC EXPOSED! MOHSIN NAQVI, ATTA TARAR & BUGTI KE BAYANAAT | https://www.youtube.com/watch?v=AmsPCLTmHwI
-- Adeel Raja: PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT & POLITICAL POWER GAME | https://www.youtube.com/watch?v=2gJHk7NRk14
-- Adeel Raja Shorts: GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S REAL TEST | https://www.youtube.com/watch?v=uQRJHAsq7Aw
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,162 +24,141 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 113/120 | empty: 4 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 10/10
+- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### PTI open to PPP alliance if it rejects KP governor rule extension  [NORMAL]
-- Poster: پی ٹی آئی کی پیپلز پارٹی سے تعاون کی پیشکش / PTI offers cooperation to PPP over KP rule | category politics
-- Alternative headline: Qaiser says PTI could cooperate with PPP against KP governor rule
+### Federal cabinet approves two-month extension of KP governor’s rule  [NORMAL]
+- Poster: خیبر پختونخوا میں گورنر راج کی مدت میں دو ماہ کی توسیع / KP governor's rule extended for two months | category politics
+- Alternative headline: Parliament joint session today to take up KP governor’s rule extension
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJ5VWJXTWtZYmhwZUh3OU4zQU9lVTB0aWdWRkFqWDN1MzNvNFcydjZ3ZE82SlRhWm1TVFhEZ0xrUUdfeTdKTVE2cV9ZalhEc0U1c0FLVDlORG9HVFNQTWFVcXZOSjAyckNjZ0N2b0oxWW9LMXU3MFpkU3hPcUVNbHV1TXI5am0zOUZKdy1TT1VTNl8xaTJvUzcyNjRoS1N2TVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJ5VWJXTWtZYmhwZUh3OU4zQU9lVTB0aWdWRkFqWDN1MzNvNFcydjZ3ZE82SlRhWm1TVFhEZ0xrUUdfeTdKTVE2cV9ZalhEc0U1c0FLVDlORG9HVFNQTWFVcXZOSjAyckNjZ0N2b0oxWW9LMXU3MFpkU3hPcUVNbHV1TXI5am0zOUZKdy1TT1VTNl8xaTJvUzcyNjRoS1N2TVE?oc=5
-- Supporting coverage: Geo News
-- Keywords: KP governor rule, PTI, PPP, Asad Qaiser, Khyber Pakhtunkhwa, governor rule extension | hashtags: #PTI #PPP #KhyberPakhtunkhwa #AsadQaiser #Pakistan
-- Scheduled: Tue 08 Dec, 04:24 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2RETmNDZm5mUTFhNUwxOU44NFFjZjBrXzNKcU1RRTh0YlNJWUNQX05sSTRRWkZZQTBibHNLSlZKcFlHMHJKdVZIT1FxNS1vOGV0RTVRQndZZTlsOEJkRDRPdWNZeXpaWTlDejFDb0FFTkJ2N3Ftd3NfV0xMV2EtenFqQ05mOE1RdXFDbWt1ZWVuWmdOeGc?oc=5
+- Supporting coverage: samaa tv, samaa tv, Geo News, Geo News, Daily Times
+- Keywords: KP Governor's Rule, federal cabinet, parliament joint session, Khyber Pakhtunkhwa, governor rule extension | hashtags: #KPK #GovernorsRule #PakistanPolitics #Parliament
+- Scheduled: Tue 08 Dec, 01:30 PM PKT
 - Caption:
 ```
-The PTI has expressed willingness to cooperate with the PPP under a specific political condition regarding Khyber Pakhtunkhwa.
+The federal cabinet has greenlit a two-month extension of governor's rule in Khyber Pakhtunkhwa ahead of today's joint session of Parliament.
 
-According to Geo News, Pakistan Tehreek-e-Insaf (PTI) leader Asad Qaiser stated that his party is open to cooperation with the Pakistan Peoples Party (PPP) if the latter votes against the extension of governor's rule in Khyber Pakhtunkhwa.
+The federal cabinet has approved a two-month extension of governor's rule in Khyber Pakhtunkhwa. The matter is set to be presented during a joint session of Parliament called today to discuss and formalize the continuation of the arrangement.
 
-جیو نیوز کے مطابق پاکستان تحریک انصاف کے رہنما اسد قیصر نے کہا ہے کہ اگر پیپلز پارٹی خیبر پختونخوا میں گورنر راج کی توسیع کے خلاف ووٹ دیتی ہے تو ان کی پارٹی اس کے ساتھ تعاون کرنے کو تیار ہے۔
+وفاقی کابینہ نے خیبر پختونخوا میں گورنر راج کی مدت میں دو ماہ کی توسیع کی منظوری دے دی ہے۔ اس معاملے کو آگے بڑھانے کے لیے آج پارلیمنٹ کا مشترکہ اجلاس طلب کیا گیا ہے۔
 
-First reported by Geo News.
+First reported by samaa tv
 
-#PTI #PPP #KhyberPakhtunkhwa #AsadQaiser #Pakistan
+#KPK #GovernorsRule #PakistanPolitics #Parliament
 ```
 
-### Naim century in vain as South Africa defeat Bangladesh  [NORMAL]
-- Poster: نعیم کی سنچری رائیگاں، جنوبی افریقہ کی فتح / Naim's century in vain as South Africa win | category sports
-- Alternative headline: South Africa secure victory against Bangladesh despite Naim century
+### LHC directs Pemra to decide petition on Dar-e-Nijaat ban  [NORMAL]
+- Poster: ڈار نجات پر پابندی کی درخواست پر پیمرا کو فیصلہ کا حکم / LHC directs Pemra to decide on Dar-e-Nijaat ban petition | category courts
+- Alternative headline: Lahore High Court orders Pemra to rule on Dar-e-Nijaat petition in 30 days
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUt1MUxMUEJqdklCWTJYNnpqdEdBVVk2LTVFVGxodnh1clpPYVU4Wk5PMlc4c014SkRxVlBiVFdVSmFNWmxxWC1oQ3l6ZmRfUjc2d1Q3dnBsTUhDY1ZZNTdlcGk4d1JCT2Rra0paVEZWSmJ6TUcwSXY3V2ROZWxQcTE4M1U5VEJpMVh4OU16MUVBTms?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUt1MUxMUEJqdklCWTJYNnpqdEdBVVk2LTVFVGxodnh1clpPYVU4Wk5PMlc4c014SkRxVlBiVFdVSmFNWmxxWC1oQ3l6ZmRfUjc2d1Q3dnBsTUhDY1ZZNTdlcGk4d1JCT2Rra0paVEZWSmJ6TUcwSXY3V2ROZWxQcTE4M1U5VEJpMVh4OU16MUVBTms?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Naim century, South Africa, Bangladesh, cricket match, Dawn | hashtags: #Cricket #SouthAfrica #Bangladesh #Naim #Sports
-- Scheduled: Tue 08 Dec, 04:34 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnlPRE9oNDhIT2o3c2U1bkQ5MWFzdGpjYzVhTW12M19UdUNMNkJtc2pwMkZPM0FRN0hfVmFiNjAyMGRHaUFnQW81ZlExU1VQbHhmNTk0LXBZeFRtbk9WTi1iQldHUGdjMHhNMnV3Vjk2bl96RmdEZmpwVlBmWG5KRmNmTlF1VW9SSWh3cDNZWTRXWXEwT0VycXhOTjdxanFwZUJ0YWlKTFdJMWRuelVUOWJ5RFY5SUZRRGFDRFZmS0FlR2h4d1pBSU9hcHVpMkpNallrOEVGdFhNdE50?oc=5
+- Supporting coverage: Dawn, Dawn Latest, The Current, ProPakistani
+- Keywords: Dar-e-Nijaat, LHC, Pemra, Gujjar community, ban petition | hashtags: #LHC #PEMRA #DareNijaat #LahoreHighCourt
+- Scheduled: Tue 08 Dec, 01:40 PM PKT
 - Caption:
 ```
-A brilliant century by Naim proved insufficient as South Africa managed to overcome Bangladesh in their recent encounter.
+The Lahore High Court has directed Pemra to decide within 30 days on a petition seeking a ban on 'Dar-e-Nijaat'.
 
-According to Dawn, Bangladesh's Naim scored a notable century, but it was not enough to secure a victory as South Africa ultimately defeated Bangladesh in the match.
+The Lahore High Court has ordered Pemra to review and decide upon a petition seeking a ban on the show 'Dar-e-Nijaat'. The petition argues the program features a derogatory portrayal of the Gujjar community.
 
-ڈان کے مطابق بنگلہ دیش کے نعیم نے شاندار سنچری بنائی لیکن وہ ناکافی ثابت ہوئی کیونکہ جنوبی افریقہ نے میچ میں بنگلہ دیش کو شکست دے دی۔
+لاہور ہائیکورٹ نے پیمرا کو ہدایت کی ہے کہ ڈار نجات پر پابندی کی درخواست پر تیس دن کے اندر فیصلہ کیا جائے۔ درخواست میں گجر کمیونٹی کی مبینہ طور پر توہین آمیز عکاسی کا الزام لگایا گیا ہے۔
 
-First reported by Dawn; also reported by Dawn Latest.
+First reported by Dawn
 
-#Cricket #SouthAfrica #Bangladesh #Naim #Sports
+#LHC #PEMRA #DareNijaat #LahoreHighCourt
 ```
 
-### PTA announces TW1 undersea cable maintenance amid internet disruptions  [NORMAL]
-- Poster: انٹرنیٹ میں خلل، TW1 کیبل کی مرمت کا اعلان / TW1 cable maintenance announced amid internet issues | category other
-- Alternative headline: Pakistan faces internet slowdowns as TW1 cable maintenance begins
+### Apple Pay officially launches in Pakistan, announces IT minister  [NORMAL]
+- Poster: پاکستان میں ایپل پے کی باضابطہ سروس کا آغاز / Apple Pay officially launched in Pakistan | category tech
+- Alternative headline: Apple Pay makes its official entry into Pakistan digital market
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions
-- Supporting coverage: Geo News, Geo News
-- Keywords: TW1 undersea cable, PTA, internet disruptions, Transworld Associates, Pakistan internet | hashtags: #PTA #InternetDisruption #TW1Cable #Pakistan #Tech
-- Scheduled: Tue 08 Dec, 04:44 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNkbU1CdFpxdUtYXzZpSXlLYWUtaEpNZjhrbUNFaXo1ZzZKVzBfWmJ4V1l5NG9KRXZ5UDhYUEs5SzRsNjNTNV9PVm4xZzNBMFFoRWdLb1RzbmJMVkF3dnJPQTk5YmU3ZzFMZUdSMUFfNDBlSkloSVh0cllIV3hSSDVkZGVLTlJkMmdqRHFXc1lpVjNuUU5zUzM3MmhRb0dxQXc?oc=5
+- Supporting coverage: The Express Tribune, Geo News, Geo News, ARY News
+- Keywords: Apple Pay Pakistan, Shaza Fatima, IT ministry, digital payments, tech launch | hashtags: #ApplePay #Pakistan #DigitalPakistan #TechNews
+- Scheduled: Tue 08 Dec, 01:50 PM PKT
 - Caption:
 ```
-Pakistan's internet users face further tests as scheduled maintenance on the TW1 undersea cable begins.
+Apple Pay has officially launched in Pakistan, marking a major milestone for digital payments in the country.
 
-According to Geo News, the Pakistan Telecommunication Authority announced scheduled maintenance on the TW1 undersea cable operated by Transworld Associates from December 8 to 19. Additional capacity has been arranged through alternative links to minimise service impact.
+Apple Pay has officially been launched in Pakistan, according to an announcement by the IT minister. The digital payment service will allow users in the country to conduct secure transactions using their Apple devices.
 
-جیو نیوز کے مطابق پاکستان ٹیلی کمیونیکیشن اتھارٹی نے 8 سے 19 دسمبر تک TW1 زیر سمندر کیبل کی شیڈول مرمت کا اعلان کیا ہے۔ انٹرنیٹ سروسز کو برقرار رکھنے کے متبادل انتظامات کیے گئے ہیں۔
+وزیرِ مملکت برائے انفارمیشن ٹیکنالوجی نے پاکستان میں ایپل پے کی باضابطہ سروس شروع کرنے کا اعلان کر دیا ہے، جس سے ڈیجیٹل ادائیگیوں کو فروغ ملے گا۔
 
-First reported by Geo News.
+First reported by The Express Tribune
 
-#PTA #InternetDisruption #TW1Cable #Pakistan #Tech
+#ApplePay #Pakistan #DigitalPakistan #TechNews
 ```
 
-### Pakistan and Türkiye explore AI-driven agricultural cooperation  [NORMAL]
-- Poster: پاکستان اور ترکی کا زرعی شعبے میں تعاون / Pakistan and Turkiye explore agri-tech cooperation | category tech_ai
-- Alternative headline: Ankara and Islamabad discuss artificial intelligence in agriculture
+### Pentagon drafts order to halt US aid to Ukraine if govt shuts down  [NORMAL]
+- Poster: امریکی شٹ ڈاؤن پر یوکرین امداد بند اور فوج کے انخلا کا مسودہ تیار / US may halt Ukraine aid and pull troops on shutdown | category world
+- Alternative headline: Hegseth prepares plans to pull US troops from Europe on shutdown
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlFpNWxhSDlJcWpTaEdfTE9EdzJxWWYyeUFMY1E4X0Q3Q2Z6WmRBYlkwemlwZzgtQnhTanB0RG9JTUNNZm1mTmROc2wtUzc0WHRjR0h2anp4WWhQLThyMXdQM1hrS29MWVBfWHRJb3E1UF8wYXpXRXFmYzRKb21abldaZ1dNRG9PN1hBOUV1emhBQdIBmgFBVV95cUxOazFDekdxSTZtNGlmRkJaVkV0aDFEZFhDU3I3cWk0eXFXaG0zX0lpMk9CN3huRUVtMlNZVVBIaDZyZzZ2Tm0tYVhmb3hwOHktekhsQVBJYTY3TEJFcmtFREFiVWNJSkRoUmdLRl9qMXdMR2JIYVFGUGt2SzJ0NGs1el9zN0pweHhxWWtpR1RweHhBT1RBc1JYNjl3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlFpNWxhSDlJcWpTaEdfTE9EdzJxWWYyeUFMY1E4X0Q3Q2Z6WmRBYlkwemlwZzgtQnhTanB0RG9JTUNNZm1mTmROc2wtUzc0WHRjR0h2anp4WWhQLThyMXdQM1hrS29MWVBfWHRJb3E1UF8wYXpXRXFmYzRKb21abldaZ1dNRG9PN1hBOUV1emhBQdIBmgFBVV95cUxOazFDekdxSTZtNGlmRkJaVkV0aDFEZFhDU3I3cWk0eXFXaG0zX0lpMk9CN3huRUVtMlNZVVBIaDZyZzZ2Tm0tYVhmb3hwOHktekhsQVBJYTY3TEJFcmtFREFiVWNJSkRoUmdLRl9qMXdMR2JIYVFGUGt2SzJ0NGs1el9zN0pweHhxWWtpR1RweHhBT1RBc1JYNjl3?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: AI agricultural cooperation, Pakistan, Turkiye, agriculture, artificial intelligence, Express Tribune | hashtags: #Pakistan #Turkiye #Agriculture #AI #Tech
-- Scheduled: Tue 08 Dec, 04:54 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPMU10bUlFcmhDdm43M1RIaWFLRDd0TTVlQU9mUkRGMGtUMlN6ajZ0M1Y1M2lic29vMVVmVWRqaUpRWTdBX0FJYjVvanNxUGJRbklOVHY1Qm1lTzZCUDZZZFdxSXk4eWw1S1pUWERDZ3ZRT0paSE8wYTdwcmN2ODhkeVU5OEpiU1FManVJaXZFVXVVX2J1UWNmQk5XcV94NjNGVWdzQ2ExS21obXR2c01IblZCQ2NzX0U4cWl5dXc3bGxiMU0zMnZTSjM3dHZRQQ?oc=5
+- Supporting coverage: BBC World, The Express Tribune
+- Keywords: US aid to Ukraine, Pentagon, Hegseth, government shutdown, US troops Europe | hashtags: #USAid #Ukraine #Pentagon #WorldNews
+- Scheduled: Tue 08 Dec, 02:00 PM PKT
 - Caption:
 ```
-Pakistan and Türkiye are taking steps to enhance their bilateral ties by looking into artificial intelligence applications in farming.
+Reports indicate a draft order has been prepared to halt US aid to Ukraine and pull troops from Europe during a government shutdown.
 
-According to The Express Tribune, Pakistan and Türkiye have explored avenues for AI-driven agricultural cooperation to boost efficiency and technological ties in the farming sector.
+Reports reveal that an order has been drafted to halt US aid to Ukraine and withdraw American troops from Europe if a US government shutdown occurs. The contingency measures reflect potential drastic shifts in foreign policy priorities.
 
-دی ایکسپریس ٹریبیون کے مطابق پاکستان اور ترکی نے زراعت کے شعبے میں مصنوعی ذہانت کے ذریعے تعاون کے امکانات کا جائزہ لیا ہے۔
+رپورٹس کے مطابق امریکی حکومت کی بندش کی صورت میں یوکرین کی امداد روکنے اور یورپ سے امریکی فوجیوں کے انخلا کے لیے ایک حکم نامے کا مسودہ تیار کر لیا گیا ہے۔
 
-First reported by The Express Tribune.
+First reported by The Express Tribune
 
-#Pakistan #Turkiye #Agriculture #AI #Tech
+#USAid #Ukraine #Pentagon #WorldNews
 ```
 
-### CPEC is not a magic wand, notes Express Tribune report  [NORMAL]
-- Poster: سی پیک کوئی جادو کی چھڑی نہیں: رپورٹ / CPEC is not a magic wand: report | category economy
-- Alternative headline: CPEC cannot solve all economic issues instantly: report
+### Shehbaz assures Albanese of foreign nationals' security in Pakistan  [NORMAL]
+- Poster: شہباز شریف کی آسٹریلوی ہم منصب کو غیر ملکیوں کی سیکیورٹی کی یقین دہانی / Shehbaz assures Albanese of foreign nationals' security | category politics
+- Alternative headline: PM Shehbaz offers condolences to Australian PM over national's death
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNWlQeVQyZnE3VjE0ZFBWNC01Y21JU05NLWlHeWRLbUZ2QkxRMXdwV3VSZko3aFU2MEFraG55RVUxbS1uaXNnNHhrYlNkUWxPTjJ5NUhmR3l4SHlJRk5RU1k3MnZUdHU3bkHSAXJBVV95cUxNczgybXhTS0VwZUhrN2hHd2VmQlVKYnZ3LXVSYkE5ekg2U0tvQ1poTWZ0RlhkeTRlbGt0RHpITDNVTnZlaXUxTVJzNDgteEJHUF9mM2pPRENNWXFHcWdzal9zdnVqY0ttMDRqZ00zUkR5UXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNWlQeVQyZnE3VjE0ZFBWNC01Y21JU05NLWlHeWRLbUZ2QkxRMXdwV3VSZko3aFU2MEFraG55RVUxbS1uaXNnNHhrYlNkUWxPTjJ5NUhmR3l4SHlJRk5RU1k3MnZUdHU3bkHSAXJBVV95cUxNczgybXhTS0VwZUhrN2hHd2VmQlVKYnZ3LXVSYkE5ekg2U0tvQ1poTWZ0RlhkeTRlbGt0RHpITDNVTnZlaXUxTVJzNDgteEJHUF9mM2pPRENNWXFHcWdzal9zdnVqY0ttMDRqZ00zUkR5UXc?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: CPEC, China-Pakistan Economic Corridor, economy, Express Tribune | hashtags: #CPEC #Economy #Pakistan #China #ExpressTribune
-- Scheduled: Tue 08 Dec, 05:04 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVlUQW9Tanp5czlQTTFXTGtwWEZCMzQzWU1OVGF3ZENld2toVzdocDJ2MnZmTVJKV1dKN2VudXlvSzRqM2ZJdDI4VjJRNzFyWjVRTHJrLVlCRDdrZDhoRjVHcHJyMVNKZ0tYdjRQbUpnY0Nlb0hRX21YMDhJTXdyZjBtbzZsUjk2SEwtcXJLMGNsa0hZU1h6ZmYteGhkTWI5QzJNamNPVXctZ1dWZWp2MVNNY1NvRVBncHVKZFo2eDAtalRYRmFGNkxB?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Shehbaz Sharif Anthony Albanese, foreign nationals security, condolences, Pakistan Australia | hashtags: #ShehbazSharif #AnthonyAlbanese #PakistanAustralia #Diplomacy
+- Scheduled: Tue 08 Dec, 02:10 PM PKT
 - Caption:
 ```
-An assessment of the China-Pakistan Economic Corridor highlights realistic expectations regarding its economic impact.
+Prime Minister Shehbaz Sharif assured Australian counterpart Anthony Albanese of robust security for foreign nationals in Pakistan.
 
-According to The Express Tribune, discussions surrounding the China-Pakistan Economic Corridor (CPEC) point out that the initiative should not be viewed as a 'magic wand' for all economic challenges.
+Prime Minister Shehbaz Sharif held a conversation with Australian Prime Minister Anthony Albanese, offering condolences over the death of an Australian national and assuring him of comprehensive security measures for all foreign nationals in Pakistan.
 
-دی ایکسپریس ٹریبیون کے مطابق، چین پاکستان اقتصادی راہداری (سی پیک) کے حوالے سے بحث میں اس بات پر زور دیا گیا ہے کہ اس منصوبے کو تمام معاشی مسائل کے حل کے لیے جادو کی چھڑی نہیں سمجھنا چاہیے۔
+وزیراعظم شہباز شریف نے آسٹریلوی ہم منصب انتھونی البانی سے گفتگو کرتے ہوئے ایک آسٹریلوی شہری کی ہلاکت پر تعزیت کا اظہار کیا اور پاکستان میں غیر ملکیوں کی مکمل سیکیورٹی کی یقین دہانی کرائی۔
 
-First reported by The Express Tribune.
+First reported by Dawn
 
-#CPEC #Economy #Pakistan #China #ExpressTribune
+#ShehbazSharif #AnthonyAlbanese #PakistanAustralia #Diplomacy
 ```
 
-### Cabinet raises objections over government's contract revocation right  [NORMAL]
-- Poster: کبینہ کی حکومت کے معاہدے منسوخ کرنے کے اختیار پر اعتراض / Cabinet objects to contract revocation powers | category politics
-- Alternative headline: Federal cabinet objects to proposed contract cancellation powers
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWZ4TElMX3hjNzZBY2FnSlNqQ0V2ZDAxRkc4eDFPQkNTX1FjeG1KT0ZGeV9PLVJxRkIyc1lwWG1mTHphLWVraVd1dzRqeUY4N0g2WjNyMXUtcy1MYlBoOWFRc1VkM3JGSHN5eEItWlVUcnJMWmlUR1IxM0tLVVBuNzdDRkZyZjBSSW1vaVpFQ1_SAZgBQVVfeXFMUEk3eXM2Qzl6UGF0U0VlaG0tSTdwNEJiZl9jSUkwZ2FLOUh5NGZ2Y09UU2JOckdzZEwyVTl4ZWVMemgzd3JGVHEtV2t4TnRzNVJFUWlUeWxwQlpTcTdkNy1SSkNSWjJfV1ZDZVdlekY0TzRnbmM1U0FLVi1EeFdVQ2tIbzE0N0drWDlPN2JEUWZPV0VQTFQtSjA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWZ4TElMX3hjNzZBY2FnSlNqQ0V2ZDAxRkc4eDFPQkNTX1FjeG1KT0ZGeV9PLVJxRkIyc1lwWG1mTHphLWVraVd1dzRqeUY4N0g2WjNyMXUtcy1MYlBoOWFRc1VkM3JGSHN5eEItWlVUcnJMWmlUR1IxM0tLVVBuNzdDRkZyZjBSSW1vaVpFQ1_SAZgBQVVfeXFMUEk3eXM2Qzl6UGF0U0VlaG0tSTdwNEJiZl9jSUkwZ2FLOUh5NGZ2Y09UU2JOckdzZEwyVTl4ZWVMemgzd3JGVHEtV2t4TnRzNVJFUWlUeWxwQlpTcTdkNy1SSkNSWjJfV1ZDZVdlekY0TzRnbmM1U0FLVi1EeFdVQ2tIbzE0N0drWDlPN2JEUWZPV0VQTFQtSjA?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: contract revocation right, cabinet, government contracts, Express Tribune, politics | hashtags: #Cabinet #GovernmentContracts #PakistanPolitics #ExpressTribune
-- Scheduled: Tue 08 Dec, 05:14 AM PKT
-- Caption:
-```
-The federal cabinet has expressed reservations regarding provisions concerning the government's ability to revoke contracts.
-
-According to The Express Tribune, the cabinet has raised objections regarding the government's right to revoke contracts, sparking discussions on administrative procedures.
-
-دی ایکسپریس ٹریبیون کے مطابق، کابینہ نے حکومت کے معاہدے منسوخ کرنے کے اختیار پر تحفظات کا اظہار کیا ہے۔
-
-First reported by The Express Tribune.
-
-#Cabinet #GovernmentContracts #PakistanPolitics #ExpressTribune
-```
-
-- Indian outlets blocked this run: 1 items
+- Indian outlets blocked this run: 13 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -288,25 +264,26 @@ First reported by The Express Tribune.
 - [published] promo | [YouTube] WHO IS RUNNING PAKISTAN? MOHSIN NAQVI LOSES HIS COOL, PM MIS | Mon 07 Dec, 06:05 AM PKT
 - [published] normal | Safety of foreign nationals is Pakistan’s top priority, Dar tells Cana | Mon 07 Dec, 02:47 PM PKT
 - [published] promo | [YouTube] GOVERNMENT LOGIC EXPOSED! MOHSIN NAQVI, ATTA TARAR & BUGTI K | Tue 08 Dec, 04:24 AM PKT
-- [queued] promo | [YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT  | Tue 08 Dec, 04:24 AM PKT
+- [published] promo | [YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT  | Tue 08 Dec, 04:24 AM PKT
 - [queued] promo | [YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S | Tue 08 Dec, 04:24 AM PKT
-- [queued] normal | PTI open to PPP alliance if it rejects KP governor rule extension | Tue 08 Dec, 04:24 AM PKT
-- [queued] normal | Naim century in vain as South Africa defeat Bangladesh | Tue 08 Dec, 04:34 AM PKT
-- [queued] normal | PTA announces TW1 undersea cable maintenance amid internet disruptions | Tue 08 Dec, 04:44 AM PKT
-- [queued] normal | Pakistan and Türkiye explore AI-driven agricultural cooperation | Tue 08 Dec, 04:54 AM PKT
-- [queued] normal | CPEC is not a magic wand, notes Express Tribune report | Tue 08 Dec, 05:04 AM PKT
-- [queued] normal | Cabinet raises objections over government's contract revocation right | Tue 08 Dec, 05:14 AM PKT
+- [queued] normal | Federal cabinet approves two-month extension of KP governor’s rule | Tue 08 Dec, 01:30 PM PKT
+- [queued] normal | LHC directs Pemra to decide petition on Dar-e-Nijaat ban | Tue 08 Dec, 01:40 PM PKT
+- [queued] normal | Apple Pay officially launches in Pakistan, announces IT minister | Tue 08 Dec, 01:50 PM PKT
+- [queued] normal | Pentagon drafts order to halt US aid to Ukraine if govt shuts down | Tue 08 Dec, 02:00 PM PKT
+- [queued] normal | Shehbaz assures Albanese of foreign nationals' security in Pakistan | Tue 08 Dec, 02:10 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] GOVERNMENT LOGIC EXPOSED! MOHSIN NAQVI, ATTA TARAR & BUGTI KE BAYANAAT'.
+- Published '[YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT & POLITICAL POWER GAME'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 6579 | output tokens: 3461
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 4 | prompt tokens: 17020 | output tokens: 6809
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting value: line 62 column 28 (char 2529)
