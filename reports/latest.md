@@ -1,16 +1,19 @@
-# News Hub report - Wed 09 Dec, 10:13 AM PKT
+# News Hub report - Thu 10 Dec, 12:08 AM PKT
 
 ## Collection
-- New items this run: 119 | items in rolling pool: 119
-- Unique story clusters: 100 (duplicates merged: 19)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 1
-- Items per outlet: Dawn 16, The Express Tribune 16, Dawn Pakistan 13, Geo News 12, Al Jazeera 8, Investify 8, samaa tv 7, Dawn Latest 7, Profit by Pakistan Today 7, ARY News 6, TechJuice 5, ProPakistani 2
+- New items this run: 293 | items in rolling pool: 293
+- Unique story clusters: 264 (duplicates merged: 29)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Al Jazeera 18, samaa tv 15, Geo News 13, ARY News 12, TechJuice 12, The Verge 10, Jang Urdu 8, ProPakistani 8, Pakistan Today 8, Profit by Pakistan Today 8, Dawn 7
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: Police Raid on Green Media House in Islamabad: What Happened Last Night? | https://www.youtube.com/watch?v=G7UvgyYb2S0
-- Adeel Raja: BILAWAL BHUTTO EXPOSED! HIS SHAMEFUL POLITICAL LOGIC | PPP’S DOUBLE STANDARDS | https://www.youtube.com/watch?v=qFnGsPkR7Lo
+- Feed entries checked: 45 | new uploads queued: 5 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPARENCY CONTROVERSY | https://www.youtube.com/watch?v=L1wAPs9AV1Q
+- Adeel Raja: BUSHRA BIBI’S EYESIGHT, WHO SCARED BILAWAL WITH IMRAN KHAN? | MARYAM NAWAZ TOILET CONTROVERSY | https://www.youtube.com/watch?v=LH6X_01wRXE
+- Adeel Raja Shorts: APPLE PAY IN PAKISTAN: DIGITAL REVOLUTION OR JUST ELITE CONVENIENCE? | https://www.youtube.com/watch?v=tFSa3nV5Kuw
+- Pakistan Inside Adeel Raja: MARYAM NAWAZ’S TOILET PLAQUE, PERVEZ KHATTAK’S U-TURN & PAKISTAN’S ECONOMY! | https://www.youtube.com/watch?v=dcIsLecKvhA
+- Pakistan Inside Adeel Raja: BILAWAL BHUTTO’S POLITICAL DOUBLE GAME! IMRAN KHAN’S SISTERS HAVE A MESSAGE | https://www.youtube.com/watch?v=c7wD822mmis
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,163 +29,18 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 10/10
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=ERROR | entries=0 | malformed=True
 
 ## Selected for the queue
-### Punjab Approves 2,500 Body Cams for Pera Field Officials  [NORMAL]
-- Poster: پنجاب حکومت کا پیرا فورس کے لیے ڈھائی ہزار باڈی کیمز کی منظوری / Punjab Approves 2,500 Body Cams for Pera | category politics
-- Alternative headline: Punjab CM Approves 2,500 Body Cams to Curb Pera Corruption
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2049997/punjab-cm-approves-purchase-of-2500-body-cams-for-pera-force | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2049997/punjab-cm-approves-purchase-of-2500-body-cams-for-pera-force
-- Supporting coverage: TechJuice, Dawn Pakistan, Dawn
-- Keywords: Pera body cams, Maryam Nawaz, Punjab Enforcement and Regulatory Authority, anti-encroachment, Punjab police | hashtags: #Punjab #Pera #MaryamNawaz #Transparency #Pakistan
-- Scheduled: Wed 09 Dec, 10:13 AM PKT
-- Caption:
-```
-To ensure transparency and curb corruption, Punjab Chief Minister Maryam Nawaz has approved the acquisition of 2,500 body cams for Pera field officials.
-
-Punjab Chief Minister Maryam Nawaz has approved the purchase of 2,500 body cameras for the Punjab Enforcement and Regulatory Authority (Pera) field officials in the first phase. The move aims to improve monitoring during anti-encroachment operations and address recent corruption complaints and bribery allegations against officials.
-
-وزیر اعلیٰ پنجاب مریم نواز نے انسداد تجاوزات اور کرپشن کی شکایات کے پیش نظر پیرا فورس کے فیلڈ اہلکاروں کے لیے پہلے مرحلے میں ڈھائی ہزار باڈی کیمز کی خریداری کی منظوری دے دی ہے۔
-
-First reported by Dawn Pakistan
-
-#Punjab #Pera #MaryamNawaz #Transparency #Pakistan
-```
-
-### Saudi Kingdom Tower Damaged, 13 Injured in Houthi Attack  [NORMAL]
-- Poster: حوثی حملے میں سعودی عرب کا کنگڈم ٹاورdamaged، 13 افراد زخمی / Kingdom Tower Damaged in Houthi Attack | category world
-- Alternative headline: Houthi Missile Strike on Riyadh's Kingdom Tower Injures 13
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/saudi-arabias-kingdom-tower-damaged-in-houthi-attack-13-injured | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/saudi-arabias-kingdom-tower-damaged-in-houthi-attack-13-injured
-- Supporting coverage: Al Jazeera, Business Recorder, ARY News, Dawn, Geo News
-- Keywords: Kingdom Tower attack, Houthis, Riyadh, Saudi Arabia, missile attack | hashtags: #SaudiArabia #Riyadh #KingdomTower #Houthi #WorldNews
-- Scheduled: Wed 09 Dec, 10:23 AM PKT
-- Caption:
-```
-Thirteen people were injured and material damage was reported after a projectile struck Riyadh's iconic Kingdom Tower.
-
-Saudi Arabia’s Kingdom Tower was damaged in a Houthi attack in Riyadh, injuring 13 people including seven Saudi citizens and six residents. The attack marks the latest in a series of strikes targeting prominent landmarks in the Saudi capital.
-
-سعودی عرب کا مشہور کنگڈم ٹاور حوثی حملے کی زد میں آ گیا جس کے نتیجے میں 13 افراد زخمی ہو گئے جبکہ عمارت کو بھی نقصان پہنچا۔
-
-First reported by ARY News
-
-#SaudiArabia #Riyadh #KingdomTower #Houthi #WorldNews
-```
-
-### Trump Threatens Troop and Ukraine Aid Cuts If US Government Shuts Down  [NORMAL]
-- Poster: امریکی حکومت بند ہوئی تو فوج اور یوکرین امداد میں کٹوتی کی دھمکی / Trump Warns of Troop and Ukraine Cuts | category world
-- Alternative headline: US Government Shutdown Could Trigger Troop and Ukraine Cuts, Warns Trump
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUx2SUROZWhpUUMyV3U1MGpzeHZaQnYwTWhYWGt5YTIyb1NISmpLOGVhUE9QWUNrUm9XZ0NUY3UzS0tDdFZVOTEwUnNDM25IVkhNZ3ZKYzIyY2w4YmhUamQzOVJEei1pUjNlMjVDSjFLOG9LaWYxeV9fLW0zempYOUlZV2FJU2U0ZnE3cExLdDkzR1Yt?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUx2SUROZWhpUUMyV3U1MGpzeHZaQnYwTWhYWGt5YTIyb1NISmpLOGVhUE9QWUNrUm9XZ0NUY3UzS0tDdFZVOTEwUnNDM25IVkhNZ3ZKYzIyY2w4YmhUamQzOVJEei1pUjNlMjVDSjFLOG9LaWYxeV9fLW0zempYOUlZV2FJU2U0ZnE3cExLdDkzR1Yt?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Trump government shutdown, Ukraine aid, US troops, government shutdown | hashtags: #DonaldTrump #USNews #Ukraine #GovernmentShutdown #WorldNews
-- Scheduled: Wed 09 Dec, 10:33 AM PKT
-- Caption:
-```
-US President-elect Donald Trump has warned of sweeping cuts to troop levels and foreign aid to Ukraine if the government faces a shutdown.
-
-Donald Trump has threatened to implement cuts affecting US troops and assistance to Ukraine in the event of a US government shutdown, according to reports published by Dawn.
-
-ڈونلڈ ٹرمپ نے دھمکی دی ہے کہ اگر امریکی حکومت بند ہوتی ہے تو فوج اور یوکرین کے لیے امداد میں کٹوتی کی جائے گی۔
-
-First reported by Dawn
-
-#DonaldTrump #USNews #Ukraine #GovernmentShutdown #WorldNews
-```
-
-### US State Department Reports Cybersecurity Breach  [NORMAL]
-- Poster: امریکی محکمہ خارجہ میں سکیورٹی کی خلاف ورزی کا انکشاف / US State Dept Reports Cyber Breach | category tech
-- Alternative headline: Cybersecurity Breach Reported at US State Department
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmJMYnV0MkVaWmNtcDVILVJuY29HYnZLa2FtdHhpVmlGbFd1Nmd6cWIxNmc0SE52MDVlaVF6Unl5alFkTWpmWTBDLTZldVNCU081eF9RRGVOV2RDV1B0ZTdzZlppLVJWZkpMaWpBeTRZaXFSVTZqU09QcHlRSWFlZkdn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmJMYnV0MkVaWmNtcDVILVJuY29HYnZLa2FtdHhpVmlGbFd1Nmd6cWIxNmc0SE52MDVlaVF6Unl5alFkTWpmWTBDLTZldVNCU081eF9RRGVOV2RDV1B0ZTdzZlppLVJWZkpMaWpBeTRZaXFSVTZqU09QcHlRSWFlZkdn?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: US State Dept cyber breach, cybersecurity, US State Department, hack | hashtags: #CyberSecurity #USStateDept #TechNews #DataBreach #WorldNews
-- Scheduled: Wed 09 Dec, 10:43 AM PKT
-- Caption:
-```
-The United States State Department has officially reported a cybersecurity breach, prompting investigations.
-
-The US State Department has reported a cybersecurity breach, according to updates published by Dawn. Further details regarding the scale and origins of the breach are awaited as authorities investigate the incident.
-
-ڈان کی رپورٹ کے مطابق امریکی محکمہ خارجہ نے ایک سائبر سکیورٹی بریچ کی اطلاع دی ہے جس پر تحقیقات جاری ہیں۔
-
-First reported by Dawn
-
-#CyberSecurity #USStateDept #TechNews #DataBreach #WorldNews
-```
-
-### ASI Suspended After Viral Video With TikToker Sparks Action  [NORMAL]
-- Poster: ٹک ٹاکر کے ساتھ وائرل ویڈیو پر اے ایس آئی معطل / ASI Suspended Over Viral Video | category crime
-- Alternative headline: Assistant Sub-Inspector Suspended Over Controversial Online Video
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMFVaaDlQb2VnMlV5eVNyek85dU51b29jZG5xY3lrelgtdmtOdlFHRWJTZGFhT08wNXd6QmlJVG5QaVIxaVhKXzIyVFRRbTZzOHNVNnZYaWREcy12V1A3U3ZKN1FRWFpQTGYyZlZRaEdNdGptRU0w0gF_QVVfeXFMTlhzaW5VeTNDc2dRWGgzM1VnV0R5VkpPckZKS0M0ZmRlNTc0cFJGeHZTZjFNYktWNEQtQUZKcHlhSVNwTVV6UDNjMFlUeFV0bmU5NFRqazEwbVQ1YWhfdk5LOTZXWXhza2dMczZwdmZvNi1GM1ZmS3NLS1hkaTlSWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMFVaaDlQb2VnMlV5eVNyek85dU51b29jZG5xY3lrelgtdmtOdlFHRWJTZGFhT08wNXd6QmlJVG5QaVIxaVhKXzIyVFRRbTZzOHNVNnZYaWREcy12V1A3U3ZKN1FRWFpQTGYyZlZRaEdNdGptRU0w0gF_QVVfeXFMTlhzaW5VeTNDc2dRWGgzM1VnV0R5VkpPckZKS0M0ZmRlNTc0cFJGeHZTZjFNYktWNEQtQUZKcHlhSVNwTVV6UDNjMFlUeFV0bmU5NFRqazEwbVQ1YWhfdk5LOTZXWXhza2dMczZwdmZvNi1GM1ZmS3NLS1hkaTlSWQ?oc=5
-- Supporting coverage: The Express Tribune, TechJuice
-- Keywords: ASI suspended viral video, TikToker, police suspension, viral video | hashtags: #PakistanPolice #ViralVideo #TikTok #Suspended #News
-- Scheduled: Wed 09 Dec, 10:53 AM PKT
-- Caption:
-```
-An Assistant Sub-Inspector has been suspended from duty following the emergence of a viral video featuring a TikToker.
-
-An Assistant Sub-Inspector (ASI) has faced suspension after a video featuring the officer alongside a TikToker went viral online, triggering departmental disciplinary action.
-
-ایک ٹک ٹاکر کے ساتھ سوشل میڈیا پر ویڈیو وائرل ہونے کے بعد اے ایس آئی کو معطل کر دیا گیا ہے۔
-
-First reported by The Express Tribune
-
-#PakistanPolice #ViralVideo #TikTok #Suspended #News
-```
-
-### AJK Election Commission to Consult Parties Before Poonch Polls  [NORMAL]
-- Poster: آزاد کشمیر الیکشن کمیشن کا پونچھ اور سدھنوتی میں انتخابات پر مشاورت کا فیصلہ / AJK EC to Consult Parties on Poonch Polls | category politics
-- Alternative headline: AJK EC Initiates Preparations for Delayed Polls in Poonch and Sudhnoti
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: AJK Election Commission Poonch, AJK elections, Poonch, Sudhnoti, JAAC sit-in | hashtags: #AJK #ElectionCommission #Poonch #Kashmir #Politics
-- Scheduled: Wed 09 Dec, 11:03 AM PKT
-- Caption:
-```
-Following the end of prolonged protest sit-ins, the AJK Election Commission will consult political parties before scheduling polls in Poonch and Sudhnoti.
-
-The Azad Jammu and Kashmir (AJK) Election Commission has initiated preparations to hold elections in seven constituencies across Poonch and Sudhnoti districts. The move follows the conclusion of a nearly six-month protest sit-in by the Jammu Kashmir Joint Awami Action Committee, allowing normal life to resume.
-
-آزاد کشمیر الیکشن کمیشن نے طویل دھرنے ختم ہونے کے بعد پونچھ اور سدھنوتی کے حلقوں میں انتخابات کے انعقاد کے لیے سیاسی جماعتوں سے مشاورت کا فیصلہ کیا ہے۔
-
-First reported by Dawn Pakistan
-
-#AJK #ElectionCommission #Poonch #Kashmir #Politics
-```
-
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -291,32 +149,27 @@ First reported by Dawn Pakistan
 - [published] promo | [YouTube] PAKISTAN’S REFERENDUM PLAN READY! IMRAN KHAN, ESTABLISHMENT  | Tue 08 Dec, 04:24 AM PKT
 - [published] promo | [YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S | Tue 08 Dec, 04:24 AM PKT
 - [published] promo | [YouTube] Big Offer to Imran Khan’s Sisters? | Wed 09 Dec, 01:49 AM PKT
-- [queued] promo | [YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION? | Wed 09 Dec, 01:49 AM PKT
+- [published] promo | [YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION? | Wed 09 Dec, 01:49 AM PKT
 - [queued] promo | [YouTube] PPP KI ASLI AUQAT EXPOSED! WHO IS TRAPPING IMRAN KHAN IN THE | Wed 09 Dec, 01:49 AM PKT
 - [queued] promo | [YouTube] BILAWAL’S HYPOCRISY EXPOSED! PPP AND PML-N ON THE SAME PAGE? | Wed 09 Dec, 01:49 AM PKT
 - [failed] normal | Pakistan wins gold at Special Olympics Asia-Pacific 3x3 Basketball | Wed 09 Dec, 01:59 AM PKT
 - [queued] promo | [YouTube] Police Raid on Green Media House in Islamabad: What Happened | Wed 09 Dec, 10:13 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO EXPOSED! HIS SHAMEFUL POLITICAL LOGIC | PPP’S | Wed 09 Dec, 10:13 AM PKT
-- [queued] normal | Punjab Approves 2,500 Body Cams for Pera Field Officials | Wed 09 Dec, 10:13 AM PKT
-- [queued] normal | Saudi Kingdom Tower Damaged, 13 Injured in Houthi Attack | Wed 09 Dec, 10:23 AM PKT
-- [queued] normal | Trump Threatens Troop and Ukraine Aid Cuts If US Government Shuts Down | Wed 09 Dec, 10:33 AM PKT
-- [queued] normal | US State Department Reports Cybersecurity Breach | Wed 09 Dec, 10:43 AM PKT
-- [queued] normal | ASI Suspended After Viral Video With TikToker Sparks Action | Wed 09 Dec, 10:53 AM PKT
-- [queued] normal | AJK Election Commission to Consult Parties Before Poonch Polls | Wed 09 Dec, 11:03 AM PKT
+- [queued] promo | [YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPAREN | Thu 10 Dec, 12:08 AM PKT
+- [queued] promo | [YouTube] BUSHRA BIBI’S EYESIGHT, WHO SCARED BILAWAL WITH IMRAN KHAN?  | Thu 10 Dec, 12:08 AM PKT
+- [queued] promo | [YouTube] APPLE PAY IN PAKISTAN: DIGITAL REVOLUTION OR JUST ELITE CONV | Thu 10 Dec, 12:08 AM PKT
+- [queued] promo | [YouTube] MARYAM NAWAZ’S TOILET PLAQUE, PERVEZ KHATTAK’S U-TURN & PAKI | Thu 10 Dec, 12:08 AM PKT
+- [queued] promo | [YouTube] BILAWAL BHUTTO’S POLITICAL DOUBLE GAME! IMRAN KHAN’S SISTERS | Thu 10 Dec, 12:08 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] Big Offer to Imran Khan’s Sisters?'.
+- Published '[YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION?'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7666 | output tokens: 3922
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 6 | prompt tokens: 700 | output tokens: 269
+- Errors: 6
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=10.9077
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapi
