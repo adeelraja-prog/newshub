@@ -245261,7 +245261,1519 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "199638282f4ae6ea1e52faf3",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:02:32+00:00",
+      "last_update": "2026-12-09T04:36:14+00:00",
+      "event": "Saudi Arabia’s Kingdom Tower damaged in Houthi attack, 13 injured",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "attack",
+        "damaged",
+        "houthi",
+        "injured",
+        "kingdom",
+        "saudi",
+        "tower"
+      ],
+      "source_excerpt": "Saudi Arabia’s Kingdom Tower damaged in Houthi attack, 13 injured",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+          "published_at": "2026-12-09T02:02:32+00:00"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVVQWWJiQ3ZrMFN3eHJQblNFYXFWazgxX1VOM1RweDRfLVpKQ2daUTdjS0ZpZ0EtN3ZUVWI4RzBLdm5rWTc2WmZIX3lZcVdVcWtXSzNLeS14OG5kRGJ0LTRJUnV0VTREbjVvNU53WDBUSVBsOEx3T2J1UGpSb0hsdGJTUnNrUDdHRzBDMExKVXY2NXRqVFh6OUFadnNzdlZXSHRnYXFBd1RpSHVBMGZwQV81aTZ4R0Rld0RfdzhFS2nSAVZBVV95cUxNdDhvNDBxR3dwaTkwazRpVzlSM3hJcl9Nb1MtTHVQdzh5dFZXNjlZdHBfWUgzNmF2a2I4SjBJRnlBWUk4U0hxQzVpOTdyV21JS2l6M0x6Zw?oc=5",
+          "published_at": "2026-12-09T03:03:16+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/saudi-arabias-kingdom-tower-damaged-in-houthi-attack-13-injured",
+          "published_at": "2026-12-09T03:51:41+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDVkbTN3bW1uT19ZcnpSTGZ0M0RhcTFBSVNfQnBQNXF3TWpoU0dGTnBhYk5QaVZrZDFXVm8xVXVSaVRESk9VbjgyY2NzdnhDNi1fNW5WWk1EY2pTUTZaWWNLbzVkM19yQzRCUjZNbzZmbFMzc0pzMVppZTd5cXpEdlY5ZzkyMkd3STZLSQ?oc=5",
+          "published_at": "2026-12-09T04:26:36+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1VtZlpVMFZhX3F3aDkzb1lwN0lfUTJac0ZnYl95M0h4eWFzOTNyWC1fMDczVWhhaC0tS0pLTUcyV1drTjlWTWwtUWdDcm5paHllQnZRMkdoTlBseFRkNDdlWmNQdDFPMW45SUtZLXczbmhFZ21qUzIyTXFCdTVOQWs2VHJCU0o3Nk1XcHpLVHRDOWNRU1NrTkw0RWhLX0k?oc=5",
+          "published_at": "2026-12-09T04:36:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/saudi-arabias-kingdom-tower-damaged-in-houthi-attack-13-injured",
+        "publisher_url": "https://arynews.tv/saudi-arabias-kingdom-tower-damaged-in-houthi-attack-13-injured",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7c93c5e1554785d7a8f6d7d4",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:12:02+00:00",
+      "last_update": "2026-12-09T04:38:47+00:00",
+      "event": "Punjab CM approves purchase of 2,500 body cams for Pera force",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "500",
+        "accountability",
+        "acquisition",
+        "against",
+        "and",
+        "approved",
+        "approves",
+        "authority",
+        "bid",
+        "body",
+        "cams",
+        "chief",
+        "complaints",
+        "corruption",
+        "enforcement",
+        "ensure",
+        "field",
+        "first",
+        "following",
+        "for",
+        "force",
+        "lahore",
+        "maryam",
+        "minister",
+        "nawaz",
+        "number",
+        "officials",
+        "per",
+        "pera",
+        "phase",
+        "punjab",
+        "purchase",
+        "regulatory",
+        "the",
+        "transparency",
+        "tuesday"
+      ],
+      "source_excerpt": "LAHORE: Chief Minister Maryam Nawaz on Tuesday approved acquisition of 2,500 body cams in the first phase for the Punjab Enforcement and Regulatory Authority (Pera) force’s field officials in a bid to ensure transparency and accountability. Following a number of corruption complaints against the Per",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/punjab-approves-2500-body-cams-for-pera-field-officials/",
+          "published_at": "2026-12-09T04:12:02+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049997/punjab-cm-approves-purchase-of-2500-body-cams-for-pera-force",
+          "published_at": "2026-12-09T04:38:47+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWVzRnBYd05fNVdBRlJudElSaGhsa1FHY3djVHRrMmRQaHBadnBKRG1QRzRLSTFfWTkwZklOYkN1SXQ3MUo0aUIySnctclZQeUc3ZHZCa2FGeHlmNl81U1FobXpmTHBQaTZxaFluTzBQb0VDRVdIdEhYc2JyQWRBUVV3V2xMQlByYk5hS1J1VmRKWHQyemgtXzVB?oc=5",
+          "published_at": "2026-12-09T04:38:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049997/punjab-cm-approves-purchase-of-2500-body-cams-for-pera-force",
+        "publisher_url": "https://www.dawn.com/news/2049997/punjab-cm-approves-purchase-of-2500-body-cams-for-pera-force",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "19a79c71310f9c892496d939",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:34:02+00:00",
+      "last_update": "2026-12-09T04:34:02+00:00",
+      "event": "Trump threatens troop, Ukraine cuts if US govt shuts down",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cuts",
+        "dawn",
+        "down",
+        "govt",
+        "shuts",
+        "threatens",
+        "troop",
+        "trump",
+        "ukraine"
+      ],
+      "source_excerpt": "Trump threatens troop, Ukraine cuts if US govt shuts down Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUx2SUROZWhpUUMyV3U1MGpzeHZaQnYwTWhYWGt5YTIyb1NISmpLOGVhUE9QWUNrUm9XZ0NUY3UzS0tDdFZVOTEwUnNDM25IVkhNZ3ZKYzIyY2w4YmhUamQzOVJEei1pUjNlMjVDSjFLOG9LaWYxeV9fLW0zempYOUlZV2FJU2U0ZnE3cExLdDkzR1Yt?oc=5",
+          "published_at": "2026-12-09T04:34:02+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050045/trump-threatens-troop-ukraine-cuts-if-us-govt-shuts-down",
+          "published_at": "2026-12-09T04:34:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUx2SUROZWhpUUMyV3U1MGpzeHZaQnYwTWhYWGt5YTIyb1NISmpLOGVhUE9QWUNrUm9XZ0NUY3UzS0tDdFZVOTEwUnNDM25IVkhNZ3ZKYzIyY2w4YmhUamQzOVJEei1pUjNlMjVDSjFLOG9LaWYxeV9fLW0zempYOUlZV2FJU2U0ZnE3cExLdDkzR1Yt?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60f48905a1ae69bf689660f8",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:31:24+00:00",
+      "last_update": "2026-12-09T04:31:24+00:00",
+      "event": "US State Dept reports cybersecurity breach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breach",
+        "cybersecurity",
+        "dawn",
+        "dept",
+        "reports",
+        "state"
+      ],
+      "source_excerpt": "US State Dept reports cybersecurity breach Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmJMYnV0MkVaWmNtcDVILVJuY29HYnZLa2FtdHhpVmlGbFd1Nmd6cWIxNmc0SE52MDVlaVF6Unl5alFkTWpmWTBDLTZldVNCU081eF9RRGVOV2RDV1B0ZTdzZlppLVJWZkpMaWpBeTRZaXFSVTZqU09QcHlRSWFlZkdn?oc=5",
+          "published_at": "2026-12-09T04:31:24+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050043/us-state-dept-reports-cybersecurity-breach",
+          "published_at": "2026-12-09T04:31:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmJMYnV0MkVaWmNtcDVILVJuY29HYnZLa2FtdHhpVmlGbFd1Nmd6cWIxNmc0SE52MDVlaVF6Unl5alFkTWpmWTBDLTZldVNCU081eF9RRGVOV2RDV1B0ZTdzZlppLVJWZkpMaWpBeTRZaXFSVTZqU09QcHlRSWFlZkdn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "21b48294b140354a00822dd0",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T03:21:15+00:00",
+      "last_update": "2026-12-09T04:32:46+00:00",
+      "event": "ASI suspended over online video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asi",
+        "express",
+        "online",
+        "over",
+        "suspended",
+        "the",
+        "tribune",
+        "video"
+      ],
+      "source_excerpt": "ASI suspended over online video The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMFVaaDlQb2VnMlV5eVNyek85dU51b29jZG5xY3lrelgtdmtOdlFHRWJTZGFhT08wNXd6QmlJVG5QaVIxaVhKXzIyVFRRbTZzOHNVNnZYaWREcy12V1A3U3ZKN1FRWFpQTGYyZlZRaEdNdGptRU0w0gF_QVVfeXFMTlhzaW5VeTNDc2dRWGgzM1VnV0R5VkpPckZKS0M0ZmRlNTc0cFJGeHZTZjFNYktWNEQtQUZKcHlhSVNwTVV6UDNjMFlUeFV0bmU5NFRqazEwbVQ1YWhfdk5LOTZXWXhza2dMczZwdmZvNi1GM1ZmS3NLS1hkaTlSWQ?oc=5",
+          "published_at": "2026-12-09T03:21:15+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/asi-suspended-after-viral-video-with-tiktoker-sparks-action/",
+          "published_at": "2026-12-09T04:32:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMFVaaDlQb2VnMlV5eVNyek85dU51b29jZG5xY3lrelgtdmtOdlFHRWJTZGFhT08wNXd6QmlJVG5QaVIxaVhKXzIyVFRRbTZzOHNVNnZYaWREcy12V1A3U3ZKN1FRWFpQTGYyZlZRaEdNdGptRU0w0gF_QVVfeXFMTlhzaW5VeTNDc2dRWGgzM1VnV0R5VkpPckZKS0M0ZmRlNTc0cFJGeHZTZjFNYktWNEQtQUZKcHlhSVNwTVV6UDNjMFlUeFV0bmU5NFRqazEwbVQ1YWhfdk5LOTZXWXhza2dMczZwdmZvNi1GM1ZmS3NLS1hkaTlSWQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6fdfa7e96839800daa86e745",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T03:02:40+00:00",
+      "last_update": "2026-12-09T03:02:40+00:00",
+      "event": "AJK Election Commission to consult parties before scheduling polls in Poonch",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "and",
+        "assembly",
+        "azad",
+        "before",
+        "commission",
+        "constituencies",
+        "consult",
+        "disrupted",
+        "districts",
+        "election",
+        "elections",
+        "end",
+        "following",
+        "for",
+        "fresh",
+        "had",
+        "has",
+        "holding",
+        "initiated",
+        "ins",
+        "jammu",
+        "kashmir",
+        "legislative",
+        "life",
+        "muzaffarabad",
+        "normal",
+        "parties",
+        "polls",
+        "poonch",
+        "preparations",
+        "prevented",
+        "prolonged",
+        "protest",
+        "scheduling",
+        "seven",
+        "sit",
+        "sudhnoti",
+        "that",
+        "the"
+      ],
+      "source_excerpt": "MUZAFFARABAD: The Azad Jammu and Kashmir (AJK) Election Commission has initiated fresh preparations for holding elections in seven constituencies of the Legislative Assembly in Poonch and Sudhnoti districts following the end of prolonged protest sit-ins that had disrupted normal life and prevented p",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch",
+          "published_at": "2026-12-09T03:02:40+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlo1bVRKSHd2eFVfVGMxLW9Hc3lzbnZqcjhPM29CQkttcV9ONnNyVkVZNW1BVkQwcjdLOUZZRGs4WDZZdlN4Wk1EZ0t4MlI1N1VFNnFlX0sxbUFRaFhhdnpwX2NxcmtIUllhcDFFM3FTU195N1c5U3RoZ2dJZTNlbWtIOVBsQ21yV1lqZmNPZjEwZWtJcTAwZTZ1SlFXZ0pnNEZtazQ5UERWaWt5V1BN?oc=5",
+          "published_at": "2026-12-09T03:02:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch",
+        "publisher_url": "https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "16e12a1c332fb5d3e00627ce",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:59:21+00:00",
+      "last_update": "2026-12-09T02:59:21+00:00",
+      "event": "IHC revives Rs6.8bn Employees Old-Age Benefits Institution case against ex-chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "8bn",
+        "against",
+        "age",
+        "benefits",
+        "case",
+        "chief",
+        "dawn",
+        "employees",
+        "ihc",
+        "institution",
+        "old",
+        "revives",
+        "rs6"
+      ],
+      "source_excerpt": "IHC revives Rs6.8bn Employees Old-Age Benefits Institution case against ex-chief Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODZWUVdUSndfNlhZRjBmZnpWa3A1d3JtY2JIblF4dVZseVFYd3ZhODBqdUI3QU9lQllBVTNIaTFYU29Uc1pHNnBWQWhzSkNQMWlua291cENiemIxZ1BGRXNUOC1XdlZqemhmRVFqZGF5SkdvcUEySENWQS1mS2NfbW94WnBwQWpVTUZubnA0b2VxajJsdXlRenlibXphSFQxTjVTclZYUU05OGlkY0REbDJIdw?oc=5",
+          "published_at": "2026-12-09T02:59:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050009/ihc-revives-rs68bn-employees-old-age-benefits-institution-case-against-ex-chief",
+          "published_at": "2026-12-09T02:59:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODZWUVdUSndfNlhZRjBmZnpWa3A1d3JtY2JIblF4dVZseVFYd3ZhODBqdUI3QU9lQllBVTNIaTFYU29Uc1pHNnBWQWhzSkNQMWlua291cENiemIxZ1BGRXNUOC1XdlZqemhmRVFqZGF5SkdvcUEySENWQS1mS2NfbW94WnBwQWpVTUZubnA0b2VxajJsdXlRenlibXphSFQxTjVTclZYUU05OGlkY0REbDJIdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e441a8e7c322dfd8b8091613",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:06:35+00:00",
+      "last_update": "2026-12-09T04:06:35+00:00",
+      "event": "Pakistan, UK reaffirm ambition to grow bilateral trade, address business barriers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "ambition",
+        "barriers",
+        "bilateral",
+        "business",
+        "grow",
+        "pakistan",
+        "reaffirm",
+        "trade"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050055/pakistan-uk-reaffirm-ambition-to-grow-bilateral-trade-address-business-barriers",
+          "published_at": "2026-12-09T04:06:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050055/pakistan-uk-reaffirm-ambition-to-grow-bilateral-trade-address-business-barriers",
+        "publisher_url": "https://www.dawn.com/news/2050055/pakistan-uk-reaffirm-ambition-to-grow-bilateral-trade-address-business-barriers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3422e0a0acea10f44806a30",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T03:14:00+00:00",
+      "last_update": "2026-12-09T03:14:00+00:00",
+      "event": "PTI grills Achakzai during heated opposition moot",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abandons",
+        "achakzai",
+        "assembly",
+        "came",
+        "charged",
+        "deal",
+        "described",
+        "differences",
+        "during",
+        "establishment",
+        "even",
+        "exposes",
+        "fire",
+        "from",
+        "grills",
+        "heated",
+        "him",
+        "huddle",
+        "imran",
+        "islamabad",
+        "khan",
+        "leader",
+        "leaders",
+        "mahmood",
+        "moot",
+        "national",
+        "oppo",
+        "opposition",
+        "over",
+        "possible",
+        "pti",
+        "sition",
+        "stand",
+        "the",
+        "they",
+        "tuesday",
+        "under",
+        "vows",
+        "what",
+        "with"
+      ],
+      "source_excerpt": "• Charged huddle exposes differences over possible deal with establishment • Opposition leader vows to stand with Imran, even if PTI abandons him ISLAMABAD: Leader of the Oppo­sition in the National Assembly Mahmood Khan Achakzai on Tuesday came under fire from PTI leaders over what they described a",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050010/pti-grills-achakzai-during-heated-opposition-moot",
+          "published_at": "2026-12-09T03:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050010/pti-grills-achakzai-during-heated-opposition-moot",
+        "publisher_url": "https://www.dawn.com/news/2050010/pti-grills-achakzai-during-heated-opposition-moot",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f4a1a59b1efc605232c2f30a",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:52:39+00:00",
+      "last_update": "2026-12-09T04:52:39+00:00",
+      "event": "Outdated plans, staff shortages hampering polio eradication in Sindh",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "areas",
+        "certain",
+        "chaired",
+        "chief",
+        "discrepancies",
+        "during",
+        "efforts",
+        "eradication",
+        "factors",
+        "for",
+        "force",
+        "hampering",
+        "identified",
+        "incomplete",
+        "karachi",
+        "key",
+        "maps",
+        "meeting",
+        "micro",
+        "minister",
+        "outdated",
+        "plans",
+        "polio",
+        "provincial",
+        "routes",
+        "shortages",
+        "sindh",
+        "staff",
+        "syed",
+        "target",
+        "task",
+        "team",
+        "the",
+        "tuesday",
+        "were"
+      ],
+      "source_excerpt": "KARACHI: Outdated micro-plans, staff shortages, discrepancies in team routes and incomplete target maps were identified as key factors hampering polio eradication efforts in certain areas during a meeting of the Provincial Task Force for Polio Eradication on Tuesday. Chaired by Chief Minister Syed M",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2049975/outdated-plans-staff-shortages-hampering-polio-eradication-in-sindh",
+          "published_at": "2026-12-09T04:52:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2049975/outdated-plans-staff-shortages-hampering-polio-eradication-in-sindh",
+        "publisher_url": "https://www.dawn.com/news/2049975/outdated-plans-staff-shortages-hampering-polio-eradication-in-sindh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "441c4c2f40decadfd499a4ff",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T03:50:53+00:00",
+      "last_update": "2026-12-09T03:50:53+00:00",
+      "event": "Pakistan's stalled space programme: What can China's successes teach us?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "china",
+        "pakistan",
+        "programme",
+        "space",
+        "stalled",
+        "successes",
+        "teach",
+        "what"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050054/pakistans-stalled-space-programme-what-can-chinas-successes-teach-us",
+          "published_at": "2026-12-09T03:50:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050054/pakistans-stalled-space-programme-what-can-chinas-successes-teach-us",
+        "publisher_url": "https://www.dawn.com/news/2050054/pakistans-stalled-space-programme-what-can-chinas-successes-teach-us",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61d728489c8b63fcdc6823b4",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:35:10+00:00",
+      "last_update": "2026-12-09T04:35:10+00:00",
+      "event": "Editorial: State must act against Reko Diq attackers and address Balochistan grievances",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "address",
+        "against",
+        "and",
+        "attackers",
+        "balochistan",
+        "diq",
+        "editorial",
+        "grievances",
+        "must",
+        "reko",
+        "state"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050052/editorial-state-must-act-against-reko-diq-attackers-and-address-balochistan-grievances",
+          "published_at": "2026-12-09T04:35:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050052/editorial-state-must-act-against-reko-diq-attackers-and-address-balochistan-grievances",
+        "publisher_url": "https://www.dawn.com/news/2050052/editorial-state-must-act-against-reko-diq-attackers-and-address-balochistan-grievances",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f5ed4bf603104021fc77f8e",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:51:34+00:00",
+      "last_update": "2026-12-09T04:51:34+00:00",
+      "event": "Foreign tourists explore Gandharan, Buddhist heritage at Peshawar Museum",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "buddhist",
+        "explore",
+        "foreign",
+        "gandharan",
+        "heritage",
+        "museum",
+        "peshawar",
+        "tourists"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050059/foreign-tourists-explore-gandharan-buddhist-heritage-at-peshawar-museum",
+          "published_at": "2026-12-09T04:51:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2050059/foreign-tourists-explore-gandharan-buddhist-heritage-at-peshawar-museum",
+        "publisher_url": "https://www.dawn.com/news/2050059/foreign-tourists-explore-gandharan-buddhist-heritage-at-peshawar-museum",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab077341275aa0f1efd4f59d",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:18:03+00:00",
+      "last_update": "2026-12-09T04:18:03+00:00",
+      "event": "Colgate buys P&G plant at Karachi's Port Qasim",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acquisition",
+        "approved",
+        "area",
+        "assets",
+        "buys",
+        "ccp",
+        "certain",
+        "cleared",
+        "colgate",
+        "commission",
+        "competition",
+        "gamble",
+        "has",
+        "industrial",
+        "islamabad",
+        "its",
+        "karachi",
+        "ltd",
+        "manufacturing",
+        "molive",
+        "pakistan",
+        "pal",
+        "phase",
+        "plant",
+        "port",
+        "procter",
+        "proposed",
+        "pvt",
+        "qasim",
+        "revie",
+        "the",
+        "transaction"
+      ],
+      "source_excerpt": "ISLAMABAD: The Competition Commission of Pakistan (CCP) has approved Colgate-Pal­molive (Pakistan) Ltd’s proposed acquisition of certain manufacturing assets of Procter & Gamble Pakistan (Pvt) Ltd at the Port Qasim Industrial Area, Karachi. The commission cleared the transaction in its Phase-I revie",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2049984/colgate-buys-pampg-plant-at-karachis-port-qasim",
+          "published_at": "2026-12-09T04:18:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2049984/colgate-buys-pampg-plant-at-karachis-port-qasim",
+        "publisher_url": "https://www.dawn.com/news/2049984/colgate-buys-pampg-plant-at-karachis-port-qasim",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b3bde551753ad02c080e0bdb",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T05:13:09+00:00",
+      "last_update": "2026-12-09T05:13:09+00:00",
+      "event": "Karachi family seeks Rs 95.2m compensation over fatal truck accident",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accident",
+        "compensation",
+        "family",
+        "fatal",
+        "karachi",
+        "over",
+        "seeks",
+        "truck"
+      ],
+      "source_excerpt": "Karachi family seeks Rs 95.2m compensation over fatal truck accident",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-family-seeks-rs-95-2m-compensation-over-fatal-truck-accident",
+          "published_at": "2026-12-09T05:13:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-family-seeks-rs-95-2m-compensation-over-fatal-truck-accident",
+        "publisher_url": "https://arynews.tv/karachi-family-seeks-rs-95-2m-compensation-over-fatal-truck-accident",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42a06148573d67c3707e2cd1",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T05:09:17+00:00",
+      "last_update": "2026-12-09T05:09:17+00:00",
+      "event": "16 Pakistani hockey players arrested in Karachi over attempt to travel to US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "attempt",
+        "hockey",
+        "karachi",
+        "over",
+        "pakistani",
+        "players",
+        "travel"
+      ],
+      "source_excerpt": "16 Pakistani hockey players arrested in Karachi over attempt to travel to US",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/16-pakistani-hockey-players-arrested-in-karachi-over-attempt-to-travel-to-us",
+          "published_at": "2026-12-09T05:09:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/16-pakistani-hockey-players-arrested-in-karachi-over-attempt-to-travel-to-us",
+        "publisher_url": "https://arynews.tv/16-pakistani-hockey-players-arrested-in-karachi-over-attempt-to-travel-to-us",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7fa06402051c7be1c38e284",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:38:54+00:00",
+      "last_update": "2026-12-09T04:38:54+00:00",
+      "event": "Pakistan gives crushing response to terrorists involved in Reko Diq attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "crushing",
+        "diq",
+        "geo",
+        "gives",
+        "involved",
+        "news",
+        "pakistan",
+        "reko",
+        "response",
+        "terrorists"
+      ],
+      "source_excerpt": "Pakistan gives crushing response to terrorists involved in Reko Diq attack Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkRvaWtBTTFTR1hqWDVWdUpfdUtCR0VJVTk3OFBQUGh2cWY3eDZSdXNfOENUTFZiRm5LSVZqZHZsellGNnhHR0VQLVIzeXVyLUJLbEV4YWd6bXhBcTg5dUp2ekVZMWt1dXNRVDhqZ3Z0VGZkblZDYllYRUNrdFVNSnNVRkJVaG0tdmFKQVBpMkhrak1MOWJhR19RR3FubWZCZHlwN09INDA3NHdCRGNMWk5GU3BxQlQ5MEE?oc=5",
+          "published_at": "2026-12-09T04:38:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkRvaWtBTTFTR1hqWDVWdUpfdUtCR0VJVTk3OFBQUGh2cWY3eDZSdXNfOENUTFZiRm5LSVZqZHZsellGNnhHR0VQLVIzeXVyLUJLbEV4YWd6bXhBcTg5dUp2ekVZMWt1dXNRVDhqZ3Z0VGZkblZDYllYRUNrdFVNSnNVRkJVaG0tdmFKQVBpMkhrak1MOWJhR19RR3FubWZCZHlwN09INDA3NHdCRGNMWk5GU3BxQlQ5MEE?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8aae5f6a020f20a48920cc10",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:47:13+00:00",
+      "last_update": "2026-12-09T04:47:13+00:00",
+      "event": "Who was Sudais Baloch, killed in Pakistani operation in Nimroz?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baloch",
+        "killed",
+        "nimroz",
+        "operation",
+        "pakistani",
+        "samaa",
+        "sudais",
+        "was",
+        "who"
+      ],
+      "source_excerpt": "Who was Sudais Baloch, killed in Pakistani operation in Nimroz? samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkk3R19vMlFJRThtN2EtWFcwdmZ6TWpabEZGNWVWX183czdKUl9GcmtURHRKTVA4TUFUZ21XQTdkVXhHWWExR3FNQk9pMEluNG1kWncyLThIRmphb1NwTVBxRG9GM3F4Q2JzQjZNbjRzTGUyalY2RnhocDdIWmlyckV4UHNRTmZSSWxmc2ZvLU9Jb3gtVmxqMA?oc=5",
+          "published_at": "2026-12-09T04:47:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkk3R19vMlFJRThtN2EtWFcwdmZ6TWpabEZGNWVWX183czdKUl9GcmtURHRKTVA4TUFUZ21XQTdkVXhHWWExR3FNQk9pMEluNG1kWncyLThIRmphb1NwTVBxRG9GM3F4Q2JzQjZNbjRzTGUyalY2RnhocDdIWmlyckV4UHNRTmZSSWxmc2ZvLU9Jb3gtVmxqMA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89b20a61a907bf6dda5a5b86",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T03:08:25+00:00",
+      "last_update": "2026-12-09T03:08:25+00:00",
+      "event": "Balochistan High Court chief justice vows prompt justice",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aimed",
+        "amenities",
+        "and",
+        "balochistan",
+        "chief",
+        "commitment",
+        "community",
+        "continue",
+        "court",
+        "delegation",
+        "during",
+        "efforts",
+        "expressed",
+        "has",
+        "high",
+        "his",
+        "justice",
+        "kamran",
+        "khan",
+        "legal",
+        "litigants",
+        "malakhail",
+        "meeting",
+        "modern",
+        "muhammad",
+        "prompt",
+        "providing",
+        "quetta",
+        "reiterated",
+        "the",
+        "these",
+        "views",
+        "vows",
+        "with"
+      ],
+      "source_excerpt": "QUETTA: Balochistan High Court Chief Justice Muhammad Kamran Khan Malakhail has reiterated his commitment to continue efforts aimed at providing prompt justice to litigants and modern amenities to the legal community. The CJ expressed these views during a meeting with a delegation of the High Court",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050005/balochistan-high-court-chief-justice-vows-prompt-justice",
+          "published_at": "2026-12-09T03:08:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050005/balochistan-high-court-chief-justice-vows-prompt-justice",
+        "publisher_url": "https://www.dawn.com/news/2050005/balochistan-high-court-chief-justice-vows-prompt-justice",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "021a7077fc97d7ea7cf45091",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:51:07+00:00",
+      "last_update": "2026-12-09T02:51:07+00:00",
+      "event": "Punjab's loose milk ban remains stalled",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ban",
+        "express",
+        "loose",
+        "milk",
+        "punjab",
+        "remains",
+        "stalled",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Punjab's loose milk ban remains stalled The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkRtZnV3REZ5V0FZUHFGMVVXTC1NVkhhV3RkdWRsTjdiSWJpRmh3SkVoZjI2U0V0b3pTQVRxczhSemFoZFdGcmI0bC1pdGlvMVNBYy12Tk1nSFJTS0tCcjBJZURLenBURFNuSjk3UjF0T1VjdjRuZW5ydDJOTlBGddIBiAFBVV95cUxNZ2xyWGpJUGtJdzBkX1RqZ09Xd0hvdHoyd2RkTWhEQkRUUTNlWEVOQ1owRS12UkMzeV9FZzVwVGczMEdveC15YzRhckhVMmlocDNLT2IyYjdhQ3o4czFjNkFyX0psRUtralpXODdmVnFpMmhsSzFPUGVMNzF2Z1RsVTBUNndXSE4t?oc=5",
+          "published_at": "2026-12-09T02:51:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkRtZnV3REZ5V0FZUHFGMVVXTC1NVkhhV3RkdWRsTjdiSWJpRmh3SkVoZjI2U0V0b3pTQVRxczhSemFoZFdGcmI0bC1pdGlvMVNBYy12Tk1nSFJTS0tCcjBJZURLenBURFNuSjk3UjF0T1VjdjRuZW5ydDJOTlBGddIBiAFBVV95cUxNZ2xyWGpJUGtJdzBkX1RqZ09Xd0hvdHoyd2RkTWhEQkRUUTNlWEVOQ1owRS12UkMzeV9FZzVwVGczMEdveC15YzRhckhVMmlocDNLT2IyYjdhQ3o4czFjNkFyX0psRUtralpXODdmVnFpMmhsSzFPUGVMNzF2Z1RsVTBUNndXSE4t?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "21f3e88d1d0b59a6d7aad24d",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:30:46+00:00",
+      "last_update": "2026-12-09T02:30:46+00:00",
+      "event": "CM orders probe into two polio cases in Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cases",
+        "express",
+        "into",
+        "orders",
+        "polio",
+        "probe",
+        "sindh",
+        "the",
+        "tribune",
+        "two"
+      ],
+      "source_excerpt": "CM orders probe into two polio cases in Sindh The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGhmSE1tTlhPbzNSVFBISTl3M0lDblh2a3lnNjdOWlUxSGlvc1RnTERjY0tlQTNrUXZETnJsemF3NEwwOUhLa3lnakYyY3hWWnVwN21TckxMMm5iUnVtdjM0V050bWJKZmZaUy1OWXN6UG85cU9UUXB0Ql9PTFZEZ04tUnpEZXc5c2fSAZIBQVVfeXFMUGVGaHEtTHZIMGp6c2g0eFZ4QndQSjhTSEg5T3NGUGxnM1BsQWEtMjZmTkFlS3Qza3haUVNzMS0tcDlXbkVZZTVGX201MTZvRXdoWVZNajdwM0VCRllUMHBWb3RkbHlvb0lhaVBBdU90ZEhrenVtMUcwZExxbVZOX0UyRGI1NFJGZGR2MG5mdHNMRlE?oc=5",
+          "published_at": "2026-12-09T02:30:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGhmSE1tTlhPbzNSVFBISTl3M0lDblh2a3lnNjdOWlUxSGlvc1RnTERjY0tlQTNrUXZETnJsemF3NEwwOUhLa3lnakYyY3hWWnVwN21TckxMMm5iUnVtdjM0V050bWJKZmZaUy1OWXN6UG85cU9UUXB0Ql9PTFZEZ04tUnpEZXc5c2fSAZIBQVVfeXFMUGVGaHEtTHZIMGp6c2g0eFZ4QndQSjhTSEg5T3NGUGxnM1BsQWEtMjZmTkFlS3Qza3haUVNzMS0tcDlXbkVZZTVGX201MTZvRXdoWVZNajdwM0VCRllUMHBWb3RkbHlvb0lhaVBBdU90ZEhrenVtMUcwZExxbVZOX0UyRGI1NFJGZGR2MG5mdHNMRlE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27c4479e90c5673ab58a8a24",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:21:04+00:00",
+      "last_update": "2026-12-09T02:21:04+00:00",
+      "event": "Centre, Punjab to jointly address sugar sector crisis",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "affecting",
+        "and",
+        "avert",
+        "centre",
+        "comprehensive",
+        "crisis",
+        "deadline",
+        "demands",
+        "federal",
+        "government",
+        "growers",
+        "hour",
+        "industry",
+        "issue",
+        "joint",
+        "jointly",
+        "lahore",
+        "make",
+        "maryam",
+        "match",
+        "maund",
+        "meeting",
+        "multi",
+        "per",
+        "ppp",
+        "pronged",
+        "punjab",
+        "rate",
+        "resolve",
+        "rs500",
+        "sector",
+        "sets",
+        "sindh",
+        "strategy",
+        "sugar",
+        "sugarcane",
+        "the",
+        "will"
+      ],
+      "source_excerpt": "• CM Maryam sets 72-hour deadline to resolve the issue • PPP demands Punjab match Sindh’s rate of Rs500 per maund LAHORE: Punjab and the federal government will make a “comprehensive and multi-pronged strategy” in a joint meeting to avert a crisis affecting sugarcane growers and the sugar industry,",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050031/centre-punjab-to-jointly-address-sugar-sector-crisis",
+          "published_at": "2026-12-09T02:21:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050031/centre-punjab-to-jointly-address-sugar-sector-crisis",
+        "publisher_url": "https://www.dawn.com/news/2050031/centre-punjab-to-jointly-address-sugar-sector-crisis",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "734134c6f0120535f6cf3e39",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:15:00+00:00",
+      "last_update": "2026-12-09T02:15:00+00:00",
+      "event": "Sindh PA unites to condemn Reko Diq terror attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "condemn",
+        "diq",
+        "express",
+        "reko",
+        "sindh",
+        "terror",
+        "the",
+        "tribune",
+        "unites"
+      ],
+      "source_excerpt": "Sindh PA unites to condemn Reko Diq terror attack The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX1ViQ2Vua0dEOTczU0xYcEgxSllwVTZRZWhQZUhXU1ctVnVvdWhibF9iX0xvcVQwM2RRamZ5V0ZyS3JVeWJNUVpMTEhlalgyOEtERGVZbUdpUGl3bDhwVEFyVUVFMjl1MGRlc0R5cFJHU3pFYnpaQ1pla0RuWlFFVXBtQ001eDQxYmdVYjE0Z9IBlwFBVV95cUxQYmEwaWIzOERVSVBFTzM0MGtvUFJaQzQ4OEF4ejRKUHlJQ21Ra202SVdRR1dYQ3NiRko4MWhPVWZOblliZDZTeWFDTUJRZlZVU1RxZ29sMjV0M0pScGlXTGxMYmJUUkNEUGVPZmpObUhqRThRaEFiYlFlamxtb3pEYjJzOW9ZZ2N2ZTJZa2Zzb1FIeEZUN3NJ?oc=5",
+          "published_at": "2026-12-09T02:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX1ViQ2Vua0dEOTczU0xYcEgxSllwVTZRZWhQZUhXU1ctVnVvdWhibF9iX0xvcVQwM2RRamZ5V0ZyS3JVeWJNUVpMTEhlalgyOEtERGVZbUdpUGl3bDhwVEFyVUVFMjl1MGRlc0R5cFJHU3pFYnpaQ1pla0RuWlFFVXBtQ001eDQxYmdVYjE0Z9IBlwFBVV95cUxQYmEwaWIzOERVSVBFTzM0MGtvUFJaQzQ4OEF4ejRKUHlJQ21Ra202SVdRR1dYQ3NiRko4MWhPVWZOblliZDZTeWFDTUJRZlZVU1RxZ29sMjV0M0pScGlXTGxMYmJUUkNEUGVPZmpObUhqRThRaEFiYlFlamxtb3pEYjJzOW9ZZ2N2ZTJZa2Zzb1FIeEZUN3NJ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb56bf16869c48c96f42cae1",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:15:00+00:00",
+      "last_update": "2026-12-09T02:15:00+00:00",
+      "event": "'MQM had links with Sindhudesh activists'",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activists",
+        "express",
+        "had",
+        "links",
+        "mqm",
+        "sindhudesh",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "'MQM had links with Sindhudesh activists' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXhQU1UxbXJ3Z1lLNVVOeU5ESWRsZkRUWVRJTjB5Z1liUU1vTDVMOHJ4RmJneVd0YTZUbUNBUTlxN2VMQUpPOGI3VlVOTVFkeXFSenUzT0l4c1RKTFpOUy1lWV9EeFV4ZWgwMV9oeHVoUTN0RjZXYmZKZVdhclROcUxB0gGKAUFVX3lxTE5sS3M2SjJLUmYwdmJnSm9qbkpyc3RhTFVZMnMyUFpkM1RTei1qN1ppRnMyUVRjRF9ZaXEtTHIxeGZrUER3N0JXWEc0djRFRkZHNTQwUkFDbE12SkZjT1pCWXVDaERRS3dUM1o5WFFFVGNVUkFjY29RUVZmTE9iVk83QUFGTW9oR0g4dw?oc=5",
+          "published_at": "2026-12-09T02:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXhQU1UxbXJ3Z1lLNVVOeU5ESWRsZkRUWVRJTjB5Z1liUU1vTDVMOHJ4RmJneVd0YTZUbUNBUTlxN2VMQUpPOGI3VlVOTVFkeXFSenUzT0l4c1RKTFpOUy1lWV9EeFV4ZWgwMV9oeHVoUTN0RjZXYmZKZVdhclROcUxB0gGKAUFVX3lxTE5sS3M2SjJLUmYwdmJnSm9qbkpyc3RhTFVZMnMyUFpkM1RTei1qN1ppRnMyUVRjRF9ZaXEtTHIxeGZrUER3N0JXWEc0djRFRkZHNTQwUkFDbE12SkZjT1pCWXVDaERRS3dUM1o5WFFFVGNVUkFjY29RUVZmTE9iVk83QUFGTW9oR0g4dw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c40c53711db9d167926cfc9",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:01:34+00:00",
+      "last_update": "2026-12-09T02:01:34+00:00",
+      "event": "Indonesian envoy for deeper cooperation with Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cooperation",
+        "dawn",
+        "deeper",
+        "envoy",
+        "for",
+        "indonesian",
+        "pakistan",
+        "with"
+      ],
+      "source_excerpt": "Indonesian envoy for deeper cooperation with Pakistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWRaaTUzUHVoNTdqcEU3bHJSNU1QNkpEWDlob3luNkdMclRIMWctVVdyMjNINEU3M1lVemlrTVVnc05UUE4zNWV4SVpodXpGSEpDUC1QNFpDN2tQanh6ZHJEMF9qWVRPTGQwWkJNY1pmdWxlU3NSbTdIaFhGcWZDc2kwWWpLdWxkWHVyRHFBd0g?oc=5",
+          "published_at": "2026-12-09T02:01:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWRaaTUzUHVoNTdqcEU3bHJSNU1QNkpEWDlob3luNkdMclRIMWctVVdyMjNINEU3M1lVemlrTVVnc05UUE4zNWV4SVpodXpGSEpDUC1QNFpDN2tQanh6ZHJEMF9qWVRPTGQwWkJNY1pmdWxlU3NSbTdIaFhGcWZDc2kwWWpLdWxkWHVyRHFBd0g?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "620ea862155d523b30117baf",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T02:01:34+00:00",
+      "last_update": "2026-12-09T02:01:34+00:00",
+      "event": "Sherry calls for overhaul of Pakistan’s energy strategy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "dawn",
+        "energy",
+        "for",
+        "overhaul",
+        "pakistan",
+        "sherry",
+        "strategy"
+      ],
+      "source_excerpt": "Sherry calls for overhaul of Pakistan’s energy strategy Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWExdEZPWUhRV2tuNGhYNkFTOEJLWkk1VWExT1hpSUlKV3lmOTBFWXhQMklJYWgwMDgzYlVreE12LTQ1TGZfMW9zaHVOUmlISXNvbUgwd25JMDduY01LLWFfZGJuQXk4SUQ3Ry1JYWIyYTRPYkdXLW85S2M1Zjk4MlJuSWJzd2Z3czl5amRFYjdkQQ?oc=5",
+          "published_at": "2026-12-09T02:01:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWExdEZPWUhRV2tuNGhYNkFTOEJLWkk1VWExT1hpSUlKV3lmOTBFWXhQMklJYWgwMDgzYlVreE12LTQ1TGZfMW9zaHVOUmlISXNvbUgwd25JMDduY01LLWFfZGJuQXk4SUQ3Ry1JYWIyYTRPYkdXLW85S2M1Zjk4MlJuSWJzd2Z3czl5amRFYjdkQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04a1878091241807a426b59c",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:57:00+00:00",
+      "last_update": "2026-12-09T04:57:00+00:00",
+      "event": "Molly Mae Hague's Prime Video series 'put on hold' as she prioritises family life",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "family",
+        "geo",
+        "hague",
+        "hold",
+        "life",
+        "mae",
+        "molly",
+        "news",
+        "prime",
+        "prioritises",
+        "put",
+        "series",
+        "she",
+        "video"
+      ],
+      "source_excerpt": "Molly Mae Hague's Prime Video series 'put on hold' as she prioritises family life Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DUmRQUlZHdG1GNzRQZnIta1lKTlZwd014WjFfUVBmMHZlUU5FcnhqVWxTTldDRGo5V241LWhvc0x4Y1BheTRSYkNB?oc=5",
+          "published_at": "2026-12-09T04:57:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694368-m",
+          "published_at": "2026-12-09T04:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DUmRQUlZHdG1GNzRQZnIta1lKTlZwd014WjFfUVBmMHZlUU5FcnhqVWxTTldDRGo5V241LWhvc0x4Y1BheTRSYkNB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36f319a0db123b1049399812",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T05:07:19+00:00",
+      "last_update": "2026-12-09T05:07:19+00:00",
+      "event": "Samsung announces record $14.5 billion acquisition of US firm",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acquisition",
+        "announces",
+        "billion",
+        "firm",
+        "record",
+        "samaa",
+        "samsung"
+      ],
+      "source_excerpt": "Samsung announces record $14.5 billion acquisition of US firm samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNU0zVzNQelZOcjVxVlRENzh6U2wzU3pjMm9OYi1KQnUwQjVGcmFYWEZPN2x2V3FsQVlUY2ZYdkl3a1hVZVdGb2pSSTFoZ293X29zY05LNkVtTjlQcUQxSTBuVW5pSnBHbVdyaGllQVFlaVBRd1Fwam9LY1A2amQxbDFpLVlMWGFJWFhWQ2hMb3lCdDhDcW0w?oc=5",
+          "published_at": "2026-12-09T05:07:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNU0zVzNQelZOcjVxVlRENzh6U2wzU3pjMm9OYi1KQnUwQjVGcmFYWEZPN2x2V3FsQVlUY2ZYdkl3a1hVZVdGb2pSSTFoZ293X29zY05LNkVtTjlQcUQxSTBuVW5pSnBHbVdyaGllQVFlaVBRd1Fwam9LY1A2amQxbDFpLVlMWGFJWFhWQ2hMb3lCdDhDcW0w?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e28d9a87a26024b07089cb4e",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T04:22:48+00:00",
+      "last_update": "2026-12-09T04:22:48+00:00",
+      "event": "Gold prices hold steady: 09 Dec, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dec",
+        "gold",
+        "hold",
+        "prices",
+        "samaa",
+        "steady"
+      ],
+      "source_excerpt": "Gold prices hold steady: 09 Dec, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yNHp5SUlJMkVWb014LTlRVEp6YTNoYnJabXhrWHluWkRrWEVJMDdLY0hFYTVJRzJQblB4Znl0anZjLWVRaXUxclZ5WldNckxhbl8zejRsYTJtaS1DOU5JSzJxZzZNajRYbEVuQXRadTZseU9zSnc?oc=5",
+          "published_at": "2026-12-09T04:22:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yNHp5SUlJMkVWb014LTlRVEp6YTNoYnJabXhrWHluWkRrWEVJMDdLY0hFYTVJRzJQblB4Znl0anZjLWVRaXUxclZ5WldNckxhbl8zejRsYTJtaS1DOU5JSzJxZzZNajRYbEVuQXRadTZseU9zSnc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da40d412e35e92e1a6dba8be",
+      "remembered_at": "2026-12-09T05:13:27.016480+00:00",
+      "event_date": "2026-12-09T05:05:25+00:00",
+      "last_update": "2026-12-09T05:05:25+00:00",
+      "event": "Vehicle transfer fees increased by up to 60%",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fees",
+        "increased",
+        "samaa",
+        "transfer",
+        "vehicle"
+      ],
+      "source_excerpt": "Vehicle transfer fees increased by up to 60% samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhxOHhlNWlCZWJCTm4yRFN2dE5IeGNaWkgtd1JCci1lUDdGc0c5TVlLYmZBSWp6cjdycHR4RFd0cUxfMnAtV1loejdCU1ZHSVFqWXdCZVNLckpPektQczJRVGRxdTRsX054elRtdzI4VWNva1AxR0VWVjJNM0dYQw?oc=5",
+          "published_at": "2026-12-09T05:05:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhxOHhlNWlCZWJCTm4yRFN2dE5IeGNaWkgtd1JCci1lUDdGc0c5TVlLYmZBSWp6cjdycHR4RFd0cUxfMnAtV1loejdCU1ZHSVFqWXdCZVNLckpPektQczJRVGRxdTRsX054elRtdzI4VWNva1AxR0VWVjJNM0dYQw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-08T20:49:33.843773+00:00"
+  "updated_at": "2026-12-09T05:13:27.016480+00:00"
 }
