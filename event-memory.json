@@ -248261,7 +248261,1425 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eea901516d3ec939eb482411",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T06:09:15+00:00",
+      "last_update": "2026-12-10T06:43:49+00:00",
+      "event": "Princess Diana's 'revenge' dress sells for record $7.2m",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "diana",
+        "dress",
+        "for",
+        "princess",
+        "record",
+        "revenge",
+        "samaa",
+        "sells"
+      ],
+      "source_excerpt": "Princess Diana's 'revenge' dress sells for record $7.2m samaa tv",
+      "sources": [
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnhQZmE1R1hycHJfTUpSWlVnREdvRldnRmhuWmZjRFVxMjFabklZM2xvUk9Ub3FPSDN4RHFGUkhMeEp6NzNIdWk3QzBkUHY3d2lDay00X21IRFNTbkd3bzF3eUUwUGFhSnd3Q2pqcGtSWVBiS1V4alpPTUVqTzFwSDQ4cVpQNHN0Uy1yemhRTWRXeGx2Z19MTw?oc=5",
+          "published_at": "2026-12-10T06:09:15+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWRRMkFfRzNxZUZhR2NVZ2diM0NoVFpXb0lLNVpkRU9aOEJ1OXpEZ3hkd0J3M003WWg3TEJlWGtLd0F4MkFUTlVpRkVmNUozYlhQX3lTOThxeVJKbjlsSHM0ZlVkSUFFcGpZVWhEYWF3aVRGX2ROZHFVT0MySy1xVlR0dVlMQWtGYWhDZg?oc=5",
+          "published_at": "2026-12-10T06:43:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWRRMkFfRzNxZUZhR2NVZ2diM0NoVFpXb0lLNVpkRU9aOEJ1OXpEZ3hkd0J3M003WWg3TEJlWGtLd0F4MkFUTlVpRkVmNUozYlhQX3lTOThxeVJKbjlsSHM0ZlVkSUFFcGpZVWhEYWF3aVRGX2ROZHFVT0MySy1xVlR0dVlMQWtGYWhDZg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "00f57f9eda901d3c3f3d6001",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:37:26+00:00",
+      "last_update": "2026-12-10T07:37:26+00:00",
+      "event": "Rain brings relief from smog in Lahore, other Punjab cities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brings",
+        "cities",
+        "dawn",
+        "from",
+        "lahore",
+        "other",
+        "punjab",
+        "rain",
+        "relief",
+        "smog"
+      ],
+      "source_excerpt": "Rain brings relief from smog in Lahore, other Punjab cities Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU9CeXctUkhzTnZSSFYzdi10VmRkR0ZMc1pzbVdianpVdEtPT3l3ZXdXY0lMMVRqalFhNFIwb1VrYVgyejBnUldtSzhsdEg2a3lXQmRSTXdrdVd3eUY3c2EtakdxUGtsTW5lVWJtRVRGOUdBejVTNFRYZzZYN0ZjY1VGU1FRLVp0bEo3WDNHeWFwYVlZTGdz?oc=5",
+          "published_at": "2026-12-10T07:37:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050303/rain-brings-relief-from-smog-in-lahore-other-punjab-cities",
+          "published_at": "2026-12-10T07:37:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU9CeXctUkhzTnZSSFYzdi10VmRkR0ZMc1pzbVdianpVdEtPT3l3ZXdXY0lMMVRqalFhNFIwb1VrYVgyejBnUldtSzhsdEg2a3lXQmRSTXdrdVd3eUY3c2EtakdxUGtsTW5lVWJtRVRGOUdBejVTNFRYZzZYN0ZjY1VGU1FRLVp0bEo3WDNHeWFwYVlZTGdz?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b372d518b54a8203179af6c",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:13:00+00:00",
+      "last_update": "2026-12-10T08:12:07+00:00",
+      "event": "Jennifer Lopez recalls 'promise' she made with her twins amid divorce drama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "affleck",
+        "after",
+        "amid",
+        "anyone",
+        "away",
+        "became",
+        "ben",
+        "big",
+        "but",
+        "children",
+        "difficult",
+        "divorce",
+        "drama",
+        "emotions",
+        "eventually",
+        "for",
+        "from",
+        "heartbreak",
+        "her",
+        "hide",
+        "jennifer",
+        "keep",
+        "lopez",
+        "made",
+        "opened",
+        "promise",
+        "recalls",
+        "she",
+        "singer",
+        "splitting",
+        "the",
+        "too",
+        "tried",
+        "twins",
+        "with"
+      ],
+      "source_excerpt": "Jennifer Lopez recalls 'promise' she made with her twins amid divorce drama Jennifer Lopez tried to keep her heartbreak away from her children after splitting from Ben Affleck, but eventually, the emotions became too big for anyone to hide. The singer opened up about the difficult...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694530-jennifer-lopez-recalls-promise-she-made-with-her-twins-amid-divorce-drama",
+          "published_at": "2026-12-10T07:13:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGQzcEVZZWdkQ0VxY0lzMmhQTmdpbDRHMUhzUmFxc2hYNnVNTUFqOWt1WXI2T0Y0dWFscVJFOURQYlNxdGtpa1FCeVZfS1FoVjhrYXNWWjhfR3hzRVp0T1ROWkc2c2xua0Znd3F0NV9jY191RENOWXhIZWVhaTJyZ2xRWW0ySVRQMDZOUHJfT0pEeldYWl9yb0RmWmVEVUNnWDBnU190clNIQdIBsgFBVV95cUxQeC1PbUZ5V3RFZGF5MWhhb21oa3F6VFY2T3FXcWg0T01CbnRuOUhaeDQyd1FLZ2w5bVBUT0I4dlI4SXhtTVFqMDI3aEg4OEJULVFWT09URmhYUWUzMVoyT01JaHRBN2RFU18wSHozeGltRUh0SW9TLUNXYnlsMGFFeXZGTWRQUWYxRVdrbkFkem5Ic1hfSDgzWWNqblNVMVdMLWFNU1FQLWI5dks4R2Zlcml3?oc=5",
+          "published_at": "2026-12-10T08:12:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694530-jennifer-lopez-recalls-promise-she-made-with-her-twins-amid-divorce-drama",
+        "publisher_url": "https://www.geo.tv/latest/694530-jennifer-lopez-recalls-promise-she-made-with-her-twins-amid-divorce-drama",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b082224eadc3877ec73873c3",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:40:32+00:00",
+      "last_update": "2026-12-10T07:40:32+00:00",
+      "event": "IMF to consider $1.21bn Pakistan tranche on December 11",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "21bn",
+        "consider",
+        "december",
+        "imf",
+        "pakistan",
+        "samaa",
+        "tranche"
+      ],
+      "source_excerpt": "IMF to consider $1.21bn Pakistan tranche on December 11 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmQxX0pnTVExRHo3ZjVvSVN3aXVjNjYzSTZiUHhrZVc2LXZ0d2VITVpZdDVFRk5nYkxhM19xdnAyaU5Ea0NOU2lyaFQtSE1qU01jbVVWaXJseWU3UUlFWk13OGhRTlllT0Q2THNiVUpiZFZYQnVFTWE1bVhvakVlNHQ5dFBmTTUzWmFQa0s3dw?oc=5",
+          "published_at": "2026-12-10T07:40:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmQxX0pnTVExRHo3ZjVvSVN3aXVjNjYzSTZiUHhrZVc2LXZ0d2VITVpZdDVFRk5nYkxhM19xdnAyaU5Ea0NOU2lyaFQtSE1qU01jbVVWaXJseWU3UUlFWk13OGhRTlllT0Q2THNiVUpiZFZYQnVFTWE1bVhvakVlNHQ5dFBmTTUzWmFQa0s3dw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7f104c416162ccafcc58f020",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:39:08+00:00",
+      "last_update": "2026-12-10T07:39:08+00:00",
+      "event": "Pakistan extended steadfast diplomatic support to Iran, says minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "diplomatic",
+        "extended",
+        "iran",
+        "minister",
+        "pakistan",
+        "says",
+        "steadfast",
+        "support"
+      ],
+      "source_excerpt": "Pakistan extended steadfast diplomatic support to Iran, says minister Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWptWnFnNFRsdzZueDJoVENMUFBMd1ExNlFpS2ZXeHdaenBST2luWGc5TDZFcUNpUThXeWpOZFBQeVRpcGVxTnZYRmdjbFdxOTUyeXpvZW9OUlVvNWlEX2NQdG1JMzJ2N3BsdDA2Rl9oQkRmZUtBZ2F1cWk3N2x0NDdTQ0NudDNqcF85ZzVsci1uSW5fNFlZa1RjQUJQX2hoSFZ5aQ?oc=5",
+          "published_at": "2026-12-10T07:39:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWptWnFnNFRsdzZueDJoVENMUFBMd1ExNlFpS2ZXeHdaenBST2luWGc5TDZFcUNpUThXeWpOZFBQeVRpcGVxTnZYRmdjbFdxOTUyeXpvZW9OUlVvNWlEX2NQdG1JMzJ2N3BsdDA2Rl9oQkRmZUtBZ2F1cWk3N2x0NDdTQ0NudDNqcF85ZzVsci1uSW5fNFlZa1RjQUJQX2hoSFZ5aQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7fac4de44e03483740aa9665",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:33:24+00:00",
+      "last_update": "2026-12-10T07:33:24+00:00",
+      "event": "A teenager's murder in Karachi's Manghopir and the larger questions about land, crime and police complicity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "and",
+        "complicity",
+        "crime",
+        "karachi",
+        "land",
+        "larger",
+        "manghopir",
+        "murder",
+        "police",
+        "questions",
+        "teenager",
+        "the"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050304/a-teenagers-murder-in-karachis-manghopir-and-the-larger-questions-about-land-crime-and-police-complicity",
+          "published_at": "2026-12-10T07:33:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2050304/a-teenagers-murder-in-karachis-manghopir-and-the-larger-questions-about-land-crime-and-police-complicity",
+        "publisher_url": "https://www.dawn.com/news/2050304/a-teenagers-murder-in-karachis-manghopir-and-the-larger-questions-about-land-crime-and-police-complicity",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e87df27b574360c885c72ac",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:44:18+00:00",
+      "last_update": "2026-12-10T07:44:18+00:00",
+      "event": "Punjab e-bike scheme phase II makes progress as applications cross 600,000",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "600",
+        "applications",
+        "bike",
+        "cross",
+        "makes",
+        "phase",
+        "progress",
+        "punjab",
+        "scheme"
+      ],
+      "source_excerpt": "Punjab e-bike scheme phase II makes progress as applications cross 600,000",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-e-bike-scheme-phase-ii-makes-progress-as-applications-cross-600000",
+          "published_at": "2026-12-10T07:44:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-e-bike-scheme-phase-ii-makes-progress-as-applications-cross-600000",
+        "publisher_url": "https://arynews.tv/punjab-e-bike-scheme-phase-ii-makes-progress-as-applications-cross-600000",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60fa68cd9859a9b93c83ffc4",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:00:07+00:00",
+      "last_update": "2026-12-10T07:00:07+00:00",
+      "event": "Sindh govt to facilitate goods transporters, says Sharjeel Memon",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "facilitate",
+        "goods",
+        "govt",
+        "memon",
+        "says",
+        "sharjeel",
+        "sindh",
+        "transporters"
+      ],
+      "source_excerpt": "Sindh govt to facilitate goods transporters, says Sharjeel Memon",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindh-govt-to-facilitate-goods-transporters-says-sharjeel-memon",
+          "published_at": "2026-12-10T07:00:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindh-govt-to-facilitate-goods-transporters-says-sharjeel-memon",
+        "publisher_url": "https://arynews.tv/sindh-govt-to-facilitate-goods-transporters-says-sharjeel-memon",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea98dfdf4aeb0b362641228c",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:18:49+00:00",
+      "last_update": "2026-12-10T07:18:49+00:00",
+      "event": "Pakistan, UK elevate trade dialogue to JETCO as bilateral trade reaches £6 billion",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilateral",
+        "billion",
+        "dialogue",
+        "elevate",
+        "express",
+        "jetco",
+        "pakistan",
+        "reaches",
+        "the",
+        "trade",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan, UK elevate trade dialogue to JETCO as bilateral trade reaches £6 billion The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VGNnNlay1vUzJFeW13NXpTUEZOTTNGSWMxa1A2YzA2MkZnenlKeGp3ZTB3SmJSTVprbEt1MUR0c0ZSM3B2VHVkSVVpTGRlcDczTVZfU3RZRXBxaUxib0V5UU9YZDVWUzg2cHhVTHFjbW85aVMxa0g2WHdVaHdxMkg4VzdLTWNtSWZUVTZGYzE2UWE1clBoa3J1YkRGRWx5cDctRmhMUk11aUk1Qi1ReGRRcjVCV0Vv0gHAAUFVX3lxTE9jZXU1Vmc1bHZ0SFJVQWFqd2tlbEtFdzRvLVN2Y3JJUm9Yd0h2bGNQYzRlUmVVZi1BZ0wzNFZYSTFfeEZKNTZjUzdaYWFabllOSUJrYUlyQ0pVZGxHMWVpZUc0TnJXWjV2ZVVWb2tOS2lsbXZNWS0tTC1OeHBGXzFPaTJDdEdDVFlnLXY3TWxNaGM5Nm44UXVTMHdsRnZUbU5Oc0NDaVJSa01uMHRraC01VFg1NEdKdXJvcDBMaWdHUQ?oc=5",
+          "published_at": "2026-12-10T07:18:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VGNnNlay1vUzJFeW13NXpTUEZOTTNGSWMxa1A2YzA2MkZnenlKeGp3ZTB3SmJSTVprbEt1MUR0c0ZSM3B2VHVkSVVpTGRlcDczTVZfU3RZRXBxaUxib0V5UU9YZDVWUzg2cHhVTHFjbW85aVMxa0g2WHdVaHdxMkg4VzdLTWNtSWZUVTZGYzE2UWE1clBoa3J1YkRGRWx5cDctRmhMUk11aUk1Qi1ReGRRcjVCV0Vv0gHAAUFVX3lxTE9jZXU1Vmc1bHZ0SFJVQWFqd2tlbEtFdzRvLVN2Y3JJUm9Yd0h2bGNQYzRlUmVVZi1BZ0wzNFZYSTFfeEZKNTZjUzdaYWFabllOSUJrYUlyQ0pVZGxHMWVpZUc0TnJXWjV2ZVVWb2tOS2lsbXZNWS0tTC1OeHBGXzFPaTJDdEdDVFlnLXY3TWxNaGM5Nm44UXVTMHdsRnZUbU5Oc0NDaVJSa01uMHRraC01VFg1NEdKdXJvcDBMaWdHUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ba700a05dbac6d3c66356e4",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T06:58:25+00:00",
+      "last_update": "2026-12-10T06:58:25+00:00",
+      "event": "Hammad Asif reflects on impressive Pakistan U19 debut",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asif",
+        "debut",
+        "express",
+        "hammad",
+        "impressive",
+        "pakistan",
+        "reflects",
+        "the",
+        "tribune",
+        "u19"
+      ],
+      "source_excerpt": "Hammad Asif reflects on impressive Pakistan U19 debut The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDhhMWZQYnBXUUR6a0RYOUNfcHFiUk94MHZoSDZOd2NZT29lVUVSZ0dKT2dSZmdWTFVxVi1peU5BeTZfQUI5dUxfd0tqZDVSS3lWZTR5ZGFsdk1zTHlHdVFpU0twM0xYcmtFX0o1QWtUN3E2eTlGX182R3dVclFNM1dqU2dsMlFqXy0tMUxOTWdham1W0gGcAUFVX3lxTE5JM0FFVjZ1QzhHRXJGOEhyY3lZMV9rN1BLbUIwdi1BVHg3ODlYam91S3ZlVVM0b2xsbTlHVkVFV3VkbEtPUU14c1JaZExXU3hlMW93LTdYTXhkeXl5Qnl1Rl9YdFZBaEZVd29GR3g0N2F6alJHeDItRW5EeG85S0dLM0JJamdvYjBIazhfNWdOeFlKNldqNTRsVXZURA?oc=5",
+          "published_at": "2026-12-10T06:58:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDhhMWZQYnBXUUR6a0RYOUNfcHFiUk94MHZoSDZOd2NZT29lVUVSZ0dKT2dSZmdWTFVxVi1peU5BeTZfQUI5dUxfd0tqZDVSS3lWZTR5ZGFsdk1zTHlHdVFpU0twM0xYcmtFX0o1QWtUN3E2eTlGX182R3dVclFNM1dqU2dsMlFqXy0tMUxOTWdham1W0gGcAUFVX3lxTE5JM0FFVjZ1QzhHRXJGOEhyY3lZMV9rN1BLbUIwdi1BVHg3ODlYam91S3ZlVVM0b2xsbTlHVkVFV3VkbEtPUU14c1JaZExXU3hlMW93LTdYTXhkeXl5Qnl1Rl9YdFZBaEZVd29GR3g0N2F6alJHeDItRW5EeG85S0dLM0JJamdvYjBIazhfNWdOeFlKNldqNTRsVXZURA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e69320e77136644d44072ca",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T05:53:59+00:00",
+      "last_update": "2026-12-10T05:53:59+00:00",
+      "event": "Pakistan's Indus Waters Treaty stance gains international backing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backing",
+        "gains",
+        "indus",
+        "international",
+        "pakistan",
+        "samaa",
+        "stance",
+        "treaty",
+        "waters"
+      ],
+      "source_excerpt": "Pakistan's Indus Waters Treaty stance gains international backing samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1pMTV8tcjZYVmMybUk5NHA2VjBLdzVRWF9ieWVhYVRIVmhzbVJQN0tFaVM4UU9vcmVRbjVwS3pfejVFU2NJQnVaSHp1dTkzN1ZLSUk2OTBWRDk2QlJURnpWNDBXQXhqd0NGWlpabmF5R2tKSmxkcG9MWHBlOGJPY0NkUVJFQ1JWVFlKRjB6Y3VTRW5pcHc1cGRUWU1Sdw?oc=5",
+          "published_at": "2026-12-10T05:53:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1pMTV8tcjZYVmMybUk5NHA2VjBLdzVRWF9ieWVhYVRIVmhzbVJQN0tFaVM4UU9vcmVRbjVwS3pfejVFU2NJQnVaSHp1dTkzN1ZLSUk2OTBWRDk2QlJURnpWNDBXQXhqd0NGWlpabmF5R2tKSmxkcG9MWHBlOGJPY0NkUVJFQ1JWVFlKRjB6Y3VTRW5pcHc1cGRUWU1Sdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c3f8ba110358de7c69325af",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T05:38:22+00:00",
+      "last_update": "2026-12-10T05:38:22+00:00",
+      "event": "PPP blames PTI despite backing KP governor's rule",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backing",
+        "blames",
+        "despite",
+        "geo",
+        "governor",
+        "news",
+        "ppp",
+        "pti",
+        "rule"
+      ],
+      "source_excerpt": "PPP blames PTI despite backing KP governor's rule Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmdhQ3BXajVVNHM0M1VCbkN6bEU5MUFxeFR3cTJERnZNNEdKaVhreEhyMmpEWlcyR0xzcTl3QnFUYmxGQWN2Z3dVcWQzd3BSX0Q1R0RrQkZkZGlwaXFnazVzX3NfSUZZSDRVTlFpU3lDdmQ0Y0JiV09QeWFrdWJCY05VUVZrRjJrbGR3Vi1TMTZUaDJlUjNv?oc=5",
+          "published_at": "2026-12-10T05:38:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmdhQ3BXajVVNHM0M1VCbkN6bEU5MUFxeFR3cTJERnZNNEdKaVhreEhyMmpEWlcyR0xzcTl3QnFUYmxGQWN2Z3dVcWQzd3BSX0Q1R0RrQkZkZGlwaXFnazVzX3NfSUZZSDRVTlFpU3lDdmQ0Y0JiV09QeWFrdWJCY05VUVZrRjJrbGR3Vi1TMTZUaDJlUjNv?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f4ad9509b244bc5a8f2c2590",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T05:35:23+00:00",
+      "last_update": "2026-12-10T05:35:23+00:00",
+      "event": "PPP edges closer to PML-N amid growing distance from PTI",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "closer",
+        "distance",
+        "edges",
+        "from",
+        "geo",
+        "growing",
+        "news",
+        "pml",
+        "ppp",
+        "pti"
+      ],
+      "source_excerpt": "PPP edges closer to PML-N amid growing distance from PTI Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVZGanNuR0htZWJScmxKMl9NcE5MOG1xN25oLUU4RHNRV01wWW9KUVJNUU5vSkxBM2szOHVxUTMzYlhWclU2am90Xy1LTmFPck16MFZNWkVnMHBKX2JncFZQYW5XQnk5c1RjRmpJY29SbHBGeUdOUlFZSzZuNl94WER1ME1DQW03SEgxTnFkcGViYUFacG5ySHNRNTlfd2RGVzEwaW5WSWNFU3hwVzhScmpFdjc4MTFweWVJ?oc=5",
+          "published_at": "2026-12-10T05:35:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVZGanNuR0htZWJScmxKMl9NcE5MOG1xN25oLUU4RHNRV01wWW9KUVJNUU5vSkxBM2szOHVxUTMzYlhWclU2am90Xy1LTmFPck16MFZNWkVnMHBKX2JncFZQYW5XQnk5c1RjRmpJY29SbHBGeUdOUlFZSzZuNl94WER1ME1DQW03SEgxTnFkcGViYUFacG5ySHNRNTlfd2RGVzEwaW5WSWNFU3hwVzhScmpFdjc4MTFweWVJ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2233cd24cd466c999caae40",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T05:09:22+00:00",
+      "last_update": "2026-12-10T05:09:22+00:00",
+      "event": "FIA, Sindh police chiefs asked to probe missing person’s killing in ‘encounter’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "and",
+        "asked",
+        "chief",
+        "chiefs",
+        "conduct",
+        "court",
+        "death",
+        "directed",
+        "disappearance",
+        "encounter",
+        "exception",
+        "fia",
+        "has",
+        "high",
+        "incident",
+        "independent",
+        "into",
+        "karachi",
+        "killing",
+        "missing",
+        "person",
+        "police",
+        "probe",
+        "provincial",
+        "said",
+        "shc",
+        "shoo",
+        "sindh",
+        "subsequent",
+        "taking",
+        "that",
+        "the",
+        "transparent",
+        "with"
+      ],
+      "source_excerpt": "KARACHI: Taking exception to the disappearance and subsequent death of a missing person in an alleged encounter with police, the Sindh High Court has directed the provincial police chief to conduct a transparent and independent probe into the incident. The SHC said that the death in the alleged shoo",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050206/fia-sindh-police-chiefs-asked-to-probe-missing-persons-killing-in-encounter",
+          "published_at": "2026-12-10T05:09:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050206/fia-sindh-police-chiefs-asked-to-probe-missing-persons-killing-in-encounter",
+        "publisher_url": "https://www.dawn.com/news/2050206/fia-sindh-police-chiefs-asked-to-probe-missing-persons-killing-in-encounter",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c87424e157eb00fe186372a0",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T06:35:04+00:00",
+      "last_update": "2026-12-10T06:35:04+00:00",
+      "event": "Antreas Themistokleous",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "antreas",
+        "samaa",
+        "themistokleous"
+      ],
+      "source_excerpt": "Antreas Themistokleous samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1haG1SeTR1TkdZOThZYm9kam1ERHg1UkkyazUyVF8wOXR1M0hOY21RbmkxVFF0V0M5TlBkSFJ5WW5aN1NVclQ3VnV3WEg0V0psalVoTjJBTGc5YzJRZ1Zv?oc=5",
+          "published_at": "2026-12-10T06:35:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1haG1SeTR1TkdZOThZYm9kam1ERHg1UkkyazUyVF8wOXR1M0hOY21RbmkxVFF0V0M5TlBkSFJ5WW5aN1NVclQ3VnV3WEg0V0psalVoTjJBTGc5YzJRZ1Zv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "09b82f516ed984c8d8eef734",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:11:01+00:00",
+      "last_update": "2026-12-10T07:11:01+00:00",
+      "event": "'Injustice 3' leak sparks excitement ahead of Game Awards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "awards",
+        "excitement",
+        "game",
+        "injustice",
+        "leak",
+        "samaa",
+        "sparks"
+      ],
+      "source_excerpt": "'Injustice 3' leak sparks excitement ahead of Game Awards samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRndWNTVKWXpNU3hNdldKVHdYSndQeUszNk1XMFFMWEhwQlJqdTlCcVNCbUVUc2h1bE1iaTFrbEs4MmJRb3dBNVBoUVJSVUIyQUM5VWNsS0RiV0IzZlRIWTlSbzhSdVFDYlZJNldfbTB4ZlZ3U01tU3FZQlhXWndmcWRqX1lXczJUMUJLOFpCVWI?oc=5",
+          "published_at": "2026-12-10T07:11:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRndWNTVKWXpNU3hNdldKVHdYSndQeUszNk1XMFFMWEhwQlJqdTlCcVNCbUVUc2h1bE1iaTFrbEs4MmJRb3dBNVBoUVJSVUIyQUM5VWNsS0RiV0IzZlRIWTlSbzhSdVFDYlZJNldfbTB4ZlZ3U01tU3FZQlhXWndmcWRqX1lXczJUMUJLOFpCVWI?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "45957f66d81ab20015c29ecf",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:36:25+00:00",
+      "last_update": "2026-12-10T07:36:25+00:00",
+      "event": "Dubai launches live population tracker showing where residents live",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dubai",
+        "launches",
+        "live",
+        "population",
+        "residents",
+        "samaa",
+        "showing",
+        "tracker",
+        "where"
+      ],
+      "source_excerpt": "Dubai launches live population tracker showing where residents live samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1IwOV9XdENVYkx2UzBBZEMycDVhM0I4TzlQU2N6Q3E5Y2JDYzZCOUVNb3hPNGFaN0RUaUlaSFJpcWxNMWlBNldlcmo1MGplTFlDSEgzdFU4cmJ6TGpzVGFzRzhpRlFtelJzNE5HUHNQUi00bDNkYkNyd25TQmpfY0ZxT1E3N25Eb21TaE5ocFFsbE5yd3R6ZEVoNFRzc3Ri?oc=5",
+          "published_at": "2026-12-10T07:36:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1IwOV9XdENVYkx2UzBBZEMycDVhM0I4TzlQU2N6Q3E5Y2JDYzZCOUVNb3hPNGFaN0RUaUlaSFJpcWxNMWlBNldlcmo1MGplTFlDSEgzdFU4cmJ6TGpzVGFzRzhpRlFtelJzNE5HUHNQUi00bDNkYkNyd25TQmpfY0ZxT1E3N25Eb21TaE5ocFFsbE5yd3R6ZEVoNFRzc3Ri?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "70874e3efa926f850072c593",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:11:03+00:00",
+      "last_update": "2026-12-10T07:11:03+00:00",
+      "event": "Galaxy S28 leak hints at bigger battery than S27 Ultra",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "battery",
+        "bigger",
+        "galaxy",
+        "hints",
+        "leak",
+        "s27",
+        "s28",
+        "samaa",
+        "than",
+        "ultra"
+      ],
+      "source_excerpt": "Galaxy S28 leak hints at bigger battery than S27 Ultra samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU85bUNlYWJLRTQ4d2JnS1RQaGhjY0lTZDNVYU1za2NVTlNkSllDMUpUdzd5R1ZVVGVIVnpYdmh0MzBsX1J2ekZqb2o1RjctRmNpb0NMMHB6RzVVQVQ4U2xLSWwxbVFmRGk0VzJlWjlXTEFsTFNwZWRIZk9DMFF0ZENxbXkyZ2V0Y2xydExiWQ?oc=5",
+          "published_at": "2026-12-10T07:11:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU85bUNlYWJLRTQ4d2JnS1RQaGhjY0lTZDNVYU1za2NVTlNkSllDMUpUdzd5R1ZVVGVIVnpYdmh0MzBsX1J2ekZqb2o1RjctRmNpb0NMMHB6RzVVQVQ4U2xLSWwxbVFmRGk0VzJlWjlXTEFsTFNwZWRIZk9DMFF0ZENxbXkyZ2V0Y2xydExiWQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed336f7714998db2fe065fb4",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:12:00+00:00",
+      "last_update": "2026-12-10T07:12:00+00:00",
+      "event": "15 UK universities face closure risk; 44,000 students at risk",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "closure",
+        "face",
+        "risk",
+        "samaa",
+        "students",
+        "universities"
+      ],
+      "source_excerpt": "15 UK universities face closure risk; 44,000 students at risk samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3I3cXVZbjRmREYxbDZESHNEN2U1dmYwc1pqZGVLOUhRejFPN3ROejAzdkVob3dQS2kxUzBQdElkU1ptcWUwZWJNeG5IUHEwUWVwd2k0VjNPdExGcjhJanJiZDhDVzduNWRTbmRHX0ZLRllNYnVaNDFZbzFhUUYtUWJVMnM3djktaWR6N25hc0lxSEpUZzQw?oc=5",
+          "published_at": "2026-12-10T07:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3I3cXVZbjRmREYxbDZESHNEN2U1dmYwc1pqZGVLOUhRejFPN3ROejAzdkVob3dQS2kxUzBQdElkU1ptcWUwZWJNeG5IUHEwUWVwd2k0VjNPdExGcjhJanJiZDhDVzduNWRTbmRHX0ZLRllNYnVaNDFZbzFhUUYtUWJVMnM3djktaWR6N25hc0lxSEpUZzQw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44164516606af3236f1167a7",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:04:28+00:00",
+      "last_update": "2026-12-10T07:04:28+00:00",
+      "event": "Senate launches new website to promote digital inclusion",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "digital",
+        "inclusion",
+        "launches",
+        "new",
+        "promote",
+        "samaa",
+        "senate",
+        "website"
+      ],
+      "source_excerpt": "Senate launches new website to promote digital inclusion samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzVMNlZqbWV3cnBGXzZZTHdxNTI3Q0E3b096QzlNT0FINEZRakU3eURvYzVXandRendMWHY1TURUYlVjRHRCTkZMOGFfT005TDNvUk03WWZ6UFpMS2I2RE1BYjQ0aGhyeEx4MlpUeXFvaWtqQkRQaVhnaDVuMkVFM0pzWHhFZmR2VUZQQ2dKX3pFLTZwV1FIR0xBT21iQ2dTRTgxXw?oc=5",
+          "published_at": "2026-12-10T07:04:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzVMNlZqbWV3cnBGXzZZTHdxNTI3Q0E3b096QzlNT0FINEZRakU3eURvYzVXandRendMWHY1TURUYlVjRHRCTkZMOGFfT005TDNvUk03WWZ6UFpMS2I2RE1BYjQ0aGhyeEx4MlpUeXFvaWtqQkRQaVhnaDVuMkVFM0pzWHhFZmR2VUZQQ2dKX3pFLTZwV1FIR0xBT21iQ2dTRTgxXw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "716f2327fb01180be6b1255e",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T08:03:32+00:00",
+      "last_update": "2026-12-10T08:05:44+00:00",
+      "event": "Meharbano, Sannan expose society’s shocking double standards in domestic violence skit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "domestic",
+        "double",
+        "expose",
+        "meharbano",
+        "samaa",
+        "sannan",
+        "shocking",
+        "skit",
+        "society",
+        "standards",
+        "violence"
+      ],
+      "source_excerpt": "Meharbano, Sannan expose society’s shocking double standards in domestic violence skit samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkNpQnZnZy1ibGc1azNIaHVfOHNKcHBkdDdwd2lDcFVfbGVkYzNhQjVDTl9IaWloMTFRNXg1T3pQZnZ3Z2dhVjZzd1o5aGNmeTRvU3R4ZWh2elNNMEJ2Wl9sM1FiZDBoa3kyYzFMdzhyRjhEV0RxWjJJOUdCTnE3cUdjdkRna05lVDZFLVVwbHRoRGlwd3V2YzdGamVWeWlyVTBldXdxUDdNMHFHOXNIaGVuMS1MNmhr?oc=5",
+          "published_at": "2026-12-10T08:03:32+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXcwdm9Mb1QzWTFURndKaUJZd0NCdGNfU2djUkp0LTA3Q29rbkR6MUc5NlNNMnNrOTU5ZU4xdTVPcHFaVVB5b0tHRmFlRi1VZ1AtUlhkVUtsVElZS18wZjhUOG5XOEN5Y2NzMG91MEp3aXV4OWdzcFR6emJvS0Izc25MeWhvVklSSEEzZzh6aC0zR29YaGJWSkJBdEhYOFRxRU8waXBMWjFxZ3df?oc=5",
+          "published_at": "2026-12-10T08:05:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkNpQnZnZy1ibGc1azNIaHVfOHNKcHBkdDdwd2lDcFVfbGVkYzNhQjVDTl9IaWloMTFRNXg1T3pQZnZ3Z2dhVjZzd1o5aGNmeTRvU3R4ZWh2elNNMEJ2Wl9sM1FiZDBoa3kyYzFMdzhyRjhEV0RxWjJJOUdCTnE3cUdjdkRna05lVDZFLVVwbHRoRGlwd3V2YzdGamVWeWlyVTBldXdxUDdNMHFHOXNIaGVuMS1MNmhr?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a219286503304a72644f8a92",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:50:26+00:00",
+      "last_update": "2026-12-10T07:50:26+00:00",
+      "event": "LHC upholds widow’s right to inherit property of late husband",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "husband",
+        "inherit",
+        "late",
+        "lhc",
+        "property",
+        "right",
+        "samaa",
+        "upholds",
+        "widow"
+      ],
+      "source_excerpt": "LHC upholds widow’s right to inherit property of late husband samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZPdGpOd25MdkNqT1ZTSG5oYXg2VjNlMFVOZXNXTjQ2RUJWSXlrUzhFSk90dEZGbTBmdjUwbl9HR1JnYmNTNlV3ZjBWRTZ3UXZndE1HeC1SNzJSRWJfaTRydU1mSm5MMXg5OW1oZjZkMFFORGlscTZLRjBKdXpaZmNVd3g1SGNMSjhZTkZfdFBfb18zaDFraw?oc=5",
+          "published_at": "2026-12-10T07:50:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZPdGpOd25MdkNqT1ZTSG5oYXg2VjNlMFVOZXNXTjQ2RUJWSXlrUzhFSk90dEZGbTBmdjUwbl9HR1JnYmNTNlV3ZjBWRTZ3UXZndE1HeC1SNzJSRWJfaTRydU1mSm5MMXg5OW1oZjZkMFFORGlscTZLRjBKdXpaZmNVd3g1SGNMSjhZTkZfdFBfb18zaDFraw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e7bcc5f3e092436d2635e92",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:42:06+00:00",
+      "last_update": "2026-12-10T07:42:06+00:00",
+      "event": "Oil, Stocks and Gold Fall as Fed Signals Further Rate Hikes | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dawn",
+        "english",
+        "fall",
+        "fed",
+        "further",
+        "gold",
+        "hikes",
+        "news",
+        "oil",
+        "rate",
+        "signals",
+        "stocks"
+      ],
+      "source_excerpt": "Oil, Stocks and Gold Fall as Fed Signals Further Rate Hikes | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkxKaGVacmNYSEVOTXZyeDdpZ1o3MTN6T0lFRkxKaXlxeUtpbkJZOUREQi1VemI2cFo2SnF3YnlyaWVCWWs0MkY3VVFJaURGQ1NlQ05EaWFzT2swNklnZzRHQW9TdU9PMHhSSDJWUXFuaUpWZFZiZ19ZVWwzWlFXY2ZNRVhYTXBPUkI0NV9zYU9SQXB5NzBYYVFIRUQyMW14eVRGMmd1LXN0M0RScjA0?oc=5",
+          "published_at": "2026-12-10T07:42:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkxKaGVacmNYSEVOTXZyeDdpZ1o3MTN6T0lFRkxKaXlxeUtpbkJZOUREQi1VemI2cFo2SnF3YnlyaWVCWWs0MkY3VVFJaURGQ1NlQ05EaWFzT2swNklnZzRHQW9TdU9PMHhSSDJWUXFuaUpWZFZiZ19ZVWwzWlFXY2ZNRVhYTXBPUkI0NV9zYU9SQXB5NzBYYVFIRUQyMW14eVRGMmd1LXN0M0RScjA0?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43eadd0dced8187ffd54e615",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T05:30:22+00:00",
+      "last_update": "2026-12-10T07:52:54+00:00",
+      "event": "Oil little changed, growth in supply exerts downward pressure",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "changed",
+        "dawn",
+        "downward",
+        "exerts",
+        "growth",
+        "little",
+        "oil",
+        "pressure",
+        "supply"
+      ],
+      "source_excerpt": "Oil little changed, growth in supply exerts downward pressure Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVJMT1V1Wm1fVTNGU2dTUC1Pb01tVkQzQzE1aFhVemFmRm9WQ2g4R210Y29EdnY2SXhwd1ZZc045WnNrWWxLbUlYSHZlTXRkbjhkYnVObnFsa3FXdVBISmpNOE1VV0JCYnhfX1dsRmhEWFg1VnJrdWl5OGlWZGg2VHR3azVFWkMwM2Q1UExRNnNGZ0lYb0oyb2d3?oc=5",
+          "published_at": "2026-12-10T05:30:22+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU01mTXdjcHpkMXI5RzRzSy1OUkctaEtMbEtoV2lvdVp1eS02eGVkU0VYb2ctU2JuYzE0TjBpZWJfcDl1RWxjaDlxeloxcWZxbGVndFVNMkFKcEp1U3dwWmZQbk4yVndsMFFlR2xFWmhsTUwzZUx3NFF1MzFmRERQZkhpSzJocmpXVElYVA?oc=5",
+          "published_at": "2026-12-10T07:52:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVJMT1V1Wm1fVTNGU2dTUC1Pb01tVkQzQzE1aFhVemFmRm9WQ2g4R210Y29EdnY2SXhwd1ZZc045WnNrWWxLbUlYSHZlTXRkbjhkYnVObnFsa3FXdVBISmpNOE1VV0JCYnhfX1dsRmhEWFg1VnJrdWl5OGlWZGg2VHR3azVFWkMwM2Q1UExRNnNGZ0lYb0oyb2d3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7934d4736c1334af2cb4b9b8",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T06:39:37+00:00",
+      "last_update": "2026-12-10T06:39:37+00:00",
+      "event": "US vows to maintain economic pressure on Iran",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "economic",
+        "iran",
+        "maintain",
+        "pressure",
+        "vows"
+      ],
+      "source_excerpt": "US vows to maintain economic pressure on Iran Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUVkc3dVeXc4cF9OeHk2Y0NlcF80WEJWRVV2bzVUamdKS1A2dkctWXRvRkcwOEtrdTRydlJyN09Sd1JINkZLTy1vQ3dnS3Bad2ExVk51NFh1N1pvNUpKSHJSbkZ3TzZWd0dYX1Y0dXNxOFdteVU4TDZodlRhMS1zUlJicHJwZw?oc=5",
+          "published_at": "2026-12-10T06:39:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUVkc3dVeXc4cF9OeHk2Y0NlcF80WEJWRVV2bzVUamdKS1A2dkctWXRvRkcwOEtrdTRydlJyN09Sd1JINkZLTy1vQ3dnS3Bad2ExVk51NFh1N1pvNUpKSHJSbkZ3TzZWd0dYX1Y0dXNxOFdteVU4TDZodlRhMS1zUlJicHJwZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01e53dd1cdcd76663ac3b8b1",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T06:22:00+00:00",
+      "last_update": "2026-12-10T06:22:00+00:00",
+      "event": "D4vd murder case takes unexpected turn: Everything we know",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "case",
+        "d4vd",
+        "everything",
+        "international",
+        "know",
+        "murder",
+        "news",
+        "takes",
+        "the",
+        "turn",
+        "unexpected"
+      ],
+      "source_excerpt": "D4vd murder case takes unexpected turn: Everything we know The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDNla1pPMnlMVnhfV25LLVZiZ2VaWXE0UzZ3aFc2UzdxRm1PeG5VbmN1NWxabjc1THdJV2JfdGVyVTYyUTVDV2Y0V3lXYW56aUdQWVd2ZE45YVVrN2N4WVFDcXJSQk9uS1A0aDRiVVFUSjA3NWUtZG5KQkpvYmh2SkFzdW1BYUJUai14NTNmSHJqWjU1VzhIM21wZDTSAZwBQVVfeXFMUGgzZWtaTzJ5TFZ4X1duSy1WYmdlWllxNFM2d2hXNlM3cUZtT3huVW5jdTVsWm43NUx3SVdiX3RlclU2MlE1Q1dmNFd5V2FuemlHUFlXdmROOWFVazdjeFlRQ3FyUkJPbktQNGg0YlVRVEowNzVlLWRuSkJKb2JodkpBc3VtQWFCVGoteDUzZkhyalo1NVc4SDNtcGQ0?oc=5",
+          "published_at": "2026-12-10T06:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDNla1pPMnlMVnhfV25LLVZiZ2VaWXE0UzZ3aFc2UzdxRm1PeG5VbmN1NWxabjc1THdJV2JfdGVyVTYyUTVDV2Y0V3lXYW56aUdQWVd2ZE45YVVrN2N4WVFDcXJSQk9uS1A0aDRiVVFUSjA3NWUtZG5KQkpvYmh2SkFzdW1BYUJUai14NTNmSHJqWjU1VzhIM21wZDTSAZwBQVVfeXFMUGgzZWtaTzJ5TFZ4X1duSy1WYmdlWllxNFM2d2hXNlM3cUZtT3huVW5jdTVsWm43NUx3SVdiX3RlclU2MlE1Q1dmNFd5V2FuemlHUFlXdmROOWFVazdjeFlRQ3FyUkJPbktQNGg0YlVRVEowNzVlLWRuSkJKb2JodkpBc3VtQWFCVGoteDUzZkhyalo1NVc4SDNtcGQ0?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "604c98c651ba842fad8b9f25",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:24:00+00:00",
+      "last_update": "2026-12-10T07:24:00+00:00",
+      "event": "Chris Hemsworth, Elsa Pataky spark alarm bells as marriage rift comes undone",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alarm",
+        "bells",
+        "chris",
+        "comes",
+        "elsa",
+        "hemsworth",
+        "international",
+        "marriage",
+        "news",
+        "pataky",
+        "rift",
+        "spark",
+        "the",
+        "undone"
+      ],
+      "source_excerpt": "Chris Hemsworth, Elsa Pataky spark alarm bells as marriage rift comes undone The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzduaDFWRXlGdlk4R1E0T01la3VnLUVVaUJxRENmZTdoY0RHWXFxYU9xejNaNDFMOWJPQ0hUNzl4X0lUdXhfNzVjUGxoemdqajNFaExrUnRzQjVwVjZ1eHp0LUlIQU1HTkdyRVlKN1ZuQTlTbmVtNTRNUkRTaDEycVBMN20xODRQZjhkUnY3Qm5KLXNMM3FOekNFaWh5RVlnejEybWxSTnJMSV9RdXhlc2ZjZDjSAbQBQVVfeXFMTW83bmgxVkV5RnZZOEdRNE9NZWt1Zy1FVWlCcURDZmU3aGNER1lxcWFPcXozWjQxTDliT0NIVDc5eF9JVHV4Xzc1Y1BsaHpnamozRWhMa1J0c0I1cFY2dXh6dC1JSEFNR05HckVZSjdWbkE5U25lbTU0TVJEU2gxMnFQTDdtMTg0UGY4ZFJ2N0JuSi1zTDNxTnpDRWloeUVZZ3oxMm1sUk5yTElfUXV4ZXNmY2Q4?oc=5",
+          "published_at": "2026-12-10T07:24:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzduaDFWRXlGdlk4R1E0T01la3VnLUVVaUJxRENmZTdoY0RHWXFxYU9xejNaNDFMOWJPQ0hUNzl4X0lUdXhfNzVjUGxoemdqajNFaExrUnRzQjVwVjZ1eHp0LUlIQU1HTkdyRVlKN1ZuQTlTbmVtNTRNUkRTaDEycVBMN20xODRQZjhkUnY3Qm5KLXNMM3FOekNFaWh5RVlnejEybWxSTnJMSV9RdXhlc2ZjZDjSAbQBQVVfeXFMTW83bmgxVkV5RnZZOEdRNE9NZWt1Zy1FVWlCcURDZmU3aGNER1lxcWFPcXozWjQxTDliT0NIVDc5eF9JVHV4Xzc1Y1BsaHpnamozRWhMa1J0c0I1cFY2dXh6dC1JSEFNR05HckVZSjdWbkE5U25lbTU0TVJEU2gxMnFQTDdtMTg0UGY4ZFJ2N0JuSi1zTDNxTnpDRWloeUVZZ3oxMm1sUk5yTElfUXV4ZXNmY2Q4?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2fc97441fa5ec4da08a493cc",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T07:20:49+00:00",
+      "last_update": "2026-12-10T07:20:49+00:00",
+      "event": "Four terrorists killed, abducted cops recovered in Orakzai",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abducted",
+        "and",
+        "attack",
+        "attacked",
+        "bannu",
+        "between",
+        "border",
+        "cops",
+        "districts",
+        "during",
+        "former",
+        "four",
+        "had",
+        "injured",
+        "khyber",
+        "killed",
+        "located",
+        "night",
+        "nine",
+        "orakzai",
+        "peshawar",
+        "police",
+        "policemen",
+        "post",
+        "recovered",
+        "safel",
+        "said",
+        "sources",
+        "stated",
+        "terrorists",
+        "that",
+        "the",
+        "they",
+        "tuesday",
+        "two",
+        "were",
+        "when",
+        "who"
+      ],
+      "source_excerpt": "PESHAWAR/BANNU: Four terrorists were killed, and two policemen were injured when the former attacked a police post located on the border between Orakzai and Khyber districts on Tuesday night, sources said. They stated that nine policemen, who the terrorists had abducted during the attack, were safel",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050171/four-terrorists-killed-abducted-cops-recovered-in-orakzai",
+          "published_at": "2026-12-10T07:20:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050171/four-terrorists-killed-abducted-cops-recovered-in-orakzai",
+        "publisher_url": "https://www.dawn.com/news/2050171/four-terrorists-killed-abducted-cops-recovered-in-orakzai",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bdf237571239998601107c5c",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T08:15:21+00:00",
+      "last_update": "2026-12-10T08:15:21+00:00",
+      "event": "2027 'very likely' to be hottest on record: UK weather agency",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "across",
+        "agency",
+        "analysis",
+        "earth",
+        "exceed",
+        "global",
+        "globe",
+        "hottest",
+        "its",
+        "latest",
+        "likely",
+        "met",
+        "national",
+        "next",
+        "office",
+        "predicted",
+        "previous",
+        "record",
+        "said",
+        "service",
+        "suggests",
+        "temperatures",
+        "the",
+        "thursday",
+        "very",
+        "warmest",
+        "weather",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "Next year is “very likely” to be the warmest on record across the globe, the UK’s Met Office national weather service predicted Thursday. The Met Office said its latest global analysis “suggests 2027 is very likely to be Earth’s hottest year on record”, with temperatures likely to exceed previous ye",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050310/2027-very-likely-to-be-hottest-on-record-uk-weather-agency",
+          "published_at": "2026-12-10T08:15:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2050310/2027-very-likely-to-be-hottest-on-record-uk-weather-agency",
+        "publisher_url": "https://www.dawn.com/news/2050310/2027-very-likely-to-be-hottest-on-record-uk-weather-agency",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01592993745cc30d3a57d9ab",
+      "remembered_at": "2026-12-10T08:17:43.322722+00:00",
+      "event_date": "2026-12-10T08:16:00+00:00",
+      "last_update": "2026-12-10T08:16:00+00:00",
+      "event": "Ben Affleck reveals Matt Damon's surprising reaction to 'The Odyssey' role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affleck",
+        "apparently",
+        "behind",
+        "ben",
+        "brought",
+        "but",
+        "christopher",
+        "damon",
+        "five",
+        "hilarious",
+        "his",
+        "hollywood",
+        "inner",
+        "landing",
+        "lead",
+        "matt",
+        "may",
+        "nolan",
+        "odyssey",
+        "old",
+        "out",
+        "reaction",
+        "recently",
+        "reveals",
+        "role",
+        "shared",
+        "story",
+        "surprising",
+        "the",
+        "veteran",
+        "year"
+      ],
+      "source_excerpt": "Ben Affleck reveals Matt Damon's surprising reaction to 'The Odyssey' role Matt Damon may be a Hollywood veteran, but landing the lead role in Christopher Nolan’s The Odyssey apparently brought out his inner five-year-old. Ben Affleck recently shared the hilarious story behind...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694535-ben-affleck-reveals-matt-damons-surprising-reaction-to-the-odyssey-role",
+          "published_at": "2026-12-10T08:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694535-ben-affleck-reveals-matt-damons-surprising-reaction-to-the-odyssey-role",
+        "publisher_url": "https://www.geo.tv/latest/694535-ben-affleck-reveals-matt-damons-surprising-reaction-to-the-odyssey-role",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-09T19:08:12.578589+00:00"
+  "updated_at": "2026-12-10T08:17:43.322722+00:00"
 }

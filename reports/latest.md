@@ -1,19 +1,14 @@
-# News Hub report - Thu 10 Dec, 12:08 AM PKT
+# News Hub report - Thu 10 Dec, 01:17 PM PKT
 
 ## Collection
-- New items this run: 293 | items in rolling pool: 293
-- Unique story clusters: 264 (duplicates merged: 29)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Al Jazeera 18, samaa tv 15, Geo News 13, ARY News 12, TechJuice 12, The Verge 10, Jang Urdu 8, ProPakistani 8, Pakistan Today 8, Profit by Pakistan Today 8, Dawn 7
+- New items this run: 309 | items in rolling pool: 309
+- Unique story clusters: 285 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 5; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Bol News 42, Geo News 20, samaa tv 19, Al Jazeera 14, Wired 14, TechJuice 11, ProPakistani 10, Dawn 9, The Current 8, ARY News 6, Profit by Pakistan Today 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 5 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPARENCY CONTROVERSY | https://www.youtube.com/watch?v=L1wAPs9AV1Q
-- Adeel Raja: BUSHRA BIBI’S EYESIGHT, WHO SCARED BILAWAL WITH IMRAN KHAN? | MARYAM NAWAZ TOILET CONTROVERSY | https://www.youtube.com/watch?v=LH6X_01wRXE
-- Adeel Raja Shorts: APPLE PAY IN PAKISTAN: DIGITAL REVOLUTION OR JUST ELITE CONVENIENCE? | https://www.youtube.com/watch?v=tFSa3nV5Kuw
-- Pakistan Inside Adeel Raja: MARYAM NAWAZ’S TOILET PLAQUE, PERVEZ KHATTAK’S U-TURN & PAKISTAN’S ECONOMY! | https://www.youtube.com/watch?v=dcIsLecKvhA
-- Pakistan Inside Adeel Raja: BILAWAL BHUTTO’S POLITICAL DOUBLE GAME! IMRAN KHAN’S SISTERS HAVE A MESSAGE | https://www.youtube.com/watch?v=c7wD822mmis
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -37,10 +32,154 @@
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 
 ## Selected for the queue
-- Indian outlets blocked this run: 2 items
+### Pakistan Reaffirms Steadfast Diplomatic Support for Iran Amid Regional Tensions  [NORMAL]
+- Poster: پاکستان نے ایران کے لیے غیر متزلزل سفارتی حمایت کا اعادہ کر دیا / Pakistan Reaffirms Steadfast Support for Iran | category politics
+- Alternative headline: Minister Confirms Pakistan's Unwavering Diplomatic Support for Iran
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWptWnFnNFRsdzZueDJoVENMUFBMd1ExNlFpS2ZXeHdaenBST2luWGc5TDZFcUNpUThXeWpOZFBQeVRpcGVxTnZYRmdjbFdxOTUyeXpvZW9OUlVvNWlEX2NQdG1JMzJ2N3BsdDA2Rl9oQkRmZUtBZ2F1cWk3N2x0NDdTQ0NudDNqcF85ZzVsci1uSW5fNFlZa1RjQUJQX2hoSFZ5aQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWptWnFnNFRsdzZueDJoVENMUFBMd1ExNlFpS2ZXeHdaenBST2luWGc5TDZFcUNpUThXeWpOZFBQeVRpcGVxTnZYRmdjbFdxOTUyeXpvZW9OUlVvNWlEX2NQdG1JMzJ2N3BsdDA2Rl9oQkRmZUtBZ2F1cWk3N2x0NDdTQ0NudDNqcF85ZzVsci1uSW5fNFlZa1RjQUJQX2hoSFZ5aQ?oc=5
+- Supporting coverage: Dawn
+- Keywords: Pakistan Iran relations, diplomatic support, regional peace, foreign policy, Islamabad | hashtags: #Pakistan #Iran #ForeignPolicy #Diplomacy
+- Scheduled: Thu 10 Dec, 01:17 PM PKT
+- Caption:
+```
+Pakistan has reiterated its firm diplomatic backing for Iran, emphasizing continued engagement to foster regional peace and stability.
+
+Pakistan has extended steadfast diplomatic support to Iran, according to a recent report by Dawn. The reaffirmation highlights Islamabad's active diplomatic engagement in the region amidst ongoing international efforts to maintain stability and peace.
+
+ڈان کی ایک رپورٹ کے مطابق پاکستان نے ایران کے لیے غیر متزلزل سفارتی حمایت کا اعادہ کیا ہے۔ اس بات کا اعادہ خطے میں امن و استحکام کو فروغ دینے کے لیے اسلام آباد کی سفارتی کوششوں کو ظاہر کرتا ہے۔
+
+First reported by Dawn.
+
+#Pakistan #Iran #ForeignPolicy #Diplomacy
+```
+
+### Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million  [NORMAL]
+- Poster: پرنسس ڈائنا کی تاریخی لباس نے 7.2 ملین ڈالر کا ریکارڈ قائم کر دیا / Princess Diana's Dress Sells for Record $7.2m | category other
+- Alternative headline: Famous Princess Diana Dress Fetches Record $7.2m at Auction
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWRRMkFfRzNxZUZhR2NVZ2diM0NoVFpXb0lLNVpkRU9aOEJ1OXpEZ3hkd0J3M003WWg3TEJlWGtLd0F4MkFUTlVpRkVmNUozYlhQX3lTOThxeVJKbjlsSHM0ZlVkSUFFcGpZVWhEYWF3aVRGX2ROZHFVT0MySy1xVlR0dVlMQWtGYWhDZg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWRRMkFfRzNxZUZhR2NVZ2diM0NoVFpXb0lLNVpkRU9aOEJ1OXpEZ3hkd0J3M003WWg3TEJlWGtLd0F4MkFUTlVpRkVmNUozYlhQX3lTOThxeVJKbjlsSHM0ZlVkSUFFcGpZVWhEYWF3aVRGX2ROZHFVT0MySy1xVlR0dVlMQWtGYWhDZg?oc=5
+- Supporting coverage: Bol News, samaa tv
+- Keywords: Princess Diana dress, revenge dress, auction record, fashion history, royal memorabilia | hashtags: #PrincessDiana #RevengeDress #FashionHistory #Auction
+- Scheduled: Thu 10 Dec, 01:27 PM PKT
+- Caption:
+```
+Princess Diana’s legendary 'revenge' dress has fetched a staggering record price at auction.
+
+Princess Diana's famous 'revenge' dress has been sold for a record-breaking $7.2 million, according to reports from Samaa TV. The historic gown continues to capture public fascination decades after it was first worn.
+
+سما ٹی وی کی رپورٹس کے مطابق پرنسس ڈائنا کا مشہور 'ریوینج' لباس 7.2 ملین ڈالر کی ریکارڈ قیمت میں فروخت ہو گیا ہے۔ یہ تاریخی لباس پہننے کے کئی دہائیوں بعد بھی عوام کی توجہ کا مرکز بنا ہوا ہے۔
+
+First reported by Samaa TV.
+
+#PrincessDiana #RevengeDress #FashionHistory #Auction
+```
+
+### Widespread Rain Brings Much-Needed Relief From Severe Smog Across Punjab  [NORMAL]
+- Poster: لاہور سمیت پنجاب کے مختلف شہروں میں بارش سے اسموک سے نجات / Rain Brings Relief From Smog in Punjab | category disaster
+- Alternative headline: Rain Clears Thick Smog in Lahore and Other Punjab Cities
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxObU9CeXctUkhzTnZSSFYzdi10VmRkR0ZMc1pzbVdianpVdEtPT3l3ZXdXY0lMMVRqalFhNFIwb1VrYVgyejBnUldtSzhsdEg2a3lXQmRSTXdrdVd3eUY3c2EtakdxUGtsTW5lVWJtRVRGOUdBejVTNFRYZzZYN0ZjY1VGU1FRLVp0bEo3WDNHeWFwYVlZTGdz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxObU9CeXctUkhzTnZSSFYzdi10VmRkR0ZMc1pzbVdianpVdEtPT3l3ZXdXY0lMMVRqalFhNFIwb1VrYVgyejBnUldtSzhsdEg2a3lXQmRSTXdrdVd3eUY3c2EtakdxUGtsTW5lVWJtRVRGOUdBejVTNFRYZzZYN0ZjY1VGU1FRLVp0bEo3WDNHeWFwYVlZTGdz?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Punjab smog rain, Lahore weather, air quality, smog relief, Dawn | hashtags: #PunjabSmog #LahoreRain #WeatherUpdate #CleanAir
+- Scheduled: Thu 10 Dec, 01:37 PM PKT
+- Caption:
+```
+Recent downpours across Lahore and multiple Punjab cities have finally provided citizens with relief from toxic smog.
+
+A spell of rain has brought significant relief from hazardous smog conditions in Lahore and other cities across Punjab, according to Dawn. The showers have helped clear the air quality after weeks of severe pollution affecting residents.
+
+ڈان کے مطابق بارش کے ایک سلسلے نے لاہور اور پنجاب کے دیگر شہروں میں خطرناک اسموک سے نمایاں ریلیف فراہم کیا ہے۔ ان بارشوں نے شہریوں کو متاثر کرنے والی شدید آلودگی کے بعد ہوا کے معیار کو بہتر بنانے میں مدد کی ہے۔
+
+First reported by Dawn.
+
+#PunjabSmog #LahoreRain #WeatherUpdate #CleanAir
+```
+
+### Jennifer Lopez Recalls Emotional Fallout and Mutual Promises After Ben Affleck Divorce  [NORMAL]
+- Poster: جینیفر لوپیز نے طلاق کے بعد بچوں کے ساتھ جذباتی لمحات شیئر کر دیے / Jennifer Lopez Recalls Twins' Reaction to Divorce | category lifestyle
+- Alternative headline: J.Lo Opens Up About Her Twins' Reaction to Divorce From Ben Affleck
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/694530-jennifer-lopez-recalls-promise-she-made-with-her-twins-amid-divorce-drama | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/694530-jennifer-lopez-recalls-promise-she-made-with-her-twins-amid-divorce-drama
+- Supporting coverage: Geo News, The Express Tribune
+- Keywords: Jennifer Lopez divorce, Ben Affleck, twins, celebrity news, Geo News | hashtags: #JenniferLopez #BenAffleck #CelebrityNews #JLo
+- Scheduled: Thu 10 Dec, 01:47 PM PKT
+- Caption:
+```
+Jennifer Lopez has opened up about the emotional toll her divorce from Ben Affleck took on her family and her twins.
+
+Jennifer Lopez shared details about how her twins, Max and Emme, coped with her divorce from Ben Affleck during an interview. The singer recalled an emotional moment when the family broke down together before making a mutual promise to face the future.
+
+جینیفر لوپیز نے ایک انٹرویو کے دوران اس بات کی تفصیلات شیئر کیں کہ ان کے جڑواں بچوں میکس اور ایمی نے بن افلک سے ان کی طلاق کا کیسے سامنا کیا۔ گلوکارہ نے ایک جذباتی لمحے کو یاد کیا جب پورا خاندان ایک ساتھ رو پڑا تھا۔
+
+First reported by Geo News and The Express Tribune.
+
+#JenniferLopez #BenAffleck #CelebrityNews #JLo
+```
+
+### IMF Board Set to Consider Crucial $1.21 Billion Tranche for Pakistan on Dec 11  [NORMAL]
+- Poster: آئی ایم ایف 11 دسمبر کو پاکستان کے لیے 1.21 ارب ڈالر کی قسط پر غور کرے گا / IMF to Consider $1.21bn Pakistan Tranche on Dec 11 | category economy
+- Alternative headline: Pakistan Awaits IMF Board Decision on $1.21bn Disbursement
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmQxX0pnTVExRHo3ZjVvSVN3aXVjNjYzSTZiUHhrZVc2LXZ0d2VITVpZdDVFRk5nYkxhM19xdnAyaU5Ea0NOU2lyaFQtSE1qU01jbVVWaXJseWU3UUlFWk13OGhRTlllT0Q2THNiVUpiZFZYQnVFTWE1bVhvakVlNHQ5dFBmTTUzWmFQa0s3dw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmQxX0pnTVExRHo3ZjVvSVN3aXVjNjYzSTZiUHhrZVc2LXZ0d2VITVpZdDVFRk5nYkxhM19xdnAyaU5Ea0NOU2lyaFQtSE1qU01jbVVWaXJseWU3UUlFWk13OGhRTlllT0Q2THNiVUpiZFZYQnVFTWE1bVhvakVlNHQ5dFBmTTUzWmFQa0s3dw?oc=5
+- Supporting coverage: samaa tv
+- Keywords: IMF Pakistan tranche, economy, disbursement, Samaa TV, financial support | hashtags: #IMF #PakistanEconomy #Finance #SamaaTV
+- Scheduled: Thu 10 Dec, 01:57 PM PKT
+- Caption:
+```
+The International Monetary Fund is scheduled to review a vital financial disbursement for Pakistan.
+
+The International Monetary Fund (IMF) is set to consider approving a $1.21 billion tranche for Pakistan on December 11, according to Samaa TV. The review marks a significant milestone for the country's ongoing economic program.
+
+سما ٹی وی کے مطابق بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) 11 دسمبر کو پاکستان کے لیے 1.21 ارب ڈالر کی قسط کی منظوری پر غور کرنے کے لیے تیار ہے۔ یہ جائزہ ملک کے جاری اقتصادی پروگرام کے لیے ایک اہم سنگ میل ہے۔
+
+First reported by Samaa TV.
+
+#IMF #PakistanEconomy #Finance #SamaaTV
+```
+
+### Teenager's Murder in Karachi's Manghopir Exposes Deep Concerns Over Land and Crime  [NORMAL]
+- Poster: کراچی کے علاقے منگھوپیر میں نوعمر لڑکے کے قتل نے سکیورٹی سوالات اٹھا دیے / Teenager's Murder in Karachi's Manghopir Explored | category crime
+- Alternative headline: Inside the Investigation of a Teenager's Murder in Manghopir, Karachi
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2050304/a-teenagers-murder-in-karachis-manghopir-and-the-larger-questions-about-land-crime-and-police-complicity | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2050304/a-teenagers-murder-in-karachis-manghopir-and-the-larger-questions-about-land-crime-and-police-complicity
+- Supporting coverage: Dawn Latest
+- Keywords: Manghopir murder Karachi, crime, police, Dawn Latest, Mehran City | hashtags: #KarachiCrime #Manghopir #LawAndOrder #DawnNews
+- Scheduled: Thu 10 Dec, 02:07 PM PKT
+- Caption:
+```
+A chilling nighttime attack at a Manghopir home has brought to light disturbing questions about crime and local security.
+
+A detailed report from Dawn Latest investigates the tragic murder of a teenager during a violent home invasion in Karachi's Manghopir area. The incident raises broader questions concerning land disputes, criminal elements, and local security dynamics.
+
+ڈان لیٹسٹ کی ایک تفصیلی رپورٹ کراچی کے علاقے منگھوپیر میں گھر پر حملے کے دوران ایک نوعمر لڑکے کے قتل کی تحقیقات کرتی ہے۔ یہ واقعہ زمین کے تنازعات اور مقامی سکیورٹی کے حوالے سے اہم سوالات اٹھاتا ہے۔
+
+First reported by Dawn Latest.
+
+#KarachiCrime #Manghopir #LawAndOrder #DawnNews
+```
+
+- Indian outlets blocked this run: 18 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -150,26 +289,31 @@
 - [published] promo | [YouTube] GOVERNOR RULE EXPOSED! REKO DIQ SECURITY FAILURE & BILAWAL’S | Tue 08 Dec, 04:24 AM PKT
 - [published] promo | [YouTube] Big Offer to Imran Khan’s Sisters? | Wed 09 Dec, 01:49 AM PKT
 - [published] promo | [YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION? | Wed 09 Dec, 01:49 AM PKT
-- [queued] promo | [YouTube] PPP KI ASLI AUQAT EXPOSED! WHO IS TRAPPING IMRAN KHAN IN THE | Wed 09 Dec, 01:49 AM PKT
-- [queued] promo | [YouTube] BILAWAL’S HYPOCRISY EXPOSED! PPP AND PML-N ON THE SAME PAGE? | Wed 09 Dec, 01:49 AM PKT
 - [failed] normal | Pakistan wins gold at Special Olympics Asia-Pacific 3x3 Basketball | Wed 09 Dec, 01:59 AM PKT
-- [queued] promo | [YouTube] Police Raid on Green Media House in Islamabad: What Happened | Wed 09 Dec, 10:13 AM PKT
-- [queued] promo | [YouTube] BILAWAL BHUTTO EXPOSED! HIS SHAMEFUL POLITICAL LOGIC | PPP’S | Wed 09 Dec, 10:13 AM PKT
-- [queued] promo | [YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPAREN | Thu 10 Dec, 12:08 AM PKT
+- [published] promo | [YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPAREN | Thu 10 Dec, 12:08 AM PKT
 - [queued] promo | [YouTube] BUSHRA BIBI’S EYESIGHT, WHO SCARED BILAWAL WITH IMRAN KHAN?  | Thu 10 Dec, 12:08 AM PKT
 - [queued] promo | [YouTube] APPLE PAY IN PAKISTAN: DIGITAL REVOLUTION OR JUST ELITE CONV | Thu 10 Dec, 12:08 AM PKT
 - [queued] promo | [YouTube] MARYAM NAWAZ’S TOILET PLAQUE, PERVEZ KHATTAK’S U-TURN & PAKI | Thu 10 Dec, 12:08 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO’S POLITICAL DOUBLE GAME! IMRAN KHAN’S SISTERS | Thu 10 Dec, 12:08 AM PKT
+- [queued] normal | Pakistan Reaffirms Steadfast Diplomatic Support for Iran Amid Regional | Thu 10 Dec, 01:17 PM PKT
+- [queued] normal | Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million | Thu 10 Dec, 01:27 PM PKT
+- [queued] normal | Widespread Rain Brings Much-Needed Relief From Severe Smog Across Punj | Thu 10 Dec, 01:37 PM PKT
+- [queued] normal | Jennifer Lopez Recalls Emotional Fallout and Mutual Promises After Ben | Thu 10 Dec, 01:47 PM PKT
+- [queued] normal | IMF Board Set to Consider Crucial $1.21 Billion Tranche for Pakistan o | Thu 10 Dec, 01:57 PM PKT
+- [queued] normal | Teenager's Murder in Karachi's Manghopir Exposes Deep Concerns Over La | Thu 10 Dec, 02:07 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] PPP WILL VOTE FOR GOVERNOR RAJ EXTENSION?'.
+- Published '[YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPARENCY CONTROVERSY'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 700 | output tokens: 269
-- Errors: 6
+- Calls: 4 | prompt tokens: 8028 | output tokens: 3356
+- Errors: 3
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=10.9077
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
