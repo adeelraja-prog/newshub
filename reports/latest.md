@@ -1,17 +1,15 @@
-# News Hub report - Fri 11 Dec, 06:43 AM PKT
+# News Hub report - Fri 11 Dec, 10:12 PM PKT
 
 ## Collection
-- New items this run: 141 | items in rolling pool: 141
-- Unique story clusters: 126 (duplicates merged: 15)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
-- Items per outlet: Dawn 65, The Express Tribune 14, Al Jazeera 8, BBC Health 5, Geo News 4, TechCrunch 3, Reuters 3, Jang Urdu 2, BBC 2, The Verge 2, Wired 2, GSMArena 2
+- New items this run: 300 | items in rolling pool: 300
+- Unique story clusters: 269 (duplicates merged: 31)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 100, Geo News 23, Pakistan Today 15, ARY News 14, samaa tv 11, Al Jazeera 11, ProPakistani 10, TechJuice 10, Dawn 7, Jang Urdu 7, Dawn Latest 6, The Verge 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 3 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: SHEHBAZ SHARIF IS A POWERLESS PM? BILAWAL, PML-N & PTI INFIGHTING | https://www.youtube.com/watch?v=GR-oOI0J2Oo
-- Adeel Raja: CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURVIVED | https://www.youtube.com/watch?v=MShszxuUjqo
-- Adeel Raja Shorts: BILAWAL BHUTTO EXPOSED! WHAT IS HE AFRAID OF? PTI’S INTERNAL WAR | https://www.youtube.com/watch?v=S9LOr0r8MMY
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S WARNING & PTI’S INTERNAL WAR | https://www.youtube.com/watch?v=zkcigDl_-p0
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,162 +25,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
-- Trusted publisher desks with at least one healthy source: 10/10
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Trusted publisher desks with at least one healthy source: 9/10
+- ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI Agrees to Meet PPP for Political Dialogue Next Week  [NORMAL]
-- Poster: پی ٹی آئی اور پیپلز پارٹی کے درمیان آئندہ ہفتے مذاکرات کا فیصلہ / PTI and PPP Agree to Meet for Dialogue Next Week | category politics
-- Alternative headline: PTI and PPP Set to Hold Talks Next Week
+### PPP Irked After Khawaja Asif Accuses Party Of Blackmailing Govt  [NORMAL]
+- Poster: خواجہ آصف کے الزامات پر پی پی پی میں شدید برہمی / PPP Irked by Khawaja Asif's Blackmailing Accusations | category politics
+- Alternative headline: Khawaja Asif Accuses PPP Of Government Blackmailing, Sparking Tensions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxOLU9QcmlUd1JiWVU5dGdjSV91c0xJYTRhUjFmZWJxZWYwc19mLXVSMVdjMFNWQ29PT1o1aGZCYzN3eEU5eVRzVmxDLXdyODJWR01WY0N0UXVpOURnRTZMZXZ6VGM5SDA1TTFNWm13RV9SRnZ1WUMxYjduV19jbEhuMl92SUpYUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxOLU9QcmlUd1JiWVU5dGdjSV91c0xJYTRhUjFmZWJxZWYwc19mLXVSMVdjMFNWQ29PT1o1aGZCYzN3eEU5eVRzVmxDLXdyODJWR01WY0N0UXVpOURnRTZMZXZ6VGM5SDA1TTFNWm13RV9SRnZ1WUMxYjduV19jbEhuMl92SUpYUQ?oc=5
-- Supporting coverage: Dawn
-- Keywords: PTI, PPP, dialogue, politics, Pakistan | hashtags: #PTI #PPP #PakistanPolitics #News
-- Scheduled: Fri 11 Dec, 06:43 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNNzE5bUtURmlSaVlYdVhlZ21ac29td1dTZjZCRTk2ZnF0V3djVTVQRGR2d1lTQkpDTm5GYkFwcWFwMzBrUG4zRXUweWxPSmNXSmdvQl93Q2E5UUlUTmIyR0xGTVNmSzQxcm02c2dBWWhUZUJ1SjB2dkFWYnNFTlh2ZUNWcnh6ejRVWjBxYlE1N1lJRTRpODJZeWFHek5Fdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNNzE5bUtURmlSaVlYdVhlZ21ac29td1dTZjZCRTk2ZnF0V3djVTVQRGR2d1lTQkpDTm5GYkFwcWFwMzBrUG4zRXUweWxPSmNXSmdvQl93Q2E5UUlUTmIyR0xGTVNmSzQxcm02c2dBWWhUZUJ1SjB2dkFWYnNFTlh2ZUNWcnh6ejRVWjBxYlE1N1lJRTRpODJZeWFHek5Fdw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Khawaja Asif, PPP, PML-N, blackmail, government, politics | hashtags: #PPP #KhawajaAsif #PakistanPolitics #PMLN #News
+- Scheduled: Fri 11 Dec, 10:12 PM PKT
 - Caption:
 ```
-Pakistan Tehreek-e-Insaf has agreed to hold meetings with the Pakistan Peoples Party for political dialogue next week.
+The Pakistan Peoples Party has expressed strong displeasure following remarks by PML-N leader Khawaja Asif accusing the party of blackmailing the government.
 
-Pakistan Tehreek-e-Insaf has agreed to engage in talks with the Pakistan Peoples Party, scheduling a meeting for next week to discuss political matters.
+The Pakistan Peoples Party (PPP) has reacted angrily after senior leader Khawaja Asif accused the party of attempting to blackmail the ruling government. The friction highlights underlying political tensions within the ruling alliance.
 
-پاکستان تحریک انصاف نے پیپلز پارٹی کے ساتھ سیاسی مذاکرات کے لیے آئندہ ہفتے ملاقات پر آمادگی ظاہر کر دی ہے۔
+پاکستان پیپلز پارٹی نے سینئر رہنما خواجہ آصف کی طرف سے حکومت کو بلیک میل کرنے کے الزام پر شدید برہمی کا اظہار کیا ہے۔ اس بیان سے حکومتی اتحاد کے اندر سیاسی کشیدگی واضح ہوتی ہے۔
 
 First reported by Dawn
 
-#PTI #PPP #PakistanPolitics #News
+#PPP #KhawajaAsif #PakistanPolitics #PMLN #News
 ```
 
-### Today's Express Tribune Epaper Released for December 11, 2026  [NORMAL]
-- Poster: ایکسپریس ٹریبیون کا 11 دسمبر 2026 کا ای پیپر جاری / Express Tribune Epaper for December 11, 2026 Released | category other
-- Alternative headline: Check Out the Express Tribune Epaper for December 11, 2026
+### Chinese Doctors Help Pakistani Woman Deliver Twins At Airport  [NORMAL]
+- Poster: چینی ڈاکٹروں نے ہوائی اڈے پر پاکستانی خاتون کے ہاں جڑواں بچوں کی ولادت میں مدد کی / Chinese Doctors Help Pakistani Woman Deliver Twins | category other
+- Alternative headline: Pakistani Woman Delivers Twins With Help From Chinese Doctors
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTJjS3hGMGg1R1lnVEpJZFdVRnhNTEd6V3A2cDVkdXc0OGVRaV9ZSjZEQWpNQnZaOGZtaTFqLWxxeTNCSWR3RTdkVnROWEhMcWZXdFJHdjJSbGwyUzN6OHBKMUU0YUZjMnJEWHFNTFQxQXhscldsemV3VGlVV19NcUhyR0hVWDM2UmFGTXRYRWwxTE52OW9CRVlqMlRLajJyOFUxU1ZEUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTJjS3hGMGg1R1lnVEpJZFdVRnhNTEd6V3A2cDVkdXc0OGVRaV9ZSjZEQWpNQnZaOGZtaTFqLWxxeTNCSWR3RTdkVnROWEhMcWZXdFJHdjJSbGwyUzN6OHBKMUU0YUZjMnJEWHFNTFQxQXhscldsemV3VGlVV19NcUhyR0hVWDM2UmFGTXRYRWwxTE52OW9CRVlqMlRLajJyOFUxU1ZEUQ?oc=5
-- Supporting coverage: The Express Tribune, Dawn
-- Keywords: Express Tribune, epaper, newspaper, news | hashtags: #ExpressTribune #Epaper #DailyNews
-- Scheduled: Fri 11 Dec, 06:53 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVFSNHVIM1BBTXA3cGxGVU5VRFNwdkpiMm00SzgzQ0liWEdYci12Uk1HSmQzNWtDWFJiNU16bUNrVldSZXFHVVJZSFpTTmE0OWVnNlhraXBGWXVqM3kxSWdzRXVpc1ZPQ3dLQXZsOTMxRFRnY19xVG5sS0hOb1RncmtJenNaVzNBY1JXRlRoQV9VczdZMC0tNXR1Ry1vSC1McHN5alZZdWRweTQ0SzdNYUwydXJmTjJkNS1QaUV0QzVTbFFRbkNOVDZEVGpodw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVFSNHVIM1BBTXA3cGxGVU5VRFNwdkpiMm00SzgzQ0liWEdYci12Uk1HSmQzNWtDWFJiNU16bUNrVldSZXFHVVJZSFpTTmE0OWVnNlhraXBGWXVqM3kxSWdzRXVpc1ZPQ3dLQXZsOTMxRFRnY19xVG5sS0hOb1RncmtJenNaVzNBY1JXRlRoQV9VczdZMC0tNXR1Ry1vSC1McHN5alZZdWRweTQ0SzdNYUwydXJmTjJkNS1QaUV0QzVTbFFRbkNOVDZEVGpodw?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Pakistani woman twins, Chinese doctors, premature labour, Guangzhou, airport delivery | hashtags: #China #Pakistan #GoodNews #Medical #Twins
+- Scheduled: Fri 11 Dec, 10:22 PM PKT
 - Caption:
 ```
-The daily edition and epaper of The Express Tribune for December 11, 2026, is now available.
+A Pakistani woman went into premature labour at a south China airport, where local doctors stepped in to successfully deliver her twins.
 
-The Express Tribune has published its daily edition and epaper for December 11, 2026, featuring the day's top news stories and cartoons.
+A Pakistani woman experiencing premature labour at an airport in south China received emergency medical assistance from local Chinese doctors, resulting in the successful delivery of healthy twins.
 
-ایکسپریس ٹریبیون نے 11 دسمبر 2026 کے لیے اپنا روزنامہ اور ای پیپر جاری کر دیا ہے جس میں اہم خبریں شامل ہیں۔
+جنوبی چین کے ایک ہوائی اڈے پر وقت سے پہلے دردِ زہ میں مبتلا ہونے والی پاکستانی خاتون کی مدد چینی ڈاکٹروں نے کی، جنہوں نے کامیاب آپریشن کے بعد جڑواں بچوں کی ولادت میں مدد دی۔
+
+First reported by Dawn
+
+#China #Pakistan #GoodNews #Medical #Twins
+```
+
+### Pakistan Launches Nationwide Schools Hockey League To Develop Talent  [NORMAL]
+- Poster: نوجوان ٹیلنٹ کے فروغ کے لیے ملک بھر میں اسکولز ہاکی لیگ کا آغاز / Pakistan Launches Nationwide Schools Hockey League | category sports
+- Alternative headline: Nationwide Schools Hockey League Launched Across Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUdlOTNOalV1bGRyd25NUFFOT2tWNHo1c2VwT1g0elBSSG00cWluVWxUVy1hUUhmNVYtRnRmdVU3UjRJR0l1RWZ5MENrT29qWHQtajFnWDA1eExSWUVfQjB3N3hkdkx0dS1CR3lJVGd1aEJhZWc2S2NnTHN5LWxpVmlSaUFmTG1INzlKWlNPcEbSAaYBQVVfeXFMUDFvNG5NN0pmWjl5SG9zZmtoVDYzSDF0dDY1YTBLa0ZJOVhJNGt6emtJVEFoRk1ERW5XQml5QXJrMjZsZTZncG0xcWN6WFRGYWNJbXZhVHRPTTFLYzRtdFJXalBJVE1kOGRmRkowanM5U25lQzJuMFEwR01HZy12X0NMeVNwOGJ0ZW5XYVJyUzZiQ3RvX05JMUk4SHM4dzVSVjRIVHcwdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUdlOTNOalV1bGRyd25NUFFOT2tWNHo1c2VwT1g0elBSSG00cWluVWxUVy1hUUhmNVYtRnRmdVU3UjRJR0l1RWZ5MENrT29qWHQtajFnWDA1eExSWUVfQjB3N3hkdkx0dS1CR3lJVGd1aEJhZWc2S2NnTHN5LWxpVmlSaUFmTG1INzlKWlNPcEbSAaYBQVVfeXFMUDFvNG5NN0pmWjl5SG9zZmtoVDYzSDF0dDY1YTBLa0ZJOVhJNGt6emtJVEFoRk1ERW5XQml5QXJrMjZsZTZncG0xcWN6WFRGYWNJbXZhVHRPTTFLYzRtdFJXalBJVE1kOGRmRkowanM5U25lQzJuMFEwR01HZy12X0NMeVNwOGJ0ZW5XYVJyUzZiQ3RvX05JMUk4SHM4dzVSVjRIVHcwdw?oc=5
+- Supporting coverage: The Express Tribune, Pakistan Today
+- Keywords: Schools Hockey League, Pakistan hockey, young talent, sports, Express Tribune | hashtags: #PakistanHockey #Sports #HockeyLeague #YouthTalent #Pakistan
+- Scheduled: Fri 11 Dec, 10:32 PM PKT
+- Caption:
+```
+Pakistan has officially launched a nationwide Schools Hockey League aimed at identifying and developing young sports talent across the country.
+
+In a bid to revive the national sport and nurture grassroots talent, Pakistan has launched a nationwide Schools Hockey League. The initiative aims to provide a structured platform for young hockey players to showcase and develop their skills.
+
+قومی کھیل کو بحال کرنے اور نچلی سطح پر ٹیلنٹ کو نکھارنے کے لیے پاکستان میں ملک گیر اسکولز ہاکی لیگ کا آغاز کر دیا گیا ہے۔ اس اقدام کا مقصد نوجوان ہاکی کھلاڑیوں کو اپنی صلاحیتیں دکھانے کا موقع دینا ہے۔
 
 First reported by The Express Tribune
 
-#ExpressTribune #Epaper #DailyNews
+#PakistanHockey #Sports #HockeyLeague #YouthTalent #Pakistan
 ```
 
-### Murad and Faryal Reject Any Potential Division of Sindh  [NORMAL]
-- Poster: مراد اور فریال نے سندھ کی تقسیم کی کسی بھی تجویز کو مسترد کر دیا / Murad and Faryal Reject Any Division of Sindh | category other
-- Alternative headline: Sindh Division Opposed by Murad and Faryal
+### Punch, The Viral Monkey Famous For Plushie, Dies At Japan Zoo  [NORMAL]
+- Poster: کھلونے سے محبت کرنے والا وائرل بندر پنچ جاپانی چڑیا گھر میں مر گیا / Viral Monkey Punch Dies at Japan Zoo | category other
+- Alternative headline: Viral Japanese Macaque Punch Dies Following Illness At Zoo
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0dPUWV6R0ZwelhqSVRZbUx6ekFJNVVUZkFQX2pwMmxxV2gydUFDLTlKejNkS2tTT2cwQ3FmRXFRX1hPbmVqZDNFUm5xSEFCUlNwdnc1TWdmVkdTYkJiX2d5N3FTbExTaXFpYU1CSXRxWUN1YWhVT24yWHY1WkVPWWQtS1ZOQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0dPUWV6R0ZwelhqSVRZbUx6ekFJNVVUZkFQX2pwMmxxV2gydUFDLTlKejNkS2tTT2cwQ3FmRXFRX1hPbmVqZDNFUm5xSEFCUlNwdnc1TWdmVkdTYkJiX2d5N3FTbExTaXFpYU1CSXRxWUN1YWhVT24yWHY1WkVPWWQtS1ZOQQ?oc=5
-- Supporting coverage: Dawn
-- Keywords: Sindh, Murad, Faryal, province, politics | hashtags: #Sindh #MuradAliShah #PakistanNews
-- Scheduled: Fri 11 Dec, 07:03 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/punch-the-viral-monkey-dies-at-japan-zoo | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/punch-the-viral-monkey-dies-at-japan-zoo
+- Supporting coverage: ARY News
+- Keywords: Punch the monkey, Japan zoo, viral monkey, Japanese macaque, Ichikawa | hashtags: #PunchTheMonkey #Japan #ViralMonkey #AnimalNews #Wildlife
+- Scheduled: Fri 11 Dec, 10:42 PM PKT
 - Caption:
 ```
-Leaders Murad and Faryal have strongly opposed any move toward the division of Sindh province.
+Punch, the Japanese macaque who captured global hearts by clinging to an orangutan plushie, has passed away at a zoo near Tokyo.
 
-Murad and Faryal have voiced strong opposition against any potential plans or discussions regarding the division of Sindh, emphasizing unity within the province.
+Punch, a Japanese macaque famous worldwide for clinging to an orangutan plushie, has died at the Ichikawa city zoo after falling ill with an intestinal infection. Zookeepers and veterinarians attempted to revive him, but he passed away following a sudden decline.
 
-مراد اور فریال نے سندھ کی تقسیم سے متعلق کسی بھی تجویز کی سخت مخالفت کرتے ہوئے اسے مسترد کر دیا ہے۔
+اورنگ اوٹن کے کھلونے سے چمٹے رہنے کی وجہ سے دنیا بھر میں مشہور ہونے والا جاپانی بندر پنچ اتیکاوا شہر کے چڑیا گھر میں انتقال کر گیا۔ اسے آنتوں کا انفیکشن تھا، اور ڈاکٹروں کی کوششوں کے باوجود وہ جانبر نہ ہو سکا۔
 
-First reported by Dawn
+First reported by ARY News
 
-#Sindh #MuradAliShah #PakistanNews
+#PunchTheMonkey #Japan #ViralMonkey #AnimalNews #Wildlife
 ```
 
-### Government Currently Weighing New Greater Islamabad Plan  [NORMAL]
-- Poster: حکومت کی جانب سے گریٹر اسلام آباد پلان پر غور شروع / Govt Considers New Greater Islamabad Plan | category other
-- Alternative headline: Greater Islamabad Proposal Under Consideration by Govt
+### Writer Hayat Khan Serves Legal Notice Over Dar-e-Nijaat Plagiarism  [NORMAL]
+- Poster: مصنف حیات خان کی جانب سے 'در نجات' پر سرقہ کے الزامات اور قانونی نوٹس جاری / Legal Notice Served Over Dar-e-Nijaat Plagiarism Allegations | category other
+- Alternative headline: Dar-e-Nijaat Faces Plagiarism Allegations As Writer Issues Legal Notice
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMid0FVX3lxTFBiNEs2TFFxOFduUm9FTUowTHlSbG94YzhlTjJtdnQtN1dBQVlOVmVCYTZ6ZGE3S1hVTGNIS2w3X2UyczBsRmczX1dXQndtdUtDVW5LWEJueEhDWDFzSHdDTWZhdDJyRzlxeEVCQ1cxQ0c1cHVjVkhV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMid0FVX3lxTFBiNEs2TFFxOFduUm9FTUowTHlSbG94YzhlTjJtdnQtN1dBQVlOVmVCYTZ6ZGE3S1hVTGNIS2w3X2UyczBsRmczX1dXQndtdUtDVW5LWEJueEhDWDFzSHdDTWZhdDJyRzlxeEVCQ1cxQ0c1cHVjVkhV?oc=5
-- Supporting coverage: Dawn
-- Keywords: Islamabad, Greater Islamabad, government, development | hashtags: #Islamabad #GovtPakistan #Development
-- Scheduled: Fri 11 Dec, 07:13 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2Itb3A1cDRhZnhVdm5fZ0w2VHd0ck14YVBmc1pvYTZpRkpDUFJmamd1VXoxenlobHBDWjc1Zk14dTdEMVBKUlZaaHRXUTRPRUxpdDhiQm5iRmtoNDBaUW0xYUg3Z2NjUzlzTW9oLW9vcXlrLXhDUU9qN2xTbV8yVU0wZVplRlVxcXR2VXlHX08weWI0ZVpfUkhXRk00Qm1RclBSTllRM3lTYjBCcTVFTkNtakhYWlV0RU040gHDAUFVX3lxTE5GdnI4ak4xUTMtekowNmNERTBKVnZkajlvT3l2WnZuMVdoblduelhQV0pVbU9DSjAwcG9hU2xUTS1kWHFpRFhjQXY5eFViQ1ZaX2E2WEo1Qk0tUHdVMU9iVmRsUDEza0VZN0xURm8zTWxRam5RSXJPeHEwX3RWOXM1dWpYYnFHMnpXb00xYmNmY2F4bnZOWW9YN3hld1RfTEFTNDNGdE5ub016WXM5dGdUOUhvNjVQbWJUbnRsS2dyZ2RTbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2Itb3A1cDRhZnhVdm5fZ0w2VHd0ck14YVBmc1pvYTZpRkpDUFJmamd1VXoxenlobHBDWjc1Zk14dTdEMVBKUlZaaHRXUTRPRUxpdDhiQm5iRmtoNDBaUW0xYUg3Z2NjUzlzTW9oLW9vcXlrLXhDUU9qN2xTbV8yVU0wZVplRlVxcXR2VXlHX08weWI0ZVpfUkhXRk00Qm1RclBSTllRM3lTYjBCcTVFTkNtakhYWlV0RU040gHDAUFVX3lxTE5GdnI4ak4xUTMtekowNmNERTBKVnZkajlvT3l2WnZuMVdoblduelhQV0pVbU9DSjAwcG9hU2xUTS1kWHFpRFhjQXY5eFViQ1ZaX2E2WEo1Qk0tUHdVMU9iVmRsUDEza0VZN0xURm8zTWxRam5RSXJPeHEwX3RWOXM1dWpYYnFHMnpXb00xYmNmY2F4bnZOWW9YN3hld1RfTEFTNDNGdE5ub016WXM5dGdUOUhvNjVQbWJUbnRsS2dyZ2RTbw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Dar-e-Nijaat, Hayat Khan, plagiarism, legal notice, writer | hashtags: #Plagiarism #LegalNotice #Literature #ExpressTribune #Copyright
+- Scheduled: Fri 11 Dec, 10:52 PM PKT
 - Caption:
 ```
-The government is reportedly evaluating a new development proposal known as the Greater Islamabad plan.
+Writer Hayat Khan has served a legal notice alleging plagiarism against 'Dar-e-Nijaat', sparking copyright and intellectual property concerns.
 
-The government is actively considering and evaluating the Greater Islamabad plan, a new administrative or urban development proposal for the capital region.
+Author Hayat Khan has taken legal action by serving a formal notice over alleged plagiarism involving 'Dar-e-Nijaat'. The development raises serious concerns regarding intellectual property rights and authorship integrity.
 
-حکومت دارالحکومت کے لیے ایک نئے ترقیاتی منصوبے 'گریٹر اسلام آباد پلان' پر غور کر رہی ہے۔
+مصنف حیات خان نے 'در نجات' پر سرقہ (پلایجرزم) کے الزامات عائد کرتے ہوئے قانونی نوٹس جاری کر دیا ہے۔ اس پیش رفت سے دانشورانہ املاک کے حقوق اور لکھاریوں کے حقوق پر بحث چھڑ گئی ہے۔
 
-First reported by Dawn
+First reported by The Express Tribune
 
-#Islamabad #GovtPakistan #Development
+#Plagiarism #LegalNotice #Literature #ExpressTribune #Copyright
 ```
 
-### Pakistan Greens and Australia Secure Impressive Victories  [NORMAL]
-- Poster: پاکستان گرینز اور آسٹریلیا کی شاندار فتوحات / Pakistan Greens and Australia Register Convincing Wins | category sports
-- Alternative headline: Convincing Wins Registered by Pakistan Greens and Australia
+### Accepting Referendum On New Provinces Akin To Embracing Dictatorship: Bilawal  [NORMAL]
+- Poster: نئے صوبوں پر ریفرنڈم قبول کرنا آمریت کو اپنانے کے مترادف ہے: بلاول / Referendum on New Provinces is Embracing Dictatorship: Bilawal | category politics
+- Alternative headline: Bilawal Slams Referendum Proposal On New Provinces As Dictatorship
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxOekxhUkQ1T21rZkZOWlFuRGk3QVA1c3lmMGV3RlZYWXBzN19EOERwYVRlX0FWQnh3SlFad1V5MXI5Z3pZSlV0NW1lTnkzOENBVUFMOUpaZmJ3WW1LUXJOR2k3SEs4Z2s4bVAtbWNfcFFIUmNPVWdxSTh0aWhobHhtclExTjdPckdnYXBjdg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxOekxhUkQ1T21rZkZOWlFuRGk3QVA1c3lmMGV3RlZYWXBzN19EOERwYVRlX0FWQnh3SlFad1V5MXI5Z3pZSlV0NW1lTnkzOENBVUFMOUpaZmJ3WW1LUXJOR2k3SEs4Z2s4bVAtbWNfcFFIUmNPVWdxSTh0aWhobHhtclExTjdPckdnYXBjdg?oc=5
-- Supporting coverage: Dawn
-- Keywords: Pakistan Greens, Australia, sports, victory | hashtags: #PakistanGreens #Australia #Sports
-- Scheduled: Fri 11 Dec, 07:23 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship
+- Supporting coverage: Dawn Pakistan, Geo News, Geo News
+- Keywords: Bilawal Bhutto-Zardari, referendum, new provinces, dictatorship, PPP, Mohsin Naqvi | hashtags: #BilawalBhutto #NewProvinces #PPP #PakistanPolitics #Referendum
+- Scheduled: Fri 11 Dec, 11:02 PM PKT
 - Caption:
 ```
-Pakistan Greens and Australia have both registered convincing wins in their recent sporting fixtures.
+PPP Chairman Bilawal Bhutto-Zardari has strongly rejected the idea of holding a referendum on creating new provinces, calling it tantamount to accepting dictatorship.
 
-In recent sports action, both the Pakistan Greens and the Australian team have put up strong performances to secure convincing victories.
+PPP Chairman Bilawal Bhutto-Zardari has reiterated his strong opposition to a proposed referendum on establishing new provinces. In an interview, he warned that accepting such a move would be equivalent to embracing a full-fledged dictatorship and cautioned against forced divisions.
 
-کھیلوں کے میدان سے موصولہ اطلاعات کے مطابق پاکستان گرینز اور آسٹریلیا نے شاندار کارکردگی کا مظاہرہ کرتے ہوئے فتوحات حاصل کی ہیں۔
+پی پی پارٹی کے چیئرمین بلاول بھٹو زرداری نے نئے صوبوں کے قیام کے لیے ریفرنڈم کرانے کی تجویز کی سخت مخالفت کی ہے۔ ایک انٹرویو میں انہوں نے خبردار کیا کہ اس قسم کے اقدام کو قبول کرنا مکمل آمریت کو گلے لگانے کے مترادف ہے۔
 
-First reported by Dawn
+First reported by Dawn Pakistan
 
-#PakistanGreens #Australia #Sports
+#BilawalBhutto #NewProvinces #PPP #PakistanPolitics #Referendum
 ```
 
-### Pakistan Squash Team Departs for World Team Championships  [NORMAL]
-- Poster: پاکستان اسکواش ٹیم ورلڈ چیمپئن شپ کے لیے روانہ / Pakistan Squash Team Leaves for World Championships | category sports
-- Alternative headline: Squash Squad Leaves Pakistan for World Championships
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOVThQanJzbEJ4aTFnSldwVllvaGFRd21ueXV5NjJQM3I2ODU5WEtLVU9rOEVlZWs0Qkp1T3ByVFRoTUl4TUJ2X2NCN2tpOTVkakVGMkh0cDYxSElFUEZPRWI2R2pYMHZCbFRRVTNPMkNqYUc0ZFdCVjdtNmVGMXN4NUd4OFRXMFltZVlOSDJEWWdJWkth?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxOVThQanJzbEJ4aTFnSldwVllvaGFRd21ueXV5NjJQM3I2ODU5WEtLVU9rOEVlZWs0Qkp1T3ByVFRoTUl4TUJ2X2NCN2tpOTVkakVGMkh0cDYxSElFUEZPRWI2R2pYMHZCbFRRVTNPMkNqYUc0ZFdCVjdtNmVGMXN4NUd4OFRXMFltZVlOSDJEWWdJWkth?oc=5
-- Supporting coverage: Dawn
-- Keywords: squash, Pakistan, World Team Championships, sports | hashtags: #PakistanSquash #WorldTeamChampionships #SportsNews
-- Scheduled: Fri 11 Dec, 07:33 AM PKT
-- Caption:
-```
-The national squash team has officially departed to participate in the World Team Championships.
-
-The Pakistan squash team has left the country to compete in the upcoming World Team Championships, aiming for international glory.
-
-پاکستان کی اسکواش ٹیم ورلڈ ٹیم چیمپئن شپ میں شرکت کے لیے روانہ ہو گئی ہے۔
-
-First reported by Dawn
-
-#PakistanSquash #WorldTeamChampionships #SportsNews
-```
-
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -295,29 +293,27 @@ First reported by Dawn
 - [failed] normal | Pakistan wins gold at Special Olympics Asia-Pacific 3x3 Basketball | Wed 09 Dec, 01:59 AM PKT
 - [published] promo | [YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPAREN | Thu 10 Dec, 12:08 AM PKT
 - [published] promo | [YouTube] SHEHBAZ SHARIF IS A POWERLESS PM? BILAWAL, PML-N & PTI INFIG | Fri 11 Dec, 06:43 AM PKT
-- [queued] promo | [YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURV | Fri 11 Dec, 06:43 AM PKT
+- [published] promo | [YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURV | Fri 11 Dec, 06:43 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO EXPOSED! WHAT IS HE AFRAID OF? PTI’S INTERNAL | Fri 11 Dec, 06:43 AM PKT
-- [queued] normal | PTI Agrees to Meet PPP for Political Dialogue Next Week | Fri 11 Dec, 06:43 AM PKT
-- [queued] normal | Today's Express Tribune Epaper Released for December 11, 2026 | Fri 11 Dec, 06:53 AM PKT
-- [queued] normal | Murad and Faryal Reject Any Potential Division of Sindh | Fri 11 Dec, 07:03 AM PKT
-- [queued] normal | Government Currently Weighing New Greater Islamabad Plan | Fri 11 Dec, 07:13 AM PKT
-- [queued] normal | Pakistan Greens and Australia Secure Impressive Victories | Fri 11 Dec, 07:23 AM PKT
-- [queued] normal | Pakistan Squash Team Departs for World Team Championships | Fri 11 Dec, 07:33 AM PKT
+- [queued] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
+- [queued] normal | PPP Irked After Khawaja Asif Accuses Party Of Blackmailing Govt | Fri 11 Dec, 10:12 PM PKT
+- [queued] normal | Chinese Doctors Help Pakistani Woman Deliver Twins At Airport | Fri 11 Dec, 10:22 PM PKT
+- [queued] normal | Pakistan Launches Nationwide Schools Hockey League To Develop Talent | Fri 11 Dec, 10:32 PM PKT
+- [queued] normal | Punch, The Viral Monkey Famous For Plushie, Dies At Japan Zoo | Fri 11 Dec, 10:42 PM PKT
+- [queued] normal | Writer Hayat Khan Serves Legal Notice Over Dar-e-Nijaat Plagiarism | Fri 11 Dec, 10:52 PM PKT
+- [queued] normal | Accepting Referendum On New Provinces Akin To Embracing Dictatorship:  | Fri 11 Dec, 11:02 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] SHEHBAZ SHARIF IS A POWERLESS PM? BILAWAL, PML-N & PTI INFIGHTING'.
+- Published '[YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURVIVED'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 10894 | output tokens: 5889
+- Calls: 7 | prompt tokens: 13940 | output tokens: 6897
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 177 column 7 (char 6565)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 172 column 7 (char 7030)
