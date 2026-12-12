@@ -252600,7 +252600,1471 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "460be7a826058cb15230dc6d",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:39:59+00:00",
+      "last_update": "2026-12-12T07:29:00+00:00",
+      "event": "Overseas Pakistanis to get passport, NICOP, visa services on PakID from January 1",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "from",
+        "get",
+        "january",
+        "nicop",
+        "overseas",
+        "pakid",
+        "pakistanis",
+        "passport",
+        "services",
+        "visa"
+      ],
+      "source_excerpt": "Overseas Pakistanis to get passport, NICOP, visa services on PakID from January 1",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1",
+          "published_at": "2026-12-12T06:39:59+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3NoQlREVDkwWGt6SnNEaVNaNzhLMUxqX0NFY0NQVFl1Y0JfQ3ozVjhJLU0xVnJkX3VkdXdYSk9wS0c2RTA3NFBlNTBvSkVkZTlrYlNOZFRrRGpMRVJJTjRvY0p6VEV1OVFuQlNYTGZNN1RqbFgxYmoxNlhPc1E5S1RLdmxyd0hGeVVxMURHVjhmNUtPOHNyNENUNkhvSTJKU2VJMXhyVnNqbmV0MWVNNjk3b1J5TE1rbWRTMFpB0gHGAUFVX3lxTE9DYU0yRm9haV9XMXVhTHFZOE1NUHJjYTZZRzF0NGxzbUhVSXZoMmZKb21MQnZydkJIb2tLdjlQLXdJTzJrWTVvYU9RYVBMenBTQUVWVk1WRExZZFcwRFNrcGlhOGdjV3BFLVFLYV9tNk5nUENFcWVyVm9FNnpHYXFaa2dwX3lpMDRUQ0t4ZXZXQUVQdFRjQzcxc0Zoa1dfaFZjYlFCQWtyUXdIaEhKRkRQMUxIUVd2c1FCTFc1Y09IMk9FVTYyUQ?oc=5",
+          "published_at": "2026-12-12T06:52:35+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694799-overseas-pakistanis-to-get-passport-visa-services-online-at-one-click-from-jan-1",
+          "published_at": "2026-12-12T07:29:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdXRlc01rOFNSbUVaVTBOclB6MEJDXzY5U1k2bEVtbUdGNHVjWGtfQW9GeElhOW80R2U2bTkyZUwtZmFXRGpMMS1zbEI5ZjJnQnZLUWs0Vi1fb2d6aWpDTGE1c1YtLWtRSkZ3cWxqUTZaVGdycGVPZkM1NVc1LUxTRXFzUGJSQmVjbkFxWFNYQXFHMlBtYktIVlhqNkp3R1JVVlNsMDNRT292YjhncUhRODNycw?oc=5",
+          "published_at": "2026-12-12T07:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1",
+        "publisher_url": "https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02e539ca1208564853bcb7c1",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:59:50+00:00",
+      "last_update": "2026-12-12T08:12:59+00:00",
+      "event": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "among",
+        "basketball",
+        "gaza",
+        "israeli",
+        "killed",
+        "palestinian",
+        "player",
+        "strikes"
+      ],
+      "source_excerpt": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+          "published_at": "2026-12-12T06:59:50+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza",
+          "published_at": "2026-12-12T08:12:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza",
+        "publisher_url": "https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "756c7d88432f4e93a3f47882",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:33:45+00:00",
+      "last_update": "2026-12-12T07:47:21+00:00",
+      "event": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avert",
+        "bill",
+        "express",
+        "government",
+        "passes",
+        "senate",
+        "sending",
+        "shutdown",
+        "the",
+        "tribune",
+        "trump"
+      ],
+      "source_excerpt": "US Senate passes bill to avert government shutdown, sending it to Trump The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5",
+          "published_at": "2026-12-12T06:33:45+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+          "published_at": "2026-12-12T07:47:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa835aa5ff7a4cecc7fe85da",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:54:00+00:00",
+      "last_update": "2026-12-12T08:06:34+00:00",
+      "event": "Policeman guarding polio vaccination team martyred in KP's Bajaur",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bajaur",
+        "geo",
+        "guarding",
+        "martyred",
+        "news",
+        "policeman",
+        "polio",
+        "team",
+        "vaccination"
+      ],
+      "source_excerpt": "Policeman guarding polio vaccination team martyred in KP's Bajaur Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5",
+          "published_at": "2026-12-12T06:54:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694800-policeman-guarding-polio-vaccination-team-martyred-in-kps-bajaur",
+          "published_at": "2026-12-12T06:54:00+00:00"
+        },
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTJaOEUxZEFJazhkeFZKTmJrYlBLWjRCX1hVVlloRGhzQkJ3Y1Q2UWktZ0ZoVVpaaGNobGtFdFdnVVZzai1Sam15VkxKc0JXSGNoNldkQmRXa3kxdEdKanlJNW8yZ3lDX0ZEZDhQQjFpUVdfTkVMYWhyTzV1NXl4S3U3R1NtLVJyT3Zyd3d4YkFCU0VNSWxOcGtYdzNNWERaVGcwM1Rn?oc=5",
+          "published_at": "2026-12-12T08:04:05+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
+          "published_at": "2026-12-12T08:06:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "80ea9822990c2388b6060c8f",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:27:18+00:00",
+      "last_update": "2026-12-12T07:55:48+00:00",
+      "event": "From Persia to Pakistan and on to Denmark: The story of a demonic helmet",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dawn",
+        "demonic",
+        "denmark",
+        "from",
+        "helmet",
+        "pakistan",
+        "persia",
+        "story",
+        "the"
+      ],
+      "source_excerpt": "From Persia to Pakistan and on to Denmark: The story of a demonic helmet Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5",
+          "published_at": "2026-12-12T07:27:18+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050755/from-persia-to-pakistan-the-story-behind-a-19th-century-lahori-helmet-acquired-by-a-danish-museum",
+          "published_at": "2026-12-12T07:55:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5",
+        "publisher_url": "https://images.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5812f15cbf597a0c021c4e6",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T05:48:29+00:00",
+      "last_update": "2026-12-12T05:59:00+00:00",
+      "event": "Instability in Hormuz, Red Sea grave threat to global energy security, Pakistan warns UN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "ambassador",
+        "approach",
+        "attaches",
+        "during",
+        "energy",
+        "envoy",
+        "global",
+        "grave",
+        "haider",
+        "hormuz",
+        "immediate",
+        "importance",
+        "instability",
+        "maritime",
+        "meeting",
+        "multi",
+        "nation",
+        "new",
+        "pakistan",
+        "pakistanun_nypakistan",
+        "permanent",
+        "pronged",
+        "red",
+        "representative",
+        "safety",
+        "sea",
+        "security",
+        "shah",
+        "speaks",
+        "syed",
+        "the",
+        "threat",
+        "united",
+        "unsc",
+        "urges",
+        "warns",
+        "york"
+      ],
+      "source_excerpt": "Permanent Representative of Pakistan to the United Nation Ambassador Syed Haider Shah speaks during a UNSC meeting in New York. — X/@PakistanUN_NYPakistan attaches importance to maritime safety: Ambassador Shah.Envoy urges multi-pronged approach to address immediate...",
+      "sources": [
+        {
+          "name": "92newshd.tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk51Z1pCMlk2dlZuYTRDT1kzTjIzVUNod3RMMm56aEtLQlBiY09mTkpFdUFKdmxQeExEX0dEYVVKUWF3UHpFSm13QTFzVjZpN1cyMHdpSUxKX1Bjb19JVnExMnhQd19UNlVOajRfR29yWlJhVUVZQjhKU3doSmRPVThSQXVoMHdYanpGd3dmYmxfOFZDSHpjOGRpNDhsdW1rZVE?oc=5",
+          "published_at": "2026-12-12T05:48:29+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un",
+          "published_at": "2026-12-12T05:59:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FKWlBGOGlROWF3cXZIdWYydGNpSXo2eTE2VkJUVlFXN2VSXy1ZdkhfX0pYSnBTZ3k2cFlObzZuMXpXSlFHeXNEU3owMFFtSWVWWHM1c1JlSmRRZEhVWWkzTkJic3NzMnNYWERfcmVjSS1VaVF6VUctZ3BENzRyY1pSSWRRS3ZYU05GalcycXN2T3JHQmxRNjFCMmdLYjVpanlnUHdqWHJkaWdBOUZSdTM0LVlKVWp4Wmo0?oc=5",
+          "published_at": "2026-12-12T05:59:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un",
+        "publisher_url": "https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7212db1e1afbea216f7ac5f",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:15:58+00:00",
+      "last_update": "2026-12-12T08:16:09+00:00",
+      "event": "KP announces winter vacation schedule",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "schedule",
+        "vacation",
+        "winter"
+      ],
+      "source_excerpt": "KP announces winter vacation schedule",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/12/kp-announces-winter-vacation-schedule-for-schools/",
+          "published_at": "2026-12-12T08:15:58+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kp-announces-winter-vacation-schedule",
+          "published_at": "2026-12-12T08:16:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kp-announces-winter-vacation-schedule",
+        "publisher_url": "https://arynews.tv/kp-announces-winter-vacation-schedule",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2892d0f014b8b0bbe0875079",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:12:08+00:00",
+      "last_update": "2026-12-12T08:25:09+00:00",
+      "event": "باجوڑ: نامعلوم ملزمان کی فائرنگ، پولیو ٹیم کی سیکیورٹی پر مامور پولیس اہلکار شہید",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اہلکار",
+        "باجوڑ",
+        "خانزیب",
+        "سیکیورٹی",
+        "شہید",
+        "فائرنگ",
+        "فائرنگ،",
+        "فائل",
+        "فوٹوباجوڑ",
+        "قریب",
+        "مامور",
+        "ملزمان",
+        "میلہ",
+        "میں",
+        "نامعلوم",
+        "ٹیم",
+        "پولیس",
+        "پولیو",
+        "پھاٹک",
+        "گراؤنڈ",
+        "گیا۔ڈی"
+      ],
+      "source_excerpt": "— فائل فوٹوباجوڑ میں پھاٹک میلہ گراؤنڈ کے قریب فائرنگ سے پولیو ٹیم کی سیکیورٹی پر مامور پولیس اہلکار شہید ہو گیا۔ڈی پی او خانزیب...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1641418",
+          "published_at": "2026-12-12T07:12:08+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5042556",
+          "published_at": "2026-12-12T08:25:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1641418",
+        "publisher_url": "https://jang.com.pk/news/1641418",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "794a06557c7bb3c30cec192a",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:12:14+00:00",
+      "last_update": "2026-12-12T08:25:12+00:00",
+      "event": "وادیٔ نیلم: گھر میں دم گھٹنے سے 2 نوجوان جاں بحق",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اندر",
+        "اور",
+        "بحق",
+        "جاں",
+        "شاہی",
+        "علاقے",
+        "فائل",
+        "فوٹووادیٔ",
+        "مطابق",
+        "میں",
+        "نوجوان",
+        "نیلم",
+        "وادیٔ",
+        "پولیس",
+        "کنڈل",
+        "گھر",
+        "گھٹنے",
+        "گیا۔پولیس",
+        "ہوش"
+      ],
+      "source_excerpt": "—فائل فوٹووادیٔ نیلم کے علاقے کنڈل شاہی میں گھر کے اندر دم گھٹنے سے 2 نوجوان جاں بحق اور 1 بے ہوش ہو گیا۔پولیس کے مطابق پولیس کے مطابق...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1641414",
+          "published_at": "2026-12-12T07:12:14+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5042557",
+          "published_at": "2026-12-12T08:25:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1641414",
+        "publisher_url": "https://jang.com.pk/news/1641414",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea7e7d60d662f9d699aa7ace",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:12:06+00:00",
+      "last_update": "2026-12-12T08:00:15+00:00",
+      "event": "امریکی معاون وزیرِ خارجہ ایلیسن ہوکر کا راولپنڈی کے تاریخی چرچ کا دورہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1852",
+        "امریکی",
+        "ایلیسن",
+        "بشکریہ",
+        "تاریخی",
+        "تصویر",
+        "خارجہ",
+        "دورہ",
+        "راولپنڈی",
+        "سوشل",
+        "قائم",
+        "معاون",
+        "میڈیاامریکی",
+        "میں",
+        "وزیر",
+        "وزیرِ",
+        "چرچ",
+        "کیا۔ایلیسن",
+        "ہوکر"
+      ],
+      "source_excerpt": "— تصویر بشکریہ سوشل میڈیاامریکی معاون وزیر خارجہ ایلیسن ہوکر نے راولپنڈی کے تاریخی چرچ کا دورہ کیا۔ایلیسن ہوکر نے 1852ء میں قائم...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1641410",
+          "published_at": "2026-12-12T06:12:06+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5042532",
+          "published_at": "2026-12-12T08:00:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1641410",
+        "publisher_url": "https://jang.com.pk/news/1641410",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3cb52bf1fc8b4f17795ec6c7",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:07:17+00:00",
+      "last_update": "2026-12-12T08:07:17+00:00",
+      "event": "IMF objections delay Pakistan’s five-year auto policy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "auto",
+        "delay",
+        "five",
+        "imf",
+        "objections",
+        "pakistan",
+        "policy",
+        "samaa",
+        "year"
+      ],
+      "source_excerpt": "IMF objections delay Pakistan’s five-year auto policy Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1dldl9mQ2M2dW9EWDBfX1ZDdnJyZ2hIYkM0MkZLeWR4bi1pdWVpOHhvdVNzRHJHY25wanUySDJYR1F2bDZyNnZCSXQ3UXhsa0RFSTZ0QThlRkxPYXoyWXFPR001bExDMlgzd3ZlZDh3Q1lnak9oNkpFczJkMHB6QjE1ZTRDSVVUOTh4UHFn?oc=5",
+          "published_at": "2026-12-12T08:07:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1dldl9mQ2M2dW9EWDBfX1ZDdnJyZ2hIYkM0MkZLeWR4bi1pdWVpOHhvdVNzRHJHY25wanUySDJYR1F2bDZyNnZCSXQ3UXhsa0RFSTZ0QThlRkxPYXoyWXFPR001bExDMlgzd3ZlZDh3Q1lnak9oNkpFczJkMHB6QjE1ZTRDSVVUOTh4UHFn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7870a6716b14fba255d8fa62",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:07:30+00:00",
+      "last_update": "2026-12-12T08:07:30+00:00",
+      "event": "Traffic disruption feared as MQM announces protests at 10 locations in Karachi",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "disruption",
+        "feared",
+        "karachi",
+        "locations",
+        "mqm",
+        "protests",
+        "traffic"
+      ],
+      "source_excerpt": "Traffic disruption feared as MQM announces protests at 10 locations in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/traffic-disruption-feared-as-mqm-announces-protests-at-10-locations-in-karachi",
+          "published_at": "2026-12-12T08:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/traffic-disruption-feared-as-mqm-announces-protests-at-10-locations-in-karachi",
+        "publisher_url": "https://arynews.tv/traffic-disruption-feared-as-mqm-announces-protests-at-10-locations-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94c9c9860380468fb9a9fb41",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:06:08+00:00",
+      "last_update": "2026-12-12T08:06:08+00:00",
+      "event": "CM Maryam Nawaz expands Honhaar Scholarship Program to Sindh, AJK, and Gilgit-Baltistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "and",
+        "baltistan",
+        "expands",
+        "gilgit",
+        "honhaar",
+        "maryam",
+        "nawaz",
+        "program",
+        "scholarship",
+        "sindh"
+      ],
+      "source_excerpt": "CM Maryam Nawaz expands Honhaar Scholarship Program to Sindh, AJK, and Gilgit-Baltistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/cm-maryam-nawaz-expands-honhaar-scholarship-program-to-sindh-ajk-and-gilgit-baltistan",
+          "published_at": "2026-12-12T08:06:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/cm-maryam-nawaz-expands-honhaar-scholarship-program-to-sindh-ajk-and-gilgit-baltistan",
+        "publisher_url": "https://arynews.tv/cm-maryam-nawaz-expands-honhaar-scholarship-program-to-sindh-ajk-and-gilgit-baltistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d5db45483ed6e3ab8ddfa960",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:25:39+00:00",
+      "last_update": "2026-12-12T07:25:39+00:00",
+      "event": "Major power breakdown hits Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "breakdown",
+        "hits",
+        "major",
+        "power"
+      ],
+      "source_excerpt": "Major power breakdown hits Balochistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/major-power-breakdown-hits-balochistan",
+          "published_at": "2026-12-12T07:25:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/major-power-breakdown-hits-balochistan",
+        "publisher_url": "https://arynews.tv/major-power-breakdown-hits-balochistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aec9b07f15127af760f2c929",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:14:04+00:00",
+      "last_update": "2026-12-12T08:14:04+00:00",
+      "event": "Pakistani military engineers battle rising floods to protect 150,000 in South Sudan's city of Bentiu",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "150",
+        "battle",
+        "bentiu",
+        "city",
+        "engineers",
+        "express",
+        "floods",
+        "military",
+        "pakistani",
+        "protect",
+        "rising",
+        "south",
+        "sudan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistani military engineers battle rising floods to protect 150,000 in South Sudan's city of Bentiu The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdHBQQURjQWpXeENpOFQzMnZxUnJNSzdpZHBtbW5QWjJSRlNsRlRFdHJPdDgxUHR3YW50M2VacjZKcDJfTm82S3pTMXVVRDBnQUNVY2JZUUdUN3R1aUFtbnZ4RkZJU1RIT05lNDVrM2I4VHU3RHE3cFBVbENxeTVyTEdUQmFhb2g3V1ByOEI2VDQzd2tsRkM3MGoyeTlxSlNkaUNPM2N6Y0xQdGd1eXlhYWJER0U5enZGU09SNHkzT0s4YVdMU3hLSVJqVFBNWkNC0gHYAUFVX3lxTE9kQmRZUGNDVF96bVBQY25jVDN1VGJ1Znlzb0s3djFsQzhZdUJ6TmtqZEYwMUswaW5wYnBoZ280SENPZ283X0JDYmZzREtSUngxWDI4RHp5ck12U2M0OUtCT191YzNpa3kyMlpLc0pzdW16UXhRdzcwVmctcWJpZ0J2RVZsUUtTR2o2NFMzaUdyaGt3anZEZzRsV1BaYlJYWllzZFZ5d1RiRWlnNkpxczExWFpHTkdTVWNEb2NpX3BaYUxtUzVlcHRDc3duUVpVR3c2a1d2RnBMcQ?oc=5",
+          "published_at": "2026-12-12T08:14:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdHBQQURjQWpXeENpOFQzMnZxUnJNSzdpZHBtbW5QWjJSRlNsRlRFdHJPdDgxUHR3YW50M2VacjZKcDJfTm82S3pTMXVVRDBnQUNVY2JZUUdUN3R1aUFtbnZ4RkZJU1RIT05lNDVrM2I4VHU3RHE3cFBVbENxeTVyTEdUQmFhb2g3V1ByOEI2VDQzd2tsRkM3MGoyeTlxSlNkaUNPM2N6Y0xQdGd1eXlhYWJER0U5enZGU09SNHkzT0s4YVdMU3hLSVJqVFBNWkNC0gHYAUFVX3lxTE9kQmRZUGNDVF96bVBQY25jVDN1VGJ1Znlzb0s3djFsQzhZdUJ6TmtqZEYwMUswaW5wYnBoZ280SENPZ283X0JDYmZzREtSUngxWDI4RHp5ck12U2M0OUtCT191YzNpa3kyMlpLc0pzdW16UXhRdzcwVmctcWJpZ0J2RVZsUUtTR2o2NFMzaUdyaGt3anZEZzRsV1BaYlJYWllzZFZ5d1RiRWlnNkpxczExWFpHTkdTVWNEb2NpX3BaYUxtUzVlcHRDc3duUVpVR3c2a1d2RnBMcQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "030657b045b7bc5c226e71af",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:12:41+00:00",
+      "last_update": "2026-12-12T08:12:41+00:00",
+      "event": "Pakistan to close NADRA, passport offices abroad for routine services from 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "abroad",
+        "close",
+        "for",
+        "from",
+        "nadra",
+        "offices",
+        "pakistan",
+        "passport",
+        "routine",
+        "samaa",
+        "services"
+      ],
+      "source_excerpt": "Pakistan to close NADRA, passport offices abroad for routine services from 2027 Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2FwOFdvT2ZQZHRHQ1g1R1VaZDVNcHYwWHFpVWhnNFFJRENPMGczT3lnLUdXZXZqYWtHQmw1UU5Xb2RKbjM1M0pnMWZ2d29xRFAybDUyanBWbURuajRpUGJxZDRzUUFzbUZZd3RGc2dBcUNneGVDM3YxSzVIemoxbmowN1BQWFdabXgxOV9hc1lmZTJlNjJJWnBueFl6anphWXNLNnZrQjZROWFucTU4?oc=5",
+          "published_at": "2026-12-12T08:12:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2FwOFdvT2ZQZHRHQ1g1R1VaZDVNcHYwWHFpVWhnNFFJRENPMGczT3lnLUdXZXZqYWtHQmw1UU5Xb2RKbjM1M0pnMWZ2d29xRFAybDUyanBWbURuajRpUGJxZDRzUUFzbUZZd3RGc2dBcUNneGVDM3YxSzVIemoxbmowN1BQWFdabXgxOV9hc1lmZTJlNjJJWnBueFl6anphWXNLNnZrQjZROWFucTU4?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "444457058f351a7538331da1",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:11:29+00:00",
+      "last_update": "2026-12-12T06:11:29+00:00",
+      "event": "Seven-day anti-polio campaign kicks off across Balochistan today",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "anti",
+        "balochistan",
+        "campaign",
+        "day",
+        "kicks",
+        "off",
+        "polio",
+        "seven",
+        "today"
+      ],
+      "source_excerpt": "Seven-day anti-polio campaign kicks off across Balochistan today",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/seven-day-anti-polio-campaign-kicks-off-across-balochistan-today",
+          "published_at": "2026-12-12T06:11:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/seven-day-anti-polio-campaign-kicks-off-across-balochistan-today",
+        "publisher_url": "https://arynews.tv/seven-day-anti-polio-campaign-kicks-off-across-balochistan-today",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1497e3f0ca56cb182a49be63",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:08:58+00:00",
+      "last_update": "2026-12-12T06:08:58+00:00",
+      "event": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+          "published_at": "2026-12-12T06:08:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e888bb4e0935efd81fbc857a",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T05:45:02+00:00",
+      "last_update": "2026-12-12T05:45:02+00:00",
+      "event": "CM Murad opens Mother and Child Hospital in Karachi's Azam Basti",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "across",
+        "ali",
+        "and",
+        "azam",
+        "basti",
+        "centres",
+        "chief",
+        "child",
+        "districts",
+        "five",
+        "friday",
+        "health",
+        "hospital",
+        "inaugurated",
+        "increasing",
+        "institute",
+        "karachi",
+        "less",
+        "minister",
+        "mother",
+        "murad",
+        "neonatology",
+        "network",
+        "number",
+        "officials",
+        "opens",
+        "shah",
+        "sichn",
+        "sindh",
+        "syed",
+        "than",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "KARACHI: Chief Minister Syed Murad Ali Shah inaugurated the Mother and Child Hospital in Azam Basti on Friday, increasing the number of Sindh Institute of Child Health and Neonatology (SICHN) network centres to 14 across 13 districts in less than five years. According to officials, the Azam Basti ho",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050707/cm-murad-opens-mother-and-child-hospital-in-karachis-azam-basti",
+          "published_at": "2026-12-12T05:45:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050707/cm-murad-opens-mother-and-child-hospital-in-karachis-azam-basti",
+        "publisher_url": "https://www.dawn.com/news/2050707/cm-murad-opens-mother-and-child-hospital-in-karachis-azam-basti",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a37aa92d6100918aa3390dc7",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:01:00+00:00",
+      "last_update": "2026-12-12T07:01:00+00:00",
+      "event": "Paris Fury admits Tyson's mental health struggles pushed marriage to breaking point",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admits",
+        "breaking",
+        "fury",
+        "geo",
+        "health",
+        "marriage",
+        "mental",
+        "news",
+        "paris",
+        "point",
+        "pushed",
+        "struggles",
+        "tyson"
+      ],
+      "source_excerpt": "Paris Fury admits Tyson's mental health struggles pushed marriage to breaking point Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5",
+          "published_at": "2026-12-12T07:01:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694798-paris-fury-admits-tysons-mental-health-struggles-pushed-marriage-to-breaking-point",
+          "published_at": "2026-12-12T07:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "732ef1f894162aa397a15a59",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:22:53+00:00",
+      "last_update": "2026-12-12T07:22:53+00:00",
+      "event": "Britney Spears pals slam Justin Timberlake's twisted narrative of breakup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breakup",
+        "britney",
+        "geo",
+        "justin",
+        "narrative",
+        "news",
+        "pals",
+        "slam",
+        "spears",
+        "timberlake",
+        "twisted"
+      ],
+      "source_excerpt": "Britney Spears pals slam Justin Timberlake's twisted narrative of breakup Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVVpbW42TU82UGNidHhuUXQ1Mkx1WlA0VEZyQ0xvUFBpc3FRc3R1VkFwenNmb3ktMFJ4UkEwRmluVUxFMXZIeFlyZkpCOU1Yc0N6Z211WTVZdzZMREd2dVQ2eGlqSjVlWmZrLXNzUHNEQzhGdjlsYUlkZ2ZIeTc2SGd3bEg4OS1GS0JxVlhTMGwzLXdaVnRQcnlxVXNzT3g1OVN3VkcwTnk?oc=5",
+          "published_at": "2026-12-12T07:22:53+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694804-britney-spears-pals-slam-justin-timberlakes-twisted-narrative-of-breakup",
+          "published_at": "2026-12-12T07:22:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVVpbW42TU82UGNidHhuUXQ1Mkx1WlA0VEZyQ0xvUFBpc3FRc3R1VkFwenNmb3ktMFJ4UkEwRmluVUxFMXZIeFlyZkpCOU1Yc0N6Z211WTVZdzZMREd2dVQ2eGlqSjVlWmZrLXNzUHNEQzhGdjlsYUlkZ2ZIeTc2SGd3bEg4OS1GS0JxVlhTMGwzLXdaVnRQcnlxVXNzT3g1OVN3VkcwTnk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b31fb25f3d35ef0524820935",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:15:25+00:00",
+      "last_update": "2026-12-12T07:15:25+00:00",
+      "event": "Mahira Khan digs up rare throwback photos with ‘JBHSSL’ cast",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cast",
+        "digs",
+        "jbhssl",
+        "khan",
+        "mahira",
+        "photos",
+        "rare",
+        "samaa",
+        "throwback",
+        "with"
+      ],
+      "source_excerpt": "Mahira Khan digs up rare throwback photos with ‘JBHSSL’ cast samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXFjQl95V2YzS0p4Snp0OTZJU3ZJa3pNMWNGS25SMTJBdE8zZ2VWRFRiT1lOYUxydWNIakJFTWxHdUxZOVpfYXJJbFNTSUpqVGgySTFWYlY2SC12cUVybHFIdHk2YjljX3l4YVVWai1YWnFOUjN5c09WUGtrZ3Ytc0hFNTE2M0w1Nm91cWdmMXhvUlZ3?oc=5",
+          "published_at": "2026-12-12T07:15:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXFjQl95V2YzS0p4Snp0OTZJU3ZJa3pNMWNGS25SMTJBdE8zZ2VWRFRiT1lOYUxydWNIakJFTWxHdUxZOVpfYXJJbFNTSUpqVGgySTFWYlY2SC12cUVybHFIdHk2YjljX3l4YVVWai1YWnFOUjN5c09WUGtrZ3Ytc0hFNTE2M0w1Nm91cWdmMXhvUlZ3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf63d4afc2c8fbcb22104044",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:07:55+00:00",
+      "last_update": "2026-12-12T07:07:55+00:00",
+      "event": "Iran honors children killed in Minab girls’ school attack at UN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "children",
+        "dawn",
+        "girls",
+        "honors",
+        "iran",
+        "killed",
+        "minab",
+        "school"
+      ],
+      "source_excerpt": "Iran honors children killed in Minab girls’ school attack at UN Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckFacFFLRWNHdkFDYU5tdGZFVkJaS1ZRbEhicmZfUnZ3QjJ1UXQtVWJPYjl6aFowc05kNk9ncjBmQzUtM09tRjdGWFQwLUgzSjNzdExfY0F1NWM0UTVMeExmYzNabGJOci1kSl9YZFl2TGdlT1NuWmxTMVZ6bTlHRVc5NVhOWlJrc0Nua0ItWGZ2MHNmQThBSTlYZ3E?oc=5",
+          "published_at": "2026-12-12T07:07:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckFacFFLRWNHdkFDYU5tdGZFVkJaS1ZRbEhicmZfUnZ3QjJ1UXQtVWJPYjl6aFowc05kNk9ncjBmQzUtM09tRjdGWFQwLUgzSjNzdExfY0F1NWM0UTVMeExmYzNabGJOci1kSl9YZFl2TGdlT1NuWmxTMVZ6bTlHRVc5NVhOWlJrc0Nua0ItWGZ2MHNmQThBSTlYZ3E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3984046cc38a81445e432807",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:38:00+00:00",
+      "last_update": "2026-12-12T08:38:00+00:00",
+      "event": "RJ Mitte's death case: Actor's family issues new statement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "case",
+        "death",
+        "family",
+        "international",
+        "issues",
+        "mitte",
+        "new",
+        "news",
+        "statement",
+        "the"
+      ],
+      "source_excerpt": "RJ Mitte's death case: Actor's family issues new statement The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUNZOFJLeHVuUVYzMDFRbkRQNWtrbzh4S0w1ZHVzcWQyYUFYUDJfLTYtSzk1NzBOSE1UNFpVeGpJZmQtUzEzMWFKOFhiNFRweDFreHNfSHlTeXBfWVpucG91WENhMVJTeTNNQ2ZUTHBDY1FhdFdqZjFQMHFtdHdubHZmaEZmTVZfMU5DR0xtLTZ5dVJRZnptdzFB0gGaAUFVX3lxTE1hQ1k4Ukt4dW5RVjMwMVFuRFA1a2tvOHhLTDVkdXNxZDJhQVhQMl8tNi1LOTU3ME5ITVQ0WlV4aklmZC1TMTMxYUo4WGI0VHB4MWt4c19IeVN5cF9ZWm5wb3VYQ2ExUlN5M01DZlRMcENjUWF0V2pmMVAwcW10d25sdmZoRmZNVl8xTkNHTG0tNnl1UlFmem13MUE?oc=5",
+          "published_at": "2026-12-12T08:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUNZOFJLeHVuUVYzMDFRbkRQNWtrbzh4S0w1ZHVzcWQyYUFYUDJfLTYtSzk1NzBOSE1UNFpVeGpJZmQtUzEzMWFKOFhiNFRweDFreHNfSHlTeXBfWVpucG91WENhMVJTeTNNQ2ZUTHBDY1FhdFdqZjFQMHFtdHdubHZmaEZmTVZfMU5DR0xtLTZ5dVJRZnptdzFB0gGaAUFVX3lxTE1hQ1k4Ukt4dW5RVjMwMVFuRFA1a2tvOHhLTDVkdXNxZDJhQVhQMl8tNi1LOTU3ME5ITVQ0WlV4aklmZC1TMTMxYUo4WGI0VHB4MWt4c19IeVN5cF9ZWm5wb3VYQ2ExUlN5M01DZlRMcENjUWF0V2pmMVAwcW10d25sdmZoRmZNVl8xTkNHTG0tNnl1UlFmem13MUE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e1f5e1dfeef4704aea35095",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:06:00+00:00",
+      "last_update": "2026-12-12T08:06:00+00:00",
+      "event": "Prince William's sweet gesture toward Kate Middleton at Christmas concert melts hearts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "concert",
+        "gesture",
+        "hearts",
+        "international",
+        "kate",
+        "melts",
+        "middleton",
+        "news",
+        "prince",
+        "sweet",
+        "the",
+        "toward",
+        "william"
+      ],
+      "source_excerpt": "Prince William's sweet gesture toward Kate Middleton at Christmas concert melts hearts The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdURKTTNBOXhEeHZzQTZlbFcydW94Y295SHNNbVkwMkdmLVNQZTl5YlBTQmpLbUdrZGRnTTA3dkwzdFZLZnZFdmxOcFJ1RWsxVENvMFp6ZWl4TkxzY2NvSmJFb0xFRlFDMHhoYlhtdExOUFZmeGxaLThtU0JuVE81OXFZUXYzbzFOOUhzbkc5d0t2S0ViNmRzSlVvWUZaLW9YNVJSWm9NWGp5VFFwV3h0OFVxeU1XeWd5aVh6SWhYWVVSZ9IBwgFBVV95cUxQdURKTTNBOXhEeHZzQTZlbFcydW94Y295SHNNbVkwMkdmLVNQZTl5YlBTQmpLbUdrZGRnTTA3dkwzdFZLZnZFdmxOcFJ1RWsxVENvMFp6ZWl4TkxzY2NvSmJFb0xFRlFDMHhoYlhtdExOUFZmeGxaLThtU0JuVE81OXFZUXYzbzFOOUhzbkc5d0t2S0ViNmRzSlVvWUZaLW9YNVJSWm9NWGp5VFFwV3h0OFVxeU1XeWd5aVh6SWhYWVVSZw?oc=5",
+          "published_at": "2026-12-12T08:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdURKTTNBOXhEeHZzQTZlbFcydW94Y295SHNNbVkwMkdmLVNQZTl5YlBTQmpLbUdrZGRnTTA3dkwzdFZLZnZFdmxOcFJ1RWsxVENvMFp6ZWl4TkxzY2NvSmJFb0xFRlFDMHhoYlhtdExOUFZmeGxaLThtU0JuVE81OXFZUXYzbzFOOUhzbkc5d0t2S0ViNmRzSlVvWUZaLW9YNVJSWm9NWGp5VFFwV3h0OFVxeU1XeWd5aVh6SWhYWVVSZ9IBwgFBVV95cUxQdURKTTNBOXhEeHZzQTZlbFcydW94Y295SHNNbVkwMkdmLVNQZTl5YlBTQmpLbUdrZGRnTTA3dkwzdFZLZnZFdmxOcFJ1RWsxVENvMFp6ZWl4TkxzY2NvSmJFb0xFRlFDMHhoYlhtdExOUFZmeGxaLThtU0JuVE81OXFZUXYzbzFOOUhzbkc5d0t2S0ViNmRzSlVvWUZaLW9YNVJSWm9NWGp5VFFwV3h0OFVxeU1XeWd5aVh6SWhYWVVSZw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "17e1eda482ccf0130251986f",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:21:57+00:00",
+      "last_update": "2026-12-12T07:21:57+00:00",
+      "event": "The Duskbloods gets March 2027 release date and limited edition Switch 2",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "and",
+        "date",
+        "duskbloods",
+        "edition",
+        "express",
+        "gets",
+        "limited",
+        "march",
+        "release",
+        "switch",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "The Duskbloods gets March 2027 release date and limited edition Switch 2 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmd1ZmEteFNvQ2s0TkhOZGw3RE9MUWtpVVJfMEUtQzE2dlNiNVptaEZKeElkaVNSQnVRWUkyZ0lnQWR4djFXUW5jM0RGWGo2c3ZVbE84aUprZ2tPaVlwR195Smh1dmdTcmRSNGxUcFAyWWFKQVAxOFdIaVZaajhTbTFZNFFYOEJua3dyajVNT2lfbEhlTWR2NWExS2gtMm1vZ3VwaTRZWWctdWVzQWc?oc=5",
+          "published_at": "2026-12-12T07:21:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmd1ZmEteFNvQ2s0TkhOZGw3RE9MUWtpVVJfMEUtQzE2dlNiNVptaEZKeElkaVNSQnVRWUkyZ0lnQWR4djFXUW5jM0RGWGo2c3ZVbE84aUprZ2tPaVlwR195Smh1dmdTcmRSNGxUcFAyWWFKQVAxOFdIaVZaajhTbTFZNFFYOEJua3dyajVNT2lfbEhlTWR2NWExS2gtMm1vZ3VwaTRZWWctdWVzQWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54781ba54618e62c79bea03a",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T07:48:20+00:00",
+      "last_update": "2026-12-12T07:48:20+00:00",
+      "event": "Hollow Knight: Silksong returns to Steam top 10 after Sea of Sorrow update",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "express",
+        "hollow",
+        "knight",
+        "returns",
+        "sea",
+        "silksong",
+        "sorrow",
+        "steam",
+        "the",
+        "top",
+        "tribune",
+        "update"
+      ],
+      "source_excerpt": "Hollow Knight: Silksong returns to Steam top 10 after Sea of Sorrow update The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHZ0M3VncElIak8yNUJyR0JPXzFsTWpBSE9JS05HeUpORFl1RzdKcXNSSDlHWWZLMmxUSHR6elpJaWRPT1lVMTVrMUZXY2pWLXZFYkZmeVVya3V3ZnUwZHBZdlpGNnhza21CYXFKR0wxaFpWQ2x3NW5Xc1VUXy1hZnYzVWJCQTJGRnQ1d0lxNEYzWTA2VUwtdnU2X0tLQUtSdHRaWUI5NnpDak00WnVB0gG3AUFVX3lxTE9vMGx6RHVqZ1FxUDhBaTVwazBqU2NrQXBVSnhtb3ZxT0xQSWR4UnlhQVNOVG9mMXJWTWVhUWlTWlpySUdoUGpTQjZpRE96OUVOVmN5S3VSMXc3cndDejV4TlJldFo5VXRhWEpmVHl2QTVYZ0Q5SlFLcDVaN0k3Q3l1bjBIaElMM1FvMG9zNTVhOEhoY3lnY0lNby1rblpTVTVBUGlxa2ZEMHQwSUdwLUNKTllaSlFTcw?oc=5",
+          "published_at": "2026-12-12T07:48:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHZ0M3VncElIak8yNUJyR0JPXzFsTWpBSE9JS05HeUpORFl1RzdKcXNSSDlHWWZLMmxUSHR6elpJaWRPT1lVMTVrMUZXY2pWLXZFYkZmeVVya3V3ZnUwZHBZdlpGNnhza21CYXFKR0wxaFpWQ2x3NW5Xc1VUXy1hZnYzVWJCQTJGRnQ1d0lxNEYzWTA2VUwtdnU2X0tLQUtSdHRaWUI5NnpDak00WnVB0gG3AUFVX3lxTE9vMGx6RHVqZ1FxUDhBaTVwazBqU2NrQXBVSnhtb3ZxT0xQSWR4UnlhQVNOVG9mMXJWTWVhUWlTWlpySUdoUGpTQjZpRE96OUVOVmN5S3VSMXc3cndDejV4TlJldFo5VXRhWEpmVHl2QTVYZ0Q5SlFLcDVaN0k3Q3l1bjBIaElMM1FvMG9zNTVhOEhoY3lnY0lNby1rblpTVTVBUGlxa2ZEMHQwSUdwLUNKTllaSlFTcw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f220c34a768f6aab7e136fd3",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:12:17+00:00",
+      "last_update": "2026-12-12T08:12:17+00:00",
+      "event": "Two Attacks on Buses Shake Ukraine Amid Ongoing War | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "attacks",
+        "breaking",
+        "buses",
+        "dunya",
+        "news",
+        "ongoing",
+        "shake",
+        "two",
+        "ukraine",
+        "war"
+      ],
+      "source_excerpt": "Two Attacks on Buses Shake Ukraine Amid Ongoing War | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd3REZkpMcnlUOFB1bHc4cjN5Q3JBRjJSSjFoWm1fRy1VOV83YkFDTlBuQWJMLVdFNGhFczV4VHc2TXRfT3RtU2tQR25SVjJ2a0hlX2tYOFZVM0I0Zzk5TmlDbk9oOXk1SnU4cGJWNEpPdXJTamo0TVdUcFQ4OWtkOXdGWGwzdXltUFhxN3RxakQxM3JwSG1rX2dVelI0T0xGX0FfV1JEUlZPLU1wSUZqeTItNDNqNmFRRkdFbDk1d0ItYzFDbG8tWkNFd2RoM3JD?oc=5",
+          "published_at": "2026-12-12T08:12:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd3REZkpMcnlUOFB1bHc4cjN5Q3JBRjJSSjFoWm1fRy1VOV83YkFDTlBuQWJMLVdFNGhFczV4VHc2TXRfT3RtU2tQR25SVjJ2a0hlX2tYOFZVM0I0Zzk5TmlDbk9oOXk1SnU4cGJWNEpPdXJTamo0TVdUcFQ4OWtkOXdGWGwzdXltUFhxN3RxakQxM3JwSG1rX2dVelI0T0xGX0FfV1JEUlZPLU1wSUZqeTItNDNqNmFRRkdFbDk1d0ItYzFDbG8tWkNFd2RoM3JD?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ccef97aa7e2cf07a6ec7798",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T06:52:01+00:00",
+      "last_update": "2026-12-12T06:52:01+00:00",
+      "event": "Major Security Alert | Two Ballistic Missiles Destroyed | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "ballistic",
+        "breaking",
+        "destroyed",
+        "dunya",
+        "major",
+        "missiles",
+        "news",
+        "security",
+        "two"
+      ],
+      "source_excerpt": "Major Security Alert | Two Ballistic Missiles Destroyed | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0Z6Mkt6MzNiNHdGZDFWOUZ4S3Y5V2FtOGowNThyLTlYeW9XU3ZoTW9JeDEwSVB3VXc4MDBSckV0ZDNVQTA2MGVXal81UVlxQWFmUmlyLUZJeHhaZVRpWlZHbkI1SjM2WjBPbmNETk5jSEdVZnUwLXZHT1U1VF9VX1VIbmZNN1dXenI3eWFVMVNMQm9CSEVUSE9zMUh0UW9fM0NYN3RUcnZNRUpCWHBySnRaRkN0SlNOeVA3Z2hHdW5lV1NHdVJScW5nblJWcTVINnpxOQ?oc=5",
+          "published_at": "2026-12-12T06:52:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0Z6Mkt6MzNiNHdGZDFWOUZ4S3Y5V2FtOGowNThyLTlYeW9XU3ZoTW9JeDEwSVB3VXc4MDBSckV0ZDNVQTA2MGVXal81UVlxQWFmUmlyLUZJeHhaZVRpWlZHbkI1SjM2WjBPbmNETk5jSEdVZnUwLXZHT1U1VF9VX1VIbmZNN1dXenI3eWFVMVNMQm9CSEVUSE9zMUh0UW9fM0NYN3RUcnZNRUpCWHBySnRaRkN0SlNOeVA3Z2hHdW5lV1NHdVJScW5nblJWcTVINnpxOQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "436c2961265d19aa3d2d2d61",
+      "remembered_at": "2026-12-12T08:50:42.700701+00:00",
+      "event_date": "2026-12-12T08:12:17+00:00",
+      "last_update": "2026-12-12T08:12:17+00:00",
+      "event": "Trump Administration Faces Major Legal Test Over Federal Prosecutor Appointments! | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administration",
+        "appointments",
+        "dunya",
+        "faces",
+        "federal",
+        "legal",
+        "major",
+        "news",
+        "over",
+        "prosecutor",
+        "test",
+        "trump"
+      ],
+      "source_excerpt": "Trump Administration Faces Major Legal Test Over Federal Prosecutor Appointments! | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHpoSS1iZHdFb1VDQjFTVGdXbjY5NVZZTm02VTB4bG9lNGM4ZzMtTko5dHhRRXlhbEtxcDhDM3NiTlNSbEJBcTRHMDFOLUR3ckN6YU1Dd2dwbjVjRUNtVl9zWEhITmF6Z19KU0RSVDZ2bzZZTVFtU3BwQ2w3OEpQc05aUXk4TVFDZVl4SDZZRFU3S3hXd3FiNlRLR2UwbWF1Z1htVHU4OVVMNEpDaktFZEtHeVo3MzRfWFlBek55R2xqTXI2ZW52d2xqZk9BU2hhckdUTW9ueDVHdmtjQm5KeUdqSQ?oc=5",
+          "published_at": "2026-12-12T08:12:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHpoSS1iZHdFb1VDQjFTVGdXbjY5NVZZTm02VTB4bG9lNGM4ZzMtTko5dHhRRXlhbEtxcDhDM3NiTlNSbEJBcTRHMDFOLUR3ckN6YU1Dd2dwbjVjRUNtVl9zWEhITmF6Z19KU0RSVDZ2bzZZTVFtU3BwQ2w3OEpQc05aUXk4TVFDZVl4SDZZRFU3S3hXd3FiNlRLR2UwbWF1Z1htVHU4OVVMNEpDaktFZEtHeVo3MzRfWFlBek55R2xqTXI2ZW52d2xqZk9BU2hhckdUTW9ueDVHdmtjQm5KeUdqSQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-11T17:12:58.096927+00:00"
+  "updated_at": "2026-12-12T08:50:42.700701+00:00"
 }

@@ -1,15 +1,15 @@
-# News Hub report - Fri 11 Dec, 10:12 PM PKT
+# News Hub report - Sat 12 Dec, 01:50 PM PKT
 
 ## Collection
-- New items this run: 300 | items in rolling pool: 300
-- Unique story clusters: 269 (duplicates merged: 31)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 100, Geo News 23, Pakistan Today 15, ARY News 14, samaa tv 11, Al Jazeera 11, ProPakistani 10, TechJuice 10, Dawn 7, Jang Urdu 7, Dawn Latest 6, The Verge 6
+- New items this run: 269 | items in rolling pool: 269
+- Unique story clusters: 225 (duplicates merged: 44)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 100, Geo News 19, ARY News 16, Wired 16, TechJuice 14, Al Jazeera 13, ProPakistani 10, Profit by Pakistan Today 8, The Express Tribune 6, Jang Urdu 6, Investify 6, Dunya News 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S WARNING & PTI’S INTERNAL WAR | https://www.youtube.com/watch?v=zkcigDl_-p0
+- Adeel Raja: ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE IS PTI? | https://www.youtube.com/watch?v=Ijv_SGyqy0s
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +33,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PPP Irked After Khawaja Asif Accuses Party Of Blackmailing Govt  [NORMAL]
-- Poster: خواجہ آصف کے الزامات پر پی پی پی میں شدید برہمی / PPP Irked by Khawaja Asif's Blackmailing Accusations | category politics
-- Alternative headline: Khawaja Asif Accuses PPP Of Government Blackmailing, Sparking Tensions
+### US Senate passes bill to avert government shutdown, sending to Trump  [NORMAL]
+- Poster: امریکی سینیٹ نے شٹ ڈاؤن سے بچنے کے لیے بل منظور کر لیا / US Senate passes bill to avert government shutdown | category us_politics
+- Alternative headline: US Senate passes stopgap funding bill to prevent government shutdown
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNNzE5bUtURmlSaVlYdVhlZ21ac29td1dTZjZCRTk2ZnF0V3djVTVQRGR2d1lTQkpDTm5GYkFwcWFwMzBrUG4zRXUweWxPSmNXSmdvQl93Q2E5UUlUTmIyR0xGTVNmSzQxcm02c2dBWWhUZUJ1SjB2dkFWYnNFTlh2ZUNWcnh6ejRVWjBxYlE1N1lJRTRpODJZeWFHek5Fdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNNzE5bUtURmlSaVlYdVhlZ21ac29td1dTZjZCRTk2ZnF0V3djVTVQRGR2d1lTQkpDTm5GYkFwcWFwMzBrUG4zRXUweWxPSmNXSmdvQl93Q2E5UUlUTmIyR0xGTVNmSzQxcm02c2dBWWhUZUJ1SjB2dkFWYnNFTlh2ZUNWcnh6ejRVWjBxYlE1N1lJRTRpODJZeWFHek5Fdw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Khawaja Asif, PPP, PML-N, blackmail, government, politics | hashtags: #PPP #KhawajaAsif #PakistanPolitics #PMLN #News
-- Scheduled: Fri 11 Dec, 10:12 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5
+- Supporting coverage: The Express Tribune, Al Jazeera
+- Keywords: US government shutdown, US Senate, funding bill, Trump, legislation, stopgap measure | hashtags: #USSenate #GovernmentShutdown #USPolitics #BreakingNews #Trump
+- Scheduled: Sat 12 Dec, 01:50 PM PKT
 - Caption:
 ```
-The Pakistan Peoples Party has expressed strong displeasure following remarks by PML-N leader Khawaja Asif accusing the party of blackmailing the government.
+The US Senate has successfully passed a critical bill designed to avert a government shutdown, sending the legislation onward to President Trump.
 
-The Pakistan Peoples Party (PPP) has reacted angrily after senior leader Khawaja Asif accused the party of attempting to blackmail the ruling government. The friction highlights underlying political tensions within the ruling alliance.
+The US Senate has passed a legislative bill aimed at averting a federal government shutdown, forwarding the measure to President Trump for final enactment. The stopgap funding measure ensures continuous federal operations as lawmakers work to secure long-term budget agreements.
 
-پاکستان پیپلز پارٹی نے سینئر رہنما خواجہ آصف کی طرف سے حکومت کو بلیک میل کرنے کے الزام پر شدید برہمی کا اظہار کیا ہے۔ اس بیان سے حکومتی اتحاد کے اندر سیاسی کشیدگی واضح ہوتی ہے۔
+امریکی سینیٹ نے وفاقی حکومت کے شٹ ڈاؤن سے بچنے کے لیے ایک بل منظور کر لیا ہے، جسے توثیق کے لیے صدر ٹرمپ کو بھیج دیا گیا ہے۔ اس قانون سازی کا مقصد طویل مدتی بجٹ سمجھوتوں پر کام کے دوران سرکاری اداروں کے امور کو جاری رکھنا ہے۔
 
-First reported by Dawn
+First reported by The Express Tribune; also reported by Al Jazeera.
 
-#PPP #KhawajaAsif #PakistanPolitics #PMLN #News
+#USSenate #GovernmentShutdown #USPolitics #BreakingNews #Trump
 ```
 
-### Chinese Doctors Help Pakistani Woman Deliver Twins At Airport  [NORMAL]
-- Poster: چینی ڈاکٹروں نے ہوائی اڈے پر پاکستانی خاتون کے ہاں جڑواں بچوں کی ولادت میں مدد کی / Chinese Doctors Help Pakistani Woman Deliver Twins | category other
-- Alternative headline: Pakistani Woman Delivers Twins With Help From Chinese Doctors
+### Overseas Pakistanis to get passport and visa services online from Jan 1  [NORMAL]
+- Poster: بیرون ملک مقیم پاکستانیوں کے لیے یکم جنوری سے پاسپورٹ اور ویزا خدمات آن لائن ہوں گی / Online passport and visa services for overseas Pakistanis from Jan 1 | category other
+- Alternative headline: Naqvi announces online passport and visa services for overseas Pakistanis
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVFSNHVIM1BBTXA3cGxGVU5VRFNwdkpiMm00SzgzQ0liWEdYci12Uk1HSmQzNWtDWFJiNU16bUNrVldSZXFHVVJZSFpTTmE0OWVnNlhraXBGWXVqM3kxSWdzRXVpc1ZPQ3dLQXZsOTMxRFRnY19xVG5sS0hOb1RncmtJenNaVzNBY1JXRlRoQV9VczdZMC0tNXR1Ry1vSC1McHN5alZZdWRweTQ0SzdNYUwydXJmTjJkNS1QaUV0QzVTbFFRbkNOVDZEVGpodw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVFSNHVIM1BBTXA3cGxGVU5VRFNwdkpiMm00SzgzQ0liWEdYci12Uk1HSmQzNWtDWFJiNU16bUNrVldSZXFHVVJZSFpTTmE0OWVnNlhraXBGWXVqM3kxSWdzRXVpc1ZPQ3dLQXZsOTMxRFRnY19xVG5sS0hOb1RncmtJenNaVzNBY1JXRlRoQV9VczdZMC0tNXR1Ry1vSC1McHN5alZZdWRweTQ0SzdNYUwydXJmTjJkNS1QaUV0QzVTbFFRbkNOVDZEVGpodw?oc=5
+- Original source: published_report - ARY News https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1
+- Supporting coverage: ARY News, The Express Tribune, Geo News, Geo News
+- Keywords: PakID mobile application, overseas Pakistanis, Mohsin Naqvi, passport services, NICOP, visa services | hashtags: #OverseasPakistanis #PakID #MohsinNaqvi #DigitalPakistan #PassportServices
+- Scheduled: Sat 12 Dec, 02:00 PM PKT
+- Caption:
+```
+Federal Interior Minister Mohsin Naqvi announced that overseas Pakistanis can access passport, NICOP, and visa services online via PakID from January 1.
+
+Federal Interior Minister Mohsin Naqvi announced that overseas Pakistanis will receive online access to passport, NICOP, and visa services through the PakID mobile application starting January 1. The initiative aims to eliminate long queues, unnecessary paperwork, and embassy visits.
+
+وفاقی وزیر داخلہ محسن نقوی نے اعلان کیا ہے کہ یکم جنوری سے بیرون ملک مقیم پاکستانیوں کو پاسپورٹ، نائیکوپ اور ویزا کی سہولیات پاک آئی ڈی موبائل ایپ کے ذریعے آن لائن فراہم کی جائیں گی۔ اس اقدام کا مقصد سفارتخانوں میں لمبی قطاروں اور کاغذی کارروائی کا خاتمہ کرنا ہے۔
+
+First reported by ARY News; also reported by Geo News and The Express Tribune.
+
+#OverseasPakistanis #PakID #MohsinNaqvi #DigitalPakistan #PassportServices
+```
+
+### Palestinian basketball player among 10 killed in Israeli strikes in Gaza  [NORMAL]
+- Poster: غزہ میں اسرائیلی حملوں کے دوران فلسطینی باسکٹ بال کھلاڑی سمیت 10 افراد شہید / Palestinian basketball player killed in Israeli strikes in Gaza | category sports
+- Alternative headline: Palestinian basketball player Musa killed in Israeli attack on Gaza
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza
+- Supporting coverage: Al Jazeera, ARY News
+- Keywords: Gaza airstrikes, Palestinian basketball player, Musa Khaled Musa, Israel, Gaza Strip, Palestine Olympic Committee | hashtags: #Gaza #Palestine #GazaAirstrikes #SportsNews #BreakingNews
+- Scheduled: Sat 12 Dec, 02:10 PM PKT
+- Caption:
+```
+Israeli airstrikes across the Gaza Strip killed at least 10 people, including local national basketball player Musa Khaled Musa.
+
+Israeli airstrikes across the Gaza Strip have killed at least 10 people, including Palestinian national basketball player Musa Khaled Musa. His death raises the toll of slain Palestinian sports and youth movement members to 1,023 since the conflict began, according to the Palestine Olympic Committee.
+
+غزہ کی پٹی پر اسرائیلی فضائی حملوں میں فلسطینی باسکٹ بال کے قومی کھلاڑی موسیٰ خالد موسیٰ سمیت کم از کم 10 افراد جاں بحق ہو گئے۔ فلسطین اولمپک کمیٹی کے مطابق اس ہلاکت کے ساتھ ہی تنازع کے آغاز سے اب تک شہید ہونے والے کھیلوں اور نوجوانوں کے اراکین کی تعداد 1,023 ہو گئی ہے۔
+
+First reported by ARY News; also reported by Al Jazeera and Reuters.
+
+#Gaza #Palestine #GazaAirstrikes #SportsNews #BreakingNews
+```
+
+### Policeman guarding polio vaccination team martyred in KP's Bajaur  [NORMAL]
+- Poster: باجوڑ میں پولیو ٹیم پر حملہ، سیکیورٹی پر مامور پولیس اہلکار شہید / Policeman guarding polio team martyred in Bajaur | category security
+- Alternative headline: Security guard martyred, child injured in attack on polio team in Bajaur
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5
+- Supporting coverage: Geo News, Geo News, Samaa TV, Dawn Pakistan
+- Keywords: polio team attack Bajaur, policeman martyred, Khyber Pakhtunkhwa, Bajaur, polio vaccination, security guard | hashtags: #Bajaur #PolioTeam #KhyberPakhtunkhwa #PoliceMartyrs #Pakistan
+- Scheduled: Sat 12 Dec, 02:20 PM PKT
+- Caption:
+```
+A policeman providing security for a polio vaccination team was martyred during a gun attack in Khyber Pakhtunkhwa's Bajaur district.
+
+A policeman guarding a polio vaccination team was martyred during a gun attack by unidentified gunmen in Khyber Pakhtunkhwa's Bajaur district. The incident also resulted in injuries to a child as security forces launched a search operation in the area.
+
+خیبر پختونخوا کے ضلع باجوڑ میں نامعلوم افراد کی فائرنگ سے پولیو ٹیم کی سیکیورٹی پر مامور ایک پولیس اہلکار شہید ہو گیا۔ حملے کے نتیجے میں ایک بچہ بھی زخمی ہوا جبکہ سیکیورٹی فورسز نے علاقے میں سرچ آپریشن شروع کر دیا ہے۔
+
+First reported by Geo News; also reported by Samaa TV and Dawn Pakistan.
+
+#Bajaur #PolioTeam #KhyberPakhtunkhwa #PoliceMartyrs #Pakistan
+```
+
+### From Persia to Pakistan: The story behind a 19th-century Lahori helmet  [NORMAL]
+- Poster: پرسیا سے پاکستان اور ڈنمارک تک: انیسویں صدی کے لاہوری ہیلمٹ کی دلچسپ کہانی / The story behind a 19th-century Lahori helmet acquired by a Danish museum | category other
+- Alternative headline: From Persia to Pakistan and on to Denmark: The story of a demonic helmet
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5
 - Supporting coverage: Dawn, Dawn Latest
-- Keywords: Pakistani woman twins, Chinese doctors, premature labour, Guangzhou, airport delivery | hashtags: #China #Pakistan #GoodNews #Medical #Twins
-- Scheduled: Fri 11 Dec, 10:22 PM PKT
+- Keywords: Lahori helmet, Persia, Pakistan, Denmark museum, 19th century artifact, Dawn | hashtags: #Lahore #History #CulturalHeritage #Dawn #Museum
+- Scheduled: Sat 12 Dec, 02:30 PM PKT
 - Caption:
 ```
-A Pakistani woman went into premature labour at a south China airport, where local doctors stepped in to successfully deliver her twins.
+Explore the fascinating journey of a 19th-century Lahori helmet with Persian roots that eventually found its way to a Danish museum.
 
-A Pakistani woman experiencing premature labour at an airport in south China received emergency medical assistance from local Chinese doctors, resulting in the successful delivery of healthy twins.
+Dawn explores the fascinating historical journey of a 19th-century demonic helmet crafted in Lahore, bearing Persian influences, and its eventual acquisition by a Danish museum. The artifact highlights historical craftsmanship and cross-cultural exchanges spanning centuries.
 
-جنوبی چین کے ایک ہوائی اڈے پر وقت سے پہلے دردِ زہ میں مبتلا ہونے والی پاکستانی خاتون کی مدد چینی ڈاکٹروں نے کی، جنہوں نے کامیاب آپریشن کے بعد جڑواں بچوں کی ولادت میں مدد دی۔
+روزنامہ ڈان نے انیسویں صدی کے ایک لاہوری ہیلمٹ کے تاریخی سفر کی کہانی بیان کی ہے جو فارسی اثرات کا حامل ہے اور آخر کار ایک ڈنمارک کے عجائب گھر کی ملکیت بن گیا۔ یہ نوادرات صدیوں پر محیط تاریخی کاریگری اور ثقافتی تبادلے کی عکاسی کرتی ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#China #Pakistan #GoodNews #Medical #Twins
+#Lahore #History #CulturalHeritage #Dawn #Museum
 ```
 
-### Pakistan Launches Nationwide Schools Hockey League To Develop Talent  [NORMAL]
-- Poster: نوجوان ٹیلنٹ کے فروغ کے لیے ملک بھر میں اسکولز ہاکی لیگ کا آغاز / Pakistan Launches Nationwide Schools Hockey League | category sports
-- Alternative headline: Nationwide Schools Hockey League Launched Across Pakistan
+### Instability in Hormuz, Red Sea grave threat to global energy security, Pakistan warns UN  [NORMAL]
+- Poster: ہرمز اور بحیرہ احمر میں عدم استحکام عالمی توانائی کی سلامتی کے لیے بڑا خطرہ ہے: پاکستان / Maritime instability threatens global energy security, Pakistan warns UN | category security
+- Alternative headline: Pakistan warns maritime instability threatens global energy security at UN
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUdlOTNOalV1bGRyd25NUFFOT2tWNHo1c2VwT1g0elBSSG00cWluVWxUVy1hUUhmNVYtRnRmdVU3UjRJR0l1RWZ5MENrT29qWHQtajFnWDA1eExSWUVfQjB3N3hkdkx0dS1CR3lJVGd1aEJhZWc2S2NnTHN5LWxpVmlSaUFmTG1INzlKWlNPcEbSAaYBQVVfeXFMUDFvNG5NN0pmWjl5SG9zZmtoVDYzSDF0dDY1YTBLa0ZJOVhJNGt6emtJVEFoRk1ERW5XQml5QXJrMjZsZTZncG0xcWN6WFRGYWNJbXZhVHRPTTFLYzRtdFJXalBJVE1kOGRmRkowanM5U25lQzJuMFEwR01HZy12X0NMeVNwOGJ0ZW5XYVJyUzZiQ3RvX05JMUk4SHM4dzVSVjRIVHcwdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUdlOTNOalV1bGRyd25NUFFOT2tWNHo1c2VwT1g0elBSSG00cWluVWxUVy1hUUhmNVYtRnRmdVU3UjRJR0l1RWZ5MENrT29qWHQtajFnWDA1eExSWUVfQjB3N3hkdkx0dS1CR3lJVGd1aEJhZWc2S2NnTHN5LWxpVmlSaUFmTG1INzlKWlNPcEbSAaYBQVVfeXFMUDFvNG5NN0pmWjl5SG9zZmtoVDYzSDF0dDY1YTBLa0ZJOVhJNGt6emtJVEFoRk1ERW5XQml5QXJrMjZsZTZncG0xcWN6WFRGYWNJbXZhVHRPTTFLYzRtdFJXalBJVE1kOGRmRkowanM5U25lQzJuMFEwR01HZy12X0NMeVNwOGJ0ZW5XYVJyUzZiQ3RvX05JMUk4SHM4dzVSVjRIVHcwdw?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: Schools Hockey League, Pakistan hockey, young talent, sports, Express Tribune | hashtags: #PakistanHockey #Sports #HockeyLeague #YouthTalent #Pakistan
-- Scheduled: Fri 11 Dec, 10:32 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un
+- Supporting coverage: 92newshd.tv, Geo News, Geo News
+- Keywords: global energy security, Strait of Hormuz, Red Sea, Pakistan UN, Syed Haider Shah, maritime security | hashtags: #Pakistan #UNSC #EnergySecurity #RedSea #Hormuz
+- Scheduled: Sat 12 Dec, 02:40 PM PKT
 - Caption:
 ```
-Pakistan has officially launched a nationwide Schools Hockey League aimed at identifying and developing young sports talent across the country.
+Pakistan warned the UN Security Council that ongoing instability in the Strait of Hormuz and Red Sea poses a grave threat to global energy security.
 
-In a bid to revive the national sport and nurture grassroots talent, Pakistan has launched a nationwide Schools Hockey League. The initiative aims to provide a structured platform for young hockey players to showcase and develop their skills.
+Addressing a UN Security Council meeting, Pakistan's Permanent Representative Ambassador Syed Haider Shah warned that instability in the Strait of Hormuz and Red Sea poses a severe threat to global energy security. He urged preventive diplomacy to keep land conflicts from spilling into maritime routes.
 
-قومی کھیل کو بحال کرنے اور نچلی سطح پر ٹیلنٹ کو نکھارنے کے لیے پاکستان میں ملک گیر اسکولز ہاکی لیگ کا آغاز کر دیا گیا ہے۔ اس اقدام کا مقصد نوجوان ہاکی کھلاڑیوں کو اپنی صلاحیتیں دکھانے کا موقع دینا ہے۔
+اقوام متحدہ کی سلامتی کونسل کے اجلاس سے خطاب کرتے ہوئے پاکستان کے مستقل مندوب سفیر سید حیدر شاہ نے خبردار کیا ہے کہ آبنائے ہرمز اور بحیرہ احمر میں عدم استحکام عالمی توانائی کی سلامتی کے لیے سنگین خطرہ ہے۔ انہوں نے زمینی تنازعات کو سمندری راستوں تک پھیلنے سے روکنے کی ضرورت پر زور دیا۔
 
-First reported by The Express Tribune
+First reported by Geo News; also reported by 92 News HD.
 
-#PakistanHockey #Sports #HockeyLeague #YouthTalent #Pakistan
+#Pakistan #UNSC #EnergySecurity #RedSea #Hormuz
 ```
 
-### Punch, The Viral Monkey Famous For Plushie, Dies At Japan Zoo  [NORMAL]
-- Poster: کھلونے سے محبت کرنے والا وائرل بندر پنچ جاپانی چڑیا گھر میں مر گیا / Viral Monkey Punch Dies at Japan Zoo | category other
-- Alternative headline: Viral Japanese Macaque Punch Dies Following Illness At Zoo
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/punch-the-viral-monkey-dies-at-japan-zoo | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/punch-the-viral-monkey-dies-at-japan-zoo
-- Supporting coverage: ARY News
-- Keywords: Punch the monkey, Japan zoo, viral monkey, Japanese macaque, Ichikawa | hashtags: #PunchTheMonkey #Japan #ViralMonkey #AnimalNews #Wildlife
-- Scheduled: Fri 11 Dec, 10:42 PM PKT
-- Caption:
-```
-Punch, the Japanese macaque who captured global hearts by clinging to an orangutan plushie, has passed away at a zoo near Tokyo.
-
-Punch, a Japanese macaque famous worldwide for clinging to an orangutan plushie, has died at the Ichikawa city zoo after falling ill with an intestinal infection. Zookeepers and veterinarians attempted to revive him, but he passed away following a sudden decline.
-
-اورنگ اوٹن کے کھلونے سے چمٹے رہنے کی وجہ سے دنیا بھر میں مشہور ہونے والا جاپانی بندر پنچ اتیکاوا شہر کے چڑیا گھر میں انتقال کر گیا۔ اسے آنتوں کا انفیکشن تھا، اور ڈاکٹروں کی کوششوں کے باوجود وہ جانبر نہ ہو سکا۔
-
-First reported by ARY News
-
-#PunchTheMonkey #Japan #ViralMonkey #AnimalNews #Wildlife
-```
-
-### Writer Hayat Khan Serves Legal Notice Over Dar-e-Nijaat Plagiarism  [NORMAL]
-- Poster: مصنف حیات خان کی جانب سے 'در نجات' پر سرقہ کے الزامات اور قانونی نوٹس جاری / Legal Notice Served Over Dar-e-Nijaat Plagiarism Allegations | category other
-- Alternative headline: Dar-e-Nijaat Faces Plagiarism Allegations As Writer Issues Legal Notice
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2Itb3A1cDRhZnhVdm5fZ0w2VHd0ck14YVBmc1pvYTZpRkpDUFJmamd1VXoxenlobHBDWjc1Zk14dTdEMVBKUlZaaHRXUTRPRUxpdDhiQm5iRmtoNDBaUW0xYUg3Z2NjUzlzTW9oLW9vcXlrLXhDUU9qN2xTbV8yVU0wZVplRlVxcXR2VXlHX08weWI0ZVpfUkhXRk00Qm1RclBSTllRM3lTYjBCcTVFTkNtakhYWlV0RU040gHDAUFVX3lxTE5GdnI4ak4xUTMtekowNmNERTBKVnZkajlvT3l2WnZuMVdoblduelhQV0pVbU9DSjAwcG9hU2xUTS1kWHFpRFhjQXY5eFViQ1ZaX2E2WEo1Qk0tUHdVMU9iVmRsUDEza0VZN0xURm8zTWxRam5RSXJPeHEwX3RWOXM1dWpYYnFHMnpXb00xYmNmY2F4bnZOWW9YN3hld1RfTEFTNDNGdE5ub016WXM5dGdUOUhvNjVQbWJUbnRsS2dyZ2RTbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2Itb3A1cDRhZnhVdm5fZ0w2VHd0ck14YVBmc1pvYTZpRkpDUFJmamd1VXoxenlobHBDWjc1Zk14dTdEMVBKUlZaaHRXUTRPRUxpdDhiQm5iRmtoNDBaUW0xYUg3Z2NjUzlzTW9oLW9vcXlrLXhDUU9qN2xTbV8yVU0wZVplRlVxcXR2VXlHX08weWI0ZVpfUkhXRk00Qm1RclBSTllRM3lTYjBCcTVFTkNtakhYWlV0RU040gHDAUFVX3lxTE5GdnI4ak4xUTMtekowNmNERTBKVnZkajlvT3l2WnZuMVdoblduelhQV0pVbU9DSjAwcG9hU2xUTS1kWHFpRFhjQXY5eFViQ1ZaX2E2WEo1Qk0tUHdVMU9iVmRsUDEza0VZN0xURm8zTWxRam5RSXJPeHEwX3RWOXM1dWpYYnFHMnpXb00xYmNmY2F4bnZOWW9YN3hld1RfTEFTNDNGdE5ub016WXM5dGdUOUhvNjVQbWJUbnRsS2dyZ2RTbw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Dar-e-Nijaat, Hayat Khan, plagiarism, legal notice, writer | hashtags: #Plagiarism #LegalNotice #Literature #ExpressTribune #Copyright
-- Scheduled: Fri 11 Dec, 10:52 PM PKT
-- Caption:
-```
-Writer Hayat Khan has served a legal notice alleging plagiarism against 'Dar-e-Nijaat', sparking copyright and intellectual property concerns.
-
-Author Hayat Khan has taken legal action by serving a formal notice over alleged plagiarism involving 'Dar-e-Nijaat'. The development raises serious concerns regarding intellectual property rights and authorship integrity.
-
-مصنف حیات خان نے 'در نجات' پر سرقہ (پلایجرزم) کے الزامات عائد کرتے ہوئے قانونی نوٹس جاری کر دیا ہے۔ اس پیش رفت سے دانشورانہ املاک کے حقوق اور لکھاریوں کے حقوق پر بحث چھڑ گئی ہے۔
-
-First reported by The Express Tribune
-
-#Plagiarism #LegalNotice #Literature #ExpressTribune #Copyright
-```
-
-### Accepting Referendum On New Provinces Akin To Embracing Dictatorship: Bilawal  [NORMAL]
-- Poster: نئے صوبوں پر ریفرنڈم قبول کرنا آمریت کو اپنانے کے مترادف ہے: بلاول / Referendum on New Provinces is Embracing Dictatorship: Bilawal | category politics
-- Alternative headline: Bilawal Slams Referendum Proposal On New Provinces As Dictatorship
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship
-- Supporting coverage: Dawn Pakistan, Geo News, Geo News
-- Keywords: Bilawal Bhutto-Zardari, referendum, new provinces, dictatorship, PPP, Mohsin Naqvi | hashtags: #BilawalBhutto #NewProvinces #PPP #PakistanPolitics #Referendum
-- Scheduled: Fri 11 Dec, 11:02 PM PKT
-- Caption:
-```
-PPP Chairman Bilawal Bhutto-Zardari has strongly rejected the idea of holding a referendum on creating new provinces, calling it tantamount to accepting dictatorship.
-
-PPP Chairman Bilawal Bhutto-Zardari has reiterated his strong opposition to a proposed referendum on establishing new provinces. In an interview, he warned that accepting such a move would be equivalent to embracing a full-fledged dictatorship and cautioned against forced divisions.
-
-پی پی پارٹی کے چیئرمین بلاول بھٹو زرداری نے نئے صوبوں کے قیام کے لیے ریفرنڈم کرانے کی تجویز کی سخت مخالفت کی ہے۔ ایک انٹرویو میں انہوں نے خبردار کیا کہ اس قسم کے اقدام کو قبول کرنا مکمل آمریت کو گلے لگانے کے مترادف ہے۔
-
-First reported by Dawn Pakistan
-
-#BilawalBhutto #NewProvinces #PPP #PakistanPolitics #Referendum
-```
-
-- Indian outlets blocked this run: 7 items
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -294,26 +294,28 @@ First reported by Dawn Pakistan
 - [published] promo | [YouTube] PAKISTAN’S NEW MAP: 12 PROVINCES? AL-QADIR CASE & TRANSPAREN | Thu 10 Dec, 12:08 AM PKT
 - [published] promo | [YouTube] SHEHBAZ SHARIF IS A POWERLESS PM? BILAWAL, PML-N & PTI INFIG | Fri 11 Dec, 06:43 AM PKT
 - [published] promo | [YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURV | Fri 11 Dec, 06:43 AM PKT
-- [queued] promo | [YouTube] BILAWAL BHUTTO EXPOSED! WHAT IS HE AFRAID OF? PTI’S INTERNAL | Fri 11 Dec, 06:43 AM PKT
-- [queued] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
-- [queued] normal | PPP Irked After Khawaja Asif Accuses Party Of Blackmailing Govt | Fri 11 Dec, 10:12 PM PKT
-- [queued] normal | Chinese Doctors Help Pakistani Woman Deliver Twins At Airport | Fri 11 Dec, 10:22 PM PKT
-- [queued] normal | Pakistan Launches Nationwide Schools Hockey League To Develop Talent | Fri 11 Dec, 10:32 PM PKT
-- [queued] normal | Punch, The Viral Monkey Famous For Plushie, Dies At Japan Zoo | Fri 11 Dec, 10:42 PM PKT
-- [queued] normal | Writer Hayat Khan Serves Legal Notice Over Dar-e-Nijaat Plagiarism | Fri 11 Dec, 10:52 PM PKT
-- [queued] normal | Accepting Referendum On New Provinces Akin To Embracing Dictatorship:  | Fri 11 Dec, 11:02 PM PKT
+- [published] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
+- [queued] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
+- [queued] normal | US Senate passes bill to avert government shutdown, sending to Trump | Sat 12 Dec, 01:50 PM PKT
+- [queued] normal | Overseas Pakistanis to get passport and visa services online from Jan  | Sat 12 Dec, 02:00 PM PKT
+- [queued] normal | Palestinian basketball player among 10 killed in Israeli strikes in Ga | Sat 12 Dec, 02:10 PM PKT
+- [queued] normal | Policeman guarding polio vaccination team martyred in KP's Bajaur | Sat 12 Dec, 02:20 PM PKT
+- [queued] normal | From Persia to Pakistan: The story behind a 19th-century Lahori helmet | Sat 12 Dec, 02:30 PM PKT
+- [queued] normal | Instability in Hormuz, Red Sea grave threat to global energy security, | Sat 12 Dec, 02:40 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURVIVED'.
+- Published '[YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S WARNING & PTI’S INTERNAL WAR'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 13940 | output tokens: 6897
-- Errors: 5
+- Calls: 6 | prompt tokens: 8454 | output tokens: 3959
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 172 column 7 (char 7030)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
