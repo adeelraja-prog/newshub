@@ -255290,7 +255290,1566 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c668121abedb013da1523c77",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:25:50+00:00",
+      "last_update": "2026-12-13T13:20:04+00:00",
+      "event": "Serbia mourns factory blast victims as death toll rises",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blast",
+        "death",
+        "factory",
+        "mourns",
+        "rises",
+        "serbia",
+        "toll",
+        "victims"
+      ],
+      "source_excerpt": "Serbia mourns factory blast victims as death toll rises",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+          "published_at": "2026-12-13T12:25:50+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/serbia-mourns-factory-blast-victims-as-death-toll-rises",
+          "published_at": "2026-12-13T13:20:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/serbia-mourns-factory-blast-victims-as-death-toll-rises",
+        "publisher_url": "https://arynews.tv/serbia-mourns-factory-blast-victims-as-death-toll-rises",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f0b8b8b5a7e04a838b174253",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:11:05+00:00",
+      "last_update": "2026-12-13T14:14:11+00:00",
+      "event": "Dar, Egyptian FM discuss regional developments",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dar",
+        "developments",
+        "discuss",
+        "egyptian",
+        "regional",
+        "samaa"
+      ],
+      "source_excerpt": "Dar, Egyptian FM discuss regional developments samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5",
+          "published_at": "2026-12-13T13:11:05+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2tJa01yVktkWFhvaVhwbFY0bk5nUmxIZFFLRldMWE9oQ0ZsdTRrQTE3VHVCc2k5Mk1ERzRBaGpqOUJGSzdNdHhWSERaVzlycTlOT2Z2cnotVHhQdUFXRmx4T3VlTmx6RE1HdjVNSzFfUnkxR1p4VlhRRkJMYTBSaldja25xb0o3allQX0UzODJ4bVJBbVlyd2RhaC1CdDNlRWNTR3RzdU9hTnVLemg4?oc=5",
+          "published_at": "2026-12-13T14:14:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5260a16607437928b1bebe44",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:37:52+00:00",
+      "last_update": "2026-12-13T13:41:49+00:00",
+      "event": "Indonesia military helicopter crash kills six, injures another",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "another",
+        "crash",
+        "dawn",
+        "helicopter",
+        "indonesia",
+        "injures",
+        "kills",
+        "military",
+        "six"
+      ],
+      "source_excerpt": "Indonesia military helicopter crash kills six, injures another Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
+          "published_at": "2026-12-13T13:37:52+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another",
+          "published_at": "2026-12-13T13:41:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f84ff2520734442aa450317",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:22:04+00:00",
+      "last_update": "2026-12-13T14:15:38+00:00",
+      "event": "Iran's foreign minister in Libya for first visit in 15 years",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "first",
+        "for",
+        "foreign",
+        "iran",
+        "libya",
+        "minister",
+        "visit",
+        "years"
+      ],
+      "source_excerpt": "Iran's foreign minister in Libya for first visit in 15 years Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5",
+          "published_at": "2026-12-13T13:22:04+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/irans-foreign-minister-in-libya-for-first-visit-in-15-years",
+          "published_at": "2026-12-13T14:15:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfbeeaac76ecaaf51c1854ee",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:26:50+00:00",
+      "last_update": "2026-12-13T14:13:26+00:00",
+      "event": "'ACC should only exist if it serves a purpose': Naqvi casts doubt on Asian cricket body's future",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acc",
+        "asian",
+        "body",
+        "casts",
+        "cricket",
+        "dawn",
+        "doubt",
+        "exist",
+        "future",
+        "naqvi",
+        "only",
+        "purpose",
+        "serves",
+        "should"
+      ],
+      "source_excerpt": "'ACC should only exist if it serves a purpose': Naqvi casts doubt on Asian cricket body's future Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5",
+          "published_at": "2026-12-13T12:26:50+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future",
+          "published_at": "2026-12-13T14:13:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42a3cf2bb82c0b2a9d8ca3e0",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:12:43+00:00",
+      "last_update": "2026-12-13T12:45:15+00:00",
+      "event": "کراچی: کباڑی مارکیٹ میں فائرنگ، ایک نوجوان جاں بحق، دوسرا زخمی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "ایریا",
+        "ایک",
+        "بحق",
+        "بحق،",
+        "بلاک",
+        "جاں",
+        "حکام",
+        "دوسرا",
+        "زخمی",
+        "علاقے",
+        "علامتی",
+        "فائرنگ",
+        "فائرنگ،",
+        "فوٹوکراچی",
+        "فیڈرل",
+        "مارکیٹ",
+        "میں",
+        "نوجوان",
+        "پولیس",
+        "کباڑی",
+        "کراچی",
+        "ہوگیا",
+        "ہے۔"
+      ],
+      "source_excerpt": "علامتی فوٹوکراچی کے علاقے فیڈرل بی ایریا بلاک 9 کی کباڑی مارکیٹ میں فائرنگ سے ایک نوجوان جاں بحق اور دوسرا زخمی ہوگیا ہے۔ پولیس حکام...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1641675",
+          "published_at": "2026-12-13T12:12:43+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5043742",
+          "published_at": "2026-12-13T12:45:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1641675",
+        "publisher_url": "https://jang.com.pk/news/1641675",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d07fd1ea55adae4cc9f652d4",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:40:30+00:00",
+      "last_update": "2026-12-13T12:40:30+00:00",
+      "event": "Bilawal's top priority is transparent elections, says Sindh CM",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "elections",
+        "priority",
+        "samaa",
+        "says",
+        "sindh",
+        "top",
+        "transparent"
+      ],
+      "source_excerpt": "Bilawal's top priority is transparent elections, says Sindh CM samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYThxUXpBTkFzSlFvWmxjNE5MM3ZscW5MV3ZvaVFuSWxiTjRHZ2NOOVUyMU9KUUJYUGV3X0lGQkVDcGpWdDNfNjlxUllDa2g1RnNwWVlXSks5cFlnVWpBVjdZR0V4b056WEpNc0pyb0hjNFN4aEJJU0hKUHpQZG5Hb1FmbXdBSjVWbW40N2dZLXJzenZKVGtyX3BWSHVxMDNLYVlXYkpxUDVHdEk?oc=5",
+          "published_at": "2026-12-13T12:40:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYThxUXpBTkFzSlFvWmxjNE5MM3ZscW5MV3ZvaVFuSWxiTjRHZ2NOOVUyMU9KUUJYUGV3X0lGQkVDcGpWdDNfNjlxUllDa2g1RnNwWVlXSks5cFlnVWpBVjdZR0V4b056WEpNc0pyb0hjNFN4aEJJU0hKUHpQZG5Hb1FmbXdBSjVWbW40N2dZLXJzenZKVGtyX3BWSHVxMDNLYVlXYkpxUDVHdEk?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "990711f76d30640d79dc4540",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:41:43+00:00",
+      "last_update": "2026-12-13T12:41:43+00:00",
+      "event": "Two constables held over killing of scrap dealer in Karachi's Yaseenabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "constables",
+        "dealer",
+        "express",
+        "held",
+        "karachi",
+        "killing",
+        "over",
+        "scrap",
+        "the",
+        "tribune",
+        "two",
+        "yaseenabad"
+      ],
+      "source_excerpt": "Two constables held over killing of scrap dealer in Karachi's Yaseenabad The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZk9UMER4ZlpsVnRSQWx1VWt1N3lSQjhLdlcydF8zeXF3MXpMZWVOYzIwMGhiX1ZEYWpldmZTNzNadFVpNjY5ZlcwVnhjNGk0YmpVa3JBTzM0NTBaN0Fkck1XRmQ1a3B6OENKRTlpT0JmUFpkUHZMLTQwbTBkODRxY2tlaW02c2Rzd0hWNm05eXN2SGJYSGZZVWdYbnIxUnI1aW1RZURYdmFteXdz0gG0AUFVX3lxTE13dnBBQUFYaHZ0b3FwYXhzVVFjdGkzQ3VqY0tkNVp6eTBXZ2NpWDlodEpvRjI2RlBEbHRtTWFBZzYzekYwYVphMVppdnZhbTV2T1dMM0V3VEJfRm5MNG1oQzFyQ2ZIOTlsb2g5VDdIU1Rpbm5HUFR5OUVVM0hMcDdUUGNGcGJCejlFMTd4Y0QtZWNDM3I4Q0xRRWo4WnY4QUNGMlhxdHUyUF9wdFRRSDhqa0M1RQ?oc=5",
+          "published_at": "2026-12-13T12:41:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZk9UMER4ZlpsVnRSQWx1VWt1N3lSQjhLdlcydF8zeXF3MXpMZWVOYzIwMGhiX1ZEYWpldmZTNzNadFVpNjY5ZlcwVnhjNGk0YmpVa3JBTzM0NTBaN0Fkck1XRmQ1a3B6OENKRTlpT0JmUFpkUHZMLTQwbTBkODRxY2tlaW02c2Rzd0hWNm05eXN2SGJYSGZZVWdYbnIxUnI1aW1RZURYdmFteXdz0gG0AUFVX3lxTE13dnBBQUFYaHZ0b3FwYXhzVVFjdGkzQ3VqY0tkNVp6eTBXZ2NpWDlodEpvRjI2RlBEbHRtTWFBZzYzekYwYVphMVppdnZhbTV2T1dMM0V3VEJfRm5MNG1oQzFyQ2ZIOTlsb2g5VDdIU1Rpbm5HUFR5OUVVM0hMcDdUUGNGcGJCejlFMTd4Y0QtZWNDM3I4Q0xRRWo4WnY4QUNGMlhxdHUyUF9wdFRRSDhqa0M1RQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "633aa0202d3ee1257dc6dc5d",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:00:32+00:00",
+      "last_update": "2026-12-13T13:00:32+00:00",
+      "event": "Karachi's National Stadium to be 'more beautiful' than Lahore's Gaddafi after upgrade: PCB chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "after",
+        "and",
+        "asserted",
+        "beautiful",
+        "been",
+        "board",
+        "chairman",
+        "chief",
+        "cricket",
+        "during",
+        "equipped",
+        "facilities",
+        "gaddafi",
+        "has",
+        "issued",
+        "karachi",
+        "lahore",
+        "made",
+        "modern",
+        "mohsin",
+        "more",
+        "naqvi",
+        "national",
+        "once",
+        "pakistan",
+        "pcb",
+        "remarks",
+        "stadium",
+        "statement",
+        "sunday",
+        "than",
+        "that",
+        "the",
+        "upgrade",
+        "upgraded",
+        "visi",
+        "with",
+        "would"
+      ],
+      "source_excerpt": "Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi has asserted that Karachi’s National Stadium would be more “beautiful and equipped with more modern facilities” than Lahore’s Gaddafi Stadium once it has been upgraded. According to a PCB statement issued on Sunday, he made the remarks during a visi",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
+          "published_at": "2026-12-13T13:00:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
+        "publisher_url": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ccffe34311ff94dc23f3ae04",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:37:33+00:00",
+      "last_update": "2026-12-13T13:37:33+00:00",
+      "event": "Pakistan to launch first-ever Karachi-Moscow train service",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ever",
+        "first",
+        "karachi",
+        "launch",
+        "moscow",
+        "pakistan",
+        "service",
+        "train"
+      ],
+      "source_excerpt": "Pakistan to launch first-ever Karachi-Moscow train service",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-to-launch-first-ever-karachi-moscow-train-service",
+          "published_at": "2026-12-13T13:37:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-to-launch-first-ever-karachi-moscow-train-service",
+        "publisher_url": "https://arynews.tv/pakistan-to-launch-first-ever-karachi-moscow-train-service",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e721b4a8c61c9ff5a8d115e",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T14:17:57+00:00",
+      "last_update": "2026-12-13T14:17:57+00:00",
+      "event": "Govt accepts MQM-P's demand; adds Karachi slogans issue to NA agenda",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accepts",
+        "adds",
+        "agenda",
+        "demand",
+        "govt",
+        "issue",
+        "karachi",
+        "mqm",
+        "samaa",
+        "slogans"
+      ],
+      "source_excerpt": "Govt accepts MQM-P's demand; adds Karachi slogans issue to NA agenda samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeG9QaGt0OTJGcEhLYnlBdjllTDJxQUgxY3F5LWRfbEtZT1ZGTXhReFdiaGFHTWM1anM2emdwN1FjRkxyTzVHcXY2YTh1WHdaZ28tZExYaFctVncyY0pwbWlXWFhmR3R1MGV1bGxjS1RsanRRcDE4ajd3YTdoc3ZJOV9jb3FaanhkcElFVXRncmZoQlcyS1E1MWpDUVhlQWhiSFpiYTBuanA0LWdLa0d3WWRHdw?oc=5",
+          "published_at": "2026-12-13T14:17:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeG9QaGt0OTJGcEhLYnlBdjllTDJxQUgxY3F5LWRfbEtZT1ZGTXhReFdiaGFHTWM1anM2emdwN1FjRkxyTzVHcXY2YTh1WHdaZ28tZExYaFctVncyY0pwbWlXWFhmR3R1MGV1bGxjS1RsanRRcDE4ajd3YTdoc3ZJOV9jb3FaanhkcElFVXRncmZoQlcyS1E1MWpDUVhlQWhiSFpiYTBuanA0LWdLa0d3WWRHdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76b4fa4ac8355b3bcbb21e08",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:00:56+00:00",
+      "last_update": "2026-12-13T12:00:56+00:00",
+      "event": "UAE Visa Expired or Cancelled? A complete legal guide for Pakistani workers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cancelled",
+        "complete",
+        "expired",
+        "for",
+        "guide",
+        "legal",
+        "pakistani",
+        "uae",
+        "visa",
+        "workers"
+      ],
+      "source_excerpt": "UAE Visa Expired or Cancelled? A complete legal guide for Pakistani workers",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/uae-visa-expired-or-cancelled-a-complete-legal-guide-for-pakistani-wrkers",
+          "published_at": "2026-12-13T12:00:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/uae-visa-expired-or-cancelled-a-complete-legal-guide-for-pakistani-wrkers",
+        "publisher_url": "https://arynews.tv/uae-visa-expired-or-cancelled-a-complete-legal-guide-for-pakistani-wrkers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c097a67a242e44905eea1ff5",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T11:33:46+00:00",
+      "last_update": "2026-12-13T11:33:46+00:00",
+      "event": "Pakistan's antibiotic misuse: Why common medicines may stop working",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "antibiotic",
+        "common",
+        "may",
+        "medicines",
+        "misuse",
+        "pakistan",
+        "samaa",
+        "stop",
+        "why",
+        "working"
+      ],
+      "source_excerpt": "Pakistan's antibiotic misuse: Why common medicines may stop working samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTFvdF9nOGlIa3YySWRUVGlNWHAxYnp5TW1INlZtRlpBRkZkTVFHS0txM2tSanF1WG1IaHJzOG9EYk9HS19UbnhsQndQN3REZmVvbWdoVVV3a1pfZHczbHNYM3FtTjBjS21Wdm05d25HZ0Vlb05XTjBZTkliX0xNcW9IZGxTQ3pnODVtaDg4RUJpWHVVa1FLN0FaTTRNckU?oc=5",
+          "published_at": "2026-12-13T11:33:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTFvdF9nOGlIa3YySWRUVGlNWHAxYnp5TW1INlZtRlpBRkZkTVFHS0txM2tSanF1WG1IaHJzOG9EYk9HS19UbnhsQndQN3REZmVvbWdoVVV3a1pfZHczbHNYM3FtTjBjS21Wdm05d25HZ0Vlb05XTjBZTkliX0xNcW9IZGxTQ3pnODVtaDg4RUJpWHVVa1FLN0FaTTRNckU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4aa27b925cbdf553c9571a8",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:38:00+00:00",
+      "last_update": "2026-12-13T12:38:00+00:00",
+      "event": "PML-N, PPP reaffirm coalition ties despite trading barbs",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barbs",
+        "coalition",
+        "despite",
+        "geo",
+        "news",
+        "pml",
+        "ppp",
+        "reaffirm",
+        "ties",
+        "trading"
+      ],
+      "source_excerpt": "PML-N, PPP reaffirm coalition ties despite trading barbs Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTl9Rc1dkdDR0WndXMkFYZEZWdG5IcC1nWHY5RlpOSXlVQWpmdEVPbURXbkhKNXEtVXBSLVQta0hZWkMxRVpqeEU5dkthcklaNHhscjI2Ukg1cHBvR2d4cW5ZbXNhNnlfazZDelpMRFdITzJKbHZrQk9NVk5VTndEZTFyejhtMUR3bDRUc2hTaGtZdw?oc=5",
+          "published_at": "2026-12-13T12:38:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694937-pml-n-ppp-reaffirm-coalition-ties-despite-trading-barbs",
+          "published_at": "2026-12-13T12:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTl9Rc1dkdDR0WndXMkFYZEZWdG5IcC1nWHY5RlpOSXlVQWpmdEVPbURXbkhKNXEtVXBSLVQta0hZWkMxRVpqeEU5dkthcklaNHhscjI2Ukg1cHBvR2d4cW5ZbXNhNnlfazZDelpMRFdITzJKbHZrQk9NVk5VTndEZTFyejhtMUR3bDRUc2hTaGtZdw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab24a68d686a834dc648e50b",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:31:02+00:00",
+      "last_update": "2026-12-13T13:31:02+00:00",
+      "event": "HEC introduces online portal for degree attestation services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attestation",
+        "degree",
+        "for",
+        "geo",
+        "hec",
+        "introduces",
+        "news",
+        "online",
+        "portal",
+        "services"
+      ],
+      "source_excerpt": "HEC introduces online portal for degree attestation services Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUTF4aUNuUTBkUGl4M2paZ29YOHVkNEhvMldUUDRqMkgwOXhLQWxBYzVjVWRUc3huZjNob0hOcUoxY242UFhWWjN4aVdEdmFVel9EaGxQSjlkZGp1MFc1Si0wNDdhbVBHZndVM1I2MU52NEZjM0IyTEtSeEVKQlRxVm1xUFF2c21NUUdtNklrM19JcGJIYVFzMA?oc=5",
+          "published_at": "2026-12-13T13:31:02+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694950-hec-introduces-online-portal-for-degree-attestation-services",
+          "published_at": "2026-12-13T13:31:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUTF4aUNuUTBkUGl4M2paZ29YOHVkNEhvMldUUDRqMkgwOXhLQWxBYzVjVWRUc3huZjNob0hOcUoxY242UFhWWjN4aVdEdmFVel9EaGxQSjlkZGp1MFc1Si0wNDdhbVBHZndVM1I2MU52NEZjM0IyTEtSeEVKQlRxVm1xUFF2c21NUUdtNklrM19JcGJIYVFzMA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1610a53f7c3d36c2268f1f10",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T12:43:00+00:00",
+      "last_update": "2026-12-13T12:43:00+00:00",
+      "event": "Walt Disney's mysterious final letter about Hollywood resurfaces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "disney",
+        "final",
+        "geo",
+        "hollywood",
+        "letter",
+        "mysterious",
+        "news",
+        "resurfaces",
+        "walt"
+      ],
+      "source_excerpt": "Walt Disney's mysterious final letter about Hollywood resurfaces Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnNMMUZIR1F4S0FFNmJUTkJjWGwtUnhOaXF5NzNteVF2ci15RjMwSEwzaGFrb0RTYU1oTnZNN2VJSWdHODg4UEtBZjBpOWtqMklQWWZ2QmlpbEZWSUtqdE5aTlpXallOVTJTN2JpaXV5alQzbWVMcHRxaGZ2Y0Raa3FCYVk1M0J1ekRfdUdTaWk3VmJSRTBNbjFUZDA?oc=5",
+          "published_at": "2026-12-13T12:43:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694943-walt-disneys-mysterious-final-letter-about-hollywood-resurfaces",
+          "published_at": "2026-12-13T12:43:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnNMMUZIR1F4S0FFNmJUTkJjWGwtUnhOaXF5NzNteVF2ci15RjMwSEwzaGFrb0RTYU1oTnZNN2VJSWdHODg4UEtBZjBpOWtqMklQWWZ2QmlpbEZWSUtqdE5aTlpXallOVTJTN2JpaXV5alQzbWVMcHRxaGZ2Y0Raa3FCYVk1M0J1ekRfdUdTaWk3VmJSRTBNbjFUZDA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4b203b07347822c98a748521",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:34:33+00:00",
+      "last_update": "2026-12-13T13:34:33+00:00",
+      "event": "Anushka hails Kohli’s 56th ODI century as class shines through again",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "56th",
+        "again",
+        "anushka",
+        "century",
+        "class",
+        "hails",
+        "kohli",
+        "odi",
+        "samaa",
+        "shines",
+        "through"
+      ],
+      "source_excerpt": "Anushka hails Kohli’s 56th ODI century as class shines through again samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXhjNmtkNElsZllOS3R5NkR2RnR3YUJYUUNvanU1Uy1VOVhOVW9LUVdDSWIzMWdqWUtTNkFvT1VqWENBamtaRy1jOTRqRU1DTmpCTk85LWRwLUQ4ay16NVd2VnpMa1ZFdDJ0V0ozWVJfcF9mdGtuWnd2VVpZdjNaeURqM1BaS3VkVFpGdExQUVI5WDJCdEhoczBKdFFPcFdBelE?oc=5",
+          "published_at": "2026-12-13T13:34:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXhjNmtkNElsZllOS3R5NkR2RnR3YUJYUUNvanU1Uy1VOVhOVW9LUVdDSWIzMWdqWUtTNkFvT1VqWENBamtaRy1jOTRqRU1DTmpCTk85LWRwLUQ4ay16NVd2VnpMa1ZFdDJ0V0ozWVJfcF9mdGtuWnd2VVpZdjNaeURqM1BaS3VkVFpGdExQUVI5WDJCdEhoczBKdFFPcFdBelE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56099decab5d7cb5f5131d46",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:51:19+00:00",
+      "last_update": "2026-12-13T13:51:19+00:00",
+      "event": "Dar, Egypt counterpart discuss strengthening bilateral ties, resuming US-Iran dialogue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilateral",
+        "counterpart",
+        "dar",
+        "dawn",
+        "dialogue",
+        "discuss",
+        "egypt",
+        "iran",
+        "resuming",
+        "strengthening",
+        "ties"
+      ],
+      "source_excerpt": "Dar, Egypt counterpart discuss strengthening bilateral ties, resuming US-Iran dialogue Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLURKNWRiN1VEUkd4VWVOWGVpTHlOU2V6X3VvVGxLNmNjWVVLTUhVVnBkbGxnamR3dXdsNlZPRTRsdHBOOFBCVDZxQlZCaERWRXRZRVlZWHNhNEY4Sl9aOTVjV1czR3F2RjZxWDhjUmNUWFNDdmUxdmhEcU85UjAyQ1MyeHNycWpNMU1zSWtFWllMcXBBc3REcnM4a3d3dnAwWndndkJsQWpYVjBVYzNFV2E4ZU9SSXJ6Q0E?oc=5",
+          "published_at": "2026-12-13T13:51:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLURKNWRiN1VEUkd4VWVOWGVpTHlOU2V6X3VvVGxLNmNjWVVLTUhVVnBkbGxnamR3dXdsNlZPRTRsdHBOOFBCVDZxQlZCaERWRXRZRVlZWHNhNEY4Sl9aOTVjV1czR3F2RjZxWDhjUmNUWFNDdmUxdmhEcU85UjAyQ1MyeHNycWpNMU1zSWtFWllMcXBBc3REcnM4a3d3dnAwWndndkJsQWpYVjBVYzNFV2E4ZU9SSXJ6Q0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3d9e7ecf423f257b08a6143d",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:11:00+00:00",
+      "last_update": "2026-12-13T13:11:00+00:00",
+      "event": "Taylor Sheridan hailed for his courage in addressing key issue on 'Yellowstone': Here's what it means",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addressing",
+        "courage",
+        "for",
+        "hailed",
+        "here",
+        "his",
+        "international",
+        "issue",
+        "key",
+        "means",
+        "news",
+        "sheridan",
+        "taylor",
+        "the",
+        "what",
+        "yellowstone"
+      ],
+      "source_excerpt": "Taylor Sheridan hailed for his courage in addressing key issue on 'Yellowstone': Here's what it means The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNUgyRzBibHJDa3p6Z1RQUVh3RVJMWFRUSHhVX0VvRjdQQld5M19QSXBtM2dnQ2lab3Rrc1g4dEZjdklGNHJnM2ttSk1tWVI5QTN6WUE1cTdkSW91blduUksxWnhZaGE0WGhCTkQxc1JiY1pwbXc3c3Rxb3dfeGdTcENkaUF2dHVadEZfZ2lYSHNXbmlZdG5BVm0yeTM3NWFIVnM2amZRYXVqdzRqR1lGSmdqQzJTSkJ5c29RbThWSUZ0YmJWNjlUZVRYcG90LTYteWfSAdIBQVVfeXFMTzVIMkcwYmxyQ2t6emdUUFFYd0VSTFhUVEh4VV9Fb0Y3UEJXeTNfUElwbTNnZ0NpWm90a3NYOHRGY3ZJRjRyZzNrbUpNbVlSOUEzellBNXE3ZElvdW5XblJLMVp4WWhhNFhoQk5EMXNSYmNacG13N3N0cW93X3hnU3BDZGlBdnR1WnRGX2dpWEhzV25pWXRuQVZtMnkzNzVhSFZzNmpmUWF1anc0akdZRkpnakMyU0pCeXNvUW04VklGdGJiVjY5VGVUWHBvdC02LXln?oc=5",
+          "published_at": "2026-12-13T13:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNUgyRzBibHJDa3p6Z1RQUVh3RVJMWFRUSHhVX0VvRjdQQld5M19QSXBtM2dnQ2lab3Rrc1g4dEZjdklGNHJnM2ttSk1tWVI5QTN6WUE1cTdkSW91blduUksxWnhZaGE0WGhCTkQxc1JiY1pwbXc3c3Rxb3dfeGdTcENkaUF2dHVadEZfZ2lYSHNXbmlZdG5BVm0yeTM3NWFIVnM2amZRYXVqdzRqR1lGSmdqQzJTSkJ5c29RbThWSUZ0YmJWNjlUZVRYcG90LTYteWfSAdIBQVVfeXFMTzVIMkcwYmxyQ2t6emdUUFFYd0VSTFhUVEh4VV9Fb0Y3UEJXeTNfUElwbTNnZ0NpWm90a3NYOHRGY3ZJRjRyZzNrbUpNbVlSOUEzellBNXE3ZElvdW5XblJLMVp4WWhhNFhoQk5EMXNSYmNacG13N3N0cW93X3hnU3BDZGlBdnR1WnRGX2dpWEhzV25pWXRuQVZtMnkzNzVhSFZzNmpmUWF1anc0akdZRkpnakMyU0pCeXNvUW04VklGdGJiVjY5VGVUWHBvdC02LXln?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9a0304143f7fc30a6e4ec2d",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:20:00+00:00",
+      "last_update": "2026-12-13T13:20:00+00:00",
+      "event": "Lacey Turner forced to quit ‘Strictly Come Dancing’ as injury leaves her unable to perform",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "come",
+        "dancing",
+        "forced",
+        "her",
+        "injury",
+        "international",
+        "lacey",
+        "leaves",
+        "news",
+        "perform",
+        "quit",
+        "strictly",
+        "the",
+        "turner",
+        "unable"
+      ],
+      "source_excerpt": "Lacey Turner forced to quit ‘Strictly Come Dancing’ as injury leaves her unable to perform The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01FVC1GOUFNeTBtTUNkdGhMTVVtWDNfOXpxRk9LMEswYlItcnlyRmJTNEFXY1NjS0NwQzVEaXQySWQzVzhETl9rNGVWSzlBV2Iwb0FQQkh2ZXZrdkJNTDUwS2JBRXJidjRjeUNvVWxaSUJsTXZORGoxbTVnSjZoWS1Idzg2RF8tS0pnTTBLVnRaUmdMM3R0SWg5TEVmSkE3c1BOTjY1Qm5LWFFjOTl1cDQ5X0RJVWZnNzYwdGlMNkhBa1BlMGfSAcYBQVVfeXFMTldNRVQtRjlBTXkwbU1DZHRoTE1VbVgzXzl6cUZPSzBLMGJSLXJ5ckZiUzRBV2NTY0tDcEM1RGl0MklkM1c4RE5fazRlVks5QVdiMG9BUEJIdmV2a3ZCTUw1MEtiQUVyYnY0Y3lDb1VsWklCbE12TkRqMW01Z0o2aFktSHc4NkRfLUtKZ00wS1Z0WlJnTDN0dEloOUxFZkpBN3NQTk42NUJuS1hRYzk5dXA0OV9ESVVmZzc2MHRpTDZIQWtQZTBn?oc=5",
+          "published_at": "2026-12-13T13:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01FVC1GOUFNeTBtTUNkdGhMTVVtWDNfOXpxRk9LMEswYlItcnlyRmJTNEFXY1NjS0NwQzVEaXQySWQzVzhETl9rNGVWSzlBV2Iwb0FQQkh2ZXZrdkJNTDUwS2JBRXJidjRjeUNvVWxaSUJsTXZORGoxbTVnSjZoWS1Idzg2RF8tS0pnTTBLVnRaUmdMM3R0SWg5TEVmSkE3c1BOTjY1Qm5LWFFjOTl1cDQ5X0RJVWZnNzYwdGlMNkhBa1BlMGfSAcYBQVVfeXFMTldNRVQtRjlBTXkwbU1DZHRoTE1VbVgzXzl6cUZPSzBLMGJSLXJ5ckZiUzRBV2NTY0tDcEM1RGl0MklkM1c4RE5fazRlVks5QVdiMG9BUEJIdmV2a3ZCTUw1MEtiQUVyYnY0Y3lDb1VsWklCbE12TkRqMW01Z0o2aFktSHc4NkRfLUtKZ00wS1Z0WlJnTDN0dEloOUxFZkpBN3NQTk42NUJuS1hRYzk5dXA0OV9ESVVmZzc2MHRpTDZIQWtQZTBn?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "08acdc8dc1835d4500203fbb",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:09:00+00:00",
+      "last_update": "2026-12-13T13:09:00+00:00",
+      "event": "Jafaar Jackson details personal struggle before starring in 'Michael': 'rigorous and long'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "before",
+        "details",
+        "international",
+        "jackson",
+        "jafaar",
+        "long",
+        "michael",
+        "news",
+        "personal",
+        "rigorous",
+        "starring",
+        "struggle",
+        "the"
+      ],
+      "source_excerpt": "Jafaar Jackson details personal struggle before starring in 'Michael': 'rigorous and long' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1BwQ3gtTXNSa1pRS1dBNmloX1dDdnhDWHlYREM3ZEx3akJKZkFvVUxZbnh5NEZzVnRHQnhxdWF3bUh2ZVZBVlFFTkxyejRKS1g1SjJfMkdRYi14N2FvdU94aDdvVHdiWFNTSHc4ZzU5czlqbThLbERIeFVabEtqRW1RcHkwYWJTWXpzUzJLSlZYS2ZScURHbmJJRExWb0dJeUFuVDFRQ3JGWTRwZ1pQNzFIbUJNZ3RINUNINHBleThkZ9IBwgFBVV95cUxPQ1BwQ3gtTXNSa1pRS1dBNmloX1dDdnhDWHlYREM3ZEx3akJKZkFvVUxZbnh5NEZzVnRHQnhxdWF3bUh2ZVZBVlFFTkxyejRKS1g1SjJfMkdRYi14N2FvdU94aDdvVHdiWFNTSHc4ZzU5czlqbThLbERIeFVabEtqRW1RcHkwYWJTWXpzUzJLSlZYS2ZScURHbmJJRExWb0dJeUFuVDFRQ3JGWTRwZ1pQNzFIbUJNZ3RINUNINHBleThkZw?oc=5",
+          "published_at": "2026-12-13T13:09:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1BwQ3gtTXNSa1pRS1dBNmloX1dDdnhDWHlYREM3ZEx3akJKZkFvVUxZbnh5NEZzVnRHQnhxdWF3bUh2ZVZBVlFFTkxyejRKS1g1SjJfMkdRYi14N2FvdU94aDdvVHdiWFNTSHc4ZzU5czlqbThLbERIeFVabEtqRW1RcHkwYWJTWXpzUzJLSlZYS2ZScURHbmJJRExWb0dJeUFuVDFRQ3JGWTRwZ1pQNzFIbUJNZ3RINUNINHBleThkZ9IBwgFBVV95cUxPQ1BwQ3gtTXNSa1pRS1dBNmloX1dDdnhDWHlYREM3ZEx3akJKZkFvVUxZbnh5NEZzVnRHQnhxdWF3bUh2ZVZBVlFFTkxyejRKS1g1SjJfMkdRYi14N2FvdU94aDdvVHdiWFNTSHc4ZzU5czlqbThLbERIeFVabEtqRW1RcHkwYWJTWXpzUzJLSlZYS2ZScURHbmJJRExWb0dJeUFuVDFRQ3JGWTRwZ1pQNzFIbUJNZ3RINUNINHBleThkZw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5ee6a8417867ccd0c0973de",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:27:04+00:00",
+      "last_update": "2026-12-13T13:27:04+00:00",
+      "event": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anthropic",
+        "astra",
+        "express",
+        "gpt",
+        "keep",
+        "openai",
+        "pace",
+        "seeks",
+        "the",
+        "tribune",
+        "unveils",
+        "with"
+      ],
+      "source_excerpt": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2t1QWo5V1pxaHE5VGdmRm02S0NnaXlWaXRtYjNBaEZzS1ZQdEVvRmw3a1BucVRkSC1RNi1aWUtfdHEtbzEyRUJOdXp6ZS1WeWRvdDRNZ3ZoNUJxLTFucmYybk1xX0xROUVYcmVsQTZNcGNrcmxtNDVWdV91UDRWQ0M0T1lWQkdkUFRmeGJ2eXBDN1poendGZ2FkeXpuOFpLWUZrbGRxWdIBrwFBVV95cUxOaTU1eEwxd0RwTUlMb0czaVBOMklpMEhuTGItNWo1U3A4MmZ6ZU5zNlVxMWM0Rzd3NUxNN1N2QndKcGRDMTFHMVdjV0NaR3ZwNDVUVDRDYjJHS3FPVmxza001Vy14cXl4V0lIWUoxMWJycmpNU0dYSW05elBBNmEtcXUwYTVpTU9ISWZoNTNYeFVuUEhVWWl2UWhoa0t4Z0RMY3pMUVNkRFYyUTBURDhr?oc=5",
+          "published_at": "2026-12-13T13:27:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2t1QWo5V1pxaHE5VGdmRm02S0NnaXlWaXRtYjNBaEZzS1ZQdEVvRmw3a1BucVRkSC1RNi1aWUtfdHEtbzEyRUJOdXp6ZS1WeWRvdDRNZ3ZoNUJxLTFucmYybk1xX0xROUVYcmVsQTZNcGNrcmxtNDVWdV91UDRWQ0M0T1lWQkdkUFRmeGJ2eXBDN1poendGZ2FkeXpuOFpLWUZrbGRxWdIBrwFBVV95cUxOaTU1eEwxd0RwTUlMb0czaVBOMklpMEhuTGItNWo1U3A4MmZ6ZU5zNlVxMWM0Rzd3NUxNN1N2QndKcGRDMTFHMVdjV0NaR3ZwNDVUVDRDYjJHS3FPVmxza001Vy14cXl4V0lIWUoxMWJycmpNU0dYSW05elBBNmEtcXUwYTVpTU9ISWZoNTNYeFVuUEhVWWl2UWhoa0t4Z0RMY3pMUVNkRFYyUTBURDhr?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9adb35fcc3ce288bf419b39f",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T14:21:42+00:00",
+      "last_update": "2026-12-13T14:21:42+00:00",
+      "event": "New Israel FM reaches out to world, vows to address Palestinian suffering",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "after",
+        "again",
+        "and",
+        "around",
+        "benjamin",
+        "called",
+        "catastrophic",
+        "demonstrations",
+        "foreign",
+        "handling",
+        "hours",
+        "international",
+        "israel",
+        "minister",
+        "netanyahu",
+        "new",
+        "not",
+        "ousted",
+        "out",
+        "palestinian",
+        "prime",
+        "promised",
+        "reaches",
+        "relations",
+        "right",
+        "sometimes",
+        "suffering",
+        "sunday",
+        "treat",
+        "turn",
+        "violent",
+        "vowed",
+        "vows",
+        "weapon",
+        "wing",
+        "world"
+      ],
+      "source_excerpt": "Israel’s new foreign minister vowed on Sunday to turn around “catastrophic” handling of international relations by ousted prime minister Benjamin Netanyahu and promised not to treat Palestinian suffering as a “weapon”. Hours after sometimes violent right-wing demonstrations called by Netanyahu again",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
+          "published_at": "2026-12-13T14:21:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
+        "publisher_url": "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c3f627f69870836f648e07f",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:40:03+00:00",
+      "last_update": "2026-12-13T13:40:03+00:00",
+      "event": "Editorial: Advisable for the new Israeli PM to widen the 'healing' bid to include Palestine",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advisable",
+        "bid",
+        "editorial",
+        "for",
+        "healing",
+        "include",
+        "israeli",
+        "new",
+        "palestine",
+        "the",
+        "widen"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2050952/editorial-advisable-for-the-new-israeli-pm-to-widen-the-healing-bid-to-include-palestine",
+          "published_at": "2026-12-13T13:40:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2050952/editorial-advisable-for-the-new-israeli-pm-to-widen-the-healing-bid-to-include-palestine",
+        "publisher_url": "https://www.dawn.com/news/2050952/editorial-advisable-for-the-new-israeli-pm-to-widen-the-healing-bid-to-include-palestine",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02992418070a350e9533de98",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T14:20:00+00:00",
+      "last_update": "2026-12-13T14:20:00+00:00",
+      "event": "'Hook' cast: Tragic deaths, Hollywood success and career changes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1991",
+        "among",
+        "and",
+        "back",
+        "been",
+        "big",
+        "brought",
+        "but",
+        "career",
+        "cast",
+        "changes",
+        "deaths",
+        "dustin",
+        "film",
+        "has",
+        "hit",
+        "hoffman",
+        "hollywood",
+        "hook",
+        "huge",
+        "its",
+        "julia",
+        "maggie",
+        "pan",
+        "peter",
+        "roberts",
+        "robin",
+        "screen",
+        "since",
+        "smith",
+        "spielberg",
+        "stars",
+        "steven",
+        "success",
+        "the",
+        "tragic",
+        "was",
+        "what",
+        "williams",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "'Hook' cast: Tragic deaths, Hollywood success and career changes It has been 35 years since Hook brought Peter Pan back to the big screen. Steven Spielberg’s 1991 film was a huge hit, with Robin Williams, Dustin Hoffman, Julia Roberts and Maggie Smith among its stars. But what...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694945-hook-cast-tragic-deaths-hollywood-success-and-career-changes",
+          "published_at": "2026-12-13T14:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694945-hook-cast-tragic-deaths-hollywood-success-and-career-changes",
+        "publisher_url": "https://www.geo.tv/latest/694945-hook-cast-tragic-deaths-hollywood-success-and-career-changes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b5ff430797acface6d2a842",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T14:12:00+00:00",
+      "last_update": "2026-12-13T14:12:00+00:00",
+      "event": "Frankie Valli's rep shares update after singer's sudden hospitalisation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ambulance",
+        "angeles",
+        "being",
+        "cedars",
+        "center",
+        "december",
+        "denied",
+        "feeling",
+        "frankie",
+        "hospital",
+        "hospitalisation",
+        "icon",
+        "los",
+        "medical",
+        "music",
+        "old",
+        "over",
+        "recently",
+        "recovering",
+        "rep",
+        "reported",
+        "retirement",
+        "rumours",
+        "rushed",
+        "shares",
+        "sinai",
+        "singer",
+        "sudden",
+        "taken",
+        "the",
+        "thursday",
+        "tmz",
+        "unwell",
+        "update",
+        "valli",
+        "was",
+        "weekend",
+        "year"
+      ],
+      "source_excerpt": "The music icon recently denied retirement rumours Frankie Valli is recovering after being rushed to a hospital in Los Angeles over the weekend. The 92-year-old singer was taken by ambulance to Cedars-Sinai Medical Center on Thursday, December 12, after feeling unwell, TMZ reported....",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694955-frankie-vallis-rep-shares-update-after-singers-sudden-hospitalisation",
+          "published_at": "2026-12-13T14:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694955-frankie-vallis-rep-shares-update-after-singers-sudden-hospitalisation",
+        "publisher_url": "https://www.geo.tv/latest/694955-frankie-vallis-rep-shares-update-after-singers-sudden-hospitalisation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aab6fff7a5604ec95ebd89dd",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T14:06:00+00:00",
+      "last_update": "2026-12-13T14:06:00+00:00",
+      "event": "Nicole Scherzinger's grandfather passes away",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ago",
+        "away",
+        "been",
+        "difficult",
+        "dolls",
+        "emotional",
+        "fianc",
+        "following",
+        "for",
+        "from",
+        "going",
+        "grandfather",
+        "has",
+        "her",
+        "lost",
+        "month",
+        "nicole",
+        "passes",
+        "period",
+        "pussycat",
+        "reporte",
+        "scherzinger",
+        "split",
+        "star",
+        "the",
+        "thom",
+        "through",
+        "time",
+        "who"
+      ],
+      "source_excerpt": "Nicole Scherzinger's grandfather passes away It has been a difficult time for Nicole Scherzinger, who lost her grandfather a month ago. The Pussycat Dolls star, 48, has been going through an emotional period following her reporte split from her fiancé Thom...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694952-nicole-scherzingers-grandfather-passes-away",
+          "published_at": "2026-12-13T14:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694952-nicole-scherzingers-grandfather-passes-away",
+        "publisher_url": "https://www.geo.tv/latest/694952-nicole-scherzingers-grandfather-passes-away",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cd836b7c6c2056ca96fb8572",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:46:00+00:00",
+      "last_update": "2026-12-13T13:46:00+00:00",
+      "event": "Harry Styles takes fiancée Zoë Kravitz on musical date in Sydney",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "and",
+        "attending",
+        "date",
+        "direction",
+        "enjoyed",
+        "fianc",
+        "former",
+        "handel",
+        "harry",
+        "his",
+        "house",
+        "kravitz",
+        "musical",
+        "night",
+        "one",
+        "opera",
+        "performance",
+        "spotted",
+        "star",
+        "styles",
+        "sydney",
+        "takes",
+        "the",
+        "were"
+      ],
+      "source_excerpt": "Harry Styles takes fiancée Zoë Kravitz on musical date in Sydney Harry Styles and Zoë Kravitz enjoyed a musical date night at the Sydney Opera House. The former One Direction star and his alleged fiancée were spotted attending a performance of Handel's...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694949-harry-styles-takes-fiance-zo-kravitz-on-musical-date-in-sydney",
+          "published_at": "2026-12-13T13:46:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694949-harry-styles-takes-fiance-zo-kravitz-on-musical-date-in-sydney",
+        "publisher_url": "https://www.geo.tv/latest/694949-harry-styles-takes-fiance-zo-kravitz-on-musical-date-in-sydney",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1cb0e7db46d9ec60900769ab",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:24:00+00:00",
+      "last_update": "2026-12-13T13:24:00+00:00",
+      "event": "Elsa Pataky's latest appearance raises eyebrows amid separation rumours",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "appearance",
+        "appeared",
+        "been",
+        "chris",
+        "during",
+        "elsa",
+        "eyebrows",
+        "fast",
+        "five",
+        "has",
+        "have",
+        "hemsworth",
+        "her",
+        "latest",
+        "marriage",
+        "ongoing",
+        "outing",
+        "over",
+        "pataky",
+        "raises",
+        "response",
+        "rumours",
+        "separation",
+        "solo",
+        "speculation",
+        "spotted",
+        "star",
+        "subtle",
+        "surrounding",
+        "the",
+        "weekend"
+      ],
+      "source_excerpt": "Elsa Pataky's latest appearance raises eyebrows amid separation rumours Elsa Pataky appeared to have a subtle response to the ongoing speculation surrounding her marriage to Chris Hemsworth during her latest solo outing. Over the weekend, the Fast Five star has been spotted...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694944-elsa-patakys-latest-appearance-raises-eyebrows-amid-separation-rumours",
+          "published_at": "2026-12-13T13:24:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694944-elsa-patakys-latest-appearance-raises-eyebrows-amid-separation-rumours",
+        "publisher_url": "https://www.geo.tv/latest/694944-elsa-patakys-latest-appearance-raises-eyebrows-amid-separation-rumours",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04d40f0afb7cc28b9a1a1f2d",
+      "remembered_at": "2026-12-13T14:25:01.700087+00:00",
+      "event_date": "2026-12-13T13:08:00+00:00",
+      "last_update": "2026-12-13T13:08:00+00:00",
+      "event": "Lee Majors dies: 'Six Million Dollar Man' and 'The Fall Guy' star was 87",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1970s",
+        "actor",
+        "age",
+        "and",
+        "austin",
+        "away",
+        "best",
+        "december",
+        "dies",
+        "dollar",
+        "fall",
+        "fame",
+        "fiction",
+        "for",
+        "guy",
+        "has",
+        "his",
+        "known",
+        "lee",
+        "majors",
+        "man",
+        "million",
+        "passed",
+        "roles",
+        "rose",
+        "saturday",
+        "science",
+        "series",
+        "six",
+        "star",
+        "steve",
+        "the",
+        "was",
+        "wife"
+      ],
+      "source_excerpt": "Majors rose to fame as Steve Austin in the 1970s science fiction TV series, 'The Six Million Dollar Man' Lee Majors has passed away at the age of 87. The actor, best known for his roles in The Six Million Dollar Man and The Fall Guy, passed away on Saturday, December 12, his wife...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694946-lee-majors-dies-six-million-dollar-man-and-the-fall-guy-star-was-87",
+          "published_at": "2026-12-13T13:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694946-lee-majors-dies-six-million-dollar-man-and-the-fall-guy-star-was-87",
+        "publisher_url": "https://www.geo.tv/latest/694946-lee-majors-dies-six-million-dollar-man-and-the-fall-guy-star-was-87",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-13T01:02:04.623347+00:00"
+  "updated_at": "2026-12-13T14:25:01.700087+00:00"
 }

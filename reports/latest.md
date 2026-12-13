@@ -1,16 +1,15 @@
-# News Hub report - Sun 13 Dec, 06:02 AM PKT
+# News Hub report - Sun 13 Dec, 07:25 PM PKT
 
 ## Collection
-- New items this run: 119 | items in rolling pool: 119
-- Unique story clusters: 116 (duplicates merged: 3)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
-- Items per outlet: Dawn 69, Engadget 10, The Express Tribune 9, Al Jazeera 7, Dawn Latest 5, BBC 4, Geo News 3, Jang Urdu 2, GSMArena 2, The News International 1, AP News 1, TechCrunch 1
+- New items this run: 224 | items in rolling pool: 224
+- Unique story clusters: 206 (duplicates merged: 18)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Geo News 23, samaa tv 13, Al Jazeera 11, ProPakistani 9, Engadget 6, Pakistan Today 6, The News International 5, ARY News 5, Dawn 4, Dawn Latest 4, Jang Urdu 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | https://www.youtube.com/watch?v=mylCU2nyg8k
-- Adeel Raja: MARYAM NAWAZ’S SCOOTER SCHEME BACKFIRES? | https://www.youtube.com/watch?v=1yvYSKx9n4s
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION COMMITTEE & GANDAPUR | https://www.youtube.com/watch?v=JrcGzuAK_4Q
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,170 +25,139 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 109/120 | empty: 5 | failed: 6 | malformed/partial: 6
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express Urdu | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PTI Opposition Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Sindh Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: CNN India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Como Edge Bologna 2-1 to Keep Unbeaten Home Record and Pressure Top Four  [NORMAL]
-- Poster: کومو کی بولوگنا کیخلاف شاندار واپسی، ہوم گراؤنڈ پر ناقابلِ شکست ریکارڈ برقرار / Como Edge Bologna 2-1 to Retain Unbeaten Home Record | category sports
-- Alternative headline: Como Stage Second-Half Comeback to Defeat Bologna and Move Closer to Serie A Summit
+### Iran's foreign minister visits Libya for the first time in 15 years  [NORMAL]
+- Poster: ایران کے وزیر خارجہ کا پندره سال میں پہلا دورہ لیبیا / Iran FM in Libya for first visit in 15 years | category politics
+- Alternative headline: Libya welcomes Iranian foreign minister in historic visit after 15 years
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2050909/como-close-in-on-serie-a-leaders-with-comeback-win-over-bologna | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2050909/como-close-in-on-serie-a-leaders-with-comeback-win-over-bologna
-- Supporting coverage: Dawn Latest
-- Keywords: Como, Serie A, Bologna, Cesc Fabregas, Lewis Ferguson | hashtags: #SerieA #Como #Football #Bologna #Fabregas
-- Scheduled: Sun 13 Dec, 06:02 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5
+- Supporting coverage: Dawn, ARY News
+- Keywords: Iran foreign minister Libya visit, Iran Libya relations, foreign minister, Tripoli, diplomatic visit | hashtags: #Iran #Libya #ForeignMinister #Diplomacy
+- Scheduled: Sun 13 Dec, 07:25 PM PKT
 - Caption:
 ```
-Como staged an impressive second-half fightback to beat Bologna 2-1, maintaining their unbeaten home run in Serie A this season.
+Iran's foreign minister has arrived in Libya, marking the first high-level diplomatic visit between the two countries in 15 years.
 
-Como rallied from a goal down to beat Bologna 2-1 in Serie A on Saturday. Second-half goals from Jacobo Ramon and Alex Valle cancelled out Lewis Ferguson's first-half opener, leaving Cesc Fabregas’s side fifth on 32 points.
+Iran's foreign minister has arrived in Libya for an official visit, marking the first such diplomatic trip between the two nations in 15 years. The visit highlights evolving diplomatic engagements and regional outreach by Tehran.
 
-کومو نے شاندار واپسی کرتے ہوئے بولونیا کو دو کے مقابلے میں ایک گول سے شکست دے دی۔ جیکوبو رامون اور الیکس ویلے کے گولز کی بدولت سیسک فابریگاس کی ٹیم فتح یاب ہو کر 32 پوائنٹس کے ساتھ پانچویں پوزیشن پر پہنچ گئی۔
+ایران کے وزیر خارجہ نے لیبیا کا سرکاری دورہ کیا ہے، جو پندره سال کے طویل عرصے میں دونوں ممالک کے درمیان پہلا اعلیٰ سطح کا سفارتی دورہ ہے۔
 
-First reported by Dawn Latest
+First reported by Dawn.
 
-#SerieA #Como #Football #Bologna #Fabregas
+#Iran #Libya #ForeignMinister #Diplomacy
 ```
 
-### Dawn Publishes Editorial Cartoon for December 13, 2026  [NORMAL]
-- Poster: روزنامہ ڈان کا 13 دسمبر 2026 کا ادارتی کارٹون شائع / Dawn Publishes Daily Editorial Cartoon for December 13 | category lifestyle
-- Alternative headline: Dawn Features Daily Satirical Cartoon in December 13 Edition
+### Dar and Egyptian FM discuss regional developments and cooperation  [NORMAL]
+- Poster: اسحاق ڈار اور مصری وزیر خارجہ کی علاقائی صورتحال پر گفتگو / Dar, Egyptian FM discuss regional developments | category politics
+- Alternative headline: Foreign Minister Dar holds talks with Egyptian counterpart on regional issues
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFBjbm9NYnNTd0xiOTcwUWlnSzQ2MUdnM0w4aHR1SDZGYkRZbnk1S3J0S1ROTnZIaE41TUxkeHFCSjFjYmVVRWhOVldheWJBN0hYTEZpU1o0ZFhaUzlINHRST0RLMDJucGpZNkE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFBjbm9NYnNTd0xiOTcwUWlnSzQ2MUdnM0w4aHR1SDZGYkRZbnk1S3J0S1ROTnZIaE41TUxkeHFCSjFjYmVVRWhOVldheWJBN0hYTEZpU1o0ZFhaUzlINHRST0RLMDJucGpZNkE?oc=5
-- Supporting coverage: Dawn, The Express Tribune
-- Keywords: Dawn Cartoon, Editorial Cartoon, Dawn Newspaper, Daily Cartoon | hashtags: #Dawn #EditorialCartoon #PakistanNews
-- Scheduled: Sun 13 Dec, 06:12 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5
+- Supporting coverage: samaa tv, Pakistan Today
+- Keywords: Ishaq Dar Egyptian FM, Pakistan Egypt relations, foreign minister, regional developments | hashtags: #IshaqDar #Egypt #Pakistan #ForeignOffice
+- Scheduled: Sun 13 Dec, 07:35 PM PKT
 - Caption:
 ```
-Dawn has featured its regular satirical cartoon in the print and digital editions of December 13, 2026.
+Pakistan's foreign leadership and Egypt's foreign minister have held discussions focusing on evolving regional developments and bilateral ties.
 
-Dawn published its daily editorial cartoon for December 13, 2026, offering satirical commentary on current affairs. The drawing was featured across the newspaper's print and digital editions.
+Foreign Minister Ishaq Dar and his Egyptian counterpart held a detailed meeting to discuss key regional developments, bilateral cooperation, and matters of mutual interest.
 
-روزنامہ ڈان نے 13 دسمبر 2026 کی اشاعت میں اپنا روایتی ادارتی کارٹون شائع کیا ہے، جس میں حالاتِ حاضرہ پر طنزیہ انداز میں تبصرہ پیش کیا جاتا ہے۔
+وزیر خارجہ اسحاق ڈار اور مصری ہم منصب نے علاقائی صورتحال اور دو طرفہ تعاون کے امور پر تفصیلی تبادلہ خیال کیا۔
 
-First reported by Dawn
+First reported by samaa tv.
 
-#Dawn #EditorialCartoon #PakistanNews
+#IshaqDar #Egypt #Pakistan #ForeignOffice
 ```
 
-### Rawalpindi Education Board Extends Matriculation Exam Admission Deadline  [NORMAL]
-- Poster: راولپنڈی تعلیمی بورڈ: میٹرک داخلہ فارم جمع کرانے کی تاریخ میں توسیع / Rawalpindi Board Extends Matric Admission Deadline | category other
-- Alternative headline: Rawalpindi Board Announces Extension for Matric Exam Admission Submission
+### Indonesian military helicopter crash leaves six dead and one injured  [NORMAL]
+- Poster: انڈونیشیا میں فوجی ہیلی کاپٹر حادثہ، 6 اہلکار جاں بحق / Indonesia military helicopter crash kills six | category disaster
+- Alternative headline: Six killed in military helicopter crash in Indonesia
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlSS2c4VjRHR3FHUFVJWXY5a0VIQkpzZlUzaGx2aXI2b0YwcUo0T19DM0dBMFVwT3dUSE9ITVkzcXV5cUdnc0NmNGc3dVZtbjhMNEJjQm11ZkZ2QWZQZC1vUlFYaEVfWFBtelRLR0w0NXlhQjFkWFNvMUdPZGJiNWdsTmlabjkwTG1GZC1R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlSS2c4VjRHR3FHUFVJWXY5a0VIQkpzZlUzaGx2aXI2b0YwcUo0T19DM0dBMFVwT3dUSE9ITVkzcXV5cUdnc0NmNGc3dVZtbjhMNEJjQm11ZkZ2QWZQZC1vUlFYaEVfWFBtelRLR0w0NXlhQjFkWFNvMUdPZGJiNWdsTmlabjkwTG1GZC1R?oc=5
-- Supporting coverage: Dawn
-- Keywords: Rawalpindi Board, Matric Admission, BISE Rawalpindi, Exam Deadline, Education | hashtags: #RawalpindiBoard #MatricExams #EducationNews #Pakistan
-- Scheduled: Sun 13 Dec, 06:22 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Indonesia helicopter crash, military helicopter, crash casualties, Indonesia military | hashtags: #Indonesia #HelicopterCrash #BreakingNews #Military
+- Scheduled: Sun 13 Dec, 07:45 PM PKT
 - Caption:
 ```
-The Rawalpindi Board has announced an extension in the registration deadline for upcoming matriculation examinations.
+A tragic military helicopter crash in Indonesia has resulted in the deaths of six people, with another individual sustaining injuries.
 
-The Board of Intermediate and Secondary Education Rawalpindi has extended the admission deadline for matriculation examinations. The relief enables regular and private candidates additional time to finalize and submit their examination registration forms.
+A military helicopter crash in Indonesia has claimed the lives of six people, while leaving at least one other person injured. Authorities have launched an investigation into the cause of the fatal incident.
 
-راولپنڈی تعلیمی بورڈ نے میٹرک امتحانات کے داخلہ فارم جمع کرانے کی آخری تاریخ میں توسیع کا اعلان کر دیا ہے، جس سے طلبہ کو اضافی مہلت مل گئی ہے۔
+انڈونیشیا میں ایک فوجی ہیلی کاپٹر کے حادثے میں چھ افراد جاں بحق اور ایک زخمی ہو گیا ہے۔ حکام نے واقعے کی تحقیقات شروع کر دی ہیں۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#RawalpindiBoard #MatricExams #EducationNews #Pakistan
+#Indonesia #HelicopterCrash #BreakingNews #Military
 ```
 
-### Pakistan Commits to Increasing National Health Spending by 2030  [NORMAL]
-- Poster: پاکستان کا 2030 تک شعبہ صحت کے بجٹ میں نمایاں اضافے کا عزم / Pakistan Pledges Higher Health Spending by 2030 | category health
-- Alternative headline: Pakistan Formally Pledges Substantial Increase in Healthcare Budget by 2030
+### Naqvi casts doubt on Asian Cricket Council's future existence  [NORMAL]
+- Poster: اے سی سی کا وجود اسی وقت ہونا چاہیے جب وہ مقصد پورا کرے: محسن نقوی / ACC should only exist if it serves a purpose: Naqvi | category sports
+- Alternative headline: ACC must serve a clear purpose or cease to exist, says Naqvi
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtZSkhvVjRGSU15Z0FnUTVfN3p2SWY3ZkV4X0ZHVHlTR3VfT2ZpTEFVWXNXc0twNkNvUHh1UnJiZ2RlTEladWJMcVFHYXV1WXFmekdiUmJpLVRhV2FHeWNWVHExY3ZnZTNXQWp1YmduaVY2V0FJeWoydnNsRlN2VmJLQUU0ZDcw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtZSkhvVjRGSU15Z0FnUTVfN3p2SWY3ZkV4X0ZHVHlTR3VfT2ZpTEFVWXNXc0twNkNvUHh1UnJiZ2RlTEladWJMcVFHYXV1WXFmekdiUmJpLVRhV2FHeWNWVHExY3ZnZTNXQWp1YmduaVY2V0FJeWoydnNsRlN2VmJLQUU0ZDcw?oc=5
-- Supporting coverage: Dawn
-- Keywords: Health Spending, Pakistan Healthcare, Healthcare Budget, Public Health, 2030 Target | hashtags: #HealthSector #PakistanHealth #PublicHealth #Healthcare
-- Scheduled: Sun 13 Dec, 06:32 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Mohsin Naqvi ACC future, Asian Cricket Council, PCB Chairman, cricket administration | hashtags: #MohsinNaqvi #ACC #PCB #Cricket
+- Scheduled: Sun 13 Dec, 07:55 PM PKT
 - Caption:
 ```
-Pakistan has pledged to scale up its national health expenditures significantly over the coming years leading up to 2030.
+PCB Chairman Mohsin Naqvi has questioned the viability and future of the Asian Cricket Council, stating it must genuinely serve its purpose.
 
-Pakistan has formally pledged to boost national health expenditures by 2030. The commitment aims to improve essential medical infrastructure, expand public healthcare services, and deliver enhanced health outcomes for citizens nationwide.
+Pakistan Cricket Board chief Mohsin Naqvi has openly cast doubt on the future relevance of the Asian Cricket Council, asserting that the organization should only continue to exist if it actively serves a meaningful purpose for member nations.
 
-پاکستان نے 2030 تک شعبہ صحت کے لیے مختص فنڈز میں اضافے کا باضابطہ عزم ظاہر کیا ہے، تاکہ بنیادی طبی سہولیات اور عوامی صحت کی خدمات کو بہتر بنایا جا سکے۔
+چیئرمین پی سی بی محسن نقوی نے ایشین کرکٹ کونسل (اے سی سی) کے مستقبل پر سوالات اٹھاتے ہوئے کہا ہے کہ اس ادارے کو اسی صورت میں قائم رہنا چاہیے جب یہ اپنا مقصد مؤثر طریقے سے پورا کرے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#HealthSector #PakistanHealth #PublicHealth #Healthcare
+#MohsinNaqvi #ACC #PCB #Cricket
 ```
 
-### Pakistan and Japan Agree to Broaden Bilateral Health Sector Cooperation  [NORMAL]
-- Poster: پاکستان اور جاپان کا شعبہ صحت میں باہمی تعاون بڑھانے پر اتفاق / Pakistan, Japan to Expand Health Sector Cooperation | category health
-- Alternative headline: Pakistan, Japan Agree to Expand Bilateral Ties in Healthcare Sector
+### One killed, another injured in Karachi scrap market shooting by fake cops  [NORMAL]
+- Poster: کراچی: کباڑی مارکیٹ میں پولیس وردی ملبوس افراد کی فائرنگ سے ایک نوجوان جاں بحق / Karachi scrap market shooting kills one | category crime
+- Alternative headline: Man killed in Karachi market shooting involving men in police uniforms
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxObHBiY0RxcGFpcFBEanZrczZGSEkwZUpYdml6anJ2dlN3ZHNQbVNEU3MwRFktX2pJaGg4d3RXbjVfcUpCZmFGOUE1X2xvcXlpd2hMOVViSEFoS2oxOEQ2ckxXZWQtX2JoeHh2M0FDMEFjclZaNDFRQm96cG15R3V4YkRaODJDVUVadzdUdU5nUlM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxObHBiY0RxcGFpcFBEanZrczZGSEkwZUpYdml6anJ2dlN3ZHNQbVNEU3MwRFktX2pJaGg4d3RXbjVfcUpCZmFGOUE1X2xvcXlpd2hMOVViSEFoS2oxOEQ2ckxXZWQtX2JoeHh2M0FDMEFjclZaNDFRQm96cG15R3V4YkRaODJDVUVadzdUdU5nUlM?oc=5
-- Supporting coverage: Dawn
-- Keywords: Pakistan Japan Health, Healthcare Cooperation, Bilateral Ties, Medical Sector, Japan Pakistan | hashtags: #PakistanJapan #Healthcare #BilateralTies #HealthCooperation
-- Scheduled: Sun 13 Dec, 06:42 AM PKT
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1641675 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1641675
+- Supporting coverage: Jang Urdu, UrduPoint
+- Keywords: Karachi scrap market shooting, Federal B Area Karachi, fake police shooting, Karachi crime | hashtags: #Karachi #CrimeNews #BreakingNews #SindhPolice
+- Scheduled: Sun 13 Dec, 08:05 PM PKT
 - Caption:
 ```
-Pakistan and Japan have reached an understanding to deepen bilateral collaboration across healthcare systems and medical support initiatives.
+A young man was killed and another injured when men dressed in police uniforms opened fire following a dispute at a Karachi scrap market.
 
-Pakistan and Japan have agreed to expand bilateral cooperation in the healthcare sector. The collaboration focuses on mutual support, technical expertise, and enhancing institutional capacity to improve healthcare delivery across Pakistan.
+A dispute over copper at a scrap market in Federal B Area Block 9, Karachi, turned deadly when six men dressed in police uniforms opened fire. The incident resulted in the death of one youth and injuries to another, prompting a police investigation.
 
-پاکستان اور جاپان نے صحت کے شعبے میں دوطرفہ تعاون کو وسعت دینے پر اتفاق کیا ہے، جس کا مقصد طبی نظام میں بہتری اور باہمی معاونت کو فروغ دینا ہے۔
+کراچی کے علاقے فیڈرل بی ایریا میں کباڑی مارکیٹ میں تانبا اٹھانے کے تنازع پر پولیس وردی میں ملبوس افراد کی فائرنگ سے ایک نوجوان جاں بحق اور دوسرا زخمی ہو گیا۔ پولیس واقعے کی تحقیقات کر رہی ہے۔
 
-First reported by Dawn
+First reported by Jang Urdu.
 
-#PakistanJapan #Healthcare #BilateralTies #HealthCooperation
+#Karachi #CrimeNews #BreakingNews #SindhPolice
 ```
 
-### Punjab Chief Minister Irked Over Governor's Nominees for Aitchison Board  [NORMAL]
-- Poster: ایچیسن کالج بورڈ: گورنر کی نامزد کردہ فہرست پر وزیر اعلیٰ پنجاب کی برہمی / Punjab CM Expresses Ire Over Governor's Aitchison Board List | category politics
-- Alternative headline: Governor's Unilateral List for Aitchison College Board Provokes Punjab CM's Ire
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVdhSzM5cXlqb1FYS3dpVHZ5Z2ZIOEhHZ1NkTjYtMEdVZVhVVVpsWVhrWjNvWE50aGxwNFBpdm93MlRlN0RTWkFwWThsVXM0c19JSHBsejlENUJCa0JMUmtocUx0OXdRN2Z4bi14S2J3U3ZEbHpqbkRValVzc2U5WHNISG5LQURuenR4ZEx1NEp4b1FPWXhVb3NaMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVdhSzM5cXlqb1FYS3dpVHZ5Z2ZIOEhHZ1NkTjYtMEdVZVhVVVpsWVhrWjNvWE50aGxwNFBpdm93MlRlN0RTWkFwWThsVXM0c19JSHBsejlENUJCa0JMUmtocUx0OXdRN2Z4bi14S2J3U3ZEbHpqbkRValVzc2U5WHNISG5LQURuenR4ZEx1NEp4b1FPWXhVb3NaMA?oc=5
-- Supporting coverage: Dawn
-- Keywords: Aitchison College Board, Punjab Governor, Punjab CM, Aitchison College, Administrative Friction | hashtags: #PunjabPolitics #AitchisonCollege #PunjabCM #Governance
-- Scheduled: Sun 13 Dec, 06:52 AM PKT
-- Caption:
-```
-A dispute has emerged between the Punjab Chief Minister and the Governor regarding appointments to the Aitchison College Board of Governors.
-
-Tensions have surfaced between the Punjab Chief Minister and the provincial Governor after the latter proposed his own list of nominees for the Aitchison College Board of Governors, sparking sharp administrative and political friction.
-
-ایچیسن کالج کے بورڈ آف گورنرز کے لیے گورنر پنجاب کی جانب سے مبینہ طور پر اپنی فہرست تجویز کرنے پر وزیر اعلیٰ پنجاب نے شدید برہمی کا اظہار کیا ہے۔
-
-First reported by Dawn
-
-#PunjabPolitics #AitchisonCollege #PunjabCM #Governance
-```
-
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -305,18 +273,31 @@ First reported by Dawn
 - [published] promo | [YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURV | Fri 11 Dec, 06:43 AM PKT
 - [published] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
 - [published] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
-- [queued] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
+- [published] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
 - [queued] promo | [YouTube] MARYAM NAWAZ’S SCOOTER SCHEME BACKFIRES? | Sun 13 Dec, 06:02 AM PKT
-- [queued] normal | Como Edge Bologna 2-1 to Keep Unbeaten Home Record and Pressure Top Fo | Sun 13 Dec, 06:02 AM PKT
-- [queued] normal | Dawn Publishes Editorial Cartoon for December 13, 2026 | Sun 13 Dec, 06:12 AM PKT
-- [queued] normal | Rawalpindi Education Board Extends Matriculation Exam Admission Deadli | Sun 13 Dec, 06:22 AM PKT
-- [queued] normal | Pakistan Commits to Increasing National Health Spending by 2030 | Sun 13 Dec, 06:32 AM PKT
-- [queued] normal | Pakistan and Japan Agree to Broaden Bilateral Health Sector Cooperatio | Sun 13 Dec, 06:42 AM PKT
-- [queued] normal | Punjab Chief Minister Irked Over Governor's Nominees for Aitchison Boa | Sun 13 Dec, 06:52 AM PKT
+- [queued] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
+- [queued] normal | Iran's foreign minister visits Libya for the first time in 15 years | Sun 13 Dec, 07:25 PM PKT
+- [queued] normal | Dar and Egyptian FM discuss regional developments and cooperation | Sun 13 Dec, 07:35 PM PKT
+- [queued] normal | Indonesian military helicopter crash leaves six dead and one injured | Sun 13 Dec, 07:45 PM PKT
+- [queued] normal | Naqvi casts doubt on Asian Cricket Council's future existence | Sun 13 Dec, 07:55 PM PKT
+- [queued] normal | One killed, another injured in Karachi scrap market shooting by fake c | Sun 13 Dec, 08:05 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE IS PTI?'.
+- Published '[YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT!'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 6229 | output tokens: 3246
-- Errors: 0
+- Calls: 6 | prompt tokens: 6828 | output tokens: 3063
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
