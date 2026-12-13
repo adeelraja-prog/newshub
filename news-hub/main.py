@@ -2576,9 +2576,21 @@ def main():
         ok = publish_one(queue, state, item, t0)
         publish_ok = bool(ok)
         info["publish_note"] = f"Published '{item['headline']}'." if ok else "Publishing failed; item retained or quarantined for safe review."
-    if DRY_RUN:  # draw posters for what was queued so they can be inspected
-        for it in info["queued_now"]:
-            make_poster(it, "dryrun")
+    if DRY_RUN:
+        # Build a review gallery from the current approved news queue, not only
+        # stories added during this run. Never render YouTube/social-link items.
+        preview_items = [
+            it for it in queue.get("items", [])
+            if it.get("status") == "queued"
+            and it.get("type") not in ("youtube", "social_link")
+            and isinstance(it.get("poster"), dict)
+        ][:QUEUE_CAP]
+        for it in preview_items:
+            try:
+                preview_path = make_poster(it, f"preview-{it.get('qid', 'story')}")
+                print(f"[poster-preview] generated {preview_path} | {str(it.get('headline') or '')[:100]}")
+            except Exception as preview_error:
+                print(f"[poster-preview] FAILED for {it.get('qid')}: {preview_error}")
 
     info["youtube"] = youtube_info
     info["social"] = social_info
