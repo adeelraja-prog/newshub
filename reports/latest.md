@@ -1,15 +1,16 @@
-# News Hub report - Sat 12 Dec, 01:50 PM PKT
+# News Hub report - Sun 13 Dec, 06:02 AM PKT
 
 ## Collection
-- New items this run: 269 | items in rolling pool: 269
-- Unique story clusters: 225 (duplicates merged: 44)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 100, Geo News 19, ARY News 16, Wired 16, TechJuice 14, Al Jazeera 13, ProPakistani 10, Profit by Pakistan Today 8, The Express Tribune 6, Jang Urdu 6, Investify 6, Dunya News 5
+- New items this run: 119 | items in rolling pool: 119
+- Unique story clusters: 116 (duplicates merged: 3)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
+- Items per outlet: Dawn 69, Engadget 10, The Express Tribune 9, Al Jazeera 7, Dawn Latest 5, BBC 4, Geo News 3, Jang Urdu 2, GSMArena 2, The News International 1, AP News 1, TechCrunch 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE IS PTI? | https://www.youtube.com/watch?v=Ijv_SGyqy0s
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | https://www.youtube.com/watch?v=mylCU2nyg8k
+- Adeel Raja: MARYAM NAWAZ’S SCOOTER SCHEME BACKFIRES? | https://www.youtube.com/watch?v=1yvYSKx9n4s
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,159 +26,167 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 109/120 | empty: 5 | failed: 6 | malformed/partial: 6
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express Urdu | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PTI Opposition Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Sindh Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: CNN India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US Senate passes bill to avert government shutdown, sending to Trump  [NORMAL]
-- Poster: امریکی سینیٹ نے شٹ ڈاؤن سے بچنے کے لیے بل منظور کر لیا / US Senate passes bill to avert government shutdown | category us_politics
-- Alternative headline: US Senate passes stopgap funding bill to prevent government shutdown
+### Como Edge Bologna 2-1 to Keep Unbeaten Home Record and Pressure Top Four  [NORMAL]
+- Poster: کومو کی بولوگنا کیخلاف شاندار واپسی، ہوم گراؤنڈ پر ناقابلِ شکست ریکارڈ برقرار / Como Edge Bologna 2-1 to Retain Unbeaten Home Record | category sports
+- Alternative headline: Como Stage Second-Half Comeback to Defeat Bologna and Move Closer to Serie A Summit
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzN2cm9TVmxxZmoyb3VwMkYwRDktSVFpWnowY3pfR081QzN2ZjRtT0dUZGRYRVU5WFhabWc4dldKQzFrWjJaWU9hbkRsVVQwOHV3M2V2WWVvODBWb0JhUThRWTdTQXN0YVVmcmwyZE1wUk9ZV0xGZDRyVVozeGRhQThqbTNMdUFvVUNOeFlOMUpGYXNORS1NN0tfVHMyZ2NVWWJNa2phcUFOT3PSAbMBQVVfeXFMUEx2dU9sYUdmVVBObWQxM2dUOUtQV3hOdnJjX2R3QTJ2VVVxZUlTRm1hbHMwQ3BYLS1kRUlQNFBSSklTcmlqYWpBc2ZxQWtCMnRhc1BlbFJYSnJpbDJ3cHdDbW1FdWJZaXZxa0xBM1FyMjdTT2dYMXVXQTVUWXh0U0ZBLXZ5c2xYSi1uREdDeDJ1OS1vT2FNUi1xemxWSlRoVzkzX2hsUUlLLXdUdmItWHBrWkU?oc=5
-- Supporting coverage: The Express Tribune, Al Jazeera
-- Keywords: US government shutdown, US Senate, funding bill, Trump, legislation, stopgap measure | hashtags: #USSenate #GovernmentShutdown #USPolitics #BreakingNews #Trump
-- Scheduled: Sat 12 Dec, 01:50 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2050909/como-close-in-on-serie-a-leaders-with-comeback-win-over-bologna | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2050909/como-close-in-on-serie-a-leaders-with-comeback-win-over-bologna
+- Supporting coverage: Dawn Latest
+- Keywords: Como, Serie A, Bologna, Cesc Fabregas, Lewis Ferguson | hashtags: #SerieA #Como #Football #Bologna #Fabregas
+- Scheduled: Sun 13 Dec, 06:02 AM PKT
 - Caption:
 ```
-The US Senate has successfully passed a critical bill designed to avert a government shutdown, sending the legislation onward to President Trump.
+Como staged an impressive second-half fightback to beat Bologna 2-1, maintaining their unbeaten home run in Serie A this season.
 
-The US Senate has passed a legislative bill aimed at averting a federal government shutdown, forwarding the measure to President Trump for final enactment. The stopgap funding measure ensures continuous federal operations as lawmakers work to secure long-term budget agreements.
+Como rallied from a goal down to beat Bologna 2-1 in Serie A on Saturday. Second-half goals from Jacobo Ramon and Alex Valle cancelled out Lewis Ferguson's first-half opener, leaving Cesc Fabregas’s side fifth on 32 points.
 
-امریکی سینیٹ نے وفاقی حکومت کے شٹ ڈاؤن سے بچنے کے لیے ایک بل منظور کر لیا ہے، جسے توثیق کے لیے صدر ٹرمپ کو بھیج دیا گیا ہے۔ اس قانون سازی کا مقصد طویل مدتی بجٹ سمجھوتوں پر کام کے دوران سرکاری اداروں کے امور کو جاری رکھنا ہے۔
+کومو نے شاندار واپسی کرتے ہوئے بولونیا کو دو کے مقابلے میں ایک گول سے شکست دے دی۔ جیکوبو رامون اور الیکس ویلے کے گولز کی بدولت سیسک فابریگاس کی ٹیم فتح یاب ہو کر 32 پوائنٹس کے ساتھ پانچویں پوزیشن پر پہنچ گئی۔
 
-First reported by The Express Tribune; also reported by Al Jazeera.
+First reported by Dawn Latest
 
-#USSenate #GovernmentShutdown #USPolitics #BreakingNews #Trump
+#SerieA #Como #Football #Bologna #Fabregas
 ```
 
-### Overseas Pakistanis to get passport and visa services online from Jan 1  [NORMAL]
-- Poster: بیرون ملک مقیم پاکستانیوں کے لیے یکم جنوری سے پاسپورٹ اور ویزا خدمات آن لائن ہوں گی / Online passport and visa services for overseas Pakistanis from Jan 1 | category other
-- Alternative headline: Naqvi announces online passport and visa services for overseas Pakistanis
+### Dawn Publishes Editorial Cartoon for December 13, 2026  [NORMAL]
+- Poster: روزنامہ ڈان کا 13 دسمبر 2026 کا ادارتی کارٹون شائع / Dawn Publishes Daily Editorial Cartoon for December 13 | category lifestyle
+- Alternative headline: Dawn Features Daily Satirical Cartoon in December 13 Edition
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/overseas-pakistanis-to-get-passport-nicop-visa-services-on-pakid-from-january-1
-- Supporting coverage: ARY News, The Express Tribune, Geo News, Geo News
-- Keywords: PakID mobile application, overseas Pakistanis, Mohsin Naqvi, passport services, NICOP, visa services | hashtags: #OverseasPakistanis #PakID #MohsinNaqvi #DigitalPakistan #PassportServices
-- Scheduled: Sat 12 Dec, 02:00 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFBjbm9NYnNTd0xiOTcwUWlnSzQ2MUdnM0w4aHR1SDZGYkRZbnk1S3J0S1ROTnZIaE41TUxkeHFCSjFjYmVVRWhOVldheWJBN0hYTEZpU1o0ZFhaUzlINHRST0RLMDJucGpZNkE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFBjbm9NYnNTd0xiOTcwUWlnSzQ2MUdnM0w4aHR1SDZGYkRZbnk1S3J0S1ROTnZIaE41TUxkeHFCSjFjYmVVRWhOVldheWJBN0hYTEZpU1o0ZFhaUzlINHRST0RLMDJucGpZNkE?oc=5
+- Supporting coverage: Dawn, The Express Tribune
+- Keywords: Dawn Cartoon, Editorial Cartoon, Dawn Newspaper, Daily Cartoon | hashtags: #Dawn #EditorialCartoon #PakistanNews
+- Scheduled: Sun 13 Dec, 06:12 AM PKT
 - Caption:
 ```
-Federal Interior Minister Mohsin Naqvi announced that overseas Pakistanis can access passport, NICOP, and visa services online via PakID from January 1.
+Dawn has featured its regular satirical cartoon in the print and digital editions of December 13, 2026.
 
-Federal Interior Minister Mohsin Naqvi announced that overseas Pakistanis will receive online access to passport, NICOP, and visa services through the PakID mobile application starting January 1. The initiative aims to eliminate long queues, unnecessary paperwork, and embassy visits.
+Dawn published its daily editorial cartoon for December 13, 2026, offering satirical commentary on current affairs. The drawing was featured across the newspaper's print and digital editions.
 
-وفاقی وزیر داخلہ محسن نقوی نے اعلان کیا ہے کہ یکم جنوری سے بیرون ملک مقیم پاکستانیوں کو پاسپورٹ، نائیکوپ اور ویزا کی سہولیات پاک آئی ڈی موبائل ایپ کے ذریعے آن لائن فراہم کی جائیں گی۔ اس اقدام کا مقصد سفارتخانوں میں لمبی قطاروں اور کاغذی کارروائی کا خاتمہ کرنا ہے۔
+روزنامہ ڈان نے 13 دسمبر 2026 کی اشاعت میں اپنا روایتی ادارتی کارٹون شائع کیا ہے، جس میں حالاتِ حاضرہ پر طنزیہ انداز میں تبصرہ پیش کیا جاتا ہے۔
 
-First reported by ARY News; also reported by Geo News and The Express Tribune.
+First reported by Dawn
 
-#OverseasPakistanis #PakID #MohsinNaqvi #DigitalPakistan #PassportServices
+#Dawn #EditorialCartoon #PakistanNews
 ```
 
-### Palestinian basketball player among 10 killed in Israeli strikes in Gaza  [NORMAL]
-- Poster: غزہ میں اسرائیلی حملوں کے دوران فلسطینی باسکٹ بال کھلاڑی سمیت 10 افراد شہید / Palestinian basketball player killed in Israeli strikes in Gaza | category sports
-- Alternative headline: Palestinian basketball player Musa killed in Israeli attack on Gaza
+### Rawalpindi Education Board Extends Matriculation Exam Admission Deadline  [NORMAL]
+- Poster: راولپنڈی تعلیمی بورڈ: میٹرک داخلہ فارم جمع کرانے کی تاریخ میں توسیع / Rawalpindi Board Extends Matric Admission Deadline | category other
+- Alternative headline: Rawalpindi Board Announces Extension for Matric Exam Admission Submission
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza
-- Supporting coverage: Al Jazeera, ARY News
-- Keywords: Gaza airstrikes, Palestinian basketball player, Musa Khaled Musa, Israel, Gaza Strip, Palestine Olympic Committee | hashtags: #Gaza #Palestine #GazaAirstrikes #SportsNews #BreakingNews
-- Scheduled: Sat 12 Dec, 02:10 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlSS2c4VjRHR3FHUFVJWXY5a0VIQkpzZlUzaGx2aXI2b0YwcUo0T19DM0dBMFVwT3dUSE9ITVkzcXV5cUdnc0NmNGc3dVZtbjhMNEJjQm11ZkZ2QWZQZC1vUlFYaEVfWFBtelRLR0w0NXlhQjFkWFNvMUdPZGJiNWdsTmlabjkwTG1GZC1R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlSS2c4VjRHR3FHUFVJWXY5a0VIQkpzZlUzaGx2aXI2b0YwcUo0T19DM0dBMFVwT3dUSE9ITVkzcXV5cUdnc0NmNGc3dVZtbjhMNEJjQm11ZkZ2QWZQZC1vUlFYaEVfWFBtelRLR0w0NXlhQjFkWFNvMUdPZGJiNWdsTmlabjkwTG1GZC1R?oc=5
+- Supporting coverage: Dawn
+- Keywords: Rawalpindi Board, Matric Admission, BISE Rawalpindi, Exam Deadline, Education | hashtags: #RawalpindiBoard #MatricExams #EducationNews #Pakistan
+- Scheduled: Sun 13 Dec, 06:22 AM PKT
 - Caption:
 ```
-Israeli airstrikes across the Gaza Strip killed at least 10 people, including local national basketball player Musa Khaled Musa.
+The Rawalpindi Board has announced an extension in the registration deadline for upcoming matriculation examinations.
 
-Israeli airstrikes across the Gaza Strip have killed at least 10 people, including Palestinian national basketball player Musa Khaled Musa. His death raises the toll of slain Palestinian sports and youth movement members to 1,023 since the conflict began, according to the Palestine Olympic Committee.
+The Board of Intermediate and Secondary Education Rawalpindi has extended the admission deadline for matriculation examinations. The relief enables regular and private candidates additional time to finalize and submit their examination registration forms.
 
-غزہ کی پٹی پر اسرائیلی فضائی حملوں میں فلسطینی باسکٹ بال کے قومی کھلاڑی موسیٰ خالد موسیٰ سمیت کم از کم 10 افراد جاں بحق ہو گئے۔ فلسطین اولمپک کمیٹی کے مطابق اس ہلاکت کے ساتھ ہی تنازع کے آغاز سے اب تک شہید ہونے والے کھیلوں اور نوجوانوں کے اراکین کی تعداد 1,023 ہو گئی ہے۔
+راولپنڈی تعلیمی بورڈ نے میٹرک امتحانات کے داخلہ فارم جمع کرانے کی آخری تاریخ میں توسیع کا اعلان کر دیا ہے، جس سے طلبہ کو اضافی مہلت مل گئی ہے۔
 
-First reported by ARY News; also reported by Al Jazeera and Reuters.
+First reported by Dawn
 
-#Gaza #Palestine #GazaAirstrikes #SportsNews #BreakingNews
+#RawalpindiBoard #MatricExams #EducationNews #Pakistan
 ```
 
-### Policeman guarding polio vaccination team martyred in KP's Bajaur  [NORMAL]
-- Poster: باجوڑ میں پولیو ٹیم پر حملہ، سیکیورٹی پر مامور پولیس اہلکار شہید / Policeman guarding polio team martyred in Bajaur | category security
-- Alternative headline: Security guard martyred, child injured in attack on polio team in Bajaur
+### Pakistan Commits to Increasing National Health Spending by 2030  [NORMAL]
+- Poster: پاکستان کا 2030 تک شعبہ صحت کے بجٹ میں نمایاں اضافے کا عزم / Pakistan Pledges Higher Health Spending by 2030 | category health
+- Alternative headline: Pakistan Formally Pledges Substantial Increase in Healthcare Budget by 2030
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2pJWllNRnN6M3BsemlnaXJaR1IxbHpKMDdXUUlMLWh3dFVDTkt0Y2hGRUItdGRpZmRNbm5fVjJ2eURHOFlqM21hSjlwV01zQVc3U0c4a2YwaDh0QzVxQUJOeUdOYlRxUXJkLXJDWEhER1hyek8zcWdxZ25pX2R6bVFQOTA1NjV6T2hRQzJhd2dnczFrNVlDQ3hpUkJCZw?oc=5
-- Supporting coverage: Geo News, Geo News, Samaa TV, Dawn Pakistan
-- Keywords: polio team attack Bajaur, policeman martyred, Khyber Pakhtunkhwa, Bajaur, polio vaccination, security guard | hashtags: #Bajaur #PolioTeam #KhyberPakhtunkhwa #PoliceMartyrs #Pakistan
-- Scheduled: Sat 12 Dec, 02:20 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtZSkhvVjRGSU15Z0FnUTVfN3p2SWY3ZkV4X0ZHVHlTR3VfT2ZpTEFVWXNXc0twNkNvUHh1UnJiZ2RlTEladWJMcVFHYXV1WXFmekdiUmJpLVRhV2FHeWNWVHExY3ZnZTNXQWp1YmduaVY2V0FJeWoydnNsRlN2VmJLQUU0ZDcw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtZSkhvVjRGSU15Z0FnUTVfN3p2SWY3ZkV4X0ZHVHlTR3VfT2ZpTEFVWXNXc0twNkNvUHh1UnJiZ2RlTEladWJMcVFHYXV1WXFmekdiUmJpLVRhV2FHeWNWVHExY3ZnZTNXQWp1YmduaVY2V0FJeWoydnNsRlN2VmJLQUU0ZDcw?oc=5
+- Supporting coverage: Dawn
+- Keywords: Health Spending, Pakistan Healthcare, Healthcare Budget, Public Health, 2030 Target | hashtags: #HealthSector #PakistanHealth #PublicHealth #Healthcare
+- Scheduled: Sun 13 Dec, 06:32 AM PKT
 - Caption:
 ```
-A policeman providing security for a polio vaccination team was martyred during a gun attack in Khyber Pakhtunkhwa's Bajaur district.
+Pakistan has pledged to scale up its national health expenditures significantly over the coming years leading up to 2030.
 
-A policeman guarding a polio vaccination team was martyred during a gun attack by unidentified gunmen in Khyber Pakhtunkhwa's Bajaur district. The incident also resulted in injuries to a child as security forces launched a search operation in the area.
+Pakistan has formally pledged to boost national health expenditures by 2030. The commitment aims to improve essential medical infrastructure, expand public healthcare services, and deliver enhanced health outcomes for citizens nationwide.
 
-خیبر پختونخوا کے ضلع باجوڑ میں نامعلوم افراد کی فائرنگ سے پولیو ٹیم کی سیکیورٹی پر مامور ایک پولیس اہلکار شہید ہو گیا۔ حملے کے نتیجے میں ایک بچہ بھی زخمی ہوا جبکہ سیکیورٹی فورسز نے علاقے میں سرچ آپریشن شروع کر دیا ہے۔
+پاکستان نے 2030 تک شعبہ صحت کے لیے مختص فنڈز میں اضافے کا باضابطہ عزم ظاہر کیا ہے، تاکہ بنیادی طبی سہولیات اور عوامی صحت کی خدمات کو بہتر بنایا جا سکے۔
 
-First reported by Geo News; also reported by Samaa TV and Dawn Pakistan.
+First reported by Dawn
 
-#Bajaur #PolioTeam #KhyberPakhtunkhwa #PoliceMartyrs #Pakistan
+#HealthSector #PakistanHealth #PublicHealth #Healthcare
 ```
 
-### From Persia to Pakistan: The story behind a 19th-century Lahori helmet  [NORMAL]
-- Poster: پرسیا سے پاکستان اور ڈنمارک تک: انیسویں صدی کے لاہوری ہیلمٹ کی دلچسپ کہانی / The story behind a 19th-century Lahori helmet acquired by a Danish museum | category other
-- Alternative headline: From Persia to Pakistan and on to Denmark: The story of a demonic helmet
+### Pakistan and Japan Agree to Broaden Bilateral Health Sector Cooperation  [NORMAL]
+- Poster: پاکستان اور جاپان کا شعبہ صحت میں باہمی تعاون بڑھانے پر اتفاق / Pakistan, Japan to Expand Health Sector Cooperation | category health
+- Alternative headline: Pakistan, Japan Agree to Expand Bilateral Ties in Healthcare Sector
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXQ2WlFoNFgtMEtFNVZnaXZQcDU1M3pGYU5YRWNHQkxFVkp3XzZDUkN4QlVYU1lWeW5nWW9ILXJVUWZtRURVM0NlYTBHNXh6dDRZeEgzM2RnanV6SEpkS19pckJ5Q0xQUGZVSEtzNFktZ294NWpGc0VBUG8tY0toTEE3SEg0cXd0d0JqUTlwVW1tX25IZVMwX1NVVmd1aXJnYnZER0NqbllVam9M?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Lahori helmet, Persia, Pakistan, Denmark museum, 19th century artifact, Dawn | hashtags: #Lahore #History #CulturalHeritage #Dawn #Museum
-- Scheduled: Sat 12 Dec, 02:30 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxObHBiY0RxcGFpcFBEanZrczZGSEkwZUpYdml6anJ2dlN3ZHNQbVNEU3MwRFktX2pJaGg4d3RXbjVfcUpCZmFGOUE1X2xvcXlpd2hMOVViSEFoS2oxOEQ2ckxXZWQtX2JoeHh2M0FDMEFjclZaNDFRQm96cG15R3V4YkRaODJDVUVadzdUdU5nUlM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxObHBiY0RxcGFpcFBEanZrczZGSEkwZUpYdml6anJ2dlN3ZHNQbVNEU3MwRFktX2pJaGg4d3RXbjVfcUpCZmFGOUE1X2xvcXlpd2hMOVViSEFoS2oxOEQ2ckxXZWQtX2JoeHh2M0FDMEFjclZaNDFRQm96cG15R3V4YkRaODJDVUVadzdUdU5nUlM?oc=5
+- Supporting coverage: Dawn
+- Keywords: Pakistan Japan Health, Healthcare Cooperation, Bilateral Ties, Medical Sector, Japan Pakistan | hashtags: #PakistanJapan #Healthcare #BilateralTies #HealthCooperation
+- Scheduled: Sun 13 Dec, 06:42 AM PKT
 - Caption:
 ```
-Explore the fascinating journey of a 19th-century Lahori helmet with Persian roots that eventually found its way to a Danish museum.
+Pakistan and Japan have reached an understanding to deepen bilateral collaboration across healthcare systems and medical support initiatives.
 
-Dawn explores the fascinating historical journey of a 19th-century demonic helmet crafted in Lahore, bearing Persian influences, and its eventual acquisition by a Danish museum. The artifact highlights historical craftsmanship and cross-cultural exchanges spanning centuries.
+Pakistan and Japan have agreed to expand bilateral cooperation in the healthcare sector. The collaboration focuses on mutual support, technical expertise, and enhancing institutional capacity to improve healthcare delivery across Pakistan.
 
-روزنامہ ڈان نے انیسویں صدی کے ایک لاہوری ہیلمٹ کے تاریخی سفر کی کہانی بیان کی ہے جو فارسی اثرات کا حامل ہے اور آخر کار ایک ڈنمارک کے عجائب گھر کی ملکیت بن گیا۔ یہ نوادرات صدیوں پر محیط تاریخی کاریگری اور ثقافتی تبادلے کی عکاسی کرتی ہے۔
+پاکستان اور جاپان نے صحت کے شعبے میں دوطرفہ تعاون کو وسعت دینے پر اتفاق کیا ہے، جس کا مقصد طبی نظام میں بہتری اور باہمی معاونت کو فروغ دینا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#Lahore #History #CulturalHeritage #Dawn #Museum
+#PakistanJapan #Healthcare #BilateralTies #HealthCooperation
 ```
 
-### Instability in Hormuz, Red Sea grave threat to global energy security, Pakistan warns UN  [NORMAL]
-- Poster: ہرمز اور بحیرہ احمر میں عدم استحکام عالمی توانائی کی سلامتی کے لیے بڑا خطرہ ہے: پاکستان / Maritime instability threatens global energy security, Pakistan warns UN | category security
-- Alternative headline: Pakistan warns maritime instability threatens global energy security at UN
+### Punjab Chief Minister Irked Over Governor's Nominees for Aitchison Board  [NORMAL]
+- Poster: ایچیسن کالج بورڈ: گورنر کی نامزد کردہ فہرست پر وزیر اعلیٰ پنجاب کی برہمی / Punjab CM Expresses Ire Over Governor's Aitchison Board List | category politics
+- Alternative headline: Governor's Unilateral List for Aitchison College Board Provokes Punjab CM's Ire
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un
-- Supporting coverage: 92newshd.tv, Geo News, Geo News
-- Keywords: global energy security, Strait of Hormuz, Red Sea, Pakistan UN, Syed Haider Shah, maritime security | hashtags: #Pakistan #UNSC #EnergySecurity #RedSea #Hormuz
-- Scheduled: Sat 12 Dec, 02:40 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVdhSzM5cXlqb1FYS3dpVHZ5Z2ZIOEhHZ1NkTjYtMEdVZVhVVVpsWVhrWjNvWE50aGxwNFBpdm93MlRlN0RTWkFwWThsVXM0c19JSHBsejlENUJCa0JMUmtocUx0OXdRN2Z4bi14S2J3U3ZEbHpqbkRValVzc2U5WHNISG5LQURuenR4ZEx1NEp4b1FPWXhVb3NaMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVdhSzM5cXlqb1FYS3dpVHZ5Z2ZIOEhHZ1NkTjYtMEdVZVhVVVpsWVhrWjNvWE50aGxwNFBpdm93MlRlN0RTWkFwWThsVXM0c19JSHBsejlENUJCa0JMUmtocUx0OXdRN2Z4bi14S2J3U3ZEbHpqbkRValVzc2U5WHNISG5LQURuenR4ZEx1NEp4b1FPWXhVb3NaMA?oc=5
+- Supporting coverage: Dawn
+- Keywords: Aitchison College Board, Punjab Governor, Punjab CM, Aitchison College, Administrative Friction | hashtags: #PunjabPolitics #AitchisonCollege #PunjabCM #Governance
+- Scheduled: Sun 13 Dec, 06:52 AM PKT
 - Caption:
 ```
-Pakistan warned the UN Security Council that ongoing instability in the Strait of Hormuz and Red Sea poses a grave threat to global energy security.
+A dispute has emerged between the Punjab Chief Minister and the Governor regarding appointments to the Aitchison College Board of Governors.
 
-Addressing a UN Security Council meeting, Pakistan's Permanent Representative Ambassador Syed Haider Shah warned that instability in the Strait of Hormuz and Red Sea poses a severe threat to global energy security. He urged preventive diplomacy to keep land conflicts from spilling into maritime routes.
+Tensions have surfaced between the Punjab Chief Minister and the provincial Governor after the latter proposed his own list of nominees for the Aitchison College Board of Governors, sparking sharp administrative and political friction.
 
-اقوام متحدہ کی سلامتی کونسل کے اجلاس سے خطاب کرتے ہوئے پاکستان کے مستقل مندوب سفیر سید حیدر شاہ نے خبردار کیا ہے کہ آبنائے ہرمز اور بحیرہ احمر میں عدم استحکام عالمی توانائی کی سلامتی کے لیے سنگین خطرہ ہے۔ انہوں نے زمینی تنازعات کو سمندری راستوں تک پھیلنے سے روکنے کی ضرورت پر زور دیا۔
+ایچیسن کالج کے بورڈ آف گورنرز کے لیے گورنر پنجاب کی جانب سے مبینہ طور پر اپنی فہرست تجویز کرنے پر وزیر اعلیٰ پنجاب نے شدید برہمی کا اظہار کیا ہے۔
 
-First reported by Geo News; also reported by 92 News HD.
+First reported by Dawn
 
-#Pakistan #UNSC #EnergySecurity #RedSea #Hormuz
+#PunjabPolitics #AitchisonCollege #PunjabCM #Governance
 ```
 
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
 - News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
@@ -295,27 +304,19 @@ First reported by Geo News; also reported by 92 News HD.
 - [published] promo | [YouTube] SHEHBAZ SHARIF IS A POWERLESS PM? BILAWAL, PML-N & PTI INFIG | Fri 11 Dec, 06:43 AM PKT
 - [published] promo | [YouTube] CANADA WARNS PAKISTAN | BILAWAL BHUTTO’S FEAR & WHY PTI SURV | Fri 11 Dec, 06:43 AM PKT
 - [published] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
-- [queued] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
-- [queued] normal | US Senate passes bill to avert government shutdown, sending to Trump | Sat 12 Dec, 01:50 PM PKT
-- [queued] normal | Overseas Pakistanis to get passport and visa services online from Jan  | Sat 12 Dec, 02:00 PM PKT
-- [queued] normal | Palestinian basketball player among 10 killed in Israeli strikes in Ga | Sat 12 Dec, 02:10 PM PKT
-- [queued] normal | Policeman guarding polio vaccination team martyred in KP's Bajaur | Sat 12 Dec, 02:20 PM PKT
-- [queued] normal | From Persia to Pakistan: The story behind a 19th-century Lahori helmet | Sat 12 Dec, 02:30 PM PKT
-- [queued] normal | Instability in Hormuz, Red Sea grave threat to global energy security, | Sat 12 Dec, 02:40 PM PKT
+- [published] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
+- [queued] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
+- [queued] promo | [YouTube] MARYAM NAWAZ’S SCOOTER SCHEME BACKFIRES? | Sun 13 Dec, 06:02 AM PKT
+- [queued] normal | Como Edge Bologna 2-1 to Keep Unbeaten Home Record and Pressure Top Fo | Sun 13 Dec, 06:02 AM PKT
+- [queued] normal | Dawn Publishes Editorial Cartoon for December 13, 2026 | Sun 13 Dec, 06:12 AM PKT
+- [queued] normal | Rawalpindi Education Board Extends Matriculation Exam Admission Deadli | Sun 13 Dec, 06:22 AM PKT
+- [queued] normal | Pakistan Commits to Increasing National Health Spending by 2030 | Sun 13 Dec, 06:32 AM PKT
+- [queued] normal | Pakistan and Japan Agree to Broaden Bilateral Health Sector Cooperatio | Sun 13 Dec, 06:42 AM PKT
+- [queued] normal | Punjab Chief Minister Irked Over Governor's Nominees for Aitchison Boa | Sun 13 Dec, 06:52 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S WARNING & PTI’S INTERNAL WAR'.
+- Published '[YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE IS PTI?'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8454 | output tokens: 3959
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 2 | prompt tokens: 6229 | output tokens: 3246
+- Errors: 0
