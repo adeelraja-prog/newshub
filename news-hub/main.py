@@ -403,8 +403,12 @@ SOURCE_HEALTH_SUMMARY = {}
 
 
 def has_devanagari(text):
-    """Reject Hindi/Devanagari content; newsroom output is Urdu and English only."""
-    return bool(re.search(r"[\u0900-\u097F]", text or ""))
+    """Reject Hindi/Devanagari anywhere in generated poster or caption data."""
+    if isinstance(text, dict):
+        return any(has_devanagari(value) for value in text.values())
+    if isinstance(text, (list, tuple, set)):
+        return any(has_devanagari(value) for value in text)
+    return bool(re.search(r"[\u0900-\u097F]", str(text or "")))
 
 
 def has_urdu_script(text):
@@ -417,8 +421,11 @@ def has_urdu_script(text):
 
 
 def has_roman_urdu_output(w):
-    """Require proper Urdu script in Urdu fields; reject Roman Urdu and missing explainer translations."""
-    fields=[w.get("poster_headline_ur"),w.get("summary_ur")]
+    """Reject Roman Urdu in supplied Urdu fields; an empty poster Urdu line permits English fallback."""
+    fields=[w.get("summary_ur")]
+    poster_ur = str(w.get("poster_headline_ur") or "").strip()
+    if poster_ur:
+        fields.append(poster_ur)
     if any(not has_urdu_script(x) for x in fields):
         return True
     visual=w.get("value_addition") or {}
@@ -1255,7 +1262,7 @@ def write_batch(stories):
         USAGE["errors"].append(str(ai_error)[:140])
         return {}
     out = {}
-    need = ("headline_primary", "headline_alt", "poster_headline_ur", "poster_headline_en", "caption_opening",
+    need = ("headline_primary", "headline_alt", "poster_headline_en", "caption_opening",
             "summary_en", "summary_ur", "attribution_line", "primary_keyword", "search_summary")
     for w in data.get("stories", []):
         n = w.get("n")
@@ -1264,10 +1271,15 @@ def write_batch(stories):
         if not all(isinstance(w.get(k), str) and w[k].strip() for k in need):
             print(f"[skip] story {n}: incomplete AI output")
             continue
-        # Never publish Hindi/Devanagari: captions and poster lines must be Urdu + English only.
-        if has_devanagari(" ".join(str(v) for v in w.values() if isinstance(v, (str, list)))):
+        # Never publish Hindi/Devanagari, including nested visual-card fields.
+        if has_devanagari(w):
             print(f"[skip] story {n}: Hindi/Devanagari output rejected")
             continue
+        # Urdu is preferred. If the Urdu poster line is unavailable, keep the story
+        # and render its English poster line instead of discarding the story.
+        if not has_urdu_script(w.get("poster_headline_ur", "")):
+            w["poster_headline_ur"] = ""
+            w["value_addition"] = {"type": "none", "reason": "English poster fallback: Urdu headline unavailable"}
         if has_roman_urdu_output(w):
             print(f"[skip] story {n}: Urdu-designated fields contain Roman Urdu or insufficient Urdu script")
             continue
@@ -1679,16 +1691,15 @@ def enqueue(queue, story, w, caption, t0):
     prio = story.get("priority", "normal")
     slot = t0 if prio in ("breaking", "high") else assign_slot(queue, t0)
     target_market = story.get("target_market") or ("Pakistan" if story.get("scope") in ("national", "provincial") else "Global")
-    # News Hub's master is Urdu-first and bilingual. English audience targeting may
-    # change the English context, but must never suppress the Urdu headline.
-    poster_language = "ur"
+    # Urdu is the primary poster language; English is the automatic fallback.
+    poster_language = "ur" if has_urdu_script(w.get("poster_headline_ur", "")) else "en"
     item = {
         "qid": story["id"], "status": "queued", "priority": prio, "created": iso(t0), "not_before": iso(slot),
         "target_market": target_market, "poster_language": poster_language,
         "attempts": 0, "caption": caption, "category": story["category"],
         "image_url": story.get("image_url", ""),
-        "tag": "عوامی مفاد" if story.get("public_interest", 0) >= 70 else None,
-        "poster": {"ur": w["poster_headline_ur"].strip(), "en": w["poster_headline_en"].strip()},
+        "tag": ("عوامی مفاد" if story.get("public_interest", 0) >= 70 else None) if poster_language == "ur" else None,
+        "poster": {"ur": str(w.get("poster_headline_ur") or "").strip(), "en": w["poster_headline_en"].strip()},
         "value_addition": w.get("value_addition") if isinstance(w.get("value_addition"), dict) else {"type": "none"},
         "headline": w["headline_used"], "headline_alt": w["headline_alt"],
         "tokens": sorted(story["cluster"]["tokens"])[:14], "title": story["cluster"]["title"],
@@ -1882,10 +1893,22 @@ def make_poster(item, tag):
     """Render from the fixed local newsroom master; no external image API or missing image helper."""
     os.makedirs(POSTER_DIR, exist_ok=True)
     path = f"{POSTER_DIR}/{tag}-{item['qid']}.jpg"
-    urdu_headline = str((item.get("poster") or {}).get("ur") or "").strip()
-    if not has_urdu_script(urdu_headline):
-        raise ValueError("Urdu-first poster blocked: valid Urdu-script headline is missing")
-    poster.render(urdu_headline, item["poster"]["en"], item["category"],
+    poster_data = item.get("poster") or {}
+    urdu_headline = str(poster_data.get("ur") or "").strip()
+    english_headline = str(poster_data.get("en") or "").strip()
+    if has_devanagari(poster_data):
+        raise ValueError("Hindi/Devanagari poster text is blocked")
+    if has_urdu_script(urdu_headline):
+        item["poster_language"] = "ur"
+        poster_headline = urdu_headline
+    elif english_headline:
+        item["poster_language"] = "en"
+        item["tag"] = None  # avoid Urdu-only decorative labels on English fallback artwork
+        poster_headline = ""
+        print(f"[poster] Urdu headline unavailable; using English fallback for {item.get('qid')}")
+    else:
+        raise ValueError("Both Urdu and English poster headlines are missing")
+    poster.render(poster_headline, english_headline, item["category"],
                   item["priority"] == "breaking", [item.get("source_name") or "News Desk"],
                   HANDLE, path, variant=0, tag=item.get("tag"),
                   person=None, credit=item.get("source_name") or "News Desk",
@@ -2181,7 +2204,7 @@ def main():
         if not isinstance(row["meta"]["scores"], dict):
             row["meta"]["scores"] = {}
         row["meta"]["scores"].setdefault("composite", 0)
-        row.setdefault("poster_language", "ur")
+        row.setdefault("poster_language", "ur" if has_urdu_script((row.get("poster") or {}).get("ur", "")) else "en")
         if not valid_timestamp(row.get("created")):
             row["created"] = iso(t0)
             row["status"] = "needs_review"
@@ -2197,10 +2220,12 @@ def main():
             row["status"] = "needs_review"
             row["review_reason"] = "Incomplete queue record; manual review required"
             row.setdefault("needs_review_at", iso(t0))
-        elif not link_item and row.get("status") == "queued" and not has_urdu_script((row.get("poster") or {}).get("ur", "")):
+        elif (not link_item and row.get("status") == "queued"
+              and not has_urdu_script((row.get("poster") or {}).get("ur", ""))
+              and not str((row.get("poster") or {}).get("en") or "").strip()):
             row["status"] = "needs_review"
             row["needs_review_at"] = iso(t0)
-            row["review_reason"] = "Legacy English-only poster quarantined: Urdu-script headline is missing; regenerate before publishing."
+            row["review_reason"] = "Poster has neither a valid Urdu headline nor an English fallback."
             if row.get("qid"):
                 legacy_urdu_requeue_ids.add(str(row["qid"]))
             if isinstance(row.get("tokens"), list) and row["tokens"]:
