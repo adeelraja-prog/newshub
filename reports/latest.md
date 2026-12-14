@@ -1,15 +1,19 @@
-# News Hub report - Mon 14 Dec, 10:16 AM PKT
+# News Hub report - Tue 15 Dec, 03:58 AM PKT
 
 ## Collection
-- New items this run: 126 | items in rolling pool: 126
-- Unique story clusters: 114 (duplicates merged: 12)
+- New items this run: 104 | items in rolling pool: 104
+- Unique story clusters: 92 (duplicates merged: 12)
 - Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
-- Items per outlet: The Express Tribune 17, Dawn Latest 15, Dawn Pakistan 13, Profit by Pakistan Today 12, Dawn 11, Geo News 10, Al Jazeera 7, ARY News 5, Investify 5, ProPakistani 4, samaa tv 3, TechJuice 3
+- Items per outlet: The Express Tribune 23, Geo News 14, Al Jazeera 14, Ars Technica 6, The Guardian 4, Engadget 4, Pakistan Today 4, Jang Urdu 3, Reuters 3, Anadolu Ajansı 3, ARY News 2, The Verge 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SALMAN AKRAM RAJA | PTI’S INTERNAL WAR | https://www.youtube.com/watch?v=-vyn7OdTBYo
+- Feed entries checked: 45 | new uploads queued: 5 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELECTION REFORMS & SHARIF FAMILY WAR | https://www.youtube.com/watch?v=7imJ9O-B89g
+- Adeel Raja: RAZI DADA ATTACKS SHEHBAZ SHARIF | https://www.youtube.com/watch?v=nLfujKj9nmM
+- Adeel Raja: RAZI DADA ATTACKS SHEHBAZ SHARIF! MARYAM CONNECTION | BILAWAL LAST CHANCE? | HUZAIFA REHMAN EXPOSED | https://www.youtube.com/watch?v=i6MuXeqSdYw
+- Adeel Raja Shorts: NEW PROVINCES WON’T FIX PAKISTAN! THE ELITE SYSTEM MUST BREAK | ADEEL RAJA | https://www.youtube.com/watch?v=CBElrnyr8Gw
+- Pakistan Inside Adeel Raja: GANDAPUR’S CM DREAM & IMRAN KHAN’S RELEASE | AZFAR REHMAN: FROM INTERN TO BILLIONAIRE? | https://www.youtube.com/watch?v=WEX5LTp97rg
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,171 +29,159 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 102/120 | empty: 4 | failed: 14 | malformed/partial: 14
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express Tribune Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Punjab Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Sindh Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Reuters | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Bloomberg | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Profit Search | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PPP pitches truth commission amid political turmoil  [NORMAL]
-- Poster: پی پی پی کا سیاسی بحران کے حل کے لیے کمیشن کا مطالبہ / PPP pitches truth commission amid political turmoil | category politics
-- Alternative headline: PPP seeks truth, reconciliation commission for political stability
+### Saudi Coalition Thwarts Houthi Drone Attack Targeting Civilian Area in Riyadh  [NORMAL]
+- Poster: ریاض میں شہری آبادی پر حوثی ڈرون حملہ ناکام بنا دیا گیا / Saudi Coalition Thwarts Houthi Drone Attack on Riyadh | category security
+- Alternative headline: Riyadh Civilian Site Targeted as Saudi Forces Intercept Houthi Drone Attack
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5
-- Supporting coverage: The Express Tribune, Dawn Pakistan
-- Keywords: truth commission, PPP, political turmoil, political stability, Bilawal Bhutto, reconciliation | hashtags: #PPP #PakistanPolitics #TruthCommission #BilawalBhutto #PoliticalStability
-- Scheduled: Mon 14 Dec, 10:16 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695108-saudi-coalition-thwarts-houthi-drone-attack-as-riyadh-comes-under-repeated-fire | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695108-saudi-coalition-thwarts-houthi-drone-attack-as-riyadh-comes-under-repeated-fire
+- Supporting coverage: Geo News, Geo News
+- Keywords: Saudi Arabia, Riyadh, Houthi drone, Saudi coalition, Turki Al-Maliki, Yemen war | hashtags: #SaudiArabia #Riyadh #Houthis #Yemen #MiddleEast
+- Scheduled: Tue 15 Dec, 03:58 AM PKT
 - Caption:
 ```
-The Pakistan Peoples Party has pitched a truth and reconciliation commission to navigate ongoing political turmoil and foster stability.
+The Saudi-led coalition announced it intercepted a Houthi drone targeting a civilian site in Riyadh amid escalating cross-border military tensions.
 
-The Pakistan Peoples Party (PPP) has proposed the establishment of a truth and reconciliation commission amidst ongoing political turmoil in the country, aiming to foster political stability through structured dialogue.
+The Saudi-led coalition stated it thwarted a Houthi drone attack targeting a civilian site in Riyadh on Monday. While explosions were heard near Olaya district, official statements did not identify specific targets or report casualties.
 
-پاکستان پیپلز پارٹی (پی پی پی) نے ملک میں جاری سیاسی بحران کے درمیان ایک سچائی اور مفاہمتی کمیشن قائم کرنے کی تجویز پیش کی ہے، جس کا مقصد منظم بات چیت کے ذریعے سیاسی استحکام کو فروغ دینا ہے۔
+سعودی عرب کی قیادت میں عسکری اتحاد نے پیر کے روز دارالحکومت ریاض میں شہری مقام کو نشانہ بنانے والے حوثی ڈرون حملے کو ناکام بنانے کا اعلان کیا ہے۔ دھماکے کی آوازیں سنی گئیں تاہم کسی جانی نقصان کی تفصیل نہیں بتائی گئی۔
 
-First reported by The Express Tribune.
+First reported by Geo News
 
-#PPP #PakistanPolitics #TruthCommission #BilawalBhutto #PoliticalStability
+#SaudiArabia #Riyadh #Houthis #Yemen #MiddleEast
 ```
 
-### At least 39 killed as 5.8-magnitude earthquake rocks northwest China  [NORMAL]
-- Poster: چین میں خوفناک زلزلہ، کم از کم 39 افراد جاں بحق / At least 39 killed in northwest China earthquake | category disaster
-- Alternative headline: Earthquake in northwest China kills 39, trapping dozens
+### Trump Opens G20 Florida Summit Highlighting Trade as Ukraine Tensions Flare  [NORMAL]
+- Poster: فلوریڈا میں جی 20 سربراہی اجلاس: ٹرمپ کا تجارتی ایجنڈا اور یوکرین پر کشیدگی / Trump Opens G20 Summit in Florida Amid Trade and Ukraine Tensions | category world
+- Alternative headline: Ukraine War Tensions Overshadow Trump's Trade Agenda at Florida G20 Summit
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china
-- Supporting coverage: Geo News, Al Jazeera, Dawn, Dawn Latest, ARY News
-- Keywords: earthquake, China earthquake, Gansu province, casualty, rescue operations, tremor | hashtags: #ChinaEarthquake #Gansu #Earthquake #Rescue #BreakingNews
-- Scheduled: Mon 14 Dec, 10:26 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTWI2ZllvTHFfYnRJLWRHV1UtX25iOWd4bVFoYTExYS1IRWVYbC13N0Y5TzlEMEE0SGpxNmU0S2t3MzJydW9mNnBNNXFqNFlhMHFYc2o2VFRNOFNacDBaQTBBQU1jVWFKcmRWeW80ZzJFanhWZUZTWk0wRENzYUZHS0hxZDJyanVCa2s5VERmLU9EUjJ0R2NJQkstcHFaclJYM2xKVDFRR3ZDQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTWI2ZllvTHFfYnRJLWRHV1UtX25iOWd4bVFoYTExYS1IRWVYbC13N0Y5TzlEMEE0SGpxNmU0S2t3MzJydW9mNnBNNXFqNFlhMHFYc2o2VFRNOFNacDBaQTBBQU1jVWFKcmRWeW80ZzJFanhWZUZTWk0wRENzYUZHS0hxZDJyanVCa2s5VERmLU9EUjJ0R2NJQkstcHFaclJYM2xKVDFRR3ZDQQ?oc=5
+- Supporting coverage: The Express Tribune, Virginia Business
+- Keywords: G20 Summit, Donald Trump, Florida, Ukraine war, global trade, international diplomacy | hashtags: #G20 #Trump #Florida #UkraineWar #GlobalTrade
+- Scheduled: Tue 15 Dec, 04:08 AM PKT
 - Caption:
 ```
-A powerful 5.8-magnitude earthquake struck northwest China's Gansu province, leaving at least 39 people dead and dozens injured.
+Donald Trump kicked off the G20 summit in Florida with an aggressive trade push as geopolitical tensions over Ukraine dominated proceedings.
 
-A 5.8-magnitude earthquake struck China's northwestern Gansu province, killing at least 39 people and injuring 66 others. Rescue workers and hundreds of personnel have been dispatched to search for survivors trapped beneath collapsed buildings in the hilly rural area.
+Donald Trump opened the G20 summit in Florida, pushing an extensive trade agenda while international divisions and tensions over the war in Ukraine took center stage during the gathering's opening sessions.
 
-چین کے شمال مغربی صوبے گانسو میں 5.8 شدت کے زلزلے کے نتیجے میں کم از کم 39 افراد جاں بحق اور 66 زخمی ہو گئے۔ امدادی کارکنوں اور سینکڑوں اہلکاروں کو دیہی علاقے میں منہدم عمارتوں کے ملبے تلے دبے افراد کی تلاش کے لیے روانہ کر دیا گیا ہے۔
+ڈونلڈ ٹرمپ نے فلوریڈا میں جی 20 سربراہی اجلاس کا افتتاح کیا جہاں تجارتی امور کے فروغ کے ساتھ ساتھ یوکرین جنگ سے متعلق شدید سفارتی کشیدگی نمایاں رہی۔
 
-First reported by Geo News.
+First reported by The Express Tribune
 
-#ChinaEarthquake #Gansu #Earthquake #Rescue #BreakingNews
+#G20 #Trump #Florida #UkraineWar #GlobalTrade
 ```
 
-### Binance signals big bet on Pakistan as regulatory framework eyed  [NORMAL]
-- Poster: بائنانس کی پاکستان میں دلچسپی، ریگولیٹری فریم ورک پر زور / Binance signals big bet on Pakistan | category tech
-- Alternative headline: As Binance signals big bet on Pakistan, regulatory framework remains key
+### Pakistan Urges Action on Afghan-Based Militants at Tehran Quadrilateral Talks  [NORMAL]
+- Poster: تہران اجلاس: پاکستان کا افغان سرزمین سے عسکریت پسندی کے خاتمے پر زور / Pakistan Demands Afghan Action Against Militants at Tehran Talks | category world
+- Alternative headline: Pakistan, Iran, China, and Russia Discuss Afghan Security at Tehran Meeting
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion
-- Supporting coverage: Dawn Latest, Dawn
-- Keywords: Binance, Pakistan, cryptocurrency, regulatory framework, digital assets, remittances | hashtags: #Binance #Pakistan #Crypto #DigitalEconomy #Blockchain
-- Scheduled: Mon 14 Dec, 10:36 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695110-pakistan-urges-action-against-militant-groups-in-afghanistan-at-tehran-meeting | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695110-pakistan-urges-action-against-militant-groups-in-afghanistan-at-tehran-meeting
+- Supporting coverage: Geo News, Geo News
+- Keywords: Tehran Quadrilateral Meeting, Pakistan Afghanistan relations, Mohammad Sadiq, Afghan militants, regional security, diplomacy | hashtags: #Pakistan #Afghanistan #TehranMeeting #Security #Diplomacy
+- Scheduled: Tue 15 Dec, 04:18 AM PKT
 - Caption:
 ```
-Global cryptocurrency exchange Binance is keen to expand operations in Pakistan, contingent upon a formal regulatory framework.
+At a key quadrilateral meeting in Tehran, Pakistan urged verifiable steps against militant networks operating from Afghanistan.
 
-Global crypto exchange Binance is looking to deepen its engagement with Pakistan and expand operations into remittances, payments, and digital assets. Senior executives noted that Pakistan's young demographics and large remittance flows make it an important market, provided a formal regulatory framework is established.
+During a quadrilateral contact group meeting in Tehran alongside Iran, China, and Russia, Pakistan demanded concrete action by the Taliban administration against militants operating from Afghan soil. The four regional nations agreed to increase diplomatic consultations.
 
-عالمی کرپٹو ایکسچینج بائنانس پاکستان کے ساتھ اپنے تعلقات کو گہرا کرنے اور ترسیلات زر، ادئگیوں اور ڈیجیٹل اثاثوں میں اپنے آپریشنز کو بڑھانے کا خواہاں ہے۔ سینئر ایگزیکٹوز نے بتایا کہ پاکستان کی نوجوان آبادی اور بڑی ترسیلات زر اسے ایک اہم مارکیٹ بناتی ہیں، بشرطیکہ ایک باضابطہ ریگولیٹری فریم ورک قائم کیا جائے۔
+تہران میں پاکستان، ایران، چین اور روس کے نمائندوں کے اجلاس میں اسلام آباد نے افغان طالبان سے مطالبہ کیا کہ وہ اپنی سرزمین سے سرگرم عسکریت پسند گروہوں کے خلاف ٹھوس اقدامات کریں۔
 
-First reported by Dawn Latest.
+First reported by Geo News
 
-#Binance #Pakistan #Crypto #DigitalEconomy #Blockchain
+#Pakistan #Afghanistan #TehranMeeting #Security #Diplomacy
 ```
 
-### Punjab govt approves 20 rubber dams on four rivers  [NORMAL]
-- Poster: پنجاب حکومت کی چار دریاؤں پر 20 ربڑ ڈیم بنانے کی منظوری / Punjab govt approves 20 rubber dams on four rivers | category disaster
-- Alternative headline: Punjab government greenlights 20 rubber dams across four rivers
+### Prime Minister Gives Formal Approval to Revised Qatar LNG Supply Deal  [NORMAL]
+- Poster: وزیراعظم نے قطر کے ساتھ ایل این جی کے نظرثانی شدہ معاہدے کی منظوری دے دی / PM Approves Revised Qatar LNG Supply Agreement | category economy
+- Alternative headline: Pakistan Clears Revised Qatar LNG Agreement Following Government Review
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: rubber dams, Punjab government, rivers, water conservation, infrastructure | hashtags: #Punjab #RubberDams #WaterConservation #Pakistan
-- Scheduled: Mon 14 Dec, 10:46 AM PKT
-- Caption:
-```
-The Punjab government has approved the construction of 20 rubber dams across four rivers to improve water management.
-
-The Punjab government has officially approved the construction of 20 rubber dams across four rivers in the province, aiming to enhance water conservation and management capabilities.
-
-پنجاب حکومت نے صوبے کے چار دریاؤں پر 20 ربڑ ڈیموں کی تعمیر کی باضابطہ منظوری دے دی ہے، جس کا مقصد پانی کے تحفظ اور انتظام کی صلاحیتوں کو بہتر بنانا ہے۔
-
-First reported by Dawn.
-
-#Punjab #RubberDams #WaterConservation #Pakistan
-```
-
-### Meta users face major disruption as apps go down  [NORMAL]
-- Poster: انسٹاگرام، فیس بک اور واٹس ایپ سروسز معطل، صارفین پریشان / Meta users face major disruption as apps go down | category tech_apps
-- Alternative headline: Instagram, Facebook, and WhatsApp suffer major outage
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5
-- Supporting coverage: TechJuice, samaa tv
-- Keywords: Meta outage, WhatsApp down, Instagram down, Facebook down, tech disruption | hashtags: #MetaDown #WhatsAppDown #InstagramDown #FacebookDown #TechNews
-- Scheduled: Mon 14 Dec, 10:56 AM PKT
-- Caption:
-```
-Meta users worldwide experienced a major disruption as Instagram, Facebook, and WhatsApp went down.
-
-Users of Meta platforms faced major disruptions globally as popular applications including Instagram, Facebook, and WhatsApp experienced unexpected outages, leaving millions unable to access the services.
-
-میٹا کے پلیٹ فارمز کے صارفین کو دنیا بھر میں اس وقت شدید مشکلات کا سامنا کرنا پڑا جب انسٹاگرام، فیس بک اور واٹس ایپ سمیت مقبول ایپلی کیشنز اچانک بند ہو گئیں، جس کی وجہ سے لاکھوں صارفین ان سروسز تک رسائی حاصل کرنے سے قاصر رہے۔
-
-First reported by samaa tv.
-
-#MetaDown #WhatsAppDown #InstagramDown #FacebookDown #TechNews
-```
-
-### Peshawar's traffic crisis deepens amid official neglect  [NORMAL]
-- Poster: پشاور میں ٹریفک کا بحران سنگین تر ہو گیا / Peshawar's traffic crisis deepens amid official neglect | category other
-- Alternative headline: Traffic crisis in Peshawar worsens due to ongoing neglect
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxORE9EaDROV0o0clJQdWpzMDNjTWRoTmxKYzNXNXlzcXE3NWVTZlVfdHM0TGJOTm1nTDFuMURCVTlBSDBUTi1yVGtTMzg2Sk5jTjhFOV8wdnFvTWlfRkFlWGI4U1ZXZE1kQnJPVUlQbFNyOWtxVjNMN0UzMFFUbWZWZ9IBiAFBVV95cUxNTWkxMkdFWmpoSVJrd3hYZFZDU0ktdF80MEUxYlp4dFViUmVFVFJ1YWFOTTBod0U0NFNEMm5pdjRlbnBmd1RrcWN0R1ZkbEZKMkVFSWwzeUhOdkozVmhtbUlIbkJILTdGa2pvRms2RmQ0WVBWc1VRbjlEaU9KanJuaTNBbGZkMXVx?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxORE9EaDROV0o0clJQdWpzMDNjTWRoTmxKYzNXNXlzcXE3NWVTZlVfdHM0TGJOTm1nTDFuMURCVTlBSDBUTi1yVGtTMzg2Sk5jTjhFOV8wdnFvTWlfRkFlWGI4U1ZXZE1kQnJPVUlQbFNyOWtxVjNMN0UzMFFUbWZWZ9IBiAFBVV95cUxNTWkxMkdFWmpoSVJrd3hYZFZDU0ktdF80MEUxYlp4dFViUmVFVFJ1YWFOTTBod0U0NFNEMm5pdjRlbnBmd1RrcWN0R1ZkbEZKMkVFSWwzeUhOdkozVmhtbUlIbkJILTdGa2pvRms2RmQ0WVBWc1VRbjlEaU9KanJuaTNBbGZkMXVx?oc=5
 - Supporting coverage: The Express Tribune
-- Keywords: Peshawar traffic, traffic crisis, Peshawar, commuters, urban neglect | hashtags: #Peshawar #TrafficCrisis #UrbanIssues #Pakistan
-- Scheduled: Mon 14 Dec, 11:06 AM PKT
+- Keywords: Qatar LNG deal, Pakistan energy, Prime Minister, liquefied natural gas, energy imports, revised contract | hashtags: #LNG #PakistanEconomy #Qatar #EnergySector #GasSupply
+- Scheduled: Tue 15 Dec, 04:28 AM PKT
 - Caption:
 ```
-The traffic crisis in Peshawar has deepened significantly amid mounting neglect from authorities.
+Pakistan's prime minister has officially approved a revised long-term liquefied natural gas supply deal with Qatar.
 
-The traffic crisis in Peshawar has worsened severely due to persistent official neglect, causing immense difficulties for commuters and daily gridlocks across the city.
+The Prime Minister of Pakistan has granted formal approval to a revised liquefied natural gas contract with Qatar, intended to adjust supply terms and address national energy import requirements.
 
-حکام کی مسلسل غفلت کے باعث پشاور میں ٹریفک کا بحران شدید تر ہو گیا ہے، جس کی وجہ سے مسافروں کو شدید مشکلات کا سامنا ہے اور شہر بھر میں ٹریفک کی روانی متاثر ہو رہی ہے۔
+وزیراعظم نے قطر کے ساتھ مائع قدرتی گیس (ایل این جی) کے نظرثانی شدہ معاہدے کی باضابطہ منظوری دے دی ہے تاکہ توانائی کی ترسیل کے امور کو بہتر بنایا جا سکے۔
 
-First reported by The Express Tribune.
+First reported by The Express Tribune
 
-#Peshawar #TrafficCrisis #UrbanIssues #Pakistan
+#LNG #PakistanEconomy #Qatar #EnergySector #GasSupply
 ```
 
-- Indian outlets blocked this run: 5 items
+### Pakistan's Proposed Auto Policy Encounters Massive Rs2.1 Trillion Tax Hurdle  [NORMAL]
+- Poster: نئی آٹو پالیسی کو 2.1 کھرب روپے کی ٹیکس رکاوٹ کا سامنا / Pakistan's Auto Policy Faces Rs2.1 Trillion Tax Hurdle | category economy
+- Alternative headline: Auto Policy Stalls Over Substantial Rs2.1 Trillion Tax Revenue Disagreements
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBuQTYyQVY3UWRMaXo3TGRaMGhrdG9fMnNMZl8xZUgwX0pnSUhkQlhNaWNVV3hHaUZCckJlakZNMUFVb29hYjlfTHpWQkdGZkZOREFHZmNEdk5aWmlTRHd5a0duV09rNklYWHFpTjkxdHVYWGZLdFhQY2tiWdIBgwFBVV95cUxQTWtDa0ZiR1UwbDVDTXg3cFJlalN4MnRRRXR5aEowb3lHdU5pQ2poaDZkWGxnR192X1pVRnpPVlRKWHlBeEwyZ3cyX2ozOGdkNF9maWY0Tllpd25wWmEyem5pOGtRTXFqZ1JXckFoUWlwOU81UG5qalVZSEZzazUtb3RWSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBuQTYyQVY3UWRMaXo3TGRaMGhrdG9fMnNMZl8xZUgwX0pnSUhkQlhNaWNVV3hHaUZCckJlakZNMUFVb29hYjlfTHpWQkdGZkZOREFHZmNEdk5aWmlTRHd5a0duV09rNklYWHFpTjkxdHVYWGZLdFhQY2tiWdIBgwFBVV95cUxQTWtDa0ZiR1UwbDVDTXg3cFJlalN4MnRRRXR5aEowb3lHdU5pQ2poaDZkWGxnR192X1pVRnpPVlRKWHlBeEwyZ3cyX2ozOGdkNF9maWY0Tllpd25wWmEyem5pOGtRTXFqZ1JXckFoUWlwOU81UG5qalVZSEZzazUtb3RWSQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Auto policy, tax hurdle, Pakistan automotive, FBR, car industry, revenue impact | hashtags: #AutoPolicy #PakistanEconomy #CarIndustry #Taxation #BusinessNews
+- Scheduled: Tue 15 Dec, 04:38 AM PKT
+- Caption:
+```
+The approval of Pakistan's new automotive sector policy has run into significant friction over estimated tax impacts totaling Rs2.1 trillion.
+
+Implementation plans for Pakistan's upcoming automotive policy have hit an impasse due to a Rs2.1 trillion tax revenue dispute between policymakers and revenue authorities over incentives and duties.
+
+پاکستان کی مجوزہ نئی آٹو پالیسی 2.1 کھرب روپے کے ٹیکس اور ریونیو تنازع کے باعث مشکلات اور تاخیر کا شکار ہو گئی ہے۔
+
+First reported by The Express Tribune
+
+#AutoPolicy #PakistanEconomy #CarIndustry #Taxation #BusinessNews
+```
+
+### Pakistani Businesses Warn Interest Rates Continue to Stifle Economic Activity  [NORMAL]
+- Poster: شرح سود کے منفی اثرات، کاروباری برادری کی معاشی سرگرمیوں میں سست روی کی شکایت / Businesses Warn Interest Rates Harming Economic Growth | category economy
+- Alternative headline: Business Leaders Lament Lingering Impact of High Policy Rates on Growth
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVVlU0FGZ2E5YVNZRGtsQjJ4b1NDN3RFcC0wSkdPRVZIeHdiYkEtYndaSmtaSWF4aVV5MjJEQzVYN2s4NkVheHdGVHV0cW8wWGpfWG9fVGtnUFkxVWtPX0IyOUpnWHRXbmZlT3NaYmd0dVZwb2t0N25nWWJoeUR3ei0tcEQ5QdIBjgFBVV95cUxPS0JxTm04NmZrUXRqZnBTU3VGOVJyQXpybk5GN0tQRWhFLU5ZT2tuR1R1RjZKUjhHbWdCTF9VcGlZZU93enBMeVBvT1VDQURCekZkYl9xRWFQMU14VmRCTkVwb2J1WDRfOENaYmxqLWVWZzc3cUpZUnZBR1dYdVV5RTc1SXFmOFJ1d2RpR2l3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVVlU0FGZ2E5YVNZRGtsQjJ4b1NDN3RFcC0wSkdPRVZIeHdiYkEtYndaSmtaSWF4aVV5MjJEQzVYN2s4NkVheHdGVHV0cW8wWGpfWG9fVGtnUFkxVWtPX0IyOUpnWHRXbmZlT3NaYmd0dVZwb2t0N25nWWJoeUR3ei0tcEQ5QdIBjgFBVV95cUxPS0JxTm04NmZrUXRqZnBTU3VGOVJyQXpybk5GN0tQRWhFLU5ZT2tuR1R1RjZKUjhHbWdCTF9VcGlZZU93enBMeVBvT1VDQURCekZkYl9xRWFQMU14VmRCTkVwb2J1WDRfOENaYmxqLWVWZzc3cUpZUnZBR1dYdVV5RTc1SXFmOFJ1d2RpR2l3?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Interest rates, business community, Pakistan economy, industrial growth, policy rate, borrowing costs | hashtags: #Economy #PakistanBusiness #InterestRates #Industry #Commerce
+- Scheduled: Tue 15 Dec, 04:48 AM PKT
+- Caption:
+```
+Pakistan's trade and industrial sectors have voiced growing frustration over interest rate levels that continue to suppress commercial activity.
+
+Commercial and industrial business bodies have expressed severe concern over the lingering impact of central bank interest rates, arguing that elevated borrowing costs are suppressing industrial output and broader market growth.
+
+ملکی تاجروں اور صنعت کاروں نے شرح سود کے کاروباری سرگرمیوں پر منفی اثرات کی شکایت کرتے ہوئے کہا ہے کہ اس سے معاشی رفتار شدید متاثر ہو رہی ہے۔
+
+First reported by The Express Tribune
+
+#Economy #PakistanBusiness #InterestRates #Industry #Commerce
+```
+
+- Indian outlets blocked this run: 6 items
 
 ## Today
 - News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
@@ -310,26 +302,27 @@ First reported by The Express Tribune.
 - [published] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
 - [published] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
 - [published] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
-- [queued] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
-- [queued] normal | PPP pitches truth commission amid political turmoil | Mon 14 Dec, 10:16 AM PKT
-- [queued] normal | At least 39 killed as 5.8-magnitude earthquake rocks northwest China | Mon 14 Dec, 10:26 AM PKT
-- [queued] normal | Binance signals big bet on Pakistan as regulatory framework eyed | Mon 14 Dec, 10:36 AM PKT
-- [queued] normal | Punjab govt approves 20 rubber dams on four rivers | Mon 14 Dec, 10:46 AM PKT
-- [queued] normal | Meta users face major disruption as apps go down | Mon 14 Dec, 10:56 AM PKT
-- [queued] normal | Peshawar's traffic crisis deepens amid official neglect | Mon 14 Dec, 11:06 AM PKT
+- [published] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
+- [queued] promo | [YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELE | Tue 15 Dec, 03:58 AM PKT
+- [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF | Tue 15 Dec, 03:58 AM PKT
+- [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF! MARYAM CONNECTION | BILAWA | Tue 15 Dec, 03:58 AM PKT
+- [queued] promo | [YouTube] NEW PROVINCES WON’T FIX PAKISTAN! THE ELITE SYSTEM MUST BREA | Tue 15 Dec, 03:58 AM PKT
+- [queued] promo | [YouTube] GANDAPUR’S CM DREAM & IMRAN KHAN’S RELEASE | AZFAR REHMAN: F | Tue 15 Dec, 03:58 AM PKT
+- [queued] normal | Saudi Coalition Thwarts Houthi Drone Attack Targeting Civilian Area in | Tue 15 Dec, 03:58 AM PKT
+- [queued] normal | Trump Opens G20 Florida Summit Highlighting Trade as Ukraine Tensions  | Tue 15 Dec, 04:08 AM PKT
+- [queued] normal | Pakistan Urges Action on Afghan-Based Militants at Tehran Quadrilatera | Tue 15 Dec, 04:18 AM PKT
+- [queued] normal | Prime Minister Gives Formal Approval to Revised Qatar LNG Supply Deal | Tue 15 Dec, 04:28 AM PKT
+- [queued] normal | Pakistan's Proposed Auto Policy Encounters Massive Rs2.1 Trillion Tax  | Tue 15 Dec, 04:38 AM PKT
+- [queued] normal | Pakistani Businesses Warn Interest Rates Continue to Stifle Economic A | Tue 15 Dec, 04:48 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION COMMITTEE & GANDAPUR'.
+- Published '[YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SALMAN AKRAM RAJA | PTI’S INTERNAL WAR'.
 
 ## Gemini usage
-- Calls: 5 | prompt tokens: 5667 | output tokens: 4444
-- Errors: 3
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 4 | prompt tokens: 8550 | output tokens: 3482
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
