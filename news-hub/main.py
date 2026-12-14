@@ -1882,10 +1882,11 @@ def make_poster(item, tag):
     """Render from the fixed local newsroom master; no external image API or missing image helper."""
     os.makedirs(POSTER_DIR, exist_ok=True)
     path = f"{POSTER_DIR}/{tag}-{item['qid']}.jpg"
-    urdu_headline = str((item.get("poster") or {}).get("ur") or "").strip()
-    if not has_urdu_script(urdu_headline):
-        raise ValueError("Urdu-first poster blocked: valid Urdu-script headline is missing")
-    poster.render(urdu_headline, item["poster"]["en"], item["category"],
+    # English-only poster output: keep Urdu/Hindi out of the published artwork.
+    english_headline = str((item.get("poster") or {}).get("en") or "").strip()
+    if not english_headline:
+        raise ValueError("English poster blocked: a valid English headline is missing")
+    poster.render("", english_headline, item["category"],
                   item["priority"] == "breaking", [item.get("source_name") or "News Desk"],
                   HANDLE, path, variant=0, tag=item.get("tag"),
                   person=None, credit=item.get("source_name") or "News Desk",
