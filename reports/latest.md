@@ -1,15 +1,15 @@
-# News Hub report - Sun 13 Dec, 07:25 PM PKT
+# News Hub report - Mon 14 Dec, 10:16 AM PKT
 
 ## Collection
-- New items this run: 224 | items in rolling pool: 224
-- Unique story clusters: 206 (duplicates merged: 18)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 23, samaa tv 13, Al Jazeera 11, ProPakistani 9, Engadget 6, Pakistan Today 6, The News International 5, ARY News 5, Dawn 4, Dawn Latest 4, Jang Urdu 4
+- New items this run: 126 | items in rolling pool: 126
+- Unique story clusters: 114 (duplicates merged: 12)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
+- Items per outlet: The Express Tribune 17, Dawn Latest 15, Dawn Pakistan 13, Profit by Pakistan Today 12, Dawn 11, Geo News 10, Al Jazeera 7, ARY News 5, Investify 5, ProPakistani 4, samaa tv 3, TechJuice 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION COMMITTEE & GANDAPUR | https://www.youtube.com/watch?v=JrcGzuAK_4Q
+- Adeel Raja: MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SALMAN AKRAM RAJA | PTI’S INTERNAL WAR | https://www.youtube.com/watch?v=-vyn7OdTBYo
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,139 +25,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 102/120 | empty: 4 | failed: 14 | malformed/partial: 14
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express Tribune Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Al Jazeera India politics | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Hum News | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Punjab Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Sindh Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Reuters | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Bloomberg | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Profit Search | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Iran's foreign minister visits Libya for the first time in 15 years  [NORMAL]
-- Poster: ایران کے وزیر خارجہ کا پندره سال میں پہلا دورہ لیبیا / Iran FM in Libya for first visit in 15 years | category politics
-- Alternative headline: Libya welcomes Iranian foreign minister in historic visit after 15 years
+### PPP pitches truth commission amid political turmoil  [NORMAL]
+- Poster: پی پی پی کا سیاسی بحران کے حل کے لیے کمیشن کا مطالبہ / PPP pitches truth commission amid political turmoil | category politics
+- Alternative headline: PPP seeks truth, reconciliation commission for political stability
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm0xbTVMSlJ3Vm9mTGtpcEh6emk2SHhwUmVjZjVZQUJkeFlBdHQ0bjkyOHhqZHZxc1lvUHd0MktzeFlObEJpZlpPc1doZjdOSnFKT2E3aU8yOTByeERkcVJEYmU4LTZOWXhiWndNaFZ0aUUya3lpWkxDY0tDNWpZNEVaN0UwRDRVMEdxVVQ4VExPZ0FpYlNpNw?oc=5
-- Supporting coverage: Dawn, ARY News
-- Keywords: Iran foreign minister Libya visit, Iran Libya relations, foreign minister, Tripoli, diplomatic visit | hashtags: #Iran #Libya #ForeignMinister #Diplomacy
-- Scheduled: Sun 13 Dec, 07:25 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5
+- Supporting coverage: The Express Tribune, Dawn Pakistan
+- Keywords: truth commission, PPP, political turmoil, political stability, Bilawal Bhutto, reconciliation | hashtags: #PPP #PakistanPolitics #TruthCommission #BilawalBhutto #PoliticalStability
+- Scheduled: Mon 14 Dec, 10:16 AM PKT
 - Caption:
 ```
-Iran's foreign minister has arrived in Libya, marking the first high-level diplomatic visit between the two countries in 15 years.
+The Pakistan Peoples Party has pitched a truth and reconciliation commission to navigate ongoing political turmoil and foster stability.
 
-Iran's foreign minister has arrived in Libya for an official visit, marking the first such diplomatic trip between the two nations in 15 years. The visit highlights evolving diplomatic engagements and regional outreach by Tehran.
+The Pakistan Peoples Party (PPP) has proposed the establishment of a truth and reconciliation commission amidst ongoing political turmoil in the country, aiming to foster political stability through structured dialogue.
 
-ایران کے وزیر خارجہ نے لیبیا کا سرکاری دورہ کیا ہے، جو پندره سال کے طویل عرصے میں دونوں ممالک کے درمیان پہلا اعلیٰ سطح کا سفارتی دورہ ہے۔
+پاکستان پیپلز پارٹی (پی پی پی) نے ملک میں جاری سیاسی بحران کے درمیان ایک سچائی اور مفاہمتی کمیشن قائم کرنے کی تجویز پیش کی ہے، جس کا مقصد منظم بات چیت کے ذریعے سیاسی استحکام کو فروغ دینا ہے۔
+
+First reported by The Express Tribune.
+
+#PPP #PakistanPolitics #TruthCommission #BilawalBhutto #PoliticalStability
+```
+
+### At least 39 killed as 5.8-magnitude earthquake rocks northwest China  [NORMAL]
+- Poster: چین میں خوفناک زلزلہ، کم از کم 39 افراد جاں بحق / At least 39 killed in northwest China earthquake | category disaster
+- Alternative headline: Earthquake in northwest China kills 39, trapping dozens
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china
+- Supporting coverage: Geo News, Al Jazeera, Dawn, Dawn Latest, ARY News
+- Keywords: earthquake, China earthquake, Gansu province, casualty, rescue operations, tremor | hashtags: #ChinaEarthquake #Gansu #Earthquake #Rescue #BreakingNews
+- Scheduled: Mon 14 Dec, 10:26 AM PKT
+- Caption:
+```
+A powerful 5.8-magnitude earthquake struck northwest China's Gansu province, leaving at least 39 people dead and dozens injured.
+
+A 5.8-magnitude earthquake struck China's northwestern Gansu province, killing at least 39 people and injuring 66 others. Rescue workers and hundreds of personnel have been dispatched to search for survivors trapped beneath collapsed buildings in the hilly rural area.
+
+چین کے شمال مغربی صوبے گانسو میں 5.8 شدت کے زلزلے کے نتیجے میں کم از کم 39 افراد جاں بحق اور 66 زخمی ہو گئے۔ امدادی کارکنوں اور سینکڑوں اہلکاروں کو دیہی علاقے میں منہدم عمارتوں کے ملبے تلے دبے افراد کی تلاش کے لیے روانہ کر دیا گیا ہے۔
+
+First reported by Geo News.
+
+#ChinaEarthquake #Gansu #Earthquake #Rescue #BreakingNews
+```
+
+### Binance signals big bet on Pakistan as regulatory framework eyed  [NORMAL]
+- Poster: بائنانس کی پاکستان میں دلچسپی، ریگولیٹری فریم ورک پر زور / Binance signals big bet on Pakistan | category tech
+- Alternative headline: As Binance signals big bet on Pakistan, regulatory framework remains key
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion
+- Supporting coverage: Dawn Latest, Dawn
+- Keywords: Binance, Pakistan, cryptocurrency, regulatory framework, digital assets, remittances | hashtags: #Binance #Pakistan #Crypto #DigitalEconomy #Blockchain
+- Scheduled: Mon 14 Dec, 10:36 AM PKT
+- Caption:
+```
+Global cryptocurrency exchange Binance is keen to expand operations in Pakistan, contingent upon a formal regulatory framework.
+
+Global crypto exchange Binance is looking to deepen its engagement with Pakistan and expand operations into remittances, payments, and digital assets. Senior executives noted that Pakistan's young demographics and large remittance flows make it an important market, provided a formal regulatory framework is established.
+
+عالمی کرپٹو ایکسچینج بائنانس پاکستان کے ساتھ اپنے تعلقات کو گہرا کرنے اور ترسیلات زر، ادئگیوں اور ڈیجیٹل اثاثوں میں اپنے آپریشنز کو بڑھانے کا خواہاں ہے۔ سینئر ایگزیکٹوز نے بتایا کہ پاکستان کی نوجوان آبادی اور بڑی ترسیلات زر اسے ایک اہم مارکیٹ بناتی ہیں، بشرطیکہ ایک باضابطہ ریگولیٹری فریم ورک قائم کیا جائے۔
+
+First reported by Dawn Latest.
+
+#Binance #Pakistan #Crypto #DigitalEconomy #Blockchain
+```
+
+### Punjab govt approves 20 rubber dams on four rivers  [NORMAL]
+- Poster: پنجاب حکومت کی چار دریاؤں پر 20 ربڑ ڈیم بنانے کی منظوری / Punjab govt approves 20 rubber dams on four rivers | category disaster
+- Alternative headline: Punjab government greenlights 20 rubber dams across four rivers
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: rubber dams, Punjab government, rivers, water conservation, infrastructure | hashtags: #Punjab #RubberDams #WaterConservation #Pakistan
+- Scheduled: Mon 14 Dec, 10:46 AM PKT
+- Caption:
+```
+The Punjab government has approved the construction of 20 rubber dams across four rivers to improve water management.
+
+The Punjab government has officially approved the construction of 20 rubber dams across four rivers in the province, aiming to enhance water conservation and management capabilities.
+
+پنجاب حکومت نے صوبے کے چار دریاؤں پر 20 ربڑ ڈیموں کی تعمیر کی باضابطہ منظوری دے دی ہے، جس کا مقصد پانی کے تحفظ اور انتظام کی صلاحیتوں کو بہتر بنانا ہے۔
 
 First reported by Dawn.
 
-#Iran #Libya #ForeignMinister #Diplomacy
+#Punjab #RubberDams #WaterConservation #Pakistan
 ```
 
-### Dar and Egyptian FM discuss regional developments and cooperation  [NORMAL]
-- Poster: اسحاق ڈار اور مصری وزیر خارجہ کی علاقائی صورتحال پر گفتگو / Dar, Egyptian FM discuss regional developments | category politics
-- Alternative headline: Foreign Minister Dar holds talks with Egyptian counterpart on regional issues
+### Meta users face major disruption as apps go down  [NORMAL]
+- Poster: انسٹاگرام، فیس بک اور واٹس ایپ سروسز معطل، صارفین پریشان / Meta users face major disruption as apps go down | category tech_apps
+- Alternative headline: Instagram, Facebook, and WhatsApp suffer major outage
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRCLWdyUEw0OHZjX1BySENFSk9pcVZNandDRzV2alRrblltV3lWY0kyLURpU25aOUh0S1R3YjVLX1p2enhjRV94YXdBSmlnTFZQd3JZb3JFcUlXNG5Hd29kaHM0NEF1X2Z6U056a1dfeEpheDljNm9ZN2JqU0gzaVoyY2o3Z2Q2T2lnTXhiR0lodDFqd3c?oc=5
-- Supporting coverage: samaa tv, Pakistan Today
-- Keywords: Ishaq Dar Egyptian FM, Pakistan Egypt relations, foreign minister, regional developments | hashtags: #IshaqDar #Egypt #Pakistan #ForeignOffice
-- Scheduled: Sun 13 Dec, 07:35 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5
+- Supporting coverage: TechJuice, samaa tv
+- Keywords: Meta outage, WhatsApp down, Instagram down, Facebook down, tech disruption | hashtags: #MetaDown #WhatsAppDown #InstagramDown #FacebookDown #TechNews
+- Scheduled: Mon 14 Dec, 10:56 AM PKT
 - Caption:
 ```
-Pakistan's foreign leadership and Egypt's foreign minister have held discussions focusing on evolving regional developments and bilateral ties.
+Meta users worldwide experienced a major disruption as Instagram, Facebook, and WhatsApp went down.
 
-Foreign Minister Ishaq Dar and his Egyptian counterpart held a detailed meeting to discuss key regional developments, bilateral cooperation, and matters of mutual interest.
+Users of Meta platforms faced major disruptions globally as popular applications including Instagram, Facebook, and WhatsApp experienced unexpected outages, leaving millions unable to access the services.
 
-وزیر خارجہ اسحاق ڈار اور مصری ہم منصب نے علاقائی صورتحال اور دو طرفہ تعاون کے امور پر تفصیلی تبادلہ خیال کیا۔
+میٹا کے پلیٹ فارمز کے صارفین کو دنیا بھر میں اس وقت شدید مشکلات کا سامنا کرنا پڑا جب انسٹاگرام، فیس بک اور واٹس ایپ سمیت مقبول ایپلی کیشنز اچانک بند ہو گئیں، جس کی وجہ سے لاکھوں صارفین ان سروسز تک رسائی حاصل کرنے سے قاصر رہے۔
 
 First reported by samaa tv.
 
-#IshaqDar #Egypt #Pakistan #ForeignOffice
+#MetaDown #WhatsAppDown #InstagramDown #FacebookDown #TechNews
 ```
 
-### Indonesian military helicopter crash leaves six dead and one injured  [NORMAL]
-- Poster: انڈونیشیا میں فوجی ہیلی کاپٹر حادثہ، 6 اہلکار جاں بحق / Indonesia military helicopter crash kills six | category disaster
-- Alternative headline: Six killed in military helicopter crash in Indonesia
+### Peshawar's traffic crisis deepens amid official neglect  [NORMAL]
+- Poster: پشاور میں ٹریفک کا بحران سنگین تر ہو گیا / Peshawar's traffic crisis deepens amid official neglect | category other
+- Alternative headline: Traffic crisis in Peshawar worsens due to ongoing neglect
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Indonesia helicopter crash, military helicopter, crash casualties, Indonesia military | hashtags: #Indonesia #HelicopterCrash #BreakingNews #Military
-- Scheduled: Sun 13 Dec, 07:45 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Peshawar traffic, traffic crisis, Peshawar, commuters, urban neglect | hashtags: #Peshawar #TrafficCrisis #UrbanIssues #Pakistan
+- Scheduled: Mon 14 Dec, 11:06 AM PKT
 - Caption:
 ```
-A tragic military helicopter crash in Indonesia has resulted in the deaths of six people, with another individual sustaining injuries.
+The traffic crisis in Peshawar has deepened significantly amid mounting neglect from authorities.
 
-A military helicopter crash in Indonesia has claimed the lives of six people, while leaving at least one other person injured. Authorities have launched an investigation into the cause of the fatal incident.
+The traffic crisis in Peshawar has worsened severely due to persistent official neglect, causing immense difficulties for commuters and daily gridlocks across the city.
 
-انڈونیشیا میں ایک فوجی ہیلی کاپٹر کے حادثے میں چھ افراد جاں بحق اور ایک زخمی ہو گیا ہے۔ حکام نے واقعے کی تحقیقات شروع کر دی ہیں۔
+حکام کی مسلسل غفلت کے باعث پشاور میں ٹریفک کا بحران شدید تر ہو گیا ہے، جس کی وجہ سے مسافروں کو شدید مشکلات کا سامنا ہے اور شہر بھر میں ٹریفک کی روانی متاثر ہو رہی ہے۔
 
-First reported by Dawn.
+First reported by The Express Tribune.
 
-#Indonesia #HelicopterCrash #BreakingNews #Military
+#Peshawar #TrafficCrisis #UrbanIssues #Pakistan
 ```
 
-### Naqvi casts doubt on Asian Cricket Council's future existence  [NORMAL]
-- Poster: اے سی سی کا وجود اسی وقت ہونا چاہیے جب وہ مقصد پورا کرے: محسن نقوی / ACC should only exist if it serves a purpose: Naqvi | category sports
-- Alternative headline: ACC must serve a clear purpose or cease to exist, says Naqvi
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFNPOE9sTWhpa1d1SmRnZ01tRm41LXRQZHdPN185YmRBVy1sRWMzcEcyY0Q5SXlOdlQzVGdzZVdzSUxLQWh1bmJQaF9ieWN2UE5UVnFuQlJYdkZxNzZyYkg3eEROd0dQVlA3NGFCQVRpZUU5Ylp0aWZJbHYzaWhnZ0x6d01DNmFuUmllbUZCTU9qZ3pFQ0g2VG1STEZuV1h0a1hfcURhcllvcnlKU2dETTllc2FXMU9YblJLdkZqUnpIS0pt?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Mohsin Naqvi ACC future, Asian Cricket Council, PCB Chairman, cricket administration | hashtags: #MohsinNaqvi #ACC #PCB #Cricket
-- Scheduled: Sun 13 Dec, 07:55 PM PKT
-- Caption:
-```
-PCB Chairman Mohsin Naqvi has questioned the viability and future of the Asian Cricket Council, stating it must genuinely serve its purpose.
-
-Pakistan Cricket Board chief Mohsin Naqvi has openly cast doubt on the future relevance of the Asian Cricket Council, asserting that the organization should only continue to exist if it actively serves a meaningful purpose for member nations.
-
-چیئرمین پی سی بی محسن نقوی نے ایشین کرکٹ کونسل (اے سی سی) کے مستقبل پر سوالات اٹھاتے ہوئے کہا ہے کہ اس ادارے کو اسی صورت میں قائم رہنا چاہیے جب یہ اپنا مقصد مؤثر طریقے سے پورا کرے۔
-
-First reported by Dawn.
-
-#MohsinNaqvi #ACC #PCB #Cricket
-```
-
-### One killed, another injured in Karachi scrap market shooting by fake cops  [NORMAL]
-- Poster: کراچی: کباڑی مارکیٹ میں پولیس وردی ملبوس افراد کی فائرنگ سے ایک نوجوان جاں بحق / Karachi scrap market shooting kills one | category crime
-- Alternative headline: Man killed in Karachi market shooting involving men in police uniforms
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1641675 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1641675
-- Supporting coverage: Jang Urdu, UrduPoint
-- Keywords: Karachi scrap market shooting, Federal B Area Karachi, fake police shooting, Karachi crime | hashtags: #Karachi #CrimeNews #BreakingNews #SindhPolice
-- Scheduled: Sun 13 Dec, 08:05 PM PKT
-- Caption:
-```
-A young man was killed and another injured when men dressed in police uniforms opened fire following a dispute at a Karachi scrap market.
-
-A dispute over copper at a scrap market in Federal B Area Block 9, Karachi, turned deadly when six men dressed in police uniforms opened fire. The incident resulted in the death of one youth and injuries to another, prompting a police investigation.
-
-کراچی کے علاقے فیڈرل بی ایریا میں کباڑی مارکیٹ میں تانبا اٹھانے کے تنازع پر پولیس وردی میں ملبوس افراد کی فائرنگ سے ایک نوجوان جاں بحق اور دوسرا زخمی ہو گیا۔ پولیس واقعے کی تحقیقات کر رہی ہے۔
-
-First reported by Jang Urdu.
-
-#Karachi #CrimeNews #BreakingNews #SindhPolice
-```
-
-- Indian outlets blocked this run: 8 items
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -274,24 +309,21 @@ First reported by Jang Urdu.
 - [published] promo | [YouTube] POLITICAL BLACKMAIL! WHO IS RUNNING PAKISTAN? SANAAULLAH’S W | Fri 11 Dec, 10:12 PM PKT
 - [published] promo | [YouTube] ENGINEER ALI MIRZA EXPOSED? EON PODCAST, SINDH FLAGS & WHERE | Sat 12 Dec, 01:50 PM PKT
 - [published] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
-- [queued] promo | [YouTube] MARYAM NAWAZ’S SCOOTER SCHEME BACKFIRES? | Sun 13 Dec, 06:02 AM PKT
-- [queued] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
-- [queued] normal | Iran's foreign minister visits Libya for the first time in 15 years | Sun 13 Dec, 07:25 PM PKT
-- [queued] normal | Dar and Egyptian FM discuss regional developments and cooperation | Sun 13 Dec, 07:35 PM PKT
-- [queued] normal | Indonesian military helicopter crash leaves six dead and one injured | Sun 13 Dec, 07:45 PM PKT
-- [queued] normal | Naqvi casts doubt on Asian Cricket Council's future existence | Sun 13 Dec, 07:55 PM PKT
-- [queued] normal | One killed, another injured in Karachi scrap market shooting by fake c | Sun 13 Dec, 08:05 PM PKT
+- [published] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
+- [queued] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
+- [queued] normal | PPP pitches truth commission amid political turmoil | Mon 14 Dec, 10:16 AM PKT
+- [queued] normal | At least 39 killed as 5.8-magnitude earthquake rocks northwest China | Mon 14 Dec, 10:26 AM PKT
+- [queued] normal | Binance signals big bet on Pakistan as regulatory framework eyed | Mon 14 Dec, 10:36 AM PKT
+- [queued] normal | Punjab govt approves 20 rubber dams on four rivers | Mon 14 Dec, 10:46 AM PKT
+- [queued] normal | Meta users face major disruption as apps go down | Mon 14 Dec, 10:56 AM PKT
+- [queued] normal | Peshawar's traffic crisis deepens amid official neglect | Mon 14 Dec, 11:06 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT!'.
+- Published '[YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION COMMITTEE & GANDAPUR'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 6828 | output tokens: 3063
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 5 | prompt tokens: 5667 | output tokens: 4444
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,

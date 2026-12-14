@@ -256849,7 +256849,1547 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7fc5a22965053135f4ddf5de",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T02:45:23+00:00",
+      "last_update": "2026-12-14T04:55:59+00:00",
+      "event": "At least 39 killed, 66 injured, as 5.8-magnitude earthquake rocks northwest China",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "10km",
+        "202",
+        "2026",
+        "900",
+        "and",
+        "cctvquake",
+        "china",
+        "county",
+        "covered",
+        "december",
+        "depth",
+        "dogs",
+        "earthquake",
+        "following",
+        "gansu",
+        "huining",
+        "injured",
+        "killed",
+        "least",
+        "magnitude",
+        "more",
+        "northwest",
+        "personnel",
+        "province",
+        "rescue",
+        "rescuers",
+        "rocks",
+        "rubble",
+        "search",
+        "snow",
+        "struck",
+        "than",
+        "through",
+        "vehicles"
+      ],
+      "source_excerpt": "Rescuers search through snow-covered rubble following a 5.8-magnitude earthquake in Huining county, northwest China's Gansu province, on December 14, 2026. —CCTVQuake struck Huining county in Gansu province at a depth of 10km. More than 900 rescue personnel, 202 vehicles and 26 dogs...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china",
+          "published_at": "2026-12-14T02:45:23+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "published_at": "2026-12-14T03:02:15+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHNrUEhLVDJTb2k0Y2F2cEFUOVpZdFZ0akp3SDVkbVVrdElqdjNadGExYWVOc2gyWEpBYU15QjFtRXc1bzFrSEswT2RfUVVneHEwcGFYUkxUTDc5VUFQaDRXWnJrNWloX0x3cmlmT2dtQWcwYjZ4azRHVTRtRTBCMlFpZUhGdy1veDdHZ3pEVQ?oc=5",
+          "published_at": "2026-12-14T04:38:26+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051146/earthquake-in-northwestern-china-kills-39-injures-90",
+          "published_at": "2026-12-14T04:39:59+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/earthquake-in-northwest-china-kills-39-trapping-dozens",
+          "published_at": "2026-12-14T04:55:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china",
+        "publisher_url": "https://www.geo.tv/latest/694978-at-least-39-killed-66-injured-as-58-magnitude-earthquake-rocks-northwest-china",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ffe7acc6f8eeba85f0857f1a",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:22:19+00:00",
+      "last_update": "2026-12-14T03:22:31+00:00",
+      "event": "As Binance signals big bet on Pakistan, regulatory framework remains key to its expansion",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bet",
+        "big",
+        "binance",
+        "expansion",
+        "framework",
+        "its",
+        "key",
+        "pakistan",
+        "regulatory",
+        "remains",
+        "signals"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion",
+          "published_at": "2026-12-14T03:22:19+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qUFd0QlRtWVZuR1RNN2pWRXJPUkVxX0J0dEMtdkg2Y0VfRlhSUUgxeDJDZlBfWWl1YmJZU1pZUnFYamtKN2tYeA?oc=5",
+          "published_at": "2026-12-14T03:22:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion",
+        "publisher_url": "https://www.dawn.com/news/2051136/as-binance-signals-big-bet-on-pakistan-regulatory-framework-remains-key-to-its-expansion",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84e97e94b7d00112c410dde7",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:06:12+00:00",
+      "last_update": "2026-12-14T03:06:12+00:00",
+      "event": "Punjab govt approves 20 rubber dams on four rivers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approves",
+        "dams",
+        "dawn",
+        "four",
+        "govt",
+        "punjab",
+        "rivers",
+        "rubber"
+      ],
+      "source_excerpt": "Punjab govt approves 20 rubber dams on four rivers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5",
+          "published_at": "2026-12-14T03:06:12+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051114/punjab-govt-approves-20-rubber-dams-on-four-rivers",
+          "published_at": "2026-12-14T03:06:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1dDWXBMcThBcE93M3c3TDFSSmNqWms3aVVrdmtia1lNQkkzRVFWOGZqOGJoSjhhV1hXTkhVaDZxWVdzRVlobS0yaDByVWFlSE1GM2xTLUs1UmQxZVhxcGd6OHJZOTVqSHA1SkR5cFBVeS03SEVoZGpnSkpMMnBXNUt6d3Q0R1hleFZkYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "50053fedac7e6dc25f40d186",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:51:12+00:00",
+      "last_update": "2026-12-14T05:14:33+00:00",
+      "event": "Meta users face major disruption as Instagram, Facebook, WhatsApp go down",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disruption",
+        "down",
+        "face",
+        "facebook",
+        "instagram",
+        "major",
+        "meta",
+        "samaa",
+        "users",
+        "whatsapp"
+      ],
+      "source_excerpt": "Meta users face major disruption as Instagram, Facebook, WhatsApp go down samaa tv",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/why-are-whatsapp-instagram-and-facebook-not-working/",
+          "published_at": "2026-12-14T04:51:12+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5",
+          "published_at": "2026-12-14T05:14:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdVTGZ0VEZXbl9xSWNRQlFnZGV3eWlROUFuOFE3U1JKM0ExVWtJSy1wRU1hWkVOc2p6TjRWMFRWdnBYb2NrVzhqc2xvUkpSdmVSSDBmazAwX1RZTVR5Wk5aTkk3ekhqdGFVQnFjaGtTOV9pU043bkEwRENOLTk1cXZvNm5oUHVvNXJKSjhGdnlBMDFNU0R5QWg3V0pQMDBwaVZQUzN3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e49e80fe0347042f2270d591",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T02:31:26+00:00",
+      "last_update": "2026-12-14T03:38:01+00:00",
+      "event": "PPP pitches truth commission amid political turmoil",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "commission",
+        "express",
+        "pitches",
+        "political",
+        "ppp",
+        "the",
+        "tribune",
+        "truth",
+        "turmoil"
+      ],
+      "source_excerpt": "PPP pitches truth commission amid political turmoil The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5",
+          "published_at": "2026-12-14T02:31:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability",
+          "published_at": "2026-12-14T03:38:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVBySHgzR2JoeENqM3J0RDVsZk0wWjVwOTVDVzg3eGFWaktXRi12NG15MEVWNGNXdXl6VmlpSGdiWnAxczFHOHc4VE9Pd3BubWpCbEYtTE9sckNQeU1vdFRFRmVUeDJHaHRYcnBrZDVpcE1lU20xN0lmc212SzdOTG5zbV9GbjFXb0JKQkdGM2VtZ9IBmgFBVV95cUxQVGFOT0NwaExFLTh1cko3aGc1ME8tVjZ2aGhHbUtCZjItdzItZHpIaEdYbWpDWTVuWG9ZekJzcVdzNU9hQnRsbG5GbmRVM1RhZC0tSUV3WWotdlFKMENTbUQtQWV1d1hkM2RXejF3OThyWm5ZcVRMUVpnMHo1bVhZMldCVXFfT1ZudE81LVRNYmljc1h5T1JRbGlR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "501e46d59ac679e25886f7a4",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:39:50+00:00",
+      "last_update": "2026-12-14T03:39:50+00:00",
+      "event": "Peshawar's traffic crisis deepens amid neglect",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "crisis",
+        "deepens",
+        "express",
+        "neglect",
+        "peshawar",
+        "the",
+        "traffic",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar's traffic crisis deepens amid neglect The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5",
+          "published_at": "2026-12-14T03:39:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkMtaGtJTmFrUDBXMkY0c3dhWXhCRFdiWEF2VXlxMFdReC1UQ25XeDloVWtRM3hTZHhHMHlYdU1PcndUWC0zdlFVbUZSZTRhZ2tzWS04YXRLTi1ITGxYMW85bGdWc2VaWk0zc25HNzZXUVVBUUdnWmhzemdJWEVxVzViR2NlUXJYQlHSAZIBQVVfeXFMTmd4dkc1T1hCZEFPd1ZCU2JCMmtQN1FrY0ZaZ2RFQXhhV3k1cHpKMTZpNHdCdmZ4bjN4ZTBSSmlVanlLMTc1SkdJemNPdkllR1NobE1OS1MyM1gzSjJxeU1UN0dtX1dZRENrNi1PNHhMemN4and0amxhems3eHFNaHNRUUF4MzZva0R1UHRIYzVyN1E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5506da961b93bd39bde9885a",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:49:32+00:00",
+      "last_update": "2026-12-14T03:49:32+00:00",
+      "event": "Sugar mills warn production could halt if Sindh govt does not review sugarcane price",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "could",
+        "does",
+        "govt",
+        "halt",
+        "mills",
+        "not",
+        "price",
+        "production",
+        "review",
+        "sindh",
+        "sugar",
+        "sugarcane",
+        "warn"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051139/sugar-mills-warn-production-could-halt-if-sindh-govt-does-not-review-sugarcane-price",
+          "published_at": "2026-12-14T03:49:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051139/sugar-mills-warn-production-could-halt-if-sindh-govt-does-not-review-sugarcane-price",
+        "publisher_url": "https://www.dawn.com/news/2051139/sugar-mills-warn-production-could-halt-if-sindh-govt-does-not-review-sugarcane-price",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df3f80802f5b25397ce42b9f",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:26:43+00:00",
+      "last_update": "2026-12-14T04:26:43+00:00",
+      "event": "11,000 passengers expected to use Lahore’s trackless tram daily",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "according",
+        "and",
+        "bagh",
+        "based",
+        "boulevard",
+        "business",
+        "central",
+        "chowk",
+        "daily",
+        "district",
+        "documen",
+        "expected",
+        "from",
+        "gulberg",
+        "jail",
+        "kalma",
+        "lahore",
+        "main",
+        "mall",
+        "nasser",
+        "nearly",
+        "official",
+        "passengers",
+        "project",
+        "proposed",
+        "road",
+        "route",
+        "service",
+        "starting",
+        "tbt",
+        "the",
+        "trackless",
+        "tram",
+        "tyre",
+        "use",
+        "used",
+        "via"
+      ],
+      "source_excerpt": "LAHORE: The proposed Tyre-Based Tram (TBT) service project is expected to be daily used by nearly 11,000 passengers on the route starting from the Central Business District’s Route-47 to Nasser Bagh via Kalma Chowk, Gulberg Main Boulevard, the Jail Road and The Mall. According to an official documen",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051044/11000-passengers-expected-to-use-lahores-trackless-tram-daily",
+          "published_at": "2026-12-14T04:26:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051044/11000-passengers-expected-to-use-lahores-trackless-tram-daily",
+        "publisher_url": "https://www.dawn.com/news/2051044/11000-passengers-expected-to-use-lahores-trackless-tram-daily",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "22bc39f958eaf7551379f082",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:02:13+00:00",
+      "last_update": "2026-12-14T05:02:13+00:00",
+      "event": "Ruling elite reluctant to devolve powers to local govts, political leaders acknowledge at Karachi seminar",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acknowledge",
+        "devolve",
+        "elite",
+        "govts",
+        "karachi",
+        "leaders",
+        "local",
+        "political",
+        "powers",
+        "reluctant",
+        "ruling",
+        "seminar"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051148/ruling-elite-reluctant-to-devolve-powers-to-local-govts-political-leaders-acknowledge-at-karachi-seminar",
+          "published_at": "2026-12-14T05:02:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051148/ruling-elite-reluctant-to-devolve-powers-to-local-govts-political-leaders-acknowledge-at-karachi-seminar",
+        "publisher_url": "https://www.dawn.com/news/2051148/ruling-elite-reluctant-to-devolve-powers-to-local-govts-political-leaders-acknowledge-at-karachi-seminar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d89318d7f5b9d0a9f6235e51",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:30:54+00:00",
+      "last_update": "2026-12-14T04:30:54+00:00",
+      "event": "Youth killed as pistol goes off while recording video in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accidentally",
+        "after",
+        "allegedly",
+        "along",
+        "area",
+        "bullet",
+        "carrying",
+        "goes",
+        "here",
+        "his",
+        "killed",
+        "lahore",
+        "local",
+        "man",
+        "mobile",
+        "off",
+        "official",
+        "phone",
+        "pistol",
+        "police",
+        "recording",
+        "said",
+        "samanabad",
+        "seminary",
+        "shahid",
+        "student",
+        "succumbed",
+        "sunday",
+        "that",
+        "video",
+        "videos",
+        "was",
+        "went",
+        "while",
+        "with",
+        "wound",
+        "young",
+        "youth"
+      ],
+      "source_excerpt": "LAHORE: A young man succumbed to his bullet wound allegedly after a pistol went off accidentally while recording videos with a phone in Samanabad area here on Sunday. A police official said that Shahid, a student at a local seminary, was recording videos, carrying a pistol, on a mobile phone, along",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051046/youth-killed-as-pistol-goes-off-while-recording-video-in-lahore",
+          "published_at": "2026-12-14T04:30:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051046/youth-killed-as-pistol-goes-off-while-recording-video-in-lahore",
+        "publisher_url": "https://www.dawn.com/news/2051046/youth-killed-as-pistol-goes-off-while-recording-video-in-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e785e0d10c4fce4c97b9d95",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:12:44+00:00",
+      "last_update": "2026-12-14T05:12:44+00:00",
+      "event": "9 major challenges affecting Karachi’s buildings, turning many into deathtraps",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affecting",
+        "buildings",
+        "challenges",
+        "deathtraps",
+        "into",
+        "karachi",
+        "major",
+        "many",
+        "turning"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051145/9-major-challenges-affecting-karachis-buildings-turning-many-into-deathtraps",
+          "published_at": "2026-12-14T05:12:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051145/9-major-challenges-affecting-karachis-buildings-turning-many-into-deathtraps",
+        "publisher_url": "https://www.dawn.com/news/2051145/9-major-challenges-affecting-karachis-buildings-turning-many-into-deathtraps",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee40b65bdf01cf76a841f45a",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:08:57+00:00",
+      "last_update": "2026-12-14T04:08:57+00:00",
+      "event": "19th International Urdu Conference ends with resolutions expressing solidarity with Kashmir, Palestine",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "19th",
+        "conference",
+        "ends",
+        "expressing",
+        "international",
+        "kashmir",
+        "palestine",
+        "resolutions",
+        "solidarity",
+        "urdu",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051141/19th-international-urdu-conference-ends-with-resolutions-expressing-solidarity-with-kashmir-palestine",
+          "published_at": "2026-12-14T04:08:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051141/19th-international-urdu-conference-ends-with-resolutions-expressing-solidarity-with-kashmir-palestine",
+        "publisher_url": "https://www.dawn.com/news/2051141/19th-international-urdu-conference-ends-with-resolutions-expressing-solidarity-with-kashmir-palestine",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6aafe79577c8d7af692177f7",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:59:06+00:00",
+      "last_update": "2026-12-14T03:59:06+00:00",
+      "event": "What ails Karachi, Pakistan’s economic hub",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ails",
+        "economic",
+        "hub",
+        "karachi",
+        "pakistan",
+        "what"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051140/what-ails-karachi-pakistans-economic-hub",
+          "published_at": "2026-12-14T03:59:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051140/what-ails-karachi-pakistans-economic-hub",
+        "publisher_url": "https://www.dawn.com/news/2051140/what-ails-karachi-pakistans-economic-hub",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de9047adba37f6da488fe2bc",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:13:11+00:00",
+      "last_update": "2026-12-14T05:13:11+00:00",
+      "event": "Meta outage reported worldwide, including Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "including",
+        "meta",
+        "outage",
+        "pakistan",
+        "reported",
+        "worldwide"
+      ],
+      "source_excerpt": "Meta outage reported worldwide, including Pakistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/facebook-instagram-whatsapp-face-service-disruptions",
+          "published_at": "2026-12-14T05:13:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/facebook-instagram-whatsapp-face-service-disruptions",
+        "publisher_url": "https://arynews.tv/facebook-instagram-whatsapp-face-service-disruptions",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1ef00245288cc0f8ba44c4b1",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:18:00+00:00",
+      "last_update": "2026-12-14T04:18:00+00:00",
+      "event": "Trump floats Ivanka as next UN ambassador",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambassador",
+        "floats",
+        "geo",
+        "ivanka",
+        "news",
+        "next",
+        "trump"
+      ],
+      "source_excerpt": "Trump floats Ivanka as next UN ambassador Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWxsNVRZVE83UHpsQkE3ZmFBRVBORkh2OGpBNXljWm8yRXZWQ1B3RjAteXgyWmF5MWdPcUdUZkgyRXFYU0IzYVVqby1GUEx0X1prN2pvNGl4Xzg2b1JxSnVta25jeU9UZG1FTUJEVjdBZllqeDBYVVZmTW90TDBvTm5IVmJfLVFmTVBVQ0Fadzk?oc=5",
+          "published_at": "2026-12-14T04:18:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694982-trump-floats-ivanka-as-next-un-ambassador-she-declines",
+          "published_at": "2026-12-14T04:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWxsNVRZVE83UHpsQkE3ZmFBRVBORkh2OGpBNXljWm8yRXZWQ1B3RjAteXgyWmF5MWdPcUdUZkgyRXFYU0IzYVVqby1GUEx0X1prN2pvNGl4Xzg2b1JxSnVta25jeU9UZG1FTUJEVjdBZllqeDBYVVZmTW90TDBvTm5IVmJfLVFmTVBVQ0Fadzk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef7aa99fdf3dbc5adc3cd0c6",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:39:40+00:00",
+      "last_update": "2026-12-14T04:39:40+00:00",
+      "event": "Gold prices fall: 14 Dec, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dec",
+        "fall",
+        "gold",
+        "prices",
+        "samaa"
+      ],
+      "source_excerpt": "Gold prices fall: 14 Dec, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QeFhNa1RybmI3WlJUaGR6bTJBS0FESXBXUEFNREEtdklwaDhpLXViSEZPYlNDOUE3U0tfendKTncyRk1aaUVJNnB4NDAxYVZaMzVpTmlUVVhsZzVBWjBUblY5VXpvclhqbmJjcw?oc=5",
+          "published_at": "2026-12-14T04:39:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QeFhNa1RybmI3WlJUaGR6bTJBS0FESXBXUEFNREEtdklwaDhpLXViSEZPYlNDOUE3U0tfendKTncyRk1aaUVJNnB4NDAxYVZaMzVpTmlUVVhsZzVBWjBUblY5VXpvclhqbmJjcw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3861c57223286b6aa3e35fe9",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:00:01+00:00",
+      "last_update": "2026-12-14T04:00:01+00:00",
+      "event": "Araghchi arrives in Niger on second leg of his Africa trip",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "araghchi",
+        "arrives",
+        "dawn",
+        "his",
+        "leg",
+        "niger",
+        "second",
+        "trip"
+      ],
+      "source_excerpt": "Araghchi arrives in Niger on second leg of his Africa trip Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlJzR2g0WUxLbjIxbDNvTXYtblJPVFJxX3RoNnNMNzdFQTlRR0gwamVjM1ExVWkxUVo1UFNMdmNYdXlUN0k2Ni1NSkhSNi1pWHNwY3dCM2tpdlkyVElXS1NKN01kaWNvTzhGSFJaLXoxUFlmNzlRTUdlZ1BCWVBYdU9PaHlTbDFSV1FZZVpra0NKa0JYUElr?oc=5",
+          "published_at": "2026-12-14T04:00:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlJzR2g0WUxLbjIxbDNvTXYtblJPVFJxX3RoNnNMNzdFQTlRR0gwamVjM1ExVWkxUVo1UFNMdmNYdXlUN0k2Ni1NSkhSNi1pWHNwY3dCM2tpdlkyVElXS1NKN01kaWNvTzhGSFJaLXoxUFlmNzlRTUdlZ1BCWVBYdU9PaHlTbDFSV1FZZVpra0NKa0JYUElr?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bfcc07a2170aa0fd613ddcc1",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:26:00+00:00",
+      "last_update": "2026-12-14T04:26:00+00:00",
+      "event": "Guy Fieri remembers 'true legend' Lee Majors after his death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "death",
+        "fieri",
+        "guy",
+        "his",
+        "international",
+        "lee",
+        "legend",
+        "majors",
+        "news",
+        "remembers",
+        "the",
+        "true"
+      ],
+      "source_excerpt": "Guy Fieri remembers 'true legend' Lee Majors after his death The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZjQ05vY1E1Q2hDeEFZdjRKNXZFcDNoNF9HSTVybWR6Vzc1UGIySnJIa3lVaGs3S3dKbnVocDZsb0FJM0taOFBQeU5KOXAzbXp3VzhhMWJVaUVwNng4VjlYLTFsVkJCUzZOdTFDaTNDalF1VGlTNUlnZWozcjRtcGtPUWo0T21ROE1JS1RJM214VVJIM2U1TkkzbUV3QdIBngFBVV95cUxOanZjQ05vY1E1Q2hDeEFZdjRKNXZFcDNoNF9HSTVybWR6Vzc1UGIySnJIa3lVaGs3S3dKbnVocDZsb0FJM0taOFBQeU5KOXAzbXp3VzhhMWJVaUVwNng4VjlYLTFsVkJCUzZOdTFDaTNDalF1VGlTNUlnZWozcjRtcGtPUWo0T21ROE1JS1RJM214VVJIM2U1TkkzbUV3QQ?oc=5",
+          "published_at": "2026-12-14T04:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZjQ05vY1E1Q2hDeEFZdjRKNXZFcDNoNF9HSTVybWR6Vzc1UGIySnJIa3lVaGs3S3dKbnVocDZsb0FJM0taOFBQeU5KOXAzbXp3VzhhMWJVaUVwNng4VjlYLTFsVkJCUzZOdTFDaTNDalF1VGlTNUlnZWozcjRtcGtPUWo0T21ROE1JS1RJM214VVJIM2U1TkkzbUV3QdIBngFBVV95cUxOanZjQ05vY1E1Q2hDeEFZdjRKNXZFcDNoNF9HSTVybWR6Vzc1UGIySnJIa3lVaGs3S3dKbnVocDZsb0FJM0taOFBQeU5KOXAzbXp3VzhhMWJVaUVwNng4VjlYLTFsVkJCUzZOdTFDaTNDalF1VGlTNUlnZWozcjRtcGtPUWo0T21ROE1JS1RJM214VVJIM2U1TkkzbUV3QQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "088bdf21ecd7299f214c83bc",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:41:29+00:00",
+      "last_update": "2026-12-14T04:41:29+00:00",
+      "event": "New policy planned for informal settlements",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "for",
+        "informal",
+        "new",
+        "planned",
+        "policy",
+        "settlements",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "New policy planned for informal settlements The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVFJiMXdudFUtUjVpcGc5c0Nqci1GYlBUVm9PbjZSTUVUOWlzN1N2MVA5eU54bEJTRWk3TEZlblkzRk8ybFZKZGxiT3N2YVVIRzhKZUhic1BlWGpvODlhVHpRV2pLMFR6eGRlTUZVX2xiZDFiVDljOGNDUUhkbXRSSlF4cVNDVFnSAY8BQVVfeXFMUExTdHVXbXNLN2t0SEJPUk1JWHNjakRIaG1vUFhpaGNqY2MzT1YxczI4Wktld25OMm1hZUNuNUVMUERJeDJ1cjBPTGxma3pHczdKbTZiWDRZVHMybGlXa0wtZ0ptcDVRWHd5R2h6OENpRTBzS1pXWlhYYTZPZWkyUkJ3aWd0dlZjTFFDQTVUaFk?oc=5",
+          "published_at": "2026-12-14T04:41:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVFJiMXdudFUtUjVpcGc5c0Nqci1GYlBUVm9PbjZSTUVUOWlzN1N2MVA5eU54bEJTRWk3TEZlblkzRk8ybFZKZGxiT3N2YVVIRzhKZUhic1BlWGpvODlhVHpRV2pLMFR6eGRlTUZVX2xiZDFiVDljOGNDUUhkbXRSSlF4cVNDVFnSAY8BQVVfeXFMUExTdHVXbXNLN2t0SEJPUk1JWHNjakRIaG1vUFhpaGNqY2MzT1YxczI4Wktld25OMm1hZUNuNUVMUERJeDJ1cjBPTGxma3pHczdKbTZiWDRZVHMybGlXa0wtZ0ptcDVRWHd5R2h6OENpRTBzS1pXWlhYYTZPZWkyUkJ3aWd0dlZjTFFDQTVUaFk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1ab8b2c112ce6735b184351a",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:20:25+00:00",
+      "last_update": "2026-12-14T03:20:25+00:00",
+      "event": "Saudi defence minister to urge US president on Iran",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "defence",
+        "express",
+        "iran",
+        "minister",
+        "president",
+        "saudi",
+        "the",
+        "tribune",
+        "urge"
+      ],
+      "source_excerpt": "Saudi defence minister to urge US president on Iran The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3FrMjBIQzlRZHNQVlJuUXlIdVdDRkw2VHRTUWYzX3k5RE9xcTNLX05NdUh5SDNPa2tkdWdxV1pIUHl2WlhJdWxweVZSaXRkSHFRVUlROGJzY3c5cW41N24zVGVhYU14VXo3VXlIV0s3SUJoQWF6RzQxLXVRcGdxOHJuQlpqSWRMMldOZlhENGdSZ9IBmgFBVV95cUxNVVY5QUZCZkV0N0w3bExuQzN0em9kRDNBMDNNbk9Hc0trVWc3bXFEeGExeEhodkdDVGdTdDBKaUVwa1Z5UnJhamRXSkxiNl9SNVcxQ09Jbl9RLWVOZHZRQ1daakVQcGhfZ3pUdjVIcDRRbzJJWmdBeVRYNTJsU2xwZ3VldF95WTl6TlRBQ1laQ2lRd0NCa2d0OHBB?oc=5",
+          "published_at": "2026-12-14T03:20:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3FrMjBIQzlRZHNQVlJuUXlIdVdDRkw2VHRTUWYzX3k5RE9xcTNLX05NdUh5SDNPa2tkdWdxV1pIUHl2WlhJdWxweVZSaXRkSHFRVUlROGJzY3c5cW41N24zVGVhYU14VXo3VXlIV0s3SUJoQWF6RzQxLXVRcGdxOHJuQlpqSWRMMldOZlhENGdSZ9IBmgFBVV95cUxNVVY5QUZCZkV0N0w3bExuQzN0em9kRDNBMDNNbk9Hc0trVWc3bXFEeGExeEhodkdDVGdTdDBKaUVwa1Z5UnJhamRXSkxiNl9SNVcxQ09Jbl9RLWVOZHZRQ1daakVQcGhfZ3pUdjVIcDRRbzJJWmdBeVRYNTJsU2xwZ3VldF95WTl6TlRBQ1laQ2lRd0NCa2d0OHBB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02145db8276997d6a2f6c9de",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:33:45+00:00",
+      "last_update": "2026-12-14T03:33:45+00:00",
+      "event": "Bannu police put bounty on terrorists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bannu",
+        "bounty",
+        "express",
+        "police",
+        "put",
+        "terrorists",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Bannu police put bounty on terrorists The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pRlMyRG13N3FsVTNOd2oyX1JaX08xUHk5QlhMTnk1Q2ptTWs3dTNYdzdsU2xMU0h5SC13VV9LQjBoU2hEdTZPcnUxa1AwcjVUTzFQLTZNRlJSV19uaGtvNEVUTE4yX09tZmZjaUUzTXVMS2xoTmVqQ0dxOTRzbWPSAYcBQVVfeXFMTlFBc3JYNjZESGQ1MWR1OXRYZ1V1TXk4R1ZDQUZITG9BSG9kUVpLazJoSERrWkVVaU5QbU13eVlHVkxzLWQtblpSYk5IcmJucUZJa2Frc3F1U011UWhXQUhORWtfVUpUVE0xbGdwd1l6LUJZb3JSNnBJM2xVOUJIQkRZZWtEREo0?oc=5",
+          "published_at": "2026-12-14T03:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pRlMyRG13N3FsVTNOd2oyX1JaX08xUHk5QlhMTnk1Q2ptTWs3dTNYdzdsU2xMU0h5SC13VV9LQjBoU2hEdTZPcnUxa1AwcjVUTzFQLTZNRlJSV19uaGtvNEVUTE4yX09tZmZjaUUzTXVMS2xoTmVqQ0dxOTRzbWPSAYcBQVVfeXFMTlFBc3JYNjZESGQ1MWR1OXRYZ1V1TXk4R1ZDQUZITG9BSG9kUVpLazJoSERrWkVVaU5QbU13eVlHVkxzLWQtblpSYk5IcmJucUZJa2Frc3F1U011UWhXQUhORWtfVUpUVE0xbGdwd1l6LUJZb3JSNnBJM2xVOUJIQkRZZWtEREo0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8b5c1fd95d22423e6c42c9d5",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:29:59+00:00",
+      "last_update": "2026-12-14T03:29:59+00:00",
+      "event": "Rabid dogs terrorise Malakand's streets",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dogs",
+        "express",
+        "malakand",
+        "rabid",
+        "streets",
+        "terrorise",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Rabid dogs terrorise Malakand's streets The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVV1VUw4dS1XQUxTNFlHRFFUTkswQkFPREdZNzRLMUZxUUpEaFAxc3N3WXd4cWFTSkRHYm83VC1ZLURPNTRCLTExRVRYc3ZKOE5fdmxGaEsyVmVtSEZrdVN6YjNmU2dLNzJ5aGZRNlptVUFzc09zaURkSGZtSWdDcNIBiAFBVV95cUxNdVBDbTJTTlR0Vk45cEppVUZyZ2Vjcl8tUkUxRVF4cGQ3eHFpSUpaMm9tV2R1amxHcG1FYm5JcEc0aG04Z3JGQ3pNYUctMzl3TFFqSVk4d2NzZ2ZNTXE4dlZ4X0RLU2xUT0tLVDBEd0NlR1I5cjRWTDdZU3NVQ3QxTnpsOGNHVmFx?oc=5",
+          "published_at": "2026-12-14T03:29:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVV1VUw4dS1XQUxTNFlHRFFUTkswQkFPREdZNzRLMUZxUUpEaFAxc3N3WXd4cWFTSkRHYm83VC1ZLURPNTRCLTExRVRYc3ZKOE5fdmxGaEsyVmVtSEZrdVN6YjNmU2dLNzJ5aGZRNlptVUFzc09zaURkSGZtSWdDcNIBiAFBVV95cUxNdVBDbTJTTlR0Vk45cEppVUZyZ2Vjcl8tUkUxRVF4cGQ3eHFpSUpaMm9tV2R1amxHcG1FYm5JcEc0aG04Z3JGQ3pNYUctMzl3TFFqSVk4d2NzZ2ZNTXE4dlZ4X0RLU2xUT0tLVDBEd0NlR1I5cjRWTDdZU3NVQ3QxTnpsOGNHVmFx?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8f108b85546a0f397b8fb07",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:27:14+00:00",
+      "last_update": "2026-12-14T03:27:14+00:00",
+      "event": "Human rights violations at peak, claim lawyers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "action",
+        "ahmad",
+        "ali",
+        "all",
+        "and",
+        "balochistan",
+        "buledi",
+        "chairman",
+        "claim",
+        "claimed",
+        "committee",
+        "concern",
+        "country",
+        "day",
+        "desc",
+        "expressed",
+        "have",
+        "human",
+        "international",
+        "issued",
+        "kurd",
+        "lawyers",
+        "leaders",
+        "legal",
+        "over",
+        "pakistan",
+        "peak",
+        "quetta",
+        "rahib",
+        "reached",
+        "rights",
+        "statement",
+        "the",
+        "their",
+        "they",
+        "violations",
+        "what"
+      ],
+      "source_excerpt": "QUETTA: Human rights violations in Balochistan and across the country have reached their peak, All Pakistan Lawyers Action Committee Chairman Ali Ahmad Kurd and Rahib Buledi have claimed. In a statement issued on International Human Rights Day, the legal leaders expressed concern over what they desc",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051103/human-rights-violations-at-peak-claim-lawyers",
+          "published_at": "2026-12-14T03:27:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051103/human-rights-violations-at-peak-claim-lawyers",
+        "publisher_url": "https://www.dawn.com/news/2051103/human-rights-violations-at-peak-claim-lawyers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "616ddb8cf0a17b300ae53a42",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:32:32+00:00",
+      "last_update": "2026-12-14T03:32:32+00:00",
+      "event": "Nepra chief Waseem Mukhtar passes away",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "announce",
+        "authority",
+        "away",
+        "battle",
+        "before",
+        "being",
+        "cancer",
+        "chairman",
+        "chief",
+        "electric",
+        "evening",
+        "government",
+        "has",
+        "his",
+        "hospital",
+        "islamabad",
+        "lahore",
+        "laid",
+        "mukhtar",
+        "national",
+        "nepra",
+        "offici",
+        "passed",
+        "passes",
+        "power",
+        "private",
+        "prolonged",
+        "regulatory",
+        "rest",
+        "same",
+        "successor",
+        "sunday",
+        "the",
+        "waseem",
+        "with",
+        "yet"
+      ],
+      "source_excerpt": "ISLAMABAD: National Electric Power Regulatory Authority (Nepra) Chairman Waseem Mukhtar passed away at a private hospital in Islamabad on Sunday after a prolonged battle with cancer before being laid to rest in Lahore the same evening. The government has yet to announce his successor, with no offici",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051106/nepra-chief-waseem-mukhtar-passes-away",
+          "published_at": "2026-12-14T03:32:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051106/nepra-chief-waseem-mukhtar-passes-away",
+        "publisher_url": "https://www.dawn.com/news/2051106/nepra-chief-waseem-mukhtar-passes-away",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cc14f26824bd14e632e2ad2d",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:14:22+00:00",
+      "last_update": "2026-12-14T05:14:22+00:00",
+      "event": "Six posts at Pims filled after nursery fire incident fall vacant",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "after",
+        "and",
+        "august",
+        "contract",
+        "expiry",
+        "fall",
+        "fallen",
+        "filled",
+        "fire",
+        "have",
+        "incident",
+        "incumbents",
+        "institute",
+        "islamabad",
+        "left",
+        "many",
+        "may",
+        "medical",
+        "newborns",
+        "noted",
+        "nursery",
+        "other",
+        "pakistan",
+        "periods",
+        "pims",
+        "posts",
+        "sciences",
+        "six",
+        "that",
+        "the",
+        "this",
+        "vacant",
+        "which",
+        "year"
+      ],
+      "source_excerpt": "ISLAMABAD: As many as six administrative and other posts have fallen vacant at the Pakistan Institute of Medical Sciences (Pims) after the expiry of the contract periods of the incumbents. It may be noted that after the fire incident at a nursery in Pims in August this year, which left 15 newborns d",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051062/six-posts-at-pims-filled-after-nursery-fire-incident-fall-vacant",
+          "published_at": "2026-12-14T05:14:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051062/six-posts-at-pims-filled-after-nursery-fire-incident-fall-vacant",
+        "publisher_url": "https://www.dawn.com/news/2051062/six-posts-at-pims-filled-after-nursery-fire-incident-fall-vacant",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "68bffbb93dfc54a8ef9f24f3",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:12:18+00:00",
+      "last_update": "2026-12-14T05:12:18+00:00",
+      "event": "Man kills rare civet cat in Chakwal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "accused",
+        "animal",
+        "carcass",
+        "cat",
+        "caught",
+        "chakwal",
+        "civet",
+        "dawn",
+        "dhoke",
+        "entered",
+        "from",
+        "had",
+        "hassu",
+        "his",
+        "hit",
+        "house",
+        "killed",
+        "killing",
+        "kills",
+        "later",
+        "man",
+        "nearby",
+        "net",
+        "official",
+        "officials",
+        "rare",
+        "repeatedly",
+        "spade",
+        "spot",
+        "sunday",
+        "that",
+        "the",
+        "then",
+        "threw",
+        "told",
+        "village",
+        "with"
+      ],
+      "source_excerpt": "CHAKWAL: A man from Dhoke Hassu village in Chakwal killed a rare civet cat that had entered his house, officials told Dawn on Sunday. According to an official, the accused caught the animal with a net, then hit it repeatedly with a spade, killing it on the spot. He later threw the carcass in nearby",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051059/man-kills-rare-civet-cat-in-chakwal",
+          "published_at": "2026-12-14T05:12:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051059/man-kills-rare-civet-cat-in-chakwal",
+        "publisher_url": "https://www.dawn.com/news/2051059/man-kills-rare-civet-cat-in-chakwal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "98066fbff7d1dea9313feb7c",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:45:32+00:00",
+      "last_update": "2026-12-14T04:45:32+00:00",
+      "event": "Three booked after pet dog attacks lady health worker in Bahawalnagar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "allegedly",
+        "and",
+        "attacks",
+        "bahawalnagar",
+        "been",
+        "bibi",
+        "bit",
+        "booked",
+        "chak",
+        "dog",
+        "father",
+        "fir",
+        "had",
+        "halima",
+        "haroonabad",
+        "have",
+        "health",
+        "hospital",
+        "including",
+        "lady",
+        "people",
+        "pet",
+        "police",
+        "posted",
+        "registered",
+        "saddar",
+        "son",
+        "stated",
+        "that",
+        "the",
+        "their",
+        "thq",
+        "three",
+        "trav",
+        "who",
+        "with",
+        "worker"
+      ],
+      "source_excerpt": "BAHAWALNAGAR: Three people, including a father and son, have been booked after their pet dog allegedly bit a lady health worker in Haroonabad. The FIR registered with the Saddar police stated that Lady Health Worker Halima Bibi of Chak 80/1 L, who had been posted at the Haroonabad THQ Hospital, trav",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051041/three-booked-after-pet-dog-attacks-lady-health-worker-in-bahawalnagar",
+          "published_at": "2026-12-14T04:45:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051041/three-booked-after-pet-dog-attacks-lady-health-worker-in-bahawalnagar",
+        "publisher_url": "https://www.dawn.com/news/2051041/three-booked-after-pet-dog-attacks-lady-health-worker-in-bahawalnagar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d72d1756d85d85ae8fdd65df",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T04:46:59+00:00",
+      "last_update": "2026-12-14T04:46:59+00:00",
+      "event": "With no good options, both the US and Iran are in a bind in their endless war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "are",
+        "bind",
+        "both",
+        "endless",
+        "good",
+        "iran",
+        "options",
+        "the",
+        "their",
+        "war",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051147/with-no-good-options-both-the-us-and-iran-are-in-a-bind-in-their-endless-war",
+          "published_at": "2026-12-14T04:46:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051147/with-no-good-options-both-the-us-and-iran-are-in-a-bind-in-their-endless-war",
+        "publisher_url": "https://www.dawn.com/news/2051147/with-no-good-options-both-the-us-and-iran-are-in-a-bind-in-their-endless-war",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "93be893b75fb696a9e4a400c",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T05:11:50+00:00",
+      "last_update": "2026-12-14T05:11:50+00:00",
+      "event": "Editorial: Political parties’ failure to empower local govts is why new provinces are presented as a cure-all",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "are",
+        "cure",
+        "editorial",
+        "empower",
+        "failure",
+        "govts",
+        "local",
+        "new",
+        "parties",
+        "political",
+        "presented",
+        "provinces",
+        "why"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051142/editorial-political-parties-failure-to-empower-local-govts-is-why-new-provinces-are-presented-as-a-cure-all",
+          "published_at": "2026-12-14T05:11:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051142/editorial-political-parties-failure-to-empower-local-govts-is-why-new-provinces-are-presented-as-a-cure-all",
+        "publisher_url": "https://www.dawn.com/news/2051142/editorial-political-parties-failure-to-empower-local-govts-is-why-new-provinces-are-presented-as-a-cure-all",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7633a20a4844d123a28820d6",
+      "remembered_at": "2026-12-14T05:16:29.739410+00:00",
+      "event_date": "2026-12-14T03:42:24+00:00",
+      "last_update": "2026-12-14T03:42:24+00:00",
+      "event": "Paradigm shift in global oil market: Opec, US battle for market share",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "battle",
+        "for",
+        "global",
+        "market",
+        "oil",
+        "opec",
+        "paradigm",
+        "share",
+        "shift"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051138/paradigm-shift-in-global-oil-market-opec-us-battle-for-market-share",
+          "published_at": "2026-12-14T03:42:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051138/paradigm-shift-in-global-oil-market-opec-us-battle-for-market-share",
+        "publisher_url": "https://www.dawn.com/news/2051138/paradigm-shift-in-global-oil-market-opec-us-battle-for-market-share",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-13T14:25:01.700087+00:00"
+  "updated_at": "2026-12-14T05:16:29.739410+00:00"
 }
