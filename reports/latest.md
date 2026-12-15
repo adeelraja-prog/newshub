@@ -1,19 +1,17 @@
-# News Hub report - Tue 15 Dec, 03:58 AM PKT
+# News Hub report - Tue 15 Dec, 04:24 PM PKT
 
 ## Collection
-- New items this run: 104 | items in rolling pool: 104
-- Unique story clusters: 92 (duplicates merged: 12)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
-- Items per outlet: The Express Tribune 23, Geo News 14, Al Jazeera 14, Ars Technica 6, The Guardian 4, Engadget 4, Pakistan Today 4, Jang Urdu 3, Reuters 3, Anadolu Ajansı 3, ARY News 2, The Verge 2
+- New items this run: 272 | items in rolling pool: 272
+- Unique story clusters: 249 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 100, Geo News 16, ARY News 16, Al Jazeera 12, ProPakistani 9, TechJuice 9, Profit by Pakistan Today 8, samaa tv 7, The News International 7, Dunya News 7, Wired 6, Dawn 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 5 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELECTION REFORMS & SHARIF FAMILY WAR | https://www.youtube.com/watch?v=7imJ9O-B89g
-- Adeel Raja: RAZI DADA ATTACKS SHEHBAZ SHARIF | https://www.youtube.com/watch?v=nLfujKj9nmM
-- Adeel Raja: RAZI DADA ATTACKS SHEHBAZ SHARIF! MARYAM CONNECTION | BILAWAL LAST CHANCE? | HUZAIFA REHMAN EXPOSED | https://www.youtube.com/watch?v=i6MuXeqSdYw
-- Adeel Raja Shorts: NEW PROVINCES WON’T FIX PAKISTAN! THE ELITE SYSTEM MUST BREAK | ADEEL RAJA | https://www.youtube.com/watch?v=CBElrnyr8Gw
-- Pakistan Inside Adeel Raja: GANDAPUR’S CM DREAM & IMRAN KHAN’S RELEASE | AZFAR REHMAN: FROM INTERN TO BILLIONAIRE? | https://www.youtube.com/watch?v=WEX5LTp97rg
+- Feed entries checked: 45 | new uploads queued: 3 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAIM EXPOSED? | https://www.youtube.com/watch?v=jRer6WJYM_k
+- Adeel Raja: CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shocking Wealth Confession | https://www.youtube.com/watch?v=w9aXCFemRlE
+- Adeel Raja Shorts: WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE EXPOSES THE REAL GAME | https://www.youtube.com/watch?v=9v0st0ixjug
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -37,154 +35,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Saudi Coalition Thwarts Houthi Drone Attack Targeting Civilian Area in Riyadh  [NORMAL]
-- Poster: ریاض میں شہری آبادی پر حوثی ڈرون حملہ ناکام بنا دیا گیا / Saudi Coalition Thwarts Houthi Drone Attack on Riyadh | category security
-- Alternative headline: Riyadh Civilian Site Targeted as Saudi Forces Intercept Houthi Drone Attack
+### Two killed and three injured in Khairpur police station explosion  [NORMAL]
+- Poster: خيرپور تھانے کے باہر دھماکے میں دو افراد جاں بحق / Two killed in Khairpur police station blast | category security
+- Alternative headline: 14kg explosive material used in Khairpur police station blast, says SSP
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695108-saudi-coalition-thwarts-houthi-drone-attack-as-riyadh-comes-under-repeated-fire | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695108-saudi-coalition-thwarts-houthi-drone-attack-as-riyadh-comes-under-repeated-fire
-- Supporting coverage: Geo News, Geo News
-- Keywords: Saudi Arabia, Riyadh, Houthi drone, Saudi coalition, Turki Al-Maliki, Yemen war | hashtags: #SaudiArabia #Riyadh #Houthis #Yemen #MiddleEast
-- Scheduled: Tue 15 Dec, 03:58 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur
+- Supporting coverage: Geo News, Geo News, Dawn Pakistan, The Current
+- Keywords: Khairpur explosion, police station blast, Sindh security, Akri police station, Amjad Sheikh, IED explosion | hashtags: #Khairpur #SindhPolice #BreakingNews #Pakistan
+- Scheduled: Tue 15 Dec, 04:24 PM PKT
 - Caption:
 ```
-The Saudi-led coalition announced it intercepted a Houthi drone targeting a civilian site in Riyadh amid escalating cross-border military tensions.
+At least two people were killed and three others injured in a powerful explosion outside a police station in Sindh's Khairpur district.
 
-The Saudi-led coalition stated it thwarted a Houthi drone attack targeting a civilian site in Riyadh on Monday. While explosions were heard near Olaya district, official statements did not identify specific targets or report casualties.
+An explosion outside the Akri police station in Sindh's Khairpur district resulted in two deaths and three injuries. Senior Superintendent of Police Amjad Sheikh stated that initial investigations suggest about 14 kilograms of explosive material were used in what appeared to be an act of sabotage.
 
-سعودی عرب کی قیادت میں عسکری اتحاد نے پیر کے روز دارالحکومت ریاض میں شہری مقام کو نشانہ بنانے والے حوثی ڈرون حملے کو ناکام بنانے کا اعلان کیا ہے۔ دھماکے کی آوازیں سنی گئیں تاہم کسی جانی نقصان کی تفصیل نہیں بتائی گئی۔
+سندھ کے ضلع خیرپور میں آکری پولیس اسٹیشن کے باہر ہونے والے دھماکے میں دو افراد جاں بحق اور تین زخمی ہو گئے۔ ایس ایس پی امجد شیخ کے مطابق ابتدائی تحقیقات سے ظاہر ہوتا ہے کہ دھماکے میں چودہ کلوگرام دھماکہ خیز مواد استعمال کیا گیا اور یہ بظاہر تخریب کاری کا واقعہ ہے۔
 
 First reported by Geo News
 
-#SaudiArabia #Riyadh #Houthis #Yemen #MiddleEast
+#Khairpur #SindhPolice #BreakingNews #Pakistan
 ```
 
-### Trump Opens G20 Florida Summit Highlighting Trade as Ukraine Tensions Flare  [NORMAL]
-- Poster: فلوریڈا میں جی 20 سربراہی اجلاس: ٹرمپ کا تجارتی ایجنڈا اور یوکرین پر کشیدگی / Trump Opens G20 Summit in Florida Amid Trade and Ukraine Tensions | category world
-- Alternative headline: Ukraine War Tensions Overshadow Trump's Trade Agenda at Florida G20 Summit
+### Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz  [NORMAL]
+- Poster: آبنائے ہرمز میں قطر سے منسلک ایل این جی بحری جہاز پر حملہ / Qatar-linked LNG carrier hit in Strait of Hormuz | category world
+- Alternative headline: Unidentified object strikes Qatar-linked gas carrier in Strait of Hormuz
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTWI2ZllvTHFfYnRJLWRHV1UtX25iOWd4bVFoYTExYS1IRWVYbC13N0Y5TzlEMEE0SGpxNmU0S2t3MzJydW9mNnBNNXFqNFlhMHFYc2o2VFRNOFNacDBaQTBBQU1jVWFKcmRWeW80ZzJFanhWZUZTWk0wRENzYUZHS0hxZDJyanVCa2s5VERmLU9EUjJ0R2NJQkstcHFaclJYM2xKVDFRR3ZDQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTWI2ZllvTHFfYnRJLWRHV1UtX25iOWd4bVFoYTExYS1IRWVYbC13N0Y5TzlEMEE0SGpxNmU0S2t3MzJydW9mNnBNNXFqNFlhMHFYc2o2VFRNOFNacDBaQTBBQU1jVWFKcmRWeW80ZzJFanhWZUZTWk0wRENzYUZHS0hxZDJyanVCa2s5VERmLU9EUjJ0R2NJQkstcHFaclJYM2xKVDFRR3ZDQQ?oc=5
-- Supporting coverage: The Express Tribune, Virginia Business
-- Keywords: G20 Summit, Donald Trump, Florida, Ukraine war, global trade, international diplomacy | hashtags: #G20 #Trump #Florida #UkraineWar #GlobalTrade
-- Scheduled: Tue 15 Dec, 04:08 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5
+- Supporting coverage: Al Jazeera, The Express Tribune
+- Keywords: Strait of Hormuz, LNG carrier, Qatar gas carrier, maritime security, unidentified object | hashtags: #StraitOfHormuz #LNG #Qatar #MaritimeSecurity
+- Scheduled: Tue 15 Dec, 04:34 PM PKT
 - Caption:
 ```
-Donald Trump kicked off the G20 summit in Florida with an aggressive trade push as geopolitical tensions over Ukraine dominated proceedings.
+A Qatar-linked liquefied natural gas carrier was struck by an unidentified object while navigating through the vital Strait of Hormuz.
 
-Donald Trump opened the G20 summit in Florida, pushing an extensive trade agenda while international divisions and tensions over the war in Ukraine took center stage during the gathering's opening sessions.
+A Qatar-linked LNG carrier was struck by an unidentified object in the Strait of Hormuz. The incident raises fresh concerns regarding maritime security and vessel safety in the critical shipping lane amidst ongoing regional tensions.
 
-ڈونلڈ ٹرمپ نے فلوریڈا میں جی 20 سربراہی اجلاس کا افتتاح کیا جہاں تجارتی امور کے فروغ کے ساتھ ساتھ یوکرین جنگ سے متعلق شدید سفارتی کشیدگی نمایاں رہی۔
+آبنائے ہرمز میں قطر سے منسلک ایک ایل این جی گیس لے جانے والے بحری جہاز کو نامعلوم چیز نے ٹکر مار دی ہے۔ اس واقعے سے اہم تجارتی گزرگاہ پر جہاز رانی کی سیکیورٹی کے حوالے سے خداتم پیدا ہو گئے ہیں۔
 
 First reported by The Express Tribune
 
-#G20 #Trump #Florida #UkraineWar #GlobalTrade
+#StraitOfHormuz #LNG #Qatar #MaritimeSecurity
 ```
 
-### Pakistan Urges Action on Afghan-Based Militants at Tehran Quadrilateral Talks  [NORMAL]
-- Poster: تہران اجلاس: پاکستان کا افغان سرزمین سے عسکریت پسندی کے خاتمے پر زور / Pakistan Demands Afghan Action Against Militants at Tehran Talks | category world
-- Alternative headline: Pakistan, Iran, China, and Russia Discuss Afghan Security at Tehran Meeting
+### Govt to review cases of detained PTI workers under MPO  [NORMAL]
+- Poster: حکومت ایم پی او کے تحت گرفتار پی ٹی آئی ورکرز کے کیسز کا جائزہ لے گی / Govt to review PTI detention cases | category politics
+- Alternative headline: Law minister announces government review of PTI MPO detention cases
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695110-pakistan-urges-action-against-militant-groups-in-afghanistan-at-tehran-meeting | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695110-pakistan-urges-action-against-militant-groups-in-afghanistan-at-tehran-meeting
-- Supporting coverage: Geo News, Geo News
-- Keywords: Tehran Quadrilateral Meeting, Pakistan Afghanistan relations, Mohammad Sadiq, Afghan militants, regional security, diplomacy | hashtags: #Pakistan #Afghanistan #TehranMeeting #Security #Diplomacy
-- Scheduled: Tue 15 Dec, 04:18 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: PTI detainees, MPO detention, law minister, Islamabad police, Khyber Pakhtunkhwa | hashtags: #PTI #Islamabad #KP #Politics
+- Scheduled: Tue 15 Dec, 04:44 PM PKT
 - Caption:
 ```
-At a key quadrilateral meeting in Tehran, Pakistan urged verifiable steps against militant networks operating from Afghanistan.
+The government has announced plans to examine the cases of Pakistan Tehreek-e-Insaf workers detained under the Maintenance of Public Order.
 
-During a quadrilateral contact group meeting in Tehran alongside Iran, China, and Russia, Pakistan demanded concrete action by the Taliban administration against militants operating from Afghan soil. The four regional nations agreed to increase diplomatic consultations.
+The federal government will look into the cases of Pakistan Tehreek-e-Insaf workers who were detained under the Maintenance of Public Order (MPO) in Islamabad and Khyber Pakhtunkhwa, according to the law minister.
 
-تہران میں پاکستان، ایران، چین اور روس کے نمائندوں کے اجلاس میں اسلام آباد نے افغان طالبان سے مطالبہ کیا کہ وہ اپنی سرزمین سے سرگرم عسکریت پسند گروہوں کے خلاف ٹھوس اقدامات کریں۔
+قانون وزیر کے مطابق حکومت نے اسلام آباد اور خیبر پختونخوا میں ایم پی او کے تحت حراست میں لیے جانے والے پاکستان تحریک انصاف کے کارکنوں کے کیسز کا جائزہ لینے کا فیصلہ کیا ہے۔
+
+First reported by Dawn
+
+#PTI #Islamabad #KP #Politics
+```
+
+### Government announces another reduction in petrol and diesel prices  [NORMAL]
+- Poster: حکومت نے پٹرول اور ڈیزل کی قیمتوں میں ایک بار پھر کمی کا اعلان کر دیا / Govt announces cut in petrol and diesel prices | category economy
+- Alternative headline: Public relief as fuel prices cut down further in Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5
+- Supporting coverage: Dunya News, Traders Union
+- Keywords: petrol price cut, diesel prices, fuel prices Pakistan, Dunya News, public relief | hashtags: #PetrolPrice #Pakistan #Economy #DunyaNews
+- Scheduled: Tue 15 Dec, 04:54 PM PKT
+- Caption:
+```
+The government has announced another reduction in the prices of petroleum products, providing relief to the general public.
+
+The government has announced a fresh decrease in petrol and diesel prices across Pakistan, offering financial relief to citizens amidst ongoing inflation pressures.
+
+حکومت نے پاکستان بھر میں پٹرول اور ڈیزل کی قیمتوں میں ایک بار پھر کمی کا اعلان کر دیا ہے جس سے عوام کو مہنگائی کے دور میں کچھ ریلیف ملے گا۔
+
+First reported by Dunya News
+
+#PetrolPrice #Pakistan #Economy #DunyaNews
+```
+
+### PCB opens registration for overseas players ahead of PSL 12  [NORMAL]
+- Poster: پی ایس ایل بارہ کے لیے غیر ملکی کھلاڑیوں کی رجسٹریشن کا آغاز / PCB opens registration for overseas players in PSL 12 | category sports
+- Alternative headline: PSL 12: Overseas cricketers can register until January 10
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players
+- Supporting coverage: Geo News, Geo News
+- Keywords: PSL 12, PCB, overseas players registration, Pakistan Super League, PSL auction | hashtags: #PSL12 #PCB #PakistanSuperLeague #Cricket
+- Scheduled: Tue 15 Dec, 05:04 PM PKT
+- Caption:
+```
+The Pakistan Cricket Board has officially opened registration for overseas cricketers wishing to participate in the twelfth edition of the PSL.
+
+The Pakistan Cricket Board has opened registration for overseas cricketers for the 12th edition of the Pakistan Super League. Interested players have until January 10, 2027, to apply, ahead of the player auction scheduled for January 23, 2027.
+
+پاکستان کرکٹ بورڈ نے پاکستان سپر لیگ کے بارہویں ایڈیشن کے لیے غیر ملکی کرکٹرز کی رجسٹریشن کا آغاز کر دیا ہے۔ خواہشمند کھلاڑی دس جنوری دو ہزار ستائیس تک درخواست دے سکتے ہیں، جبکہ کھلاڑیوں کی نیلامی تیئیس جنوری کو ہوگی۔
 
 First reported by Geo News
 
-#Pakistan #Afghanistan #TehranMeeting #Security #Diplomacy
+#PSL12 #PCB #PakistanSuperLeague #Cricket
 ```
 
-### Prime Minister Gives Formal Approval to Revised Qatar LNG Supply Deal  [NORMAL]
-- Poster: وزیراعظم نے قطر کے ساتھ ایل این جی کے نظرثانی شدہ معاہدے کی منظوری دے دی / PM Approves Revised Qatar LNG Supply Agreement | category economy
-- Alternative headline: Pakistan Clears Revised Qatar LNG Agreement Following Government Review
+### Three injured in collision between two aircraft at New York's JFK Airport  [NORMAL]
+- Poster: نیویارک کے جے ایف کے ائیرپورٹ پر دو طیارے آپس میں ٹکرا گئے / Three injured in plane collision at New York JFK airport | category world
+- Alternative headline: JFK airport plane collision leaves three people injured
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxORE9EaDROV0o0clJQdWpzMDNjTWRoTmxKYzNXNXlzcXE3NWVTZlVfdHM0TGJOTm1nTDFuMURCVTlBSDBUTi1yVGtTMzg2Sk5jTjhFOV8wdnFvTWlfRkFlWGI4U1ZXZE1kQnJPVUlQbFNyOWtxVjNMN0UzMFFUbWZWZ9IBiAFBVV95cUxNTWkxMkdFWmpoSVJrd3hYZFZDU0ktdF80MEUxYlp4dFViUmVFVFJ1YWFOTTBod0U0NFNEMm5pdjRlbnBmd1RrcWN0R1ZkbEZKMkVFSWwzeUhOdkozVmhtbUlIbkJILTdGa2pvRms2RmQ0WVBWc1VRbjlEaU9KanJuaTNBbGZkMXVx?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxORE9EaDROV0o0clJQdWpzMDNjTWRoTmxKYzNXNXlzcXE3NWVTZlVfdHM0TGJOTm1nTDFuMURCVTlBSDBUTi1yVGtTMzg2Sk5jTjhFOV8wdnFvTWlfRkFlWGI4U1ZXZE1kQnJPVUlQbFNyOWtxVjNMN0UzMFFUbWZWZ9IBiAFBVV95cUxNTWkxMkdFWmpoSVJrd3hYZFZDU0ktdF80MEUxYlp4dFViUmVFVFJ1YWFOTTBod0U0NFNEMm5pdjRlbnBmd1RrcWN0R1ZkbEZKMkVFSWwzeUhOdkozVmhtbUlIbkJILTdGa2pvRms2RmQ0WVBWc1VRbjlEaU9KanJuaTNBbGZkMXVx?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Qatar LNG deal, Pakistan energy, Prime Minister, liquefied natural gas, energy imports, revised contract | hashtags: #LNG #PakistanEconomy #Qatar #EnergySector #GasSupply
-- Scheduled: Tue 15 Dec, 04:28 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5
+- Supporting coverage: samaa tv, Geo News
+- Keywords: JFK Airport collision, plane crash New York, aircraft collision, JFK airport injured, samaa tv | hashtags: #JFKAimporth #NewYork #BreakingNews #Aviation
+- Scheduled: Tue 15 Dec, 05:14 PM PKT
 - Caption:
 ```
-Pakistan's prime minister has officially approved a revised long-term liquefied natural gas supply deal with Qatar.
+At least three people sustained injuries following a collision involving two aircraft at New York's John F. Kennedy International Airport.
 
-The Prime Minister of Pakistan has granted formal approval to a revised liquefied natural gas contract with Qatar, intended to adjust supply terms and address national energy import requirements.
+Three individuals were injured after two planes collided at New York's JFK Airport. Authorities and emergency responders rushed to the scene to manage the situation and investigate the cause of the airport accident.
 
-وزیراعظم نے قطر کے ساتھ مائع قدرتی گیس (ایل این جی) کے نظرثانی شدہ معاہدے کی باضابطہ منظوری دے دی ہے تاکہ توانائی کی ترسیل کے امور کو بہتر بنایا جا سکے۔
+نیویارک کے جے ایف کے ائیرپورٹ پر دو طیاروں کے آپس میں ٹکرا جانے کے نتیجے میں تین افراد زخمی ہو گئے۔ ریسکیو ٹیمیں اور حکام فوری طور پر موقع پر پہنچ گئے۔
 
-First reported by The Express Tribune
+First reported by samaa tv
 
-#LNG #PakistanEconomy #Qatar #EnergySector #GasSupply
+#JFKAimporth #NewYork #BreakingNews #Aviation
 ```
 
-### Pakistan's Proposed Auto Policy Encounters Massive Rs2.1 Trillion Tax Hurdle  [NORMAL]
-- Poster: نئی آٹو پالیسی کو 2.1 کھرب روپے کی ٹیکس رکاوٹ کا سامنا / Pakistan's Auto Policy Faces Rs2.1 Trillion Tax Hurdle | category economy
-- Alternative headline: Auto Policy Stalls Over Substantial Rs2.1 Trillion Tax Revenue Disagreements
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBuQTYyQVY3UWRMaXo3TGRaMGhrdG9fMnNMZl8xZUgwX0pnSUhkQlhNaWNVV3hHaUZCckJlakZNMUFVb29hYjlfTHpWQkdGZkZOREFHZmNEdk5aWmlTRHd5a0duV09rNklYWHFpTjkxdHVYWGZLdFhQY2tiWdIBgwFBVV95cUxQTWtDa0ZiR1UwbDVDTXg3cFJlalN4MnRRRXR5aEowb3lHdU5pQ2poaDZkWGxnR192X1pVRnpPVlRKWHlBeEwyZ3cyX2ozOGdkNF9maWY0Tllpd25wWmEyem5pOGtRTXFqZ1JXckFoUWlwOU81UG5qalVZSEZzazUtb3RWSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFBuQTYyQVY3UWRMaXo3TGRaMGhrdG9fMnNMZl8xZUgwX0pnSUhkQlhNaWNVV3hHaUZCckJlakZNMUFVb29hYjlfTHpWQkdGZkZOREFHZmNEdk5aWmlTRHd5a0duV09rNklYWHFpTjkxdHVYWGZLdFhQY2tiWdIBgwFBVV95cUxQTWtDa0ZiR1UwbDVDTXg3cFJlalN4MnRRRXR5aEowb3lHdU5pQ2poaDZkWGxnR192X1pVRnpPVlRKWHlBeEwyZ3cyX2ozOGdkNF9maWY0Tllpd25wWmEyem5pOGtRTXFqZ1JXckFoUWlwOU81UG5qalVZSEZzazUtb3RWSQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Auto policy, tax hurdle, Pakistan automotive, FBR, car industry, revenue impact | hashtags: #AutoPolicy #PakistanEconomy #CarIndustry #Taxation #BusinessNews
-- Scheduled: Tue 15 Dec, 04:38 AM PKT
-- Caption:
-```
-The approval of Pakistan's new automotive sector policy has run into significant friction over estimated tax impacts totaling Rs2.1 trillion.
-
-Implementation plans for Pakistan's upcoming automotive policy have hit an impasse due to a Rs2.1 trillion tax revenue dispute between policymakers and revenue authorities over incentives and duties.
-
-پاکستان کی مجوزہ نئی آٹو پالیسی 2.1 کھرب روپے کے ٹیکس اور ریونیو تنازع کے باعث مشکلات اور تاخیر کا شکار ہو گئی ہے۔
-
-First reported by The Express Tribune
-
-#AutoPolicy #PakistanEconomy #CarIndustry #Taxation #BusinessNews
-```
-
-### Pakistani Businesses Warn Interest Rates Continue to Stifle Economic Activity  [NORMAL]
-- Poster: شرح سود کے منفی اثرات، کاروباری برادری کی معاشی سرگرمیوں میں سست روی کی شکایت / Businesses Warn Interest Rates Harming Economic Growth | category economy
-- Alternative headline: Business Leaders Lament Lingering Impact of High Policy Rates on Growth
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVVlU0FGZ2E5YVNZRGtsQjJ4b1NDN3RFcC0wSkdPRVZIeHdiYkEtYndaSmtaSWF4aVV5MjJEQzVYN2s4NkVheHdGVHV0cW8wWGpfWG9fVGtnUFkxVWtPX0IyOUpnWHRXbmZlT3NaYmd0dVZwb2t0N25nWWJoeUR3ei0tcEQ5QdIBjgFBVV95cUxPS0JxTm04NmZrUXRqZnBTU3VGOVJyQXpybk5GN0tQRWhFLU5ZT2tuR1R1RjZKUjhHbWdCTF9VcGlZZU93enBMeVBvT1VDQURCekZkYl9xRWFQMU14VmRCTkVwb2J1WDRfOENaYmxqLWVWZzc3cUpZUnZBR1dYdVV5RTc1SXFmOFJ1d2RpR2l3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVVlU0FGZ2E5YVNZRGtsQjJ4b1NDN3RFcC0wSkdPRVZIeHdiYkEtYndaSmtaSWF4aVV5MjJEQzVYN2s4NkVheHdGVHV0cW8wWGpfWG9fVGtnUFkxVWtPX0IyOUpnWHRXbmZlT3NaYmd0dVZwb2t0N25nWWJoeUR3ei0tcEQ5QdIBjgFBVV95cUxPS0JxTm04NmZrUXRqZnBTU3VGOVJyQXpybk5GN0tQRWhFLU5ZT2tuR1R1RjZKUjhHbWdCTF9VcGlZZU93enBMeVBvT1VDQURCekZkYl9xRWFQMU14VmRCTkVwb2J1WDRfOENaYmxqLWVWZzc3cUpZUnZBR1dYdVV5RTc1SXFmOFJ1d2RpR2l3?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Interest rates, business community, Pakistan economy, industrial growth, policy rate, borrowing costs | hashtags: #Economy #PakistanBusiness #InterestRates #Industry #Commerce
-- Scheduled: Tue 15 Dec, 04:48 AM PKT
-- Caption:
-```
-Pakistan's trade and industrial sectors have voiced growing frustration over interest rate levels that continue to suppress commercial activity.
-
-Commercial and industrial business bodies have expressed severe concern over the lingering impact of central bank interest rates, arguing that elevated borrowing costs are suppressing industrial output and broader market growth.
-
-ملکی تاجروں اور صنعت کاروں نے شرح سود کے کاروباری سرگرمیوں پر منفی اثرات کی شکایت کرتے ہوئے کہا ہے کہ اس سے معاشی رفتار شدید متاثر ہو رہی ہے۔
-
-First reported by The Express Tribune
-
-#Economy #PakistanBusiness #InterestRates #Industry #Commerce
-```
-
-- Indian outlets blocked this run: 6 items
+- Indian outlets blocked this run: 17 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -303,26 +301,41 @@ First reported by The Express Tribune
 - [published] promo | [YouTube] PAKISTAN’S MEDIA IS LYING FOR THE ESTABLISHMENT! | Sun 13 Dec, 06:02 AM PKT
 - [published] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
 - [published] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
-- [queued] promo | [YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELE | Tue 15 Dec, 03:58 AM PKT
+- [published] promo | [YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELE | Tue 15 Dec, 03:58 AM PKT
 - [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF | Tue 15 Dec, 03:58 AM PKT
 - [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF! MARYAM CONNECTION | BILAWA | Tue 15 Dec, 03:58 AM PKT
 - [queued] promo | [YouTube] NEW PROVINCES WON’T FIX PAKISTAN! THE ELITE SYSTEM MUST BREA | Tue 15 Dec, 03:58 AM PKT
 - [queued] promo | [YouTube] GANDAPUR’S CM DREAM & IMRAN KHAN’S RELEASE | AZFAR REHMAN: F | Tue 15 Dec, 03:58 AM PKT
-- [queued] normal | Saudi Coalition Thwarts Houthi Drone Attack Targeting Civilian Area in | Tue 15 Dec, 03:58 AM PKT
-- [queued] normal | Trump Opens G20 Florida Summit Highlighting Trade as Ukraine Tensions  | Tue 15 Dec, 04:08 AM PKT
-- [queued] normal | Pakistan Urges Action on Afghan-Based Militants at Tehran Quadrilatera | Tue 15 Dec, 04:18 AM PKT
-- [queued] normal | Prime Minister Gives Formal Approval to Revised Qatar LNG Supply Deal | Tue 15 Dec, 04:28 AM PKT
-- [queued] normal | Pakistan's Proposed Auto Policy Encounters Massive Rs2.1 Trillion Tax  | Tue 15 Dec, 04:38 AM PKT
-- [queued] normal | Pakistani Businesses Warn Interest Rates Continue to Stifle Economic A | Tue 15 Dec, 04:48 AM PKT
+- [queued] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
+- [queued] promo | [YouTube] CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shockin | Tue 15 Dec, 04:24 PM PKT
+- [queued] promo | [YouTube] WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE | Tue 15 Dec, 04:24 PM PKT
+- [queued] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
+- [queued] normal | Qatar-linked LNG carrier hit by unidentified object in Strait of Hormu | Tue 15 Dec, 04:34 PM PKT
+- [queued] normal | Govt to review cases of detained PTI workers under MPO | Tue 15 Dec, 04:44 PM PKT
+- [queued] normal | Government announces another reduction in petrol and diesel prices | Tue 15 Dec, 04:54 PM PKT
+- [queued] normal | PCB opens registration for overseas players ahead of PSL 12 | Tue 15 Dec, 05:04 PM PKT
+- [queued] normal | Three injured in collision between two aircraft at New York's JFK Airp | Tue 15 Dec, 05:14 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SALMAN AKRAM RAJA | PTI’S INTERNAL WAR'.
+- Published '[YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELECTION REFORMS & SHARIF FAMILY WAR'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 8550 | output tokens: 3482
-- Errors: 2
+- Calls: 7 | prompt tokens: 8392 | output tokens: 3549
+- Errors: 5
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

@@ -259816,7 +259816,1479 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76658cef466e8af3c3cd8224",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T08:26:00+00:00",
+      "last_update": "2026-12-15T09:34:32+00:00",
+      "event": "Two killed, three injured in explosion outside police station in Sindh's Khairpur",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "aftermath",
+        "akri",
+        "among",
+        "blast",
+        "december",
+        "district",
+        "explosion",
+        "injured",
+        "khairpur",
+        "killed",
+        "order",
+        "outside",
+        "police",
+        "president",
+        "prisoner",
+        "reporterpolice",
+        "say",
+        "sindh",
+        "station",
+        "the",
+        "those",
+        "three",
+        "two",
+        "zardari"
+      ],
+      "source_excerpt": "Aftermath of a blast outside the Akri police station in Khairpur district of Sindh, December 15, 2026. — ReporterPolice say three injured in blast outside police station. Prisoner among those killed in blast outside police station: police.President Zardari order...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur",
+          "published_at": "2026-12-15T08:26:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck8wUDlPNlItYkNudlZnc1ZVQ1ZHcWlYdnFpRzRQTVRFaFlINExmNEdhTWlWVmo3eXRGZ2xXMWpHZ2QxZ1M3QzZPaWZXUGc1Slcta1ZFcVQyS3BBQWVrbDc1dHl0eXBlUUw4aXpUR2RfLUVqUU9USTJJZXlBYnAxLXVWMmRtVFhRMjJLcDhCYXg3OVByVm1xU05OZXdiakR2LTMzelVsdHZxWWVkNWtoUlpR?oc=5",
+          "published_at": "2026-12-15T08:26:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051388/at-least-two-killed-eight-injured-in-ied-explosion-outside-khairpur-police-station",
+          "published_at": "2026-12-15T09:12:03+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/two-killed-eight-injured-as-ied-planted-in-rickshaw-explodes-outside-akri-police-station-in-khairpur/",
+          "published_at": "2026-12-15T09:34:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur",
+        "publisher_url": "https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c84ed5dea01d0b722f8ab3be",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T08:34:38+00:00",
+      "last_update": "2026-12-15T08:56:44+00:00",
+      "event": "Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "carrier",
+        "express",
+        "hit",
+        "hormuz",
+        "linked",
+        "lng",
+        "object",
+        "qatar",
+        "strait",
+        "the",
+        "tribune",
+        "unidentified"
+      ],
+      "source_excerpt": "Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz The Express Tribune",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-15T08:34:38+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5",
+          "published_at": "2026-12-15T08:56:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ccd1e69d6567bde91db11378",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:23:20+00:00",
+      "last_update": "2026-12-15T10:49:29+00:00",
+      "event": "Govt to look into cases of PTI workers detained under MPO in Islamabad, KP: law minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cases",
+        "dawn",
+        "detained",
+        "govt",
+        "into",
+        "islamabad",
+        "law",
+        "look",
+        "minister",
+        "mpo",
+        "pti",
+        "under",
+        "workers"
+      ],
+      "source_excerpt": "Govt to look into cases of PTI workers detained under MPO in Islamabad, KP: law minister Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5",
+          "published_at": "2026-12-15T10:23:20+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051393/govt-to-look-into-cases-of-pti-workers-detained-under-mpo-in-islamabad-kp-law-minister",
+          "published_at": "2026-12-15T10:49:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d7dbc24bd231a8e03b7f20e",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:40:22+00:00",
+      "last_update": "2026-12-15T09:40:50+00:00",
+      "event": "Big Relief for Public! Government Announces Another Cut in Petrol and Diesel Prices | Dunya News",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "announces",
+        "another",
+        "big",
+        "cut",
+        "diesel",
+        "dunya",
+        "for",
+        "government",
+        "news",
+        "petrol",
+        "prices",
+        "public",
+        "relief"
+      ],
+      "source_excerpt": "Big Relief for Public! Government Announces Another Cut in Petrol and Diesel Prices | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5",
+          "published_at": "2026-12-15T09:40:22+00:00"
+        },
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUVSMHJvODdvVDR2RXZZaS1QS2RnakNPTXVFc2tKelI5SVh3YlVwOERNcVJEUmplbUpsRkJ1dGlqaDNUVldmNGM1UnJyQmRVYXhJeG9ZSGUxWVpzSjBoRUtNQmtsekUxWE9USi1zZDNWZld6V1pRRUMtUHV4VHpkSmtJZWt3VGdoWkphNThBMXNpUQ?oc=5",
+          "published_at": "2026-12-15T09:40:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2a711277db86cd0e629a4ac1",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T08:17:00+00:00",
+      "last_update": "2026-12-15T08:17:00+00:00",
+      "event": "PSL 12: PCB opens registration for overseas players",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "12th",
+        "2025",
+        "against",
+        "can",
+        "celebrates",
+        "century",
+        "cricket",
+        "cricketers",
+        "during",
+        "edition",
+        "for",
+        "half",
+        "james",
+        "karachi",
+        "kings",
+        "league",
+        "match",
+        "may",
+        "now",
+        "opens",
+        "overseas",
+        "pakistan",
+        "pcb",
+        "peshawar",
+        "place",
+        "players",
+        "psl",
+        "rawalpindi",
+        "registration",
+        "scoring",
+        "seeking",
+        "stadium",
+        "super",
+        "the",
+        "their",
+        "vince",
+        "zalmi"
+      ],
+      "source_excerpt": "Karachi Kings' James Vince celebrates scoring half-century during their PSL 10 match against Peshawar Zalmi at the Rawalpindi Cricket Stadium in Rawalpindi on May 17, 2025. — PCB Overseas cricketers seeking a place in the 12th edition of the Pakistan Super League can now...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players",
+          "published_at": "2026-12-15T08:17:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnY3UHpadjFTLWdDUWpWNXZZSU8tVFRnWHBDZ1Q4NE1nbVFHdkJNTndmTE13b3RpTHNtZzRESTdtb2kyd2Jpb0pQeHlpZVNKTGhWRG5ydVIxY05md0lvNC1jcUQxQllSZjNTa1RWaGdpd2FzZVoyU1Q4WUMxY0pFZlgwMGY5RnBFZ0pR?oc=5",
+          "published_at": "2026-12-15T08:17:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players",
+        "publisher_url": "https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "590ea08a81ddd5dc8ee6a48a",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:27:48+00:00",
+      "last_update": "2026-12-15T10:26:00+00:00",
+      "event": "Three injured as two planes collide at New York’s JFK Airport",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "collide",
+        "injured",
+        "jfk",
+        "new",
+        "planes",
+        "samaa",
+        "three",
+        "two",
+        "york"
+      ],
+      "source_excerpt": "Three injured as two planes collide at New York’s JFK Airport samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5",
+          "published_at": "2026-12-15T09:27:48+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695165-jfk-airport-collision-between-two-aircraft-leaves-three-injured-what-we-know",
+          "published_at": "2026-12-15T10:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c406f3125db173cce9250122",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:49:51+00:00",
+      "last_update": "2026-12-15T09:49:51+00:00",
+      "event": "North Korea says will bolster nuclear posture due to threats",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bolster",
+        "dawn",
+        "due",
+        "korea",
+        "north",
+        "nuclear",
+        "posture",
+        "says",
+        "threats",
+        "will"
+      ],
+      "source_excerpt": "North Korea says will bolster nuclear posture due to threats Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1pMT016eEpaQW10WnNFUHFfQlhnNTUwYnNkelpCX2U4TWRaeGlTdG40SHpPZEhTSzN5bmRaSE9KTFNsYU5YdTBWdF9VT2tRNWl6UTduU0doT2o1X0xrdDVDQktwcFhlS2x3TzdEMkhQUTI4bER4cGhlSGdYTzhEZFZVN2Y2NVltSzhJR3Y3QlpmY3VJbUVqYmhR?oc=5",
+          "published_at": "2026-12-15T09:49:51+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051398/north-korea-says-will-bolster-nuclear-posture-due-to-threats",
+          "published_at": "2026-12-15T09:49:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1pMT016eEpaQW10WnNFUHFfQlhnNTUwYnNkelpCX2U4TWRaeGlTdG40SHpPZEhTSzN5bmRaSE9KTFNsYU5YdTBWdF9VT2tRNWl6UTduU0doT2o1X0xrdDVDQktwcFhlS2x3TzdEMkhQUTI4bER4cGhlSGdYTzhEZFZVN2Y2NVltSzhJR3Y3QlpmY3VJbUVqYmhR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "14c13f0f997ad8b52c0b7d26",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:58:10+00:00",
+      "last_update": "2026-12-15T10:49:36+00:00",
+      "event": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "are",
+        "black",
+        "bosses",
+        "dinner",
+        "donald",
+        "florida",
+        "for",
+        "foreign",
+        "g20",
+        "guests",
+        "his",
+        "hosted",
+        "hosts",
+        "including",
+        "lago",
+        "lavr",
+        "leaders",
+        "mar",
+        "minister",
+        "moguls",
+        "monday",
+        "most",
+        "people",
+        "powerful",
+        "president",
+        "resort",
+        "russian",
+        "salute",
+        "sergei",
+        "slew",
+        "summit",
+        "tech",
+        "the",
+        "tie",
+        "told",
+        "trump",
+        "want",
+        "world",
+        "you"
+      ],
+      "source_excerpt": "US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit’s black-tie dinner at his Mar-a-Lago resort in Florida on Monday. “You are the most powerful people in the world and I want to salute you,” Trump told guests, including Russian Foreign Minister Sergei Lavr",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+          "published_at": "2026-12-15T09:58:10+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOElOeURJUFp2MncwQ08xLW9maFB4R25jbkJCTUZjV29uRmNzamwzRlRaLXFrdlIzZ1FzU2RkZDhMcXh5VGtOT1RKOUZtMHlxOHNHOFhBYjZmN1VDYjROZEt3ZmVjcG4xZVpVWElhQVJ2SEk5ZlpMWmljZENOSjY2MDh0ME9sZl9xTlFZMXFkTjc0bTJTTEdYSC1R?oc=5",
+          "published_at": "2026-12-15T10:49:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+        "publisher_url": "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "09a314a7da8691da579b1b0c",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:38:57+00:00",
+      "last_update": "2026-12-15T10:38:57+00:00",
+      "event": "Sindh govt rejects sugar mills' demand, says support price to stay at Rs500 per maund",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demand",
+        "dunya",
+        "govt",
+        "maund",
+        "mills",
+        "news",
+        "per",
+        "price",
+        "rejects",
+        "rs500",
+        "says",
+        "sindh",
+        "stay",
+        "sugar",
+        "support"
+      ],
+      "source_excerpt": "Sindh govt rejects sugar mills' demand, says support price to stay at Rs500 per maund Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXU0ZlY4dHpTd3NoU3hyMnZzcnZCMHQ3M3JHSWpRRjI4aXZnelNjSklVNkE0aXgyU2hWZGJPTjFzbGlKYW9CTUJOcVYzQWZtMTlSM3hXN0xDUjRaSlFPX2ZmMTZLcHZ6dDZQYllnRGpsYk1ocFVCVTBaY0dEUnFIX2lPUW8tQWxqOVVaWmhEUmhZaXFPV0lzaGlQWmhRNDVHMEsyZWVLWWl4WDgw0gFWQVVfeXFMT2hNbFJ5ZHdLbXVkdVJaVkZpcHdYNkVOM0c1czY4UEJnUWlzcWNiMzFvM2x2Und5T293bkxqOE4wYmc5ZjNZNzJEWlRCZE9STmRsb0laM3c?oc=5",
+          "published_at": "2026-12-15T10:38:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXU0ZlY4dHpTd3NoU3hyMnZzcnZCMHQ3M3JHSWpRRjI4aXZnelNjSklVNkE0aXgyU2hWZGJPTjFzbGlKYW9CTUJOcVYzQWZtMTlSM3hXN0xDUjRaSlFPX2ZmMTZLcHZ6dDZQYllnRGpsYk1ocFVCVTBaY0dEUnFIX2lPUW8tQWxqOVVaWmhEUmhZaXFPV0lzaGlQWmhRNDVHMEsyZWVLWWl4WDgw0gFWQVVfeXFMT2hNbFJ5ZHdLbXVkdVJaVkZpcHdYNkVOM0c1czY4UEJnUWlzcWNiMzFvM2x2Und5T293bkxqOE4wYmc5ZjNZNzJEWlRCZE9STmRsb0laM3c?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3171dd0eb811964b01e29be7",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T11:00:36+00:00",
+      "last_update": "2026-12-15T11:00:36+00:00",
+      "event": "PM Shehbaz Sharif Reaches Muzaffarabad! Important Visit Today | Breaking News | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "dunya",
+        "important",
+        "muzaffarabad",
+        "news",
+        "reaches",
+        "sharif",
+        "shehbaz",
+        "today",
+        "visit"
+      ],
+      "source_excerpt": "PM Shehbaz Sharif Reaches Muzaffarabad! Important Visit Today | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3NPSGFvX1dnMXdwUDJSenQ1OVV3anczZmZOSU5VM3laYVlUU1dBRFNncXIzOTRlb09tTGZyOU9PNVppT2YwQmlVZ211dF9hd0Q3dUZBVWl2MExxTEZQWThoVGgyX0lZcEw4RnQtb0d1SWcySmxFZUpUcjJUckdOQVFQVURoMUpnMjdROS00SGhhWmZfZDBrcjhfSzZEeV9Kdnhya2pPQUdYSUhkMTNvUEEyT2FPUTJNMHJER2l5ZDYtWmJFcmxpVjI5blNHOE1FdGhMdlphZFhhV19q?oc=5",
+          "published_at": "2026-12-15T11:00:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3NPSGFvX1dnMXdwUDJSenQ1OVV3anczZmZOSU5VM3laYVlUU1dBRFNncXIzOTRlb09tTGZyOU9PNVppT2YwQmlVZ211dF9hd0Q3dUZBVWl2MExxTEZQWThoVGgyX0lZcEw4RnQtb0d1SWcySmxFZUpUcjJUckdOQVFQVURoMUpnMjdROS00SGhhWmZfZDBrcjhfSzZEeV9Kdnhya2pPQUdYSUhkMTNvUEEyT2FPUTJNMHJER2l5ZDYtWmJFcmxpVjI5blNHOE1FdGhMdlphZFhhV19q?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "170ac41bbee5ad1039dd1098",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:50:24+00:00",
+      "last_update": "2026-12-15T09:50:24+00:00",
+      "event": "Big Decision in Islamabad! Strict Rules for Users and Sellers | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "big",
+        "breaking",
+        "decision",
+        "dunya",
+        "for",
+        "islamabad",
+        "news",
+        "rules",
+        "sellers",
+        "strict",
+        "users"
+      ],
+      "source_excerpt": "Big Decision in Islamabad! Strict Rules for Users and Sellers | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2RHUVdYUEhXa3V1OXdNUDhjbGY5ZW40Y0hkWG5UQS1sRHhfQVAxQll0aElKRG1oeHBmdWdncDJZOHEyQ2hXR2JPR2ROS2ZvS3hsbHlONjU2SmpPQ0VfeGY2UXF4aGF2bUZZX0xFRkQzQmZ4bFpvOXhVbU1fU1MybTZCS0Q0aFNPdXFRUDV0RWh0X2JldG1WRFhOZnRXRXQ1eUp4VUE3T2s0aGFMM3p0WWhSQkV4aUpHVlRpaGE1QXhEMkpUdjlDLTlweWo4WUxKa1h6TXMtbzlNdHRr?oc=5",
+          "published_at": "2026-12-15T09:50:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2RHUVdYUEhXa3V1OXdNUDhjbGY5ZW40Y0hkWG5UQS1sRHhfQVAxQll0aElKRG1oeHBmdWdncDJZOHEyQ2hXR2JPR2ROS2ZvS3hsbHlONjU2SmpPQ0VfeGY2UXF4aGF2bUZZX0xFRkQzQmZ4bFpvOXhVbU1fU1MybTZCS0Q0aFNPdXFRUDV0RWh0X2JldG1WRFhOZnRXRXQ1eUp4VUE3T2s0aGFMM3p0WWhSQkV4aUpHVlRpaGE1QXhEMkpUdjlDLTlweWo4WUxKa1h6TXMtbzlNdHRr?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b9a2d00571bee99ad9ef171",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T11:12:42+00:00",
+      "last_update": "2026-12-15T11:12:42+00:00",
+      "event": "Six killed, 16 injured as passenger coach plunges into gorge in Harnai, Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "coach",
+        "gorge",
+        "harnai",
+        "injured",
+        "into",
+        "killed",
+        "passenger",
+        "plunges",
+        "six"
+      ],
+      "source_excerpt": "Six killed, 16 injured as passenger coach plunges into gorge in Harnai, Balochistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/six-killed-16-injured-as-passenger-coach-plunges-into-gorge-in-harnai-balochistan",
+          "published_at": "2026-12-15T11:12:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/six-killed-16-injured-as-passenger-coach-plunges-into-gorge-in-harnai-balochistan",
+        "publisher_url": "https://arynews.tv/six-killed-16-injured-as-passenger-coach-plunges-into-gorge-in-harnai-balochistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b534d437d2f2b46854591c8b",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:41:03+00:00",
+      "last_update": "2026-12-15T09:41:03+00:00",
+      "event": "Karachi Kings sign Pathum Nissanka as direct signing for PSL 12",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "direct",
+        "for",
+        "karachi",
+        "kings",
+        "nissanka",
+        "pathum",
+        "psl",
+        "sign",
+        "signing"
+      ],
+      "source_excerpt": "Karachi Kings sign Pathum Nissanka as direct signing for PSL 12",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-kings-announce-second-direct-signing-for-psl-12",
+          "published_at": "2026-12-15T09:41:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-kings-announce-second-direct-signing-for-psl-12",
+        "publisher_url": "https://arynews.tv/karachi-kings-announce-second-direct-signing-for-psl-12",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f6835d4b6ad57b237b9bb12e",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T11:06:37+00:00",
+      "last_update": "2026-12-15T11:06:37+00:00",
+      "event": "14.7m Pakistanis face acute food insecurity, warn UN agencies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acute",
+        "agencies",
+        "express",
+        "face",
+        "food",
+        "insecurity",
+        "pakistanis",
+        "the",
+        "tribune",
+        "warn"
+      ],
+      "source_excerpt": "14.7m Pakistanis face acute food insecurity, warn UN agencies The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGx6T2xDSGpZY3dWd2l3RFNjbWNQR1NzT3NKaklsRDM1c0dLQ3Bub0NpcG5FU0J0bXloN1pRczhGaDdRTi1WQnY3QlA1N1VuczdjT0xuTmUyZWJPUDFUb2VhcUc2UllvWk84SkZLLWlsVmZ3YmZnX1hYcnlPSHJEazA5T1c4T2ZwdlpRQkV1YzYtam0tUGpnQTBtanDSAaQBQVVfeXFMT0FjZVlaMDFWdml3eEZxZXcycElsX1Z2TGpvVXhYN1NPMjRjaHlYQlZpQy0xOEZTalpaYlZ5YzFDWWJFeGNoMF9PMjVGYnVOX05Pc2RiLW5tTFJZNTlLMjZKU0hWRWs2XzEzWmhjN2RPTjB5WWZXN0tSQlJjaUFjUFljR2dLcTZEN0VrQzlLMzgzRms0aTBBeFg1T3ZqUTdzbVQ2cUY?oc=5",
+          "published_at": "2026-12-15T11:06:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGx6T2xDSGpZY3dWd2l3RFNjbWNQR1NzT3NKaklsRDM1c0dLQ3Bub0NpcG5FU0J0bXloN1pRczhGaDdRTi1WQnY3QlA1N1VuczdjT0xuTmUyZWJPUDFUb2VhcUc2UllvWk84SkZLLWlsVmZ3YmZnX1hYcnlPSHJEazA5T1c4T2ZwdlpRQkV1YzYtam0tUGpnQTBtanDSAaQBQVVfeXFMT0FjZVlaMDFWdml3eEZxZXcycElsX1Z2TGpvVXhYN1NPMjRjaHlYQlZpQy0xOEZTalpaYlZ5YzFDWWJFeGNoMF9PMjVGYnVOX05Pc2RiLW5tTFJZNTlLMjZKU0hWRWs2XzEzWmhjN2RPTjB5WWZXN0tSQlJjaUFjUFljR2dLcTZEN0VrQzlLMzgzRms0aTBBeFg1T3ZqUTdzbVQ2cUY?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc3fca983b6ff0ae837163fd",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T08:57:40+00:00",
+      "last_update": "2026-12-15T08:57:40+00:00",
+      "event": "ICC fines Pakistan’s Tasmia Rubab, West Indies’ Jahzara Claxton",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claxton",
+        "fines",
+        "icc",
+        "indies",
+        "jahzara",
+        "pakistan",
+        "rubab",
+        "samaa",
+        "tasmia",
+        "west"
+      ],
+      "source_excerpt": "ICC fines Pakistan’s Tasmia Rubab, West Indies’ Jahzara Claxton samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNckZVb3RYYWtiUzlMa05QSHRXS3JUcFRVTjVkN3N2d1ZSZWRJcFNST0JqNTg0T09WQ08wQTRCLWdhZE1kWE9VSkJvYmZ2VWNhV1J6NEE1TkxQTXVlTWxUa0p4REdub3NmcExpQ2puOUhOMVlXSUpZUDdaWUtVNTg2SmNWbE1Zem1vVFFZVnpIRUlSVTFmeHBaYw?oc=5",
+          "published_at": "2026-12-15T08:57:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNckZVb3RYYWtiUzlMa05QSHRXS3JUcFRVTjVkN3N2d1ZSZWRJcFNST0JqNTg0T09WQ08wQTRCLWdhZE1kWE9VSkJvYmZ2VWNhV1J6NEE1TkxQTXVlTWxUa0p4REdub3NmcExpQ2puOUhOMVlXSUpZUDdaWUtVNTg2SmNWbE1Zem1vVFFZVnpIRUlSVTFmeHBaYw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7effc17da952218b5d352e91",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T08:36:59+00:00",
+      "last_update": "2026-12-15T08:36:59+00:00",
+      "event": "Final day of year’s last anti-polio drive underway across Punjab",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "anti",
+        "day",
+        "drive",
+        "final",
+        "last",
+        "polio",
+        "punjab",
+        "underway",
+        "year"
+      ],
+      "source_excerpt": "Final day of year’s last anti-polio drive underway across Punjab",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/final-day-of-years-last-anti-polio-drive-underway-across-punjab",
+          "published_at": "2026-12-15T08:36:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/final-day-of-years-last-anti-polio-drive-underway-across-punjab",
+        "publisher_url": "https://arynews.tv/final-day-of-years-last-anti-polio-drive-underway-across-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dc2d26d654044b8431a36679",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:01:00+00:00",
+      "last_update": "2026-12-15T10:01:00+00:00",
+      "event": "Shah Rukh Khan unveils action-packed ‘King' trailer",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "geo",
+        "khan",
+        "king",
+        "news",
+        "packed",
+        "rukh",
+        "shah",
+        "trailer",
+        "unveils"
+      ],
+      "source_excerpt": "Shah Rukh Khan unveils action-packed ‘King' trailer Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1NaakNYdXdPM01rYXo3bmZzSFg2VmkyQTkzNEY5ZlkyM1JrT2ZVTkt6aTFQekhRU0gyOW9ncHk5Y0lXSTVtYkJSb2ZYS0o2SnoxUFEtOHpHS0dKUlVqRXd2Y3dLN2xMYURmeGlHWVJmSXlIWXRxLWtNLWl2QUZ6STZKMzI2UW0yLXc?oc=5",
+          "published_at": "2026-12-15T10:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1NaakNYdXdPM01rYXo3bmZzSFg2VmkyQTkzNEY5ZlkyM1JrT2ZVTkt6aTFQekhRU0gyOW9ncHk5Y0lXSTVtYkJSb2ZYS0o2SnoxUFEtOHpHS0dKUlVqRXd2Y3dLN2xMYURmeGlHWVJmSXlIWXRxLWtNLWl2QUZ6STZKMzI2UW0yLXc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f22ca6d6553b4916535132a9",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:39:19+00:00",
+      "last_update": "2026-12-15T10:39:19+00:00",
+      "event": "Ketan Agarwal murder case update 15, December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "agarwal",
+        "arynews",
+        "case",
+        "december",
+        "ketan",
+        "murder",
+        "update"
+      ],
+      "source_excerpt": "Ketan Agarwal murder case update 15, December 2026 ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LUi1RYXlhaGplS1liY3pPdko1UlNHaW5KeFA1MVZsdm9CSmtTRmhGMGRHazJ3R1B5VjZ3NmhwUGVJMmlXNnlLanhRYXJyU2o0S3VDcEJidlNON3piM0FXWG14Nzh1UElXVDdjcEtGYmcyOG10Z2sw?oc=5",
+          "published_at": "2026-12-15T10:39:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LUi1RYXlhaGplS1liY3pPdko1UlNHaW5KeFA1MVZsdm9CSmtTRmhGMGRHazJ3R1B5VjZ3NmhwUGVJMmlXNnlLanhRYXJyU2o0S3VDcEJidlNON3piM0FXWG14Nzh1UElXVDdjcEtGYmcyOG10Z2sw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41eae2791b1729fc88bb3eda",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:42:47+00:00",
+      "last_update": "2026-12-15T10:42:47+00:00",
+      "event": "Apple delays smartwatch AI listening tools over privacy concerns",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "apple",
+        "concerns",
+        "delays",
+        "listening",
+        "over",
+        "privacy",
+        "samaa",
+        "smartwatch",
+        "tools"
+      ],
+      "source_excerpt": "Apple delays smartwatch AI listening tools over privacy concerns samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaU93ci1HWmJGbXRZcnI1d0ROVHZ5UExaYmFCMUIyaVJ3d0RrWC1WSzFSX3Axc1lvUHpGazllWEo4OUt6WkV2ZUIyYnAxeUx6a1gtSmJVNEpfZGJVZHdramZSSkl2X09qMC1QcXctTnlNTzlLUTQwWHdTV0pNbDl0LWNTaUdNZDZ5V3V4bFZ1NE9lUy1uUHN2alRuRUc?oc=5",
+          "published_at": "2026-12-15T10:42:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaU93ci1HWmJGbXRZcnI1d0ROVHZ5UExaYmFCMUIyaVJ3d0RrWC1WSzFSX3Axc1lvUHpGazllWEo4OUt6WkV2ZUIyYnAxeUx6a1gtSmJVNEpfZGJVZHdramZSSkl2X09qMC1QcXctTnlNTzlLUTQwWHdTV0pNbDl0LWNTaUdNZDZ5V3V4bFZ1NE9lUy1uUHN2alRuRUc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e45c7a2f2ffe43bdd45eaae4",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:40:33+00:00",
+      "last_update": "2026-12-15T09:40:33+00:00",
+      "event": "Opec chief rejects IEA forecast of 2027 oil glut",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "chief",
+        "dawn",
+        "forecast",
+        "glut",
+        "iea",
+        "oil",
+        "opec",
+        "rejects"
+      ],
+      "source_excerpt": "Opec chief rejects IEA forecast of 2027 oil glut Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFR6UHE1OVJKRk01WGpMclZ2N3g1S2o0T3F1Vm9HQnVlc2wyN0pfUk9wXzB3VUNFd1M0blV2LVZncFd5ZG1lWWhhRjRESmVRZHNwc0xDM2xtb0RfbVgzNnVORTNJOTNWMWlRY3RRMjU4cXZGa3BrU2FzSW5JcjBxTWhKUDF4Y20wN3c?oc=5",
+          "published_at": "2026-12-15T09:40:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFR6UHE1OVJKRk01WGpMclZ2N3g1S2o0T3F1Vm9HQnVlc2wyN0pfUk9wXzB3VUNFd1M0blV2LVZncFd5ZG1lWWhhRjRESmVRZHNwc0xDM2xtb0RfbVgzNnVORTNJOTNWMWlRY3RRMjU4cXZGa3BrU2FzSW5JcjBxTWhKUDF4Y20wN3c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "14b809ad442748df558c7d12",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:35:59+00:00",
+      "last_update": "2026-12-15T09:35:59+00:00",
+      "event": "Ghalibaf says balance of power has shifted in favour of resistance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balance",
+        "dawn",
+        "favour",
+        "ghalibaf",
+        "has",
+        "power",
+        "resistance",
+        "says",
+        "shifted"
+      ],
+      "source_excerpt": "Ghalibaf says balance of power has shifted in favour of resistance Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGtZTnFVYk9WZl9hV0dJZG5qOGVnNlBBQmtYb00tSE9WNUsxN2tPeHV1RHRreFVJelg2aUpxUXBSWmdMeHQxbWp1X0J5UU5uUzJfempaUFhrZHgweVk5WXRvazJSSV9lRUZRUEFHV3pNUzBpTkdoNVZRQTh6T2JCdVphN05vc1VwYUlaVkJDS3pBOUZvaE1YclMxcEstOFZoNkE?oc=5",
+          "published_at": "2026-12-15T09:35:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGtZTnFVYk9WZl9hV0dJZG5qOGVnNlBBQmtYb00tSE9WNUsxN2tPeHV1RHRreFVJelg2aUpxUXBSWmdMeHQxbWp1X0J5UU5uUzJfempaUFhrZHgweVk5WXRvazJSSV9lRUZRUEFHV3pNUzBpTkdoNVZRQTh6T2JCdVphN05vc1VwYUlaVkJDS3pBOUZvaE1YclMxcEstOFZoNkE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7d7184b55e6b1f5b90f45e2",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:25:00+00:00",
+      "last_update": "2026-12-15T10:25:00+00:00",
+      "event": "Prince William furious at Meghan Markle, Harry: 'Absolute hell to pay'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absolute",
+        "furious",
+        "harry",
+        "hell",
+        "international",
+        "markle",
+        "meghan",
+        "news",
+        "pay",
+        "prince",
+        "the",
+        "william"
+      ],
+      "source_excerpt": "Prince William furious at Meghan Markle, Harry: 'Absolute hell to pay' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXRjWkpOd2t1RTVsekZKcXRfZVF4YklrYU9EUHUzXzlqS0pJS2RfZmhNcFBNYkNHbjB3emlnbmNMdlRndllGYjQya1E1enV2TlFhVW9KZkNVTlZGS2pQTVBjbnh1N25uRWJDR2Y3S1UxQlduNWF4NUtZNGlvdF93XzQ0WTEwM3hpRllRel9zd2ZLNlNlZm5GbEFMVmVlZDZaTnU0WTh0WlDSAagBQVVfeXFMUC10Y1pKTndrdUU1bHpGSnF0X2VReGJJa2FPRFB1M185aktKSUtkX2ZoTXBQTWJDR24wd3ppZ25jTHZUZ3ZZRmI0MmtRNXp1dk5RYVVvSmZDVU5WRktqUE1QY254dTdubkViQ0dmN0tVMUJXbjVheDVLWTRpb3Rfd180NFkxMDN4aUZZUXpfc3dmSzZTZWZuRmxBTFZlZWQ2Wk51NFk4dFpQ?oc=5",
+          "published_at": "2026-12-15T10:25:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXRjWkpOd2t1RTVsekZKcXRfZVF4YklrYU9EUHUzXzlqS0pJS2RfZmhNcFBNYkNHbjB3emlnbmNMdlRndllGYjQya1E1enV2TlFhVW9KZkNVTlZGS2pQTVBjbnh1N25uRWJDR2Y3S1UxQlduNWF4NUtZNGlvdF93XzQ0WTEwM3hpRllRel9zd2ZLNlNlZm5GbEFMVmVlZDZaTnU0WTh0WlDSAagBQVVfeXFMUC10Y1pKTndrdUU1bHpGSnF0X2VReGJJa2FPRFB1M185aktKSUtkX2ZoTXBQTWJDR24wd3ppZ25jTHZUZ3ZZRmI0MmtRNXp1dk5RYVVvSmZDVU5WRktqUE1QY254dTdubkViQ0dmN0tVMUJXbjVheDVLWTRpb3Rfd180NFkxMDN4aUZZUXpfc3dmSzZTZWZuRmxBTFZlZWQ2Wk51NFk4dFpQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca0416dbcbae9025444b27c1",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:53:00+00:00",
+      "last_update": "2026-12-15T10:53:00+00:00",
+      "event": "Florence Pugh opens up how 'unbelievably athletic' R-rated scenes left her 'grubby'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "athletic",
+        "florence",
+        "grubby",
+        "her",
+        "how",
+        "international",
+        "left",
+        "news",
+        "opens",
+        "pugh",
+        "rated",
+        "scenes",
+        "the",
+        "unbelievably"
+      ],
+      "source_excerpt": "Florence Pugh opens up how 'unbelievably athletic' R-rated scenes left her 'grubby' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXlWMXRfX2lCRWZ3RGpmUTBCY0RGaS10NG5SRG9JUkIyb1MzVnNELXpQNGkzY19wRGZMVUJTOGZSYUdmOFpyYmZvcklDWnp4aks1dGswNHlJMmpZX0FGajI2bFR1TUVjNWROYWs3NGp3ZTBFX1ZiR2RvcWROZzJtUWRTWTcxSFk5WUpBVG1DTVVLX0NlN2tEaG9tcmI2anhWY3pZdVhXUmg0YklKWEFVNTNpVTUzQWxMWHfSAboBQVVfeXFMUG15VjF0X19pQkVmd0RqZlEwQmNERmktdDRuUkRvSVJCMm9TM1ZzRC16UDRpM2NfcERmTFVCUzhmUmFHZjhacmJmb3JJQ1p6eGpLNXRrMDR5STJqWV9BRmoyNmxUdU1FYzVkTmFrNzRqd2UwRV9WYkdkb3FkTmcybVFkU1k3MUhZOVlKQVRtQ01VS19DZTdrRGhvbXJiNmp4VmN6WXVYV1JoNGJJSlhBVTUzaVU1M0FsTFh3?oc=5",
+          "published_at": "2026-12-15T10:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXlWMXRfX2lCRWZ3RGpmUTBCY0RGaS10NG5SRG9JUkIyb1MzVnNELXpQNGkzY19wRGZMVUJTOGZSYUdmOFpyYmZvcklDWnp4aks1dGswNHlJMmpZX0FGajI2bFR1TUVjNWROYWs3NGp3ZTBFX1ZiR2RvcWROZzJtUWRTWTcxSFk5WUpBVG1DTVVLX0NlN2tEaG9tcmI2anhWY3pZdVhXUmg0YklKWEFVNTNpVTUzQWxMWHfSAboBQVVfeXFMUG15VjF0X19pQkVmd0RqZlEwQmNERmktdDRuUkRvSVJCMm9TM1ZzRC16UDRpM2NfcERmTFVCUzhmUmFHZjhacmJmb3JJQ1p6eGpLNXRrMDR5STJqWV9BRmoyNmxUdU1FYzVkTmFrNzRqd2UwRV9WYkdkb3FkTmcybVFkU1k3MUhZOVlKQVRtQ01VS19DZTdrRGhvbXJiNmp4VmN6WXVYV1JoNGJJSlhBVTUzaVU1M0FsTFh3?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c2d09316e752f829d0eae59",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:06:00+00:00",
+      "last_update": "2026-12-15T10:06:00+00:00",
+      "event": "Meghan Markle’s Rome escape turns heartbreaking: ‘No one believes the coincidence’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "believes",
+        "coincidence",
+        "escape",
+        "heartbreaking",
+        "international",
+        "markle",
+        "meghan",
+        "news",
+        "one",
+        "rome",
+        "the",
+        "turns"
+      ],
+      "source_excerpt": "Meghan Markle’s Rome escape turns heartbreaking: ‘No one believes the coincidence’ The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa05aY3VxUFl3eEJweEU2YUhLTnlVVlNqOFZZRjBBQkxTLXZfdW1ITXhlSDFPSUNvcmR3N1B6QmIxM29MWTZ2aUNLU0h2d0laMWJOaFl6NTF3VU1PaFRTTW5aNVozbmZxQXFiUmd4Rm5ReDVQejN0MEZTbl9Bb0poeVJQZTl0cENzQy1sNFlvbTFJZ2J4TmxYUXhOZjJ2d1JIdmtQNzRGY1RUa1JBSlpTOWxxOE5PYmg20gG4AUFVX3lxTE1rTlpjdXFQWXd4QnB4RTZhSEtOeVVWU2o4VllGMEFCTFMtdl91bUhNeGVIMU9JQ29yZHc3UHpCYjEzb0xZNnZpQ0tTSHZ3SVoxYk5oWXo1MXdVTU9oVFNNblo1WjNuZnFBcWJSZ3hGblF4NVB6M3QwRlNuX0FvSmh5UlBlOXRwQ3NDLWw0WW9tMUlnYnhObFhReE5mMnZ3Ukh2a1A3NEZjVFRrUkFKWlM5bHE4Tk9iaDY?oc=5",
+          "published_at": "2026-12-15T10:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa05aY3VxUFl3eEJweEU2YUhLTnlVVlNqOFZZRjBBQkxTLXZfdW1ITXhlSDFPSUNvcmR3N1B6QmIxM29MWTZ2aUNLU0h2d0laMWJOaFl6NTF3VU1PaFRTTW5aNVozbmZxQXFiUmd4Rm5ReDVQejN0MEZTbl9Bb0poeVJQZTl0cENzQy1sNFlvbTFJZ2J4TmxYUXhOZjJ2d1JIdmtQNzRGY1RUa1JBSlpTOWxxOE5PYmg20gG4AUFVX3lxTE1rTlpjdXFQWXd4QnB4RTZhSEtOeVVWU2o4VllGMEFCTFMtdl91bUhNeGVIMU9JQ29yZHc3UHpCYjEzb0xZNnZpQ0tTSHZ3SVoxYk5oWXo1MXdVTU9oVFNNblo1WjNuZnFBcWJSZ3hGblF4NVB6M3QwRlNuX0FvSmh5UlBlOXRwQ3NDLWw0WW9tMUlnYnhObFhReE5mMnZ3Ukh2a1A3NEZjVFRrUkFKWlM5bHE4Tk9iaDY?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f12f353b6179e0c3c3d68e99",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:30:00+00:00",
+      "last_update": "2026-12-15T09:30:00+00:00",
+      "event": "Meghan Markle's friend stunned by weight-loss drug backlash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backlash",
+        "drug",
+        "friend",
+        "international",
+        "loss",
+        "markle",
+        "meghan",
+        "news",
+        "stunned",
+        "the",
+        "weight"
+      ],
+      "source_excerpt": "Meghan Markle's friend stunned by weight-loss drug backlash The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDBpR3VHdmJEbVFSOHR1SGZhNGVMblZWV3NzWVEyazNIQmliTG4yRTA2YlhVbW96Nm0zRkotb1Y3SEZDLUpPTFROV0N5cW1yX1FXSkl5ZGU4VkVNMGZwNHhxUUJkbm5LVjZpeDFtY2lCa2RIUXpqVE5Pcm90ZHg0TTlpQ1FRdWNlUjlheUhLaS1RdDVKbDlZMFJKWV90Z9IBngFBVV95cUxOeDBpR3VHdmJEbVFSOHR1SGZhNGVMblZWV3NzWVEyazNIQmliTG4yRTA2YlhVbW96Nm0zRkotb1Y3SEZDLUpPTFROV0N5cW1yX1FXSkl5ZGU4VkVNMGZwNHhxUUJkbm5LVjZpeDFtY2lCa2RIUXpqVE5Pcm90ZHg0TTlpQ1FRdWNlUjlheUhLaS1RdDVKbDlZMFJKWV90Zw?oc=5",
+          "published_at": "2026-12-15T09:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDBpR3VHdmJEbVFSOHR1SGZhNGVMblZWV3NzWVEyazNIQmliTG4yRTA2YlhVbW96Nm0zRkotb1Y3SEZDLUpPTFROV0N5cW1yX1FXSkl5ZGU4VkVNMGZwNHhxUUJkbm5LVjZpeDFtY2lCa2RIUXpqVE5Pcm90ZHg0TTlpQ1FRdWNlUjlheUhLaS1RdDVKbDlZMFJKWV90Z9IBngFBVV95cUxOeDBpR3VHdmJEbVFSOHR1SGZhNGVMblZWV3NzWVEyazNIQmliTG4yRTA2YlhVbW96Nm0zRkotb1Y3SEZDLUpPTFROV0N5cW1yX1FXSkl5ZGU4VkVNMGZwNHhxUUJkbm5LVjZpeDFtY2lCa2RIUXpqVE5Pcm90ZHg0TTlpQ1FRdWNlUjlheUhLaS1RdDVKbDlZMFJKWV90Zw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "11a8dd194bac0909ca0aa8cd",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:50:20+00:00",
+      "last_update": "2026-12-15T09:50:20+00:00",
+      "event": "'Incapacitating pain': French women report tear gas disrupts menstrual cycles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cycles",
+        "disrupts",
+        "express",
+        "french",
+        "gas",
+        "incapacitating",
+        "menstrual",
+        "pain",
+        "report",
+        "tear",
+        "the",
+        "tribune",
+        "women"
+      ],
+      "source_excerpt": "'Incapacitating pain': French women report tear gas disrupts menstrual cycles The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW5ISi1mcTJtcXpiRGZEMkdPY1VFSHNYVzJzMm9CMGNOY3NxVnN5ZkJkSHoya0NUSDN6dWtiYmlfM3pBMGhYMmpiVHNoXzdvTU00cndFeXEyOVdjWEV0MzRudjQ0emk3LTdPeEJ4WVhzZ1FfS1F3SnpTT3NrREJxdnhLbTZDazM0WVduSEh6VGVUZmRfdmJTU3psMDc5c1RPZF8zeFZDVVM4djhWMGdyU9IBuAFBVV95cUxQQ0prMmtCcXBYalcteXFsNzlNMTAzaFZXdnpEUjdaS0hzZFItcG9vLUthQlRlUVNpMHd5TnEtUnpGeUlkNEhYMExtNmViN3BFZEJOZzl6MmpUbzlOTVhaak5UaHplWlE4Zy1RNmxUdTZ0bk9PMVZWN3Rwc3gzR3dpWjdjMEtwQ1dTSXRmalJyOUVBbV8wRHZ3NWc2U0hWWFBsZFhtWFp6WDFlUmRSS0pFSVpXc1JuUkZ1?oc=5",
+          "published_at": "2026-12-15T09:50:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW5ISi1mcTJtcXpiRGZEMkdPY1VFSHNYVzJzMm9CMGNOY3NxVnN5ZkJkSHoya0NUSDN6dWtiYmlfM3pBMGhYMmpiVHNoXzdvTU00cndFeXEyOVdjWEV0MzRudjQ0emk3LTdPeEJ4WVhzZ1FfS1F3SnpTT3NrREJxdnhLbTZDazM0WVduSEh6VGVUZmRfdmJTU3psMDc5c1RPZF8zeFZDVVM4djhWMGdyU9IBuAFBVV95cUxQQ0prMmtCcXBYalcteXFsNzlNMTAzaFZXdnpEUjdaS0hzZFItcG9vLUthQlRlUVNpMHd5TnEtUnpGeUlkNEhYMExtNmViN3BFZEJOZzl6MmpUbzlOTVhaak5UaHplWlE4Zy1RNmxUdTZ0bk9PMVZWN3Rwc3gzR3dpWjdjMEtwQ1dTSXRmalJyOUVBbV8wRHZ3NWc2U0hWWFBsZFhtWFp6WDFlUmRSS0pFSVpXc1JuUkZ1?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4a82e45370e43fdd91aff49",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:47:03+00:00",
+      "last_update": "2026-12-15T09:47:03+00:00",
+      "event": "NDMA dispatches 100 tonnes of relief supplies to Gaza on PM's directives",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "directives",
+        "dispatches",
+        "express",
+        "gaza",
+        "ndma",
+        "relief",
+        "supplies",
+        "the",
+        "tonnes",
+        "tribune"
+      ],
+      "source_excerpt": "NDMA dispatches 100 tonnes of relief supplies to Gaza on PM's directives The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk9oME1oWktmRkF5QXRpNTF6S3JkRGdDOVpUSm5vVHQ5RHJvYjllTjNiRFlsMGdUTGs3UjVRYXJKV1hJWUliYnFpLTB2eVlmVHpnenJWWlZUMnNTTEdzcnRMNHUxUmY0MGlpTlVlR2oxWjV1SWREMkRFV3VneEc2VUxvN1VWQXRFcUZkOGJTTEpZQU1Ga3J1dTBpSTdudExvSWFncTc2eG5mSm1x0gG0AUFVX3lxTE1ZR0tlYUo0WksxZU1lOTVpaXNhUmZCanF1QmRPcDRxN0V2NXB4ZEloZ3dJQmh5a0NCQVNNekZCcmQ2aFdobDVlMnBwVVBmU20tcEtaSEt1ajlLWnhqMmRqMnVkUlQzSERpVXVldGI2eUpNQjAyLVFwTTNKNE1GeTNBcUdrY0U0b21rb1ZqbjlGSGIzVWtZdEg5eGZHei1aWVJhZXVRR3JQQ3VqSjNJamxYY3Vzbg?oc=5",
+          "published_at": "2026-12-15T09:47:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk9oME1oWktmRkF5QXRpNTF6S3JkRGdDOVpUSm5vVHQ5RHJvYjllTjNiRFlsMGdUTGs3UjVRYXJKV1hJWUliYnFpLTB2eVlmVHpnenJWWlZUMnNTTEdzcnRMNHUxUmY0MGlpTlVlR2oxWjV1SWREMkRFV3VneEc2VUxvN1VWQXRFcUZkOGJTTEpZQU1Ga3J1dTBpSTdudExvSWFncTc2eG5mSm1x0gG0AUFVX3lxTE1ZR0tlYUo0WksxZU1lOTVpaXNhUmZCanF1QmRPcDRxN0V2NXB4ZEloZ3dJQmh5a0NCQVNNekZCcmQ2aFdobDVlMnBwVVBmU20tcEtaSEt1ajlLWnhqMmRqMnVkUlQzSERpVXVldGI2eUpNQjAyLVFwTTNKNE1GeTNBcUdrY0U0b21rb1ZqbjlGSGIzVWtZdEg5eGZHei1aWVJhZXVRR3JQQ3VqSjNJamxYY3Vzbg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9384e53cd04ed86bd9c72039",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T09:40:22+00:00",
+      "last_update": "2026-12-15T09:40:22+00:00",
+      "event": "Oil Battle Intensifies! Gulf Countries Take the Lead | Latest Update | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "battle",
+        "countries",
+        "dunya",
+        "gulf",
+        "intensifies",
+        "latest",
+        "lead",
+        "news",
+        "oil",
+        "take",
+        "the",
+        "update"
+      ],
+      "source_excerpt": "Oil Battle Intensifies! Gulf Countries Take the Lead | Latest Update | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTlOdEZxeU1QYVFqZHE4RVVaM1FZRUp1SllsX1B2U25MMFRVOEdycjhsUFpZMktyZnZ3OUt6d21fVl9Ld2lldVIydHVPRGExQW5TcUpMdkNGaHFJdVNJUzBpeVZ4UjN3YmtCVEhqampsOXE0RmlfUGJ5Tk5MQWFlMUxWNDAzVGVyRV9OVXA2TEJ0Q1BRbnJKVlF0N3o3ZFM5X0I3ZmFFU3JXTWJFN1I3OGN6T2hHZEl3clIzQnNHYmtKOFJRMHBtUWdqanNYWFZN?oc=5",
+          "published_at": "2026-12-15T09:40:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTlOdEZxeU1QYVFqZHE4RVVaM1FZRUp1SllsX1B2U25MMFRVOEdycjhsUFpZMktyZnZ3OUt6d21fVl9Ld2lldVIydHVPRGExQW5TcUpMdkNGaHFJdVNJUzBpeVZ4UjN3YmtCVEhqampsOXE0RmlfUGJ5Tk5MQWFlMUxWNDAzVGVyRV9OVXA2TEJ0Q1BRbnJKVlF0N3o3ZFM5X0I3ZmFFU3JXTWJFN1I3OGN6T2hHZEl3clIzQnNHYmtKOFJRMHBtUWdqanNYWFZN?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83b9136dabf0d9472af7c857",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:40:33+00:00",
+      "last_update": "2026-12-15T10:40:33+00:00",
+      "event": "Big Offer for MQM on New Provinces? Major Political Development | Breaking News | Dunya News",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "big",
+        "breaking",
+        "development",
+        "dunya",
+        "for",
+        "major",
+        "mqm",
+        "new",
+        "news",
+        "offer",
+        "political",
+        "provinces"
+      ],
+      "source_excerpt": "Big Offer for MQM on New Provinces? Major Political Development | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaXV4c2xaMzVwTndJbVZwTlFzazh6Y1BnLXZ1NUZhY2doVmF1NzZUcEhKVEVZcmJoV0NleFExY1RrVjZzMTZrWFh2S3pwZDVIZ2lMVnVOSVduZ0FDaVRaaVFxY2lSNFlZd2g5V0UyUy1tSFljWnZDQ21ZUkU0Q3ZkSkptUTN3OW95dzdkRnRxdkgtOFJCc2RtYzNKRDZHemRlTjZsa0FHTmJZQkE4S2RfYV94b012STJHUnZ5YmVVa2RFaXRSRklUYmlweGoyczJVWDJWN3BQUDhPWlhLNHBldQ?oc=5",
+          "published_at": "2026-12-15T10:40:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaXV4c2xaMzVwTndJbVZwTlFzazh6Y1BnLXZ1NUZhY2doVmF1NzZUcEhKVEVZcmJoV0NleFExY1RrVjZzMTZrWFh2S3pwZDVIZ2lMVnVOSVduZ0FDaVRaaVFxY2lSNFlZd2g5V0UyUy1tSFljWnZDQ21ZUkU0Q3ZkSkptUTN3OW95dzdkRnRxdkgtOFJCc2RtYzNKRDZHemRlTjZsa0FHTmJZQkE4S2RfYV94b012STJHUnZ5YmVVa2RFaXRSRklUYmlweGoyczJVWDJWN3BQUDhPWlhLNHBldQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a407d273d9cca959b05f5a5e",
+      "remembered_at": "2026-12-15T11:24:01.307422+00:00",
+      "event_date": "2026-12-15T10:08:58+00:00",
+      "last_update": "2026-12-15T10:08:58+00:00",
+      "event": "Asif urges against politicising debate on provinces, says maintaining status quo could be ‘very disruptive’",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "amid",
+        "asif",
+        "backs",
+        "calls",
+        "consensus",
+        "constitutional",
+        "could",
+        "debate",
+        "dialogue",
+        "disruptive",
+        "doorstep",
+        "doubles",
+        "down",
+        "expanding",
+        "for",
+        "governance",
+        "key",
+        "khawaja",
+        "maintaining",
+        "matter",
+        "more",
+        "national",
+        "necessity",
+        "needed",
+        "new",
+        "political",
+        "politicising",
+        "population",
+        "process",
+        "provinces",
+        "quo",
+        "says",
+        "security",
+        "status",
+        "strengthening",
+        "stresses",
+        "takeaways",
+        "terms",
+        "them",
+        "units",
+        "urges",
+        "very"
+      ],
+      "source_excerpt": "Key takeaways: Khawaja Asif doubles down on new provinces, terms them a ‘national necessity’ Calls for national dialogue , political consensus on matter; backs constitutional process Says more units needed for doorstep governance , national security amid expanding population Stresses strengthening l",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051386/asif-urges-against-politicising-debate-on-provinces-says-maintaining-status-quo-could-be-very-disruptive",
+          "published_at": "2026-12-15T10:08:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051386/asif-urges-against-politicising-debate-on-provinces-says-maintaining-status-quo-could-be-very-disruptive",
+        "publisher_url": "https://www.dawn.com/news/2051386/asif-urges-against-politicising-debate-on-provinces-says-maintaining-status-quo-could-be-very-disruptive",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-14T22:58:40.304784+00:00"
+  "updated_at": "2026-12-15T11:24:01.307422+00:00"
 }
