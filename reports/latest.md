@@ -1,17 +1,14 @@
-# News Hub report - Tue 15 Dec, 04:24 PM PKT
+# News Hub report - Tue 15 Dec, 04:51 PM PKT
 
 ## Collection
-- New items this run: 272 | items in rolling pool: 272
-- Unique story clusters: 249 (duplicates merged: 23)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 100, Geo News 16, ARY News 16, Al Jazeera 12, ProPakistani 9, TechJuice 9, Profit by Pakistan Today 8, samaa tv 7, The News International 7, Dunya News 7, Wired 6, Dawn 5
+- New items this run: 35 | items in rolling pool: 307
+- Unique story clusters: 282 (duplicates merged: 25)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
+- Items per outlet: Geo News 5, Al Jazeera 5, samaa tv 4, ProPakistani 4, BBC World 3, ARY News 2, TechJuice 2, The Current 2, Dawn Pakistan 1, The Verge 1, Wired 1, UrduPoint 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 3 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAIM EXPOSED? | https://www.youtube.com/watch?v=jRer6WJYM_k
-- Adeel Raja: CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shocking Wealth Confession | https://www.youtube.com/watch?v=w9aXCFemRlE
-- Adeel Raja Shorts: WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE EXPOSES THE REAL GAME | https://www.youtube.com/watch?v=9v0st0ixjug
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,162 +24,19 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Two killed and three injured in Khairpur police station explosion  [NORMAL]
-- Poster: خيرپور تھانے کے باہر دھماکے میں دو افراد جاں بحق / Two killed in Khairpur police station blast | category security
-- Alternative headline: 14kg explosive material used in Khairpur police station blast, says SSP
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695156-two-killed-three-injured-in-explosion-outside-police-station-in-sindhs-khairpur
-- Supporting coverage: Geo News, Geo News, Dawn Pakistan, The Current
-- Keywords: Khairpur explosion, police station blast, Sindh security, Akri police station, Amjad Sheikh, IED explosion | hashtags: #Khairpur #SindhPolice #BreakingNews #Pakistan
-- Scheduled: Tue 15 Dec, 04:24 PM PKT
-- Caption:
-```
-At least two people were killed and three others injured in a powerful explosion outside a police station in Sindh's Khairpur district.
-
-An explosion outside the Akri police station in Sindh's Khairpur district resulted in two deaths and three injuries. Senior Superintendent of Police Amjad Sheikh stated that initial investigations suggest about 14 kilograms of explosive material were used in what appeared to be an act of sabotage.
-
-سندھ کے ضلع خیرپور میں آکری پولیس اسٹیشن کے باہر ہونے والے دھماکے میں دو افراد جاں بحق اور تین زخمی ہو گئے۔ ایس ایس پی امجد شیخ کے مطابق ابتدائی تحقیقات سے ظاہر ہوتا ہے کہ دھماکے میں چودہ کلوگرام دھماکہ خیز مواد استعمال کیا گیا اور یہ بظاہر تخریب کاری کا واقعہ ہے۔
-
-First reported by Geo News
-
-#Khairpur #SindhPolice #BreakingNews #Pakistan
-```
-
-### Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz  [NORMAL]
-- Poster: آبنائے ہرمز میں قطر سے منسلک ایل این جی بحری جہاز پر حملہ / Qatar-linked LNG carrier hit in Strait of Hormuz | category world
-- Alternative headline: Unidentified object strikes Qatar-linked gas carrier in Strait of Hormuz
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2NCTjJjSV9hQUQ3T0lObjhKMjc1RFVld2htM3RQcV8yc012ZjdBTHNaVldDSV9Ld2d3NEltN2d0aHN2bllfQldxUjRYOVEwd1RMQWEwUHhsU3pOUWZFdWY5Y011c0xYYkFLa0piNHZ3YngtQzhUMi1IMnpxanRfVUxNM3FKdy0zUW41QWxxV0xCMFB2cEJwUjhkcS05UEtaTXBfWFR4c1p6aVUw?oc=5
-- Supporting coverage: Al Jazeera, The Express Tribune
-- Keywords: Strait of Hormuz, LNG carrier, Qatar gas carrier, maritime security, unidentified object | hashtags: #StraitOfHormuz #LNG #Qatar #MaritimeSecurity
-- Scheduled: Tue 15 Dec, 04:34 PM PKT
-- Caption:
-```
-A Qatar-linked liquefied natural gas carrier was struck by an unidentified object while navigating through the vital Strait of Hormuz.
-
-A Qatar-linked LNG carrier was struck by an unidentified object in the Strait of Hormuz. The incident raises fresh concerns regarding maritime security and vessel safety in the critical shipping lane amidst ongoing regional tensions.
-
-آبنائے ہرمز میں قطر سے منسلک ایک ایل این جی گیس لے جانے والے بحری جہاز کو نامعلوم چیز نے ٹکر مار دی ہے۔ اس واقعے سے اہم تجارتی گزرگاہ پر جہاز رانی کی سیکیورٹی کے حوالے سے خداتم پیدا ہو گئے ہیں۔
-
-First reported by The Express Tribune
-
-#StraitOfHormuz #LNG #Qatar #MaritimeSecurity
-```
-
-### Govt to review cases of detained PTI workers under MPO  [NORMAL]
-- Poster: حکومت ایم پی او کے تحت گرفتار پی ٹی آئی ورکرز کے کیسز کا جائزہ لے گی / Govt to review PTI detention cases | category politics
-- Alternative headline: Law minister announces government review of PTI MPO detention cases
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SkpKOEJyTjcxb3p2eUd5aWR0aUt6ekF2YmttNFFERUVGYkV0b1IxNFhtOEFrelFVUXFaVjdSZDdBRWFxUGhHTQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: PTI detainees, MPO detention, law minister, Islamabad police, Khyber Pakhtunkhwa | hashtags: #PTI #Islamabad #KP #Politics
-- Scheduled: Tue 15 Dec, 04:44 PM PKT
-- Caption:
-```
-The government has announced plans to examine the cases of Pakistan Tehreek-e-Insaf workers detained under the Maintenance of Public Order.
-
-The federal government will look into the cases of Pakistan Tehreek-e-Insaf workers who were detained under the Maintenance of Public Order (MPO) in Islamabad and Khyber Pakhtunkhwa, according to the law minister.
-
-قانون وزیر کے مطابق حکومت نے اسلام آباد اور خیبر پختونخوا میں ایم پی او کے تحت حراست میں لیے جانے والے پاکستان تحریک انصاف کے کارکنوں کے کیسز کا جائزہ لینے کا فیصلہ کیا ہے۔
-
-First reported by Dawn
-
-#PTI #Islamabad #KP #Politics
-```
-
-### Government announces another reduction in petrol and diesel prices  [NORMAL]
-- Poster: حکومت نے پٹرول اور ڈیزل کی قیمتوں میں ایک بار پھر کمی کا اعلان کر دیا / Govt announces cut in petrol and diesel prices | category economy
-- Alternative headline: Public relief as fuel prices cut down further in Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNThyS0h2UU42TWttZFJwak5Md1BGalAtcWJnd0pwck81d016ZkJCQW11WkxEeWZMc1d4bGdEMjZJdGtZajBpTFhwVkV5UmJtbU9yS3Y0ZVU3Y3RkZE53cUg3dEY1ZzF0MFZHY1U5N1RwQjlSdDcwUDBiRWd6QUZfTkFoY0ppcmFmRXliQktnb19vblI2ZnlURkk5Z0hyMUJJOWlCakp4NllrMS1zSWVMZmhhbk9fTTNiTGpJb1RMRC1ERjhqWVNycUVsYll4ZEJ1Q0FhdjJlUHFjdXZESDRpQlZ0Nk16Zw?oc=5
-- Supporting coverage: Dunya News, Traders Union
-- Keywords: petrol price cut, diesel prices, fuel prices Pakistan, Dunya News, public relief | hashtags: #PetrolPrice #Pakistan #Economy #DunyaNews
-- Scheduled: Tue 15 Dec, 04:54 PM PKT
-- Caption:
-```
-The government has announced another reduction in the prices of petroleum products, providing relief to the general public.
-
-The government has announced a fresh decrease in petrol and diesel prices across Pakistan, offering financial relief to citizens amidst ongoing inflation pressures.
-
-حکومت نے پاکستان بھر میں پٹرول اور ڈیزل کی قیمتوں میں ایک بار پھر کمی کا اعلان کر دیا ہے جس سے عوام کو مہنگائی کے دور میں کچھ ریلیف ملے گا۔
-
-First reported by Dunya News
-
-#PetrolPrice #Pakistan #Economy #DunyaNews
-```
-
-### PCB opens registration for overseas players ahead of PSL 12  [NORMAL]
-- Poster: پی ایس ایل بارہ کے لیے غیر ملکی کھلاڑیوں کی رجسٹریشن کا آغاز / PCB opens registration for overseas players in PSL 12 | category sports
-- Alternative headline: PSL 12: Overseas cricketers can register until January 10
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695153-psl-12-pcb-opens-registration-for-overseas-players
-- Supporting coverage: Geo News, Geo News
-- Keywords: PSL 12, PCB, overseas players registration, Pakistan Super League, PSL auction | hashtags: #PSL12 #PCB #PakistanSuperLeague #Cricket
-- Scheduled: Tue 15 Dec, 05:04 PM PKT
-- Caption:
-```
-The Pakistan Cricket Board has officially opened registration for overseas cricketers wishing to participate in the twelfth edition of the PSL.
-
-The Pakistan Cricket Board has opened registration for overseas cricketers for the 12th edition of the Pakistan Super League. Interested players have until January 10, 2027, to apply, ahead of the player auction scheduled for January 23, 2027.
-
-پاکستان کرکٹ بورڈ نے پاکستان سپر لیگ کے بارہویں ایڈیشن کے لیے غیر ملکی کرکٹرز کی رجسٹریشن کا آغاز کر دیا ہے۔ خواہشمند کھلاڑی دس جنوری دو ہزار ستائیس تک درخواست دے سکتے ہیں، جبکہ کھلاڑیوں کی نیلامی تیئیس جنوری کو ہوگی۔
-
-First reported by Geo News
-
-#PSL12 #PCB #PakistanSuperLeague #Cricket
-```
-
-### Three injured in collision between two aircraft at New York's JFK Airport  [NORMAL]
-- Poster: نیویارک کے جے ایف کے ائیرپورٹ پر دو طیارے آپس میں ٹکرا گئے / Three injured in plane collision at New York JFK airport | category world
-- Alternative headline: JFK airport plane collision leaves three people injured
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGItYi1mdzhIa21BSHZabFgtNmEwQWVyOFM1aDhlaU5qcjdtWDVrYy04Q29adzhWa2EtbkNYeS10MmZOTGV1bk9fWTRELTVUUS1aTVlIN2loTGQ1ZU42Qm1qcms5aW9RNHY5dU9uVE1GZk9sMUN0aTQ4UHlFYTR2X09aUUl5YkQ4elI2TnZ5aEVaWkZQaHFWZA?oc=5
-- Supporting coverage: samaa tv, Geo News
-- Keywords: JFK Airport collision, plane crash New York, aircraft collision, JFK airport injured, samaa tv | hashtags: #JFKAimporth #NewYork #BreakingNews #Aviation
-- Scheduled: Tue 15 Dec, 05:14 PM PKT
-- Caption:
-```
-At least three people sustained injuries following a collision involving two aircraft at New York's John F. Kennedy International Airport.
-
-Three individuals were injured after two planes collided at New York's JFK Airport. Authorities and emergency responders rushed to the scene to manage the situation and investigate the cause of the airport accident.
-
-نیویارک کے جے ایف کے ائیرپورٹ پر دو طیاروں کے آپس میں ٹکرا جانے کے نتیجے میں تین افراد زخمی ہو گئے۔ ریسکیو ٹیمیں اور حکام فوری طور پر موقع پر پہنچ گئے۔
-
-First reported by samaa tv
-
-#JFKAimporth #NewYork #BreakingNews #Aviation
-```
-
-- Indian outlets blocked this run: 17 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 6
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -309,7 +163,7 @@ First reported by samaa tv
 - [queued] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
 - [queued] promo | [YouTube] CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shockin | Tue 15 Dec, 04:24 PM PKT
 - [queued] promo | [YouTube] WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE | Tue 15 Dec, 04:24 PM PKT
-- [queued] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
+- [published] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
 - [queued] normal | Qatar-linked LNG carrier hit by unidentified object in Strait of Hormu | Tue 15 Dec, 04:34 PM PKT
 - [queued] normal | Govt to review cases of detained PTI workers under MPO | Tue 15 Dec, 04:44 PM PKT
 - [queued] normal | Government announces another reduction in petrol and diesel prices | Tue 15 Dec, 04:54 PM PKT
@@ -317,25 +171,16 @@ First reported by samaa tv
 - [queued] normal | Three injured in collision between two aircraft at New York's JFK Airp | Tue 15 Dec, 05:14 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELECTION REFORMS & SHARIF FAMILY WAR'.
+- Published 'Two killed and three injured in Khairpur police station explosion'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 8392 | output tokens: 3549
+- Calls: 4 | prompt tokens: 16158 | output tokens: 6054
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 77 column 1 (char 3149)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 233 column 7 (char 9920)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
