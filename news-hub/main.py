@@ -1771,10 +1771,11 @@ def pick_due(queue, t0):
     if not due:
         return None, "nothing due yet"
     order = {"P1": 0, "P2": 1, "P3": 2, "P4": 3, "P5": 4}
-    # True breaking/high items first; then social link promotions before routine news.
+    # News posters must never be starved by queued YouTube/social promotions.
+    # Order: breaking/high news, then normal editorial news (P1-P3), then social links.
     due.sort(key=lambda i: (
         0 if i.get("priority") in ("breaking", "high") else
-        1 if i.get("type") in ("youtube", "social_link") else 2,
+        2 if i.get("type") in ("youtube", "social_link") else 1,
         order.get((i.get("meta") or {}).get("editorial_priority_band", "P3"), 2),
         0 if (i.get("meta") or {}).get("direct_source") else 1,
         -((i.get("meta") or {}).get("scores") or {}).get("composite", 0)
