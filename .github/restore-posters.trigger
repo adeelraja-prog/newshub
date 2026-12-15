@@ -1,1 +1,1 @@
-One-time controlled trigger to resume the existing Facebook news-poster queue. Triggered 2026-12-15; remove or rotate after run verification.
+Controlled News Hub recovery trigger — prioritize approved news posters over YouTube/social promotions. 2026-12-15T11:52Z
