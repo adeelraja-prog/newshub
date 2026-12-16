@@ -1,17 +1,18 @@
-# News Hub report - Wed 16 Dec, 12:21 PM PKT
+# News Hub report - Wed 16 Dec, 11:08 PM PKT
 
 ## Collection
-- New items this run: 310 | items in rolling pool: 310
-- Unique story clusters: 253 (duplicates merged: 57)
-- Clusters dropped as already published/queued: 5; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 26, samaa tv 18, Dawn Pakistan 18, Wired 15, ARY News 13, Al Jazeera 13, Dawn 10, TechJuice 10, Dawn Latest 9, Profit by Pakistan Today 9, ProPakistani 8
+- New items this run: 287 | items in rolling pool: 287
+- Unique story clusters: 258 (duplicates merged: 29)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Pakistan Today 19, Geo News 15, ARY News 14, Al Jazeera 11, samaa tv 10, Dawn 10, ProPakistani 10, TechCrunch 8, TechJuice 8, Jang Urdu 7, The Verge 7
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | PTI’S INTERNAL CONSPIRATORS | https://www.youtube.com/watch?v=DiHAZRv9-Ys
+- Adeel Raja: NEW PROVINCES IN PAKISTAN? ESTABLISHMENT’S GAME & SOHAIL AFRIDI | https://www.youtube.com/watch?v=vzrr1a6QIM8
+- Adeel Raja Shorts: NEW PROVINCE, SAME HUNGER? WHO IS SOLVING PAKISTAN’S REAL PROBLEMS? | https://www.youtube.com/watch?v=CZszyEMLJDo
+- Pakistan Inside Adeel Raja: IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABLISHMENT BRING GANDAPUR BACK? | https://www.youtube.com/watch?v=81ursrTQZYE
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,27 +28,21 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 108/120 | empty: 3 | failed: 9 | malformed/partial: 9
-- Trusted publisher desks with at least one healthy source: 8/10
+- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
+- Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Jang Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Hum News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: PTI and Judiciary Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Parties Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Government Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: UK Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News, Jang
+- ATTENTION: X Search · PTI | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: AJK Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 20 items
+- Indian outlets blocked this run: 14 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -168,16 +163,23 @@
 - [published] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
 - [published] promo | [YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELE | Tue 15 Dec, 03:58 AM PKT
 - [published] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
-- [queued] promo | [YouTube] CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shockin | Tue 15 Dec, 04:24 PM PKT
-- [queued] promo | [YouTube] WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE | Tue 15 Dec, 04:24 PM PKT
 - [published] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
+- [published] promo | [YouTube] PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | | Wed 16 Dec, 11:08 PM PKT
+- [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN? ESTABLISHMENT’S GAME & SOHAIL AFR | Wed 16 Dec, 11:08 PM PKT
+- [queued] promo | [YouTube] NEW PROVINCE, SAME HUNGER? WHO IS SOLVING PAKISTAN’S REAL PR | Wed 16 Dec, 11:08 PM PKT
+- [queued] promo | [YouTube] IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABL | Wed 16 Dec, 11:08 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAIM EXPOSED?'.
+- Published '[YouTube] PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | PTI’S INTERNAL CONSPIRATORS'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 0 | output tokens: 0
-- Errors: 5
+- Calls: 7 | prompt tokens: 617 | output tokens: 257
+- Errors: 7
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -191,7 +193,3 @@
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spi
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message"

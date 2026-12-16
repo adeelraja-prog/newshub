@@ -263510,7 +263510,1587 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "661d50a8071c060d4a133995",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:03:52+00:00",
+      "last_update": "2026-12-16T18:05:39+00:00",
+      "event": "Govt slashes petrol price by Rs5 per litre, diesel rate by Rs4 per litre",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "diesel",
+        "govt",
+        "litre",
+        "per",
+        "petrol",
+        "price",
+        "rate",
+        "rs4",
+        "rs5",
+        "slashes"
+      ],
+      "source_excerpt": "Govt slashes petrol price by Rs5 per litre, diesel rate by Rs4 per litre Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5",
+          "published_at": "2026-12-16T17:03:52+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051667/govt-slashes-petrol-by-rs5-per-litre-diesel-by-rs4-per-litre",
+          "published_at": "2026-12-16T17:05:13+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTluM0JZaG1jU3hLR2ljbUJyVHYtci1yam5UUURXbjNyUFFQTmtTMHhfeUNjckRnUEJYNGpmZzNvLTROR1lPNmJacDZYOVRRRW40M1BCNWx3WHBWS05pUU1JczAzWGlwdkYzdXZNS0lTYUN5SGZyVVBFWUtITGNqaUo2MDU4WUpvUnMyc0ZXeWUyVk1iS2tPVVlSWlVZLU13?oc=5",
+          "published_at": "2026-12-16T17:22:17+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUZVYmJtNGx3YTlYZW9KWDgwZnd1LVlTR2ltNzJtWVB3S21KYkRtMFpyVUljanFQcVVWVlBuZGM2TGJiRFF1Mkh5YmRfMEdIZXNKdi1Ba1pwQUZYRklmbnM1UHhmZnFlMTI1b05rNzBPeE5MQUpja0hId2tMZnl0Ykgyank2VlJpSzlfcVNicGV4Slh3TXNrdk45em12dk1TTTFOYS1pdw?oc=5",
+          "published_at": "2026-12-16T17:24:53+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmE3SmM5bm1lcUdxbUt4eVlvU0lNOHdyQi0tTGVRdlh4eTd0TmVJc0tpcXBqZ0JyUWZ5YzgxdHFEaFczSjJqWVVUTHc3VkQ3alFZOFVzX0xtU3VPVmVVV3ctOGhHSlltMUlRaUtEbGhjWG15UVBkZGIyUGEyRkxPbWQtSmtDU0xpTGNfN0gxXzJkaElYbmlpd2dCOVUzUlozWEtLdUQtYzEyVVpmbVRFcg?oc=5",
+          "published_at": "2026-12-16T18:05:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "310330e317c9cf07ab41008f",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:40:25+00:00",
+      "last_update": "2026-12-16T17:39:03+00:00",
+      "event": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "but",
+        "dawn",
+        "despite",
+        "east",
+        "headwinds",
+        "imf",
+        "middle",
+        "pakistan",
+        "population",
+        "pressures",
+        "says",
+        "stable",
+        "warns"
+      ],
+      "source_excerpt": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjYzNE9Jc3ZUOGtVVkZyem1yRFZqSGtaSFg5bUt1T3lXXzI2MFhtRW04azB2aFNfaG01OTFDc0ZUYTBHYVFBZU5VQ25NbkJlVUxmbXVyYVVGRlU5ZWsxV041aGtYMG55Rmc3dS12bHhORlBEZ3JRcjRDSjIwR3JUeTRSM0prYWFLRmJ5RVdycExvZU10SHJpZzdqejVPQ0VsZ1lWcnF6ang0YXZlMFJqRHdqMmp0aERvRVR1NXlwZw?oc=5",
+          "published_at": "2026-12-16T16:40:25+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051682/imf-says-pakistan-stable-despite-middle-east-headwinds-but-warns-of-population-pressures",
+          "published_at": "2026-12-16T16:43:30+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVU14N3RtQzN6cHpUYmxjWjVWOTB1ek91ajhHcTZ4QzdIZi14MVBYZnNQRGpVOUluLXpZejhyX3JyMDdZdk5QcEYzd0s5V21MSURUVm83WFRKdFhpQXNWMGUyM2lSUmxHVzA3eGI0a3BDd3psT0xIU09yaXdQUE91MnBGNy1VVlVXNkpYenduVUYyRG84NjdJanBEdXUxZjd3LWFic1VaNzdjdDZaY3ZhZVpob3d6YUE4d3haallmcm5wVTNodmtMOGlNdw?oc=5",
+          "published_at": "2026-12-16T16:43:30+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtJV2NhY3ZQN0tMU2RPNDZKSDJrdGx4TXN4R2h6ZWFmN19pZGR6cEt5M1JneS1VOXBwdXZ2OUpuakVEcDdvTnlqbE9zUDJMd0ZzNVQ4V0M4VVFNUjl1R2hGZTRXS3o1S3Y4Z1JCemhwbVpFMlkxd3lGMkhLQTBlZVh0U2tqWllOSldRbW5mZE00WXM5TmZPdnVTaU80MkVkTVBacHlMRy1DZ1hXajFJWG9ZUHdzZkR0ZjVB0gHDAUFVX3lxTE9tM2EtbHg4TmlQaU95TmdkY0R1V2I5NTVKTW15ZlpTWXdNeldiNjlLRklPVVkwOG14Wm53SUxIdUtDRENJb0RiZzh1bUpweVFabUNnTHNqV2NqaFJaMUxmSjRRYkxLNldyVGt0bFVSTWVsT3BoM1puVHhqX0FJbjl3bVp1d2RkdWt2YzZQNVlYd08wYzhMZWNhcTJrNkFGd05IcWRGeU9VU0tNN0N5REpQeVo1SmhwcWpuMFRFXy1lN3dSRQ?oc=5",
+          "published_at": "2026-12-16T17:39:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjYzNE9Jc3ZUOGtVVkZyem1yRFZqSGtaSFg5bUt1T3lXXzI2MFhtRW04azB2aFNfaG01OTFDc0ZUYTBHYVFBZU5VQ25NbkJlVUxmbXVyYVVGRlU5ZWsxV041aGtYMG55Rmc3dS12bHhORlBEZ3JRcjRDSjIwR3JUeTRSM0prYWFLRmJ5RVdycExvZU10SHJpZzdqejVPQ0VsZ1lWcnF6ang0YXZlMFJqRHdqMmp0aERvRVR1NXlwZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0182f5ddd2c9c45980773c8",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:10:00+00:00",
+      "last_update": "2026-12-16T16:15:13+00:00",
+      "event": "PM Shehbaz, Bilawal discuss 'national, political affairs' amid row over new provinces",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "affairs",
+        "amid",
+        "and",
+        "bhutto",
+        "bilawal",
+        "called",
+        "chairman",
+        "december",
+        "discuss",
+        "discussed",
+        "house",
+        "leaders",
+        "meets",
+        "minister",
+        "national",
+        "new",
+        "over",
+        "pakistan",
+        "pakpmo",
+        "party",
+        "peoples",
+        "political",
+        "ppp",
+        "prime",
+        "provinces",
+        "row",
+        "sharif",
+        "shehbaz",
+        "the",
+        "two",
+        "zardari"
+      ],
+      "source_excerpt": "PPP Chairman Bilawal Bhutto Zardari meets Prime Minister Shehbaz Sharif at the Prime Minister’s House on December 16, 2026. — X/@PakPMO Pakistan Peoples Party Chairman Bilawal Bhutto Zardari called on Prime Minister Shehbaz Sharif as the two leaders discussed \"national and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces",
+          "published_at": "2026-12-16T15:10:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazZ6U1JPQ1l4cGxxdnc4bzB4Q1pBRXZMUmVoaEM1MGlrY2Z0VWxQb0VHUnBWOXdQakRnYzRNc3VzbWtfRUVKWHlBRG9nX2FnLUVzaVNfdGFBSEpnU2N6Z2phV1Q3V2tSVHVIS3MyS3IwYjJ4T1ZjcE9TbTE1THZIMXVLSWtQU1l1Y1lRdXhtTVhrZEJ3ZVFDczllSGNCdXVJajJWMlYxcXJ2QTdkeWZCandSQmY?oc=5",
+          "published_at": "2026-12-16T15:10:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
+          "published_at": "2026-12-16T16:07:08+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUVtUkRRSWpYX3plSTh4QkdfRGc2SVBENHRncE42SmpVTW1qNmEyQlhjZnprQWVCN3hiUE9CRjdBRXVkbkRkVl84bnJ4d0U5bkRtVWFmd3QzUE43MURrc3F1Y3dDRlJXSGRnakprUGowTGZqQ3JzTTZVcVVwZWtqeUl4RDRQcm1fV1YzSW9hc0lGUTdYa20yTTExakJ5MVh3NkViRnZtSm9JSVpodUl2R2NUTy1FY29CSmg3dFFlbFI?oc=5",
+          "published_at": "2026-12-16T16:15:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces",
+        "publisher_url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9303c6b9403caa08ebcac7c",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:58:12+00:00",
+      "last_update": "2026-12-16T15:58:12+00:00",
+      "event": "Islamabad United sign England batter Jonny Bairstow directly",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bairstow",
+        "batter",
+        "directly",
+        "england",
+        "islamabad",
+        "jonny",
+        "samaa",
+        "sign",
+        "united"
+      ],
+      "source_excerpt": "Islamabad United sign England batter Jonny Bairstow directly samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWdFaVZNMktwSVY5VXIwTzN4RzMwQmoyUFRYN2ppQy11czdBV3NsY2M3elpkNzlKZXVWVWRzUGo1aWpoYjZpVzdGd05nRVJMWUUtWVotU0Mxbm5yQ2F2V1FUa0VOSndieTVZM3NsZkphYk1TQUo5Zk5UOUcxemluMndEbmYyQWxxTmxSTWpaVXh0dGpyZnJhWVNXNE5wWnVpMVZJZWVpWm83dw?oc=5",
+          "published_at": "2026-12-16T15:58:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWdFaVZNMktwSVY5VXIwTzN4RzMwQmoyUFRYN2ppQy11czdBV3NsY2M3elpkNzlKZXVWVWRzUGo1aWpoYjZpVzdGd05nRVJMWUUtWVotU0Mxbm5yQ2F2V1FUa0VOSndieTVZM3NsZkphYk1TQUo5Zk5UOUcxemluMndEbmYyQWxxTmxSTWpaVXh0dGpyZnJhWVNXNE5wWnVpMVZJZWVpWm83dw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "498e2cfb301be6019e2551ee",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:20:50+00:00",
+      "last_update": "2026-12-16T16:54:43+00:00",
+      "event": "Israeli strike kills 2 Nepalese peacekeepers at UN facility in Syria, injures 12 others",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "artillery",
+        "confirmed",
+        "during",
+        "facility",
+        "fired",
+        "hit",
+        "injures",
+        "israeli",
+        "killed",
+        "kills",
+        "military",
+        "nations",
+        "nepalese",
+        "operation",
+        "others",
+        "peacekeepers",
+        "said",
+        "security",
+        "shell",
+        "southern",
+        "strike",
+        "syria",
+        "that",
+        "the",
+        "two",
+        "united",
+        "wednesday",
+        "were",
+        "when",
+        "wounded",
+        "zone"
+      ],
+      "source_excerpt": "Two Nepalese peacekeepers were killed and 12 were wounded when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday, the United Nations said. The Israeli military confirmed that an artillery shell fired during a military operation in the security zone in",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+          "published_at": "2026-12-16T16:20:50+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+          "published_at": "2026-12-16T16:54:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+        "publisher_url": "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e37e27040a41839a05b09632",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:26:32+00:00",
+      "last_update": "2026-12-16T16:59:25+00:00",
+      "event": "FCC moved for release of 114 JUI-F workers, supporters detained under MPO",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "114",
+        "dawn",
+        "detained",
+        "fcc",
+        "for",
+        "jui",
+        "moved",
+        "mpo",
+        "release",
+        "supporters",
+        "under",
+        "workers"
+      ],
+      "source_excerpt": "FCC moved for release of 114 JUI-F workers, supporters detained under MPO Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0hCMDVhbUxJNEV5RFltY21VdWw2aHB4ZzF1OWF5TDVwSGxxRU5wQnpvSEQ0SkRweW1GTzZxY2kzUm54NTgyWm5Tam9zQjc1dWt2c2REWDR4VnhIVlRIQjYzQ0FDTmJSV0tIUU1iVjg3VERFQ21vM2t2Mkx6LUIxbGx5cDVWS1RZWUVCMmE3Tkl3bmtRZTJqYnoyc3RvaVVoRmpJTFAzU2F1QQ?oc=5",
+          "published_at": "2026-12-16T16:26:32+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051680/fcc-moved-for-release-of-114-jui-f-workers-supporters-detained-under-mpo",
+          "published_at": "2026-12-16T16:26:32+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWF9jRHlLNTZYaHh2Y1NuWFVGdUVjSDd1b0lOS0ZESEJCRHpWSTREb1Buc1lOYjlEQzk0eHZQdXFKaVE4YTR4T253TDRDa2pIaFVZaDdpWDJQcTQ4dmZtVEJnam9oV09LRmRkLWZCNTQ0OHNHc3NRMUtZTklTQ0lzMEFfb0pOQzFfdVROS3JleWJlc0tHa0hMYlFGODNuMG1ta2UtZmp1bjFHMmsxRnBYRg?oc=5",
+          "published_at": "2026-12-16T16:59:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0hCMDVhbUxJNEV5RFltY21VdWw2aHB4ZzF1OWF5TDVwSGxxRU5wQnpvSEQ0SkRweW1GTzZxY2kzUm54NTgyWm5Tam9zQjc1dWt2c2REWDR4VnhIVlRIQjYzQ0FDTmJSV0tIUU1iVjg3VERFQ21vM2t2Mkx6LUIxbGx5cDVWS1RZWUVCMmE3Tkl3bmtRZTJqYnoyc3RvaVVoRmpJTFAzU2F1QQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f74228cb228ea2bcc162ac50",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:17:43+00:00",
+      "last_update": "2026-12-16T17:17:56+00:00",
+      "event": "More ordinances pertaining to KP's administrative affairs tabled in NA amid opposition outcry",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "affairs",
+        "amid",
+        "dawn",
+        "more",
+        "opposition",
+        "ordinances",
+        "outcry",
+        "pertaining",
+        "tabled"
+      ],
+      "source_excerpt": "More ordinances pertaining to KP's administrative affairs tabled in NA amid opposition outcry Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnVQaU9FUWRBRVVhb0NyXzcySkFZaHlnZDZ2V3Nzb25zM0NRdG93VHotX0I3bnhwQ3FsaWJJeVZEc2lGSFFNME9sNDNSZzVMMHFUNjhqdVVjNVQzYnREV0dOcmIwTE4yS291M185bWJ5b214N3hKcVZDTmpKXzFzYUlnVElPcVlMbWJZTHh4SnlTNGxkdjI0T1V4TW14M2lBWDVoTTlpbEttZldIczNMbURmNnY5RnFHbG9LNGRYMU5rTFlFZElLN25tbWRaOEoxdnQ0bUdseHQ?oc=5",
+          "published_at": "2026-12-16T17:17:43+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051681/more-ordinances-pertaining-to-kps-administrative-affairs-tabled-in-na-amid-opposition-outcry",
+          "published_at": "2026-12-16T17:17:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnVQaU9FUWRBRVVhb0NyXzcySkFZaHlnZDZ2V3Nzb25zM0NRdG93VHotX0I3bnhwQ3FsaWJJeVZEc2lGSFFNME9sNDNSZzVMMHFUNjhqdVVjNVQzYnREV0dOcmIwTE4yS291M185bWJ5b214N3hKcVZDTmpKXzFzYUlnVElPcVlMbWJZTHh4SnlTNGxkdjI0T1V4TW14M2lBWDVoTTlpbEttZldIczNMbURmNnY5RnFHbG9LNGRYMU5rTFlFZElLN25tbWRaOEoxdnQ0bUdseHQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d6893e9a12a6cfa253b8df3",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:12:31+00:00",
+      "last_update": "2026-12-16T16:30:43+00:00",
+      "event": "وزیراعظم شہباز شریف اور بلاول بھٹو کی ملاقات کی اندرونی کہانی سامنے آگئی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اندرونی",
+        "اور",
+        "آگئی",
+        "اہم",
+        "بلاول",
+        "بھٹو",
+        "درمیان",
+        "زرداری",
+        "سازی",
+        "سامنے",
+        "شریف",
+        "شہباز",
+        "قانون",
+        "قبل",
+        "ملاقات",
+        "وزیراعظم",
+        "پارٹی",
+        "پیپلز",
+        "چیئرمین",
+        "کہانی",
+        "ہوئی،"
+      ],
+      "source_excerpt": "وزیراعظم شہباز شریف اور چیئرمین پیپلز پارٹی بلاول بھٹو زرداری کے درمیان اہم ملاقات ہوئی، وزیراعظم نے اہم قانون سازی سے قبل پیپلز...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1642582",
+          "published_at": "2026-12-16T16:12:31+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5047943",
+          "published_at": "2026-12-16T16:26:01+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5047959",
+          "published_at": "2026-12-16T16:30:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1642582",
+        "publisher_url": "https://jang.com.pk/news/1642582",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e51fcae3934768aec1f44860",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:12:29+00:00",
+      "last_update": "2026-12-16T16:45:08+00:00",
+      "event": "حنا جاوید قتل کیس: انکوائری ٹریبونل کی سماعت میں پولیس تفتیش کا پول کھل گیا",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "انکوائری",
+        "این",
+        "باوجود",
+        "تفتیش",
+        "تیسرے",
+        "جاوید",
+        "حنا",
+        "سماعت",
+        "قتل",
+        "ملزم",
+        "میچ",
+        "میں",
+        "ٹریبونل",
+        "پول",
+        "پولیس",
+        "ڈسچارج",
+        "کرنے",
+        "کھل",
+        "کیس",
+        "گیا",
+        "گیا،",
+        "ہونے"
+      ],
+      "source_excerpt": "حنا جاوید قتل کیس کی انکوائری ٹریبونل سماعت میں پولیس تفتیش کا پول کھل گیا، ڈی این اے میچ ہونے کے باوجود تیسرے ملزم کو ڈسچارج کرنے کے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1642573",
+          "published_at": "2026-12-16T15:12:29+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5047978",
+          "published_at": "2026-12-16T16:45:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1642573",
+        "publisher_url": "https://jang.com.pk/news/1642573",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "191aca43d445cf8a9c63f42c",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:11:04+00:00",
+      "last_update": "2026-12-16T16:53:16+00:00",
+      "event": "Meta launches teen safety controls for Instagram, Facebook in US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "controls",
+        "express",
+        "facebook",
+        "for",
+        "instagram",
+        "launches",
+        "meta",
+        "safety",
+        "teen",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Meta launches teen safety controls for Instagram, Facebook in US The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTZCQjkzMHNFbGRxcW5PamFwYlpLN3F5VmxkTXVrTHF3R2JueHJtcEZZSHVFcmFIZGtIWGUxcGdQY29EbUd5ZzFHdlprR0d0QWZqbWdNNnNUUzZOMHBrcjlkVTdZcXA0Nl9jWDBCRkVaelBSZ2l3cW9oaGtCWnl6TXZVLW5LTU9jNHVlVjlCNElHU0RPV1UyblByaFAycDN2VWfSAaoBQVVfeXFMTTNlNmI0U1VweWRIOWt0TXhsNE90VjdyR1B2YjlXSUZBbmIzZmNJd2ZmMFJxT0Y3dzVOUk9odzZqZ2t2b3p6TVVFODJJbEo3THl0RFNvQ04zX1RpNzFWejJkRWRSaXhzUUk5QzdzSERXdndqQ3JMcGpmdkxPWmRoN3RwZUFPWTdBR1JGeXItUlN4Z0V6QTN5azlFQzRDVmZLTUtZeEo0ZVEtSWc?oc=5",
+          "published_at": "2026-12-16T15:11:04+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/meta-rolls-out-teen-safety-features-on-instagram-facebook-after-18-billion-lawsuit-settlement/",
+          "published_at": "2026-12-16T16:53:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTZCQjkzMHNFbGRxcW5PamFwYlpLN3F5VmxkTXVrTHF3R2JueHJtcEZZSHVFcmFIZGtIWGUxcGdQY29EbUd5ZzFHdlprR0d0QWZqbWdNNnNUUzZOMHBrcjlkVTdZcXA0Nl9jWDBCRkVaelBSZ2l3cW9oaGtCWnl6TXZVLW5LTU9jNHVlVjlCNElHU0RPV1UyblByaFAycDN2VWfSAaoBQVVfeXFMTTNlNmI0U1VweWRIOWt0TXhsNE90VjdyR1B2YjlXSUZBbmIzZmNJd2ZmMFJxT0Y3dzVOUk9odzZqZ2t2b3p6TVVFODJJbEo3THl0RFNvQ04zX1RpNzFWejJkRWRSaXhzUUk5QzdzSERXdndqQ3JMcGpmdkxPWmRoN3RwZUFPWTdBR1JGeXItUlN4Z0V6QTN5azlFQzRDVmZLTUtZeEo0ZVEtSWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "acae23a9d5e8a0a7141c3f22",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:57:23+00:00",
+      "last_update": "2026-12-16T17:57:23+00:00",
+      "event": "CM Punjab inaugurates body-camera project at PERA passing-out parade",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "body",
+        "camera",
+        "inaugurates",
+        "out",
+        "parade",
+        "passing",
+        "pera",
+        "project",
+        "punjab"
+      ],
+      "source_excerpt": "CM Punjab inaugurates body-camera project at PERA passing-out parade",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/cm-punjab-inaugurates-body-camera-project-at-pera-passing-out-parade",
+          "published_at": "2026-12-16T17:57:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/cm-punjab-inaugurates-body-camera-project-at-pera-passing-out-parade",
+        "publisher_url": "https://arynews.tv/cm-punjab-inaugurates-body-camera-project-at-pera-passing-out-parade",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3c474d643808485934769d03",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:41:54+00:00",
+      "last_update": "2026-12-16T16:41:54+00:00",
+      "event": "PTI founder once wanted to remove Barrister Gohar as party chairman: Barrister Saif",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barrister",
+        "chairman",
+        "founder",
+        "gohar",
+        "once",
+        "party",
+        "pti",
+        "remove",
+        "saif",
+        "wanted"
+      ],
+      "source_excerpt": "PTI founder once wanted to remove Barrister Gohar as party chairman: Barrister Saif",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pti-founder-once-wanted-to-remove-barrister-gohar-as-party-chairman-barrister-saif",
+          "published_at": "2026-12-16T16:41:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pti-founder-once-wanted-to-remove-barrister-gohar-as-party-chairman-barrister-saif",
+        "publisher_url": "https://arynews.tv/pti-founder-once-wanted-to-remove-barrister-gohar-as-party-chairman-barrister-saif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f2607476b5a7ea50090f666",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:12:36+00:00",
+      "last_update": "2026-12-16T16:12:36+00:00",
+      "event": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "challenges",
+        "chief",
+        "economic",
+        "flags",
+        "gains",
+        "imf",
+        "pakistan",
+        "reveals"
+      ],
+      "source_excerpt": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/imf-chief-reveals-pakistans-economic-gains-flags-challenges-ahead",
+          "published_at": "2026-12-16T16:12:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/imf-chief-reveals-pakistans-economic-gains-flags-challenges-ahead",
+        "publisher_url": "https://arynews.tv/imf-chief-reveals-pakistans-economic-gains-flags-challenges-ahead",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aeb0df484b799a4be340623c",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:03:45+00:00",
+      "last_update": "2026-12-16T17:03:45+00:00",
+      "event": "Turkiye condemns Pasni attack, expresses solidarity with Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "condemns",
+        "express",
+        "expresses",
+        "pakistan",
+        "pasni",
+        "solidarity",
+        "the",
+        "tribune",
+        "turkiye",
+        "with"
+      ],
+      "source_excerpt": "Turkiye condemns Pasni attack, expresses solidarity with Pakistan The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1ByQ1B5dHhTcjJkcDRmNFFvd0YtSU1VdVdEeXBpcjh4SlJMVW5vb0hlYWxkSkFKeXJfWThzNkNQZkwyZF9zcGx0YmFJRWVwdURNUWZBckhKQTB2a2pNanVabkxDQVpxYndTQTV3SzV5UklIRnhhNklGUFc2a3BWaVBLXzJQNHhkZGxyOWVJbXlyZGctU3JPQm81LXFMdnF5MnQ0?oc=5",
+          "published_at": "2026-12-16T17:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1ByQ1B5dHhTcjJkcDRmNFFvd0YtSU1VdVdEeXBpcjh4SlJMVW5vb0hlYWxkSkFKeXJfWThzNkNQZkwyZF9zcGx0YmFJRWVwdURNUWZBckhKQTB2a2pNanVabkxDQVpxYndTQTV3SzV5UklIRnhhNklGUFc2a3BWaVBLXzJQNHhkZGxyOWVJbXlyZGctU3JPQm81LXFMdnF5MnQ0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a590dd49d86f5c8b518ce5ed",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:55:51+00:00",
+      "last_update": "2026-12-16T16:55:51+00:00",
+      "event": "IMF says Pakistan must cut electricity costs as Middle East tensions pose economic risks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "costs",
+        "cut",
+        "east",
+        "economic",
+        "electricity",
+        "imf",
+        "middle",
+        "must",
+        "pakistan",
+        "pose",
+        "risks",
+        "samaa",
+        "says",
+        "tensions"
+      ],
+      "source_excerpt": "IMF says Pakistan must cut electricity costs as Middle East tensions pose economic risks samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbm1nRnprdEh3OW9kNEQ5SEdxQzJ3RVZCU2lZRENsazg3SFBqdWlqSXRTYmdnMS1yNjZFNzBZU1FxMzQwLUh2R2pjal9LbnNtbDQzU3NJU1hhbFBwUFA4NjQzRE11MUJfc2pOa1lwVHR0Z1JCandvZXpzTzkzTWZCQTJWM3lJSGRTaDhTbkhHdE5GYnJFRC1yWW1jaWdpSF9obW5OSEFVM3FMdWFyRzhOcGNoMWtUQjB4cFg5Rw?oc=5",
+          "published_at": "2026-12-16T16:55:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbm1nRnprdEh3OW9kNEQ5SEdxQzJ3RVZCU2lZRENsazg3SFBqdWlqSXRTYmdnMS1yNjZFNzBZU1FxMzQwLUh2R2pjal9LbnNtbDQzU3NJU1hhbFBwUFA4NjQzRE11MUJfc2pOa1lwVHR0Z1JCandvZXpzTzkzTWZCQTJWM3lJSGRTaDhTbkhHdE5GYnJFRC1yWW1jaWdpSF9obW5OSEFVM3FMdWFyRzhOcGNoMWtUQjB4cFg5Rw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f3c1eda92ca59958f65e885",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:19:18+00:00",
+      "last_update": "2026-12-16T16:19:18+00:00",
+      "event": "Big Financial News! IMF Transfers $1.2 Billion to Pakistan | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "big",
+        "billion",
+        "dunya",
+        "financial",
+        "imf",
+        "news",
+        "pakistan",
+        "transfers"
+      ],
+      "source_excerpt": "Big Financial News! IMF Transfers $1.2 Billion to Pakistan | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLW5aVFZnczlfWjVIMWFmamtsTmc0LUxMTHI1RlFmYl95Yi14N0hxYzl2UmYzUHJIZW9od0FQY1NaVmdYU2lHd3lqZVVtU0twc1FQdDN4bGFRWVpkTVo1alRKbVFpS2Rqeng0bGpUWjdiTXYxd2hXc19RcU4wOGlWc25RYnlFZURjQ0dDQmJaTzFTVjdHeVllUkRhd3Q1XzR3WnVOejBfYmVMejN5SzVlYnNSQU1sSmkySzh2S1c0XzU0bzN5SjlCV3ln?oc=5",
+          "published_at": "2026-12-16T16:19:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLW5aVFZnczlfWjVIMWFmamtsTmc0LUxMTHI1RlFmYl95Yi14N0hxYzl2UmYzUHJIZW9od0FQY1NaVmdYU2lHd3lqZVVtU0twc1FQdDN4bGFRWVpkTVo1alRKbVFpS2Rqeng0bGpUWjdiTXYxd2hXc19RcU4wOGlWc25RYnlFZURjQ0dDQmJaTzFTVjdHeVllUkRhd3Q1XzR3WnVOejBfYmVMejN5SzVlYnNSQU1sSmkySzh2S1c0XzU0bzN5SjlCV3ln?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b2a331bf522a7309fb16dc7",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:36:21+00:00",
+      "last_update": "2026-12-16T15:36:21+00:00",
+      "event": "Tribal industrialists seek impartial probe into tax evasion allegations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegations",
+        "dawn",
+        "evasion",
+        "impartial",
+        "industrialists",
+        "into",
+        "probe",
+        "seek",
+        "tax",
+        "tribal"
+      ],
+      "source_excerpt": "Tribal industrialists seek impartial probe into tax evasion allegations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjEwTm16bmItMkpGTUlWX0cyUHZTU3gxUVVob1ppdTI4R1JIOUVNVEtUNXhLeDZtemhyNjFCamwzRVRZbjlZZVZhVmtQZWR1MzY0UlRWVENGOHhnaUNxalpOMFNkZ0xIQnc1aWVLZGVfSEdkU2FoQWhKV0d1Y2FaVDFUMWt1MnhsT2hKU2FrMEV5aHRGNkh5d0dROGVhYVkzWHVWYURYMWo?oc=5",
+          "published_at": "2026-12-16T15:36:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051675/tribal-industrialists-seek-impartial-probe-into-tax-evasion-allegations",
+          "published_at": "2026-12-16T15:36:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjEwTm16bmItMkpGTUlWX0cyUHZTU3gxUVVob1ppdTI4R1JIOUVNVEtUNXhLeDZtemhyNjFCamwzRVRZbjlZZVZhVmtQZWR1MzY0UlRWVENGOHhnaUNxalpOMFNkZ0xIQnc1aWVLZGVfSEdkU2FoQWhKV0d1Y2FaVDFUMWt1MnhsT2hKU2FrMEV5aHRGNkh5d0dROGVhYVkzWHVWYURYMWo?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4286fd5248224944f30f879d",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:10:04+00:00",
+      "last_update": "2026-12-16T15:10:04+00:00",
+      "event": "Pakistan Customs seizes counterfeit cigarettes worth over Rs.700 million",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "700",
+        "cigarettes",
+        "counterfeit",
+        "customs",
+        "million",
+        "over",
+        "pakistan",
+        "seizes",
+        "worth"
+      ],
+      "source_excerpt": "Pakistan Customs seizes counterfeit cigarettes worth over Rs.700 million",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-customs-seizes-counterfeit-cigarettes-worth-over-rs-700-million",
+          "published_at": "2026-12-16T15:10:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-customs-seizes-counterfeit-cigarettes-worth-over-rs-700-million",
+        "publisher_url": "https://arynews.tv/pakistan-customs-seizes-counterfeit-cigarettes-worth-over-rs-700-million",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b3244a08adf495a08f8be6e0",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T15:04:04+00:00",
+      "last_update": "2026-12-16T15:04:04+00:00",
+      "event": "Pakistan approves billions in TSGs for security, development and housing schemes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "approves",
+        "billions",
+        "development",
+        "for",
+        "housing",
+        "pakistan",
+        "schemes",
+        "security",
+        "tsgs"
+      ],
+      "source_excerpt": "Pakistan approves billions in TSGs for security, development and housing schemes",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-approves-billions-in-tsgs-for-security-development-and-housing-schemes",
+          "published_at": "2026-12-16T15:04:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-approves-billions-in-tsgs-for-security-development-and-housing-schemes",
+        "publisher_url": "https://arynews.tv/pakistan-approves-billions-in-tsgs-for-security-development-and-housing-schemes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36500f81fd13968bc59c7b6b",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:35:00+00:00",
+      "last_update": "2026-12-16T16:35:00+00:00",
+      "event": "Clubs get $250m as Fifa council backs development funds",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "250m",
+        "backs",
+        "clubs",
+        "council",
+        "development",
+        "fifa",
+        "funds",
+        "geo",
+        "get",
+        "news"
+      ],
+      "source_excerpt": "Clubs get $250m as Fifa council backs development funds Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFab0tGMWl4WEhIUVdMOXZFcVFuOWdoWm5MWmZueE5FOE16OG1yVGdLeTRMZ2xpRFIwdnQwb3M3OFhsX2Z0eTVXalV6UjJId3FlRGZnTDlPeWYtTnhwNGUtcHo3OS1yX0Y2bkdzLVcwVWg5enVPQ2ZpTFVQVElVVEx1MlVKN3pEZUF0TkVaZTU?oc=5",
+          "published_at": "2026-12-16T16:35:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695336-clubs-get-250m-as-fifa-council-backs-development-funds",
+          "published_at": "2026-12-16T16:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFab0tGMWl4WEhIUVdMOXZFcVFuOWdoWm5MWmZueE5FOE16OG1yVGdLeTRMZ2xpRFIwdnQwb3M3OFhsX2Z0eTVXalV6UjJId3FlRGZnTDlPeWYtTnhwNGUtcHo3OS1yX0Y2bkdzLVcwVWg5enVPQ2ZpTFVQVElVVEx1MlVKN3pEZUF0TkVaZTU?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f06ea5d03bf6287da1b2cde",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:45:23+00:00",
+      "last_update": "2026-12-16T17:45:23+00:00",
+      "event": "Iran threatens preemptive action against US vessels over blockade",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "blockade",
+        "iran",
+        "over",
+        "preemptive",
+        "samaa",
+        "threatens",
+        "vessels"
+      ],
+      "source_excerpt": "Iran threatens preemptive action against US vessels over blockade samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamk0MG9JZzczb2tXVXdmSHNTbHRtaTRjVnhMZ0lUSEx2anp5OFdrT3VZS1dUejdNcks3VDJnS0NZanZ3WTdJSkFqLVhVb1hPZTRYMEJmaUJtMXoxdHJPQkNmRjNqblBkc2dsQUtkWkctZXZkR3BYLVp1ZDdWOWlQYml5SWMzU1hmWjRVZzJoZWtCbzhCYlhvN05Zc29vUQ?oc=5",
+          "published_at": "2026-12-16T17:45:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamk0MG9JZzczb2tXVXdmSHNTbHRtaTRjVnhMZ0lUSEx2anp5OFdrT3VZS1dUejdNcks3VDJnS0NZanZ3WTdJSkFqLVhVb1hPZTRYMEJmaUJtMXoxdHJPQkNmRjNqblBkc2dsQUtkWkctZXZkR3BYLVp1ZDdWOWlQYml5SWMzU1hmWjRVZzJoZWtCbzhCYlhvN05Zc29vUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9b420d6daf6874268fe2bc7",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:47:14+00:00",
+      "last_update": "2026-12-16T16:47:14+00:00",
+      "event": "Etihad opens new Mediterranean getaway with daily Malta flights",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "daily",
+        "etihad",
+        "flights",
+        "getaway",
+        "malta",
+        "mediterranean",
+        "new",
+        "opens",
+        "samaa",
+        "with"
+      ],
+      "source_excerpt": "Etihad opens new Mediterranean getaway with daily Malta flights samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1plYk5ZSEJWNDFrZVh1dEQwMV85LUVnTG1XNE93bzJQTW16WGt0LXJQS0x4V0hYaDZGYVVTUWppRjY2TDUzenBCX0FvM0QxWHRYZmpaRUliV2pqbXlsX19TTFpYWEIwcG5UZUhhbVVrbEIycTdrWkYxODlvNFBKVEtOVERUbDdqREtIRkhtcDdsTkNPYlFxMVNmZw?oc=5",
+          "published_at": "2026-12-16T16:47:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1plYk5ZSEJWNDFrZVh1dEQwMV85LUVnTG1XNE93bzJQTW16WGt0LXJQS0x4V0hYaDZGYVVTUWppRjY2TDUzenBCX0FvM0QxWHRYZmpaRUliV2pqbXlsX19TTFpYWEIwcG5UZUhhbVVrbEIycTdrWkYxODlvNFBKVEtOVERUbDdqREtIRkhtcDdsTkNPYlFxMVNmZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e62b9d977d4365c9a34ab13",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:11:50+00:00",
+      "last_update": "2026-12-16T16:11:50+00:00",
+      "event": "Israel claims it 'inadvertently' hit UN post in Syria",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claims",
+        "dawn",
+        "hit",
+        "inadvertently",
+        "israel",
+        "post",
+        "syria"
+      ],
+      "source_excerpt": "Israel claims it 'inadvertently' hit UN post in Syria Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW80dEhySGl3bzNJazdrSTBQLXBNNGF0Z1l1R1Bxc3VjYmFzV0p4Sl9yajExZTBZTG9OZHNLYlI1bVpsdEtGZHBMMG5teVAtSUlialdlTTlDeWpSbllDaXJtWVp0eVlYSUE4bnkwUW04aXlRcUY0UUhRMWtJaW03aGxDVHVMOFhFUVkxMC1SWlp6a3d0S290RDRMU3liaXU2cUE?oc=5",
+          "published_at": "2026-12-16T16:11:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW80dEhySGl3bzNJazdrSTBQLXBNNGF0Z1l1R1Bxc3VjYmFzV0p4Sl9yajExZTBZTG9OZHNLYlI1bVpsdEtGZHBMMG5teVAtSUlialdlTTlDeWpSbllDaXJtWVp0eVlYSUE4bnkwUW04aXlRcUY0UUhRMWtJaW03aGxDVHVMOFhFUVkxMC1SWlp6a3d0S290RDRMU3liaXU2cUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "755e2cde6556131a6b20ca6d",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:01:00+00:00",
+      "last_update": "2026-12-16T17:01:00+00:00",
+      "event": "What will Netflix's new 'Frankenstein' version include?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "frankenstein",
+        "include",
+        "international",
+        "netflix",
+        "new",
+        "news",
+        "the",
+        "version",
+        "what",
+        "will"
+      ],
+      "source_excerpt": "What will Netflix's new 'Frankenstein' version include? The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3MtMFNoNjVPZVdGQXQza29GLWlkTDV0eFZCaGtzdlJ0Si11NXNTV1JpaEFWNlBFVHBCVk9GSHJ0endfMkZpNXkxNVFqeXROTGxuTjl6aGEyWGJCNktqSkFuY0JweEFDTHhxNmtvbURjV1p3bS1CdHBSZnQ1VlVFckhMdUJKSGtCd2tONTVtQm8zN2lB0gGUAUFVX3lxTE1fcy0wU2g2NU9lV0ZBdDNrb0YtaWRMNXR4VkJoa3N2UnRKLXU1c1NXUmloQVY2UEVUcEJWT0ZIcnR6d18yRmk1eTE1UWp5dE5MbG5OOXpoYTJYYkI2S2pKQW5jQnB4QUNMeHE2a29tRGNXWndtLUJ0cFJmdDVWVUVySEx1QkpIa0J3a041NW1CbzM3aUE?oc=5",
+          "published_at": "2026-12-16T17:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3MtMFNoNjVPZVdGQXQza29GLWlkTDV0eFZCaGtzdlJ0Si11NXNTV1JpaEFWNlBFVHBCVk9GSHJ0endfMkZpNXkxNVFqeXROTGxuTjl6aGEyWGJCNktqSkFuY0JweEFDTHhxNmtvbURjV1p3bS1CdHBSZnQ1VlVFckhMdUJKSGtCd2tONTVtQm8zN2lB0gGUAUFVX3lxTE1fcy0wU2g2NU9lV0ZBdDNrb0YtaWRMNXR4VkJoa3N2UnRKLXU1c1NXUmloQVY2UEVUcEJWT0ZIcnR6d18yRmk1eTE1UWp5dE5MbG5OOXpoYTJYYkI2S2pKQW5jQnB4QUNMeHE2a29tRGNXWndtLUJ0cFJmdDVWVUVySEx1QkpIa0J3a041NW1CbzM3aUE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88ea093730eb8bd27a2f4049",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:47:14+00:00",
+      "last_update": "2026-12-16T16:47:14+00:00",
+      "event": "Kate Middleton, Prince William steal the spotlight at royal lunch",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "international",
+        "kate",
+        "lunch",
+        "middleton",
+        "news",
+        "prince",
+        "royal",
+        "spotlight",
+        "steal",
+        "the",
+        "william"
+      ],
+      "source_excerpt": "Kate Middleton, Prince William steal the spotlight at royal lunch The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekxINFpxVUFZQ2ZjcENPR1RwTVdDdUZ6QjBHYUFIOFRqajhTRlMxVG9xNmlPQ29ZaWUyODFMM0VKRFNtRUg1cFUyNERqcWF0a0lyLUtTb0FsdnhvX04zOENwaGxLTzhZT3I3QUU2VzJPVUotVmdVTGlqcWwycGFEejh2LWF6X1lmR19lY1ZjUEZXTmUzXzBORlRQVHh1Q2tVUnVoUU9n0gGmAUFVX3lxTE96TEg0WnFVQVlDZmNwQ09HVHBNV0N1RnpCMEdhQUg4VGpqOFNGUzFUb3E2aU9Db1lpZTI4MUwzRUpEU21FSDVwVTI0RGpxYXRrSXItS1NvQWx2eG9fTjM4Q3BobEtPOFlPcjdBRTZXMk9VSi1WZ1VMaWpxbDJwYUR6OHYtYXpfWWZHX2VjVmNQRldOZTNfME5GVFBUeHVDa1VSdWhRT2c?oc=5",
+          "published_at": "2026-12-16T16:47:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekxINFpxVUFZQ2ZjcENPR1RwTVdDdUZ6QjBHYUFIOFRqajhTRlMxVG9xNmlPQ29ZaWUyODFMM0VKRFNtRUg1cFUyNERqcWF0a0lyLUtTb0FsdnhvX04zOENwaGxLTzhZT3I3QUU2VzJPVUotVmdVTGlqcWwycGFEejh2LWF6X1lmR19lY1ZjUEZXTmUzXzBORlRQVHh1Q2tVUnVoUU9n0gGmAUFVX3lxTE96TEg0WnFVQVlDZmNwQ09HVHBNV0N1RnpCMEdhQUg4VGpqOFNGUzFUb3E2aU9Db1lpZTI4MUwzRUpEU21FSDVwVTI0RGpxYXRrSXItS1NvQWx2eG9fTjM4Q3BobEtPOFlPcjdBRTZXMk9VSi1WZ1VMaWpxbDJwYUR6OHYtYXpfWWZHX2VjVmNQRldOZTNfME5GVFBUeHVDa1VSdWhRT2c?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "938cd353ab2e567fd05f220b",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:50:00+00:00",
+      "last_update": "2026-12-16T17:50:00+00:00",
+      "event": "Apple Siri settlement: iPhone owners have until Dec 21 to claim up to $95",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2024",
+        "2025",
+        "250",
+        "and",
+        "apple",
+        "bought",
+        "certain",
+        "claim",
+        "compensation",
+        "dec",
+        "delayed",
+        "eligible",
+        "features",
+        "for",
+        "from",
+        "have",
+        "iphone",
+        "iphones",
+        "its",
+        "left",
+        "limited",
+        "make",
+        "million",
+        "now",
+        "owners",
+        "regarding",
+        "settlement",
+        "siri",
+        "the",
+        "time",
+        "until"
+      ],
+      "source_excerpt": "Apple Siri settlement: iPhone owners have until Dec 21 to claim up to $95 Owners of certain iPhones bought in 2024 and 2025 now have limited time left to make a claim for compensation from the $250 million Apple settlement regarding its delayed Siri features. To be eligible for the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695349-apple-siri-settlement-iphone-owners-have-until-dec-21-to-claim-up-to-95",
+          "published_at": "2026-12-16T17:50:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695349-apple-siri-settlement-iphone-owners-have-until-dec-21-to-claim-up-to-95",
+        "publisher_url": "https://www.geo.tv/latest/695349-apple-siri-settlement-iphone-owners-have-until-dec-21-to-claim-up-to-95",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f3f0ab853c60293e59869d8f",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:38:00+00:00",
+      "last_update": "2026-12-16T17:38:00+00:00",
+      "event": "Rockstar confirms ‘Vice City Dreamin' album for March 2027: Here's everything to know",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "album",
+        "auto",
+        "circoloco",
+        "city",
+        "compilation",
+        "confirms",
+        "dreamin",
+        "everything",
+        "for",
+        "grand",
+        "here",
+        "know",
+        "major",
+        "march",
+        "radio",
+        "records",
+        "released",
+        "rockstar",
+        "services",
+        "set",
+        "songs",
+        "station",
+        "streaming",
+        "the",
+        "theft",
+        "used",
+        "vice"
+      ],
+      "source_excerpt": "Rockstar confirms ‘Vice City Dreamin’ album for March 2027: Here’s everything to know Vice City Dreamin', a compilation of songs used in the CircoLoco Records radio station in Grand Theft Auto 6, is set to be released in March 2027 on major streaming services. The album...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695345-rockstar-confirms-vice-city-dreamin-album-for-march-2027-heres-everything-to-know",
+          "published_at": "2026-12-16T17:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695345-rockstar-confirms-vice-city-dreamin-album-for-march-2027-heres-everything-to-know",
+        "publisher_url": "https://www.geo.tv/latest/695345-rockstar-confirms-vice-city-dreamin-album-for-march-2027-heres-everything-to-know",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "465f3136ef31cb5796290070",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T17:30:00+00:00",
+      "last_update": "2026-12-16T17:30:00+00:00",
+      "event": "Palace turns down Harry, Meghan's emotional request",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "and",
+        "buckingham",
+        "down",
+        "duchess",
+        "duke",
+        "during",
+        "emotional",
+        "from",
+        "harry",
+        "has",
+        "markle",
+        "meghan",
+        "overnight",
+        "palace",
+        "plea",
+        "prince",
+        "reportedly",
+        "request",
+        "residence",
+        "royal",
+        "said",
+        "stay",
+        "sussex",
+        "the",
+        "their",
+        "turns"
+      ],
+      "source_excerpt": "Palace turns down Harry, Meghan's emotional request Buckingham Palace has reportedly said no to Prince Harry and Meghan Markle's emotional plea about royal residence. A request from the Duke and Duchess of Sussex to stay overnight in a royal residence during their...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695342-palace-turns-down-harry-meghans-emotional-request",
+          "published_at": "2026-12-16T17:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695342-palace-turns-down-harry-meghans-emotional-request",
+        "publisher_url": "https://www.geo.tv/latest/695342-palace-turns-down-harry-meghans-emotional-request",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7f9fe7fb87443d61e958145",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:41:00+00:00",
+      "last_update": "2026-12-16T16:41:00+00:00",
+      "event": "Lawmakers, legal experts discuss gender-responsive constitutional reforms",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aghs",
+        "aid",
+        "and",
+        "assembly",
+        "cell",
+        "collaboration",
+        "committee",
+        "constitutional",
+        "convened",
+        "discuss",
+        "european",
+        "experts",
+        "for",
+        "from",
+        "funding",
+        "gender",
+        "geo",
+        "group",
+        "islamabad",
+        "lawmakers",
+        "legal",
+        "mainstreaming",
+        "national",
+        "news",
+        "participants",
+        "photo",
+        "pose",
+        "reforms",
+        "responsive",
+        "roundtable",
+        "second",
+        "special",
+        "the",
+        "union",
+        "with"
+      ],
+      "source_excerpt": "Participants of the Second National Roundtable pose for a group photo in Islamabad. — Geo News The National Assembly's Special Committee on Gender Mainstreaming, in collaboration with AGHS Legal Aid Cell and with co-funding from the European Union, convened the Second National...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695338-lawmakers-legal-experts-discuss-gender-responsive-constitutional-reforms",
+          "published_at": "2026-12-16T16:41:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM29Xa0VCbS1IcXVzYVZhbXl5SjViLWlXV2hrb0YzQXQzLTFhMk80R3VvNlozanRzcURqRjNYNXQyV01PMnRQNHZlbjIwTDB3bEpIOVVqM0V5cTFCdmdZUDk5REJKZUU2VXhoQzVMRW5nRHV4NHlJdFFIOHAtVjZOdjNKb1BiRUl1SXVTa0Q2SGt0SGVrdEhYSl9FMGs2SXlVS1lObEM4VUM?oc=5",
+          "published_at": "2026-12-16T16:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695338-lawmakers-legal-experts-discuss-gender-responsive-constitutional-reforms",
+        "publisher_url": "https://www.geo.tv/latest/695338-lawmakers-legal-experts-discuss-gender-responsive-constitutional-reforms",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "162f54917b5a82f96590c4c2",
+      "remembered_at": "2026-12-16T18:08:34.616681+00:00",
+      "event_date": "2026-12-16T16:19:00+00:00",
+      "last_update": "2026-12-16T16:19:00+00:00",
+      "event": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore: sources",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "baghdad",
+        "basra",
+        "carrying",
+        "catching",
+        "damaged",
+        "drones",
+        "facing",
+        "fileunidentified",
+        "fire",
+        "forces",
+        "foreign",
+        "fuel",
+        "further",
+        "hit",
+        "identify",
+        "iraq",
+        "iraqi",
+        "near",
+        "offshore",
+        "oil",
+        "port",
+        "ports",
+        "responsible",
+        "reuters",
+        "says",
+        "security",
+        "several",
+        "sources",
+        "tanker",
+        "tankers",
+        "target",
+        "targeted",
+        "territorial",
+        "third",
+        "those",
+        "two",
+        "waters",
+        "working"
+      ],
+      "source_excerpt": "A foreign tanker carrying Iraqi fuel oil damaged after catching fire in Iraq's territorial waters, near Basra, Iraq. — Reuters/FileUnidentified drones target several oil tankers in Iraqi waters.Baghdad says forces working to identify those responsible.Several oil ports facing security...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695332-two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-say-sources",
+          "published_at": "2026-12-16T16:19:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMG5TZF9zSElpeDJOdG5aMTBOSUwxSFFTb09jMXR5aTB1dUg1aU9aNmV4REU3RVR5VnlRaTBqT3liZ2c4MVctX29uMV9hemRqaTk3UjIwaVM5Rk0wOGVreDlDTW1vRU15d1N3dV84OWYtMlZMV29LN0tJclpXc3pYUUttbTZkVmk5SmtYZTg0aHJ3U0UtV0JvUnFrcmRCSmNaUE5KbjE3bG50RkFPM0hvQXBTbk5MZ3JEdGhwOThLVXJlMWU0MUQ0?oc=5",
+          "published_at": "2026-12-16T16:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695332-two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-say-sources",
+        "publisher_url": "https://www.geo.tv/latest/695332-two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-say-sources",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-16T07:21:35.236061+00:00"
+  "updated_at": "2026-12-16T18:08:34.616681+00:00"
 }
