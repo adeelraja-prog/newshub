@@ -1,14 +1,17 @@
-# News Hub report - Tue 15 Dec, 04:51 PM PKT
+# News Hub report - Wed 16 Dec, 12:21 PM PKT
 
 ## Collection
-- New items this run: 35 | items in rolling pool: 307
-- Unique story clusters: 282 (duplicates merged: 25)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
-- Items per outlet: Geo News 5, Al Jazeera 5, samaa tv 4, ProPakistani 4, BBC World 3, ARY News 2, TechJuice 2, The Current 2, Dawn Pakistan 1, The Verge 1, Wired 1, UrduPoint 1
+- New items this run: 310 | items in rolling pool: 310
+- Unique story clusters: 253 (duplicates merged: 57)
+- Clusters dropped as already published/queued: 5; unchanged since last analysis: 0
+- Items per outlet: UrduPoint 100, Geo News 26, samaa tv 18, Dawn Pakistan 18, Wired 15, ARY News 13, Al Jazeera 13, Dawn 10, TechJuice 10, Dawn Latest 9, Profit by Pakistan Today 9, ProPakistani 8
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,19 +27,27 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
-- Trusted publisher desks with at least one healthy source: 9/10
+- Overall feeds with entries: 108/120 | empty: 3 | failed: 9 | malformed/partial: 9
+- Trusted publisher desks with at least one healthy source: 8/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Jang Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News
+- ATTENTION: Hum News | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PTI and Judiciary Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Parties Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Government Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: UK Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Express News, Jang
 
 ## Selected for the queue
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 20 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -156,31 +167,31 @@
 - [published] promo | [YouTube] 28TH AMENDMENT: MINUS IMRAN KHAN FORMULA? | PTI NEGOTIATION  | Sun 13 Dec, 07:25 PM PKT
 - [published] promo | [YouTube] MARYAM NAWAZ VS SHEHBAZ SHARIF | LATIF KHOSA’S ATTACK ON SAL | Mon 14 Dec, 10:16 AM PKT
 - [published] promo | [YouTube] ALI AMIN GANDAPUR RETURNS! WHAT IS THE REAL GAME? | PTI, ELE | Tue 15 Dec, 03:58 AM PKT
-- [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF | Tue 15 Dec, 03:58 AM PKT
-- [queued] promo | [YouTube] RAZI DADA ATTACKS SHEHBAZ SHARIF! MARYAM CONNECTION | BILAWA | Tue 15 Dec, 03:58 AM PKT
-- [queued] promo | [YouTube] NEW PROVINCES WON’T FIX PAKISTAN! THE ELITE SYSTEM MUST BREA | Tue 15 Dec, 03:58 AM PKT
-- [queued] promo | [YouTube] GANDAPUR’S CM DREAM & IMRAN KHAN’S RELEASE | AZFAR REHMAN: F | Tue 15 Dec, 03:58 AM PKT
-- [queued] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
+- [published] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
 - [queued] promo | [YouTube] CD70 to Billions?! The Truth Behind Huzaifa Rehman’s Shockin | Tue 15 Dec, 04:24 PM PKT
 - [queued] promo | [YouTube] WHO IS ASKING IMRAN KHAN FOR AN NRO? | THE PROVINCIAL DEBATE | Tue 15 Dec, 04:24 PM PKT
 - [published] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
-- [queued] normal | Qatar-linked LNG carrier hit by unidentified object in Strait of Hormu | Tue 15 Dec, 04:34 PM PKT
-- [queued] normal | Govt to review cases of detained PTI workers under MPO | Tue 15 Dec, 04:44 PM PKT
-- [queued] normal | Government announces another reduction in petrol and diesel prices | Tue 15 Dec, 04:54 PM PKT
-- [queued] normal | PCB opens registration for overseas players ahead of PSL 12 | Tue 15 Dec, 05:04 PM PKT
-- [queued] normal | Three injured in collision between two aircraft at New York's JFK Airp | Tue 15 Dec, 05:14 PM PKT
 
 ## Publishing this run
-- Published 'Two killed and three injured in Khairpur police station explosion'.
+- Published '[YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAIM EXPOSED?'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 16158 | output tokens: 6054
+- Calls: 4 | prompt tokens: 0 | output tokens: 0
 - Errors: 5
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 77 column 1 (char 3149)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 233 column 7 (char 9920)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message"
