@@ -1,16 +1,15 @@
-# News Hub report - Thu 17 Dec, 09:50 AM PKT
+# News Hub report - Thu 17 Dec, 04:18 PM PKT
 
 ## Collection
-- New items this run: 187 | items in rolling pool: 275
-- Unique story clusters: 233 (duplicates merged: 42)
-- Clusters dropped as already published/queued: 8; unchanged since last analysis: 1
-- Items per outlet: Dawn 69, Dawn Pakistan 25, The Express Tribune 16, Dawn Latest 11, Geo News 9, Al Jazeera 9, Investify 8, The Nation 7, ARY News 5, BBC 3, TechJuice 3, The News International 2
+- New items this run: 313 | items in rolling pool: 382
+- Unique story clusters: 344 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 4
+- Items per outlet: UrduPoint 100, Geo News 20, Al Jazeera 20, 92newshd.tv 17, ARY News 12, The Express Tribune 11, Dawn Latest 10, ProPakistani 10, TechJuice 10, Samaa TV 9, Dawn 9, Jang Urdu 7
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 15 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STILL IN JAIL? | PAKISTAN POLITICS | https://www.youtube.com/watch?v=pNz7UbqSa-w
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,174 +25,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 104/120 | empty: 4 | failed: 12 | malformed/partial: 12
-- Trusted publisher desks with at least one healthy source: 8/10
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: AJK Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Today Search | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Prices | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: BBC India politics | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: CNN India politics | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News, Dunya News TV
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Pakistan Sets $333.33 Per Tonne Cap for Russian Wheat Import Negotiations  [NORMAL]
-- Poster: کابینہ کمیٹی نے روسی گندم کی درآمدی قیمت مقرر کر دی / Cabinet Sets $333.33 Cap on Russian Wheat Imports | category economy
-- Alternative headline: Cabinet Body Caps Russian Wheat Import Talks at $333.33 Per Tonne
+### US Senate Approves Chinese Car Ban That Could Last Decades  [NORMAL]
+- Poster: امریکی سینٹ نے چینی گاڑیوں پر طویل پابندی کی منظوری دیدی / US Senate Approves Chinese Car Ban Through 2042 | category us_politics
+- Alternative headline: US Senate passes bill banning Chinese vehicles through 2042
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5
-- Supporting coverage: The Express Tribune, Investify, Investify
-- Keywords: Russian wheat, wheat import, cabinet committee, Pakistan economy, price cap | hashtags: #Pakistan #WheatImport #RussianWheat #Economy #Cabinet
-- Scheduled: Thu 17 Dec, 09:50 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5
+- Supporting coverage: Engadget, Bol News, The Express Tribune, ProPakistani
+- Keywords: US Senate Chinese car ban, Chinese automakers, US politics, vehicle ban, The Express Tribune | hashtags: #USSenate #ChinaCars #Automotive #USPolitics
+- Scheduled: Thu 17 Dec, 04:18 PM PKT
 - Caption:
 ```
-A cabinet body has officially capped negotiations for Russian wheat imports at $333.33 per tonne.
+The US Senate has passed a significant bill placing a ban on vehicles manufactured by Chinese automakers that could remain in effect through at least 2042.
 
-Pakistan's cabinet committee has approved a price cap of $333.33 per tonne for ongoing negotiations regarding the import of Russian wheat, aiming to regulate import costs and stabilize domestic grain supplies.
+The United States Senate has passed legislation approving a ban on cars manufactured by Chinese automakers. According to reports, the restriction could remain in place through at least 2042, marking a major policy development concerning the automotive sector.
 
-پاکستان کی کابینہ کمیٹی نے روس سے گندم کی درآمد کے لیے مذاکرات کی زیادہ سے زیادہ حد 333.33 ڈالر فی ٹن مقرر کر دی ہے تاکہ درآمدی اخراجات کو قابو میں رکھا جا سکے۔
+امریکی سینٹ نے چینی آٹومیکرز کی تیار کردہ گاڑیوں پر پابندی کی منظوری دینے والا بل پاس کر دیا۔ اطلاعات کے مطابق یہ پابندی کم از کم 2042 تک نافذ رہ سکتی ہے، جو آٹوموٹو سیکٹر کے حوالے سے ایک بڑا پالیسی فیصلہ ہے۔
 
-First reported by The Express Tribune
+First reported by The Express Tribune; also reported by Engadget and ProPakistani.
 
-#Pakistan #WheatImport #RussianWheat #Economy #Cabinet
+#USSenate #ChinaCars #Automotive #USPolitics
 ```
 
-### US Envoys Witkoff and Kushner Observe Major Russia-Ukraine Prisoner Exchange in Belarus  [NORMAL]
-- Poster: بیلاروس میں یوکرین اور روس کے درمیان قیدیوں کا تبادلہ / US Envoys Observe Russia-Ukraine POW Swap in Belarus | category world
-- Alternative headline: US Officials Arrive in Belarus as Russia and Ukraine Swap Hundreds of Prisoners
+### UNGA Reaffirms Right to Self-Determination in Pakistan-Backed Resolution  [NORMAL]
+- Poster: اقوام متحدہ جنرل اسمبلی نے حق خودارادیت کی قرارداد منظور کر لی / UNGA Adopts Pakistan-Backed Self-Determination Resolution | category other
+- Alternative headline: UN General Assembly Unanimously Adopts Pakistan-Sponsored Resolution on Self-Determination
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5
-- Supporting coverage: The New York Times, The Washington Post, Bloomberg, chinadailyhk, Dawn
-- Keywords: prisoner swap, Russia Ukraine war, US envoys, Belarus, diplomacy | hashtags: #RussiaUkraine #PrisonerSwap #Belarus #Diplomacy #WorldNews
-- Scheduled: Thu 17 Dec, 10:00 AM PKT
+- Original source: published_report - Samaa TV https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Samaa TV https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5
+- Supporting coverage: Samaa TV, The Express Tribune, 92newshd.tv, 92newshd.tv
+- Keywords: UNGA self-determination resolution, Pakistan, United Nations, Self-determination, Samaa TV | hashtags: #UNGA #Pakistan #SelfDetermination #UnitedNations
+- Scheduled: Thu 17 Dec, 04:28 PM PKT
 - Caption:
 ```
-US envoys arrived in Belarus to monitor a massive prisoner-of-war exchange between Russia and Ukraine.
+The United Nations General Assembly has reaffirmed the right to self-determination through a Pakistan-backed resolution.
 
-United States envoys arrived in Belarus to observe a significant prisoner-of-war swap between Russia and Ukraine, marking an internationally monitored diplomatic exchange amid the ongoing conflict between both nations.
+The United Nations General Assembly has reaffirmed the right to self-determination through a Pakistan-backed resolution. The measure was adopted, highlighting international support for the initiative sponsored by Pakistan.
 
-امریکی ایلچی بیلاروس پہنچے جہاں انہوں نے یوکرین اور روس کے مابین جنگی قیدیوں کے تبادلے کے عمل کی نگرانی کی، جس کے تحت دونوں جانب سے قیدیوں کو رہا کیا گیا۔
+اقوام متحدہ کی جنرل اسمبلی نے پاکستان کی حمایت یافتہ قرارداد کے ذریعے حق خودارادیت کی توثیق کر دی ہے۔ اس قرارداد کو منظور کیا گیا جس سے پاکستان کی طرف سے پیش کردہ اس اقدام کے لیے بین الاقوامی حمایت کا اظہار ہوتا ہے۔
 
-First reported by Dawn
+First reported by Samaa TV; also reported by The Express Tribune.
 
-#RussiaUkraine #PrisonerSwap #Belarus #Diplomacy #WorldNews
+#UNGA #Pakistan #SelfDetermination #UnitedNations
 ```
 
-### Punjab CM Maryam Nawaz Inaugurates PERA Body Camera Project for Field Officials  [NORMAL]
-- Poster: مریم نواز نے پیرا اہلکاروں کے لیے باڈی کیم منصوبے کا افتتاح کر دیا / Maryam Nawaz Launches PERA Body Cam Initiative | category politics
-- Alternative headline: Punjab Launches Body Camera Initiative for PERA Officials to Boost Transparency
+### ADB Signs $45M Package for Women's Financial Inclusion in Pakistan  [NORMAL]
+- Poster: خواتین کی مالی شمولیت کیلئے اے ڈی بی کا 45 ملین ڈالر کا پیکج / ADB Signs $45m Package for Women in Pakistan | category economy
+- Alternative headline: ADB Signs $45m Package to Facilitate Financial Inclusion for Women in Pakistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: body cam project, Maryam Nawaz, PERA, Punjab government, law enforcement | hashtags: #Punjab #MaryamNawaz #PERA #BodyCameras #Governance
-- Scheduled: Thu 17 Dec, 10:10 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5
+- Supporting coverage: Dawn, Dawn Latest, Investify
+- Keywords: ADB women financial inclusion Pakistan, Asian Development Bank, women empowerment, economy, Dawn | hashtags: #ADB #WomenEmpowerment #PakistanEconomy #FinancialInclusion
+- Scheduled: Thu 17 Dec, 04:38 PM PKT
 - Caption:
 ```
-Punjab Chief Minister Maryam Nawaz has officially inaugurated a modern body-camera project for PERA personnel.
+The Asian Development Bank has signed a $45 million package aimed at boosting financial inclusion for women in Pakistan.
 
-Punjab Chief Minister Maryam Nawaz inaugurated a specialized body-camera initiative for the Punjab Enforcement and Regulatory Authority (PERA) to enhance transparency, real-time monitoring, and accountability across field operations.
+The Asian Development Bank (ADB) has signed a $45 million financial package designed to facilitate financial inclusion for women in Pakistan. The initiative aims to expand economic opportunities and support women through targeted funding.
 
-وزیراعلیٰ پنجاب مریم نواز نے پنجاب انفورسمنٹ اینڈ ریگولیٹری اتھارٹی (پیرا) کے فیلڈ اہلکاروں کے لیے جدید باڈی کیمرہ منصوبے کا باقاعدہ افتتاح کیا۔
+ایشیائی ترقیاتی بینک (ADB) نے پاکستان میں خواتین کی مالی شمولیت کو آسان بنانے کے لیے 45 ملین ڈالر کے پیکج پر دستخط کر دیے ہیں۔ اس اقدام کا مقصد مالی اعانت کے ذریعے خواتین کو معاشی مواقع فراہم کرنا ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#Punjab #MaryamNawaz #PERA #BodyCameras #Governance
+#ADB #WomenEmpowerment #PakistanEconomy #FinancialInclusion
 ```
 
-### Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandatory Recusal Rules  [NORMAL]
-- Poster: سابق جج راحیل کامران کی جوڈیشل کمیشن میں مفادات کے ٹکراؤ کے قواعد بنانے کی تجویز / Ex-LHC Judge Proposes Strict Recusal Rules for JCP | category courts
-- Alternative headline: Former LHC Judge Proposes JCP Conflict of Interest and Recusal Amendments
+### Yemeni Forces and Houthis Clash on Multiple Fronts Near Taiz  [NORMAL]
+- Poster: یمنی فورسز اور حوثیوں کے درمیان تعز کے قریب شدید جھڑپیں / Yemeni Forces and Houthis Clash Near Taiz | category war
+- Alternative headline: Yemeni Forces, Houthis Clash in Taiz; Missiles Downed Over Saudi Arabia
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules
-- Supporting coverage: Dawn Pakistan, Dawn, The Express Tribune
-- Keywords: Judicial Commission of Pakistan, Raheel Kamran Sheikh, recusal rules, Lahore High Court, Article 175-A | hashtags: #Judiciary #JCP #LahoreHighCourt #PakistanCourts #LegalReform
-- Scheduled: Thu 17 Dec, 10:20 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5
+- Supporting coverage: Dawn, Al Jazeera
+- Keywords: Yemeni forces Houthis clash Taiz, Yemen conflict, Houthis, Taiz, Dawn | hashtags: #Yemen #Houthis #Taiz #MiddleEast
+- Scheduled: Thu 17 Dec, 04:48 PM PKT
 - Caption:
 ```
-Former LHC judge Raheel Kamran Sheikh has urged the Judicial Commission of Pakistan to formally introduce mandatory conflict-of-interest and recusal rules.
+Fierce clashes have broken out between Yemeni forces and Houthi fighters on several fronts near the city of Taiz.
 
-Former Lahore High Court judge Raheel Kamran Sheikh submitted a formal representation to the Judicial Commission of Pakistan, urging rules under Article 175-A requiring members to disclose conflicts of interest and recuse themselves before evaluating judicial appointments.
+Clashes have erupted between Yemeni forces and Houthi fighters across several fronts near Taiz. Reports also indicate missile activity in the region, highlighting ongoing conflict dynamics.
 
-لاہور ہائیکورٹ کے سابق جج راحیل کامران شیخ نے جوڈیشل کمیشن آف پاکستان کو ایک خط لکھ کر تجویز دی ہے کہ ججوں کی تعیناتی کے دوران مفادات کے ٹکراؤ سے بچنے کے لیے ارکان کے الگ ہونے کے واضح قواعد بنائے جائیں۔
+تعز کے قریب کئی محاذوں پر یمنی فورسز اور حوثی جنگجوؤں کے درمیان جھڑپیں شروع ہو گئی ہیں۔ رپورٹس میں خطے میں میزائل سرگرمیوں کا بھی ذکر کیا گیا ہے جو جاری کشیدگی کو ظاہر کرتی ہیں۔
 
-First reported by Dawn Pakistan
+First reported by Dawn; also reported by Al Jazeera.
 
-#Judiciary #JCP #LahoreHighCourt #PakistanCourts #LegalReform
+#Yemen #Houthis #Taiz #MiddleEast
 ```
 
-### IMF Confirms No Talks with Pakistan Government on Creating New Provinces  [NORMAL]
-- Poster: آئی ایم ایف کا پاکستان میں نئے صوبوں کے قیام پر مذاکرات سے انکار / IMF Clarifies No Talks on Creating New Provinces | category economy
-- Alternative headline: IMF Clarifies It Has Held No Discussions Regarding Creation of New Provinces
+### OGDC Makes New Gas and Condensate Discovery in Punjab's Attock  [NORMAL]
+- Poster: او جی ڈی سی ایل کی اٹک میں گیس اور کنڈنسیٹ کی نئی دریافت / OGDC Makes Gas and Condensate Discovery in Attock | category economy
+- Alternative headline: OGDC makes gas and condensate discovery in Punjab's Attock district
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5
-- Supporting coverage: Dawn, Investify
-- Keywords: IMF, new provinces, Pakistan economy, fiscal reforms, IMF discussions | hashtags: #IMF #Pakistan #NewProvinces #Economy #Finance
-- Scheduled: Thu 17 Dec, 10:30 AM PKT
-- Caption:
-```
-The International Monetary Fund has stated that it held no discussions with Pakistani authorities regarding the creation of new administrative provinces.
-
-The International Monetary Fund stated that it has engaged in no discussions with the Pakistani government regarding the creation of new administrative provinces, dispelling circulating political claims while ongoing economic program reviews remain centered on fiscal targets.
-
-بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے واضح کیا ہے کہ پاکستان میں نئے انتظامی صوبے بنانے کے حوالے سے حکومت سے کوئی بات چیت نہیں ہوئی۔
-
-First reported by Dawn
-
-#IMF #Pakistan #NewProvinces #Economy #Finance
-```
-
-### JS Bank Receives Regulatory Approval to Launch Islamic Banking Operations  [NORMAL]
-- Poster: جے ایس بینک کو اسلامی بینکاری شروع کرنے کی باقاعدہ منظوری مل گئی / JS Bank Gets Approval to Begin Islamic Banking Operations | category economy
-- Alternative headline: JS Bank Prepares Entry Into Shariah-Compliant Banking Following Formal Approval
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5
 - Supporting coverage: Dawn, Dawn Latest
-- Keywords: JS Bank, Islamic banking, banking sector, Pakistan economy, financial services | hashtags: #JSBank #IslamicBanking #Pakistan #BankingSector #Economy
-- Scheduled: Thu 17 Dec, 10:40 AM PKT
+- Keywords: OGDC gas discovery Attock, OGDC, gas discovery, Attock, Punjab | hashtags: #OGDC #GasDiscovery #Attock #PakistanEnergy
+- Scheduled: Thu 17 Dec, 04:58 PM PKT
 - Caption:
 ```
-JS Bank has secured formal regulatory approval to launch dedicated Islamic banking services across Pakistan.
+OGDC has announced a significant new discovery of gas and condensate in Punjab's Attock district.
 
-JS Bank has obtained regulatory clearance to commence Islamic banking operations, enabling the commercial lender to offer Shariah-compliant financial products and meet growing market demand for interest-free banking solutions in Pakistan.
+Oil and Gas Development Company (OGDC) has announced a new gas and condensate discovery in Punjab's Attock district. The find is expected to contribute to domestic energy production resources.
 
-جے ایس بینک کو اسلامی بینکاری کی باقاعدہ شروعات کے لیے ضروری منظوری مل گئی ہے، جس کے بعد وہ شریعت کے مطابق مالیاتی خدمات فراہم کرے گا۔
+آئل اینڈ گیس ڈویلپمنٹ کمپنی (OGDC) نے پنجاب کے ضلع اٹک میں گیس اور کنڈنسیٹ کی نئی دریافت کا اعلان کیا ہے۔ اس دریافت سے ملکی توانائی کے ذخائر میں اضافے کی توقع ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#JSBank #IslamicBanking #Pakistan #BankingSector #Economy
+#OGDC #GasDiscovery #Attock #PakistanEnergy
 ```
 
-- Indian outlets blocked this run: 8 items
+### Islamabad Private Schools Told to Relax Uniform Rules Amid Cold  [NORMAL]
+- Poster: اسلام آباد کے نجی اسکولوں کو سردی کے باعث یونیفارم کی پابندی نرم کرنے کی ہدایت / Islamabad Schools Told to Relax Uniform Rules | category weather
+- Alternative headline: Islamabad Private Schools Asked to Relax Uniform Rules Amid Cold Weather
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5
+- Supporting coverage: ProPakistani, The Express Tribune
+- Keywords: Islamabad private schools uniform cold weather, Islamabad schools, cold weather, uniform relaxation, The Express Tribune | hashtags: #Islamabad #ColdWeather #Schools #Pakistan
+- Scheduled: Thu 17 Dec, 05:08 PM PKT
+- Caption:
+```
+Private schools in Islamabad have been directed to relax uniform regulations for students amid ongoing cold weather conditions.
+
+Private educational institutions in Islamabad have been instructed to relax school uniform rules for students due to the prevailing cold weather conditions, providing relief to children attending classes.
+
+اسلام آباد کے نجی تعلیمی اداروں کو ہدایت کی گئی ہے کہ وہ شدید سردی کے پیش نظر طلباء کے لیے اسکول یونیفارم کی پابندی میں نرمی کریں تاکہ بچوں کو سہولت مل سکے۔
+
+First reported by The Express Tribune; also reported by ProPakistani.
+
+#Islamabad #ColdWeather #Schools #Pakistan
+```
+
+- Indian outlets blocked this run: 17 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -322,24 +309,33 @@ First reported by Dawn
 - [queued] promo | [YouTube] PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY  | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
-- [queued] normal | Foreign Minister Dar heads to Berlin for regional talks | Thu 17 Dec, 05:18 AM PKT
-- [queued] normal | Pakistan and Singapore discuss bilateral food security | Thu 17 Dec, 05:28 AM PKT
-- [queued] normal | Unclaimed land in Balochistan is not govt property | Thu 17 Dec, 05:38 AM PKT
-- [queued] normal | Jimmy Kimmel secures new ABC contract with major changes | Thu 17 Dec, 05:48 AM PKT
-- [queued] normal | Pakistan Sets $333.33 Per Tonne Cap for Russian Wheat Import Negotiati | Thu 17 Dec, 09:50 AM PKT
-- [queued] normal | US Envoys Witkoff and Kushner Observe Major Russia-Ukraine Prisoner Ex | Thu 17 Dec, 10:00 AM PKT
-- [queued] normal | Punjab CM Maryam Nawaz Inaugurates PERA Body Camera Project for Field  | Thu 17 Dec, 10:10 AM PKT
-- [queued] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
+- [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
 - [queued] normal | IMF Confirms No Talks with Pakistan Government on Creating New Provinc | Thu 17 Dec, 10:30 AM PKT
 - [queued] normal | JS Bank Receives Regulatory Approval to Launch Islamic Banking Operati | Thu 17 Dec, 10:40 AM PKT
+- [queued] promo | [YouTube] ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STI | Thu 17 Dec, 04:18 PM PKT
+- [queued] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
+- [queued] normal | UNGA Reaffirms Right to Self-Determination in Pakistan-Backed Resoluti | Thu 17 Dec, 04:28 PM PKT
+- [queued] normal | ADB Signs $45M Package for Women's Financial Inclusion in Pakistan | Thu 17 Dec, 04:38 PM PKT
+- [queued] normal | Yemeni Forces and Houthis Clash on Multiple Fronts Near Taiz | Thu 17 Dec, 04:48 PM PKT
+- [queued] normal | OGDC Makes New Gas and Condensate Discovery in Punjab's Attock | Thu 17 Dec, 04:58 PM PKT
+- [queued] normal | Islamabad Private Schools Told to Relax Uniform Rules Amid Cold | Thu 17 Dec, 05:08 PM PKT
 
 ## Publishing this run
-- Published 'Govt slashes petrol price by Rs5, diesel by Rs4'.
+- Published 'Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandatory Recusal Rules'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 7762 | output tokens: 3590
-- Errors: 1
+- Calls: 6 | prompt tokens: 7777 | output tokens: 2929
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

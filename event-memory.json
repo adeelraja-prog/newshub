@@ -267664,7 +267664,1464 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c654490f475ef446586a423f",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T03:41:54+00:00",
+      "last_update": "2026-12-17T10:26:30+00:00",
+      "event": "US Senate passes Chinese car ban through at least 2042",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2042",
+        "ban",
+        "car",
+        "chinese",
+        "express",
+        "least",
+        "passes",
+        "senate",
+        "the",
+        "through",
+        "tribune"
+      ],
+      "source_excerpt": "US Senate passes Chinese car ban through at least 2042 The Express Tribune",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+          "published_at": "2026-12-17T03:41:54+00:00"
+        },
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMy15eFhiX2k3LVN1WXZpYWxkcVIwSGtpSHBlcEVjREE1Z1oyVmk4eTZybEZZQkd4R3JySkhYbTY3NXExWnZkd2tDZjYxU0tLWjdFME55OEc1SmFjb1FmLWNXdm5ONDRiN0VKM0JDbjdSX2xDS0FjRzFwM3VoUnlSVG1TUi1XOFQ0aVZQRXozYjlSQQ?oc=5",
+          "published_at": "2026-12-17T09:26:43+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5",
+          "published_at": "2026-12-17T10:22:47+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/17/us-senate-approves-chinese-car-ban-that-could-last-decades/",
+          "published_at": "2026-12-17T10:26:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "96086a439d987cfb9862502c",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:09:46+00:00",
+      "last_update": "2026-12-17T10:36:52+00:00",
+      "event": "UNGA reaffirms right to self-determination in Pakistan-backed resolution",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backed",
+        "determination",
+        "pakistan",
+        "reaffirms",
+        "resolution",
+        "right",
+        "samaa",
+        "self",
+        "unga"
+      ],
+      "source_excerpt": "UNGA reaffirms right to self-determination in Pakistan-backed resolution Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5",
+          "published_at": "2026-12-17T09:09:46+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU0JYVzMzZmVQaDRDaGxRb2lTQ2RXSWhGcWVoTVBRcUpOR3g3TTVpWFZKcXZpMW9Bb1J3bVVOX21VLVF2YVJFT3JtcEdxd0RVdVhyOUQzcndhb3ZaSm9HeUNNanU0YTRSYTNqZW1ZMXo1YVRIbk0xVGxXQWNhOF9QZzZfMkNJaDI3THU3NW5CSFVBSGcwd0o2Y2drM2VPYWh4NEFmM014dHR3LVBfNV9FSWY0R0x4eVVRbW9ZaktEcw?oc=5",
+          "published_at": "2026-12-17T09:17:23+00:00"
+        },
+        {
+          "name": "92newshd.tv",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWnJhTHZBeHFRc0hqR2tlUEZnOUJZTjBRa1N6TE0wbHB0NTZQMERvSHNycGh2ajhtVHVRWFdBUkR2WDJ4bnNHTWNUSGFyem52a09pSG4wN2pfMEFPQXVxdzZvU2x0aHBTVlQ4bVRlVXM2eUtNVzVsSFlJemVaZGJuMWJnMjlCaUZRUEhZVXNRQ20xb0R1ZGdSdlU2dGgxYlZMa0hWN2RVNlBOdk41UGRzcDh6MGt2ZGphSjJGSW5VYw?oc=5",
+          "published_at": "2026-12-17T09:23:02+00:00"
+        },
+        {
+          "name": "92newshd.tv",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GM2l4TU02TlA2dU1TbWh3YTdrQjlxSXJCU2FBNU45SF9mNWxmalRRdlpNOEhzYnJHel82T1V4Q3BZRWlEdjNub0xEQ09EUE5QWUZCWUM0ajdOTnhSU0liYzl2T2o?oc=5",
+          "published_at": "2026-12-17T10:36:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e3feca327eb18ec2de550475",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:57:39+00:00",
+      "last_update": "2026-12-17T09:59:19+00:00",
+      "event": "ADB signs $45m package to facilitate financial inclusion for women in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "45m",
+        "adb",
+        "dawn",
+        "facilitate",
+        "financial",
+        "for",
+        "inclusion",
+        "package",
+        "pakistan",
+        "signs",
+        "women"
+      ],
+      "source_excerpt": "ADB signs $45m package to facilitate financial inclusion for women in Pakistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5",
+          "published_at": "2026-12-17T09:57:39+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051866/adb-signs-45m-package-to-facilitate-financial-inclusion-for-women-in-pakistan",
+          "published_at": "2026-12-17T09:59:19+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQejQ3YTJVNFNFZ1FSeWlJSmdIdmxDMzVxcW9hWWc5ZjNySjdSVmJxdlU4bFNlX3B6ZmpDZmlLU3NnWHFZenhZbC0wMnU3MEQxdE56N3R1Tzd4bndITFdXclFlU2dpMkF2clN4UnZ0SXRqM0dMajNQZzFkWFpvd0FlTUNMV0RBOTBjdjVpYmc2NHNJWXJLZmF3R3U3UGlCZF9RQ3Fha1NlRUxuTXFHbTVJTjJLRlFJRTFoLVR2Tw?oc=5",
+          "published_at": "2026-12-17T09:59:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "92d010277f4812c767644c4d",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:17:05+00:00",
+      "last_update": "2026-12-17T10:20:38+00:00",
+      "event": "Yemeni forces, Houthis clash on several fronts near Taiz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clash",
+        "dawn",
+        "forces",
+        "fronts",
+        "houthis",
+        "near",
+        "several",
+        "taiz",
+        "yemeni"
+      ],
+      "source_excerpt": "Yemeni forces, Houthis clash on several fronts near Taiz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5",
+          "published_at": "2026-12-17T08:17:05+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+          "published_at": "2026-12-17T10:20:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aadc7b3f10d37e021340fe87",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:41:18+00:00",
+      "last_update": "2026-12-17T10:41:18+00:00",
+      "event": "OGDC makes gas and condensate discovery in Punjab's Attock district",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "attock",
+        "condensate",
+        "dawn",
+        "discovery",
+        "district",
+        "gas",
+        "makes",
+        "ogdc",
+        "punjab"
+      ],
+      "source_excerpt": "OGDC makes gas and condensate discovery in Punjab's Attock district Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5",
+          "published_at": "2026-12-17T10:41:18+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051867/ogdc-makes-gas-and-condensate-discovery-in-punjabs-attock-district",
+          "published_at": "2026-12-17T10:41:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5fc22b893c3010fae72676c2",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:23:14+00:00",
+      "last_update": "2026-12-17T10:52:30+00:00",
+      "event": "Islamabad private schools told to relax uniform rules amid cold",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "cold",
+        "express",
+        "islamabad",
+        "private",
+        "relax",
+        "rules",
+        "schools",
+        "the",
+        "told",
+        "tribune",
+        "uniform"
+      ],
+      "source_excerpt": "Islamabad private schools told to relax uniform rules amid cold The Express Tribune",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/17/islamabad-private-schools-asked-to-relax-uniform-rules-amid-cold-weather/",
+          "published_at": "2026-12-17T10:23:14+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5",
+          "published_at": "2026-12-17T10:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9290e14027f29f108470f56",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:54:05+00:00",
+      "last_update": "2026-12-17T09:33:45+00:00",
+      "event": "IMF calls for immediate end to petrol subsidy under fuel relief scheme",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "dunya",
+        "end",
+        "for",
+        "fuel",
+        "imf",
+        "immediate",
+        "news",
+        "petrol",
+        "relief",
+        "scheme",
+        "subsidy",
+        "under"
+      ],
+      "source_excerpt": "IMF calls for immediate end to petrol subsidy under fuel relief scheme Dunya News",
+      "sources": [
+        {
+          "name": "The Nation (Pakistan )",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGJHTUFlODRleGs3ME1qSU1ZM1JDTW5SdldUTjhIZlpMM2RhdGpQRExzVms1VGhIUGNGWm1sRXlUMEo4RDB3a0lqZjI3RHlCMUtMUkhjblhTQW9KMGxnM2VJOWhmSHk1Z0lvNThyWHpVbDI1YWxDbGh0ZWZlVlRKQ0UwR0xnbk92WE1BU01TS2lKbVdVVU5vd2F1d0s?oc=5",
+          "published_at": "2026-12-17T08:54:05+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYi1jOUR6X2t3LWd5LVNlZ2hXSHJ6V2ozcnAtNGxRdk9WZkdERFd5cU5aX3NMTEdvaEhxdEtGS0JsUGNFLW5acmpJQWY2QjF1VzZpdnRCU3JReFRFZEtNVS1iS0o5Y0VJR1MtTkxJcDNCT2hTV2xhRWpZYUUxMURpNXBxX1pLd3lSVE9Ba3psWjJrVlIzWXZnNXU4UGNXMEczbWE3eTgyd0NpRzRTTnpJ0gFWQVVfeXFMTzhENGFUZXRYT0dheWhuUnN6dlY1MU1xNkdhYlQyeDVjUHlMcnpWa0lxSVBhdl84d2lHSkdiSGZpM3FYc2dsTWFvN3BvM2hteXJIMXNMYVE?oc=5",
+          "published_at": "2026-12-17T09:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYi1jOUR6X2t3LWd5LVNlZ2hXSHJ6V2ozcnAtNGxRdk9WZkdERFd5cU5aX3NMTEdvaEhxdEtGS0JsUGNFLW5acmpJQWY2QjF1VzZpdnRCU3JReFRFZEtNVS1iS0o5Y0VJR1MtTkxJcDNCT2hTV2xhRWpZYUUxMURpNXBxX1pLd3lSVE9Ba3psWjJrVlIzWXZnNXU4UGNXMEczbWE3eTgyd0NpRzRTTnpJ0gFWQVVfeXFMTzhENGFUZXRYT0dheWhuUnN6dlY1MU1xNkdhYlQyeDVjUHlMcnpWa0lxSVBhdl84d2lHSkdiSGZpM3FYc2dsTWFvN3BvM2hteXJIMXNMYVE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "92c5c11710bda1caa6cb1b36",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:32:21+00:00",
+      "last_update": "2026-12-17T09:34:03+00:00",
+      "event": "UAE introduces 10-day matrimonial leave for federal govt employees",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "day",
+        "employees",
+        "federal",
+        "for",
+        "govt",
+        "introduces",
+        "leave",
+        "matrimonial",
+        "uae"
+      ],
+      "source_excerpt": "UAE introduces 10-day matrimonial leave for federal govt employees Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFNjMVE2T29Lam84YzV1aDUwVzBTRlctVXZVNWpFazR0X3hZeGhxYWNoSkhtTE52Wi1TMHI2WGpzQlU3WnIzdmNYT3ZPWjdCOGpsLWE0a3piNkZTNnRtQ2Z3Um5uUkNLcGlBbm1vSU9CbmVlNFI3MGJ3dGktS0RBUm5ZZjZfdm9XcGZBYnNyTWt4WWo5enhEUXNsY1VXQnlCeVE?oc=5",
+          "published_at": "2026-12-17T09:32:21+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051857/uae-introduces-10-day-matrimonial-leave-for-federal-govt-employees",
+          "published_at": "2026-12-17T09:34:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFNjMVE2T29Lam84YzV1aDUwVzBTRlctVXZVNWpFazR0X3hZeGhxYWNoSkhtTE52Wi1TMHI2WGpzQlU3WnIzdmNYT3ZPWjdCOGpsLWE0a3piNkZTNnRtQ2Z3Um5uUkNLcGlBbm1vSU9CbmVlNFI3MGJ3dGktS0RBUm5ZZjZfdm9XcGZBYnNyTWt4WWo5enhEUXNsY1VXQnlCeVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8c1b63cf3c750cde1a91b55d",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:55:06+00:00",
+      "last_update": "2026-12-17T10:18:02+00:00",
+      "event": "National T20 Cup Silver to begin from tomorrow",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "begin",
+        "cup",
+        "express",
+        "from",
+        "national",
+        "silver",
+        "t20",
+        "the",
+        "tomorrow",
+        "tribune"
+      ],
+      "source_excerpt": "National T20 Cup Silver to begin from tomorrow The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3VhMW9IX1RVRDZkaGRuZURrdmY0ZElTMnNWZ2VDZ1FDSGl2ZXB2T0RweXQwdU55RjMzN01Zd0M3elROM0JfSktRZi1hN1FyR0FNRjhNb0NZSXJtblFRTzBXRXJmbFdxQXFkNHlBUkJfVl8zRFpVSTY3bWlfc0ZrSExqVnZhUjcy0gGQAUFVX3lxTFBZVHdPM25RQjAyVDFKZkpVODhodUV2OWxnTVFaeFktMGJzcm0wYUEtZHBNZUxiT3hoN2Jibl9TWC1BcFJIVVQ2SWRrQ0tLS0xtQjMwaGxMRWlYYmVyVTkyaV9WU2VKT1IyejRoeXJSNENsX3ZGMzd0cHdtVVpHb3h6SEJyNV9abTZOR1JJcHp0dw?oc=5",
+          "published_at": "2026-12-17T09:55:06+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/babar-shaheen-set-to-star-in-national-t20-cup-silver",
+          "published_at": "2026-12-17T10:18:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3VhMW9IX1RVRDZkaGRuZURrdmY0ZElTMnNWZ2VDZ1FDSGl2ZXB2T0RweXQwdU55RjMzN01Zd0M3elROM0JfSktRZi1hN1FyR0FNRjhNb0NZSXJtblFRTzBXRXJmbFdxQXFkNHlBUkJfVl8zRFpVSTY3bWlfc0ZrSExqVnZhUjcy0gGQAUFVX3lxTFBZVHdPM25RQjAyVDFKZkpVODhodUV2OWxnTVFaeFktMGJzcm0wYUEtZHBNZUxiT3hoN2Jibl9TWC1BcFJIVVQ2SWRrQ0tLS0xtQjMwaGxMRWlYYmVyVTkyaV9WU2VKT1IyejRoeXJSNENsX3ZGMzd0cHdtVVpHb3h6SEJyNV9abTZOR1JJcHp0dw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a1529843b63ee706fa79206",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:18:44+00:00",
+      "last_update": "2026-12-17T10:18:44+00:00",
+      "event": "FCC moved against 'discretionary' funds to provinces, lack of PFC awards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "and",
+        "approached",
+        "authorities",
+        "awards",
+        "challenge",
+        "concerning",
+        "constitutional",
+        "court",
+        "deemed",
+        "devolution",
+        "discretion",
+        "discretionary",
+        "distribution",
+        "especially",
+        "exercised",
+        "fcc",
+        "federal",
+        "financial",
+        "funds",
+        "islamabad",
+        "lack",
+        "lawyer",
+        "local",
+        "moved",
+        "national",
+        "pfc",
+        "provinces",
+        "provincial",
+        "resources",
+        "senior",
+        "the",
+        "thursday",
+        "unbridled",
+        "what"
+      ],
+      "source_excerpt": "ISLAMABAD: A senior lawyer on Thursday approached the Federal Constitutional Court (FCC) to challenge what he deemed the “unbridled” discretion exercised by federal and provincial authorities in the distribution of national financial resources, especially concerning the devolution of funds to local",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051863/fcc-moved-against-discretionary-funds-to-provinces-lack-of-pfc-awards",
+          "published_at": "2026-12-17T10:18:44+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORnp3ZWphdXBoTTdEVzJPRDZNNDl4d0FPY0thOVFxMmE5Z1QzbWhPUkZsRjRZR0dVQ3g1ZWFJdUlWdzRpVlVHMDhXaVU4NkpKVHJZbkZPNnBrU2VnZFpOOXN6X2FoVGxpVmZLY1lTcFNLVUg2X1EyNlA5QWxNUjZHRmdTTlprSHpLd1I1U0pqVmFYM1pVQm95ZFBXekxwdDBwaFhmdkhn?oc=5",
+          "published_at": "2026-12-17T10:18:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051863/fcc-moved-against-discretionary-funds-to-provinces-lack-of-pfc-awards",
+        "publisher_url": "https://www.dawn.com/news/2051863/fcc-moved-against-discretionary-funds-to-provinces-lack-of-pfc-awards",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "209aa00d5b5339ed384e97fd",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:12:09+00:00",
+      "last_update": "2026-12-17T09:44:27+00:00",
+      "event": "یو این جنرل اسمبلی: حق خودارادیت سے متعلق پاکستانی قرارداد اتفاقِ رائے سے منظور",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اتفاقِ",
+        "اسمبلی",
+        "این",
+        "جنرل",
+        "حصول",
+        "خودارادیت",
+        "رائے",
+        "عالمگیر",
+        "عوام",
+        "فائل",
+        "فوٹویو",
+        "قرارداد",
+        "متعلق",
+        "منظور",
+        "میں",
+        "پاکستان",
+        "پاکستانی",
+        "کرلی"
+      ],
+      "source_excerpt": "— فائل فوٹویو این جنرل اسمبلی میں عوام کے حق خودارادیت کے عالمگیر حصول سے متعلق پاکستان کی قرارداد اتفاقِ رائے سے منظور کرلی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1642813",
+          "published_at": "2026-12-17T09:12:09+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5048425",
+          "published_at": "2026-12-17T09:44:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1642813",
+        "publisher_url": "https://jang.com.pk/news/1642813",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5761bfe7da391b9cae5a86ff",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:21:00+00:00",
+      "last_update": "2026-12-17T09:12:36+00:00",
+      "event": "Trump ‘taking Russia’s side’, says Zelensky",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "russia",
+        "says",
+        "side",
+        "taking",
+        "trump",
+        "zelensky"
+      ],
+      "source_excerpt": "Trump ‘taking Russia’s side’, says Zelensky",
+      "sources": [
+        {
+          "name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0FZaVg0cW0zeUh6TmFHOXFGeVB4UWJiVFhNQVJwNndxYU90S3RkbGJianlJU19Id3RoVGVzeUNzVDNVaUlCOEpBRlBabHNobUtKRzBFd19rODFmWEw2ejJneUFYbnQwMHZKZUxlZm4yXzdHWWgxWUJCSWlQRThEYkRUczdteDVNbHZOSjhxYnJ2VWtmR2c?oc=5",
+          "published_at": "2026-12-17T08:21:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/trump-taking-russias-side-zelensky",
+          "published_at": "2026-12-17T09:12:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/trump-taking-russias-side-zelensky",
+        "publisher_url": "https://arynews.tv/trump-taking-russias-side-zelensky",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43eaabcab11824e653ee9fe1",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T11:12:18+00:00",
+      "last_update": "2026-12-17T11:12:18+00:00",
+      "event": "Pakistani winter foods that warm the soul",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "foods",
+        "pakistani",
+        "samaa",
+        "soul",
+        "that",
+        "the",
+        "warm",
+        "winter"
+      ],
+      "source_excerpt": "Pakistani winter foods that warm the soul Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVVWRxR3g0Qlg5bkVpN1hRSzUxaE95aEtsR0c4MEpEWEpqbmxtVUkyTVpQT3RaeG5KcGlfV1pZTjluYWFpUFFXeTlscHNjNmIyMzVOajgwekxMcXFqMEUxdkJFaTBkSGtxVEdFZ0VkMHlRZC1YdHdzZ3pzQzdCUQ?oc=5",
+          "published_at": "2026-12-17T11:12:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVVWRxR3g0Qlg5bkVpN1hRSzUxaE95aEtsR0c4MEpEWEpqbmxtVUkyTVpQT3RaeG5KcGlfV1pZTjluYWFpUFFXeTlscHNjNmIyMzVOajgwekxMcXFqMEUxdkJFaTBkSGtxVEdFZ0VkMHlRZC1YdHdzZ3pzQzdCUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9043e83f9484b6b325b65a8",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:32:04+00:00",
+      "last_update": "2026-12-17T10:32:04+00:00",
+      "event": "AI Could Change Everything. Is Pakistan Ready? | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "change",
+        "could",
+        "dawn",
+        "english",
+        "everything",
+        "news",
+        "pakistan",
+        "ready"
+      ],
+      "source_excerpt": "AI Could Change Everything. Is Pakistan Ready? | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFZkbC1mT2xVMlY2bjFGM2lELV9HaV9CSUQ4M1ZHdWd6WnpmeUcwNFhJTlhLclBjWWVBeEZ5cDh2eVIwQ3BWZUp4ZlN5MGJPRnZEcjV6YUZHME5ZRklETHlqTjU5WDlSdFpwRm1WaE9iX2tVcVQwcWtWSVhudXh4OFJhekxNTzdPTmd6TTU5ZElLNDJiMUdJaWJLQmQ?oc=5",
+          "published_at": "2026-12-17T10:32:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFZkbC1mT2xVMlY2bjFGM2lELV9HaV9CSUQ4M1ZHdWd6WnpmeUcwNFhJTlhLclBjWWVBeEZ5cDh2eVIwQ3BWZUp4ZlN5MGJPRnZEcjV6YUZHME5ZRklETHlqTjU5WDlSdFpwRm1WaE9iX2tVcVQwcWtWSVhudXh4OFJhekxNTzdPTmd6TTU5ZElLNDJiMUdJaWJLQmQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c8fa9c6ea86f00be6912fd0",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:17:28+00:00",
+      "last_update": "2026-12-17T10:17:28+00:00",
+      "event": "PM Shehbaz orders special financial package for small exporters",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dunya",
+        "exporters",
+        "financial",
+        "for",
+        "news",
+        "orders",
+        "package",
+        "shehbaz",
+        "small",
+        "special"
+      ],
+      "source_excerpt": "PM Shehbaz orders special financial package for small exporters Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR20xNzBRUkFFWVN6eWxoT2VKY0pDRWhycmREYmhONGNvc2dxcmE1NnU3cmR1cEE3MFYwNnpQREtEdk5EUHYtTWVMODZTamZxTl9yUHRiNW5wNGZVM2pyTWtWUzRJa2tyRlB1MkFPUkpqMzZBUFh5RmJQbzN2c0cxcGYyVkJHZlpFWWF4bVFDeGJma195QlV1Nm04TjFNdTR0WHpNU0Fn0gFWQVVfeXFMTXpYbm1HUzd1NHBwSk84WlM3RG1za0JDWWJlLU9PVllnbmZPWEhhX0hneEdXd1RRMVVGSlNOcVBoSWc5dExxdEVabGx5QW9sNW56ZHd4Q1E?oc=5",
+          "published_at": "2026-12-17T10:17:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR20xNzBRUkFFWVN6eWxoT2VKY0pDRWhycmREYmhONGNvc2dxcmE1NnU3cmR1cEE3MFYwNnpQREtEdk5EUHYtTWVMODZTamZxTl9yUHRiNW5wNGZVM2pyTWtWUzRJa2tyRlB1MkFPUkpqMzZBUFh5RmJQbzN2c0cxcGYyVkJHZlpFWWF4bVFDeGJma195QlV1Nm04TjFNdTR0WHpNU0Fn0gFWQVVfeXFMTXpYbm1HUzd1NHBwSk84WlM3RG1za0JDWWJlLU9PVllnbmZPWEhhX0hneEdXd1RRMVVGSlNOcVBoSWc5dExxdEVabGx5QW9sNW56ZHd4Q1E?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d7d23139767fd1ceb75fbf2",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:38:51+00:00",
+      "last_update": "2026-12-17T10:38:51+00:00",
+      "event": "Islamabad airport outsourcing: ADB appointed transaction adviser",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adb",
+        "adviser",
+        "airport",
+        "appointed",
+        "islamabad",
+        "outsourcing",
+        "transaction"
+      ],
+      "source_excerpt": "Islamabad airport outsourcing: ADB appointed transaction adviser",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-airport-outsourcing-adb-appointed-transaction-adviser",
+          "published_at": "2026-12-17T10:38:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/islamabad-airport-outsourcing-adb-appointed-transaction-adviser",
+        "publisher_url": "https://arynews.tv/islamabad-airport-outsourcing-adb-appointed-transaction-adviser",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "91e4078551b7c2bcf8a049e0",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:55:35+00:00",
+      "last_update": "2026-12-17T09:55:35+00:00",
+      "event": "Sugar mills in Sindh halt crushing over Rs500/maund rate dispute",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crushing",
+        "dispute",
+        "halt",
+        "maund",
+        "mills",
+        "over",
+        "rate",
+        "rs500",
+        "sindh",
+        "sugar"
+      ],
+      "source_excerpt": "Sugar mills in Sindh halt crushing over Rs500/maund rate dispute",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sugar-mills-in-sindh-halt-crushing-over-rs500-maund-rate-dispute",
+          "published_at": "2026-12-17T09:55:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sugar-mills-in-sindh-halt-crushing-over-rs500-maund-rate-dispute",
+        "publisher_url": "https://arynews.tv/sugar-mills-in-sindh-halt-crushing-over-rs500-maund-rate-dispute",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01d45ce9ea7930505b5a17bb",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:20:46+00:00",
+      "last_update": "2026-12-17T10:20:46+00:00",
+      "event": "PTI moves NA seeking 'proof of life', whereabouts of Afridi, other leaders",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afridi",
+        "express",
+        "leaders",
+        "life",
+        "moves",
+        "other",
+        "proof",
+        "pti",
+        "seeking",
+        "the",
+        "tribune",
+        "whereabouts"
+      ],
+      "source_excerpt": "PTI moves NA seeking 'proof of life', whereabouts of Afridi, other leaders The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5",
+          "published_at": "2026-12-17T10:20:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3cf2e82997c23e40ea2a5ac4",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:16:48+00:00",
+      "last_update": "2026-12-17T09:16:48+00:00",
+      "event": "Hold your horses: A step-by-step guide to getting a learner's licence online in Sindh and Punjab",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "40s",
+        "actually",
+        "and",
+        "are",
+        "before",
+        "behind",
+        "both",
+        "bothered",
+        "can",
+        "driver",
+        "driving",
+        "first",
+        "freshly",
+        "get",
+        "getting",
+        "guide",
+        "have",
+        "hold",
+        "horses",
+        "into",
+        "itching",
+        "learner",
+        "licence",
+        "need",
+        "never",
+        "online",
+        "place",
+        "punjab",
+        "really",
+        "scenarios",
+        "sindh",
+        "step",
+        "the",
+        "turned",
+        "well",
+        "wheel",
+        "with",
+        "you",
+        "your"
+      ],
+      "source_excerpt": "Have you freshly turned 18 and are itching to get behind the wheel? Or are you well into your 40s and never really bothered with getting a driver’s licence in the first place? In both scenarios, before you can actually get a driving licence, you need to get a learner’s licence. A learner’s licence i",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051395/hold-your-horses-a-step-by-step-guide-to-getting-a-learners-licence-online-in-sindh-and-punjab",
+          "published_at": "2026-12-17T09:16:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051395/hold-your-horses-a-step-by-step-guide-to-getting-a-learners-licence-online-in-sindh-and-punjab",
+        "publisher_url": "https://www.dawn.com/news/2051395/hold-your-horses-a-step-by-step-guide-to-getting-a-learners-licence-online-in-sindh-and-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f74bafe3f84aebeafc5d2522",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:03:47+00:00",
+      "last_update": "2026-12-17T09:03:47+00:00",
+      "event": "PM Shehbaz orders PCSIR reforms to boost exports, meet international standards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boost",
+        "exports",
+        "express",
+        "international",
+        "meet",
+        "orders",
+        "pcsir",
+        "reforms",
+        "shehbaz",
+        "standards",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM Shehbaz orders PCSIR reforms to boost exports, meet international standards The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2t6LW5CdnVRNFFBZHhfUDJNMEY3enNKTy1pbDhFMlh2LTBPazJubEkxcllmRDM2RzdXREptSmZqM2lGbUNjdndoUmZhbFhnejdxZUt0VkhsbW9oYldZc3ZsNlVXY25odUFvZm9FQTNyWWlmQXhDRnJMNWZ3Y24xZkVzWEVZMWlyYnRhdjRqWlFFWEo2Y2dZZmlBRlRlWVhJQnI1cUV2d3VlQlcyN3JndUpHbVnSAbwBQVVfeXFMTzR0Ti04U2JXN2VTV3JqeXpiMVl0TkZLRmVMVHV3VnRWWTQyakhFekhCRnQzN2I2TThNc3JSbHJnTFRBb1ItR0hmdDhqNnBKUjBxMmlXQjNNNjZmbWRndi1wWDc0Q0h3aWxVY2FCdkVFWjB2dU1OdGx0bDlfRUhqbUljRlJLM3ZzOGM4bVg1RF9EOGt5cjY1VUp3bk9tekJ6b3ZQVHZUeVI5NHRDN1RDVVkza28wU19rOWtIUWc?oc=5",
+          "published_at": "2026-12-17T09:03:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2t6LW5CdnVRNFFBZHhfUDJNMEY3enNKTy1pbDhFMlh2LTBPazJubEkxcllmRDM2RzdXREptSmZqM2lGbUNjdndoUmZhbFhnejdxZUt0VkhsbW9oYldZc3ZsNlVXY25odUFvZm9FQTNyWWlmQXhDRnJMNWZ3Y24xZkVzWEVZMWlyYnRhdjRqWlFFWEo2Y2dZZmlBRlRlWVhJQnI1cUV2d3VlQlcyN3JndUpHbVnSAbwBQVVfeXFMTzR0Ti04U2JXN2VTV3JqeXpiMVl0TkZLRmVMVHV3VnRWWTQyakhFekhCRnQzN2I2TThNc3JSbHJnTFRBb1ItR0hmdDhqNnBKUjBxMmlXQjNNNjZmbWRndi1wWDc0Q0h3aWxVY2FCdkVFWjB2dU1OdGx0bDlfRUhqbUljRlJLM3ZzOGM4bVg1RF9EOGt5cjY1VUp3bk9tekJ6b3ZQVHZUeVI5NHRDN1RDVVkza28wU19rOWtIUWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cc6d38be060b9d24b1d44aca",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:32:39+00:00",
+      "last_update": "2026-12-17T08:32:39+00:00",
+      "event": "Mideast conflict headwinds key risk to Pakistan economy: IMF",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "conflict",
+        "economy",
+        "headwinds",
+        "imf",
+        "key",
+        "mideast",
+        "pakistan",
+        "risk"
+      ],
+      "source_excerpt": "Mideast conflict headwinds key risk to Pakistan economy: IMF",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mideast-conflict-headwinds-key-risk-pakistan-economy-imf",
+          "published_at": "2026-12-17T08:32:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mideast-conflict-headwinds-key-risk-pakistan-economy-imf",
+        "publisher_url": "https://arynews.tv/mideast-conflict-headwinds-key-risk-pakistan-economy-imf",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c4f6f2d793a085bb67c595a",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:27:07+00:00",
+      "last_update": "2026-12-17T08:27:07+00:00",
+      "event": "Pakistan-IMF Update: New Provinces, Taxes and Economic Reforms | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dawn",
+        "economic",
+        "english",
+        "imf",
+        "new",
+        "news",
+        "pakistan",
+        "provinces",
+        "reforms",
+        "taxes",
+        "update"
+      ],
+      "source_excerpt": "Pakistan-IMF Update: New Provinces, Taxes and Economic Reforms | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmlpRVhCMFg3WF9EaS1OVWZEdGNtMmNaSnhJd2w0X043SjEtLWZtTWFHYlZ2NWlTR3l3UFFkVFduX2lhbk0yU210dVlBX3FsOUVzWGFQYlR4bzhxNmVodEgySU81cHpNcUR4WUhpcHdFSlNacG5LZDN6clF2VldxQTY1cVkxWUktWlVvMGpUeXJ3M2hhbnBoNnVVa1RvSUJRbXhDSXJDSzQ3M0lXNzFObnh3?oc=5",
+          "published_at": "2026-12-17T08:27:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmlpRVhCMFg3WF9EaS1OVWZEdGNtMmNaSnhJd2w0X043SjEtLWZtTWFHYlZ2NWlTR3l3UFFkVFduX2lhbk0yU210dVlBX3FsOUVzWGFQYlR4bzhxNmVodEgySU81cHpNcUR4WUhpcHdFSlNacG5LZDN6clF2VldxQTY1cVkxWUktWlVvMGpUeXJ3M2hhbnBoNnVVa1RvSUJRbXhDSXJDSzQ3M0lXNzFObnh3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "53a98ec453f35c0de282a173",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T08:12:00+00:00",
+      "last_update": "2026-12-17T08:12:00+00:00",
+      "event": "Winter vacation announced for private schools, colleges in Islamabad",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afp",
+        "announced",
+        "authority",
+        "children",
+        "colleges",
+        "coming",
+        "educational",
+        "file",
+        "for",
+        "government",
+        "institutions",
+        "islamabad",
+        "notification",
+        "out",
+        "pakistan",
+        "private",
+        "regulatory",
+        "school",
+        "schools",
+        "seen",
+        "the",
+        "thursday",
+        "vacation",
+        "which",
+        "winter"
+      ],
+      "source_excerpt": "School children seen coming out of a government school in Pakistan. — AFP/File ISLAMABAD: The Private Educational Institutions Regulatory Authority on Thursday announced winter vacation for private educational institutions in Islamabad. In a notification, the authority — which...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+          "published_at": "2026-12-17T08:12:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT01hUF9HZDdPRmFGREItWXFUdHJKek9PUFRBQ2lGNk5FbzNXbFF6ak1OSFpwdmw1MnVDcW01NUQ2R1J0Ni1Ua1J2QXVqYUJkVkpDUnhtVVR6X2dGUmRfVUlCTnhfU3c3Q3F5X3hZOEZ1OXpVSl9hSk1FaDBqMFU2UDhGTnM1UzdSSGtGaC1rQkgtN09WSmkxRGJhOXlhQkExUlZV?oc=5",
+          "published_at": "2026-12-17T08:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+        "publisher_url": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "be6d88f7f881edf1ea12e689",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:21:00+00:00",
+      "last_update": "2026-12-17T10:21:00+00:00",
+      "event": "Eugenie in spotlight as inquiry continues: Charity commission offers update",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "charity",
+        "commission",
+        "continues",
+        "eugenie",
+        "geo",
+        "inquiry",
+        "news",
+        "offers",
+        "spotlight",
+        "update"
+      ],
+      "source_excerpt": "Eugenie in spotlight as inquiry continues: Charity commission offers update Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ21QbTVFdTRTWGRTQ3Y3WUlnWWhDdmtmNGcxSW4xdXpfWXBaWkNibHJIZUhIdUJzT19Pc3c2dlI4a0JXUUpZdXgtNVBDZzNRdzFmeklGUUJxZ1hIc2o4dU05Z2JfRS1jSWU1Nm80Ty1rX1ZOU192UTh5QW1qTWJLaEVaSGx1NUcxd0ZibnNPb0pnRUFRV240X1ZuU0Z2OXRhdDVfcDdpbUoxSkU?oc=5",
+          "published_at": "2026-12-17T10:21:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695429-eugenie-in-spotlight-as-inquiry-continues-charity-commission-offers-update",
+          "published_at": "2026-12-17T10:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ21QbTVFdTRTWGRTQ3Y3WUlnWWhDdmtmNGcxSW4xdXpfWXBaWkNibHJIZUhIdUJzT19Pc3c2dlI4a0JXUUpZdXgtNVBDZzNRdzFmeklGUUJxZ1hIc2o4dU05Z2JfRS1jSWU1Nm80Ty1rX1ZOU192UTh5QW1qTWJLaEVaSGx1NUcxd0ZibnNPb0pnRUFRV240X1ZuU0Z2OXRhdDVfcDdpbUoxSkU?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9a4af6e9bbe9d8837153b35",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:46:30+00:00",
+      "last_update": "2026-12-17T09:46:30+00:00",
+      "event": "State-owned oil firms pay Rs783bn in profits",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "firms",
+        "oil",
+        "owned",
+        "pay",
+        "profits",
+        "rs783bn",
+        "samaa",
+        "state"
+      ],
+      "source_excerpt": "State-owned oil firms pay Rs783bn in profits Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWE0c296QWNwVTBKS09OalozQzhaSW41SEhPR3huZFAzMGI1YXhzNGVkNGhJbVhKZ1JnVU5pemdvOEhlYmhISjBJcXRNWkhYVDlncFVHMEhWcngwUzIwaTBYRS04Y0NTWUktazU3SUhOZDZ3Q3JtNmgxdnpfa2NxUXh2LWFyUGhOMUFzWXRpd3prdWpoaTJpWUlB?oc=5",
+          "published_at": "2026-12-17T09:46:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWE0c296QWNwVTBKS09OalozQzhaSW41SEhPR3huZFAzMGI1YXhzNGVkNGhJbVhKZ1JnVU5pemdvOEhlYmhISjBJcXRNWkhYVDlncFVHMEhWcngwUzIwaTBYRS04Y0NTWUktazU3SUhOZDZ3Q3JtNmgxdnpfa2NxUXh2LWFyUGhOMUFzWXRpd3prdWpoaTJpWUlB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da150fbe1d5b7a6073ff7a64",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:22:58+00:00",
+      "last_update": "2026-12-17T09:22:58+00:00",
+      "event": "Samar Jafri gets emotional over song he calls his most personal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "emotional",
+        "gets",
+        "his",
+        "jafri",
+        "most",
+        "over",
+        "personal",
+        "samaa",
+        "samar",
+        "song"
+      ],
+      "source_excerpt": "Samar Jafri gets emotional over song he calls his most personal Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLUNfcXp6TzFmLXRKNUF5YXMzd2I3U01ZRDVBVFFOM2xRWEVid3FiMFVMeTd1RE11YkFfTFhxN3pNOGpJOVdCc054VUdRTFk4ZVkzNFJEN05MVy1rbkJxOVV0dkVZd0JONHA3WGdsdDZZRHRZNWRBM0lCa1BTM3dCQzFwcXNzTkxUNUpvY2lwN3laWG9UdHVPT3hCTQ?oc=5",
+          "published_at": "2026-12-17T09:22:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLUNfcXp6TzFmLXRKNUF5YXMzd2I3U01ZRDVBVFFOM2xRWEVid3FiMFVMeTd1RE11YkFfTFhxN3pNOGpJOVdCc054VUdRTFk4ZVkzNFJEN05MVy1rbkJxOVV0dkVZd0JONHA3WGdsdDZZRHRZNWRBM0lCa1BTM3dCQzFwcXNzTkxUNUpvY2lwN3laWG9UdHVPT3hCTQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b622b2e105e44152a15da4e6",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T11:09:17+00:00",
+      "last_update": "2026-12-17T11:09:17+00:00",
+      "event": "Marco Jansen denied NOC for PSL: Reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "denied",
+        "for",
+        "jansen",
+        "marco",
+        "noc",
+        "psl",
+        "reports",
+        "samaa"
+      ],
+      "source_excerpt": "Marco Jansen denied NOC for PSL: Reports Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0tiYlBMS3hsRnRNNHJWWHdMTkduR0F6TGI3d3AwNVJCRmN6MTNfZlBmUkc1U0xWdkthNVkxZGlSTFBaSVJzMzZKbkRJZFBRMWVMYlN5RkpobjJ6RXNaeE05bDNtdDk5LXRRTGxjSWd4S1J6SG5kaDg0d05GNVM5ekZLME5oM1JFdjR4dXhn?oc=5",
+          "published_at": "2026-12-17T11:09:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0tiYlBMS3hsRnRNNHJWWHdMTkduR0F6TGI3d3AwNVJCRmN6MTNfZlBmUkc1U0xWdkthNVkxZGlSTFBaSVJzMzZKbkRJZFBRMWVMYlN5RkpobjJ6RXNaeE05bDNtdDk5LXRRTGxjSWd4S1J6SG5kaDg0d05GNVM5ekZLME5oM1JFdjR4dXhn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bc541c357096adb78f57a940",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T09:41:06+00:00",
+      "last_update": "2026-12-17T09:41:06+00:00",
+      "event": "Philippine Senate convicts Sara Duterte, removes her as vice president",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "convicts",
+        "duterte",
+        "her",
+        "philippine",
+        "president",
+        "removes",
+        "samaa",
+        "sara",
+        "senate",
+        "vice"
+      ],
+      "source_excerpt": "Philippine Senate convicts Sara Duterte, removes her as vice president Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalJ5dDd0dDAzUU1sX0prZUJDUEFkT2dKelEyM204ZmhIWnhUWElVWmRhWWhrcWxVVm9IZk9DUmJLeXp0MFM3RlllQl90Z2pzYklXQ2k2WHBuTEE4SW9wbUs4R19IR2tkSFpKZHd3X1M2X3d5dUs5dkp4SmUtVURmd1dSUTcyeU9INkx3UW9OOXBFakJJTjNqSHpwcUswQlg5Vkh3?oc=5",
+          "published_at": "2026-12-17T09:41:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalJ5dDd0dDAzUU1sX0prZUJDUEFkT2dKelEyM204ZmhIWnhUWElVWmRhWWhrcWxVVm9IZk9DUmJLeXp0MFM3RlllQl90Z2pzYklXQ2k2WHBuTEE4SW9wbUs4R19IR2tkSFpKZHd3X1M2X3d5dUs5dkp4SmUtVURmd1dSUTcyeU9INkx3UW9OOXBFakJJTjNqSHpwcUswQlg5Vkh3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "492bd547ebd93713fcec49bf",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:26:42+00:00",
+      "last_update": "2026-12-17T10:26:42+00:00",
+      "event": "Iran, Iraq discuss latest regional developments",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "developments",
+        "discuss",
+        "iran",
+        "iraq",
+        "latest",
+        "regional"
+      ],
+      "source_excerpt": "Iran, Iraq discuss latest regional developments Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3kzY04zT1lPZ2s5RUtiZXhlZUR3dlhKZ2l3Mk4zM0xqeWNtN0tDLTctY2EzUXE1azhiUWJncGNIdktDQVN6SGQ1SkVFNUNuanVkNngzUFVHS25CTmt4WUY1REs5dVdnRDdVenZGQi1LUl9XZmFkNmJtTlBqajBST3ZiYmNIa1E?oc=5",
+          "published_at": "2026-12-17T10:26:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3kzY04zT1lPZ2s5RUtiZXhlZUR3dlhKZ2l3Mk4zM0xqeWNtN0tDLTctY2EzUXE1azhiUWJncGNIdktDQVN6SGQ1SkVFNUNuanVkNngzUFVHS25CTmt4WUY1REs5dVdnRDdVenZGQi1LUl9XZmFkNmJtTlBqajBST3ZiYmNIa1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d4f2fc081806aba333f92cf",
+      "remembered_at": "2026-12-17T11:18:42.759355+00:00",
+      "event_date": "2026-12-17T10:21:00+00:00",
+      "last_update": "2026-12-17T10:21:00+00:00",
+      "event": "Prince William, Kate Middleton’s Christmas traditions leak by Anmer Hall spy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anmer",
+        "christmas",
+        "hall",
+        "international",
+        "kate",
+        "leak",
+        "middleton",
+        "news",
+        "prince",
+        "spy",
+        "the",
+        "traditions",
+        "william"
+      ],
+      "source_excerpt": "Prince William, Kate Middleton’s Christmas traditions leak by Anmer Hall spy The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGtDVEk3NkRnUG1ZVUNqSnFSTG5DSmZTQjBJdnBlX3RUajVaRTI4RDhDSXE3R0F3TkJNS2NJMmh0RWlrb05sa0VhMTJKOUhJN3YyR21aXzBPaXJCVTV5RTczOTRHUXcydWF4RkNQXzhaVnYyLWhoN0t5b1VIUl80MERKeFFxd3FacHdLNlU2S1lPc0lNLXBTZ2N1QktVRmQ2N1FLcVpVbWlsWXQ4THhEeEd4QjLSAbQBQVVfeXFMT3RrQ1RJNzZEZ1BtWVVDakpxUkxuQ0pmU0IwSXZwZV90VGo1WkUyOEQ4Q0lxN0dBd05CTUtjSTJodEVpa29ObGtFYTEySjlISTd2MkdtWl8wT2lyQlU1eUU3Mzk0R1F3MnVheEZDUF84WlZ2Mi1oaDdLeW9VSFJfNDBESnhRcXdxWnB3SzZVNktZT3NJTS1wU2djdUJLVUZkNjdRS3FaVW1pbFl0OEx4RHhHeEIy?oc=5",
+          "published_at": "2026-12-17T10:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGtDVEk3NkRnUG1ZVUNqSnFSTG5DSmZTQjBJdnBlX3RUajVaRTI4RDhDSXE3R0F3TkJNS2NJMmh0RWlrb05sa0VhMTJKOUhJN3YyR21aXzBPaXJCVTV5RTczOTRHUXcydWF4RkNQXzhaVnYyLWhoN0t5b1VIUl80MERKeFFxd3FacHdLNlU2S1lPc0lNLXBTZ2N1QktVRmQ2N1FLcVpVbWlsWXQ4THhEeEd4QjLSAbQBQVVfeXFMT3RrQ1RJNzZEZ1BtWVVDakpxUkxuQ0pmU0IwSXZwZV90VGo1WkUyOEQ4Q0lxN0dBd05CTUtjSTJodEVpa29ObGtFYTEySjlISTd2MkdtWl8wT2lyQlU1eUU3Mzk0R1F3MnVheEZDUF84WlZ2Mi1oaDdLeW9VSFJfNDBESnhRcXdxWnB3SzZVNktZT3NJTS1wU2djdUJLVUZkNjdRS3FaVW1pbFl0OEx4RHhHeEIy?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-17T04:50:54.871401+00:00"
+  "updated_at": "2026-12-17T11:18:42.759355+00:00"
 }
