@@ -266233,7 +266233,1438 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15e7255e6cd2a5976aa1eb67",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-16T21:23:32+00:00",
+      "last_update": "2026-12-17T03:34:12+00:00",
+      "event": "US envoys in Belarus for Ukraine-Russia POW swap",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "belarus",
+        "dawn",
+        "envoys",
+        "for",
+        "pow",
+        "russia",
+        "swap",
+        "ukraine"
+      ],
+      "source_excerpt": "US envoys in Belarus for Ukraine-Russia POW swap Dawn",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUFUYm90bVR1bldSRmRTazJfSXhsUEhrX3ZvZVg2dExHMVZtOVBEZ0pYemJDcHdyR0UwYnY3R0pzSkk5bUE0Vll1Sm1zUmZNWnVLUE1tRFhJRUx1d09UQzYyc3VsdWRNbXctM1I4X0NnS2hfLUJfcS01T3NsWWNWV0d0V09vQmFDMU45U3pwR2otN0E3V2pYLXR2Y2xROUxFOVZ2anowdVA?oc=5",
+          "published_at": "2026-12-16T21:23:32+00:00"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ2wxTC1SRVQ2Q2RyTG9QMHo5Qkh5MmJpSGctd1I5WWhMcUlEVGhOdVNqMDF0YkxEVjlqWmpibFJTYzU1QlpkSDZWQ3JaTm1xREZuTUFxNHprYWMzTkZLY2cxemR6WFJuRUVMeENIUjZobU1iSXNRNW8xSldjd09TYURZWldXeElZMXlJSDU2ZndqQW1ySHQtazNycE5SdDcxVVFzaDVPYndLTG01OUwwZG5TRlE4VU5IMm9MVXN3cWtrQWIzalB2bVViMkVWWU16UWUxaDNVSQ?oc=5",
+          "published_at": "2026-12-16T21:35:42+00:00"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
+          "published_at": "2026-12-16T21:51:03+00:00"
+        },
+        {
+          "name": "chinadailyhk",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90Q2ZCTWpWZjh6WEEwUi1BbUF4b0pWeVdKcVljRWxOSXY0blV0dk9FamJMOHhVZVpuZ2dOUVlhREI5VktkU3VDRTlIZVM5dXZ4dHJHVUp5LXk?oc=5",
+          "published_at": "2026-12-17T02:38:04+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5",
+          "published_at": "2026-12-17T03:34:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff3d7ee9609b4af0aaddfc2d",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:57:04+00:00",
+      "last_update": "2026-12-17T02:56:09+00:00",
+      "event": "Maryam inaugurates Pera body cam project",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "body",
+        "cam",
+        "dawn",
+        "inaugurates",
+        "maryam",
+        "pera",
+        "project"
+      ],
+      "source_excerpt": "Maryam inaugurates Pera body cam project Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5",
+          "published_at": "2026-12-17T01:57:04+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051809/punjab-cm-maryam-inaugurates-pera-body-cam-project",
+          "published_at": "2026-12-17T02:56:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4de578e410060c27b1b51041",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T03:09:36+00:00",
+      "last_update": "2026-12-17T04:05:01+00:00",
+      "event": "Ex-LHC judge Raheel Kamran urges JCP to introduce recusal rules",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amending",
+        "any",
+        "appoints",
+        "before",
+        "body",
+        "commission",
+        "conflict",
+        "constitutional",
+        "court",
+        "disclose",
+        "each",
+        "former",
+        "has",
+        "high",
+        "interest",
+        "introduce",
+        "islamabad",
+        "its",
+        "jcp",
+        "judge",
+        "judges",
+        "judicial",
+        "judiciary",
+        "kamran",
+        "lahore",
+        "lhc",
+        "members",
+        "pakistan",
+        "raheel",
+        "recusal",
+        "representation",
+        "require",
+        "rules",
+        "suggested",
+        "superior",
+        "that",
+        "the",
+        "urges"
+      ],
+      "source_excerpt": "ISLAMABAD: A former Lahore High Court judge has suggested, in a representation to the Judicial Commission of Pakistan (JCP) — a constitutional body that appoints judges to the superior judiciary — amending the commission’s rules to require its members to disclose any conflict of interest before each",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules",
+          "published_at": "2026-12-17T03:09:36+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdno1cWVOVlI0MDg3RE1HVWpZbHZTMVNsOUtLSmwzNVVCeXRQXzFQWnBWTFBrSndFaHZac3gtYVl1b0k0OF9oanF6SE9FYmtGcXcxaVBTZ3BBZkZyelJRWnktaUVsUWNiNUVpWWR3RlFvWlR1bjZqN0JQM3NGMG9WQ1MtWXJkUjlHNDBMVHdubTVDdGlCN0FibDFIV0F1UQ?oc=5",
+          "published_at": "2026-12-17T03:09:36+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSndvTG1rMFRlSUtiRzBtUTZOSUZyWHJaZU5Oemo5dGc0ZmRuT2xtUk1VZ3dzb05rOVNITFJaRVgyQ2pPQVMyZDBWT2QwOUYzMkFlX2tDT09ad2dDQ3lVdTA2UU1IN0FqS0o5RVhsSUZFZjBOeVdrb1ZReEEyVFRCTEVGMjdpbmloTzktQUkyWdIBlwFBVV95cUxQYTJDanhkUnNoQjBST2dZczlWMlBlNmtYWmxEME9WM3V2UFZnUXNEVDFUc0xpZktUSXZIdlVnQWpxcjNnZk8xOEMxVklfZmxLYndSaFN5S083bkZLU0NETk9BVlhMMGhoSVkzN3h5MmN1U1cyYjJZRXdRQ0VwcDE4Z29KaGVmREt0Y2JFTjhvdkVFaWpMU2tJ?oc=5",
+          "published_at": "2026-12-17T04:05:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules",
+        "publisher_url": "https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ec8fe53a69b91206fd96cb4",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:57:04+00:00",
+      "last_update": "2026-12-17T03:23:06+00:00",
+      "event": "IMF says no talks with govt on new provinces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "govt",
+        "imf",
+        "new",
+        "provinces",
+        "says",
+        "talks",
+        "with"
+      ],
+      "source_excerpt": "IMF says no talks with govt on new provinces Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5",
+          "published_at": "2026-12-17T01:57:04+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdi1MeGk5dTlmRXFJNmNuMDJtTGtkeUY1eGpNT1hmMTYtd1l3Tm01U0ZmYkJGSHgwckhnU1ZCR1p0SS1kel9BeE1IajM4QXg2YTdUQkxhcjl0MkV0Ukh5bU9hSjd5dnFUVV9Jak9IRnVmVkdISnk3NllSejNUd1FocUhiakZwNUNuQ0VZUUNlTXVOODN3RVBZT2dpd29idG1DQmFXSEFLOUFGYXN3dlhiYTV4Y2hIeFNFMEdPbDJBalFtQk1RUVRsM1padW5MZw?oc=5",
+          "published_at": "2026-12-17T03:23:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e8a8e4e38938efc458c1c02",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:56:53+00:00",
+      "last_update": "2026-12-17T02:58:38+00:00",
+      "event": "JS Bank eyes Islamic banking",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bank",
+        "banking",
+        "dawn",
+        "eyes",
+        "islamic"
+      ],
+      "source_excerpt": "JS Bank eyes Islamic banking Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5",
+          "published_at": "2026-12-17T01:56:53+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051830/js-bank-gets-approval-to-begin-islamic-banking-operations",
+          "published_at": "2026-12-17T02:58:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2cff2d60508e222addf81f04",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:13:42+00:00",
+      "last_update": "2026-12-17T04:46:17+00:00",
+      "event": "New environment policy in the works",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "environment",
+        "new",
+        "policy",
+        "the",
+        "works"
+      ],
+      "source_excerpt": "New environment policy in the works Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbGw0LUdiV0EzQ3JBaWpwc2FLdXVqZS1QOTVWU3NrUS0wbExKY0otSWZTVVBTM1ZHWU1KWlBDS0xheFNyX012RWt6aXQ0N1RmbzNsRUtzR1p3V2RPZDNhdDdzdkFTelM2Zm12VURmcVJSMHhjMHZYcg?oc=5",
+          "published_at": "2026-12-17T02:13:42+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051710/new-khyber-pakhtunkhwa-environment-policy-in-the-works",
+          "published_at": "2026-12-17T04:46:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbGw0LUdiV0EzQ3JBaWpwc2FLdXVqZS1QOTVWU3NrUS0wbExKY0otSWZTVVBTM1ZHWU1KWlBDS0xheFNyX012RWt6aXQ0N1RmbzNsRUtzR1p3V2RPZDNhdDdzdkFTelM2Zm12VURmcVJSMHhjMHZYcg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "adbcd2eb3daaedeafb475149",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:57:04+00:00",
+      "last_update": "2026-12-17T03:38:49+00:00",
+      "event": "11 terrorists killed in N. Waziristan: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "ispr",
+        "killed",
+        "terrorists",
+        "waziristan"
+      ],
+      "source_excerpt": "11 terrorists killed in N. Waziristan: ISPR Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR213LTAxd2E1cVA2NUxaeUZfOWJ4VS01T1hodjdKSWNZTC1YS2ljRk44NnR3SUdjeklFUVRpWFo5TG9Fc2NkT3lfelJaMXVqWU1OdGZ0azZWbWZhb2dVM2ZUdXVxRW5jVTZ5cjZhWm1kQlNoYlBDRkx6eV9ZLXE2Vg?oc=5",
+          "published_at": "2026-12-17T01:57:04+00:00"
+        },
+        {
+          "name": "The Nation",
+          "url": "https://www.nation.com.pk/17-Dec-2026/security-forces-kill-11-terrorists-north-waziristan-ibo-ispr",
+          "published_at": "2026-12-17T03:38:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR213LTAxd2E1cVA2NUxaeUZfOWJ4VS01T1hodjdKSWNZTC1YS2ljRk44NnR3SUdjeklFUVRpWFo5TG9Fc2NkT3lfelJaMXVqWU1OdGZ0azZWbWZhb2dVM2ZUdXVxRW5jVTZ5cjZhWm1kQlNoYlBDRkx6eV9ZLXE2Vg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "487552faa7abeb93cb28f46d",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:13:28+00:00",
+      "last_update": "2026-12-17T03:46:22+00:00",
+      "event": "Climate change exposing Pakistan to serious water shortages, flood risks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "change",
+        "climate",
+        "dawn",
+        "exposing",
+        "flood",
+        "pakistan",
+        "risks",
+        "serious",
+        "shortages",
+        "water"
+      ],
+      "source_excerpt": "Climate change exposing Pakistan to serious water shortages, flood risks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFlZaU1lRThHMHlueTNaZWgxQWJYNkd2eXZkV0YzSG1XUTlfeWJXLXZpbGhXLVFNSkdSc2dveTVaQ2NBYjlpdl9UbXlPTXZzX2o2Tl8tWmF5NmJFMnNrZ1lrdzZCX09EUjJKc1VrYnZCYnl0VWx4a19WMDlOTm9KS2xMR1NBWk01d0poODJXQ0VTME9uYUd0eGVObGh0ZVlSenc3WVpqVVI?oc=5",
+          "published_at": "2026-12-17T02:13:28+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051838/climate-change-exposing-pakistan-to-serious-water-shortages-flood-risks-report",
+          "published_at": "2026-12-17T03:46:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFlZaU1lRThHMHlueTNaZWgxQWJYNkd2eXZkV0YzSG1XUTlfeWJXLXZpbGhXLVFNSkdSc2dveTVaQ2NBYjlpdl9UbXlPTXZzX2o2Tl8tWmF5NmJFMnNrZ1lrdzZCX09EUjJKc1VrYnZCYnl0VWx4a19WMDlOTm9KS2xMR1NBWk01d0poODJXQ0VTME9uYUd0eGVObGh0ZVlSenc3WVpqVVI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9e8de15572ec75b80de4904a",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:59:21+00:00",
+      "last_update": "2026-12-17T04:42:21+00:00",
+      "event": "PTI warns rulers against repeating 1971 mistakes",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1971",
+        "against",
+        "dawn",
+        "mistakes",
+        "pti",
+        "repeating",
+        "rulers",
+        "warns"
+      ],
+      "source_excerpt": "PTI warns rulers against repeating 1971 mistakes Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFVha2kxZ0twZlI2VjVIamh3ZmVxWWVycjBteGQ1SG9FUTV6eWpXTHh6cF9LUFR5Wm5UbGpDeXZ6aGFQcDlWZzRFTFR3bjBhWkF3VnRIY0RBSmptYXBLLTBGZEk0UXhZX2ZZbVd3TkFaMVBVcjA3c2MtOEJuaHF2Mml6QmZQMFh4d2c?oc=5",
+          "published_at": "2026-12-17T01:59:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051802/pti-warns-rulers-against-repeating-1971-mistakes",
+          "published_at": "2026-12-17T04:42:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFVha2kxZ0twZlI2VjVIamh3ZmVxWWVycjBteGQ1SG9FUTV6eWpXTHh6cF9LUFR5Wm5UbGpDeXZ6aGFQcDlWZzRFTFR3bjBhWkF3VnRIY0RBSmptYXBLLTBGZEk0UXhZX2ZZbVd3TkFaMVBVcjA3c2MtOEJuaHF2Mml6QmZQMFh4d2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f36facf617ac2d6661f85da",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T03:28:16+00:00",
+      "last_update": "2026-12-17T04:11:00+00:00",
+      "event": "Ukraine's Zelensky says willing to step down if Russia ends war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "down",
+        "ends",
+        "russia",
+        "says",
+        "step",
+        "ukraine",
+        "war",
+        "willing",
+        "zelensky"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051835/ukraines-zelensky-says-willing-to-step-down-if-russia-ends-war",
+          "published_at": "2026-12-17T03:28:16+00:00"
+        },
+        {
+          "name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LQWF1eXd0M2ZDc3ZDUkJfeE15VzdoRG04RWMxZ1JwYnk5TkhEbE56X0NjdDJybWc2aDFmS0t4VEZSWmlTVGJNV1hLeHVUYThzMVNIdUl2dzR6OXF6M3pF?oc=5",
+          "published_at": "2026-12-17T04:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051835/ukraines-zelensky-says-willing-to-step-down-if-russia-ends-war",
+        "publisher_url": "https://www.dawn.com/news/2051835/ukraines-zelensky-says-willing-to-step-down-if-russia-ends-war",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d72b1ce8610f4e267fb61d9",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:13:42+00:00",
+      "last_update": "2026-12-17T04:43:26+00:00",
+      "event": "Employees close hospital in South Waziristan over unpaid salaries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "close",
+        "dawn",
+        "employees",
+        "hospital",
+        "over",
+        "salaries",
+        "south",
+        "unpaid",
+        "waziristan"
+      ],
+      "source_excerpt": "Employees close hospital in South Waziristan over unpaid salaries Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVpyUnhPenRjZ2xKcjk5R2syMVdCakFpM2Y3SWpaX0dieUlQS2ZuRzFPclZSd2p6a1g0ekdOLVNmdjNiMnRXU0t6aTJ6ZUJYbFV2YUo4NFdmb2poNHBOSE1OcXNWUmdmRDVwcnN2TFM3QU1Eai1mUkwzeUNNaGhfcGs5VVpyR2Q1bm9XTXRYYnkzeFNpek1sMU5ON2xaNFpL?oc=5",
+          "published_at": "2026-12-17T02:13:42+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051708/employees-close-hospital-in-south-waziristan-over-unpaid-salaries",
+          "published_at": "2026-12-17T04:43:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVpyUnhPenRjZ2xKcjk5R2syMVdCakFpM2Y3SWpaX0dieUlQS2ZuRzFPclZSd2p6a1g0ekdOLVNmdjNiMnRXU0t6aTJ6ZUJYbFV2YUo4NFdmb2poNHBOSE1OcXNWUmdmRDVwcnN2TFM3QU1Eai1mUkwzeUNNaGhfcGs5VVpyR2Q1bm9XTXRYYnkzeFNpek1sMU5ON2xaNFpL?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d79abed114df034ae7f7ab3c",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:59:21+00:00",
+      "last_update": "2026-12-17T04:43:23+00:00",
+      "event": "AJK cabinet okays e-buses purchase",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "buses",
+        "cabinet",
+        "dawn",
+        "okays",
+        "purchase"
+      ],
+      "source_excerpt": "AJK cabinet okays e-buses purchase Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UM1cxQzdFaVkyNWRjalJCRUZEekduakZfWGs1OFRJb2RvU09sdHVfZnFkZDdHVno4ZFdCMWFwOF9veDNtd0NhMEczQm55UE5wYXlzQ0pVTnRMTGxBUkc3bUVia2F0M1hsZXpMTFVCTUVaLXcwNTRN?oc=5",
+          "published_at": "2026-12-17T01:59:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051800/ajk-cabinet-okays-e-buses-purchase",
+          "published_at": "2026-12-17T04:43:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UM1cxQzdFaVkyNWRjalJCRUZEekduakZfWGs1OFRJb2RvU09sdHVfZnFkZDdHVno4ZFdCMWFwOF9veDNtd0NhMEczQm55UE5wYXlzQ0pVTnRMTGxBUkc3bUVia2F0M1hsZXpMTFVCTUVaLXcwNTRN?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cd7ca96c1b6ff3b6dcecc976",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:59:21+00:00",
+      "last_update": "2026-12-17T04:39:12+00:00",
+      "event": "Seven houses gutted in fire",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fire",
+        "gutted",
+        "houses",
+        "seven"
+      ],
+      "source_excerpt": "Seven houses gutted in fire Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YaGxvdGM0NUVWdDJyZ0JaU0k5UUMxNXFNbWYzMlBVQUxVVWNFT0hBQmR1bTh6Nmp3cm14RGYzRGh0dzNtakVnRGJWUndfTUx3bWdLZkMzNHlxVUVSeS1oWlAyRXFSUGR3S1g0OGZ3?oc=5",
+          "published_at": "2026-12-17T01:59:21+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051796/seven-houses-gutted-in-fire-in-nasirabad",
+          "published_at": "2026-12-17T04:39:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YaGxvdGM0NUVWdDJyZ0JaU0k5UUMxNXFNbWYzMlBVQUxVVWNFT0hBQmR1bTh6Nmp3cm14RGYzRGh0dzNtakVnRGJWUndfTUx3bWdLZkMzNHlxVUVSeS1oWlAyRXFSUGR3S1g0OGZ3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1fa8f1439ccf80e9bcab2f4b",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:02:33+00:00",
+      "last_update": "2026-12-17T04:14:45+00:00",
+      "event": "JUI women protest against leaders’ arrest",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "arrest",
+        "dawn",
+        "jui",
+        "leaders",
+        "protest",
+        "women"
+      ],
+      "source_excerpt": "JUI women protest against leaders’ arrest Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QRlExemNJbkVxVXJjTXRWX21rblZuWmg0QVBXcktKaVZPdWZUcnAxYlFHd21iaHA4QllHNHhfR1Q3YWNoSXpvLWhtZkttcUtNR2NBYmZQNllOOEhLQzVVbkRHZU1pRzEyVkRLeTZKLTJtbDRCUFRGb3VKcENTS3M?oc=5",
+          "published_at": "2026-12-17T02:02:33+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051741/jui-women-protest-in-sukkur-against-leaders-arrest",
+          "published_at": "2026-12-17T04:14:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QRlExemNJbkVxVXJjTXRWX21rblZuWmg0QVBXcktKaVZPdWZUcnAxYlFHd21iaHA4QllHNHhfR1Q3YWNoSXpvLWhtZkttcUtNR2NBYmZQNllOOEhLQzVVbkRHZU1pRzEyVkRLeTZKLTJtbDRCUFRGb3VKcENTS3M?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a6f42dc3fce78f748fc1168b",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T03:30:13+00:00",
+      "last_update": "2026-12-17T03:30:23+00:00",
+      "event": "341 journalists imprisoned this year: CPJ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "341",
+        "cpj",
+        "dawn",
+        "imprisoned",
+        "journalists",
+        "this",
+        "year"
+      ],
+      "source_excerpt": "341 journalists imprisoned this year: CPJ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Da2psLUl3R3JtSHRVYXRqYWJMYkZNa1ZyYVRmTXpiTzBlSy1LRVJEdXdrVWNNLW1xLWdnWE1WaTJhaDhMODhPZ0YwWTBTeW1yUGEtTS1lQng4amtGdERZaGxMUU5CVUhIRk5ZYU1YWm9rZzRrcGRsMzcweExQc0k?oc=5",
+          "published_at": "2026-12-17T03:30:13+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051836/341-journalists-imprisoned-globally-this-year-cpj",
+          "published_at": "2026-12-17T03:30:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Da2psLUl3R3JtSHRVYXRqYWJMYkZNa1ZyYVRmTXpiTzBlSy1LRVJEdXdrVWNNLW1xLWdnWE1WaTJhaDhMODhPZ0YwWTBTeW1yUGEtTS1lQng4amtGdERZaGxMUU5CVUhIRk5ZYU1YWm9rZzRrcGRsMzcweExQc0k?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8132b8b51b8fc95c05bdad37",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T03:09:31+00:00",
+      "last_update": "2026-12-17T03:09:31+00:00",
+      "event": "Sindh, World Bank discuss $1.6b water security framework",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bank",
+        "discuss",
+        "express",
+        "framework",
+        "security",
+        "sindh",
+        "the",
+        "tribune",
+        "water",
+        "world"
+      ],
+      "source_excerpt": "Sindh, World Bank discuss $1.6b water security framework The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDV3Q2YtRWM2Y1VaaUJrUWZUMlNEdHA2ejN0d2swVkd0V2hoSFE4d1dMNHJzVm5fdnpPT2hxOEk4TkxZdnc4OEY1QV9rRDU2TWc0cFpTbldURHk5UllUNG9NeDBSNWRVaUVIdnIyVzlJSGZ3UWg1RUJZOTFxaVB5bEdrVFFaRFVvVjFGYmVhekJwOGhx0gGcAUFVX3lxTE80c1NWWUpCYVliaE9xM3pKaFJzS0piWE82RGFsRzlzRnllYU9sVkp6b2syYzJRUkVHZXNuUzZGUml2dnBockphd2UyMHkwSE9ka3hJSGYxQ0FLUkM4SnJVVDlRSlI5X19IX2d4T2x5T0RHOW1ia2twZlhUcEhLN2pvQzdGQTZBSEdsLXlyb3IxMV9rdkZ6cGlKTmF2Sg?oc=5",
+          "published_at": "2026-12-17T03:09:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDV3Q2YtRWM2Y1VaaUJrUWZUMlNEdHA2ejN0d2swVkd0V2hoSFE4d1dMNHJzVm5fdnpPT2hxOEk4TkxZdnc4OEY1QV9rRDU2TWc0cFpTbldURHk5UllUNG9NeDBSNWRVaUVIdnIyVzlJSGZ3UWg1RUJZOTFxaVB5bEdrVFFaRFVvVjFGYmVhekJwOGhx0gGcAUFVX3lxTE80c1NWWUpCYVliaE9xM3pKaFJzS0piWE82RGFsRzlzRnllYU9sVkp6b2syYzJRUkVHZXNuUzZGUml2dnBockphd2UyMHkwSE9ka3hJSGYxQ0FLUkM4SnJVVDlRSlI5X19IX2d4T2x5T0RHOW1ia2twZlhUcEhLN2pvQzdGQTZBSEdsLXlyb3IxMV9rdkZ6cGlKTmF2Sg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b07886e54ffed32db91bf5d8",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T04:37:51+00:00",
+      "last_update": "2026-12-17T04:37:51+00:00",
+      "event": "Balochistan Assembly protests persistent gas loadshedding, low pressure in Quetta, other cities",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assembly",
+        "balochistan",
+        "cities",
+        "gas",
+        "loadshedding",
+        "low",
+        "other",
+        "persistent",
+        "pressure",
+        "protests",
+        "quetta"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051842/balochistan-assembly-protests-persistent-gas-loadshedding-low-pressure-in-quetta-other-cities",
+          "published_at": "2026-12-17T04:37:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051842/balochistan-assembly-protests-persistent-gas-loadshedding-low-pressure-in-quetta-other-cities",
+        "publisher_url": "https://www.dawn.com/news/2051842/balochistan-assembly-protests-persistent-gas-loadshedding-low-pressure-in-quetta-other-cities",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61d0260a49078c6af09ce544",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T04:48:00+00:00",
+      "last_update": "2026-12-17T04:48:00+00:00",
+      "event": "Peshawar High Court upholds sales tax on medical, allied fields",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2022",
+        "act",
+        "ali",
+        "allied",
+        "and",
+        "arshad",
+        "babar",
+        "bench",
+        "consisting",
+        "court",
+        "dental",
+        "fields",
+        "filed",
+        "has",
+        "health",
+        "high",
+        "identical",
+        "imposing",
+        "justice",
+        "khyber",
+        "medical",
+        "pakhtunkhwa",
+        "peshawar",
+        "petitions",
+        "provision",
+        "rejected",
+        "relevant",
+        "sales",
+        "sattar",
+        "services",
+        "syed",
+        "tax",
+        "the",
+        "two",
+        "upheld",
+        "upholds"
+      ],
+      "source_excerpt": "PESHAWAR: The Peshawar High Court has upheld the relevant provision of the Khyber Pakhtunkhwa Sales Tax on Services Act, 2022, imposing sales tax on medical, dental and allied health fields. A bench consisting of Justice Syed Arshad Ali and Justice Babar Sattar rejected two identical petitions filed",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051711/peshawar-high-court-upholds-sales-tax-on-medical-allied-fields",
+          "published_at": "2026-12-17T04:48:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051711/peshawar-high-court-upholds-sales-tax-on-medical-allied-fields",
+        "publisher_url": "https://www.dawn.com/news/2051711/peshawar-high-court-upholds-sales-tax-on-medical-allied-fields",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c15af2d2791bdf2e7e354274",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T04:16:47+00:00",
+      "last_update": "2026-12-17T04:16:47+00:00",
+      "event": "Karachi street criminal jailed for seven years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "additional",
+        "ahmed",
+        "and",
+        "attempting",
+        "counts",
+        "court",
+        "criminal",
+        "district",
+        "for",
+        "found",
+        "guilty",
+        "him",
+        "injuring",
+        "iqbal",
+        "jailed",
+        "javed",
+        "judge",
+        "karachi",
+        "malik",
+        "malir",
+        "masood",
+        "mugger",
+        "priso",
+        "prison",
+        "rob",
+        "sentenced",
+        "sessions",
+        "seven",
+        "shopkeeper",
+        "street",
+        "total",
+        "two",
+        "wednesday",
+        "years"
+      ],
+      "source_excerpt": "KARACHI: A sessions court on Wednesday sentenced a mugger to a total of seven years in prison for attempting to rob and injuring a shopkeeper. Additional District and Sessions Judge (Malir) Javed Iqbal Malik found Masood Ahmed guilty on two counts and sentenced him to a total of seven years in priso",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051743/karachi-street-criminal-jailed-for-seven-years",
+          "published_at": "2026-12-17T04:16:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051743/karachi-street-criminal-jailed-for-seven-years",
+        "publisher_url": "https://www.dawn.com/news/2051743/karachi-street-criminal-jailed-for-seven-years",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ad747d16aaed056a35c0f2de",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T04:37:41+00:00",
+      "last_update": "2026-12-17T04:37:41+00:00",
+      "event": "Suspect killed, another injured in police encounters in Rawalpindi, Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "against",
+        "another",
+        "arrested",
+        "cities",
+        "crackdown",
+        "crimina",
+        "encounters",
+        "five",
+        "injured",
+        "islamabad",
+        "killed",
+        "least",
+        "list",
+        "one",
+        "others",
+        "police",
+        "rawalpindi",
+        "said",
+        "separate",
+        "sources",
+        "spokesperson",
+        "suspect",
+        "the",
+        "twin",
+        "wanted",
+        "was",
+        "were",
+        "while"
+      ],
+      "source_excerpt": "RAWALPINDI: At least one suspect was killed while another was injured in separate police encounters in twin cities, police sources said. In Rawalpindi, one suspect on the police wanted list was killed, while five others were arrested. According to a police spokesperson, the crackdown against crimina",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051697/suspect-killed-another-injured-in-police-encounters-in-rawalpindi-islamabad",
+          "published_at": "2026-12-17T04:37:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051697/suspect-killed-another-injured-in-police-encounters-in-rawalpindi-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2051697/suspect-killed-another-injured-in-police-encounters-in-rawalpindi-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e8f0a1c91e67939c3d6ee85",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T04:03:00+00:00",
+      "last_update": "2026-12-17T04:03:00+00:00",
+      "event": "Choking Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "341",
+        "702",
+        "balochistan",
+        "camp",
+        "chagai",
+        "choking",
+        "company",
+        "copper",
+        "december",
+        "diq",
+        "district",
+        "file",
+        "foreigners",
+        "gold",
+        "inside",
+        "mining",
+        "night",
+        "our",
+        "pakistan",
+        "people",
+        "photo",
+        "project",
+        "reko",
+        "security",
+        "shows",
+        "site",
+        "tethyan",
+        "the",
+        "them",
+        "time",
+        "undated",
+        "were"
+      ],
+      "source_excerpt": "An undated file photo shows the Reko Diq copper-gold mining project site in Chagai district, Balochistan, Pakistan. — Tethyan Copper Company/File On the night of December 4, 1,702 people were inside the Reko Diq camp in Chagai, 341 of them foreigners. By the time our security...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695384-choking-pakistan",
+          "published_at": "2026-12-17T04:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695384-choking-pakistan",
+        "publisher_url": "https://www.geo.tv/latest/695384-choking-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83a36cfe380984d80ccfaeef",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T03:39:44+00:00",
+      "last_update": "2026-12-17T03:39:44+00:00",
+      "event": "Karachi man walks into police station, confesses to 23-year-old murder",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "confesses",
+        "into",
+        "karachi",
+        "man",
+        "murder",
+        "old",
+        "police",
+        "station",
+        "walks",
+        "year"
+      ],
+      "source_excerpt": "Karachi man walks into police station, confesses to 23-year-old murder",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-man-walks-into-police-station-confesses-to-23-year-old-murder",
+          "published_at": "2026-12-17T03:39:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-man-walks-into-police-station-confesses-to-23-year-old-murder",
+        "publisher_url": "https://arynews.tv/karachi-man-walks-into-police-station-confesses-to-23-year-old-murder",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b40ec3ef7dd99e18e136b2aa",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:14:00+00:00",
+      "last_update": "2026-12-17T02:14:00+00:00",
+      "event": "AJK plans new initiatives for women’s welfare, empowerment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "dawn",
+        "empowerment",
+        "for",
+        "initiatives",
+        "new",
+        "plans",
+        "welfare",
+        "women"
+      ],
+      "source_excerpt": "AJK plans new initiatives for women’s welfare, empowerment Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPallfQ0pIaXRwOERyREpiOEpwQ2hPdjd6eFU3WHMwMC1sV2xzWHVKNWlRVEZoeVRwMk9Wa21IMHB0RW5qUktYbkpPWGFBcmh0akNGc09iX2pET2RtTkUzd0F1bDRTaTJkRG16eE00OUZjdVlDclE3RF8wcFVQcGR6REI4eGg1ajlaNFpXX1B0LUdmZmpw?oc=5",
+          "published_at": "2026-12-17T02:14:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051701/ajk-plans-new-initiatives-for-womens-welfare-empowerment",
+          "published_at": "2026-12-17T02:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPallfQ0pIaXRwOERyREpiOEpwQ2hPdjd6eFU3WHMwMC1sV2xzWHVKNWlRVEZoeVRwMk9Wa21IMHB0RW5qUktYbkpPWGFBcmh0akNGc09iX2pET2RtTkUzd0F1bDRTaTJkRG16eE00OUZjdVlDclE3RF8wcFVQcGR6REI4eGg1ajlaNFpXX1B0LUdmZmpw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f9eb7bc80ca0038172947a6",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:13:28+00:00",
+      "last_update": "2026-12-17T02:13:28+00:00",
+      "event": "FIA recovers 3,932 wheat bags stolen from Passco centres",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "932",
+        "bags",
+        "centres",
+        "dawn",
+        "fia",
+        "from",
+        "passco",
+        "recovers",
+        "stolen",
+        "wheat"
+      ],
+      "source_excerpt": "FIA recovers 3,932 wheat bags stolen from Passco centres Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekJudVBmZmN4RUpNZ3ROYUt4VU95NjN0cWdqWjJQbW1kcmlJMGNCWDltZXN1dmlYdmVRZlVvSFJGMFZLc09qZGVnVmdQNml3RHF0TUxVQmZlREFfbFJmWDczQkw5SjdVN2N0MkZ6eFBRc01LN0QxQ18zbWM5S1c5MFZxeS1ndzRNVThhUXR1b2MxTUE?oc=5",
+          "published_at": "2026-12-17T02:13:28+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051732/fia-recovers-3932-wheat-bags-stolen-from-passco-centres",
+          "published_at": "2026-12-17T02:13:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekJudVBmZmN4RUpNZ3ROYUt4VU95NjN0cWdqWjJQbW1kcmlJMGNCWDltZXN1dmlYdmVRZlVvSFJGMFZLc09qZGVnVmdQNml3RHF0TUxVQmZlREFfbFJmWDczQkw5SjdVN2N0MkZ6eFBRc01LN0QxQ18zbWM5S1c5MFZxeS1ndzRNVThhUXR1b2MxTUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "446bbb65a096fdfca93e516e",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:02:33+00:00",
+      "last_update": "2026-12-17T02:02:33+00:00",
+      "event": "SIEHS-1122 completes five years of free emergency services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1122",
+        "completes",
+        "dawn",
+        "emergency",
+        "five",
+        "free",
+        "services",
+        "siehs",
+        "years"
+      ],
+      "source_excerpt": "SIEHS-1122 completes five years of free emergency services Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzRudTgwX0taTE1GYUdqdUhVcHNURnZEbTJTYkFsNlJaeFJ1bXJNVFNZWk52YmJhYTlQYWtXeEUxbVdMMjdWeFVVWWdOX25KcmI1WXVKNEFhc3UwYlhJRUhFZ2NzTHN3dEl0ZFhIR3U0M3I2SUtKdlh4NVV6SlBRYmZYNEtqY3VvbW1CQmlEUUhnTURoN1Aw?oc=5",
+          "published_at": "2026-12-17T02:02:33+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051744/siehs-1122-completes-five-years-of-free-emergency-services",
+          "published_at": "2026-12-17T02:02:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzRudTgwX0taTE1GYUdqdUhVcHNURnZEbTJTYkFsNlJaeFJ1bXJNVFNZWk52YmJhYTlQYWtXeEUxbVdMMjdWeFVVWWdOX25KcmI1WXVKNEFhc3UwYlhJRUhFZ2NzTHN3dEl0ZFhIR3U0M3I2SUtKdlh4NVV6SlBRYmZYNEtqY3VvbW1CQmlEUUhnTURoN1Aw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "29d0d2ed9e3a490791570ba6",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T02:02:33+00:00",
+      "last_update": "2026-12-17T02:02:33+00:00",
+      "event": "Security concerns no ground to deny treatment to ailing prisoner, SHC rules",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "ailing",
+        "and",
+        "bench",
+        "cannot",
+        "concerns",
+        "constitutional",
+        "court",
+        "delaying",
+        "deny",
+        "denying",
+        "dignity",
+        "for",
+        "fundamental",
+        "ground",
+        "has",
+        "healthcare",
+        "high",
+        "integral",
+        "judge",
+        "karachi",
+        "life",
+        "made",
+        "medical",
+        "observed",
+        "part",
+        "prisoner",
+        "requisite",
+        "right",
+        "rules",
+        "security",
+        "shc",
+        "sindh",
+        "that",
+        "the",
+        "treatment",
+        "two"
+      ],
+      "source_excerpt": "KARACHI: The Sindh High Court has observed that security concerns cannot be made a ground for denying or delaying the requisite medical treatment to an ailing prisoner, as access to healthcare is an integral part of the fundamental right to life and dignity. A two-judge constitutional bench of the S",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051745/security-concerns-no-ground-to-deny-treatment-to-ailing-prisoner-shc-rules",
+          "published_at": "2026-12-17T02:02:33+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWpLOEVESk1ERDM3Y0JQWFhhdlpMeVgxV2tKaWdZQ21ReGNFYnl1Yi1aTXp2bnBVemE2NERqT29aQWROSE9rdXZKZFFnTzJtbU9lLVlvOTRGUDBnN05SeFpOczhjRkxKcVluVFZ1MHhyVjhYQkJ5UXVuaWFhRDg0TzlickVtOVpmTFJ6Y1lGY3hiRExFZUFlNU9CUE4weUhKNklNNWFLdXhTa3ZB?oc=5",
+          "published_at": "2026-12-17T02:02:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051745/security-concerns-no-ground-to-deny-treatment-to-ailing-prisoner-shc-rules",
+        "publisher_url": "https://www.dawn.com/news/2051745/security-concerns-no-ground-to-deny-treatment-to-ailing-prisoner-shc-rules",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b7038903de57ea790f466c6",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:59:29+00:00",
+      "last_update": "2026-12-17T01:59:29+00:00",
+      "event": "UN weighs caretaker chief as Guterres warns of ‘contagious’ impunity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "caretaker",
+        "chief",
+        "contagious",
+        "dawn",
+        "guterres",
+        "impunity",
+        "warns",
+        "weighs"
+      ],
+      "source_excerpt": "UN weighs caretaker chief as Guterres warns of ‘contagious’ impunity Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEdHMkctUnoyWXBHeV9LZkVlR3BqLUhTcS12Q0FIQ1BYWHN0cUp0bUtPRWtHQm9yQWdnRWE1aXpIck81cGNzX3hfWEc5N2tmSWhOVFVaT0kwbGlKY1B1Ty0zdXVGT01NODJlOFp2endsd0tRQUpZWDQ2QW5rUU5xSWswYXZ0SEE0NURyZXoxTlFkTlZzZHl6OFctbEdnOFZXYlE?oc=5",
+          "published_at": "2026-12-17T01:59:29+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051788/un-weighs-caretaker-chief-as-guterres-warns-of-contagious-impunity",
+          "published_at": "2026-12-17T01:59:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEdHMkctUnoyWXBHeV9LZkVlR3BqLUhTcS12Q0FIQ1BYWHN0cUp0bUtPRWtHQm9yQWdnRWE1aXpIck81cGNzX3hfWEc5N2tmSWhOVFVaT0kwbGlKY1B1Ty0zdXVGT01NODJlOFp2endsd0tRQUpZWDQ2QW5rUU5xSWswYXZ0SEE0NURyZXoxTlFkTlZzZHl6OFctbEdnOFZXYlE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94d9dad57e7b6ee601350232",
+      "remembered_at": "2026-12-17T04:50:54.871401+00:00",
+      "event_date": "2026-12-17T01:59:29+00:00",
+      "last_update": "2026-12-17T01:59:29+00:00",
+      "event": "Israel okays plans for 3,100 homes in West Bank",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "bank",
+        "dawn",
+        "for",
+        "homes",
+        "israel",
+        "okays",
+        "plans",
+        "west"
+      ],
+      "source_excerpt": "Israel okays plans for 3,100 homes in West Bank Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmVZVlNJc3EyaDQ2TVhDbXpvWXVGb1Q5MDl2eEphZnphVXRiNUdLT1hReF80cjF5SjN4V21sU0w5eGVEY2R6WTVyUmJubERtMWZuMnYyZWhHd3NYVXhGUXlhd3pPOV9UbHpNSVNsbFRlVGpxTW9WZ0dUZElzZ3dHYWMxRVhmUlk?oc=5",
+          "published_at": "2026-12-17T01:59:29+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051792/israel-okays-plans-for-3100-homes-in-west-bank",
+          "published_at": "2026-12-17T01:59:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmVZVlNJc3EyaDQ2TVhDbXpvWXVGb1Q5MDl2eEphZnphVXRiNUdLT1hReF80cjF5SjN4V21sU0w5eGVEY2R6WTVyUmJubERtMWZuMnYyZWhHd3NYVXhGUXlhd3pPOV9UbHpNSVNsbFRlVGpxTW9WZ0dUZElzZ3dHYWMxRVhmUlk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-16T23:58:53.357679+00:00"
+  "updated_at": "2026-12-17T04:50:54.871401+00:00"
 }

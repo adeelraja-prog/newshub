@@ -1,15 +1,16 @@
-# News Hub report - Thu 17 Dec, 04:58 AM PKT
+# News Hub report - Thu 17 Dec, 09:50 AM PKT
 
 ## Collection
-- New items this run: 93 | items in rolling pool: 291
-- Unique story clusters: 261 (duplicates merged: 30)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: The Express Tribune 26, ProPakistani 10, Al Jazeera 7, Geo News 5, TechCrunch 5, The News International 3, BBC World 3, The Washington Post 3, Reuters 2, Engadget 2, BBC Technology 2, BBC Health 2
+- New items this run: 187 | items in rolling pool: 275
+- Unique story clusters: 233 (duplicates merged: 42)
+- Clusters dropped as already published/queued: 8; unchanged since last analysis: 1
+- Items per outlet: Dawn 69, Dawn Pakistan 25, The Express Tribune 16, Dawn Latest 11, Geo News 9, Al Jazeera 9, Investify 8, The Nation 7, ARY News 5, BBC 3, TechJuice 3, The News International 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY CRISIS & BILAWAL’S POLITICS | https://www.youtube.com/watch?v=RPYsVKN6rtw
+- Feed entries checked: 15 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,162 +26,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
-- Trusted publisher desks with at least one healthy source: 9/10
+- Overall feeds with entries: 104/120 | empty: 4 | failed: 12 | malformed/partial: 12
+- Trusted publisher desks with at least one healthy source: 8/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- Trusted publisher desks with no healthy source: Express News
+- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: AJK Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Today Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Prices | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: BBC India politics | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: CNN India politics | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Al Jazeera India sports and culture | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Express News, Dunya News TV
 
 ## Selected for the queue
-### ECP freezes electoral rolls in 21 Punjab districts  [NORMAL]
-- Poster: پنجاب کے اکیس اضلاع میں انتخابی فہرستیں معطل کر دی گئیں / Electoral rolls frozen in 21 Punjab districts | category politics
-- Alternative headline: Electoral rolls frozen across 21 districts in Punjab
+### Pakistan Sets $333.33 Per Tonne Cap for Russian Wheat Import Negotiations  [NORMAL]
+- Poster: کابینہ کمیٹی نے روسی گندم کی درآمدی قیمت مقرر کر دی / Cabinet Sets $333.33 Cap on Russian Wheat Imports | category economy
+- Alternative headline: Cabinet Body Caps Russian Wheat Import Talks at $333.33 Per Tonne
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune
-- Keywords: electoral rolls, ECP, Punjab districts, local government polls, voter lists | hashtags: #ECP #Punjab #Elections #Pakistan
-- Scheduled: Thu 17 Dec, 04:58 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5
+- Supporting coverage: The Express Tribune, Investify, Investify
+- Keywords: Russian wheat, wheat import, cabinet committee, Pakistan economy, price cap | hashtags: #Pakistan #WheatImport #RussianWheat #Economy #Cabinet
+- Scheduled: Thu 17 Dec, 09:50 AM PKT
 - Caption:
 ```
-The Election Commission of Pakistan has officially frozen electoral rolls across 21 districts in Punjab ahead of upcoming local government elections.
+A cabinet body has officially capped negotiations for Russian wheat imports at $333.33 per tonne.
 
-The Election Commission of Pakistan has frozen electoral rolls in 21 districts of Punjab. The move comes ahead of local government elections in the province, temporarily halting any further modifications to voter lists in these areas.
+Pakistan's cabinet committee has approved a price cap of $333.33 per tonne for ongoing negotiations regarding the import of Russian wheat, aiming to regulate import costs and stabilize domestic grain supplies.
 
-الیکشن کمیشن آف پاکستان نے پنجاب کے اکیس اضلاع میں انتخابی فہرستیں معطل کر دی ہیں۔ یہ اقدام صوبے میں ہونے والے بلدیاتی انتخابات کے پیش نظر اٹھایا گیا ہے، جس کے تحت ان علاقوں میں ووٹر لسٹوں میں مزید ترسیل عارضی طور پر روک دی گئی ہے۔
+پاکستان کی کابینہ کمیٹی نے روس سے گندم کی درآمد کے لیے مذاکرات کی زیادہ سے زیادہ حد 333.33 ڈالر فی ٹن مقرر کر دی ہے تاکہ درآمدی اخراجات کو قابو میں رکھا جا سکے۔
 
 First reported by The Express Tribune
 
-#ECP #Punjab #Elections #Pakistan
+#Pakistan #WheatImport #RussianWheat #Economy #Cabinet
 ```
 
-### Govt slashes petrol price by Rs5, diesel by Rs4  [NORMAL]
-- Poster: حکومت نے پیٹرول پانچ روپے اور ڈیزل چار روپے سستا کر دیا / Govt slashes petrol by Rs5, diesel by Rs4 | category economy
-- Alternative headline: Petrol price cut by Rs5 per litre, diesel by Rs4
+### US Envoys Witkoff and Kushner Observe Major Russia-Ukraine Prisoner Exchange in Belarus  [NORMAL]
+- Poster: بیلاروس میں یوکرین اور روس کے درمیان قیدیوں کا تبادلہ / US Envoys Observe Russia-Ukraine POW Swap in Belarus | category world
+- Alternative headline: US Officials Arrive in Belarus as Russia and Ukraine Swap Hundreds of Prisoners
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5
-- Supporting coverage: Dawn, Dawn Latest, samaa tv, Pakistan Today, Profit by Pakistan Today
-- Keywords: petrol price, diesel price, fuel price cut, government, Pakistan economy | hashtags: #PetrolPrice #Diesel #PakistanEconomy #Government
-- Scheduled: Thu 17 Dec, 05:08 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNbENXWmQzX0dINHh1Y1VtWXVHdW9pOVczbVJiNmVmX2FYaFpMVGZwa3R1QmkwYWVoNVllNThXMTI0U2Zxc2Q1czN2X0p0MGd6RnVCTzF6Zl9rdk1veFVPWF9rYTdwcTdrci0td0tkNzVtMnZ2aEpqRUNmRVJoV3pLckdRdDFrdGZkZFE?oc=5
+- Supporting coverage: The New York Times, The Washington Post, Bloomberg, chinadailyhk, Dawn
+- Keywords: prisoner swap, Russia Ukraine war, US envoys, Belarus, diplomacy | hashtags: #RussiaUkraine #PrisonerSwap #Belarus #Diplomacy #WorldNews
+- Scheduled: Thu 17 Dec, 10:00 AM PKT
 - Caption:
 ```
-The government has announced a reduction in petroleum prices, cutting petrol by Rs5 per litre and diesel by Rs4 per litre.
+US envoys arrived in Belarus to monitor a massive prisoner-of-war exchange between Russia and Ukraine.
 
-The government has announced a reduction in petroleum prices across the country. According to reports, the price of petrol has been slashed by Rs5 per litre, while diesel rates have been reduced by Rs4 per litre, providing slight relief to consumers.
+United States envoys arrived in Belarus to observe a significant prisoner-of-war swap between Russia and Ukraine, marking an internationally monitored diplomatic exchange amid the ongoing conflict between both nations.
 
-حکومت نے ملک بھر میں پیٹرولیم مصنوعات کی قیمتوں میں کمی کا اعلان کر دیا ہے۔ رپورٹ کے مطابق پیٹرول کی قیمت میں پانچ روپے فی لیٹر جبکہ ڈیزل کی قیمت میں چار روپے فی لیٹر کمی کی گئی ہے، جس سے صارفین کو معمولی ریلیف ملے گا۔
+امریکی ایلچی بیلاروس پہنچے جہاں انہوں نے یوکرین اور روس کے مابین جنگی قیدیوں کے تبادلے کے عمل کی نگرانی کی، جس کے تحت دونوں جانب سے قیدیوں کو رہا کیا گیا۔
 
 First reported by Dawn
 
-#PetrolPrice #Diesel #PakistanEconomy #Government
+#RussiaUkraine #PrisonerSwap #Belarus #Diplomacy #WorldNews
 ```
 
-### Foreign Minister Dar heads to Berlin for regional talks  [NORMAL]
-- Poster: وزیر خارجہ اسحاق ڈار علاقائی مذاکرات کے لیے برلن روانہ / Dar heads to Berlin for regional talks | category world
-- Alternative headline: Dar travels to Berlin to discuss Middle East situation
+### Punjab CM Maryam Nawaz Inaugurates PERA Body Camera Project for Field Officials  [NORMAL]
+- Poster: مریم نواز نے پیرا اہلکاروں کے لیے باڈی کیم منصوبے کا افتتاح کر دیا / Maryam Nawaz Launches PERA Body Cam Initiative | category politics
+- Alternative headline: Punjab Launches Body Camera Initiative for PERA Officials to Boost Transparency
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune
-- Keywords: Ishaq Dar, Berlin talks, Middle East, foreign policy, Pakistan diplomacy | hashtags: #IshaqDar #Berlin #ForeignPolicy #MiddleEast
-- Scheduled: Thu 17 Dec, 05:18 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWl9BamQ1cks1YmNublZ1TXFsUk5rNWhwSmNaXzBudHFKWkstaUo0Qlp1VnpISHlnX0xKMnEydl9RT2tJU21UaE1mNkFGYVcxOGR3eHNtazd2Nmowek9Ddk02YnRtejZqcTl5RE9zX1pLTlNXV3Q2aHhCR3FzUDQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: body cam project, Maryam Nawaz, PERA, Punjab government, law enforcement | hashtags: #Punjab #MaryamNawaz #PERA #BodyCameras #Governance
+- Scheduled: Thu 17 Dec, 10:10 AM PKT
 - Caption:
 ```
-Deputy Prime Minister and Foreign Minister Ishaq Dar has traveled to Berlin to participate in crucial regional talks focusing on the Middle East situation.
+Punjab Chief Minister Maryam Nawaz has officially inaugurated a modern body-camera project for PERA personnel.
 
-Deputy Prime Minister and Foreign Minister Ishaq Dar has departed for Berlin. He is scheduled to engage in important regional discussions and diplomatic talks focusing on the prevailing situation in the Middle East.
+Punjab Chief Minister Maryam Nawaz inaugurated a specialized body-camera initiative for the Punjab Enforcement and Regulatory Authority (PERA) to enhance transparency, real-time monitoring, and accountability across field operations.
 
-نائب وزیر اعظم اور وزیر خارجہ اسحاق ڈار برلن روانہ ہو گئے ہیں۔ وہ مشرق وسطیٰ کی موجودہ صورتحال پر توجہ مرکوز کرتے ہوئے اہم علاقائی مذاکرات اور سفارتی بات چیت میں حصہ لیں گے۔
+وزیراعلیٰ پنجاب مریم نواز نے پنجاب انفورسمنٹ اینڈ ریگولیٹری اتھارٹی (پیرا) کے فیلڈ اہلکاروں کے لیے جدید باڈی کیمرہ منصوبے کا باقاعدہ افتتاح کیا۔
 
-First reported by The Express Tribune
+First reported by Dawn
 
-#IshaqDar #Berlin #ForeignPolicy #MiddleEast
+#Punjab #MaryamNawaz #PERA #BodyCameras #Governance
 ```
 
-### Pakistan and Singapore discuss bilateral food security  [NORMAL]
-- Poster: پاکستان اور سنگاپور کے درمیان غذائی تحفظ پر بات چیت / Pakistan and Singapore discuss food security | category economy
-- Alternative headline: Food security cooperation discussed between Pakistan and Singapore
+### Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandatory Recusal Rules  [NORMAL]
+- Poster: سابق جج راحیل کامران کی جوڈیشل کمیشن میں مفادات کے ٹکراؤ کے قواعد بنانے کی تجویز / Ex-LHC Judge Proposes Strict Recusal Rules for JCP | category courts
+- Alternative headline: Former LHC Judge Proposes JCP Conflict of Interest and Recusal Amendments
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: food security, Pakistan Singapore, bilateral talks, agriculture, trade | hashtags: #FoodSecurity #Pakistan #Singapore #Agriculture
-- Scheduled: Thu 17 Dec, 05:28 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules
+- Supporting coverage: Dawn Pakistan, Dawn, The Express Tribune
+- Keywords: Judicial Commission of Pakistan, Raheel Kamran Sheikh, recusal rules, Lahore High Court, Article 175-A | hashtags: #Judiciary #JCP #LahoreHighCourt #PakistanCourts #LegalReform
+- Scheduled: Thu 17 Dec, 10:20 AM PKT
 - Caption:
 ```
-Pakistan and Singapore have held formal discussions to enhance cooperation and address growing challenges related to food security.
+Former LHC judge Raheel Kamran Sheikh has urged the Judicial Commission of Pakistan to formally introduce mandatory conflict-of-interest and recusal rules.
 
-Pakistan and Singapore held high-level discussions focusing on food security. Both sides explored avenues for mutual cooperation, agricultural trade, and strategies to ensure sustainable food supplies amidst regional challenges.
+Former Lahore High Court judge Raheel Kamran Sheikh submitted a formal representation to the Judicial Commission of Pakistan, urging rules under Article 175-A requiring members to disclose conflicts of interest and recuse themselves before evaluating judicial appointments.
 
-پاکستان اور سنگاپور کے درمیان غذائی تحفظ کے موضوع پر اعلیٰ سطح کی بات چیت ہوئی۔ دونوں جانب سے باہمی تعاون، زرعی تجارت اور علاقائی چیلنجز کے درمیان پائیدار خوراک کی فراہمی کو یقینی بنانے کے طریقوں پر غور کیا گیا۔
+لاہور ہائیکورٹ کے سابق جج راحیل کامران شیخ نے جوڈیشل کمیشن آف پاکستان کو ایک خط لکھ کر تجویز دی ہے کہ ججوں کی تعیناتی کے دوران مفادات کے ٹکراؤ سے بچنے کے لیے ارکان کے الگ ہونے کے واضح قواعد بنائے جائیں۔
 
-First reported by The Express Tribune
+First reported by Dawn Pakistan
 
-#FoodSecurity #Pakistan #Singapore #Agriculture
+#Judiciary #JCP #LahoreHighCourt #PakistanCourts #LegalReform
 ```
 
-### Unclaimed land in Balochistan is not govt property  [NORMAL]
-- Poster: بلوچستان کی غیر دعویدار زمین سرکاری ملکیت نہیں ہے / Unclaimed Balochistan land not govt property | category politics
-- Alternative headline: Balochistan's unclaimed land does not belong to govt
+### IMF Confirms No Talks with Pakistan Government on Creating New Provinces  [NORMAL]
+- Poster: آئی ایم ایف کا پاکستان میں نئے صوبوں کے قیام پر مذاکرات سے انکار / IMF Clarifies No Talks on Creating New Provinces | category economy
+- Alternative headline: IMF Clarifies It Has Held No Discussions Regarding Creation of New Provinces
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Balochistan land, government property, land ownership, provincial legal status | hashtags: #Balochistan #LandOwnership #Government #Pakistan
-- Scheduled: Thu 17 Dec, 05:38 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihAFBVV95cUxObnlzZUxUOXBvc0tBYldramcwTlI0SHJZUElaZFgwakU1cS1aQ0hBUXRiZjY5ZHVVR3Rqc1NBZEJqVnZhZVhJbmFlWjRCdTg1S1phQzQzaUtSTVFEOHE2X2VmNnh6bVhsWHB2Umx4bEpIOUlaSHlqUE8xMF9LNEhhcTJzZUI?oc=5
+- Supporting coverage: Dawn, Investify
+- Keywords: IMF, new provinces, Pakistan economy, fiscal reforms, IMF discussions | hashtags: #IMF #Pakistan #NewProvinces #Economy #Finance
+- Scheduled: Thu 17 Dec, 10:30 AM PKT
 - Caption:
 ```
-Authorities have clarified regarding land ownership in Balochistan, stating that unclaimed properties do not automatically become government property.
+The International Monetary Fund has stated that it held no discussions with Pakistani authorities regarding the creation of new administrative provinces.
 
-Recent discussions regarding land ownership in Balochistan have highlighted that unclaimed land within the province cannot be classified or claimed as government property under existing legal frameworks.
+The International Monetary Fund stated that it has engaged in no discussions with the Pakistani government regarding the creation of new administrative provinces, dispelling circulating political claims while ongoing economic program reviews remain centered on fiscal targets.
 
-بلوچستان میں زمین کی ملکیت سے متعلق حالیہ بحث میں یہ واضح کیا گیا ہے کہ صوبے میں موجود غیر دعویدار زمین کو موجودہ قانونی دائرہ کار کے تحت سرکاری ملکیت قرار نہیں دیا جا سکتا۔
+بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے واضح کیا ہے کہ پاکستان میں نئے انتظامی صوبے بنانے کے حوالے سے حکومت سے کوئی بات چیت نہیں ہوئی۔
 
-First reported by The Express Tribune
+First reported by Dawn
 
-#Balochistan #LandOwnership #Government #Pakistan
+#IMF #Pakistan #NewProvinces #Economy #Finance
 ```
 
-### Jimmy Kimmel secures new ABC contract with major changes  [NORMAL]
-- Poster: جمی کیمل کا اے بی سی کے ساتھ نئے معاہدے پر دستخط / Jimmy Kimmel gets new ABC contract | category other
-- Alternative headline: Host Jimmy Kimmel signs new agreement with ABC network
+### JS Bank Receives Regulatory Approval to Launch Islamic Banking Operations  [NORMAL]
+- Poster: جے ایس بینک کو اسلامی بینکاری شروع کرنے کی باقاعدہ منظوری مل گئی / JS Bank Gets Approval to Begin Islamic Banking Operations | category economy
+- Alternative headline: JS Bank Prepares Entry Into Shariah-Compliant Banking Following Formal Approval
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5
-- Supporting coverage: The News International
-- Keywords: Jimmy Kimmel, ABC contract, late-night show, television, media news | hashtags: #JimmyKimmel #ABC #Television #ShowBiz
-- Scheduled: Thu 17 Dec, 05:48 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSEV2SlB6M2p6aDZtZWx6UjVka1l2SHRncTRETTlhRUx4YndmRVhTV0VpM21JN2lWdmhBN1JhZ3ZYdF92N0F3M1REb1E0MU5jbkZ1ZEtRMV93TlNxai1paVZYTkk0SVhIdDlkVmRGSQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: JS Bank, Islamic banking, banking sector, Pakistan economy, financial services | hashtags: #JSBank #IslamicBanking #Pakistan #BankingSector #Economy
+- Scheduled: Thu 17 Dec, 10:40 AM PKT
 - Caption:
 ```
-Popular late-night host Jimmy Kimmel has signed a new contract with ABC, bringing significant changes to his long-running show.
+JS Bank has secured formal regulatory approval to launch dedicated Islamic banking services across Pakistan.
 
-Late-night television host Jimmy Kimmel has reached an agreement with ABC for a brand new contract. The renewal features significant format and structural changes to his popular talk show moving forward.
+JS Bank has obtained regulatory clearance to commence Islamic banking operations, enabling the commercial lender to offer Shariah-compliant financial products and meet growing market demand for interest-free banking solutions in Pakistan.
 
-معروف ٹیلی ویژن میزبان جمی کیمل نے اے بی سی کے ساتھ ایک نئے معاہدے پر اتفاق کر لیا ہے۔ اس تجدید کے تحت ان کے مقبول ٹاک شو میں نمایاں ساختی اور فارمیٹ کی تبدیلیاں کی جائیں گی۔
+جے ایس بینک کو اسلامی بینکاری کی باقاعدہ شروعات کے لیے ضروری منظوری مل گئی ہے، جس کے بعد وہ شریعت کے مطابق مالیاتی خدمات فراہم کرے گا۔
 
-First reported by The News International
+First reported by Dawn
 
-#JimmyKimmel #ABC #Television #ShowBiz
+#JSBank #IslamicBanking #Pakistan #BankingSector #Economy
 ```
 
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -308,27 +321,24 @@ First reported by The News International
 - [queued] promo | [YouTube] IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABL | Wed 16 Dec, 11:08 PM PKT
 - [queued] promo | [YouTube] PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY  | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
-- [queued] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
+- [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [queued] normal | Foreign Minister Dar heads to Berlin for regional talks | Thu 17 Dec, 05:18 AM PKT
 - [queued] normal | Pakistan and Singapore discuss bilateral food security | Thu 17 Dec, 05:28 AM PKT
 - [queued] normal | Unclaimed land in Balochistan is not govt property | Thu 17 Dec, 05:38 AM PKT
 - [queued] normal | Jimmy Kimmel secures new ABC contract with major changes | Thu 17 Dec, 05:48 AM PKT
+- [queued] normal | Pakistan Sets $333.33 Per Tonne Cap for Russian Wheat Import Negotiati | Thu 17 Dec, 09:50 AM PKT
+- [queued] normal | US Envoys Witkoff and Kushner Observe Major Russia-Ukraine Prisoner Ex | Thu 17 Dec, 10:00 AM PKT
+- [queued] normal | Punjab CM Maryam Nawaz Inaugurates PERA Body Camera Project for Field  | Thu 17 Dec, 10:10 AM PKT
+- [queued] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
+- [queued] normal | IMF Confirms No Talks with Pakistan Government on Creating New Provinc | Thu 17 Dec, 10:30 AM PKT
+- [queued] normal | JS Bank Receives Regulatory Approval to Launch Islamic Banking Operati | Thu 17 Dec, 10:40 AM PKT
 
 ## Publishing this run
-- Published 'ECP freezes electoral rolls in 21 Punjab districts'.
+- Published 'Govt slashes petrol price by Rs5, diesel by Rs4'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8225 | output tokens: 3226
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 2 | prompt tokens: 7762 | output tokens: 3590
+- Errors: 1
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
