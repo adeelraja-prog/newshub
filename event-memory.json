@@ -269121,7 +269121,1349 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ede6a0457b3a375c73102b2",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T09:22:55+00:00",
+      "last_update": "2026-12-17T17:01:00+00:00",
+      "event": "House overrides Trump's veto on Epstein Files Act: What happens next?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "epstein",
+        "files",
+        "geo",
+        "happens",
+        "house",
+        "news",
+        "next",
+        "overrides",
+        "trump",
+        "veto",
+        "what"
+      ],
+      "source_excerpt": "House overrides Trump's veto on Epstein Files Act: What happens next? Geo News",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+          "published_at": "2026-12-17T09:22:55+00:00"
+        },
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXdhRGdyYUdPTGo4RHYwM0tMSlJNeGNLalVRUzhVOUE5VU5oOFZQSF9UTEFrd3ZBZUQyY2pHMUF1djdKNjFaZWNtMldpSGRrWXBNaXg4QkxOektJM3BpbngxSldhRjg1NHZrLTd1WVo3YXF1UVFEbGNnb2VCRzBTNGh0MlM0NUZ6X0V4UW1QMTMxbTR3emlEZ0k0TkNpQ2phdU1iTkdCelJzRXBxT1p0UEJIZzJnRWxmWHBB?oc=5",
+          "published_at": "2026-12-17T09:26:42+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T09:31:08+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/trump-vetoes-epstein-files-bill-minutes-before-it-could-become-law/",
+          "published_at": "2026-12-17T10:31:52+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5",
+          "published_at": "2026-12-17T17:01:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695495-house-overrides-trumps-veto-on-epstein-files-act-what-happens-next",
+          "published_at": "2026-12-17T17:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb0fcdd5c6324070d7077ed4",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T11:14:29+00:00",
+      "last_update": "2026-12-17T15:51:21+00:00",
+      "event": "UK PM unveils 10-year plan to reshape Britain",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "britain",
+        "plan",
+        "reshape",
+        "unveils",
+        "year"
+      ],
+      "source_excerpt": "UK PM unveils 10-year plan to reshape Britain",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain",
+          "published_at": "2026-12-17T11:14:29+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+          "published_at": "2026-12-17T14:26:48+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695480-andy-burnhams-plan-to-abolish-the-house-of-lords-what-will-replace-it",
+          "published_at": "2026-12-17T15:15:00+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNai1wU3FfSGNkaElFVjZwbjRMb3Yxc044YkxabUJtZzN6STNLSXlicUEwYlFtS1lrdVJUT0t1ei0zM0hLVks1bDR3VTk4aXpUN01HZy0xWU85MkwxZUtCNURTNmZ3MFg5SWh0emJMSWxGMkMzZDZ2cThvMW5ONVd3S2t2dngtZWFjU1pSUnJJRnBCVmt4Q2pYV2wwV0xNdlZ5ZkR3WkVfX0FxRGdXZXJIZ0wwSmhfTWMxamcxeFFhdXFsSV81dGZjZkxGTlBmQ2hCZ1d0Ml9KZEE0MkU?oc=5",
+          "published_at": "2026-12-17T15:51:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain",
+        "publisher_url": "https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dacf51e97e8aba62ec8aeb2f",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T14:47:50+00:00",
+      "last_update": "2026-12-17T15:44:11+00:00",
+      "event": "US Air Force officer receives first conscientious objector discharge amid Iran war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "amid",
+        "conscientious",
+        "dawn",
+        "discharge",
+        "first",
+        "force",
+        "iran",
+        "objector",
+        "officer",
+        "receives",
+        "war"
+      ],
+      "source_excerpt": "US Air Force officer receives first conscientious objector discharge amid Iran war Dawn",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+          "published_at": "2026-12-17T14:47:50+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUpVTzc3ajZ4SS1Lc0pjbXhnTlEtd2JrVXc3UGVMbC1nb242ZUNuZEtJVnd2R0k2RTBGamozeVFxcUYzVVJwdnpBZjdaVUlZT01KUkx6WGNkSzRmaUozaGE0XzVfb3hmQk8wZFZ5V2lCMDhTVzd6V1dFYnUyNkpPdFBOV0JkMFVGMDJKTzdxV0V2OVViLXFvMmdRS25BWXNRVWxZTGVVNVBfQmlOdUdzby1qY09QakxQ0gG-AUFVX3lxTFBWdXZxaks1S24xQmV2N2QtZV9EdWlSczR4N3MzNlV1dWxUcXJMSnpmOVlxR3NaVFd1NkVwdDZGUVJpbnpqNGFORjhwQUNBazE2aHlvSEkzZ2dYZ2k4ZHpCeTBWRW91bjJNT2duZ2ZTVzhOazdyUXVQVk9VNTEwenhxbkw4a0RkQlJJZHA4ZU5DZGoxdDktZGRHZVhSdm5JV2czQWRjWS1vS3lHY25CLVMtc0g4Y3UtWm5hRWFmM0E?oc=5",
+          "published_at": "2026-12-17T15:06:06+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5",
+          "published_at": "2026-12-17T15:42:48+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051910/us-air-force-officer-receives-first-conscientious-objector-discharge-amid-iran-war",
+          "published_at": "2026-12-17T15:42:48+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUR2anY5ZGwxMEFuNE16YW40b25jTWdiSWJVNFM5ekIyS1ZlWUQ3eWRYbE1UOGFqT1VSRW5HQXQxdjlfTkUxcldfaHRpeTNWSWtvZDMwejNhQmxJQ2FSS0RDTG1RcHozeEh4NU84Rndrbk9MX1hwRmk5UEc5d0JDSTlhMHBZYVlHU292UHF3SGZ6NDV2VV9IU1ZvWlplLXpJRTJKaGJEUXp0Mm5oRTFRcW1sdTFJNmR2cHVCbnRBSE5BUGR1?oc=5",
+          "published_at": "2026-12-17T15:44:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e96b9fccb409134ae821908b",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:04:44+00:00",
+      "last_update": "2026-12-17T16:59:46+00:00",
+      "event": "Iran’s economy contracts by 10.8pc amid war with US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "8pc",
+        "amid",
+        "contracts",
+        "economy",
+        "iran",
+        "samaa",
+        "war",
+        "with"
+      ],
+      "source_excerpt": "Iran’s economy contracts by 10.8pc amid war with US samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5",
+          "published_at": "2026-12-17T15:04:44+00:00"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFRIMENQNlYyMmNzWjg1a1owY014bTNaN2ZxMXpUeWRadzNTbXA0X0wzUjdLdUg0TlMxblpIYWdjSV9oNFdoTS1BLW9ySWU4VzE2c2Q1U3VHUmVnWWc1NU1xcFB5V3BwOXlOZkxSWVZuTHhPTkJmQWhLaFlaRzV0QjhmZmllNXJ6eDU4Wlc2MEphbldMWTc3WUVlNWtUTzQ4NkVZVzVSRXJ3eVVz0gFWQVVfeXFMTmpiU3hhUWpMSC1Ib3FxNkhLOUxOUWg3X3F3NUN3eFczV2o2Tm9oWE1VYTlSSlZudGVNdzM3NXY2RExrb0N6d1JHb1VBdkgtRVZQSXJCQ1E?oc=5",
+          "published_at": "2026-12-17T15:21:36+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTJWcnZoRF80c0MtYXloZldQV1JmcFZucGg5aVZ1Z29fQ3I3SmNTbmZva2xOcjVTWlRBSDZIR1ZMQ1h5SDBEYmhjSG1KMHlSN3BNMDM4Qkx0QkJYeXljME1uamdibk4yNHBsUmxTZ2lNRzBRaF9CMF9neFlRaTNWa19oVXpLZS1RMXhnMUY4TVpYSmtyZERuakJyOXpsS21SSVJidmY5R1Z1MUVmY3cxZHMwOA?oc=5",
+          "published_at": "2026-12-17T15:21:36+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTV1MkpkMl9fa2kxMTBNVGRFWG1Od0NrY0c1LXJpSTZUdmpya3R0OGJTUlZWNl9zRmpzaVQ2U1J3U1dWc2NmNEZKUEtFaVhpWlVrenlUT0RfNWFUV01VdHVPenlWZ0xvbFowN19jUno0MVpOaUJCaUdScEFKR1FKbTZXNHY4djl1TGRyN25xMjBFWkloT1BPQkxhU3Bwc05SeVh1c3VOS1BtMmtzU1hwaFdUT0VkTGtvbmlOU254elFmQQ?oc=5",
+          "published_at": "2026-12-17T16:32:53+00:00"
+        },
+        {
+          "name": "ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORG1CWnhrdTYzc3VaSE5HQ0ZlU2Mzc0hseF9MeUhKaTB2Wjk3eHRFR0p0MGxXMU9KNXRBVXhqNThzTFJTaGpPMFZIQndXWEQzNVd1SVBEZ01iTkFtN0pGX1R0cThrZ1hTb29DREcwejQ0SnZsTy1oZFpkaE1Kb1J5M05oM3lYRm1iakFxcFV6a1kxamh1MzVSelFEM0tDZUd4cWFwZnNsQnFhUQ?oc=5",
+          "published_at": "2026-12-17T16:59:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf0e5a4565205aac83789596",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T09:54:41+00:00",
+      "last_update": "2026-12-17T16:39:18+00:00",
+      "event": "FCC suspends ECP schedule for local govt polls in 21 districts of Punjab",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "aamer",
+        "aminuddin",
+        "and",
+        "bench",
+        "chief",
+        "commission",
+        "constitutional",
+        "court",
+        "districts",
+        "ecp",
+        "election",
+        "elections",
+        "fcc",
+        "feb",
+        "federal",
+        "for",
+        "government",
+        "govt",
+        "headed",
+        "holding",
+        "including",
+        "islamabad",
+        "justice",
+        "khan",
+        "local",
+        "member",
+        "pakistan",
+        "polls",
+        "punjab",
+        "schedule",
+        "suspended",
+        "suspends",
+        "the",
+        "thursday",
+        "two"
+      ],
+      "source_excerpt": "ISLAMABAD: The Federal Constitutional Court (FCC) on Thursday suspended the Election Commission of Pakistan’s (ECP) schedule for holding local government (LG) elections in 21 districts of Punjab on Feb 7, 2027. A two-member bench, headed by Chief Justice Aminuddin Khan and including Justice Aamer Fa",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab",
+          "published_at": "2026-12-17T09:54:41+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWJ2Yy1hSWJmdHE2Mm03cHNmOFVTZml6UWRaZllIbDJZUV9pcVBDWS1ZaFQtZkVVWGRpT3lhUFdrYkFOSjQ4eFhVa1VwcjgybGRGbE5MLU9GbE9ZNlEzT01jMVZVYUt2QzB6Sl83VnlzaXVTTzc4NVBYUkFsZEkzMFNhYWRzMU5ma05pQjFkeENhdXdCbkVUYl9nQjhVNlVka1R6a2VZZlBmQQ?oc=5",
+          "published_at": "2026-12-17T16:39:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab",
+        "publisher_url": "https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1baba256eb8b5bb0882948f1",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:19:56+00:00",
+      "last_update": "2026-12-17T15:25:09+00:00",
+      "event": "Interior minister envisions shifting Nadra services in Pakistan online",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "envisions",
+        "interior",
+        "minister",
+        "nadra",
+        "online",
+        "pakistan",
+        "services",
+        "shifting"
+      ],
+      "source_excerpt": "Interior minister envisions shifting Nadra services in Pakistan online Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTA3ZlFiSEY5NDBkVDctWWowQWtva2VNMWZPM0k4MDFFajVpbEk5cy16c1FiWG83aU1JSDlGS1NXVDJucUY4S2FjNHNROVotc1Q5R2hlMmNnTy10VVFmUzA0YktIak12QVpoS3RUM1hpQzhNWGFKZlpmZHJoeEVOeFJ5X2ZoWEVhNTF4N2g0N0VEWlNZT1FGdWtLazNsbHd0VDhlam9ENA?oc=5",
+          "published_at": "2026-12-17T15:19:56+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+          "published_at": "2026-12-17T15:25:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTA3ZlFiSEY5NDBkVDctWWowQWtva2VNMWZPM0k4MDFFajVpbEk5cy16c1FiWG83aU1JSDlGS1NXVDJucUY4S2FjNHNROVotc1Q5R2hlMmNnTy10VVFmUzA0YktIak12QVpoS3RUM1hpQzhNWGFKZlpmZHJoeEVOeFJ5X2ZoWEVhNTF4N2g0N0VEWlNZT1FGdWtLazNsbHd0VDhlam9ENA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1eb7393713d49269ceb3aa14",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:01:29+00:00",
+      "last_update": "2026-12-17T16:01:29+00:00",
+      "event": "CDF Munir emphasises indigenous production, inter-services synergy for strengthening defence capabilities: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advancement",
+        "and",
+        "army",
+        "asim",
+        "came",
+        "capabilities",
+        "cdf",
+        "chief",
+        "defence",
+        "emphasises",
+        "field",
+        "for",
+        "forces",
+        "importance",
+        "indigenous",
+        "inter",
+        "ispr",
+        "marshal",
+        "media",
+        "military",
+        "munir",
+        "pakistan",
+        "production",
+        "remarks",
+        "said",
+        "services",
+        "staff",
+        "strengthening",
+        "synergy",
+        "technological",
+        "the",
+        "thursday",
+        "underscored",
+        "wing"
+      ],
+      "source_excerpt": "Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir underscored the importance of indigenous defence production, inter-services synergy and technological advancement in strengthening Pakistan’s defence capabilities, the military’s media wing said on Thursday. The remarks came as",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051914/cdf-munir-emphasises-indigenous-production-inter-services-synergy-for-strengthening-defence-capabilities-ispr",
+          "published_at": "2026-12-17T16:01:29+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmJUSnlrZjVBclBwTkxoNXhpUmFNWFVNLURjdFdGc0hpLXJacnB5WWMxYWFKaHBsbUdIbVo0ZFkydko3MlFCUXJUQk9NVGp4bEpuRC1EeGhPQ21NdjQtNjVVZ2JOVDFEMG16ZV90akFNM1RzbVZDc1FzU2Q1dkVFbUUtN2NHcWt1V18zQkQwMEhENExFQ2piSS15bXhodmVBWjdTTjNnQW42cFdLWFk0S1k5RlRpYUwzMzNsVjNpN2lLbUpYNEtIVlFHVXY4aV83c0drSVJxMldxMkU?oc=5",
+          "published_at": "2026-12-17T16:01:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051914/cdf-munir-emphasises-indigenous-production-inter-services-synergy-for-strengthening-defence-capabilities-ispr",
+        "publisher_url": "https://www.dawn.com/news/2051914/cdf-munir-emphasises-indigenous-production-inter-services-synergy-for-strengthening-defence-capabilities-ispr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5c7355d696827d45d25b7da",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T14:06:00+00:00",
+      "last_update": "2026-12-17T15:14:50+00:00",
+      "event": "TikTok fined record $2 billion by EU over harmful addictive designs",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "addictive",
+        "and",
+        "billion",
+        "changes",
+        "created",
+        "designs",
+        "fined",
+        "for",
+        "front",
+        "harmful",
+        "holding",
+        "illustration",
+        "logo",
+        "ordered",
+        "over",
+        "photo",
+        "pose",
+        "record",
+        "regulators",
+        "reuters",
+        "said",
+        "september",
+        "smartphones",
+        "teenagers",
+        "they",
+        "this",
+        "thursday",
+        "tiktok",
+        "were",
+        "what",
+        "while"
+      ],
+      "source_excerpt": "Teenagers pose for a photo while holding smartphones in front of a TikTok logo in this illustration created on September 11, 2025.— Reuters EU regulators fined TikTok a record €1.91 billion on Thursday and ordered changes to what they said were harmful, addictive...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695467-tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs",
+          "published_at": "2026-12-17T14:06:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVVoMjVWNDFOQkZXWHh2WjAzTnE5d0R6dkFYeVV3bnFwTGtKZEEyS0JxcjhZZkZrVWRKRjA3QXRaSE1TdjFjTzdoYzNSNXpZb180MWhTUWFOdVpUbVNhOVNHdGRmOGo1azJTZ2hzV25DT0dEQkFXRzljdTh5dnp1SmZJUmN6N0JuSmdrUmhidHIxYWJwZ0FrNWtzeU5pTkdU?oc=5",
+          "published_at": "2026-12-17T14:06:00+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+          "published_at": "2026-12-17T15:14:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695467-tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs",
+        "publisher_url": "https://www.geo.tv/latest/695467-tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2edf4422a38814c8ccab203a",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:01:29+00:00",
+      "last_update": "2026-12-17T16:01:29+00:00",
+      "event": "Islamabad to get modern cricket stadium at cost of Rs16.7bn",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "7bn",
+        "cost",
+        "cricket",
+        "get",
+        "islamabad",
+        "modern",
+        "rs16",
+        "samaa",
+        "stadium"
+      ],
+      "source_excerpt": "Islamabad to get modern cricket stadium at cost of Rs16.7bn samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXJVNnJpdFpKRnZ6UEZid0NtMW1vT0ZKTFZfdC14TXRmUWR2X1lEb0xoT1FYVE9HVkpoRWp0d3NzUExRT0FHSWJrNExDS0IybTBxNGpEYk5ucElXSm55TlBBcDdmRjE3clhxMmg3YmV3bkt5QlFXUmxLQVctOGVraXllLTNiVGRfSzZBT1c2SXVSV2VxX19uUkM1Nm1MbkY1U0RkZEQ1LWg?oc=5",
+          "published_at": "2026-12-17T16:01:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXJVNnJpdFpKRnZ6UEZid0NtMW1vT0ZKTFZfdC14TXRmUWR2X1lEb0xoT1FYVE9HVkpoRWp0d3NzUExRT0FHSWJrNExDS0IybTBxNGpEYk5ucElXSm55TlBBcDdmRjE3clhxMmg3YmV3bkt5QlFXUmxLQVctOGVraXllLTNiVGRfSzZBT1c2SXVSV2VxX19uUkM1Nm1MbkY1U0RkZEQ1LWg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7f24fcc98ac6695aa06f2a91",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:50:59+00:00",
+      "last_update": "2026-12-17T15:50:59+00:00",
+      "event": "CDF Munir visits Karachi Shipyard and Malir Industrial Park",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "cdf",
+        "industrial",
+        "karachi",
+        "malir",
+        "munir",
+        "park",
+        "samaa",
+        "shipyard",
+        "visits"
+      ],
+      "source_excerpt": "CDF Munir visits Karachi Shipyard and Malir Industrial Park samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1UyWmY3Y3kwNkdjSGJEY1pZODZFWTZRMlNHYkRFSjY5U2lvc215R0hzS2syTTd1X1N3ZDJrTl8zdkxaZFpuX1pLNGVoU1JJeW9zaC1RZG80a0JWTmptdUhvWDZpZ0RlNDhvb1AtVDNsSzV4RXBJVUNXTGFmS3QyOHpNSkZNcm9Nbnk2VlJHeVJvcnhpLWgzNEhKbE9DMzZRZzZpVlpFYnI?oc=5",
+          "published_at": "2026-12-17T15:50:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1UyWmY3Y3kwNkdjSGJEY1pZODZFWTZRMlNHYkRFSjY5U2lvc215R0hzS2syTTd1X1N3ZDJrTl8zdkxaZFpuX1pLNGVoU1JJeW9zaC1RZG80a0JWTmptdUhvWDZpZ0RlNDhvb1AtVDNsSzV4RXBJVUNXTGFmS3QyOHpNSkZNcm9Nbnk2VlJHeVJvcnhpLWgzNEhKbE9DMzZRZzZpVlpFYnI?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "758fc0fe732953f387c8c2c4",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:45:00+00:00",
+      "last_update": "2026-12-17T15:45:00+00:00",
+      "event": "PM Shehbaz pledges consultation with PPP, allies",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allies",
+        "consultation",
+        "pledges",
+        "ppp",
+        "samaa",
+        "shehbaz",
+        "with"
+      ],
+      "source_excerpt": "PM Shehbaz pledges consultation with PPP, allies samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkVRYzNIZjJnODNGZ0FGNlJvY3RUU1NZNTlrX2taaVdqeXZOYXBsWmxKSUZGOWFIaGRUV1M1dUdCWmpGLXVJSlR0anVjckczTlBOc1VhYklFSXBPV3c1YnlWTzNGcGk5ejczVDJMel9vQVVlTFZWbHBZdXhhY0NEVV9xVlptZw?oc=5",
+          "published_at": "2026-12-17T15:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkVRYzNIZjJnODNGZ0FGNlJvY3RUU1NZNTlrX2taaVdqeXZOYXBsWmxKSUZGOWFIaGRUV1M1dUdCWmpGLXVJSlR0anVjckczTlBOc1VhYklFSXBPV3c1YnlWTzNGcGk5ejczVDJMel9vQVVlTFZWbHBZdXhhY0NEVV9xVlptZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff60079b6e068cd59fb81665",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:32:07+00:00",
+      "last_update": "2026-12-17T15:32:07+00:00",
+      "event": "Punjab’s Local Body Elections Explained | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "body",
+        "dawn",
+        "elections",
+        "english",
+        "explained",
+        "local",
+        "news",
+        "punjab"
+      ],
+      "source_excerpt": "Punjab’s Local Body Elections Explained | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWE1ickRna1Z0YkFwTUplMl9teXB4YVlFbFJweVZ3elB5Z21aLWhKbDhqLVp3ZnZRdzVZVm5DVjIxZ1lRVU9HTHZxc0tlNXNwazI5YmhIRkl2UHlXclVfTXp3U1M5YTFPSVQ5aDZDd3JBMGJEM19VdkZVNzJhTVhGbzhtbkN2cFg5cjVYR1dkR3FTOGN6?oc=5",
+          "published_at": "2026-12-17T15:32:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWE1ickRna1Z0YkFwTUplMl9teXB4YVlFbFJweVZ3elB5Z21aLWhKbDhqLVp3ZnZRdzVZVm5DVjIxZ1lRVU9HTHZxc0tlNXNwazI5YmhIRkl2UHlXclVfTXp3U1M5YTFPSVQ5aDZDd3JBMGJEM19VdkZVNzJhTVhGbzhtbkN2cFg5cjVYR1dkR3FTOGN6?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "53b4a3cfaed035377fb5aa95",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T17:05:08+00:00",
+      "last_update": "2026-12-17T17:05:08+00:00",
+      "event": "Former CJP Gulzar Ahmed’s sister found dead at Karachi residence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahmed",
+        "cjp",
+        "dead",
+        "former",
+        "found",
+        "gulzar",
+        "karachi",
+        "residence",
+        "sister"
+      ],
+      "source_excerpt": "Former CJP Gulzar Ahmed’s sister found dead at Karachi residence",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence",
+          "published_at": "2026-12-17T17:05:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence",
+        "publisher_url": "https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "405e0568d5aa3b90bfd8fd43",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:59:51+00:00",
+      "last_update": "2026-12-17T16:59:51+00:00",
+      "event": "Huzaifa Rehman submits resignation to PM Shehbaz Sharif",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "huzaifa",
+        "rehman",
+        "resignation",
+        "sharif",
+        "shehbaz",
+        "submits"
+      ],
+      "source_excerpt": "Huzaifa Rehman submits resignation to PM Shehbaz Sharif",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif",
+          "published_at": "2026-12-17T16:59:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif",
+        "publisher_url": "https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b50de2b0276047c971cffa6",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:15:59+00:00",
+      "last_update": "2026-12-17T16:15:59+00:00",
+      "event": "Milk prices revised in Karachi, sellers ordered to display official rates",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "display",
+        "karachi",
+        "milk",
+        "official",
+        "ordered",
+        "prices",
+        "rates",
+        "revised",
+        "sellers"
+      ],
+      "source_excerpt": "Milk prices revised in Karachi, sellers ordered to display official rates",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/milk-prices-revised-in-karachi-sellers-ordered-to-display-official-rates",
+          "published_at": "2026-12-17T16:15:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/milk-prices-revised-in-karachi-sellers-ordered-to-display-official-rates",
+        "publisher_url": "https://arynews.tv/milk-prices-revised-in-karachi-sellers-ordered-to-display-official-rates",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1880f75ae58d5c1d66a85020",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:08:07+00:00",
+      "last_update": "2026-12-17T16:08:07+00:00",
+      "event": "PM Shehbaz launches ‘Digital Passport Services’ to expand nationwide access",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "digital",
+        "expand",
+        "launches",
+        "nationwide",
+        "passport",
+        "services",
+        "shehbaz"
+      ],
+      "source_excerpt": "PM Shehbaz launches ‘Digital Passport Services’ to expand nationwide access",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pm-shehbaz-launches-digital-passport-services-to-expand-nationwide-access",
+          "published_at": "2026-12-17T16:08:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pm-shehbaz-launches-digital-passport-services-to-expand-nationwide-access",
+        "publisher_url": "https://arynews.tv/pm-shehbaz-launches-digital-passport-services-to-expand-nationwide-access",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d7013804a5c092d308fd8059",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:05:02+00:00",
+      "last_update": "2026-12-17T16:05:02+00:00",
+      "event": "Punjab announces measures to expand job opportunities for AI-trained individuals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "expand",
+        "for",
+        "individuals",
+        "job",
+        "measures",
+        "opportunities",
+        "punjab",
+        "trained"
+      ],
+      "source_excerpt": "Punjab announces measures to expand job opportunities for AI-trained individuals",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-announces-measures-to-expand-job-opportunities-for-ai-trained-individuals",
+          "published_at": "2026-12-17T16:05:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-announces-measures-to-expand-job-opportunities-for-ai-trained-individuals",
+        "publisher_url": "https://arynews.tv/punjab-announces-measures-to-expand-job-opportunities-for-ai-trained-individuals",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e49c6a8822248a8ea94fd273",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:18:16+00:00",
+      "last_update": "2026-12-17T15:18:16+00:00",
+      "event": "Gold price holds steady in Pakistan as bullion consolidates internationally",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bullion",
+        "consolidates",
+        "gold",
+        "holds",
+        "internationally",
+        "pakistan",
+        "price",
+        "steady"
+      ],
+      "source_excerpt": "Gold price holds steady in Pakistan as bullion consolidates internationally",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gold-price-in-pakistan-today-dec-17-2026",
+          "published_at": "2026-12-17T15:18:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gold-price-in-pakistan-today-dec-17-2026",
+        "publisher_url": "https://arynews.tv/gold-price-in-pakistan-today-dec-17-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15e2032fbe48a8f022dd1cca",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:16:52+00:00",
+      "last_update": "2026-12-17T15:16:52+00:00",
+      "event": "PM Shehbaz shares details of meeting with PPP chairman",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chairman",
+        "details",
+        "meeting",
+        "ppp",
+        "shares",
+        "shehbaz",
+        "with"
+      ],
+      "source_excerpt": "PM Shehbaz shares details of meeting with PPP chairman",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pm-shehbaz-shares-details-of-meeting-with-ppp-chairman",
+          "published_at": "2026-12-17T15:16:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pm-shehbaz-shares-details-of-meeting-with-ppp-chairman",
+        "publisher_url": "https://arynews.tv/pm-shehbaz-shares-details-of-meeting-with-ppp-chairman",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86c5ca3f8d2c8d7b33fb8984",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:23:03+00:00",
+      "last_update": "2026-12-17T16:23:03+00:00",
+      "event": "Peshawar ATC seeks clarification on Sohail Afridi’s custody in Radio Pakistan attack case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afridi",
+        "atc",
+        "attack",
+        "case",
+        "clarification",
+        "custody",
+        "express",
+        "pakistan",
+        "peshawar",
+        "radio",
+        "seeks",
+        "sohail",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar ATC seeks clarification on Sohail Afridi’s custody in Radio Pakistan attack case The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVhaZ3FOMnFHLXhtdmRpa2RvUWlyQU1xbEtWNDNyYU9IMTNIMldXY25SYWpaZWJTd2xaMUd2Ukd6TThQWjlhY3hwRHJ5UTRTZl92YmJZamRhU0xVSUkzN1cxcm0xWnlGX0VXNS1XX3Z5S2xEZm9vTEFEM3dFaVdtalFFZVhVSkJXQXNtSVJiX1VCM2NxRXhhOWF3V2RJWkJYbVEwSmowZU5QMmFXQ1BEV0lKSUx5UEJEM0QwcWVIbmdFN1nSAcsBQVVfeXFMT3o2cGRmZU9MRnVkTjlWcVB3TTc3Y1UwSkFuTDAwRDFRelNSSVg5ei1Pd3MwMXZJX0JwajZsSG9xVW0xejJQTWdjUHBPQjV2azh3SGpsNVJwZ1R3NFBSQWNFYW44SnhFTGJYY1lwQ3BKdlloa1JJUjY1UTRBTWNOdGMxX1p1UEFmdnM4WC1mZXpjLWRQM0VHZllFYWZTOEV0RW5FZHV3NXNKeW1GOElkU1VlX0VEbHc3bVZzcGQwMGZjSUxWc00zSDdDU1E?oc=5",
+          "published_at": "2026-12-17T16:23:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVhaZ3FOMnFHLXhtdmRpa2RvUWlyQU1xbEtWNDNyYU9IMTNIMldXY25SYWpaZWJTd2xaMUd2Ukd6TThQWjlhY3hwRHJ5UTRTZl92YmJZamRhU0xVSUkzN1cxcm0xWnlGX0VXNS1XX3Z5S2xEZm9vTEFEM3dFaVdtalFFZVhVSkJXQXNtSVJiX1VCM2NxRXhhOWF3V2RJWkJYbVEwSmowZU5QMmFXQ1BEV0lKSUx5UEJEM0QwcWVIbmdFN1nSAcsBQVVfeXFMT3o2cGRmZU9MRnVkTjlWcVB3TTc3Y1UwSkFuTDAwRDFRelNSSVg5ei1Pd3MwMXZJX0JwajZsSG9xVW0xejJQTWdjUHBPQjV2azh3SGpsNVJwZ1R3NFBSQWNFYW44SnhFTGJYY1lwQ3BKdlloa1JJUjY1UTRBTWNOdGMxX1p1UEFmdnM4WC1mZXpjLWRQM0VHZllFYWZTOEV0RW5FZHV3NXNKeW1GOElkU1VlX0VEbHc3bVZzcGQwMGZjSUxWc00zSDdDU1E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f029ac779d24a537b8ee4d72",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:54:57+00:00",
+      "last_update": "2026-12-17T15:54:57+00:00",
+      "event": "PTI questions continuation of emergency in KP",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "continuation",
+        "emergency",
+        "pti",
+        "questions",
+        "samaa"
+      ],
+      "source_excerpt": "PTI questions continuation of emergency in KP samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1lwenNHdTBSNkNNREtJZDZwV2FoUG0zMndBOUhIVlZDMDc4RHJpY2d0Y1pGcTFIRVZvaWxRcXR0SUtSM2taZEo2a1ozQS1DY2VLY1Y5TlloaFNObGltNU9pZFBtQjBmNWNiZmw4TlVwdDR5OVIybU5BbVhyM1g3S0VINmFnNVdRVGp2WFo4cG5RWWRWdHc?oc=5",
+          "published_at": "2026-12-17T15:54:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1lwenNHdTBSNkNNREtJZDZwV2FoUG0zMndBOUhIVlZDMDc4RHJpY2d0Y1pGcTFIRVZvaWxRcXR0SUtSM2taZEo2a1ozQS1DY2VLY1Y5TlloaFNObGltNU9pZFBtQjBmNWNiZmw4TlVwdDR5OVIybU5BbVhyM1g3S0VINmFnNVdRVGp2WFo4cG5RWWRWdHc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c679e0f60653776b4085aceb",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:08:00+00:00",
+      "last_update": "2026-12-17T15:08:00+00:00",
+      "event": "PPP, PML-N agree to resolve key national issues, PM Shehbaz says after meeting Bilawal",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "addresses",
+        "after",
+        "agree",
+        "agreed",
+        "amid",
+        "and",
+        "bhutto",
+        "bilawal",
+        "chairman",
+        "consultation",
+        "december",
+        "event",
+        "has",
+        "islamabad",
+        "issues",
+        "key",
+        "meeting",
+        "minister",
+        "national",
+        "pakistan",
+        "party",
+        "peoples",
+        "pml",
+        "ppp",
+        "prime",
+        "radio",
+        "resolve",
+        "revealed",
+        "says",
+        "settle",
+        "sharif",
+        "shehbaz",
+        "that",
+        "the",
+        "through",
+        "zardari"
+      ],
+      "source_excerpt": "Prime Minister Shehbaz Sharif addresses the event in Islamabad on December 17, 2026. — Radio Pakistan Prime Minister Shehbaz Sharif has revealed that he and Pakistan Peoples Party Chairman Bilawal Bhutto-Zardari agreed to settle key national issues through consultation amid a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695474-ppp-pml-n-agree-to-resolve-key-national-issues-pm-shehbaz-says-after-meeting-bilawal",
+          "published_at": "2026-12-17T15:08:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV0xHVzZTcFpKZEZfYUlMTFBmbVlpQVFxOHlkZDJkTDBKUHkxQWhKR1NSYXlmYVgtanN4b3NnLUpsSjFSX3JVYzZzeG9ESVExS3JPRFpxVFRYOU8tallXc19udUJkRDQxQjkxcWtCa2xWcmpuT2pGbW03TEhkbkhyQ0RpNWd0SWZER21DZk5kQ2ZfZXlhV2tjajVFbmtidFpBZW9qZ3hjMlM2UkVaTVE0QVNSbjgyb2Zr?oc=5",
+          "published_at": "2026-12-17T15:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695474-ppp-pml-n-agree-to-resolve-key-national-issues-pm-shehbaz-says-after-meeting-bilawal",
+        "publisher_url": "https://www.geo.tv/latest/695474-ppp-pml-n-agree-to-resolve-key-national-issues-pm-shehbaz-says-after-meeting-bilawal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "21c09b3dafa8a5574e325ffc",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T14:50:29+00:00",
+      "last_update": "2026-12-17T14:50:29+00:00",
+      "event": "Punjab launches Pakistan’s first AI Vision 2029",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2029",
+        "first",
+        "launches",
+        "pakistan",
+        "punjab",
+        "vision"
+      ],
+      "source_excerpt": "Punjab launches Pakistan’s first AI Vision 2029",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-launches-pakistans-first-ai-vision-2029",
+          "published_at": "2026-12-17T14:50:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-launches-pakistans-first-ai-vision-2029",
+        "publisher_url": "https://arynews.tv/punjab-launches-pakistans-first-ai-vision-2029",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "332c8355661f474f68c42b0f",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T14:39:39+00:00",
+      "last_update": "2026-12-17T14:39:39+00:00",
+      "event": "Editorial: Rules on paper mean little until crypto platforms in Pakistan are licensed and supervised",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "are",
+        "crypto",
+        "editorial",
+        "licensed",
+        "little",
+        "mean",
+        "pakistan",
+        "paper",
+        "platforms",
+        "rules",
+        "supervised",
+        "until"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051902/editorial-rules-on-paper-mean-little-until-crypto-platforms-in-pakistan-are-licensed-and-supervised",
+          "published_at": "2026-12-17T14:39:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051902/editorial-rules-on-paper-mean-little-until-crypto-platforms-in-pakistan-are-licensed-and-supervised",
+        "publisher_url": "https://www.dawn.com/news/2051902/editorial-rules-on-paper-mean-little-until-crypto-platforms-in-pakistan-are-licensed-and-supervised",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a582446e4cce609b0e47febf",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T14:19:47+00:00",
+      "last_update": "2026-12-17T14:19:47+00:00",
+      "event": "Passport facility now available at NADRA offices across Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "available",
+        "facility",
+        "nadra",
+        "now",
+        "offices",
+        "pakistan",
+        "passport"
+      ],
+      "source_excerpt": "Passport facility now available at NADRA offices across Pakistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/passport-facility-now-available-at-nadra-offices-across-pakistan",
+          "published_at": "2026-12-17T14:19:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/passport-facility-now-available-at-nadra-offices-across-pakistan",
+        "publisher_url": "https://arynews.tv/passport-facility-now-available-at-nadra-offices-across-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a0aa77705a2e41491ffcedcb",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T16:15:00+00:00",
+      "last_update": "2026-12-17T16:15:00+00:00",
+      "event": "'Strictly' bosses break silence on Lacey Turner's absence from grand final",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absence",
+        "bosses",
+        "break",
+        "final",
+        "from",
+        "geo",
+        "grand",
+        "lacey",
+        "news",
+        "silence",
+        "strictly",
+        "turner"
+      ],
+      "source_excerpt": "'Strictly' bosses break silence on Lacey Turner's absence from grand final Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YZFJfTVdCRzlqeDJuamY4TWFKZDhJajlLb21BVzR1OFFuYzZDMzdpSjBJS2h1VkY0cUh3RUw4QnNITmlLbGpBNTBB?oc=5",
+          "published_at": "2026-12-17T16:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YZFJfTVdCRzlqeDJuamY4TWFKZDhJajlLb21BVzR1OFFuYzZDMzdpSjBJS2h1VkY0cUh3RUw4QnNITmlLbGpBNTBB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b6208a2f7661fd2a87f4ce61",
+      "remembered_at": "2026-12-17T17:15:25.373129+00:00",
+      "event_date": "2026-12-17T15:41:16+00:00",
+      "last_update": "2026-12-17T15:41:16+00:00",
+      "event": "Saudi mining conference postponed after Houthi attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attacks",
+        "conference",
+        "dawn",
+        "houthi",
+        "mining",
+        "postponed",
+        "saudi"
+      ],
+      "source_excerpt": "Saudi mining conference postponed after Houthi attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlJQb1otbk5fQUlGZGVBaGViWUF3MTljS3plN1dWX3hncUkycHZvRkxlT1VFR0ZmNGJ0T0YzMjZ5OVY2ZGQ1aGlZR181eEx6WEc4c3pBZmJGTGJ5Ymx4SFhZdE1Mak1DVDFhMjM0WkpTWU9oeDNkdDczRVRGc2szSFdTMnM3UTJQM0hiVHdNblJ4QQ?oc=5",
+          "published_at": "2026-12-17T15:41:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlJQb1otbk5fQUlGZGVBaGViWUF3MTljS3plN1dWX3hncUkycHZvRkxlT1VFR0ZmNGJ0T0YzMjZ5OVY2ZGQ1aGlZR181eEx6WEc4c3pBZmJGTGJ5Ymx4SFhZdE1Mak1DVDFhMjM0WkpTWU9oeDNkdDczRVRGc2szSFdTMnM3UTJQM0hiVHdNblJ4QQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-17T11:18:42.759355+00:00"
+  "updated_at": "2026-12-17T17:15:25.373129+00:00"
 }

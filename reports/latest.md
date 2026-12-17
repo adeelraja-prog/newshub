@@ -1,15 +1,15 @@
-# News Hub report - Thu 17 Dec, 04:18 PM PKT
+# News Hub report - Thu 17 Dec, 10:15 PM PKT
 
 ## Collection
-- New items this run: 313 | items in rolling pool: 382
-- Unique story clusters: 344 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 4
-- Items per outlet: UrduPoint 100, Geo News 20, Al Jazeera 20, 92newshd.tv 17, ARY News 12, The Express Tribune 11, Dawn Latest 10, ProPakistani 10, TechJuice 10, Samaa TV 9, Dawn 9, Jang Urdu 7
+- New items this run: 304 | items in rolling pool: 518
+- Unique story clusters: 468 (duplicates merged: 50)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
+- Items per outlet: UrduPoint 100, Geo News 25, ARY News 19, Pakistan Today 16, Al Jazeera 15, Jang Urdu 10, ProPakistani 10, TechCrunch 9, TechJuice 9, Dawn 8, samaa tv 6, Engadget 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STILL IN JAIL? | PAKISTAN POLITICS | https://www.youtube.com/watch?v=pNz7UbqSa-w
+- Adeel Raja Shorts: SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING AGAINST HER OWN UNCLE? | https://www.youtube.com/watch?v=_2xs2Z6kI34
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,162 +25,164 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express Tribune Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US Senate Approves Chinese Car Ban That Could Last Decades  [NORMAL]
-- Poster: امریکی سینٹ نے چینی گاڑیوں پر طویل پابندی کی منظوری دیدی / US Senate Approves Chinese Car Ban Through 2042 | category us_politics
-- Alternative headline: US Senate passes bill banning Chinese vehicles through 2042
+### PTI moves NA seeking 'proof of life' for detained KP leaders  [NORMAL]
+- Poster: پی ٹی آئی کا قومی اسمبلی میں گرفتار رہنماؤں کی زندگی کا ثبوت مانگنے کا مطالبہ / PTI seeks proof of life for detained leaders in NA | category politics
+- Alternative headline: PTI demands disclosure of whereabouts and proof of life for detained leaders
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2kyWjVscGRRc2NVd0JMRG1WaWk3M1plamJFLXVUREdJWW4ybUt4TWgzNlhKUl8wRHNGSnk1aVBod0JyMnZqb1Rub0dTclhIRHgxdk50cmY4VUhXQTF4Zk1sRzNHbm12SDlILWM5cEJJeTNQSVRYS3JKMUs2dy1qQXY5eFFJUE5Vb01oemVJdktBQk5hbEHSAZ4BQVVfeXFMT0N5ZXYtSXQzc2JCZGlwa3FZdmYtQXZmeWdXTjQwc3ZhMTRhaEFuMTZFY29OdHZUMWZSdzNaU2ROclJrYmRiTnR1U25hVHBNNXZVN0R3VVpibE80Q3RESTBSTHAwbzRDTy1Gd2c3VURrcTRyMFlCa3pWT2Zzb1lfR0g1aFpmSERrX0hLd0J0bld4NWVkOFdaSUtaN1N3Nnc?oc=5
-- Supporting coverage: Engadget, Bol News, The Express Tribune, ProPakistani
-- Keywords: US Senate Chinese car ban, Chinese automakers, US politics, vehicle ban, The Express Tribune | hashtags: #USSenate #ChinaCars #Automotive #USPolitics
-- Scheduled: Thu 17 Dec, 04:18 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5
+- Supporting coverage: The Express Tribune, Dawn Pakistan, Pakistan Today
+- Keywords: PTI, National Assembly, detained leaders, Khyber Pakhtunkhwa, proof of life, adjournment motion | hashtags: #PTI #NationalAssembly #PakistanPolitics #KhyberPakhtunkhwa
+- Scheduled: Thu 17 Dec, 10:15 PM PKT
 - Caption:
 ```
-The US Senate has passed a significant bill placing a ban on vehicles manufactured by Chinese automakers that could remain in effect through at least 2042.
+The Pakistan Tehreek-e-Insaf has moved the National Assembly seeking proof of life and the whereabouts of its detained leaders from Khyber Pakhtunkhwa.
 
-The United States Senate has passed legislation approving a ban on cars manufactured by Chinese automakers. According to reports, the restriction could remain in place through at least 2042, marking a major policy development concerning the automotive sector.
+The Pakistan Tehreek-e-Insaf (PTI) has moved the National Assembly, submitting an adjournment motion seeking proof of life and the disclosure of the whereabouts of party leaders detained in Khyber Pakhtunkhwa, raising serious concerns regarding their detention status and safety.
 
-امریکی سینٹ نے چینی آٹومیکرز کی تیار کردہ گاڑیوں پر پابندی کی منظوری دینے والا بل پاس کر دیا۔ اطلاعات کے مطابق یہ پابندی کم از کم 2042 تک نافذ رہ سکتی ہے، جو آٹوموٹو سیکٹر کے حوالے سے ایک بڑا پالیسی فیصلہ ہے۔
+پاکستان تحریک انصاف نے قومی اسمبلی میں تحریک التوا جمع کراتے ہوئے خیبر پختونخوا میں حراست میں لیے گئے پارٹی رہنماؤں کی زندگی کا ثبوت اور ان کے ٹھکانے ظاہر کرنے کا مطالبہ کیا ہے، جس سے ان کی حراست اور سلامتی سے متعلق سنگین خدشات ظاہر کیے گئے ہیں۔
 
-First reported by The Express Tribune; also reported by Engadget and ProPakistani.
+First reported by The Express Tribune
 
-#USSenate #ChinaCars #Automotive #USPolitics
+#PTI #NationalAssembly #PakistanPolitics #KhyberPakhtunkhwa
 ```
 
-### UNGA Reaffirms Right to Self-Determination in Pakistan-Backed Resolution  [NORMAL]
-- Poster: اقوام متحدہ جنرل اسمبلی نے حق خودارادیت کی قرارداد منظور کر لی / UNGA Adopts Pakistan-Backed Self-Determination Resolution | category other
-- Alternative headline: UN General Assembly Unanimously Adopts Pakistan-Sponsored Resolution on Self-Determination
+### House overrides Trump's veto on Epstein Files Act  [NORMAL]
+- Poster: امریکی ایوانِ نمائندگان نے ایپسٹین فائلز ایکٹ پر ٹرمپ کا ویٹو مسترد کر دیا / House overrides Trump's veto on Epstein Files Act | category other
+- Alternative headline: US House overrides presidential veto on the Epstein Files Transparency Act
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Samaa TV https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Samaa TV https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF81WjEyR3VoN3V4VFNDdmVNQnZsakYwWEk0WWV4eFNaNXc5MnduNS1fU3dDMmxLOEhfZ3pBeEJNSENxc0JZeDluRUpva0Y5OElOdGxpQmo1TDNiWG9fSVEtUDFhdTkyb0U4N1ZUNGE0eWlkLWpiTGp6M1RPVjA4OENOelFmLW40dWhKcFE3bG5ROE1TQnVWak5ON1hYcm1SVWFobDlmZw?oc=5
-- Supporting coverage: Samaa TV, The Express Tribune, 92newshd.tv, 92newshd.tv
-- Keywords: UNGA self-determination resolution, Pakistan, United Nations, Self-determination, Samaa TV | hashtags: #UNGA #Pakistan #SelfDetermination #UnitedNations
-- Scheduled: Thu 17 Dec, 04:28 PM PKT
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5
+- Supporting coverage: Al Jazeera, Bol News, BBC World, The Current, Geo News, Geo News
+- Keywords: Epstein Files Act, US House, veto override, Donald Trump, transparency legislation | hashtags: #EpsteinFiles #USPolitics #HouseOfRepresentatives #TrumpVeto
+- Scheduled: Thu 17 Dec, 10:25 PM PKT
 - Caption:
 ```
-The United Nations General Assembly has reaffirmed the right to self-determination through a Pakistan-backed resolution.
+The US House of Representatives has voted to override President Trump's veto on the Epstein Files Act, advancing transparency measures.
 
-The United Nations General Assembly has reaffirmed the right to self-determination through a Pakistan-backed resolution. The measure was adopted, highlighting international support for the initiative sponsored by Pakistan.
+The US House of Representatives successfully overrode President Donald Trump's veto on the Epstein Files Act, pushing forward with the transparency legislation despite the presidential opposition minutes before the legislative deadline.
 
-اقوام متحدہ کی جنرل اسمبلی نے پاکستان کی حمایت یافتہ قرارداد کے ذریعے حق خودارادیت کی توثیق کر دی ہے۔ اس قرارداد کو منظور کیا گیا جس سے پاکستان کی طرف سے پیش کردہ اس اقدام کے لیے بین الاقوامی حمایت کا اظہار ہوتا ہے۔
+امریکی ایوانِ نمائندگان نے صدر ڈونلڈ ٹرمپ کی جانب سے ایپسٹین فائلز ایکٹ پر لگائے گئے ویٹو کو کامیابی سے مسترد کر دیا ہے، اور صدارتی مخالفت کے باوجود شفافیت سے متعلق اس قانون کو آگے بڑھا دیا ہے۔
 
-First reported by Samaa TV; also reported by The Express Tribune.
+First reported by Geo News
 
-#UNGA #Pakistan #SelfDetermination #UnitedNations
+#EpsteinFiles #USPolitics #HouseOfRepresentatives #TrumpVeto
 ```
 
-### ADB Signs $45M Package for Women's Financial Inclusion in Pakistan  [NORMAL]
-- Poster: خواتین کی مالی شمولیت کیلئے اے ڈی بی کا 45 ملین ڈالر کا پیکج / ADB Signs $45m Package for Women in Pakistan | category economy
-- Alternative headline: ADB Signs $45m Package to Facilitate Financial Inclusion for Women in Pakistan
+### UK PM Burnham unveils sweeping 10-year plan to reshape Britain  [NORMAL]
+- Poster: برطانوی وزیر اعظم انڈی برنہم نے برطانیہ کی تشکیل نو کا 10 سالہ منصوبہ پیش کر دیا / UK PM unveils 10-year plan to reshape Britain | category other
+- Alternative headline: UK Prime Minister Andy Burnham sets out 10-year transformation agenda
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJXUUlBaFpmcWNJcmZNTVpSazlrR2RFeUUxSHU1YTJXSGNINmNVUEtGLW9YdU04bGdqWmtmQ2VOaHo2b3Q1MWYxei00aXBKUngtRmlmVER1LUhhcGdwZExvWHZLMGp1N3FjbXhRY21Oc0JmZXF1MFRhTmhkbTZ2RUVHX0k3UmNTVS13TUtwcXV5a3VsVG0zX2ZyNnA4RzdQZkFoTV9yZ2NwTGxRaXBzRA?oc=5
-- Supporting coverage: Dawn, Dawn Latest, Investify
-- Keywords: ADB women financial inclusion Pakistan, Asian Development Bank, women empowerment, economy, Dawn | hashtags: #ADB #WomenEmpowerment #PakistanEconomy #FinancialInclusion
-- Scheduled: Thu 17 Dec, 04:38 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain
+- Supporting coverage: ARY News, Al Jazeera, Geo News, Pakistan Today
+- Keywords: Andy Burnham, 10-year plan, UK politics, state intervention, Britain | hashtags: #UKPolitics #AndyBurnham #Britain #10YearPlan
+- Scheduled: Thu 17 Dec, 10:35 PM PKT
 - Caption:
 ```
-The Asian Development Bank has signed a $45 million package aimed at boosting financial inclusion for women in Pakistan.
+UK Prime Minister Andy Burnham has unveiled a 10-year plan aimed at greater state intervention and reshaping Britain's economic direction.
 
-The Asian Development Bank (ADB) has signed a $45 million financial package designed to facilitate financial inclusion for women in Pakistan. The initiative aims to expand economic opportunities and support women through targeted funding.
+Prime Minister Andy Burnham unveiled a 10-year plan to reshape Britain, signaling a push for increased state intervention. Burnham compared his long-term ambitions to historical transformations like the creation of the post-WWII welfare state and free-market reforms.
 
-ایشیائی ترقیاتی بینک (ADB) نے پاکستان میں خواتین کی مالی شمولیت کو آسان بنانے کے لیے 45 ملین ڈالر کے پیکج پر دستخط کر دیے ہیں۔ اس اقدام کا مقصد مالی اعانت کے ذریعے خواتین کو معاشی مواقع فراہم کرنا ہے۔
+برطانوی وزیر اعظم انڈی برنہم نے برطانیہ کی تشکیل نو کے لیے 10 سالہ منصوبے کا اعلان کیا ہے، جس میں ریاست کی مداخلت میں اضافے کا اشارہ دیا گیا ہے۔ برنہم نے اس طویل مدتی منصوبے کا موازنہ جنگِ عظیم دوم کے بعد فلاحی ریاست کے قیام جیسی تاریخی تبدیلیوں سے کیا ہے۔
 
-First reported by Dawn.
+First reported by ARY News; also reported by Reuters
 
-#ADB #WomenEmpowerment #PakistanEconomy #FinancialInclusion
+#UKPolitics #AndyBurnham #Britain #10YearPlan
 ```
 
-### Yemeni Forces and Houthis Clash on Multiple Fronts Near Taiz  [NORMAL]
-- Poster: یمنی فورسز اور حوثیوں کے درمیان تعز کے قریب شدید جھڑپیں / Yemeni Forces and Houthis Clash Near Taiz | category war
-- Alternative headline: Yemeni Forces, Houthis Clash in Taiz; Missiles Downed Over Saudi Arabia
+### US Air Force officer receives first conscientious objector discharge amid Iran war  [NORMAL]
+- Poster: امریکی فضائیہ کے افسر کو ایران جنگ کے تناظر میں پہلا ضمیر کی بنیاد پر ڈسچارج مل گیا / US Air Force officer gets conscientious objector discharge | category other
+- Alternative headline: US Air Force officer gets first conscientious objector discharge over Iran war
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJqdnNaMlYxQlBkYm5ybHNTMlVoMkJKVDVkT2pYcjRJNGpLRENqZlNQTUZka3BfMHVjYUVfVXhCaVdXU0NZTWlCWElJQTdXOEthNFBDTWRJX3V2SjhvTUhaMEhFbVJGZ0NjUUl0V0RpMUJoTl9hNFM1bl9FV042b1Y0elc1ZDFLRERkWTZCS1lLdk0?oc=5
-- Supporting coverage: Dawn, Al Jazeera
-- Keywords: Yemeni forces Houthis clash Taiz, Yemen conflict, Houthis, Taiz, Dawn | hashtags: #Yemen #Houthis #Taiz #MiddleEast
-- Scheduled: Thu 17 Dec, 04:48 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5
+- Supporting coverage: Al Jazeera, Al Jazeera, Dawn, Dawn Latest, Pakistan Today
+- Keywords: conscientious objector, US Air Force, Iran war, military discharge, US military | hashtags: #USAirForce #IranWar #MilitaryDischarge #ConscientiousObjector
+- Scheduled: Thu 17 Dec, 10:45 PM PKT
 - Caption:
 ```
-Fierce clashes have broken out between Yemeni forces and Houthi fighters on several fronts near the city of Taiz.
+A US Air Force officer has received the first conscientious objector discharge amid the ongoing military conflict with Iran.
 
-Clashes have erupted between Yemeni forces and Houthi fighters across several fronts near Taiz. Reports also indicate missile activity in the region, highlighting ongoing conflict dynamics.
+A US Air Force officer has been granted a conscientious objector discharge, marking the first such reported case amid the military escalations and ongoing conflict involving the United States and Iran.
 
-تعز کے قریب کئی محاذوں پر یمنی فورسز اور حوثی جنگجوؤں کے درمیان جھڑپیں شروع ہو گئی ہیں۔ رپورٹس میں خطے میں میزائل سرگرمیوں کا بھی ذکر کیا گیا ہے جو جاری کشیدگی کو ظاہر کرتی ہیں۔
+امریکہ اور ایران کے درمیان جاری فوجی کشیدگی اور تنازع کے تناظر میں ایک امریکی فضائیہ کے افسر کو ضمیر کی بنیاد پر ملازمت سے فارغ (کوشینس ابجیکٹر ڈسچارج) کر دیا گیا ہے، جو کہ اس نوعیت کا پہلا واقعہ ہے۔
 
-First reported by Dawn; also reported by Al Jazeera.
+First reported by Dawn
 
-#Yemen #Houthis #Taiz #MiddleEast
+#USAirForce #IranWar #MilitaryDischarge #ConscientiousObjector
 ```
 
-### OGDC Makes New Gas and Condensate Discovery in Punjab's Attock  [NORMAL]
-- Poster: او جی ڈی سی ایل کی اٹک میں گیس اور کنڈنسیٹ کی نئی دریافت / OGDC Makes Gas and Condensate Discovery in Attock | category economy
-- Alternative headline: OGDC makes gas and condensate discovery in Punjab's Attock district
+### Iran’s economy contracts by 10.8pc amid ongoing war with US  [NORMAL]
+- Poster: امریکہ کے ساتھ جنگ کے باعث ایران کی معیشت میں 10.8 فیصد کمی واقع ہوئی ہے / Iran's economy contracts 10.8pc amid US war | category economy
+- Alternative headline: Iran reports 10.8% half-year GDP contraction amid US conflict and sanctions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpQdDllWWNZYTBVR3AwbktjVGZ3SVFEblRDYm50aXlxMzZtUWN6eWd2TDl6blpFUGVabTR4VjJyb3ZleFBQdEN3TXJKRkhRQ3NpYUtlQjhjbWM1b3gxMTRkQl9IcmRFR19KNmxfUWFnTlBSZ3pQU3JVanp5MkNDNnNFT20tZEJXNmFSOHJyb1NWdGNVTm9XWHVxZlRvNkV0MFE?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: OGDC gas discovery Attock, OGDC, gas discovery, Attock, Punjab | hashtags: #OGDC #GasDiscovery #Attock #PakistanEnergy
-- Scheduled: Thu 17 Dec, 04:58 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5
+- Supporting coverage: samaa tv, Business Recorder, Investify, Anadolu Ajansı, ASHARQ AL-AWSAT English
+- Keywords: Iran economy, GDP contraction, US war, sanctions, statistics centre | hashtags: #IranEconomy #GDP #USIranWar #Sanctions
+- Scheduled: Thu 17 Dec, 10:55 PM PKT
 - Caption:
 ```
-OGDC has announced a significant new discovery of gas and condensate in Punjab's Attock district.
+Official statistics indicate that Iran's economy contracted by 10.8 percent during the first half of the year amid conflict with the US.
 
-Oil and Gas Development Company (OGDC) has announced a new gas and condensate discovery in Punjab's Attock district. The find is expected to contribute to domestic energy production resources.
+Official figures from Iran's statistics center reveal that the country's half-year GDP contracted by 10.8 percent, heavily impacted by the ongoing war and economic sanctions involving the United States.
 
-آئل اینڈ گیس ڈویلپمنٹ کمپنی (OGDC) نے پنجاب کے ضلع اٹک میں گیس اور کنڈنسیٹ کی نئی دریافت کا اعلان کیا ہے۔ اس دریافت سے ملکی توانائی کے ذخائر میں اضافے کی توقع ہے۔
+ایران کے ادارہ شماریات کے مطابق امریکہ کے ساتھ جاری جنگ اور پابندیوں کے باعث ملک کی معیشت میں سال کے پہلے نصف کے دوران 10.8 فیصد کی گراوٹ ریکارڈ کی گئی ہے۔
 
-First reported by Dawn.
+First reported by samaa tv
 
-#OGDC #GasDiscovery #Attock #PakistanEnergy
+#IranEconomy #GDP #USIranWar #Sanctions
 ```
 
-### Islamabad Private Schools Told to Relax Uniform Rules Amid Cold  [NORMAL]
-- Poster: اسلام آباد کے نجی اسکولوں کو سردی کے باعث یونیفارم کی پابندی نرم کرنے کی ہدایت / Islamabad Schools Told to Relax Uniform Rules | category weather
-- Alternative headline: Islamabad Private Schools Asked to Relax Uniform Rules Amid Cold Weather
+### FCC suspends ECP schedule for local govt polls in 21 Punjab districts  [NORMAL]
+- Poster: وفاقی آئینی عدالت نے پنجاب کے 21 اضلاع میں بلدیاتی انتخابات کا شیڈول معطل کر دیا / FCC suspends ECP schedule for Punjab local polls | category politics
+- Alternative headline: Federal Constitutional Court halts Punjab local government election schedule
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0diblhvUFYwZHNaaVgxY29jd2s4b0VBWDJkMk4wYU1hYUlubXQ5WUdXQkdGWlpQMENNYWZuRG1Ia1lwc2F5Y0JMVE9vV1NPakRSbHQxRktZTVV5d05lRC1ab1FNOEpNemliZzhsNDNqYmNoY3JCVXRRbC14bVhMMTNLc2hVbnFJQ3V4YjlfT0xnY0J3Z2ZCNGF2cTFfT01adlHSAaoBQVVfeXFMTV8zR1lfSDFTbWx4Y2o4Nk81MzJkc01rQzlWTDQ5Zno5dkM0VlptMnY5Q1cxUTQtWXBlcXRqclpCdzVzZVd5Vl82VWVpN2FoTjBSUUdFSER6VE82TTMyQi11a0ROZnJUcW5MTDhRX3ZLcTBrMklPcE5jWW9YanhDLVgyWmU0VGloXzk5bUpPUFJleEtqTEZCdmhuV3lrMHdHR1hVNlAwSFRIUnc?oc=5
-- Supporting coverage: ProPakistani, The Express Tribune
-- Keywords: Islamabad private schools uniform cold weather, Islamabad schools, cold weather, uniform relaxation, The Express Tribune | hashtags: #Islamabad #ColdWeather #Schools #Pakistan
-- Scheduled: Thu 17 Dec, 05:08 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab
+- Supporting coverage: Dawn Pakistan, Pakistan Today
+- Keywords: Federal Constitutional Court, ECP, local government polls, Punjab districts, election schedule | hashtags: #FCC #ECP #PunjabLocalPolls #PakistanNews
+- Scheduled: Thu 17 Dec, 11:05 PM PKT
 - Caption:
 ```
-Private schools in Islamabad have been directed to relax uniform regulations for students amid ongoing cold weather conditions.
+The Federal Constitutional Committee/Court has suspended the ECP's election schedule for local government polls across 21 districts of Punjab.
 
-Private educational institutions in Islamabad have been instructed to relax school uniform rules for students due to the prevailing cold weather conditions, providing relief to children attending classes.
+The Federal Constitutional Court (FCC) suspended the Election Commission of Pakistan's schedule for local government elections in 21 districts of Punjab. The court took up a challenge questioning the validity of the Punjab Local Government Act 2025 and issued notices to relevant authorities.
 
-اسلام آباد کے نجی تعلیمی اداروں کو ہدایت کی گئی ہے کہ وہ شدید سردی کے پیش نظر طلباء کے لیے اسکول یونیفارم کی پابندی میں نرمی کریں تاکہ بچوں کو سہولت مل سکے۔
+وفاقی آئینی عدالت (FCC) نے الیکشن کمیشن آف پاکستان کی جانب سے پنجاب کے 21 اضلاع میں بلدیاتی انتخابات کے لیے جاری کردہ شیڈول کو معطل کر دیا۔ عدالت نے پنجاب لوکل گورنمنٹ ایکٹ 2025 کے خلاف دائر درخواست پر سماعت کرتے ہوئے متعلقہ حکام کو نوٹس جاری کر دیے ہیں۔
 
-First reported by The Express Tribune; also reported by ProPakistani.
+First reported by Dawn Pakistan
 
-#Islamabad #ColdWeather #Schools #Pakistan
+#FCC #ECP #PunjabLocalPolls #PakistanNews
 ```
 
-- Indian outlets blocked this run: 17 items
+- Indian outlets blocked this run: 14 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -310,32 +312,34 @@ First reported by The Express Tribune; also reported by ProPakistani.
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
-- [queued] normal | IMF Confirms No Talks with Pakistan Government on Creating New Provinc | Thu 17 Dec, 10:30 AM PKT
-- [queued] normal | JS Bank Receives Regulatory Approval to Launch Islamic Banking Operati | Thu 17 Dec, 10:40 AM PKT
 - [queued] promo | [YouTube] ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STI | Thu 17 Dec, 04:18 PM PKT
-- [queued] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
+- [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
 - [queued] normal | UNGA Reaffirms Right to Self-Determination in Pakistan-Backed Resoluti | Thu 17 Dec, 04:28 PM PKT
 - [queued] normal | ADB Signs $45M Package for Women's Financial Inclusion in Pakistan | Thu 17 Dec, 04:38 PM PKT
 - [queued] normal | Yemeni Forces and Houthis Clash on Multiple Fronts Near Taiz | Thu 17 Dec, 04:48 PM PKT
 - [queued] normal | OGDC Makes New Gas and Condensate Discovery in Punjab's Attock | Thu 17 Dec, 04:58 PM PKT
 - [queued] normal | Islamabad Private Schools Told to Relax Uniform Rules Amid Cold | Thu 17 Dec, 05:08 PM PKT
+- [queued] promo | [YouTube] SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING | Thu 17 Dec, 10:15 PM PKT
+- [queued] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
+- [queued] normal | House overrides Trump's veto on Epstein Files Act | Thu 17 Dec, 10:25 PM PKT
+- [queued] normal | UK PM Burnham unveils sweeping 10-year plan to reshape Britain | Thu 17 Dec, 10:35 PM PKT
+- [queued] normal | US Air Force officer receives first conscientious objector discharge a | Thu 17 Dec, 10:45 PM PKT
+- [queued] normal | Iran’s economy contracts by 10.8pc amid ongoing war with US | Thu 17 Dec, 10:55 PM PKT
+- [queued] normal | FCC suspends ECP schedule for local govt polls in 21 Punjab districts | Thu 17 Dec, 11:05 PM PKT
 
 ## Publishing this run
-- Published 'Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandatory Recusal Rules'.
+- Published 'US Senate Approves Chinese Car Ban That Could Last Decades'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7777 | output tokens: 2929
+- Calls: 6 | prompt tokens: 10609 | output tokens: 3660
 - Errors: 4
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
