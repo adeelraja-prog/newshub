@@ -270463,7 +270463,1268 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9652fae3e9cc8fa46099572",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:36:26+00:00",
+      "last_update": "2026-12-17T20:46:00+00:00",
+      "event": "TODAY’S PAPER | December 18, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 18, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iR3JxdDdhMG9UeGV6VngyU2FybTN3YWhsR1FFek0yS0c3NEx1cVhwSnhnaDVIaGxUQmZjbTBfNHBmUDdlWE4zaEdZVkYxOEJOWWI2WXlycGdUWGJrd01UdGNvU25EWnQ5Y2wyTU5maFU1Zw?oc=5",
+          "published_at": "2026-12-17T20:36:26+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5",
+          "published_at": "2026-12-17T20:46:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca91f99951c53db28a30853f",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:11:44+00:00",
+      "last_update": "2026-12-17T20:11:44+00:00",
+      "event": "Sindh cabinet approves BRT Red Line facility at KGA Ground",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approves",
+        "brt",
+        "cabinet",
+        "facility",
+        "ground",
+        "kga",
+        "line",
+        "red",
+        "sindh"
+      ],
+      "source_excerpt": "Sindh cabinet approves BRT Red Line facility at KGA Ground",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground",
+          "published_at": "2026-12-17T20:11:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground",
+        "publisher_url": "https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d5385c1249a445563b7ccc19",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:00:44+00:00",
+      "last_update": "2026-12-17T20:00:44+00:00",
+      "event": "Pakistan welcomes China’s proposal to establish Smart Agriculture Park",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agriculture",
+        "china",
+        "establish",
+        "pakistan",
+        "park",
+        "proposal",
+        "smart",
+        "welcomes"
+      ],
+      "source_excerpt": "Pakistan welcomes China’s proposal to establish Smart Agriculture Park",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park",
+          "published_at": "2026-12-17T20:00:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park",
+        "publisher_url": "https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "086a94eb4acb4e7056752998",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:29:01+00:00",
+      "last_update": "2026-12-17T19:29:01+00:00",
+      "event": "Germany Skilled Worker Visa: A complete guide for Pakistani applicants",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "applicants",
+        "complete",
+        "for",
+        "germany",
+        "guide",
+        "pakistani",
+        "skilled",
+        "visa",
+        "worker"
+      ],
+      "source_excerpt": "Germany Skilled Worker Visa: A complete guide for Pakistani applicants",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants",
+          "published_at": "2026-12-17T19:29:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants",
+        "publisher_url": "https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "512610e67630c45f380e572f",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:29:22+00:00",
+      "last_update": "2026-12-17T19:29:22+00:00",
+      "event": "Pakistan's child nutrition crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "child",
+        "crisis",
+        "express",
+        "nutrition",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan's child nutrition crisis The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5",
+          "published_at": "2026-12-17T19:29:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bc9308fdbe9ca170cf36d069",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:18:25+00:00",
+      "last_update": "2026-12-17T19:18:25+00:00",
+      "event": "Daryl Mitchell excited about return to Lahore Qalandars for PSL 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "about",
+        "daryl",
+        "excited",
+        "for",
+        "lahore",
+        "mitchell",
+        "psl",
+        "qalandars",
+        "return",
+        "samaa"
+      ],
+      "source_excerpt": "Daryl Mitchell excited about return to Lahore Qalandars for PSL 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTk1yNUtLU01OTXQwbVdmQnNVbkFaQzJfVzhoeDVNYklTUWdsV1l0WTJaOEJkVzNSUzFXQmo1azNlMDQweFE3MVVJRm5aYkV5em9ObGZYSWtKb3JhTXFEXzllaWVZdElXOGVHcVAzcGRadTVKU2NZZjhlMEpKb3VILUhjd2VwdXFJVUJLZEh5NlE3NkFSWU03a1J2a2c4TGx3SHc?oc=5",
+          "published_at": "2026-12-17T19:18:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTk1yNUtLU01OTXQwbVdmQnNVbkFaQzJfVzhoeDVNYklTUWdsV1l0WTJaOEJkVzNSUzFXQmo1azNlMDQweFE3MVVJRm5aYkV5em9ObGZYSWtKb3JhTXFEXzllaWVZdElXOGVHcVAzcGRadTVKU2NZZjhlMEpKb3VILUhjd2VwdXFJVUJLZEh5NlE3NkFSWU03a1J2a2c4TGx3SHc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56099408c3d21cc7ddd2ed04",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:01:14+00:00",
+      "last_update": "2026-12-17T19:01:14+00:00",
+      "event": "Three terrorists killed in joint CTD, army operation in Peshawar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "army",
+        "ctd",
+        "express",
+        "joint",
+        "killed",
+        "operation",
+        "peshawar",
+        "terrorists",
+        "the",
+        "three",
+        "tribune"
+      ],
+      "source_excerpt": "Three terrorists killed in joint CTD, army operation in Peshawar The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0REY09mRkdtYVk5TEQ2MVVqdHRJSTRNTEJkbDdqUy1kVElYUl9jWTVoV1VqZ0xEN3RCVzV3LTRWcUpISkhQMVdXV1lhX3pOekxEOGdEQW5ldHNmS0tYUEJkTk5fdXYya0d0dHBMSlZtcVpuTFNqZ3BXU3hBbVZGZFhBMDJFeFJZenhEMnZzNTZnZFg4SEUzOGJVXzEzTWxBZ0E?oc=5",
+          "published_at": "2026-12-17T19:01:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0REY09mRkdtYVk5TEQ2MVVqdHRJSTRNTEJkbDdqUy1kVElYUl9jWTVoV1VqZ0xEN3RCVzV3LTRWcUpISkhQMVdXV1lhX3pOekxEOGdEQW5ldHNmS0tYUEJkTk5fdXYya0d0dHBMSlZtcVpuTFNqZ3BXU3hBbVZGZFhBMDJFeFJZenhEMnZzNTZnZFg4SEUzOGJVXzEzTWxBZ0E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e43a150c0736dabcfa1abf67",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T18:14:51+00:00",
+      "last_update": "2026-12-17T18:14:51+00:00",
+      "event": "Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3hBSkF0dzdmYXJITzc0dzlQb3RpRWtMdFdIa0lFbmp2Y2cycUE3UzZGVXZOUjNvNDVYUnI3N1h5WlRqYU1nZkF2Z2NsajZjc2ZfVW1MWW9iMVFsNGhYeDUxLVAxSEFjTm53ZU5vN1VNTGVzUHU5bDdYRG8zS2RPcTZUUHlIZHZ3ZWdiUl9Na2hoVHRuNHpXLUNiTUFGRk5lWVItRXFXMEFNelFOQmc?oc=5",
+          "published_at": "2026-12-17T18:14:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3hBSkF0dzdmYXJITzc0dzlQb3RpRWtMdFdIa0lFbmp2Y2cycUE3UzZGVXZOUjNvNDVYUnI3N1h5WlRqYU1nZkF2Z2NsajZjc2ZfVW1MWW9iMVFsNGhYeDUxLVAxSEFjTm53ZU5vN1VNTGVzUHU5bDdYRG8zS2RPcTZUUHlIZHZ3ZWdiUl9Na2hoVHRuNHpXLUNiTUFGRk5lWVItRXFXMEFNelFOQmc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d282705666d4f015b3d7100d",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:58:35+00:00",
+      "last_update": "2026-12-17T20:58:35+00:00",
+      "event": "Capital Talk | 17th Dec 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "17th",
+        "2026",
+        "capital",
+        "dec",
+        "geo",
+        "news",
+        "talk"
+      ],
+      "source_excerpt": "Capital Talk | 17th Dec 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DUFlmckgwWUFTRWc5ME43bWVZTmQ4endnQ2ZlWGIxOEtrNm1iWHl1SENLeFhqQm5FYUZJalcwUXJiTGVUUVFTSlFOS3VkZEVOM3M2SWYtOFpzV1podG9aUV9IdFR6cUlqVG1TMDgyUEp3TUx1Z2Y0N2o0Zw?oc=5",
+          "published_at": "2026-12-17T20:58:35+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxblkyZzI1eUVacnJXVlU3RENkSXpnUV9tZExqc19TUXRUbGlxNFljbG5IajNGeUpVZHJ0NGhWbE45WVZ6QzhnVXlwT21vdXhIdjF5aHptSDFZN01yc01nTlNtRmtWNkFfZWxaN2dzS2RkdUxTY3NjSw?oc=5",
+          "published_at": "2026-12-17T20:58:35+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDJ2TGE5aFJGUEczY3VVTzkyN2FHQ0c1dEdnaVl2TW4tTEhQelphVTdHNlNrRUEwNEhwT0NRM3BQaU02RkNwNHVnUnZicFdCVEhwRklkNmNOUUtfM2ZVSno4OU1ncmozV0s1bUFIdGpMS2pZZWN1UjNxYU9MNWF3MndCaEZlcW1HVmtoakVPSXd3aFdsZDZVOEI3aFBFZ1NyRzE1WXh4SDVLZw?oc=5",
+          "published_at": "2026-12-17T20:58:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DUFlmckgwWUFTRWc5ME43bWVZTmQ4endnQ2ZlWGIxOEtrNm1iWHl1SENLeFhqQm5FYUZJalcwUXJiTGVUUVFTSlFOS3VkZEVOM3M2SWYtOFpzV1podG9aUV9IdFR6cUlqVG1TMDgyUEp3TUx1Z2Y0N2o0Zw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a3dff7d20f40f18a45cc211",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T21:16:00+00:00",
+      "last_update": "2026-12-17T21:16:00+00:00",
+      "event": "Karen Gillan broke Alex Wolff's rib on 'Jumanji' set",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alex",
+        "broke",
+        "geo",
+        "gillan",
+        "jumanji",
+        "karen",
+        "news",
+        "rib",
+        "set",
+        "wolff"
+      ],
+      "source_excerpt": "Karen Gillan broke Alex Wolff's rib on 'Jumanji' set Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTQ3a200TFlWZWFMemt2THJwTmx5MEVkVTVTM2duMmlMdFZ1MEtkcWJwNmVUN0dzQk9UcUowVkJPVWRvcTF0SmE0SnpXc25zdGI1VVo2VV9zVXcxQlA3LTYwQmJfUExVODJlazAzbWZ5TTlRcmtESVJfVWk3bDVPQzFBQ1ljeWU1ZFE?oc=5",
+          "published_at": "2026-12-17T21:16:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695528-karen-gillan-broke-alex-wolffs-rib-on-jumanji-set",
+          "published_at": "2026-12-17T21:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTQ3a200TFlWZWFMemt2THJwTmx5MEVkVTVTM2duMmlMdFZ1MEtkcWJwNmVUN0dzQk9UcUowVkJPVWRvcTF0SmE0SnpXc25zdGI1VVo2VV9zVXcxQlA3LTYwQmJfUExVODJlazAzbWZ5TTlRcmtESVJfVWk3bDVPQzFBQ1ljeWU1ZFE?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a819c3a3d4003eb2d74448e5",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:45:00+00:00",
+      "last_update": "2026-12-17T19:45:00+00:00",
+      "event": "Disney accused of 'overlooking' smaller cinemas over 'Avengers: Doomsday'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accused",
+        "avengers",
+        "cinemas",
+        "disney",
+        "doomsday",
+        "international",
+        "news",
+        "over",
+        "overlooking",
+        "smaller",
+        "the"
+      ],
+      "source_excerpt": "Disney accused of 'overlooking' smaller cinemas over 'Avengers: Doomsday' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEdGY2ZxOWcxWmNFSDRoTnVfaGltR1g2SVU1djlsZHJOT29fNVNwVmpKVjNEX0pYR0poU2pjUUVKWWtOQUphVUxHWmpaazRlUGt2cWNEb0h5Ti1qODR0X3N2LUV5dmhnMWtieGZpWXJOTU05XzZvODlHZEMzWmJlYXBuMzYxM2dZTUtwcFNqdGlfTkdOU2lUQzJOUEVMYjEzZHFwLW5uVDlxS2doQ0dZ0gGrAUFVX3lxTE5QcTc5NHZRbUlicmF5MW9oaUNuSkZJNGJlWWo1VWd5M0JyU2FXR0xHQmg4TGlKcXNGYUkydkZHMlhaTVU5S2xUVlhja0VkUnhkVzE5XzhRbXQ4bjRPVElxQnlmcVRqb1dMZ2RkeXlpVGhrQW1xdnFtYU5ta0FGNkJQZ2JVak1zN0FyNERSTHAwZmdkZEt5UVJ1UVlWS0RySXNQWlJiNWtvMEYydw?oc=5",
+          "published_at": "2026-12-17T19:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEdGY2ZxOWcxWmNFSDRoTnVfaGltR1g2SVU1djlsZHJOT29fNVNwVmpKVjNEX0pYR0poU2pjUUVKWWtOQUphVUxHWmpaazRlUGt2cWNEb0h5Ti1qODR0X3N2LUV5dmhnMWtieGZpWXJOTU05XzZvODlHZEMzWmJlYXBuMzYxM2dZTUtwcFNqdGlfTkdOU2lUQzJOUEVMYjEzZHFwLW5uVDlxS2doQ0dZ0gGrAUFVX3lxTE5QcTc5NHZRbUlicmF5MW9oaUNuSkZJNGJlWWo1VWd5M0JyU2FXR0xHQmg4TGlKcXNGYUkydkZHMlhaTVU5S2xUVlhja0VkUnhkVzE5XzhRbXQ4bjRPVElxQnlmcVRqb1dMZ2RkeXlpVGhrQW1xdnFtYU5ta0FGNkJQZ2JVak1zN0FyNERSTHAwZmdkZEt5UVJ1UVlWS0RySXNQWlJiNWtvMEYydw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4fb8c489dd43a73dce02c30f",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:41:15+00:00",
+      "last_update": "2026-12-17T19:41:15+00:00",
+      "event": "Netflix pairs Matthew McConaughey and Rosamund Pike for 'Affairs of State'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "and",
+        "express",
+        "for",
+        "matthew",
+        "mcconaughey",
+        "netflix",
+        "pairs",
+        "pike",
+        "rosamund",
+        "state",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Netflix pairs Matthew McConaughey and Rosamund Pike for 'Affairs of State' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0VpcUtWMjU0a1d6RGkzcVJORWkwUTJnNHRaQm1vcFZjZ0xhQ0VmbEJHRUZlYW95cVp5OVRXUEVhbU9vNWg3eVpPLU9sQjFXNTNERFA3Ny12SjZpZkdCYWFkX0dvLXhrcXVpWVdVb1pJWFlXU1Jva28yaXJkS1M5NjVqbUZsN0p0VS12RVp1ZjBmSXRZRFFCTkFnMmlTbkJpSWZ5aWJqOW5YY2Fmemc?oc=5",
+          "published_at": "2026-12-17T19:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0VpcUtWMjU0a1d6RGkzcVJORWkwUTJnNHRaQm1vcFZjZ0xhQ0VmbEJHRUZlYW95cVp5OVRXUEVhbU9vNWg3eVpPLU9sQjFXNTNERFA3Ny12SjZpZkdCYWFkX0dvLXhrcXVpWVdVb1pJWFlXU1Jva28yaXJkS1M5NjVqbUZsN0p0VS12RVp1ZjBmSXRZRFFCTkFnMmlTbkJpSWZ5aWJqOW5YY2Fmemc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "75b02a1afbd0cea4e02fa48e",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:09:39+00:00",
+      "last_update": "2026-12-17T20:09:39+00:00",
+      "event": "Academic dishonesty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "academic",
+        "dishonesty",
+        "express",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Academic dishonesty The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeGVXRWpfRmU5UDFZWlNtelNOWTd2M1M0eFFoVkw3eW1welUxMUh4Nl9jTFVUMFBGY1lPT0xKUUExbDR1U2V2UjJxblVQWnowM1NRdmttZEpNeWZ4UXBBdFpDZk15Nk1l?oc=5",
+          "published_at": "2026-12-17T20:09:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeGVXRWpfRmU5UDFZWlNtelNOWTd2M1M0eFFoVkw3eW1welUxMUh4Nl9jTFVUMFBGY1lPT0xKUUExbDR1U2V2UjJxblVQWnowM1NRdmttZEpNeWZ4UXBBdFpDZk15Nk1l?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ccef358a7f889f91bc5868f",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:59:29+00:00",
+      "last_update": "2026-12-17T19:59:29+00:00",
+      "event": "Empty stoves",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "empty",
+        "express",
+        "stoves",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Empty stoves The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeDdPb0o0dUlDRm9IQXZoaThGTnVaeU1Fb1FKcXp4QjJid2kxcU1hVzQ4UnR1aGhtQUF5Qm9WcjhRMXFMVjhUMUVEZXMtYU1SdTVnaWF0eFJCaFBYbTdz?oc=5",
+          "published_at": "2026-12-17T19:59:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeDdPb0o0dUlDRm9IQXZoaThGTnVaeU1Fb1FKcXp4QjJid2kxcU1hVzQ4UnR1aGhtQUF5Qm9WcjhRMXFMVjhUMUVEZXMtYU1SdTVnaWF0eFJCaFBYbTdz?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2325d5f530f4bce491d97eed",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:59:29+00:00",
+      "last_update": "2026-12-17T19:59:29+00:00",
+      "event": "When movement speaks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "movement",
+        "speaks",
+        "the",
+        "tribune",
+        "when"
+      ],
+      "source_excerpt": "When movement speaks The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tX3JtQ0QtZDd3cU5sY3FyVFQta3E5TzhiTFU0bjZwUDBXbEEyRDF6Z2sySW5NNlItSlRWY1F3NG9nOEpCRTY4dWhmdG9fRGlsRE1OaS15LVhJYm5fNkFLeUJCRFRHVGppdFE?oc=5",
+          "published_at": "2026-12-17T19:59:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tX3JtQ0QtZDd3cU5sY3FyVFQta3E5TzhiTFU0bjZwUDBXbEEyRDF6Z2sySW5NNlItSlRWY1F3NG9nOEpCRTY4dWhmdG9fRGlsRE1OaS15LVhJYm5fNkFLeUJCRFRHVGppdFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5fc67452251a7c4701114bb9",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:50:17+00:00",
+      "last_update": "2026-12-17T19:50:17+00:00",
+      "event": "Indus water crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crisis",
+        "express",
+        "indus",
+        "the",
+        "tribune",
+        "water"
+      ],
+      "source_excerpt": "Indus water crisis The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xZzVlUklLUEUzak9qTDVHQVgyYlNsSzBXTTl3Y2VURDlrSlJvVkZGNHZwTW9vNnlSY3FoNHZjNUYwMjE0Q2twRFdMVzRucmVJUmNIZGlxOU9Sc3FEYnNkSmVsOXZKZ9IBbkFVX3lxTE9hSHJPN1FCa3owaTg5T2lyRk4xR1dmTGwtQXZNSHFsZ1NuSHN3UWJpSHJqNkVURmtfVDBheE80Y29vdGxqc3p0dFBVN0lGMENSM2pPcksyTVphRndFT2Vjekxfd1RNa2VJQWlPZ093?oc=5",
+          "published_at": "2026-12-17T19:50:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xZzVlUklLUEUzak9qTDVHQVgyYlNsSzBXTTl3Y2VURDlrSlJvVkZGNHZwTW9vNnlSY3FoNHZjNUYwMjE0Q2twRFdMVzRucmVJUmNIZGlxOU9Sc3FEYnNkSmVsOXZKZ9IBbkFVX3lxTE9hSHJPN1FCa3owaTg5T2lyRk4xR1dmTGwtQXZNSHFsZ1NuSHN3UWJpSHJqNkVURmtfVDBheE80Y29vdGxqc3p0dFBVN0lGMENSM2pPcksyTVphRndFT2Vjekxfd1RNa2VJQWlPZ093?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "698e007cf58a099a5dc65ae9",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:03:45+00:00",
+      "last_update": "2026-12-17T20:03:45+00:00",
+      "event": "A Trump show",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "show",
+        "the",
+        "tribune",
+        "trump"
+      ],
+      "source_excerpt": "A Trump show The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ybzdCS3BBcEY1elFRY3h2TjlSZGtSZi1Iclg1MUo1SnA2c3pXVG1QeTJvZFU4WmI3LTBFWjRSTThIZW5TTzdYdDk5Z3kwVnNKczAyT0E0bjIzNzRoSXfSAWZBVV95cUxOaEo2cmNZa09ybjFEc0FOeVlHTEoxUkxDTGxNWjVvdDBSOThNVEN5dk9qekdLZEJFSWlQR25iSG5nV3FXbFduMVh0NWFHWVVVc2t0WWc1MXJ0dlMzSkxweWpqQ1dQYnc?oc=5",
+          "published_at": "2026-12-17T20:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ybzdCS3BBcEY1elFRY3h2TjlSZGtSZi1Iclg1MUo1SnA2c3pXVG1QeTJvZFU4WmI3LTBFWjRSTThIZW5TTzdYdDk5Z3kwVnNKczAyT0E0bjIzNzRoSXfSAWZBVV95cUxOaEo2cmNZa09ybjFEc0FOeVlHTEoxUkxDTGxNWjVvdDBSOThNVEN5dk9qekdLZEJFSWlQR25iSG5nV3FXbFduMVh0NWFHWVVVc2t0WWc1MXJ0dlMzSkxweWpqQ1dQYnc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "708a604c8350e6adcf2897a8",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:57:21+00:00",
+      "last_update": "2026-12-17T19:57:21+00:00",
+      "event": "Consensual way",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "consensual",
+        "express",
+        "the",
+        "tribune",
+        "way"
+      ],
+      "source_excerpt": "Consensual way The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdW41SUZFYWh0OUpVUGRJbGtzWHZEaW5oYjdqUUFTTnNvWHBKQ3I4eW5pdUZ6SW1vU014UjRFdVNQY1ZiTFRSa0loS1BDR2drSnpTbndWNjdGMWJMRkRzN9IBaEFVX3lxTE1iY3lFSk1LejZRZURoYXVrbU41Ul9iMlNaemg5amtRTDlhbzM2OFc1dU05bmFMcHh4SlJNWjBaSGxKMHlBZngxMTVIYnlXTTQ2YkNhWU1zZWVtVnExaVZZanl2aHkzdmpF?oc=5",
+          "published_at": "2026-12-17T19:57:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdW41SUZFYWh0OUpVUGRJbGtzWHZEaW5oYjdqUUFTTnNvWHBKQ3I4eW5pdUZ6SW1vU014UjRFdVNQY1ZiTFRSa0loS1BDR2drSnpTbndWNjdGMWJMRkRzN9IBaEFVX3lxTE1iY3lFSk1LejZRZURoYXVrbU41Ul9iMlNaemg5amtRTDlhbzM2OFc1dU05bmFMcHh4SlJNWjBaSGxKMHlBZngxMTVIYnlXTTQ2YkNhWU1zZWVtVnExaVZZanl2aHkzdmpF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e6306191662578e048b7a346",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T19:41:15+00:00",
+      "last_update": "2026-12-17T19:41:15+00:00",
+      "event": "Girls' education - a hidden casualty of Mideast turmoil",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "casualty",
+        "education",
+        "express",
+        "girls",
+        "hidden",
+        "mideast",
+        "the",
+        "tribune",
+        "turmoil"
+      ],
+      "source_excerpt": "Girls' education - a hidden casualty of Mideast turmoil The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnY3NnV4UkZRRDl0YmE0c3ZsVEJvLWhPZGs3S0h2WURtYnZEWGZRWE15S2UxWWUyN013Yl9UUVF4cEJsd0VXOGhxT3lrcDg5dC1CMlZCeldUYm1OWFdBOVZ6aGpKbExSTFgyM3V6RC12SFBpLTdQNDVOaG9YMGk3dHY3ZkFyemQxdkNMNXplMmYwNnPSAZsBQVVfeXFMT3h4QnhFSGlRT1NVc2o4dnN6UE1YU3N0cWhKY2RXYkdXUEhNX2VkdzhtWF9XbnVyMkdueG9KSGNoOUhNYXpBRUNXVFJrWXBycWxRV0swUV9lRm9uSzZXcE00ZGV6dWVfaTk4X1R0cFBKelNGZnpZUjQtOUp4SGZnUFBsWktGVWtEaHVJbjB2Sm1hSFRpQ1ltVjR4N2M?oc=5",
+          "published_at": "2026-12-17T19:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnY3NnV4UkZRRDl0YmE0c3ZsVEJvLWhPZGs3S0h2WURtYnZEWGZRWE15S2UxWWUyN013Yl9UUVF4cEJsd0VXOGhxT3lrcDg5dC1CMlZCeldUYm1OWFdBOVZ6aGpKbExSTFgyM3V6RC12SFBpLTdQNDVOaG9YMGk3dHY3ZkFyemQxdkNMNXplMmYwNnPSAZsBQVVfeXFMT3h4QnhFSGlRT1NVc2o4dnN6UE1YU3N0cWhKY2RXYkdXUEhNX2VkdzhtWF9XbnVyMkdueG9KSGNoOUhNYXpBRUNXVFJrWXBycWxRV0swUV9lRm9uSzZXcE00ZGV6dWVfaTk4X1R0cFBKelNGZnpZUjQtOUp4SGZnUFBsWktGVWtEaHVJbjB2Sm1hSFRpQ1ltVjR4N2M?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1a0f2c77bd6d56e79aee0cdc",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T21:17:00+00:00",
+      "last_update": "2026-12-17T21:17:00+00:00",
+      "event": "Who is Tommy Tuberville? Only US senator who voted to sustain Trump's Epstein veto",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "alabama",
+        "donald",
+        "epstein",
+        "files",
+        "his",
+        "only",
+        "override",
+        "president",
+        "republican",
+        "senate",
+        "senator",
+        "side",
+        "sustain",
+        "the",
+        "thursday",
+        "tommy",
+        "transparency",
+        "trump",
+        "tuberville",
+        "veto",
+        "voted",
+        "was",
+        "when",
+        "who",
+        "with"
+      ],
+      "source_excerpt": "Who is Tommy Tuberville? Only US senator who voted to sustain Trump's Epstein veto Alabama Republican Tommy Tuberville was the only US senator to side with President Donald Trump on Thursday when the Senate voted 98–1 to override his veto of the Epstein Files Transparency Act...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695529-who-is-tommy-tuberville-only-us-senator-who-voted-to-sustain-trumps-epstein-veto",
+          "published_at": "2026-12-17T21:17:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695529-who-is-tommy-tuberville-only-us-senator-who-voted-to-sustain-trumps-epstein-veto",
+        "publisher_url": "https://www.geo.tv/latest/695529-who-is-tommy-tuberville-only-us-senator-who-voted-to-sustain-trumps-epstein-veto",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb349a8637dec3fc657ecb81",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:53:00+00:00",
+      "last_update": "2026-12-17T20:53:00+00:00",
+      "event": "Simu Liu reveals truth behind Anthony Mackie's 'Doomsday' feud claims",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "addressing",
+        "after",
+        "among",
+        "anthony",
+        "avengers",
+        "behind",
+        "bonded",
+        "cast",
+        "certain",
+        "claimed",
+        "claims",
+        "december",
+        "doomsday",
+        "during",
+        "feud",
+        "filming",
+        "hated",
+        "his",
+        "hits",
+        "how",
+        "interview",
+        "liu",
+        "mackie",
+        "much",
+        "over",
+        "reprises",
+        "reveals",
+        "rumours",
+        "simu",
+        "star",
+        "that",
+        "the",
+        "theatres",
+        "they",
+        "truth",
+        "who"
+      ],
+      "source_excerpt": "'Avengers: Doomsday' hits theatres on December 18. Simu Liu is addressing rumours of a feud among the Avengers: Doomsday cast after his co-star Anthony Mackie claimed in an interview that they bonded over “how much we hated a certain actor” during filming. Liu, who reprises...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695527-simu-liu-reveals-truth-behind-anthony-mackies-doomsday-feud-claims",
+          "published_at": "2026-12-17T20:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695527-simu-liu-reveals-truth-behind-anthony-mackies-doomsday-feud-claims",
+        "publisher_url": "https://www.geo.tv/latest/695527-simu-liu-reveals-truth-behind-anthony-mackies-doomsday-feud-claims",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e9c8c2dfee64fd7e6673987",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:44:00+00:00",
+      "last_update": "2026-12-17T20:44:00+00:00",
+      "event": "Who is Brooke Sassa? Ex Khloe Kardashian employee wins $9 million in wrongful termination case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "american",
+        "and",
+        "been",
+        "brooke",
+        "case",
+        "claims",
+        "clothing",
+        "due",
+        "emma",
+        "employee",
+        "fired",
+        "former",
+        "from",
+        "good",
+        "grede",
+        "has",
+        "its",
+        "job",
+        "kardashian",
+        "khloe",
+        "line",
+        "million",
+        "ordered",
+        "owned",
+        "pay",
+        "sassa",
+        "she",
+        "termination",
+        "that",
+        "the",
+        "was",
+        "who",
+        "wins",
+        "worker",
+        "wrongful"
+      ],
+      "source_excerpt": "Who is Brooke Sassa? Ex Khloe Kardashian employee wins $9 million in wrongful termination case Good American, a clothing line co-owned by Khloe Kardashian and Emma Grede, has been ordered to pay $9 million to its former worker, who claims that she was fired from the job due to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695525-who-is-brooke-sassa-ex-khloe-kardashian-employee-wins-9-million-in-wrongful-termination-case",
+          "published_at": "2026-12-17T20:44:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695525-who-is-brooke-sassa-ex-khloe-kardashian-employee-wins-9-million-in-wrongful-termination-case",
+        "publisher_url": "https://www.geo.tv/latest/695525-who-is-brooke-sassa-ex-khloe-kardashian-employee-wins-9-million-in-wrongful-termination-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d2a6ae7d09277442ac4965a",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:24:00+00:00",
+      "last_update": "2026-12-17T20:24:00+00:00",
+      "event": "Michael Durrell cause of death: Everything to know about ‘Beverly Hills, 90210' actor's final days",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "90210",
+        "about",
+        "actor",
+        "and",
+        "attorney",
+        "best",
+        "beverly",
+        "cause",
+        "character",
+        "days",
+        "death",
+        "died",
+        "district",
+        "durrell",
+        "everything",
+        "father",
+        "final",
+        "for",
+        "hills",
+        "know",
+        "known",
+        "matlock",
+        "michael",
+        "playing",
+        "prolific",
+        "screen",
+        "spelling",
+        "the",
+        "tori"
+      ],
+      "source_excerpt": "Michael Durrell cause of death: Everything to know about ‘Beverly Hills, 90210’ actor’s final days Michael Durrell, the prolific character actor best known for playing Tori Spelling’s on-screen father on “Beverly Hills, 90210” and a district attorney on “Matlock,” died at...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695523-michael-durrell-cause-of-death-everything-to-know-about-beverly-hills-90210-actors-final-days",
+          "published_at": "2026-12-17T20:24:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695523-michael-durrell-cause-of-death-everything-to-know-about-beverly-hills-90210-actors-final-days",
+        "publisher_url": "https://www.geo.tv/latest/695523-michael-durrell-cause-of-death-everything-to-know-about-beverly-hills-90210-actors-final-days",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a70fd904754904c26034914b",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:20:00+00:00",
+      "last_update": "2026-12-17T20:20:00+00:00",
+      "event": "Florida woman arrested at 86 over husband's mysterious 1970 murder",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1970",
+        "allen",
+        "arrested",
+        "body",
+        "covered",
+        "darleen",
+        "discovered",
+        "ever",
+        "florida",
+        "for",
+        "had",
+        "have",
+        "headless",
+        "him",
+        "his",
+        "husband",
+        "man",
+        "missing",
+        "murder",
+        "mysterious",
+        "new",
+        "nobody",
+        "now",
+        "old",
+        "over",
+        "police",
+        "remained",
+        "reported",
+        "road",
+        "snow",
+        "unidentified",
+        "was",
+        "whose",
+        "wife",
+        "woman",
+        "year",
+        "years",
+        "york"
+      ],
+      "source_excerpt": "Florida woman arrested at 86 over husband's mysterious 1970 murder For 56 years, a man whose headless body was discovered on a snow-covered road in New York remained unidentified. Nobody had ever reported him missing. Police have now arrested his wife, 86-year-old Darleen Allen, on...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695521-florida-woman-arrested-at-86-over-husbands-mysterious-1970-murder",
+          "published_at": "2026-12-17T20:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695521-florida-woman-arrested-at-86-over-husbands-mysterious-1970-murder",
+        "publisher_url": "https://www.geo.tv/latest/695521-florida-woman-arrested-at-86-over-husbands-mysterious-1970-murder",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5bc46fc8ed037c03f9768c69",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:06:00+00:00",
+      "last_update": "2026-12-17T20:06:00+00:00",
+      "event": "Jensen Huang reportedly disclosed more affairs with foreign nationals to congress",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "additional",
+        "affairs",
+        "and",
+        "ceo",
+        "closed",
+        "congress",
+        "congressional",
+        "disclosed",
+        "door",
+        "extramarital",
+        "foreign",
+        "hearing",
+        "his",
+        "huang",
+        "jensen",
+        "lori",
+        "more",
+        "nationals",
+        "new",
+        "nvidia",
+        "ramping",
+        "reportedly",
+        "reports",
+        "speculation",
+        "that",
+        "the",
+        "times",
+        "wife",
+        "with",
+        "york"
+      ],
+      "source_excerpt": "Jensen Huang reportedly disclosed more affairs with foreign nationals to congress Nvidia CEO Jensen Huang disclosed additional extramarital affairs with foreign nationals in a closed-door congressional hearing, the New York Times reports, ramping up speculation that he and his wife Lori...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695516-jensen-huang-reportedly-disclosed-more-affairs-with-foreign-nationals-to-congress",
+          "published_at": "2026-12-17T20:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695516-jensen-huang-reportedly-disclosed-more-affairs-with-foreign-nationals-to-congress",
+        "publisher_url": "https://www.geo.tv/latest/695516-jensen-huang-reportedly-disclosed-more-affairs-with-foreign-nationals-to-congress",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78abd7dec45839bb2cc72f67",
+      "remembered_at": "2026-12-17T21:20:18.052788+00:00",
+      "event_date": "2026-12-17T20:03:00+00:00",
+      "last_update": "2026-12-17T20:03:00+00:00",
+      "event": "Maduro claims head-of-state immunity in US court: Can Trump still prosecute him?",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "against",
+        "all",
+        "asked",
+        "can",
+        "captured",
+        "caracas",
+        "charges",
+        "claims",
+        "court",
+        "criminal",
+        "drop",
+        "federal",
+        "forces",
+        "grounds",
+        "has",
+        "head",
+        "him",
+        "immunity",
+        "judge",
+        "lawyer",
+        "maduro",
+        "nearly",
+        "new",
+        "nicol",
+        "ousted",
+        "president",
+        "prosecute",
+        "state",
+        "still",
+        "the",
+        "trump",
+        "venezuelan",
+        "year",
+        "york"
+      ],
+      "source_excerpt": "Maduro claims head-of-state immunity in US court: Can Trump still prosecute him? Nearly a year after US forces captured Nicolás Maduro in Caracas, the ousted Venezuelan president's lawyer has asked a federal judge in New York to drop all criminal charges against him on the grounds of...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695515-maduro-claims-head-of-state-immunity-in-us-court-can-trump-still-prosecute-him",
+          "published_at": "2026-12-17T20:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695515-maduro-claims-head-of-state-immunity-in-us-court-can-trump-still-prosecute-him",
+        "publisher_url": "https://www.geo.tv/latest/695515-maduro-claims-head-of-state-immunity-in-us-court-can-trump-still-prosecute-him",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-17T17:15:25.373129+00:00"
+  "updated_at": "2026-12-17T21:20:18.052788+00:00"
 }

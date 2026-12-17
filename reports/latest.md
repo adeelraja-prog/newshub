@@ -1,15 +1,15 @@
-# News Hub report - Thu 17 Dec, 10:15 PM PKT
+# News Hub report - Fri 18 Dec, 02:20 AM PKT
 
 ## Collection
-- New items this run: 304 | items in rolling pool: 518
-- Unique story clusters: 468 (duplicates merged: 50)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
-- Items per outlet: UrduPoint 100, Geo News 25, ARY News 19, Pakistan Today 16, Al Jazeera 15, Jang Urdu 10, ProPakistani 10, TechCrunch 9, TechJuice 9, Dawn 8, samaa tv 6, Engadget 6
+- New items this run: 158 | items in rolling pool: 462
+- Unique story clusters: 411 (duplicates merged: 51)
+- Clusters dropped as already published/queued: 11; unchanged since last analysis: 2
+- Items per outlet: Geo News 21, Al Jazeera 20, The Express Tribune 13, UrduPoint 11, TechCrunch 8, Pakistan Today 8, ARY News 7, The News International 6, The Verge 6, Engadget 5, Wired 5, samaa tv 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja Shorts: SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING AGAINST HER OWN UNCLE? | https://www.youtube.com/watch?v=_2xs2Z6kI34
+- Adeel Raja: HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MOHSIN NAQVI | WHERE IS SOHAIL AFRIDI? | https://www.youtube.com/watch?v=xCNmm1KkVJc
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,164 +25,164 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express Tribune Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI moves NA seeking 'proof of life' for detained KP leaders  [NORMAL]
-- Poster: پی ٹی آئی کا قومی اسمبلی میں گرفتار رہنماؤں کی زندگی کا ثبوت مانگنے کا مطالبہ / PTI seeks proof of life for detained leaders in NA | category politics
-- Alternative headline: PTI demands disclosure of whereabouts and proof of life for detained leaders
+### Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sports Venue Intact  [NORMAL]
+- Poster: کراچی کے کے جی اے گراؤنڈ تلے بی آر ٹی ڈپو کی منظوری / Sindh OKs Underground BRT Depot at Karachi's KGA Ground | category politics
+- Alternative headline: Karachi KGA Ground to Host Underground BRT Bus Depot Under Cabinet Plan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VlTmJqVzZlV0J1MXN4SlZlU3dyNy0wOThOY0hxZzZkeXRGQXZrSFVEbVFUbzBKRzA0SDliNkNoeFl2WndEQzFYR3h6RFNmUEh1VTlmeUIzd1NHNldYTHA5ZGlMc0hNVWk4NzFnX3F4ZkY3NFk0bl9PNXNvYzBhaGRBSkZSQXRHMnVPdGRJMVV1UkZFWVlrVHE3RUk3aXdJd1hrVVRSSF8xZlk?oc=5
-- Supporting coverage: The Express Tribune, Dawn Pakistan, Pakistan Today
-- Keywords: PTI, National Assembly, detained leaders, Khyber Pakhtunkhwa, proof of life, adjournment motion | hashtags: #PTI #NationalAssembly #PakistanPolitics #KhyberPakhtunkhwa
-- Scheduled: Thu 17 Dec, 10:15 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground
+- Supporting coverage: ARY News
+- Keywords: BRT Red Line, Sindh Cabinet, KGA Ground, Karachi transport, Trans Karachi, KMC | hashtags: #Karachi #BRTRedLine #SindhCabinet #PublicTransport #Pakistan
+- Scheduled: Fri 18 Dec, 02:20 AM PKT
 - Caption:
 ```
-The Pakistan Tehreek-e-Insaf has moved the National Assembly seeking proof of life and the whereabouts of its detained leaders from Khyber Pakhtunkhwa.
+The Sindh cabinet has approved an underground bus depot for the BRT Red Line beneath Karachi’s KGA Ground while preserving cricket above.
 
-The Pakistan Tehreek-e-Insaf (PTI) has moved the National Assembly, submitting an adjournment motion seeking proof of life and the disclosure of the whereabouts of party leaders detained in Khyber Pakhtunkhwa, raising serious concerns regarding their detention status and safety.
+The Sindh cabinet approved an underground staging facility for Karachi's BRT Red Line at KGA Ground. The two-tier basement will house a bus depot and commercial spaces, preserving the surface for cricket under a tripartite deal renewing KGA's lease for 99 years.
 
-پاکستان تحریک انصاف نے قومی اسمبلی میں تحریک التوا جمع کراتے ہوئے خیبر پختونخوا میں حراست میں لیے گئے پارٹی رہنماؤں کی زندگی کا ثبوت اور ان کے ٹھکانے ظاہر کرنے کا مطالبہ کیا ہے، جس سے ان کی حراست اور سلامتی سے متعلق سنگین خدشات ظاہر کیے گئے ہیں۔
+سندھ کابینہ نے کراچی میں بی آر ٹی ریڈ لائن کے لیے کے جی اے گراؤنڈ میں زیر زمین بس ڈپو کی منظوری دے دی ہے۔ منصوبے کے تحت زیر زمین ڈپو اور تجارتی مراکز بنیں گے جبکہ اوپر کرکٹ گراؤنڈ برقرار رہے گا۔
+
+First reported by ARY News
+
+#Karachi #BRTRedLine #SindhCabinet #PublicTransport #Pakistan
+```
+
+### The Express Tribune Releases Karachi E-Paper Edition for December 18, 2026  [NORMAL]
+- Poster: دی ایکسپریس ٹریبیون: 18 دسمبر 2026 کا ای پیپر ایڈیشن / The Express Tribune E-Paper December 18, 2026 | category other
+- Alternative headline: Daily Newspaper Highlights from The Express Tribune December 18 Edition
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune
+- Keywords: E-paper, The Express Tribune, Karachi news, Pakistan newspaper, December 18 2026 | hashtags: #ExpressTribune #Epaper #PakistanNews #Karachi
+- Scheduled: Fri 18 Dec, 02:30 AM PKT
+- Caption:
+```
+The Express Tribune has published its daily e-paper edition covering national and Karachi city developments for December 18, 2026.
+
+The Express Tribune issued its daily electronic paper edition for December 18, 2026, compiling regional and national reporting, editorial views, and Karachi urban coverage. The publication serves digital readers through its online platform.
+
+دی ایکسپریس ٹریبیون نے 18 دسمبر 2026 کے لیے اپنا روزانہ کا ای پیپر ایڈیشن جاری کر دیا ہے جس میں قومی اور کراچی کی اہم خبریں شامل ہیں۔
 
 First reported by The Express Tribune
 
-#PTI #NationalAssembly #PakistanPolitics #KhyberPakhtunkhwa
+#ExpressTribune #Epaper #PakistanNews #Karachi
 ```
 
-### House overrides Trump's veto on Epstein Files Act  [NORMAL]
-- Poster: امریکی ایوانِ نمائندگان نے ایپسٹین فائلز ایکٹ پر ٹرمپ کا ویٹو مسترد کر دیا / House overrides Trump's veto on Epstein Files Act | category other
-- Alternative headline: US House overrides presidential veto on the Epstein Files Transparency Act
+### Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence  [NORMAL]
+- Poster: سابق چیف جسٹس گلزار احمد کی سالی کراچی میں مردہ پائی گئیں / Ex-CJP Gulzar Ahmed's Sister-in-Law Found Dead in Karachi | category crime
+- Alternative headline: Police Probe Death of Former Chief Justice Gulzar Ahmed's Sister-in-Law
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5
-- Supporting coverage: Al Jazeera, Bol News, BBC World, The Current, Geo News, Geo News
-- Keywords: Epstein Files Act, US House, veto override, Donald Trump, transparency legislation | hashtags: #EpsteinFiles #USPolitics #HouseOfRepresentatives #TrumpVeto
-- Scheduled: Thu 17 Dec, 10:25 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence
+- Supporting coverage: ARY News, Dawn
+- Keywords: Gulzar Ahmed, Karachi police, Delhi Colony, SSP South, unnatural death, post-mortem | hashtags: #Karachi #PoliceInvestigation #GulzarAhmed #SindhPolice
+- Scheduled: Fri 18 Dec, 02:40 AM PKT
 - Caption:
 ```
-The US House of Representatives has voted to override President Trump's veto on the Epstein Files Act, advancing transparency measures.
+Police in Karachi are investigating after the 62-year-old sister-in-law of former CJP Gulzar Ahmed was discovered dead in her apartment.
 
-The US House of Representatives successfully overrode President Donald Trump's veto on the Epstein Files Act, pushing forward with the transparency legislation despite the presidential opposition minutes before the legislative deadline.
+A 62-year-old woman, identified as the sister-in-law of former Chief Justice Gulzar Ahmed, was found dead in her Delhi Colony apartment in Karachi. Police said an autopsy will establish whether the demise was a homicide or suicide.
 
-امریکی ایوانِ نمائندگان نے صدر ڈونلڈ ٹرمپ کی جانب سے ایپسٹین فائلز ایکٹ پر لگائے گئے ویٹو کو کامیابی سے مسترد کر دیا ہے، اور صدارتی مخالفت کے باوجود شفافیت سے متعلق اس قانون کو آگے بڑھا دیا ہے۔
+کراچی کے علاقے دہلی کالونی میں سابق چیف جسٹس گلزار احمد کی 62 سالہ سالی فلیٹ میں مردہ حالت میں پائی گئیں۔ پولیس کا کہنا ہے کہ موت کی حتمی وجہ پوسٹ مارٹم کے بعد معلوم ہوگی۔
 
-First reported by Geo News
+First reported by ARY News
 
-#EpsteinFiles #USPolitics #HouseOfRepresentatives #TrumpVeto
+#Karachi #PoliceInvestigation #GulzarAhmed #SindhPolice
 ```
 
-### UK PM Burnham unveils sweeping 10-year plan to reshape Britain  [NORMAL]
-- Poster: برطانوی وزیر اعظم انڈی برنہم نے برطانیہ کی تشکیل نو کا 10 سالہ منصوبہ پیش کر دیا / UK PM unveils 10-year plan to reshape Britain | category other
-- Alternative headline: UK Prime Minister Andy Burnham sets out 10-year transformation agenda
+### Pakistan Welcomes Chinese Proposal to Build Tech-Driven Smart Agriculture Park  [NORMAL]
+- Poster: پاکستان میں اسمارٹ ایگریکلچر پارک کے قیام پر پاک چین بات چیت / Pakistan Welcomes Chinese Smart Agriculture Park Initiative | category economy
+- Alternative headline: Pakistan and China Discuss Plan to Launch Smart Agriculture Park
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/uk-pm-unveils-10-year-plan-to-reshape-britain
-- Supporting coverage: ARY News, Al Jazeera, Geo News, Pakistan Today
-- Keywords: Andy Burnham, 10-year plan, UK politics, state intervention, Britain | hashtags: #UKPolitics #AndyBurnham #Britain #10YearPlan
-- Scheduled: Thu 17 Dec, 10:35 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park
+- Supporting coverage: ARY News
+- Keywords: Smart Agriculture Park, Pakistan China agriculture, Rana Tanveer Hussain, Dr Ma Jun, farm mechanization, precision irrigation | hashtags: #Agriculture #PakistanChina #AgriTech #Farming #Economy
+- Scheduled: Fri 18 Dec, 02:50 AM PKT
 - Caption:
 ```
-UK Prime Minister Andy Burnham has unveiled a 10-year plan aimed at greater state intervention and reshaping Britain's economic direction.
+Pakistan has welcomed a proposal from China to launch a Smart Agriculture Park aimed at modernising local farming via technology transfer.
 
-Prime Minister Andy Burnham unveiled a 10-year plan to reshape Britain, signaling a push for increased state intervention. Burnham compared his long-term ambitions to historical transformations like the creation of the post-WWII welfare state and free-market reforms.
+Pakistan and a Chinese delegation discussed setting up a Smart Agriculture Park to modernize agriculture. Talks between Food Security Minister Rana Tanveer Hussain and Dr Ma Jun focused on precision irrigation, improved seed varieties, farm mechanization, and research commercialization.
 
-برطانوی وزیر اعظم انڈی برنہم نے برطانیہ کی تشکیل نو کے لیے 10 سالہ منصوبے کا اعلان کیا ہے، جس میں ریاست کی مداخلت میں اضافے کا اشارہ دیا گیا ہے۔ برنہم نے اس طویل مدتی منصوبے کا موازنہ جنگِ عظیم دوم کے بعد فلاحی ریاست کے قیام جیسی تاریخی تبدیلیوں سے کیا ہے۔
+پاکستان اور چین کے مابین اسمارٹ ایگریکلچر پارک کے قیام پر بات چیت ہوئی ہے۔ وفاقی وزیر رانا تنویر حسین اور چینی وفد کے سربراہ ڈاکٹر ما جن نے جدید زراعتی ٹیکنالوجی اور بہتر بیجوں کی منتقلی پر تبادلہ خیال کیا۔
 
-First reported by ARY News; also reported by Reuters
+First reported by ARY News
 
-#UKPolitics #AndyBurnham #Britain #10YearPlan
+#Agriculture #PakistanChina #AgriTech #Farming #Economy
 ```
 
-### US Air Force officer receives first conscientious objector discharge amid Iran war  [NORMAL]
-- Poster: امریکی فضائیہ کے افسر کو ایران جنگ کے تناظر میں پہلا ضمیر کی بنیاد پر ڈسچارج مل گیا / US Air Force officer gets conscientious objector discharge | category other
-- Alternative headline: US Air Force officer gets first conscientious objector discharge over Iran war
+### BEOE Issues Complete Guide for Germany Skilled Worker Visa Applicants in Pakistan  [NORMAL]
+- Poster: جرمنی کے اسکلڈ ورکر ویزا کے لیے پاکستانیوں کے لیے مکمل گائیڈ جاری / Germany Skilled Worker Visa: BEOE Issues Guide for Pakistanis | category world
+- Alternative headline: How Pakistanis Can Apply for Germany Skilled Worker Visa: Criteria Explained
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEphd21hRXdJWkhoOVZaVUdRNVE3cDNxYVJ0RDBGNzZ5YXNvT1JwX0FPZ1NhVFE3UUJRSE1LSWota25VQlBOd1cxT3hmQXhhYkwwdHhQRm9JRVJFTzBUci1PcGp6cGVTbnBPdFY4WkxibktFeUtkUVBDUzVZZ2t6SG9ic0NuYThPNk1aSk5XTUtORXVqeU9VaVhXdG9ZT0hQU2JOT1l5U285QmFLTm9ScTlpbGFINmM?oc=5
-- Supporting coverage: Al Jazeera, Al Jazeera, Dawn, Dawn Latest, Pakistan Today
-- Keywords: conscientious objector, US Air Force, Iran war, military discharge, US military | hashtags: #USAirForce #IranWar #MilitaryDischarge #ConscientiousObjector
-- Scheduled: Thu 17 Dec, 10:45 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants
+- Supporting coverage: ARY News
+- Keywords: Germany Skilled Worker Visa, BEOE, Pakistani workers, German embassy, work permit, overseas employment | hashtags: #GermanyVisa #SkilledWorker #OverseasPakistanis #JobsInGermany
+- Scheduled: Fri 18 Dec, 03:00 AM PKT
 - Caption:
 ```
-A US Air Force officer has received the first conscientious objector discharge amid the ongoing military conflict with Iran.
+Pakistan's Bureau of Emigration has released a five-stage guide detailing eligibility and application steps for Germany's Skilled Worker Visa program.
 
-A US Air Force officer has been granted a conscientious objector discharge, marking the first such reported case amid the military escalations and ongoing conflict involving the United States and Iran.
+The Bureau of Emigration and Overseas Employment issued a step-by-step guide for Pakistani nationals seeking Germany's Skilled Worker Visa. Key requirements include recognized educational credentials, a local job offer meeting a €55,770 annual salary threshold for 2026, and a €75 application fee.
 
-امریکہ اور ایران کے درمیان جاری فوجی کشیدگی اور تنازع کے تناظر میں ایک امریکی فضائیہ کے افسر کو ضمیر کی بنیاد پر ملازمت سے فارغ (کوشینس ابجیکٹر ڈسچارج) کر دیا گیا ہے، جو کہ اس نوعیت کا پہلا واقعہ ہے۔
+بیورو آف امیگریشن نے پاکستانیوں کے لیے جرمنی کے اسکلڈ ورکر ویزا کی رہنمائی جاری کر دی۔ امیدواروں کے لیے تسلیم شدہ ڈگری، جرمنی سے ملازمت کی پیشکش اور 2026 کے لیے سالانہ 55,770 یورو تنخواہ کی حد مقرر ہے۔
 
-First reported by Dawn
+First reported by ARY News
 
-#USAirForce #IranWar #MilitaryDischarge #ConscientiousObjector
+#GermanyVisa #SkilledWorker #OverseasPakistanis #JobsInGermany
 ```
 
-### Iran’s economy contracts by 10.8pc amid ongoing war with US  [NORMAL]
-- Poster: امریکہ کے ساتھ جنگ کے باعث ایران کی معیشت میں 10.8 فیصد کمی واقع ہوئی ہے / Iran's economy contracts 10.8pc amid US war | category economy
-- Alternative headline: Iran reports 10.8% half-year GDP contraction amid US conflict and sanctions
+### The Express Tribune Examines Deepening Crisis of Child Nutrition in Pakistan  [NORMAL]
+- Poster: پاکستان میں بچوں کی غذائی قلت کا سنگین مسئلہ زیر بحث / Analysis Highlights Pakistan's Severe Child Malnutrition Crisis | category health
+- Alternative headline: Child Malnutrition Challenges Highlighted in Latest National Analysis
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFYTkxOWGNtdWdKMnFGaUpEODhMekxQcTBOa0FoUlBmM0RXVTAtay15YTAwTzd1c1lHR1Y0TElRam1VOC1jNVBnbGdCTUhrcXVvMUhxajVBQ09PSnJfbXk0cVlIeG5Fb3lzUkk2NTFNbjUzNDBCZ2RXMzRXOG13WU5GdEttN3d3dEI4?oc=5
-- Supporting coverage: samaa tv, Business Recorder, Investify, Anadolu Ajansı, ASHARQ AL-AWSAT English
-- Keywords: Iran economy, GDP contraction, US war, sanctions, statistics centre | hashtags: #IranEconomy #GDP #USIranWar #Sanctions
-- Scheduled: Thu 17 Dec, 10:55 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: child nutrition crisis, malnutrition, child health, Pakistan healthcare, food security, public health | hashtags: #ChildNutrition #Malnutrition #PakistanHealth #PublicHealth
+- Scheduled: Fri 18 Dec, 03:10 AM PKT
 - Caption:
 ```
-Official statistics indicate that Iran's economy contracted by 10.8 percent during the first half of the year amid conflict with the US.
+Child malnutrition remains a critical public health emergency across Pakistan, demanding systemic intervention and targeted social welfare programs.
 
-Official figures from Iran's statistics center reveal that the country's half-year GDP contracted by 10.8 percent, heavily impacted by the ongoing war and economic sanctions involving the United States.
+The Express Tribune reported on Pakistan's enduring child nutrition crisis. The piece underscores the urgent need to address widespread malnutrition, stunting, and food insecurity affecting children across vulnerable populations nationwide through comprehensive policy intervention.
 
-ایران کے ادارہ شماریات کے مطابق امریکہ کے ساتھ جاری جنگ اور پابندیوں کے باعث ملک کی معیشت میں سال کے پہلے نصف کے دوران 10.8 فیصد کی گراوٹ ریکارڈ کی گئی ہے۔
+دی ایکسپریس ٹریبیون نے پاکستان میں بچوں کی غذائی قلت اور غذائی عدم تحفظ کے بحران پر روشنی ڈالی ہے، جس میں بچوں کی صحت اور خوراک کے تحفظ کے لیے فوری اقدامات کی ضرورت پر زور دیا گیا ہے۔
 
-First reported by samaa tv
+First reported by The Express Tribune
 
-#IranEconomy #GDP #USIranWar #Sanctions
+#ChildNutrition #Malnutrition #PakistanHealth #PublicHealth
 ```
 
-### FCC suspends ECP schedule for local govt polls in 21 Punjab districts  [NORMAL]
-- Poster: وفاقی آئینی عدالت نے پنجاب کے 21 اضلاع میں بلدیاتی انتخابات کا شیڈول معطل کر دیا / FCC suspends ECP schedule for Punjab local polls | category politics
-- Alternative headline: Federal Constitutional Court halts Punjab local government election schedule
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab
-- Supporting coverage: Dawn Pakistan, Pakistan Today
-- Keywords: Federal Constitutional Court, ECP, local government polls, Punjab districts, election schedule | hashtags: #FCC #ECP #PunjabLocalPolls #PakistanNews
-- Scheduled: Thu 17 Dec, 11:05 PM PKT
-- Caption:
-```
-The Federal Constitutional Committee/Court has suspended the ECP's election schedule for local government polls across 21 districts of Punjab.
-
-The Federal Constitutional Court (FCC) suspended the Election Commission of Pakistan's schedule for local government elections in 21 districts of Punjab. The court took up a challenge questioning the validity of the Punjab Local Government Act 2025 and issued notices to relevant authorities.
-
-وفاقی آئینی عدالت (FCC) نے الیکشن کمیشن آف پاکستان کی جانب سے پنجاب کے 21 اضلاع میں بلدیاتی انتخابات کے لیے جاری کردہ شیڈول کو معطل کر دیا۔ عدالت نے پنجاب لوکل گورنمنٹ ایکٹ 2025 کے خلاف دائر درخواست پر سماعت کرتے ہوئے متعلقہ حکام کو نوٹس جاری کر دیے ہیں۔
-
-First reported by Dawn Pakistan
-
-#FCC #ECP #PunjabLocalPolls #PakistanNews
-```
-
-- Indian outlets blocked this run: 14 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -305,41 +305,30 @@ First reported by Dawn Pakistan
 - [published] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
 - [published] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
 - [published] promo | [YouTube] PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | | Wed 16 Dec, 11:08 PM PKT
-- [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN? ESTABLISHMENT’S GAME & SOHAIL AFR | Wed 16 Dec, 11:08 PM PKT
-- [queued] promo | [YouTube] NEW PROVINCE, SAME HUNGER? WHO IS SOLVING PAKISTAN’S REAL PR | Wed 16 Dec, 11:08 PM PKT
-- [queued] promo | [YouTube] IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABL | Wed 16 Dec, 11:08 PM PKT
 - [queued] promo | [YouTube] PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY  | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
 - [queued] promo | [YouTube] ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STI | Thu 17 Dec, 04:18 PM PKT
 - [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
-- [queued] normal | UNGA Reaffirms Right to Self-Determination in Pakistan-Backed Resoluti | Thu 17 Dec, 04:28 PM PKT
-- [queued] normal | ADB Signs $45M Package for Women's Financial Inclusion in Pakistan | Thu 17 Dec, 04:38 PM PKT
-- [queued] normal | Yemeni Forces and Houthis Clash on Multiple Fronts Near Taiz | Thu 17 Dec, 04:48 PM PKT
-- [queued] normal | OGDC Makes New Gas and Condensate Discovery in Punjab's Attock | Thu 17 Dec, 04:58 PM PKT
-- [queued] normal | Islamabad Private Schools Told to Relax Uniform Rules Amid Cold | Thu 17 Dec, 05:08 PM PKT
 - [queued] promo | [YouTube] SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING | Thu 17 Dec, 10:15 PM PKT
-- [queued] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
+- [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
 - [queued] normal | House overrides Trump's veto on Epstein Files Act | Thu 17 Dec, 10:25 PM PKT
 - [queued] normal | UK PM Burnham unveils sweeping 10-year plan to reshape Britain | Thu 17 Dec, 10:35 PM PKT
 - [queued] normal | US Air Force officer receives first conscientious objector discharge a | Thu 17 Dec, 10:45 PM PKT
 - [queued] normal | Iran’s economy contracts by 10.8pc amid ongoing war with US | Thu 17 Dec, 10:55 PM PKT
 - [queued] normal | FCC suspends ECP schedule for local govt polls in 21 Punjab districts | Thu 17 Dec, 11:05 PM PKT
+- [queued] promo | [YouTube] HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MO | Fri 18 Dec, 02:20 AM PKT
+- [queued] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
+- [queued] normal | The Express Tribune Releases Karachi E-Paper Edition for December 18,  | Fri 18 Dec, 02:30 AM PKT
+- [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
+- [queued] normal | Pakistan Welcomes Chinese Proposal to Build Tech-Driven Smart Agricult | Fri 18 Dec, 02:50 AM PKT
+- [queued] normal | BEOE Issues Complete Guide for Germany Skilled Worker Visa Applicants  | Fri 18 Dec, 03:00 AM PKT
+- [queued] normal | The Express Tribune Examines Deepening Crisis of Child Nutrition in Pa | Fri 18 Dec, 03:10 AM PKT
 
 ## Publishing this run
-- Published 'US Senate Approves Chinese Car Ban That Could Last Decades'.
+- Published 'PTI moves NA seeking 'proof of life' for detained KP leaders'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 10609 | output tokens: 3660
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 2 | prompt tokens: 6637 | output tokens: 4295
+- Errors: 0
