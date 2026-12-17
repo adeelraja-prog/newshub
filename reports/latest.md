@@ -1,18 +1,15 @@
-# News Hub report - Wed 16 Dec, 11:08 PM PKT
+# News Hub report - Thu 17 Dec, 04:58 AM PKT
 
 ## Collection
-- New items this run: 287 | items in rolling pool: 287
-- Unique story clusters: 258 (duplicates merged: 29)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Pakistan Today 19, Geo News 15, ARY News 14, Al Jazeera 11, samaa tv 10, Dawn 10, ProPakistani 10, TechCrunch 8, TechJuice 8, Jang Urdu 7, The Verge 7
+- New items this run: 93 | items in rolling pool: 291
+- Unique story clusters: 261 (duplicates merged: 30)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
+- Items per outlet: The Express Tribune 26, ProPakistani 10, Al Jazeera 7, Geo News 5, TechCrunch 5, The News International 3, BBC World 3, The Washington Post 3, Reuters 2, Engadget 2, BBC Technology 2, BBC Health 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 4 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | PTI’S INTERNAL CONSPIRATORS | https://www.youtube.com/watch?v=DiHAZRv9-Ys
-- Adeel Raja: NEW PROVINCES IN PAKISTAN? ESTABLISHMENT’S GAME & SOHAIL AFRIDI | https://www.youtube.com/watch?v=vzrr1a6QIM8
-- Adeel Raja Shorts: NEW PROVINCE, SAME HUNGER? WHO IS SOLVING PAKISTAN’S REAL PROBLEMS? | https://www.youtube.com/watch?v=CZszyEMLJDo
-- Pakistan Inside Adeel Raja: IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABLISHMENT BRING GANDAPUR BACK? | https://www.youtube.com/watch?v=81ursrTQZYE
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY CRISIS & BILAWAL’S POLITICS | https://www.youtube.com/watch?v=RPYsVKN6rtw
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -28,21 +25,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: X Search · PTI | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: AJK Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 14 items
+### ECP freezes electoral rolls in 21 Punjab districts  [NORMAL]
+- Poster: پنجاب کے اکیس اضلاع میں انتخابی فہرستیں معطل کر دی گئیں / Electoral rolls frozen in 21 Punjab districts | category politics
+- Alternative headline: Electoral rolls frozen across 21 districts in Punjab
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune
+- Keywords: electoral rolls, ECP, Punjab districts, local government polls, voter lists | hashtags: #ECP #Punjab #Elections #Pakistan
+- Scheduled: Thu 17 Dec, 04:58 AM PKT
+- Caption:
+```
+The Election Commission of Pakistan has officially frozen electoral rolls across 21 districts in Punjab ahead of upcoming local government elections.
+
+The Election Commission of Pakistan has frozen electoral rolls in 21 districts of Punjab. The move comes ahead of local government elections in the province, temporarily halting any further modifications to voter lists in these areas.
+
+الیکشن کمیشن آف پاکستان نے پنجاب کے اکیس اضلاع میں انتخابی فہرستیں معطل کر دی ہیں۔ یہ اقدام صوبے میں ہونے والے بلدیاتی انتخابات کے پیش نظر اٹھایا گیا ہے، جس کے تحت ان علاقوں میں ووٹر لسٹوں میں مزید ترسیل عارضی طور پر روک دی گئی ہے۔
+
+First reported by The Express Tribune
+
+#ECP #Punjab #Elections #Pakistan
+```
+
+### Govt slashes petrol price by Rs5, diesel by Rs4  [NORMAL]
+- Poster: حکومت نے پیٹرول پانچ روپے اور ڈیزل چار روپے سستا کر دیا / Govt slashes petrol by Rs5, diesel by Rs4 | category economy
+- Alternative headline: Petrol price cut by Rs5 per litre, diesel by Rs4
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWhlZXlIU0NGV25POGc0ZV85QWkycTFENnBmaDVza1NiWjdIMWhjYWhwTDVEenpsaUlkODh2OXV1OG9aa01HSHl3UkJBNnZTRUFMWVUxaGlKdmFNamEwcU91NlUzbzN5dXkxc2dHdGRzY0J0bDBkV3l4bnc1eG4zUmladDhBUHhQMUpfODFsVDZlZkVDNWFOc2FBYVRoTDdqRnh6SG0yejA?oc=5
+- Supporting coverage: Dawn, Dawn Latest, samaa tv, Pakistan Today, Profit by Pakistan Today
+- Keywords: petrol price, diesel price, fuel price cut, government, Pakistan economy | hashtags: #PetrolPrice #Diesel #PakistanEconomy #Government
+- Scheduled: Thu 17 Dec, 05:08 AM PKT
+- Caption:
+```
+The government has announced a reduction in petroleum prices, cutting petrol by Rs5 per litre and diesel by Rs4 per litre.
+
+The government has announced a reduction in petroleum prices across the country. According to reports, the price of petrol has been slashed by Rs5 per litre, while diesel rates have been reduced by Rs4 per litre, providing slight relief to consumers.
+
+حکومت نے ملک بھر میں پیٹرولیم مصنوعات کی قیمتوں میں کمی کا اعلان کر دیا ہے۔ رپورٹ کے مطابق پیٹرول کی قیمت میں پانچ روپے فی لیٹر جبکہ ڈیزل کی قیمت میں چار روپے فی لیٹر کمی کی گئی ہے، جس سے صارفین کو معمولی ریلیف ملے گا۔
+
+First reported by Dawn
+
+#PetrolPrice #Diesel #PakistanEconomy #Government
+```
+
+### Foreign Minister Dar heads to Berlin for regional talks  [NORMAL]
+- Poster: وزیر خارجہ اسحاق ڈار علاقائی مذاکرات کے لیے برلن روانہ / Dar heads to Berlin for regional talks | category world
+- Alternative headline: Dar travels to Berlin to discuss Middle East situation
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune
+- Keywords: Ishaq Dar, Berlin talks, Middle East, foreign policy, Pakistan diplomacy | hashtags: #IshaqDar #Berlin #ForeignPolicy #MiddleEast
+- Scheduled: Thu 17 Dec, 05:18 AM PKT
+- Caption:
+```
+Deputy Prime Minister and Foreign Minister Ishaq Dar has traveled to Berlin to participate in crucial regional talks focusing on the Middle East situation.
+
+Deputy Prime Minister and Foreign Minister Ishaq Dar has departed for Berlin. He is scheduled to engage in important regional discussions and diplomatic talks focusing on the prevailing situation in the Middle East.
+
+نائب وزیر اعظم اور وزیر خارجہ اسحاق ڈار برلن روانہ ہو گئے ہیں۔ وہ مشرق وسطیٰ کی موجودہ صورتحال پر توجہ مرکوز کرتے ہوئے اہم علاقائی مذاکرات اور سفارتی بات چیت میں حصہ لیں گے۔
+
+First reported by The Express Tribune
+
+#IshaqDar #Berlin #ForeignPolicy #MiddleEast
+```
+
+### Pakistan and Singapore discuss bilateral food security  [NORMAL]
+- Poster: پاکستان اور سنگاپور کے درمیان غذائی تحفظ پر بات چیت / Pakistan and Singapore discuss food security | category economy
+- Alternative headline: Food security cooperation discussed between Pakistan and Singapore
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: food security, Pakistan Singapore, bilateral talks, agriculture, trade | hashtags: #FoodSecurity #Pakistan #Singapore #Agriculture
+- Scheduled: Thu 17 Dec, 05:28 AM PKT
+- Caption:
+```
+Pakistan and Singapore have held formal discussions to enhance cooperation and address growing challenges related to food security.
+
+Pakistan and Singapore held high-level discussions focusing on food security. Both sides explored avenues for mutual cooperation, agricultural trade, and strategies to ensure sustainable food supplies amidst regional challenges.
+
+پاکستان اور سنگاپور کے درمیان غذائی تحفظ کے موضوع پر اعلیٰ سطح کی بات چیت ہوئی۔ دونوں جانب سے باہمی تعاون، زرعی تجارت اور علاقائی چیلنجز کے درمیان پائیدار خوراک کی فراہمی کو یقینی بنانے کے طریقوں پر غور کیا گیا۔
+
+First reported by The Express Tribune
+
+#FoodSecurity #Pakistan #Singapore #Agriculture
+```
+
+### Unclaimed land in Balochistan is not govt property  [NORMAL]
+- Poster: بلوچستان کی غیر دعویدار زمین سرکاری ملکیت نہیں ہے / Unclaimed Balochistan land not govt property | category politics
+- Alternative headline: Balochistan's unclaimed land does not belong to govt
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Balochistan land, government property, land ownership, provincial legal status | hashtags: #Balochistan #LandOwnership #Government #Pakistan
+- Scheduled: Thu 17 Dec, 05:38 AM PKT
+- Caption:
+```
+Authorities have clarified regarding land ownership in Balochistan, stating that unclaimed properties do not automatically become government property.
+
+Recent discussions regarding land ownership in Balochistan have highlighted that unclaimed land within the province cannot be classified or claimed as government property under existing legal frameworks.
+
+بلوچستان میں زمین کی ملکیت سے متعلق حالیہ بحث میں یہ واضح کیا گیا ہے کہ صوبے میں موجود غیر دعویدار زمین کو موجودہ قانونی دائرہ کار کے تحت سرکاری ملکیت قرار نہیں دیا جا سکتا۔
+
+First reported by The Express Tribune
+
+#Balochistan #LandOwnership #Government #Pakistan
+```
+
+### Jimmy Kimmel secures new ABC contract with major changes  [NORMAL]
+- Poster: جمی کیمل کا اے بی سی کے ساتھ نئے معاہدے پر دستخط / Jimmy Kimmel gets new ABC contract | category other
+- Alternative headline: Host Jimmy Kimmel signs new agreement with ABC network
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5
+- Supporting coverage: The News International
+- Keywords: Jimmy Kimmel, ABC contract, late-night show, television, media news | hashtags: #JimmyKimmel #ABC #Television #ShowBiz
+- Scheduled: Thu 17 Dec, 05:48 AM PKT
+- Caption:
+```
+Popular late-night host Jimmy Kimmel has signed a new contract with ABC, bringing significant changes to his long-running show.
+
+Late-night television host Jimmy Kimmel has reached an agreement with ABC for a brand new contract. The renewal features significant format and structural changes to his popular talk show moving forward.
+
+معروف ٹیلی ویژن میزبان جمی کیمل نے اے بی سی کے ساتھ ایک نئے معاہدے پر اتفاق کر لیا ہے۔ اس تجدید کے تحت ان کے مقبول ٹاک شو میں نمایاں ساختی اور فارمیٹ کی تبدیلیاں کی جائیں گی۔
+
+First reported by The News International
+
+#JimmyKimmel #ABC #Television #ShowBiz
+```
+
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -168,28 +306,30 @@
 - [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN? ESTABLISHMENT’S GAME & SOHAIL AFR | Wed 16 Dec, 11:08 PM PKT
 - [queued] promo | [YouTube] NEW PROVINCE, SAME HUNGER? WHO IS SOLVING PAKISTAN’S REAL PR | Wed 16 Dec, 11:08 PM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S FINAL WORD! WHO WILL DECIDE KP’S CM? CAN ESTABL | Wed 16 Dec, 11:08 PM PKT
+- [queued] promo | [YouTube] PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY  | Thu 17 Dec, 04:58 AM PKT
+- [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
+- [queued] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
+- [queued] normal | Foreign Minister Dar heads to Berlin for regional talks | Thu 17 Dec, 05:18 AM PKT
+- [queued] normal | Pakistan and Singapore discuss bilateral food security | Thu 17 Dec, 05:28 AM PKT
+- [queued] normal | Unclaimed land in Balochistan is not govt property | Thu 17 Dec, 05:38 AM PKT
+- [queued] normal | Jimmy Kimmel secures new ABC contract with major changes | Thu 17 Dec, 05:48 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | PTI’S INTERNAL CONSPIRATORS'.
+- Published 'ECP freezes electoral rolls in 21 Punjab districts'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 617 | output tokens: 257
-- Errors: 7
+- Calls: 6 | prompt tokens: 8225 | output tokens: 3226
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+    "message": "This model is currently experiencing high demand. Spikes i

@@ -265090,7 +265090,1150 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c635135bb62c22f9dd4e1ba5",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T17:12:09+00:00",
+      "last_update": "2026-12-16T23:26:52+00:00",
+      "event": "Electoral rolls frozen in 21 Punjab districts",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "districts",
+        "electoral",
+        "express",
+        "frozen",
+        "punjab",
+        "rolls",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Electoral rolls frozen in 21 Punjab districts The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTZiQ29KdVlRaTVBM0dOWVNqUzNWLTNCSGJETk5TaDFGNDA3VmhEcU4wTEtodlpCVGVsMEwyMXpieVhfdlpNUFQ5WThJRHNIM3lndGY4WEpXcmsxZEhXeVl1TjJrbi02dUpneTZVckNKdm5nbUcxb1VGbXJ1d01lUG15UGIwQzIzNWd6SHFRNTBqd1NiLXd1NGRyOHpSM2tfaEhqcVdjY2l2NTRkY09vMndn?oc=5",
+          "published_at": "2026-12-16T17:12:09+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5",
+          "published_at": "2026-12-16T23:26:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1Q1anpyLUVjMGptY3c5TENXbEpkckdYTEdSTG9GTWRQVnNDN0RjNV9aWUEySzBVVVJSRjdSMU1uUHI1M2FSdWRIbXlzMXV1QjhzeXVnZzZmcGtLamxNaXAtek1RRWxLWlJpR3ZtSWZDLTZZU1ZBbjFuVXBIbTg5THVtZ3ZQWHVqWXfSAZIBQVVfeXFMUG9EempjOFBJazVGUTY0V2ttQ2FUdEtHUi1PbDB0SFN4QktPZnRwSlNpSlItS3dNZXNUMzdmS2xCS3J0QWFtbWR0cDdiY0hFaGVuTkM5elREVVFDdWpTTVNZRVkyVG13ckNIN05UWkFjV0tJWTByX1hGYzl1Q0NkdHBsZWxIR2t1ZERhQ21EcjIyTnc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dce9d000617dca6adea6fb58",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T17:08:02+00:00",
+      "last_update": "2026-12-16T23:03:45+00:00",
+      "event": "Dar heads to Berlin for regional talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "berlin",
+        "dar",
+        "express",
+        "for",
+        "heads",
+        "regional",
+        "talks",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Dar heads to Berlin for regional talks The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnJqQkVkQ2hiY0lQV2xCcjRTMWkwbXpSN25ocHAteUdtdW9xOXdMNjQwTndOR1YzN193cDhfWU16ZGtzWHBCNVhvenhZczhhb1Y0enBsdzJCakwwaTdiLWNxWlhsNFMyRmt3ZjZ0NVI2VVhEdDhPT3psMV9Pa0tuWGdrYTk4MjlnSnR2T2xfUkFOU2VaS2l0dzNPaHQzS2l2Rk1CYWd2UQ?oc=5",
+          "published_at": "2026-12-16T17:08:02+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5",
+          "published_at": "2026-12-16T23:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1l1MU9VNUJxTkNWYnNHcGtIWDhUc2VjS3RkX3laVWQ2cE53ZlBTV2tTVUtwbVdmd3QybFVndEVmbUJ3SlNjUy1GVUdRaU5QVkRsY3QtY0FtXzlpZHJzeDdsQ19VY2FtYTlCOWJub20tMHljTTZCUDdvSXpCV1BFb9IBiAFBVV95cUxNLVNGbnk0QjNYS0xCVG5WS3NQMHlrMDBkRVl4ZkhZb3JOZFBvVktEcWJDa3lWNFdMdzF5ckFJRnBFRFd4bXl3TUdYTC1EekpJNExGRVJkZ0Vxb05lTWxWdmRkanNELUZZWjd1Z1E5NFA1SzA1QW9KYkpON2hDeC02dG91Z3dFSDd3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "519dcea45fdcd1cb0ae7cf7c",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:41:42+00:00",
+      "last_update": "2026-12-16T22:41:42+00:00",
+      "event": "Pakistan, Singapore discuss food security",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "discuss",
+        "express",
+        "food",
+        "pakistan",
+        "security",
+        "singapore",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan, Singapore discuss food security The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5",
+          "published_at": "2026-12-16T22:41:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjZGektxSGFYVWprNkxZeDBBUVdya2dybzdsYS1NVlpQTEpVZ3YzcWdOVlYzUGtPUGVQcXdicGwzVF8wZmhqWVotWHZ1VXVxYUVGWjVwSjVPWmhlVExQMzBLRDMzZnNjaGdHRWRJZjZOMTlLSU00M2dJM2cxbU55cWJRNNIBiwFBVV95cUxOTnBla3J6NTVrNGpCX2RYQ1RuV2E1UW5jYXB1dVk1bW1RVHY3NUNuSWpYZXBqMENfNExXblVBbkRCZVFfYkIxRmhwaUtNVG1BbEMwVTg5Vkp2YlR2emc5TGV0eVhsX3FpS2xXR3ZiallfZjZVUzJGUTl0RFJuNG1Gd19VMU5xV2ZsTG9B?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "08f82a115e296b6fe678b88b",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:04:26+00:00",
+      "last_update": "2026-12-16T23:04:26+00:00",
+      "event": "'Unclaimed Balochistan land not govt property'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "express",
+        "govt",
+        "land",
+        "not",
+        "property",
+        "the",
+        "tribune",
+        "unclaimed"
+      ],
+      "source_excerpt": "'Unclaimed Balochistan land not govt property' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5",
+          "published_at": "2026-12-16T23:04:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRWN0hzWU5SMzFSaFZQWUtSdnRwLWM1c09maHdranpoTDBmTmNWNG9EWGpGMHVRYzhIOGx2eF9VSWdhRU96R0x6MFgyXzVxajg1VXpLeXdWRkZjaUlfci0wMTFibVZEQ2J6RDllWTlMcWlkajluOU1TbnFwQ1FHQ0tuNml4bjBD0gGQAUFVX3lxTE8teGpJd2JmUmJqd25PMVlnRV9FWVBOYkRQbEJhY1ZpMUhQWGxHQjFpRlhCWC1GQ2pCdmY1MFQydV9mb3lOaGZIQXNGcmlJbjByZ1JBaEhSazZ6dlhXbnZNeGszQ25FakJuWm9YODZrQjY1VS1CZ3FrOHFrTmdwQ25yR3FHNHNsWGtOa1k4R1h0Qg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c4be68c4f87dcb7dd71cac1c",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:18:00+00:00",
+      "last_update": "2026-12-16T23:18:00+00:00",
+      "event": "Jimmy Kimmel gets new ABC contract with major changes to his show",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abc",
+        "changes",
+        "contract",
+        "gets",
+        "his",
+        "international",
+        "jimmy",
+        "kimmel",
+        "major",
+        "new",
+        "news",
+        "show",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Jimmy Kimmel gets new ABC contract with major changes to his show The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5",
+          "published_at": "2026-12-16T23:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Z9IBpwFBVV95cUxNbkxBVTVQVjlNU09zTTV3TS1VZjBJbmZtX09sNy01dXN1OG84Q3gxR2tDcnY2OEtucHFfai1uYXZyM1dEbU9zQm9kQTRVNDJhN2xXSWJhX2JfV1NzdEhZU1pTNHpLbG1ZTGthUGZzbXF2cjY3X3ZheFNicGVpMWgxVzhKRUlmUU1SSkpLZXQ2VVZkZW5FaVROV2JxeER3dUJwUnd4Nl82Zw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1092673a4d4146870336453e",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:04:19+00:00",
+      "last_update": "2026-12-16T22:04:19+00:00",
+      "event": "TODAY’S PAPER | December 17, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 17, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXZRTkFTa3VjLWI3VFFDc2lSdTJMVXIwV0JKSDFKd3NyWUVJS1d3Q3hFcDZRV2g1b0dLdFlWZGstNjNTYlRWSkpfZXkwX2czOHBlVHFZbGVNS1FFZ3dMcnF3dlVobjhZWHNmRlFhWFZMQ2tIay1GWlVxNVR0VWpsa0pCQmthSmdLVms5RFIxUW9XeDJEOHppdmFfSGdJU1dWTnV4NjhmOA?oc=5",
+          "published_at": "2026-12-16T22:04:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXZRTkFTa3VjLWI3VFFDc2lSdTJMVXIwV0JKSDFKd3NyWUVJS1d3Q3hFcDZRV2g1b0dLdFlWZGstNjNTYlRWSkpfZXkwX2czOHBlVHFZbGVNS1FFZ3dMcnF3dlVobjhZWHNmRlFhWFZMQ2tIay1GWlVxNVR0VWpsa0pCQmthSmdLVms5RFIxUW9XeDJEOHppdmFfSGdJU1dWTnV4NjhmOA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bd9fadade1f618dcd330b74f",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:00:12+00:00",
+      "last_update": "2026-12-16T22:00:12+00:00",
+      "event": "Cabinet body caps Russian wheat price",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "body",
+        "cabinet",
+        "caps",
+        "express",
+        "price",
+        "russian",
+        "the",
+        "tribune",
+        "wheat"
+      ],
+      "source_excerpt": "Cabinet body caps Russian wheat price The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5",
+          "published_at": "2026-12-16T22:00:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN28xMWFsb0ljdDhFTWtfaEUzSlpNVlBucFJVSHVHdGc0VE9WVEhoNll1aGVSOUd5OHgwOE1qb2NzdmZBVU1ZUmlJM19KRG5pUU0xdlM2N0FHbXVFNWFKS2I0MXJlc2tsSXdFeUdha01YVVdqWkp0Q0pEVm9kUjTSAYcBQVVfeXFMUDQwclp5VFJEejJjVHMyOFFJUVJKYkQyYmRrRlNnSHlhUThLTDlZMTlzZDhfNUVIaTh0SXJSVDQxZkdWUVM2NWNOdURfdHdTeGwzWGgwM1FMZjRDTUdDVl80VTZXOVdsd0FpLTF6REt0cWZ0S0RwWFZJOG9rU3Bhc0VpZXhhWnQ4?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f26883960734128d25a5ab21",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:40:13+00:00",
+      "last_update": "2026-12-16T23:40:13+00:00",
+      "event": "Iqbal announces setting up of 10 tech centres",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "centres",
+        "express",
+        "iqbal",
+        "setting",
+        "tech",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Iqbal announces setting up of 10 tech centres The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXVNUWJtWEdjRncxMkdxc1prb0NhbHFrT2RLWnRBOUt1TEgxZzRaUk10OVJiNFpoVWdXWHJtclZzRkFNUkZIUlBXWS1EcFJZclM0NTdKbHVQOHB6aVhrLVNxbVpKdFVZeDZXXzdTSGx4WVJkNU5reGllS0xfcGxwVG5PQ1gyUGVtX1HSAZIBQVVfeXFMTkNVaFlRc08zU3FJY0x1N1prbzlKZWxzOTNhWUxaa2ItX3pSeXR2WV9xb0hFT3pZMHpnclN4SFZoREVwUlRVdEg3bFdjOW11cmQzTUYyY0tzU0M1RXdMeWdtbUQwb3BMRU9xSzRUUGpHWnkyWW5oeFZWRFZjbDdheUpEWjlRXzhaQkRjeUtYRXpDOGc?oc=5",
+          "published_at": "2026-12-16T23:40:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXVNUWJtWEdjRncxMkdxc1prb0NhbHFrT2RLWnRBOUt1TEgxZzRaUk10OVJiNFpoVWdXWHJtclZzRkFNUkZIUlBXWS1EcFJZclM0NTdKbHVQOHB6aVhrLVNxbVpKdFVZeDZXXzdTSGx4WVJkNU5reGllS0xfcGxwVG5PQ1gyUGVtX1HSAZIBQVVfeXFMTkNVaFlRc08zU3FJY0x1N1prbzlKZWxzOTNhWUxaa2ItX3pSeXR2WV9xb0hFT3pZMHpnclN4SFZoREVwUlRVdEg3bFdjOW11cmQzTUYyY0tzU0M1RXdMeWdtbUQwb3BMRU9xSzRUUGpHWnkyWW5oeFZWRFZjbDdheUpEWjlRXzhaQkRjeUtYRXpDOGc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c869c745f824dd8cd0dcb4f1",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:03:48+00:00",
+      "last_update": "2026-12-16T22:03:48+00:00",
+      "event": "Beyoncé reportedly joining Jay-Z for Super Bowl 2027 halftime show",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "beyonc",
+        "bowl",
+        "express",
+        "for",
+        "halftime",
+        "jay",
+        "joining",
+        "reportedly",
+        "show",
+        "super",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Beyoncé reportedly joining Jay-Z for Super Bowl 2027 halftime show The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0psaUlJNXBPTm44M2xwcmZzQzVPVHEzNHJjdThWT1dadTJudVFXbmN4VTB0UXJfMThJQ3VzSnM4NEtyWE4zUnF0ajZkZWFFTk1pRUxqXzItVDEtWHVzR2ZScUFiNGdwMTJhUEZFMkQyT0FUQ095SFFrZk5kWjUtMUlDVDhIcFFLWmgzcDhrUFNrWlVDbXduaVJ5c3dhOFZUUWhKdEN30gGuAUFVX3lxTE1hREhuMHh0cVJxNV9rQ0NpSGdudUVRT3BUd2JhbF9NblFpU3dYRVdmZXBHVnJ2VFNKcnotZG5vV3ZWX1d2eXlFNnZKN1dNS2l0ZXFtS0k4VnA5bGREM190ZzJvd3VGQzU3M2FpTTFQRldmTFBxRURFSlBLUndIQWQ0WGptZmd5ZlNKRXBXU3daODRzZ3o4VVROMVBjc0Z1RGM4RElEaDRYaHNlNUpVdw?oc=5",
+          "published_at": "2026-12-16T22:03:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0psaUlJNXBPTm44M2xwcmZzQzVPVHEzNHJjdThWT1dadTJudVFXbmN4VTB0UXJfMThJQ3VzSnM4NEtyWE4zUnF0ajZkZWFFTk1pRUxqXzItVDEtWHVzR2ZScUFiNGdwMTJhUEZFMkQyT0FUQ095SFFrZk5kWjUtMUlDVDhIcFFLWmgzcDhrUFNrWlVDbXduaVJ5c3dhOFZUUWhKdEN30gGuAUFVX3lxTE1hREhuMHh0cVJxNV9rQ0NpSGdudUVRT3BUd2JhbF9NblFpU3dYRVdmZXBHVnJ2VFNKcnotZG5vV3ZWX1d2eXlFNnZKN1dNS2l0ZXFtS0k4VnA5bGREM190ZzJvd3VGQzU3M2FpTTFQRldmTFBxRURFSlBLUndIQWQ0WGptZmd5ZlNKRXBXU3daODRzZ3o4VVROMVBjc0Z1RGM4RElEaDRYaHNlNUpVdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "807c218a9daa5c6a760eba01",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:18:36+00:00",
+      "last_update": "2026-12-16T22:18:36+00:00",
+      "event": "'Tax dispute threatens NEV localisation'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dispute",
+        "express",
+        "localisation",
+        "nev",
+        "tax",
+        "the",
+        "threatens",
+        "tribune"
+      ],
+      "source_excerpt": "'Tax dispute threatens NEV localisation' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTlRNlVpVm1DU0o0N3NCODdobWJQdzNBVTFHZ0xvUVpYdEFwT3V1SVNwTFNzc0d4TVRJbm13LXNIWENpNHRlTDFiZEI0NzlJd3ByOU52NGM3STU1TEpBakt5ekJoY3JLSlBDa0pvc3ZBQTRwRWpMbE1odlp5WlM3OdIBiAFBVV95cUxNZ2V5UjlTZTFLbFp1eXZ1WHYtRVNUTDNQTmdvdml4QUVMWGVEQjNPYm5zQ1VpWC1tUFVQQUtMWmJoVmxFbkdjZFpZZEswNFNTbkhFeThubHlCb1BDXzNfbDd0dnRUSnNmR0VfQWRpa0lEelllMDdyN3FmLWEwSGU5WVBvT2NzNXRv?oc=5",
+          "published_at": "2026-12-16T22:18:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTlRNlVpVm1DU0o0N3NCODdobWJQdzNBVTFHZ0xvUVpYdEFwT3V1SVNwTFNzc0d4TVRJbm13LXNIWENpNHRlTDFiZEI0NzlJd3ByOU52NGM3STU1TEpBakt5ekJoY3JLSlBDa0pvc3ZBQTRwRWpMbE1odlp5WlM3OdIBiAFBVV95cUxNZ2V5UjlTZTFLbFp1eXZ1WHYtRVNUTDNQTmdvdml4QUVMWGVEQjNPYm5zQ1VpWC1tUFVQQUtMWmJoVmxFbkdjZFpZZEswNFNTbkhFeThubHlCb1BDXzNfbDd0dnRUSnNmR0VfQWRpa0lEelllMDdyN3FmLWEwSGU5WVBvT2NzNXRv?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "40ff9d8302029fb467e15cdc",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:31:13+00:00",
+      "last_update": "2026-12-16T23:31:13+00:00",
+      "event": "MNAs vow united stand against terror",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "express",
+        "mnas",
+        "stand",
+        "terror",
+        "the",
+        "tribune",
+        "united",
+        "vow"
+      ],
+      "source_excerpt": "MNAs vow united stand against terror The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSFV2ZDJoQTkxTEY3R3hGcDRjZHFBdkFrc0RhTk93eEVmU2YwNVV5bUhQMURVVE4yY2hWc205YmwxejJQVnV3ZE5LUzZWSVZmVUg3NU9PMTJfOGZKdENJYjlqZzdlblFIYzhwMTVnVXZES25SRWloUXhvZGlhd9IBhgFBVV95cUxOZVlqb3YwbVdvUXZ1REJnNTU5X1JCeVdtU2VtMGFyeXlHUWlnVzZaZ3Q0dlc1OFpndFI0bVgzNVBNMGROSElVU0x0a1J5OGlxUk1iOTlGQkZHN2JXSTJreGc4QTkwdFhaNGhSdWN5aTFHVmVLWTdDTXNyeFNiVmdLQnJBaXpkUQ?oc=5",
+          "published_at": "2026-12-16T23:31:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSFV2ZDJoQTkxTEY3R3hGcDRjZHFBdkFrc0RhTk93eEVmU2YwNVV5bUhQMURVVE4yY2hWc205YmwxejJQVnV3ZE5LUzZWSVZmVUg3NU9PMTJfOGZKdENJYjlqZzdlblFIYzhwMTVnVXZES25SRWloUXhvZGlhd9IBhgFBVV95cUxOZVlqb3YwbVdvUXZ1REJnNTU5X1JCeVdtU2VtMGFyeXlHUWlnVzZaZ3Q0dlc1OFpndFI0bVgzNVBNMGROSElVU0x0a1J5OGlxUk1iOTlGQkZHN2JXSTJreGc4QTkwdFhaNGhSdWN5aTFHVmVLWTdDTXNyeFNiVmdLQnJBaXpkUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5300fca8e140d0cb5f886d47",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:02:02+00:00",
+      "last_update": "2026-12-16T22:02:02+00:00",
+      "event": "PSX reverses course, slips below 170,000",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "170",
+        "below",
+        "course",
+        "express",
+        "psx",
+        "reverses",
+        "slips",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PSX reverses course, slips below 170,000 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa3o2RWxiZGdwQ05CVmNtekFCb1M1RFZLWXhiUE5SN2RkSFF2ZnItNGhIWGNFeEk1bUlMRks3VWdQOWtMQTAxV3Nkc1VxMzFJWW5OdEQwVWRVb1ltdnJ3d3haSUhtNmJjSkd2ck00WnpiZ1hOZnRUTUhzclJpaWh6ddIBiAFBVV95cUxOMjN4ajM1MzYzZWt5aFlqcnlVQURvQ0NQNXpSdWdNcHQ3T1dnYVdTZnFZbGw1SFEtRTd4SmZPSzhqWm5RWHlvQi1pUXdveG5JMHhQYVNfNDRYWmJZS0I1Wk9Fd2F5dVo2dURXZkV2S3BxcHdneF9wbFFjV2NPUmdBVnJIN3RVVjky?oc=5",
+          "published_at": "2026-12-16T22:02:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa3o2RWxiZGdwQ05CVmNtekFCb1M1RFZLWXhiUE5SN2RkSFF2ZnItNGhIWGNFeEk1bUlMRks3VWdQOWtMQTAxV3Nkc1VxMzFJWW5OdEQwVWRVb1ltdnJ3d3haSUhtNmJjSkd2ck00WnpiZ1hOZnRUTUhzclJpaWh6ddIBiAFBVV95cUxOMjN4ajM1MzYzZWt5aFlqcnlVQURvQ0NQNXpSdWdNcHQ3T1dnYVdTZnFZbGw1SFEtRTd4SmZPSzhqWm5RWHlvQi1pUXdveG5JMHhQYVNfNDRYWmJZS0I1Wk9Fd2F5dVo2dURXZkV2S3BxcHdneF9wbFFjV2NPUmdBVnJIN3RVVjky?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "55625e8d0fdca815103d8633",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:22:33+00:00",
+      "last_update": "2026-12-16T22:22:33+00:00",
+      "event": "Sebastian Stan to portray Ukraine's Volodymyr Zelenskyy in new biopic",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biopic",
+        "express",
+        "new",
+        "portray",
+        "sebastian",
+        "stan",
+        "the",
+        "tribune",
+        "ukraine",
+        "volodymyr",
+        "zelenskyy"
+      ],
+      "source_excerpt": "Sebastian Stan to portray Ukraine's Volodymyr Zelenskyy in new biopic The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMl9WbU90eHMtNzZ5X2lya1hNLW9aSUtoRnN1eFI5RmwyS2RWRTRWTjRyajkwTnQ5bEVDcC1ERG00dUhFQWpVajlXTGw1U2JVZENJUEFTTGNBd2hBU003anNXMEM2RFRkaHhRX2hHNXV3Wm5hRjBVRkhsLUFHVHBiOG9Yd2pCZFJlZEZKTE02UExDTFFVYjNUV1NmSDFOaS1YdVFULVZYUkfSAbABQVVfeXFMTjVEdmJwZmp4VmxDSWIwMEFtSWNhdnYxVU5QLWpIdnFHdWgzQ3d4WEJ0d3BIbnNHMmNvNjNGenpVVFVYTVFicmJWN1RfYU9UV2RzdklwZi1QbTQxbWJqOEFRdVQyaF85QXNna05Ta2pCaHhUNVdZMlI5YXQ2S2w5MHlhWXFuS2NDNHFtaVlpR2tQcmdJc3BJT2ROQlhQRmp2MXk0bXFUZ3BGQ1Qwd29fUXo?oc=5",
+          "published_at": "2026-12-16T22:22:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMl9WbU90eHMtNzZ5X2lya1hNLW9aSUtoRnN1eFI5RmwyS2RWRTRWTjRyajkwTnQ5bEVDcC1ERG00dUhFQWpVajlXTGw1U2JVZENJUEFTTGNBd2hBU003anNXMEM2RFRkaHhRX2hHNXV3Wm5hRjBVRkhsLUFHVHBiOG9Yd2pCZFJlZEZKTE02UExDTFFVYjNUV1NmSDFOaS1YdVFULVZYUkfSAbABQVVfeXFMTjVEdmJwZmp4VmxDSWIwMEFtSWNhdnYxVU5QLWpIdnFHdWgzQ3d4WEJ0d3BIbnNHMmNvNjNGenpVVFVYTVFicmJWN1RfYU9UV2RzdklwZi1QbTQxbWJqOEFRdVQyaF85QXNna05Ta2pCaHhUNVdZMlI5YXQ2S2w5MHlhWXFuS2NDNHFtaVlpR2tQcmdJc3BJT2ROQlhQRmp2MXk0bXFUZ3BGQ1Qwd29fUXo?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "331b7a994888d6525f4a1b5b",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:26:42+00:00",
+      "last_update": "2026-12-16T22:26:42+00:00",
+      "event": "G-B to launch GPS tracking of snow leopards",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "gps",
+        "launch",
+        "leopards",
+        "snow",
+        "the",
+        "tracking",
+        "tribune"
+      ],
+      "source_excerpt": "G-B to launch GPS tracking of snow leopards The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDlzWlBqb3pTdmxTbzFwSm9kWkdXNmMyeEF3d04wUVlUZlBGQU9iUEFVWWlIdFd3a190SzBvYklKeHpobE5SX3h5REJLanlMY0x1NEs1aGE3RUNINzlDSUQwaGhPd0pnb3RjczdpelU5U3lPcHFSamVKa2lENUZEN3p6T05vVVnSAY8BQVVfeXFMUGFLTFBUY0N1TU00eUZhZ2hoLTcyemljQlozRlM5dDVYUHVZaHpPdFlEb3dJMjhkWVphaWNoLVNyQkJZZUJfVEhYT1R4eVZqVjNiVk5vQWU3T2lwRkFJYXNRU2xFd1F2dEQzVTFNOWhVd1dCWXNYZ3NKeXBlWVEtSTZuaDNBOVZhQnFHWHo3Z1k?oc=5",
+          "published_at": "2026-12-16T22:26:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDlzWlBqb3pTdmxTbzFwSm9kWkdXNmMyeEF3d04wUVlUZlBGQU9iUEFVWWlIdFd3a190SzBvYklKeHpobE5SX3h5REJLanlMY0x1NEs1aGE3RUNINzlDSUQwaGhPd0pnb3RjczdpelU5U3lPcHFSamVKa2lENUZEN3p6T05vVVnSAY8BQVVfeXFMUGFLTFBUY0N1TU00eUZhZ2hoLTcyemljQlozRlM5dDVYUHVZaHpPdFlEb3dJMjhkWVphaWNoLVNyQkJZZUJfVEhYT1R4eVZqVjNiVk5vQWU3T2lwRkFJYXNRU2xFd1F2dEQzVTFNOWhVd1dCWXNYZ3NKeXBlWVEtSTZuaDNBOVZhQnFHWHo3Z1k?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44c5c165c4af1738e51e495e",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:40:13+00:00",
+      "last_update": "2026-12-16T23:40:13+00:00",
+      "event": "Sajjad Rehman made PVARA MD for three years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "for",
+        "made",
+        "pvara",
+        "rehman",
+        "sajjad",
+        "the",
+        "three",
+        "tribune",
+        "years"
+      ],
+      "source_excerpt": "Sajjad Rehman made PVARA MD for three years The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHFRSy1nYWtPXzdSNnVrTGZxVE1jOWZzR3h5RExzeldEZTRKdmJuSnpvZmlQczdRYXRhTnRKQVR5VGpJOGVwWU5LODhvU0JHeWYwWFppSF9HUldQUlZWcG1FNmtEQ1ppbUc4bGlxdzdOb013NmJ0b1BGVzRrQzdzam9Zb1B3emPSAY8BQVVfeXFMT0M1ai12T2ZpN0RxSmM1X09QMkRNWWIzV0RMVXNkQmFDZlRhc1E0Ql9hN0o4Zk5fbnhwQnk5aVJPcTM4TkNmR0hOTkZEbDlORHVLRElhRUttdjE3MGhoTnRBUl9vWmFGYU1nbDlweW1ITjh0S20yWTlRVEV2aUlRemQzcmlKaGZXMndqa1R1cGM?oc=5",
+          "published_at": "2026-12-16T23:40:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHFRSy1nYWtPXzdSNnVrTGZxVE1jOWZzR3h5RExzeldEZTRKdmJuSnpvZmlQczdRYXRhTnRKQVR5VGpJOGVwWU5LODhvU0JHeWYwWFppSF9HUldQUlZWcG1FNmtEQ1ppbUc4bGlxdzdOb013NmJ0b1BGVzRrQzdzam9Zb1B3emPSAY8BQVVfeXFMT0M1ai12T2ZpN0RxSmM1X09QMkRNWWIzV0RMVXNkQmFDZlRhc1E0Ql9hN0o4Zk5fbnhwQnk5aVJPcTM4TkNmR0hOTkZEbDlORHVLRElhRUttdjE3MGhoTnRBUl9vWmFGYU1nbDlweW1ITjh0S20yWTlRVEV2aUlRemQzcmlKaGZXMndqa1R1cGM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "08ebc2205b7bbb5576cd8b22",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:21:16+00:00",
+      "last_update": "2026-12-16T23:21:16+00:00",
+      "event": "Govt approves Rs9.6b for 45 bulletproof vehicles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approves",
+        "bulletproof",
+        "express",
+        "for",
+        "govt",
+        "rs9",
+        "the",
+        "tribune",
+        "vehicles"
+      ],
+      "source_excerpt": "Govt approves Rs9.6b for 45 bulletproof vehicles The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckZkNV9Ta0xGWXBpWTN2TEZHRS1TM2Fheng2R1I1dm1ta3ZDQXFla1RFdEVPVzQ4V21fc1VQdm5rd0RJcGplU3JZX25UUzdnU0QyVTh0Y1VFWV9PRk5jRVB4Qk1oVUdoX0JCVU1zcjlJTXFOUHVqZnhTZFJnRlRHTnBCT2ZpdzNmZ2dwNNIBlAFBVV95cUxPNExsa1ZvamgtcjBqQnBXU3RyX0lGTFRqbkJZamxfT0VCanZwYWFkMU9QQkJDSjRFaTFpdkpFNXN3cWo3ZFhESU5xR0xyWjRPeFFTTVNXSWRWRHhDeFhWM0ZlTEh5YWg0QXd1S3VkUUhlVHJXX2tfTXBjWDNEcEY2c2dlUEMwUmVja1YwRTNuOEFOQlht?oc=5",
+          "published_at": "2026-12-16T23:21:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckZkNV9Ta0xGWXBpWTN2TEZHRS1TM2Fheng2R1I1dm1ta3ZDQXFla1RFdEVPVzQ4V21fc1VQdm5rd0RJcGplU3JZX25UUzdnU0QyVTh0Y1VFWV9PRk5jRVB4Qk1oVUdoX0JCVU1zcjlJTXFOUHVqZnhTZFJnRlRHTnBCT2ZpdzNmZ2dwNNIBlAFBVV95cUxPNExsa1ZvamgtcjBqQnBXU3RyX0lGTFRqbkJZamxfT0VCanZwYWFkMU9QQkJDSjRFaTFpdkpFNXN3cWo3ZFhESU5xR0xyWjRPeFFTTVNXSWRWRHhDeFhWM0ZlTEh5YWg0QXd1S3VkUUhlVHJXX2tfTXBjWDNEcEY2c2dlUEMwUmVja1YwRTNuOEFOQlht?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d4e38aa86d8362d33725c99",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:52:00+00:00",
+      "last_update": "2026-12-16T23:52:00+00:00",
+      "event": "Nicole Kidman, Keith Urban's daughter off to film school",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arts",
+        "autumn",
+        "california",
+        "cinematic",
+        "clear",
+        "daughter",
+        "famous",
+        "film",
+        "first",
+        "heading",
+        "keith",
+        "kidman",
+        "next",
+        "nicole",
+        "off",
+        "production",
+        "rose",
+        "school",
+        "she",
+        "sign",
+        "southern",
+        "study",
+        "sunday",
+        "television",
+        "that",
+        "the",
+        "university",
+        "urban",
+        "where",
+        "will"
+      ],
+      "source_excerpt": "Nicole Kidman, Keith Urban's daughter off to film school Sunday Rose Kidman Urban is heading to the University of Southern California next autumn, where she will study film and television production at the famous School of Cinematic Arts, the first clear sign that Nicole Kidman and Keith...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695379-nicole-kidman-keith-urbans-daughter-off-to-film-school",
+          "published_at": "2026-12-16T23:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695379-nicole-kidman-keith-urbans-daughter-off-to-film-school",
+        "publisher_url": "https://www.geo.tv/latest/695379-nicole-kidman-keith-urbans-daughter-off-to-film-school",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "34677dc86ed86573143c747a",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T23:19:00+00:00",
+      "last_update": "2026-12-16T23:19:00+00:00",
+      "event": "Olivia Wilde, Los Javis agree on 'The Invite' ending",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agree",
+        "ambrossi",
+        "and",
+        "are",
+        "audiences",
+        "break",
+        "directing",
+        "duo",
+        "ending",
+        "ends",
+        "film",
+        "have",
+        "her",
+        "how",
+        "invite",
+        "javier",
+        "javis",
+        "landed",
+        "los",
+        "new",
+        "not",
+        "olivia",
+        "reading",
+        "same",
+        "seeing",
+        "sort",
+        "spanish",
+        "talking",
+        "the",
+        "though",
+        "used",
+        "wilde",
+        "with"
+      ],
+      "source_excerpt": "Olivia Wilde, Los Javis agree on 'The Invite' ending Olivia Wilde and the Spanish directing duo Los Javis have landed on the same reading of how her new film The Invite ends, with a break-up, though not the sort audiences are used to seeing. Talking to Javier Ambrossi and Javier...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695378-olivia-wilde-los-javis-agree-on-the-invite-ending",
+          "published_at": "2026-12-16T23:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695378-olivia-wilde-los-javis-agree-on-the-invite-ending",
+        "publisher_url": "https://www.geo.tv/latest/695378-olivia-wilde-los-javis-agree-on-the-invite-ending",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b08a3d8ffa1d2a242b540d97",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T22:12:07+00:00",
+      "last_update": "2026-12-16T22:12:07+00:00",
+      "event": "پاکستان کا دنیا سے سرحد پار دہشتگردوں کے خلاف تعاون کا مطالبہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "برادری",
+        "بڑھانے",
+        "تعاون",
+        "خاتمے",
+        "خلاف",
+        "دنیا",
+        "دہشت",
+        "دہشتگردوں",
+        "سرحد",
+        "سہولت",
+        "عالمی",
+        "لیے",
+        "مالی",
+        "مطالبہ",
+        "معاونت،",
+        "پار",
+        "پاکستان",
+        "پناہ",
+        "کاری",
+        "کیا",
+        "گاہوں،",
+        "گردوں",
+        "ہے۔"
+      ],
+      "source_excerpt": "پاکستان نے عالمی برادری سے سرحد پار دہشت گردوں کی پناہ گاہوں، مالی معاونت، سہولت کاری کے خاتمے کے لیے تعاون بڑھانے کا مطالبہ کیا ہے۔...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1642640",
+          "published_at": "2026-12-16T22:12:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1642640",
+        "publisher_url": "https://jang.com.pk/news/1642640",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e0c4cba9c96f57b8f389008",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:40:00+00:00",
+      "last_update": "2026-12-16T21:40:00+00:00",
+      "event": "HBO's Harry Potter world premiere met by trans rights protest in London",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "funding",
+        "gathered",
+        "group",
+        "harry",
+        "hate",
+        "hbo",
+        "holding",
+        "leicester",
+        "london",
+        "met",
+        "night",
+        "outside",
+        "potter",
+        "premiere",
+        "protest",
+        "protesters",
+        "reading",
+        "rights",
+        "rowling",
+        "series",
+        "signs",
+        "small",
+        "square",
+        "stop",
+        "the",
+        "trans",
+        "wednesday",
+        "world"
+      ],
+      "source_excerpt": "HBO's Harry Potter world premiere met by trans rights protest in London A small group of trans rights protesters gathered outside the world premiere of HBO's Harry Potter series in London's Leicester Square on Wednesday night, holding signs reading \"Stop Funding Rowling's Hate\" and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
+          "published_at": "2026-12-16T21:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
+        "publisher_url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36a860242d24013d7a7b2375",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:38:16+00:00",
+      "last_update": "2026-12-16T21:38:16+00:00",
+      "event": "Textile exporters demand zero-rating restoration",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demand",
+        "exporters",
+        "express",
+        "rating",
+        "restoration",
+        "textile",
+        "the",
+        "tribune",
+        "zero"
+      ],
+      "source_excerpt": "Textile exporters demand zero-rating restoration The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaThiM1MyY3BHbnlMaGc5eDFwN1k4cWp0V3F0Z1BKZVRNbTZtREFsdGw0UTNxU2Qtam1od3l5d2hLNVBOSVRiRllFQmU1QjFMQmZpdHZkbGFzdzFyYklVU3ZxeDlzN21zejJmaHI1dFBOR1lqSng3aWY1QnUtT2ZsRF9la0VkNTF3SXJmT3ZB0gGWAUFVX3lxTFBGRnpGaGt6bEkyLV82UGU4SlZ4VHlrczNpU3BhRDRlQnk1MlJnRXJpcndDUjdrZTRiN3pXVHVmaEI5dFFBeENtV0dnTTNTcVRyVFFlUFdpVTZGSEZaTUFMRzMtUGJLakN5VlEyZ0tmY2pwOWRBZXFOa0JUUmRQazJKem05bjh6MHB2S1hoQ3FlZE5fOEZRUQ?oc=5",
+          "published_at": "2026-12-16T21:38:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaThiM1MyY3BHbnlMaGc5eDFwN1k4cWp0V3F0Z1BKZVRNbTZtREFsdGw0UTNxU2Qtam1od3l5d2hLNVBOSVRiRllFQmU1QjFMQmZpdHZkbGFzdzFyYklVU3ZxeDlzN21zejJmaHI1dFBOR1lqSng3aWY1QnUtT2ZsRF9la0VkNTF3SXJmT3ZB0gGWAUFVX3lxTFBGRnpGaGt6bEkyLV82UGU4SlZ4VHlrczNpU3BhRDRlQnk1MlJnRXJpcndDUjdrZTRiN3pXVHVmaEI5dFFBeENtV0dnTTNTcVRyVFFlUFdpVTZGSEZaTUFMRzMtUGJLakN5VlEyZ0tmY2pwOWRBZXFOa0JUUmRQazJKem05bjh6MHB2S1hoQ3FlZE5fOEZRUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c65bbcd5763f0dd15d76e34",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:37:33+00:00",
+      "last_update": "2026-12-16T21:37:33+00:00",
+      "event": "Who is Taylor Searels? Meet Shane Gillis’ mystery girlfriend",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "gillis",
+        "girlfriend",
+        "meet",
+        "mystery",
+        "searels",
+        "shane",
+        "taylor",
+        "the",
+        "tribune",
+        "who"
+      ],
+      "source_excerpt": "Who is Taylor Searels? Meet Shane Gillis’ mystery girlfriend The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGlRbFplWHU0T2dhR0E5MWVibVUxQXd5N1ZQdFhCNFJKOGFKY1h0MEJnRURwQ2w2TndvN2g4RkpRSjZNcnFIWDJPdXpWSzJsN2dMd3h5cmNfSTU3Z3pjaGticnZOMXluUk54dG1MYURXbE84S1NGQ3NVdWR0enhHZEFJTmNIZ2RnREM3bWdtX1dUblN4Ym9sTmJWSdIBowFBVV95cUxPYU4yZ01CdS15azFhUnp3bkJzcHZsdzB4Z2VSM041c0hYdXpDZGQ3OUhVLUNQNVlkZlU0ZWtZYmVjdWhjOG1DQnRxSzk5a1d5cnJKSlRmTFBKSG9vaUgzSkVEdGpaX2VkZkIwQkp2SnQxUmhEWkZQQ0dxRElIamY0ejJzR29NOVIxY0NRSkdxZEFYOGlzdjNaNGxPX0RqZ0tQaVZJ?oc=5",
+          "published_at": "2026-12-16T21:37:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGlRbFplWHU0T2dhR0E5MWVibVUxQXd5N1ZQdFhCNFJKOGFKY1h0MEJnRURwQ2w2TndvN2g4RkpRSjZNcnFIWDJPdXpWSzJsN2dMd3h5cmNfSTU3Z3pjaGticnZOMXluUk54dG1MYURXbE84S1NGQ3NVdWR0enhHZEFJTmNIZ2RnREM3bWdtX1dUblN4Ym9sTmJWSdIBowFBVV95cUxPYU4yZ01CdS15azFhUnp3bkJzcHZsdzB4Z2VSM041c0hYdXpDZGQ3OUhVLUNQNVlkZlU0ZWtZYmVjdWhjOG1DQnRxSzk5a1d5cnJKSlRmTFBKSG9vaUgzSkVEdGpaX2VkZkIwQkp2SnQxUmhEWkZQQ0dxRElIamY0ejJzR29NOVIxY0NRSkdxZEFYOGlzdjNaNGxPX0RqZ0tQaVZJ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cc6ee0e5538bf9b1184836ef",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:33:15+00:00",
+      "last_update": "2026-12-16T21:33:15+00:00",
+      "event": "Global gains fail to become investment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "become",
+        "express",
+        "fail",
+        "gains",
+        "global",
+        "investment",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Global gains fail to become investment The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGcyU3lBaGg3UEJMZ1F3MVpQekNzalpQeFBNLUZMcWJQWnFCeHdfUm9vbFZjZ2ZrdmMyeDU3enJRQVBrUjN2c3dPcHVDdGpqVlhYWnlSdmdPb3Y3N3hNUnFwMVdOVWFMdDdsOVhqTTFsOElBdUxSTDBBSnNKenpTWtIBiAFBVV95cUxNbDJocjJBa1hqQWt6SGtqTmoybFZqUk05VUlvN0ZYcG8xeklxTE1PbHNYRmcxMV9lRWRZdENQZFFrWHlob3Y1LWljQ3FHSFhhVl9UTmttT3UyOXNLbEpXQVVCOXJwNHptTVFPa0NRbnRMT3Vac2RXdUpUeFVaZGtWUFd3a1VWRU1R?oc=5",
+          "published_at": "2026-12-16T21:33:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGcyU3lBaGg3UEJMZ1F3MVpQekNzalpQeFBNLUZMcWJQWnFCeHdfUm9vbFZjZ2ZrdmMyeDU3enJRQVBrUjN2c3dPcHVDdGpqVlhYWnlSdmdPb3Y3N3hNUnFwMVdOVWFMdDdsOVhqTTFsOElBdUxSTDBBSnNKenpTWtIBiAFBVV95cUxNbDJocjJBa1hqQWt6SGtqTmoybFZqUk05VUlvN0ZYcG8xeklxTE1PbHNYRmcxMV9lRWRZdENQZFFrWHlob3Y1LWljQ3FHSFhhVl9UTmttT3UyOXNLbEpXQVVCOXJwNHptTVFPa0NRbnRMT3Vac2RXdUpUeFVaZGtWUFd3a1VWRU1R?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3093d874480033c3555de83a",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:14:32+00:00",
+      "last_update": "2026-12-16T21:14:32+00:00",
+      "event": "Rupee holds firm as $1.2b lands in SBP",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "firm",
+        "holds",
+        "lands",
+        "rupee",
+        "sbp",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Rupee holds firm as $1.2b lands in SBP The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxenB4Y0dGOHNmMTBpRkVweWJHcER2NEdfOXY0NWg1TUl3anFMTGRvX3RZTENVUk42RW1BUHU4ZkxJel9RUVc1dkl4c1RPMERrWlNSeEJRa3JOS1lOb1J5b255c1RLR3dWYTJVNVFGRGRpOTQ2dDRKRmYta0FLQdIBhgFBVV95cUxQalhtZ1VkRE1ZSmhjOHhEWFVxVnNuUUt1Ujdocy1QNWxMeVpVUTNYNEJHdFVfb29pc0hJZVNhVnZsdmFZcWM4Sm4tV3NuQUNtTEpMTEFYUTBIbmdsS29obTItMi1mYkJQeFhsU1RRMktQbWZOM3hQRUlDLUJQd3pGS2ZmeWpWZw?oc=5",
+          "published_at": "2026-12-16T21:14:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxenB4Y0dGOHNmMTBpRkVweWJHcER2NEdfOXY0NWg1TUl3anFMTGRvX3RZTENVUk42RW1BUHU4ZkxJel9RUVc1dkl4c1RPMERrWlNSeEJRa3JOS1lOb1J5b255c1RLR3dWYTJVNVFGRGRpOTQ2dDRKRmYta0FLQdIBhgFBVV95cUxQalhtZ1VkRE1ZSmhjOHhEWFVxVnNuUUt1Ujdocy1QNWxMeVpVUTNYNEJHdFVfb29pc0hJZVNhVnZsdmFZcWM4Sm4tV3NuQUNtTEpMTEFYUTBIbmdsS29obTItMi1mYkJQeFhsU1RRMktQbWZOM3hQRUlDLUJQd3pGS2ZmeWpWZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6fb67da9cfbc24b0884e6ebf",
+      "remembered_at": "2026-12-16T23:58:53.357679+00:00",
+      "event_date": "2026-12-16T21:04:13+00:00",
+      "last_update": "2026-12-16T21:04:13+00:00",
+      "event": "Water scarcity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "scarcity",
+        "the",
+        "tribune",
+        "water"
+      ],
+      "source_excerpt": "Water scarcity The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hTUtBUFdrU1NvMnBtRFZobHNCcmRWSF9tQmNHd21JYWdaZjg2dVBTMVVHV0hBZTM0VTc5LTNpYkMxb1RyYy1heExwRnNYNmZxYWQtNV8tMUlzaVU4NGhxamFWQlhNZw?oc=5",
+          "published_at": "2026-12-16T21:04:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hTUtBUFdrU1NvMnBtRFZobHNCcmRWSF9tQmNHd21JYWdaZjg2dVBTMVVHV0hBZTM0VTc5LTNpYkMxb1RyYy1heExwRnNYNmZxYWQtNV8tMUlzaVU4NGhxamFWQlhNZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-16T18:08:34.616681+00:00"
+  "updated_at": "2026-12-16T23:58:53.357679+00:00"
 }
