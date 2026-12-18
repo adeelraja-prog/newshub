@@ -275732,7 +275732,1439 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89ad50de52f9ec5002147407",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:43:58+00:00",
+      "last_update": "2026-12-18T15:22:59+00:00",
+      "event": "Multan Sultans retain Ashton Turner as captain for PSL 12",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ashton",
+        "captain",
+        "for",
+        "multan",
+        "psl",
+        "retain",
+        "samaa",
+        "sultans",
+        "turner"
+      ],
+      "source_excerpt": "Multan Sultans retain Ashton Turner as captain for PSL 12 samaa tv",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUEyZkRleklQaDNzOFdObElxaWYxY3dtNWNiemUxZUVqSE5UcjBPbmpGTEN4ZlNiQ3hmMmhSZFJ2dFdJbnFUSE5JUk1rbkd2dkprOEd4MGtCam45aGEyemptS2lBN0pDbFd3RzU2bGZIdzhyQm9qZ0JTNVdUSmVUaWNtZXRSY0pBOWw5STBjQWlZMV9S?oc=5",
+          "published_at": "2026-12-18T14:43:58+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbW1kUEV4SzRTWkVqYld1RF9iQ3Q3X3Itb2Zra3I1SEdJeVpLWjNxY29JODlXaGw1WERTaXN0ZEhyWFA4akswSHZPdmdEZ3JqN2ZPYVRIQzNheTFJcFM3Y0JGSFE3SWU3SjFfaUFCN1ZqVkZHRjlBd0JyTXhaakh2TGhLVFdJMlVLeFJnMDNyakNEeXFLYkg2NkNzWEo1REcyWkU5MC13?oc=5",
+          "published_at": "2026-12-18T15:12:18+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/multan-sultans-retain-australian-star-as-captain-for-psl-12/",
+          "published_at": "2026-12-18T15:22:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbW1kUEV4SzRTWkVqYld1RF9iQ3Q3X3Itb2Zra3I1SEdJeVpLWjNxY29JODlXaGw1WERTaXN0ZEhyWFA4akswSHZPdmdEZ3JqN2ZPYVRIQzNheTFJcFM3Y0JGSFE3SWU3SjFfaUFCN1ZqVkZHRjlBd0JyTXhaakh2TGhLVFdJMlVLeFJnMDNyakNEeXFLYkg2NkNzWEo1REcyWkU5MC13?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5ead68b35f3d5606428becd",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T09:45:28+00:00",
+      "last_update": "2026-12-18T16:11:32+00:00",
+      "event": "Trump-led ‘Board of Peace’ says Egypt to help train Gaza police",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "agreement",
+        "board",
+        "brokered",
+        "came",
+        "ceasefire",
+        "civilian",
+        "demilitarise",
+        "donald",
+        "effect",
+        "egypt",
+        "gaza",
+        "had",
+        "help",
+        "into",
+        "led",
+        "october",
+        "overseeing",
+        "part",
+        "peace",
+        "plan",
+        "police",
+        "president",
+        "recruits",
+        "said",
+        "says",
+        "signed",
+        "tasked",
+        "that",
+        "the",
+        "thursday",
+        "train",
+        "trump",
+        "with"
+      ],
+      "source_excerpt": "Donald Trump’s “ Board of Peace ” said on Thursday it had signed an agreement with Egypt to help train civilian police recruits as part of the US president’s plan to demilitarise Gaza. The Board of Peace is tasked with overseeing the ceasefire brokered by Trump that came into effect in October 2025,",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052124/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police",
+          "published_at": "2026-12-18T09:45:28+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlVTOHk1S0ZvX1FwSUhtWVFBM2dmcC03NWJ2NHlUT1BVRmFKRXZSdlVzWmc5SGRCemVlQU1CNjE0NVNvQ05aeTg0ZGdHUHdXeXR0V3p0T1ZvOG1laU9iNWVDbnFFdEJFN3JIUmtYU0RKRGZPZzU3bVFpOEJDZGlLVk5iV3lTRC1Nb1NxOGFGQWh1MGJ5RXVKYWI1YnFaNEp5SkdBVy1ZbFE?oc=5",
+          "published_at": "2026-12-18T16:11:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052124/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police",
+        "publisher_url": "https://www.dawn.com/news/2052124/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a6b49d4d43e5944af331529",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T09:50:31+00:00",
+      "last_update": "2026-12-18T16:47:43+00:00",
+      "event": "Head’s fifty takes Australia to 108-2, trailing New Zealand by 276",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "108",
+        "276",
+        "australia",
+        "fifty",
+        "head",
+        "new",
+        "takes",
+        "trailing",
+        "zealand"
+      ],
+      "source_excerpt": "Head’s fifty takes Australia to 108-2, trailing New Zealand by 276",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/heads-fifty-takes-australia-to-108-2-trailing-new-zealand-by-276",
+          "published_at": "2026-12-18T09:50:31+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052170/travis-heads-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276",
+          "published_at": "2026-12-18T16:47:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/heads-fifty-takes-australia-to-108-2-trailing-new-zealand-by-276",
+        "publisher_url": "https://arynews.tv/heads-fifty-takes-australia-to-108-2-trailing-new-zealand-by-276",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f49c5567c73334d7ebf3baf8",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:19:26+00:00",
+      "last_update": "2026-12-18T17:11:00+00:00",
+      "event": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arabia",
+        "coordination",
+        "dawn",
+        "dialogue",
+        "egypt",
+        "importance",
+        "pakistan",
+        "promote",
+        "regional",
+        "saudi",
+        "stability",
+        "turkiye",
+        "underscore"
+      ],
+      "source_excerpt": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hV3BoRXBvYXk5elZHRVhsTGU2QkRxdkM5aVU1WWdXMnpiN1VUTG03MnY1Sm9sQlRablQ3YXlxS0trMW1TaWl0Rg?oc=5",
+          "published_at": "2026-12-18T15:19:26+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695610-pakistan-turkiye-egypt-saudi-arabia-stress-sustained-dialogue-for-peace-stability",
+          "published_at": "2026-12-18T17:11:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0JhMThqcmJ3UHBIbVJSa2lTZGpseUtzQldva2daNkI0WU81OTVEQ1lsY1dIbWdrT29kcXNZVVZTZHBNd09kamw1aHhleW10MDIxMmgwdU82YWdWQVBJa2R4cHRNRUNyMUFYMnA4dTVMT0xLUDI0OUJGSW1rRFU3RHl5bWpvandvOXRZOVJTbUlVRGs1SFVVdjJ0YVVESjJ3NENEM3htTElUNUdaM2dHeUVBVkE?oc=5",
+          "published_at": "2026-12-18T17:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hV3BoRXBvYXk5elZHRVhsTGU2QkRxdkM5aVU1WWdXMnpiN1VUTG03MnY1Sm9sQlRablQ3YXlxS0trMW1TaWl0Rg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3ca6af66df1ee1a8707867db",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T16:12:00+00:00",
+      "last_update": "2026-12-18T16:19:50+00:00",
+      "event": "Pakistan, ADB sign two loan agreements worth $750m",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "750m",
+        "adb",
+        "agreements",
+        "and",
+        "are",
+        "asian",
+        "bank",
+        "but",
+        "commitment",
+        "continue",
+        "country",
+        "development",
+        "director",
+        "effectively",
+        "express",
+        "fileadb",
+        "financing",
+        "image",
+        "loan",
+        "logo",
+        "pakistan",
+        "parties",
+        "reforms",
+        "reuters",
+        "says",
+        "sign",
+        "supporting",
+        "the",
+        "tough",
+        "two",
+        "useful",
+        "utilise",
+        "vows",
+        "worth"
+      ],
+      "source_excerpt": "An image of the Asian Development Bank's logo. — Reuters/FileADB vows to continue supporting Pakistan's development.Reforms are “tough but useful”, says ADB country director.Parties express commitment to effectively utilise financing. Pakistan and the Asian Development...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695606-pakistan-adb-sign-two-loan-agreements-worth-750m",
+          "published_at": "2026-12-18T16:12:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXl2RDJndHg5c0xNQS02MGpwUVljd29LaDF4cjV5VG0yQzhhN1JGTXBoNkxQWDBZUTBjRTJUUkZodHZYUFE5X2U0RGdxbmgxNkVwTW1hRjVhZUt4R2phWi1oVnEtMHVMWTJlUDJYeTRmVnd0dldLN3dtMEZhN3RCUDZJcGE5RUdM?oc=5",
+          "published_at": "2026-12-18T16:12:00+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkFEZmJNak01eFMtWV9UVFI4WFRtM0VpZ01VakRfV1dXSUFxNkpfcS05Z2k5NUo0NXhJZ3dTc2tHQmxQLTlmMl9HdktRQzQ0YnNocFcyTmhZS3QyS0tDMGdnSGFOWFBqWHZJOEI0Ym1hUXdvXy11OERZS3ZfdkVPNXFtbWxsV3lCc00tT0NEbHpMMUU3eTZF?oc=5",
+          "published_at": "2026-12-18T16:19:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695606-pakistan-adb-sign-two-loan-agreements-worth-750m",
+        "publisher_url": "https://www.geo.tv/latest/695606-pakistan-adb-sign-two-loan-agreements-worth-750m",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f74678900a86115ede3c4a47",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:40:19+00:00",
+      "last_update": "2026-12-18T16:24:24+00:00",
+      "event": "Pakistan, Korea agree to improve livestock breeds and fodder production",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agree",
+        "and",
+        "breeds",
+        "fodder",
+        "improve",
+        "korea",
+        "livestock",
+        "pakistan",
+        "production"
+      ],
+      "source_excerpt": "Pakistan, Korea agree to improve livestock breeds and fodder production",
+      "sources": [
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUw4WHI4am9QRjJvVnZyaUwxLWpTTGZ2aTROVGtaWW5kY0d1NGZ3clAyeGlaU1BOUWlKY1BKa3FmQ0VWcE9YVWJnaFlpYVJTdFl1cm9IQlJKZHZoZjVBUWRtMkUxeDZhMFB4a2VjZldQVUlmb0pvby1uWjRGUVdJdHpINFZHeVVsZk9CRDg3RWlxTFA1RVFZWHhmQ0RhTVNEVWRNZUp5blFUcEdESnpMdWNJOUxGbUpydF9UcEZKc0lxSjd4Y2c?oc=5",
+          "published_at": "2026-12-18T15:40:19+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-korea-agree-to-improve-livestock-breeds-and-fodder-production",
+          "published_at": "2026-12-18T16:24:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-korea-agree-to-improve-livestock-breeds-and-fodder-production",
+        "publisher_url": "https://arynews.tv/pakistan-korea-agree-to-improve-livestock-breeds-and-fodder-production",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d24c7deb39c81c9ff18e64f",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T10:12:49+00:00",
+      "last_update": "2026-12-18T15:26:11+00:00",
+      "event": "پنجاب: ون ویلنگ کیلئے بائیک بنانے والے مکینکس کو جیل بھیجنے کا فیصلہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آئی",
+        "آپریشنز",
+        "بائیک",
+        "بنانے",
+        "بھی",
+        "بھیجنے",
+        "جائیں",
+        "جیل",
+        "سائیکل",
+        "سہولت",
+        "فائل",
+        "فوٹوڈی",
+        "فیصل",
+        "فیصلہ",
+        "موٹر",
+        "مکینکس",
+        "والے",
+        "ویلرز",
+        "ویلنگ",
+        "پنجاب",
+        "پولیس",
+        "کار",
+        "کامران",
+        "کہنا",
+        "کیلئے",
+        "گے۔ترجمان"
+      ],
+      "source_excerpt": "— فائل فوٹوڈی آئی جی آپریشنز فیصل کامران کا کہنا ہے کہ ون ویلرز کے سہولت کار موٹر سائیکل مکینکس بھی جیل جائیں گے۔ترجمان پنجاب پولیس...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643094",
+          "published_at": "2026-12-18T10:12:49+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5050505",
+          "published_at": "2026-12-18T15:26:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643094",
+        "publisher_url": "https://jang.com.pk/news/1643094",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "296cca44a6a7a6ca85e6dad8",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T11:07:19+00:00",
+      "last_update": "2026-12-18T14:34:24+00:00",
+      "event": "Pakistan's exports rise 14pc to $18.9 billion in five months",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "14pc",
+        "billion",
+        "dunya",
+        "exports",
+        "five",
+        "months",
+        "news",
+        "pakistan",
+        "rise"
+      ],
+      "source_excerpt": "Pakistan's exports rise 14pc to $18.9 billion in five months Dunya News",
+      "sources": [
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/pakistans-it-exports-rise-18-percent-to-2-13-billion-in-first-five-months-of-fy26/",
+          "published_at": "2026-12-18T11:07:19+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUxXUlBkUFZqbElnYWpVdFRXQjJ4WlF5X0RfWUFtQlRiajRwM2ZzN0p1LXByNGRHTmVURTQ1WnRnWHF1UFF4MWE4d1B5OVg5ME44YURObWJmbGRpaVc1ZzNRSjVuSHl1U0RRc3E0Y3VTdS14MGlxZzY0SHZIbFNCRElMUk5jSzlaMHhFcHFyTG1lazVXRHJiZjByTTdsUdIBVkFVX3lxTE1rV3NudlI5SExWbmhMZUlTWkxUd2RucWpneFJBNmZNWDZ1YnZLZG5PcXFCcXJ0MGlJdkhKY0VFaUowYjdCMnFkalRKemxMeFR3VWcwT1lR?oc=5",
+          "published_at": "2026-12-18T14:34:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUxXUlBkUFZqbElnYWpVdFRXQjJ4WlF5X0RfWUFtQlRiajRwM2ZzN0p1LXByNGRHTmVURTQ1WnRnWHF1UFF4MWE4d1B5OVg5ME44YURObWJmbGRpaVc1ZzNRSjVuSHl1U0RRc3E0Y3VTdS14MGlxZzY0SHZIbFNCRElMUk5jSzlaMHhFcHFyTG1lazVXRHJiZjByTTdsUdIBVkFVX3lxTE1rV3NudlI5SExWbmhMZUlTWkxUd2RucWpneFJBNmZNWDZ1YnZLZG5PcXFCcXJ0MGlJdkhKY0VFaUowYjdCMnFkalRKemxMeFR3VWcwT1lR?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0721dc644d383c21e609e036",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T17:01:12+00:00",
+      "last_update": "2026-12-18T17:01:12+00:00",
+      "event": "England on top in first Test with South Africa",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "dawn",
+        "england",
+        "first",
+        "south",
+        "test",
+        "top",
+        "with"
+      ],
+      "source_excerpt": "England on top in first Test with South Africa Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNUJsc0lpTFh1OC1vRlhNb1VCVFFKbEl1ODVCdWxsTGh1YTFONEVuRWJ0UFhvY0lxWnlTeGlGRnF6QWZrcm5UQXo0Skc3MUtQOE43X3g2eGFhb2lkZ1cwZXVuNVhSa1FhZHhnZFNSZGtxeWV5bHk5X1h5NXA3ZDlVSTVjOWNZN00?oc=5",
+          "published_at": "2026-12-18T17:01:12+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052171/england-on-top-in-first-test-with-south-africa",
+          "published_at": "2026-12-18T17:01:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNUJsc0lpTFh1OC1vRlhNb1VCVFFKbEl1ODVCdWxsTGh1YTFONEVuRWJ0UFhvY0lxWnlTeGlGRnF6QWZrcm5UQXo0Skc3MUtQOE43X3g2eGFhb2lkZ1cwZXVuNVhSa1FhZHhnZFNSZGtxeWV5bHk5X1h5NXA3ZDlVSTVjOWNZN00?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f8704f97ad4447a0929f2a63",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T17:27:42+00:00",
+      "last_update": "2026-12-18T17:30:28+00:00",
+      "event": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "eisenkot",
+        "for",
+        "foreseeable",
+        "future",
+        "gaza",
+        "israel",
+        "leave",
+        "says",
+        "won"
+      ],
+      "source_excerpt": "Eisenkot says Israel won't leave Gaza for 'foreseeable future' Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmtLelNEU01fSVQ1aEhjX2h2SjVNZG5mYjlfVGV5RVdMdDJGMy1OZHNDUEItSkdzWEpnSmdILVVwR0tYNXplN252NU15OUNmTFVWV1dyZzJ3QVYwbTZVNmRCei0wakZsc2FXVDRkOWxDMTZ4MHJsSy12LTBlTWRNYzBqWlF3UWVaQ0d2dU5TN2pDam5haU14Zg?oc=5",
+          "published_at": "2026-12-18T17:27:42+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future",
+          "published_at": "2026-12-18T17:30:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmtLelNEU01fSVQ1aEhjX2h2SjVNZG5mYjlfVGV5RVdMdDJGMy1OZHNDUEItSkdzWEpnSmdILVVwR0tYNXplN252NU15OUNmTFVWV1dyZzJ3QVYwbTZVNmRCei0wakZsc2FXVDRkOWxDMTZ4MHJsSy12LTBlTWRNYzBqWlF3UWVaQ0d2dU5TN2pDam5haU14Zg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64d68b654c6c1dbf6299ad57",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T16:22:49+00:00",
+      "last_update": "2026-12-18T16:33:45+00:00",
+      "event": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "afghan",
+        "against",
+        "calls",
+        "concern",
+        "concrete",
+        "dawn",
+        "from",
+        "move",
+        "terror",
+        "threat",
+        "world"
+      ],
+      "source_excerpt": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaklMM1V2R2haSzhGV2F2bWNZRzBEenA1ekQ2VmwyT2FfZWFReEhQQWQtaDVkMmlvYmNmWUN1V25vZEQ4emU2d0N1czNTNU96cDFDNU1KVmRoVk5yZmdEbEQ0bENBU2RmUEZwcmVqZHdCaHBuXzZQWjZnX2pPcVR5bnNsS0pLSURjQUdDdWFibjVabS1oSElia1NzdFVoM0wtcGhrVFFLNThXVG5tcFlvVHREekJOaU5taXQzMA?oc=5",
+          "published_at": "2026-12-18T16:22:49+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+          "published_at": "2026-12-18T16:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaklMM1V2R2haSzhGV2F2bWNZRzBEenA1ekQ2VmwyT2FfZWFReEhQQWQtaDVkMmlvYmNmWUN1V25vZEQ4emU2d0N1czNTNU96cDFDNU1KVmRoVk5yZmdEbEQ0bENBU2RmUEZwcmVqZHdCaHBuXzZQWjZnX2pPcVR5bnNsS0pLSURjQUdDdWFibjVabS1oSElia1NzdFVoM0wtcGhrVFFLNThXVG5tcFlvVHREekJOaU5taXQzMA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8b8c5b76b17aec7f3c74bba",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:12:51+00:00",
+      "last_update": "2026-12-18T15:35:24+00:00",
+      "event": "وزیر پیٹرولیم علی پرویز ملک سے امریکی ناظم الامور نیٹلی بیکر کی ملاقات",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "الامور",
+        "امریکا",
+        "امریکی",
+        "اور",
+        "بیکر",
+        "توانائی",
+        "درمیان",
+        "علی",
+        "ملاقات",
+        "ملک",
+        "میں",
+        "ناظم",
+        "نیٹلی",
+        "وزیر",
+        "وفاقی",
+        "پاکستان",
+        "پرویز",
+        "پیٹرولیم",
+        "کی،"
+      ],
+      "source_excerpt": "وفاقی وزیر پیٹرولیم علی پرویز ملک سے امریکی ناظم الامور نیٹلی بیکر نے ملاقات کی، جس میں پاکستان اور امریکا کے درمیان توانائی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643120",
+          "published_at": "2026-12-18T15:12:51+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5050488",
+          "published_at": "2026-12-18T15:25:24+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5050521",
+          "published_at": "2026-12-18T15:35:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643120",
+        "publisher_url": "https://jang.com.pk/news/1643120",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d854d5a8e2ef1264c152a27",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T16:24:40+00:00",
+      "last_update": "2026-12-18T16:24:40+00:00",
+      "event": "Pakistan seeks peace, not confrontation, says Ahsan Iqbal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "confrontation",
+        "iqbal",
+        "not",
+        "pakistan",
+        "peace",
+        "samaa",
+        "says",
+        "seeks"
+      ],
+      "source_excerpt": "Pakistan seeks peace, not confrontation, says Ahsan Iqbal samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVdBbjQwd2VkNHQ3NExZMVYybzRjSTRIYnV4YTJSRkZCUGJjcldwQVFPcTZOcmNCUjhCaXZkbWJHNU9QQ09seURpNjJVNlhhN3U5RUFvU3BRUlV6dzRLbzhSM2R5NHBOLXV6UXJZeGNUTHNrOVRmRUlNZlVIMGhia0N4S0FNZ3RWcU8tb1lHVmY0cnN6ak5hNG1tR1J1OHRXMmxv?oc=5",
+          "published_at": "2026-12-18T16:24:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVdBbjQwd2VkNHQ3NExZMVYybzRjSTRIYnV4YTJSRkZCUGJjcldwQVFPcTZOcmNCUjhCaXZkbWJHNU9QQ09seURpNjJVNlhhN3U5RUFvU3BRUlV6dzRLbzhSM2R5NHBOLXV6UXJZeGNUTHNrOVRmRUlNZlVIMGhia0N4S0FNZ3RWcU8tb1lHVmY0cnN6ak5hNG1tR1J1OHRXMmxv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "68eb30d59264c31d3d05701a",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T16:14:13+00:00",
+      "last_update": "2026-12-18T16:14:13+00:00",
+      "event": "Christmas rally in Lahore ends amid festive celebrations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "celebrations",
+        "christmas",
+        "ends",
+        "festive",
+        "lahore",
+        "rally",
+        "samaa"
+      ],
+      "source_excerpt": "Christmas rally in Lahore ends amid festive celebrations samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21rcEM1enFFV21RS3NNcUVmRzFmS2JwbmZpWktFZzZ0QUgyYWNzX0xVa1p3cEJ3NXVBU2xVNl9CSGhZbUpOLXJ3WlVKbjRNdzE2YVphdjVWT2phWVZPbzhKUE5MZkJGT2ZhaUdXcllWTFFFNDJMRGpUTWNuUlJYazNUVVNma2NQdFZNRGxfbmxUaDBtTm9QTE5tOUlkZDRmQUwzZg?oc=5",
+          "published_at": "2026-12-18T16:14:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21rcEM1enFFV21RS3NNcUVmRzFmS2JwbmZpWktFZzZ0QUgyYWNzX0xVa1p3cEJ3NXVBU2xVNl9CSGhZbUpOLXJ3WlVKbjRNdzE2YVphdjVWT2phWVZPbzhKUE5MZkJGT2ZhaUdXcllWTFFFNDJMRGpUTWNuUlJYazNUVVNma2NQdFZNRGxfbmxUaDBtTm9QTE5tOUlkZDRmQUwzZg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "93abf802fa0ddd516a07d878",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:32:00+00:00",
+      "last_update": "2026-12-18T15:32:00+00:00",
+      "event": "Pakistan can't indefinitely bear consequences of Afghan Taliban regime's counter-terrorism failure: FO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "2026",
+        "addresses",
+        "afghan",
+        "around",
+        "bear",
+        "briefing",
+        "can",
+        "consequences",
+        "continues",
+        "counter",
+        "december",
+        "estimates",
+        "failure",
+        "fighters",
+        "foreign",
+        "foreignofficepkfo",
+        "haider",
+        "indefinitely",
+        "islamabad",
+        "khan",
+        "office",
+        "pakistan",
+        "press",
+        "regime",
+        "report",
+        "reserves",
+        "right",
+        "sajjad",
+        "says",
+        "spokesperson",
+        "strength",
+        "supporting",
+        "taliban",
+        "terrorism",
+        "ttp",
+        "weekly"
+      ],
+      "source_excerpt": "Foreign Office Spokesperson Sajjad Haider Khan addresses weekly press briefing in Islamabad on December 18, 2026. — X@ForeignOfficePkFO says UN report estimates TTP strength around 7,000 fighters.Afghan Taliban regime continues supporting TTP: Sajjad Khan.Pakistan reserves right to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo",
+          "published_at": "2026-12-18T15:32:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeDJHbWNXS2UtN3BiSnZHcFFxY0puTHktcHJPVVR5VGxMLXI3NW1YX1hZY1RMbzQ2Rnp6RUIxclNmSWJwUXpWTTFYcEZ4cWVlLUdnZ1JZYjRNT1J4VVRlZVktOVJHSzJQTXlTbHBTc2NEeURjME5QdnJCTkwwQTZLbTJmdVBQNDgyXzNsWmttTzd2V0NCNlFaVWxnOFloNTlBNmpUSHFKV3pvMkgwbW5KdkVTTzlXT2RvSjl3a2hOaEQ5R3M?oc=5",
+          "published_at": "2026-12-18T15:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo",
+        "publisher_url": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5892cb72ce9580407985630",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T16:37:37+00:00",
+      "last_update": "2026-12-18T16:37:37+00:00",
+      "event": "PM Sharif holds important meeting with Mohsin Naqvi in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "holds",
+        "important",
+        "lahore",
+        "meeting",
+        "mohsin",
+        "naqvi",
+        "sharif",
+        "with"
+      ],
+      "source_excerpt": "PM Sharif holds important meeting with Mohsin Naqvi in Lahore",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mohsin-naqvi-meeting-with-shehbaz-sharif",
+          "published_at": "2026-12-18T16:37:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mohsin-naqvi-meeting-with-shehbaz-sharif",
+        "publisher_url": "https://arynews.tv/mohsin-naqvi-meeting-with-shehbaz-sharif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "03677a1fcdc09032b7900e37",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:32:33+00:00",
+      "last_update": "2026-12-18T15:32:33+00:00",
+      "event": "Pakistani rupee gains against dollar in interbank market",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "dollar",
+        "dunya",
+        "gains",
+        "interbank",
+        "market",
+        "news",
+        "pakistani",
+        "rupee"
+      ],
+      "source_excerpt": "Pakistani rupee gains against dollar in interbank market Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdklsaFQzV21SMmF5NmI2b3VvV1F0MTZ3YlNCUTRiUUdVcUJmUnFUQmRKcmxKc0M4QTZSNk1CZmxhUXR4azJfMnJXbHpBcDVwTU5ZOF9falNWOEJfY2ZnNV9CMWxRWTFqVzRNclAzdVVOX2tDR0tLSTMydzhhOW4wT2Vib3FqYTJTcGZHRHFYekx4Q2o0REV5cGUxTV_SAVZBVV95cUxNa2xvLTRyV2JBNTJtNm5sX2dUZ1BWNFVpMXhkX0poN1RrNnRVNldfWWVyVGpTZ2ljdmpSUmVyTmxfLVJJRUc1eWNZOWRSYXVTZ29pdnA4Zw?oc=5",
+          "published_at": "2026-12-18T15:32:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdklsaFQzV21SMmF5NmI2b3VvV1F0MTZ3YlNCUTRiUUdVcUJmUnFUQmRKcmxKc0M4QTZSNk1CZmxhUXR4azJfMnJXbHpBcDVwTU5ZOF9falNWOEJfY2ZnNV9CMWxRWTFqVzRNclAzdVVOX2tDR0tLSTMydzhhOW4wT2Vib3FqYTJTcGZHRHFYekx4Q2o0REV5cGUxTV_SAVZBVV95cUxNa2xvLTRyV2JBNTJtNm5sX2dUZ1BWNFVpMXhkX0poN1RrNnRVNldfWWVyVGpTZ2ljdmpSUmVyTmxfLVJJRUc1eWNZOWRSYXVTZ29pdnA4Zw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36b5b57dd26e1a0b1d51ce7b",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:24:32+00:00",
+      "last_update": "2026-12-18T15:24:32+00:00",
+      "event": "Pakistan to share Reko Diq attack dossier with foreign missions: FO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "diq",
+        "dossier",
+        "dunya",
+        "foreign",
+        "missions",
+        "news",
+        "pakistan",
+        "reko",
+        "share",
+        "with"
+      ],
+      "source_excerpt": "Pakistan to share Reko Diq attack dossier with foreign missions: FO Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wQ2x1OTdaaGhZU3VCS0hYT0dFWG5IdDdkbl9YRklZTTViOU9sM194RWhMbU5odlpWbDZLZVJuSjU0dVNXNGY4N3kyQXlDOURv0gFWQVVfeXFMTm00MVRKeEJZZ3B0NUZnYk1kRnlJNUxpR19wMGtDdkdENVBkaVBiVS1VcVBoZ05tV3ZrYkpYQ0UyUkNJcHZlTnJkb1BXZ2hlTmlkdm1zTnc?oc=5",
+          "published_at": "2026-12-18T15:24:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wQ2x1OTdaaGhZU3VCS0hYT0dFWG5IdDdkbl9YRklZTTViOU9sM194RWhMbU5odlpWbDZLZVJuSjU0dVNXNGY4N3kyQXlDOURv0gFWQVVfeXFMTm00MVRKeEJZZ3B0NUZnYk1kRnlJNUxpR19wMGtDdkdENVBkaVBiVS1VcVBoZ05tV3ZrYkpYQ0UyUkNJcHZlTnJkb1BXZ2hlTmlkdm1zTnc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "45512ef99961c403729e509d",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:16:24+00:00",
+      "last_update": "2026-12-18T15:16:24+00:00",
+      "event": "Pakistan Customs seizes betel nut worth Rs32.5mn concealed under raw coal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "5mn",
+        "betel",
+        "coal",
+        "concealed",
+        "customs",
+        "nut",
+        "pakistan",
+        "raw",
+        "rs32",
+        "seizes",
+        "under",
+        "worth"
+      ],
+      "source_excerpt": "Pakistan Customs seizes betel nut worth Rs32.5mn concealed under raw coal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-customs-seizes-betel-nut-worth-rs32-5mn",
+          "published_at": "2026-12-18T15:16:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-customs-seizes-betel-nut-worth-rs32-5mn",
+        "publisher_url": "https://arynews.tv/pakistan-customs-seizes-betel-nut-worth-rs32-5mn",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01cbe30158e1be38e2792730",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:10:02+00:00",
+      "last_update": "2026-12-18T15:10:02+00:00",
+      "event": "5 arrested in NCCIA raid of Karachi call centre allegedly involved in AI-based international financial fraud",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "agency",
+        "alleged",
+        "allegedly",
+        "and",
+        "arrested",
+        "based",
+        "call",
+        "centre",
+        "conducted",
+        "crime",
+        "cyber",
+        "financial",
+        "five",
+        "fraud",
+        "friday",
+        "gulshan",
+        "illegal",
+        "international",
+        "investigation",
+        "involved",
+        "iqbal",
+        "karachi",
+        "national",
+        "nccia",
+        "operation",
+        "raid",
+        "successful",
+        "suspects",
+        "the",
+        "zone"
+      ],
+      "source_excerpt": "KARACHI: The National Cyber Crime Investigation Agency (NCCIA) Karachi Zone on Friday conducted a raid on an alleged illegal call centre in Gulshan-i-Iqbal involved in “AI-based international financial fraud” and arrested five suspects. “In a successful operation against international cyber fraud ne",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
+          "published_at": "2026-12-18T15:10:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
+        "publisher_url": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "34709820d3c51d2f6a9e85b4",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:23:26+00:00",
+      "last_update": "2026-12-18T14:31:12+00:00",
+      "event": "Bilawal, Achakzai discussed parliamentary matters in phone call, PPP says",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "achakzai",
+        "bilawal",
+        "call",
+        "dawn",
+        "discussed",
+        "matters",
+        "parliamentary",
+        "phone",
+        "ppp",
+        "says"
+      ],
+      "source_excerpt": "Bilawal, Achakzai discussed parliamentary matters in phone call, PPP says Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFNyN2JQV3lpRTNzS1NYSV9lVGRNRlR2U0Ftb1lKRldfbC03dkxVMjR5TWVUbks0VGRSeW15WlAzSDBhMzRtdWZNWnV4QVNvV2tvb0E4VlNvUnNvYW1ycEZhSGJUa3pfTldFcXhGNUhtNjA4d01DczNBS2tsZ1Aya0UyaDFabW42REtkUUlBam51a2RJZjFSUDFJSGNvR05kckR4eWhmTmk?oc=5",
+          "published_at": "2026-12-18T14:23:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052149/bilawal-phones-achakzai-to-discuss-parliamentary-matters-as-ppps-opposition-outreach-continues",
+          "published_at": "2026-12-18T14:31:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFNyN2JQV3lpRTNzS1NYSV9lVGRNRlR2U0Ftb1lKRldfbC03dkxVMjR5TWVUbks0VGRSeW15WlAzSDBhMzRtdWZNWnV4QVNvV2tvb0E4VlNvUnNvYW1ycEZhSGJUa3pfTldFcXhGNUhtNjA4d01DczNBS2tsZ1Aya0UyaDFabW42REtkUUlBam51a2RJZjFSUDFJSGNvR05kckR4eWhmTmk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "000c6cd602529674ce3f6ade",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:00:20+00:00",
+      "last_update": "2026-12-18T15:00:20+00:00",
+      "event": "KE seals five illegal generators in Karachi crackdown",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crackdown",
+        "five",
+        "generators",
+        "illegal",
+        "karachi",
+        "seals"
+      ],
+      "source_excerpt": "KE seals five illegal generators in Karachi crackdown",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ke-seals-five-illegal-generators-in-karachi-crackdown",
+          "published_at": "2026-12-18T15:00:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/ke-seals-five-illegal-generators-in-karachi-crackdown",
+        "publisher_url": "https://arynews.tv/ke-seals-five-illegal-generators-in-karachi-crackdown",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "63549b7860dc119330de8060",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:46:22+00:00",
+      "last_update": "2026-12-18T14:46:22+00:00",
+      "event": "Egypt FM says he discussed resuming US-Iran talks with Pakistani counterpart",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "counterpart",
+        "dawn",
+        "discussed",
+        "egypt",
+        "iran",
+        "pakistani",
+        "resuming",
+        "says",
+        "talks",
+        "with"
+      ],
+      "source_excerpt": "Egypt FM says he discussed resuming US-Iran talks with Pakistani counterpart Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFI3a3F5WkFXdnU5RHFOcTVzZGxoQ1ZoVm5MXzluTS1mMVZsVkMtaGEzNDRjM3g5XzZtZFNuX3ZZdEFaaFB4d2lVLVR5dU5OS0RtNjhZUl9NNkFURzhHd283RHd6VWdxOUlTemFhQW1EMkxZNU5OVDZTdjFtZHVZOHJaR0V3Z2lLTjdFNURPWjl0QmNKdW8xS0w1WTdMOGJ0WXJaejNTeDZrdkh4UmJR?oc=5",
+          "published_at": "2026-12-18T14:46:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFI3a3F5WkFXdnU5RHFOcTVzZGxoQ1ZoVm5MXzluTS1mMVZsVkMtaGEzNDRjM3g5XzZtZFNuX3ZZdEFaaFB4d2lVLVR5dU5OS0RtNjhZUl9NNkFURzhHd283RHd6VWdxOUlTemFhQW1EMkxZNU5OVDZTdjFtZHVZOHJaR0V3Z2lLTjdFNURPWjl0QmNKdW8xS0w1WTdMOGJ0WXJaejNTeDZrdkh4UmJR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2c1ea90b30d12a62bee7167",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:39:22+00:00",
+      "last_update": "2026-12-18T14:39:22+00:00",
+      "event": "How to renew Pakistani Passport from home via NADRA’s Pak ID App",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "app",
+        "from",
+        "home",
+        "how",
+        "nadra",
+        "pak",
+        "pakistani",
+        "passport",
+        "renew",
+        "via"
+      ],
+      "source_excerpt": "How to renew Pakistani Passport from home via NADRA’s Pak ID App",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/passport-renewal-from-home-via-nadra-pak-id-app",
+          "published_at": "2026-12-18T14:39:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/passport-renewal-from-home-via-nadra-pak-id-app",
+        "publisher_url": "https://arynews.tv/passport-renewal-from-home-via-nadra-pak-id-app",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06952b68fd34ada310581c01",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:39:20+00:00",
+      "last_update": "2026-12-18T14:39:20+00:00",
+      "event": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "affairs",
+        "and",
+        "assembly",
+        "award",
+        "become",
+        "chaudhry",
+        "commission",
+        "during",
+        "fazal",
+        "finance",
+        "for",
+        "friday",
+        "have",
+        "independent",
+        "islamabad",
+        "its",
+        "legislative",
+        "made",
+        "minister",
+        "model",
+        "national",
+        "nfc",
+        "own",
+        "parliamentary",
+        "remarks",
+        "said",
+        "says",
+        "share",
+        "soon",
+        "tariq",
+        "that",
+        "the",
+        "under",
+        "unit",
+        "very",
+        "which",
+        "will",
+        "would"
+      ],
+      "source_excerpt": "Minister for Parliamentary Affairs Tariq Fazal Chaudhry said on Friday that Islamabad would “very soon” become an “independent administrative unit” under a model by which it would have its own legislative assembly and a share of the National Finance Commission (NFC) award. He made the remarks during",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
+          "published_at": "2026-12-18T14:39:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
+        "publisher_url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b01609da1ffbaaa6f2dc8f82",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:24:27+00:00",
+      "last_update": "2026-12-18T14:24:27+00:00",
+      "event": "New provinces debate could bring destruction to Sindh, warns Saeed Ghani",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bring",
+        "could",
+        "debate",
+        "destruction",
+        "ghani",
+        "new",
+        "provinces",
+        "saeed",
+        "sindh",
+        "warns"
+      ],
+      "source_excerpt": "New provinces debate could bring destruction to Sindh, warns Saeed Ghani",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/new-provinces-debate-could-bring-destruction-to-sindh",
+          "published_at": "2026-12-18T14:24:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/new-provinces-debate-could-bring-destruction-to-sindh",
+        "publisher_url": "https://arynews.tv/new-provinces-debate-could-bring-destruction-to-sindh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5ea7f298c264800ab1ecb3eb",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T14:21:20+00:00",
+      "last_update": "2026-12-18T14:21:20+00:00",
+      "event": "PTI calls for parliamentary debate on emergency, Governor's Rule in KP",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "debate",
+        "emergency",
+        "for",
+        "governor",
+        "parliamentary",
+        "pti",
+        "rule",
+        "samaa"
+      ],
+      "source_excerpt": "PTI calls for parliamentary debate on emergency, Governor's Rule in KP samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDVmNnlBZkUxOFByX3RIQ2tiSVNJN2I1OXhvN1J3U0VjX2hMOXdFOVVYV1VLV0pKcUVmSUtZM3dJUHRMMmVlaV8zOTlzZGVRNVIyeThhejlKRUlYM2VKU2NPaDlhZEtsTF9OWWtZNE1VR3RhTV9aTjRNby1pRGNIYjFsQWFnTVJjSjZUVnZ5RldIdS1ONHl2elBKdnJwTXl3S3dtaXcwXzh5ZWhZUzRDTVlucThNQQ?oc=5",
+          "published_at": "2026-12-18T14:21:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDVmNnlBZkUxOFByX3RIQ2tiSVNJN2I1OXhvN1J3U0VjX2hMOXdFOVVYV1VLV0pKcUVmSUtZM3dJUHRMMmVlaV8zOTlzZGVRNVIyeThhejlKRUlYM2VKU2NPaDlhZEtsTF9OWWtZNE1VR3RhTV9aTjRNby1pRGNIYjFsQWFnTVJjSjZUVnZ5RldIdS1ONHl2elBKdnJwTXl3S3dtaXcwXzh5ZWhZUzRDTVlucThNQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1169cdea59761ba733a4206",
+      "remembered_at": "2026-12-18T17:31:40.817309+00:00",
+      "event_date": "2026-12-18T15:47:27+00:00",
+      "last_update": "2026-12-18T15:47:27+00:00",
+      "event": "Geo Headlines 3 PM | 18th Dec 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "18th",
+        "2026",
+        "dec",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo Headlines 3 PM | 18th Dec 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUl9SRV90bDRIODV4UkliTlVPOWxKSkZBNWdwdlJocjlnRnhaLUJ5UTN4Z0NpMi1DRWNpZW4zel9NbHZvQXBnZmNhZmwtNjRnZzB5UlBUX2pYRjBGX3hEeVU1eTUyTUlHUHNkekdyUVY1M2g4dHRkNGkyS0FsZmwxaURfZHM?oc=5",
+          "published_at": "2026-12-18T15:47:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUl9SRV90bDRIODV4UkliTlVPOWxKSkZBNWdwdlJocjlnRnhaLUJ5UTN4Z0NpMi1DRWNpZW4zel9NbHZvQXBnZmNhZmwtNjRnZzB5UlBUX2pYRjBGX3hEeVU1eTUyTUlHUHNkekdyUVY1M2g4dHRkNGkyS0FsZmwxaURfZHM?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-18T12:00:37.814205+00:00"
+  "updated_at": "2026-12-18T17:31:40.817309+00:00"
 }

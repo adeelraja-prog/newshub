@@ -1,15 +1,14 @@
-# News Hub report - Fri 18 Dec, 05:00 PM PKT
+# News Hub report - Fri 18 Dec, 10:31 PM PKT
 
 ## Collection
-- New items this run: 280 | items in rolling pool: 365
-- Unique story clusters: 319 (duplicates merged: 46)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 4
-- Items per outlet: UrduPoint 100, Geo News 19, Al Jazeera 15, TechJuice 14, samaa tv 13, ARY News 12, Dawn 9, Wired 9, ProPakistani 9, Jang Urdu 7, The Express Tribune 6, PhoneWorld 6
+- New items this run: 270 | items in rolling pool: 519
+- Unique story clusters: 459 (duplicates merged: 60)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 7
+- Items per outlet: UrduPoint 100, Geo News 23, Pakistan Today 17, ARY News 14, Al Jazeera 11, TechJuice 11, Dawn 10, ProPakistani 9, samaa tv 8, Dawn Pakistan 5, Dawn Latest 5, Ars Technica 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: A NEW PLAN TO FOOL THE ESTABLISHMENT? | GREATER ISLAMABAD, KARACHI & GWADAR | https://www.youtube.com/watch?v=ku68NIAwiEA
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,143 +24,29 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 112/120 | empty: 5 | failed: 3 | malformed/partial: 3
+- Overall feeds with entries: 106/120 | empty: 2 | failed: 12 | malformed/partial: 12
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express Tribune Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News TV Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: X Search · Judiciary | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PTI Opposition Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: AP World | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: BBC India sports and culture | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Balochistan Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Bloomberg | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Pemra bars TV channels from using AI-generated images, videos of Quaid-e-Azam  [NORMAL]
-- Poster: پیمرا کی جانب سے قائدِ اعظم کی اے آئی تصاویر اور ویڈیوز پر پابندی / PEMRA Bans AI Images and Videos of Quaid-e-Azam on TV | category tech_ai
-- Alternative headline: PEMRA directs television networks to refrain from broadcasting AI-generated content of Quaid-i-Azam
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5
-- Supporting coverage: Dawn, PhoneWorld, TechJuice, The Express Tribune, Dawn Pakistan, ProPakistani
-- Keywords: PEMRA AI Quaid-e-Azam, artificial intelligence, PEMRA, Quaid-i-Azam, TV channels, Pakistan media | hashtags: #PEMRA #QuaidECAzam #ArtificialIntelligence #PakistanMedia #News
-- Scheduled: Fri 18 Dec, 05:00 PM PKT
-- Caption:
-```
-The Pakistan Electronic Media Regulatory Authority has issued strict directives barring television channels from broadcasting artificial intelligence-generated images and videos of Quaid-i-Azam.
-
-The Pakistan Electronic Media Regulatory Authority (PEMRA) has officially directed all television channels to refrain from using artificial intelligence-generated images and videos of the founder of the nation, Quaid-i-Azam Muhammad Ali Jinnah, across their broadcasts.
-
-پاکستان الیکٹرانک میڈیا ریگولیٹری اتھارٹی (پیمرا) نے تمام ٹی وی چینلز کو ہدایت کی ہے کہ وہ بانیِ پاکستان قائدِ اعظم محمد علی جناح کی مصنوعی ذہانت (اے آئی) سے تیار کردہ تصاویر اور ویڈیوز نشر کرنے سے گریز کریں۔
-
-First reported by Dawn; also reported by ProPakistani and TechJuice.
-
-#PEMRA #QuaidECAzam #ArtificialIntelligence #PakistanMedia #News
-```
-
-### Cricket South Africa denies blocking Marco Jansen’s PSL move  [NORMAL]
-- Poster: کرکٹ جنوبی افریقہ نے مارکو جانسن کے پی ایس ایل این او سی پر تردید کر دی / CSA Denies Blocking Marco Jansen's PSL Move | category sports
-- Alternative headline: Cricket South Africa breaks silence on Marco Jansen’s PSL NOC controversy
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5
-- Supporting coverage: The Current, samaa tv, Dawn, Dawn Latest, ProPakistani
-- Keywords: Marco Jansen PSL NOC, Cricket South Africa, PSL, Marco Jansen, NOC controversy, cricket news | hashtags: #PSL #MarcoJansen #CricketSouthAfrica #PSL2026 #Cricket
-- Scheduled: Fri 18 Dec, 05:10 PM PKT
-- Caption:
-```
-Cricket South Africa has broken its silence regarding reports of Marco Jansen's Pakistan Super League NOC, clarifying that no request has been received.
-
-Cricket South Africa has issued an official statement denying reports that it blocked fast bowler Marco Jansen from participating in the Pakistan Super League (PSL), clarifying that the board has not received any NOC request for him.
-
-کرکٹ جنوبی افریقہ نے مارکو جانسن کے پاکستان سپر لیگ (پی ایس ایل) میں حصہ لینے کے حوالے سے خبروں کی تردید کرتے ہوئے کہا ہے کہ بورڈ کو اس سلسلے میں کوئی این او سی کی درخواست موصول نہیں ہوئی۔
-
-First reported by samaa tv; also reported by Dawn and ProPakistani.
-
-#PSL #MarcoJansen #CricketSouthAfrica #PSL2026 #Cricket
-```
-
-### Two-state solution becoming 'geographical impossibility' due to Israeli settlements: Pakistan  [NORMAL]
-- Poster: اسرائیلی بستیوں کی وجہ سے دو ریاستی حل ناممکن ہوتا جا رہا ہے: پاکستان / Two-State Solution Nearing Geographical Impossibility: Pakistan at UNSC | category world
-- Alternative headline: At UNSC, Pakistan warns Israeli settlements in West Bank threaten two-state solution
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un
-- Supporting coverage: Geo News, Geo News, Dawn, Dawn Pakistan
-- Keywords: two-state solution Pakistan UN, UNSC, Israeli settlements, Syed Haider Shah, Palestine, Pakistan UN | hashtags: #Pakistan #UNSC #Palestine #TwoStateSolution #Gaza
-- Scheduled: Fri 18 Dec, 05:20 PM PKT
-- Caption:
-```
-Addressing the UN Security Council, Pakistan warned that continued Israeli settlement expansion and land confiscations are making the two-state solution a geographical impossibility.
-
-At a United Nations Security Council meeting, Pakistan's Permanent Representative Ambassador Syed Haider Shah warned that ongoing Israeli settlement expansion, land confiscations, and forced displacements are turning the two-state solution into a geographical impossibility, calling for an immediate cessation of settlement activities.
-
-اقوام متحدہ کی سلامتی کونسل کے اجلاس سے خطاب کرتے ہوئے پاکستان کے مستقل مندوب سید حیدر شاہ نے خبردار کیا ہے کہ اسرائیل کی جانب سے بستیوں کی توسیع اور جبری بے دخلیوں سے دو ریاستی حل جغرافیائی طور پر ناممکن ہوتا جا رہا ہے۔
-
-First reported by Geo News; also reported by Dawn.
-
-#Pakistan #UNSC #Palestine #TwoStateSolution #Gaza
-```
-
-### CDF Munir praises security forces’ readiness, coordination during Karachi visit  [NORMAL]
-- Poster: آرمی چیف منیر کا دورہ کراچی، سیکیورٹی فورسز کی تیاری کی تعریف / CDF Munir Commends Security Forces' Readiness During Karachi Visit | category security
-- Alternative headline: CDF Munir commends armed forces and law enforcement coordination on Karachi visit
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: CDF Munir Karachi visit, CDF Munir, security forces, Karachi, law enforcement, Pakistan military | hashtags: #CDFMunir #Karachi #SecurityForces #PakistanArmy #News
-- Scheduled: Fri 18 Dec, 05:30 PM PKT
-- Caption:
-```
-Chief of Defence Forces Munir commended the operational readiness and seamless coordination among armed forces and law enforcement agencies during his visit to Karachi.
-
-Chief of Defence Forces (CDF) Munir visited Karachi, where he praised the high level of operational readiness and effective coordination among the armed forces and various law enforcement agencies in ensuring regional security.
-
-چیف آف ڈیفنس فورسز (سی ڈی ایف) منیر نے کراچی کے دورے کے دوران مسلح افواج اور قانون نافذ کرنے والے اداروں کے درمیان آپریشنل تیاری اور باہمی تعاون کی تعریف کی۔
-
-First reported by Dawn.
-
-#CDFMunir #Karachi #SecurityForces #PakistanArmy #News
-```
-
-### کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزمان گرفتار  [NORMAL]
-- Poster: کراچی میں اے آئی کے ذریعے مالی فراڈ کرنے والا گروہ گرفتار / Five Arrested in Karachi for AI-Driven Financial Fraud | category crime
-- Alternative headline: این سی سی آئی اے نے کراچی میں کارروائی کر کے اے آئی فراڈ رنگ کے 5 کارندے دبوچ لیے
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Jang Urdu https://jang.com.pk/news/1643093 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Jang Urdu https://jang.com.pk/news/1643093
-- Supporting coverage: Jang Urdu, UrduPoint
-- Keywords: NCCIA Karachi AI fraud, NCCIA, Karachi cyber crime, AI financial fraud, Gulshan-e-Iqbal, PECA | hashtags: #NCCIA #CyberCrime #Karachi #AIFraud #PakistanNews
-- Scheduled: Fri 18 Dec, 05:40 PM PKT
-- Caption:
-```
-نیشنل سائبر کرائم انویسٹی گیشن ایجنسی نے کراچی میں کارروائی کرتے ہوئے مصنوعی ذہانت سے غیر ملکی شہریوں کو لوٹنے والے کال سینٹر کا پردہ فاش کر دیا۔
-
-The National Cyber Crime Investigation Agency (NCCIA) arrested five suspects, including two women, during a raid on an illegal call center in Gulshan-e-Iqbal, Karachi. The gang used artificial intelligence to generate fake medical bills and steal international citizens' credit and debit card information.
-
-نیشنل سائبر کرائم انویسٹی گیشن ایجنسی (این سی سی آئی اے) نے کراچی کے علاقے گلشنِ اقبال میں چھاپہ مار کر 2 خواتین سمیت 5 ملزمان کو گرفتار کر لیا جو مصنوعی ذہانت کے ذریعے جعلی میڈیکل بلز تیار کر کے غیر ملکی شہریوں سے مالی فراڈ میں ملوث تھے۔
-
-First reported by Jang Urdu; also reported by UrduPoint.
-
-#NCCIA #CyberCrime #Karachi #AIFraud #PakistanNews
-```
-
-- Indian outlets blocked this run: 11 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -288,44 +173,32 @@ First reported by Jang Urdu; also reported by UrduPoint.
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
 - [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
-- [queued] promo | [YouTube] SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING | Thu 17 Dec, 10:15 PM PKT
 - [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
 - [queued] promo | [YouTube] HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MO | Fri 18 Dec, 02:20 AM PKT
 - [published] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
 - [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
 - [published] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
-- [queued] normal | National Newspaper Editions and Daily Market Updates for December 18 R | Fri 18 Dec, 11:18 AM PKT
-- [queued] normal | SBP Governor Demands Deep Structural Reforms as FDI Lingers at 8.9% of | Fri 18 Dec, 11:28 AM PKT
-- [queued] normal | Netflix Secures Historic US Broadcast Rights for 2030 and 2034 FIFA Wo | Fri 18 Dec, 11:38 AM PKT
 - [queued] promo | [YouTube] A NEW PLAN TO FOOL THE ESTABLISHMENT? | GREATER ISLAMABAD, K | Fri 18 Dec, 05:00 PM PKT
-- [queued] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
+- [published] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
 - [queued] normal | Cricket South Africa denies blocking Marco Jansen’s PSL move | Fri 18 Dec, 05:10 PM PKT
 - [queued] normal | Two-state solution becoming 'geographical impossibility' due to Israel | Fri 18 Dec, 05:20 PM PKT
 - [queued] normal | CDF Munir praises security forces’ readiness, coordination during Kara | Fri 18 Dec, 05:30 PM PKT
 - [queued] normal | کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزم | Fri 18 Dec, 05:40 PM PKT
 
 ## Publishing this run
-- Published 'Pakistan's Current Account Reverses to Deficit in November With $158 Million Shortfall'.
+- Published 'Pemra bars TV channels from using AI-generated images, videos of Quaid-e-Azam'.
 
 ## Gemini usage
-- Calls: 8 | prompt tokens: 18435 | output tokens: 8028
-- Errors: 6
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 3 | prompt tokens: 0 | output tokens: 0
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting value: line 146 column 9 (char 7696)
+    "message"
