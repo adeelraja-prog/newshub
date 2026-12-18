@@ -271724,7 +271724,1263 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a7610dcb41db4e5273536c3",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-17T16:54:27+00:00",
+      "last_update": "2026-12-18T00:43:31+00:00",
+      "event": "US House votes to overturn Trump Epstein veto in extraordinary act of defiance",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "administration",
+        "controlled",
+        "defiance",
+        "diminished",
+        "donald",
+        "epstein",
+        "extraordinary",
+        "files",
+        "force",
+        "his",
+        "house",
+        "influenc",
+        "jeffrey",
+        "late",
+        "legislation",
+        "more",
+        "offender",
+        "override",
+        "overturn",
+        "overwhelmingly",
+        "president",
+        "related",
+        "release",
+        "representatives",
+        "republican",
+        "sex",
+        "sign",
+        "that",
+        "the",
+        "thursday",
+        "trump",
+        "veto",
+        "voted",
+        "votes",
+        "would"
+      ],
+      "source_excerpt": "The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override President Donald Trump’s veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in an extraordinary sign of his diminished influenc",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance",
+          "published_at": "2026-12-17T16:54:27+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEVlRk9Hcms5MWYwWk1VUnduRGJtTXhzLU5ndmRkY0tBZzhSZW8xa0hmUnE2Smh2bm1SQ2kzSnA2VnRQT1B1Y0xnU0gxOERNQm9oU1RnRTZnTnFzcjRNdU8wMVVsQXQyVk1FNlNndUtubmdNOGZYcXJoOWNOSGM5dmFoQ0J2RFZvVXRaOGlyMHBjQ0Z1bWtGcEJJVUwtLV9F?oc=5",
+          "published_at": "2026-12-17T17:01:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695495-house-overrides-trumps-veto-on-epstein-files-act-what-happens-next",
+          "published_at": "2026-12-17T17:01:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695506-us-house-votes-to-override-trumps-epstein-veto-in-stinging-rebuke",
+          "published_at": "2026-12-17T18:09:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-congress-overrides-trumps-epstein-veto-in-humiliating-rebuke",
+          "published_at": "2026-12-17T20:07:09+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+          "published_at": "2026-12-17T20:26:51+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "published_at": "2026-12-17T22:16:29+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695536-trumps-veto-overturned-as-congress-backs-release-of-epstein-files",
+          "published_at": "2026-12-17T22:40:05+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T23:57:19+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjhBSEdVUkR5NHRVd3VtT2xWYkQ1eTNSR2dXMjdvRzNTOXg0VHB1YW9La3dQc21WMm9DUjAzcE0wZlF2cXdxTGl3bU9nUTBxNDNzT0x2SG9GdlZSYWdwZ25iaXJ5bWQ1NGtDWmlFVzdxZVZQVE9SMEFYaXRuX0xteFdSVXVoU1VvZ1pLcm9NTG1URHBSc2pQVXZR?oc=5",
+          "published_at": "2026-12-18T00:43:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance",
+        "publisher_url": "https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "381721f2ef3226f9f15c7d3b",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-17T18:09:44+00:00",
+      "last_update": "2026-12-17T19:29:00+00:00",
+      "event": "Why did Trump veto Epstein Transparency Act?",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "185",
+        "act",
+        "and",
+        "before",
+        "bill",
+        "deadline",
+        "december",
+        "did",
+        "direct",
+        "donald",
+        "epstein",
+        "files",
+        "first",
+        "four",
+        "his",
+        "just",
+        "lays",
+        "message",
+        "midnight",
+        "minutes",
+        "out",
+        "own",
+        "president",
+        "reasons",
+        "says",
+        "the",
+        "transparency",
+        "trump",
+        "veto",
+        "vetoed",
+        "wednesday",
+        "why"
+      ],
+      "source_excerpt": "Why did Trump veto Epstein Transparency Act? U.S. President Donald Trump vetoed H.R. 185, the Epstein Files Transparency Act II, just 20 minutes before the midnight deadline on Wednesday, December 16, and his own veto message lays out four direct reasons. First, he says the bill...",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+          "published_at": "2026-12-17T18:09:44+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act",
+          "published_at": "2026-12-17T19:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act",
+        "publisher_url": "https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "49ec5a76682f69a14d9d2559",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "Pakistan stands ready to provide more aid to Maldives: PM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aid",
+        "dawn",
+        "maldives",
+        "more",
+        "pakistan",
+        "provide",
+        "ready",
+        "stands"
+      ],
+      "source_excerpt": "Pakistan stands ready to provide more aid to Maldives: PM Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0da53ac1b03d6d03fee8bdb6",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:04+00:00",
+      "last_update": "2026-12-18T00:44:04+00:00",
+      "event": "UN Assembly backs Pakistan-led push on self-determination",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assembly",
+        "backs",
+        "dawn",
+        "determination",
+        "led",
+        "pakistan",
+        "push",
+        "self"
+      ],
+      "source_excerpt": "UN Assembly backs Pakistan-led push on self-determination Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5",
+          "published_at": "2026-12-18T00:44:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89ef38fbe207c3b4dd8d6aee",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "Bugti vows uplift in Balochistan’s remote areas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "areas",
+        "balochistan",
+        "bugti",
+        "dawn",
+        "remote",
+        "uplift",
+        "vows"
+      ],
+      "source_excerpt": "Bugti vows uplift in Balochistan’s remote areas Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "95667a79d1ba2758ec997883",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "Islamabad ratifies UN High Seas Treaty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "high",
+        "islamabad",
+        "ratifies",
+        "seas",
+        "treaty"
+      ],
+      "source_excerpt": "Islamabad ratifies UN High Seas Treaty Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTjhaUlZPOTZna1RRRmZWdFBRM1BTc3FyVEg2QTRpZDliOS1oZ24zM3ltTDNUbEtYc2R2LUR6VTF6MFRCcW93VFFyU1daMjBvNFdYc3d1Z1dSX1pNb0JCWDA1dTVPel9wcHRJTkFWSXBRZ1YzQkVCVU56TWs?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTjhaUlZPOTZna1RRRmZWdFBRM1BTc3FyVEg2QTRpZDliOS1oZ24zM3ltTDNUbEtYc2R2LUR6VTF6MFRCcW93VFFyU1daMjBvNFdYc3d1Z1dSX1pNb0JCWDA1dTVPel9wcHRJTkFWSXBRZ1YzQkVCVU56TWs?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb40b296a953b59d4e7da9fa",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:00:12+00:00",
+      "last_update": "2026-12-18T00:00:12+00:00",
+      "event": "Pakistan, China to expand maritime ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "expand",
+        "express",
+        "maritime",
+        "pakistan",
+        "the",
+        "ties",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan, China to expand maritime ties The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVRFWE9DLU1wcUVsRl82RVdZc2puZXdYdkFDell1YllFNTRsc1ZwdnNhOEhSblJ4UjdrclFwUTh6SlNrT2JhM2ZuNmROX05lUjJBS2s5UV9raE5pTWdSSjFaYXhZN3A1M2RwS1pnQzJYR0JSUWlyNzFMcEk0Ul9wWdIBiAFBVV95cUxOUVlVS0otWTRhWU9UbUhiejdjSW1JclA3bjJpOWJyeWQwekhVRkxoWXU4eWJvRmRhc3g5Z1ExV0FGV0N4SG0wUFF1UDJ2T3pJRlUxbzI0SDNRRVNkTnliV0YtY21yNmdfcXZQdHR5ZmNCOHFQMGJLZlNzT3JndVJ6R3l2WnBrdUV5?oc=5",
+          "published_at": "2026-12-18T00:00:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVRFWE9DLU1wcUVsRl82RVdZc2puZXdYdkFDell1YllFNTRsc1ZwdnNhOEhSblJ4UjdrclFwUTh6SlNrT2JhM2ZuNmROX05lUjJBS2s5UV9raE5pTWdSSjFaYXhZN3A1M2RwS1pnQzJYR0JSUWlyNzFMcEk0Ul9wWdIBiAFBVV95cUxOUVlVS0otWTRhWU9UbUhiejdjSW1JclA3bjJpOWJyeWQwekhVRkxoWXU4eWJvRmRhc3g5Z1ExV0FGV0N4SG0wUFF1UDJ2T3pJRlUxbzI0SDNRRVNkTnliV0YtY21yNmdfcXZQdHR5ZmNCOHFQMGJLZlNzT3JndVJ6R3l2WnBrdUV5?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4f3c93cd3b678c82f5f4885",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-17T22:56:58+00:00",
+      "last_update": "2026-12-17T22:56:58+00:00",
+      "event": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aurangzeb",
+        "calls",
+        "envoy",
+        "express",
+        "french",
+        "jean",
+        "noel",
+        "pakistan",
+        "poirier",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWNQZlJCRXdiQ3pJUGM0N3hPLXVoWUFzY0NKTEk1cWhnSHNmSXVZUGdqajNKeWh2cFpoQWEtNjBDVnpNTVpxNFg1QmhNZ3IxanNDV0hMZzNEUkcwVXJCQ3B2VUdTRlJhUDJIMTFIZ1JuTDZ0aldkYUNfVWNSTllZdm9Hd0thSmJQLWRtTE1CUHprRXpaV0NsM19mUGdXcEXSAacBQVVfeXFMUDMtejg4aVVUY0Y3emNIMjVpWm8xblFsZlZzVXpzX1VVb0czSFNTOVJMXzJ1bUlCTFFiVjlKWERLbW1LZ2tsQjNfZHBlSmVVMnNuWWs2b05McXlEb3EyejhKWUxpQXdsWFdid2pORmNPcW8yUXowRmZFSjdoYXpJekVldDNPcGlVcjRZUUdyWVoxTFRDNGxzVGJZSmZ3SnhDTkdvcFZFUms?oc=5",
+          "published_at": "2026-12-17T22:56:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWNQZlJCRXdiQ3pJUGM0N3hPLXVoWUFzY0NKTEk1cWhnSHNmSXVZUGdqajNKeWh2cFpoQWEtNjBDVnpNTVpxNFg1QmhNZ3IxanNDV0hMZzNEUkcwVXJCQ3B2VUdTRlJhUDJIMTFIZ1JuTDZ0aldkYUNfVWNSTllZdm9Hd0thSmJQLWRtTE1CUHprRXpaV0NsM19mUGdXcEXSAacBQVVfeXFMUDMtejg4aVVUY0Y3emNIMjVpWm8xblFsZlZzVXpzX1VVb0czSFNTOVJMXzJ1bUlCTFFiVjlKWERLbW1LZ2tsQjNfZHBlSmVVMnNuWWs2b05McXlEb3EyejhKWUxpQXdsWFdid2pORmNPcW8yUXowRmZFSjdoYXpJekVldDNPcGlVcjRZUUdyWVoxTFRDNGxzVGJZSmZ3SnhDTkdvcFZFUms?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e57b964c747737c8e8a6b0e",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:05:00+00:00",
+      "last_update": "2026-12-18T00:05:00+00:00",
+      "event": "'It is very easy to lead people': George Clooney in Rome",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clooney",
+        "easy",
+        "geo",
+        "george",
+        "lead",
+        "news",
+        "people",
+        "rome",
+        "very"
+      ],
+      "source_excerpt": "'It is very easy to lead people': George Clooney in Rome Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2tsVDJIYnRUTnQ3MWNXWmk1TjdobmdCOVE4WWs4OFFINjIyMDNfX3R4VnZUMnZDeUREcTJlblR5S2Zlb2phUTMzUmxvX190THlXNFhoRXlHQkR0djJrUFAxOUFGZm5FaUpCYzlSbTIwWVlWMk43R0VHT215eXhuc2plUDlJUTNsTDZ0OXQ0cw?oc=5",
+          "published_at": "2026-12-18T00:05:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695541-it-is-very-easy-to-lead-people-george-clooney-in-rome",
+          "published_at": "2026-12-18T00:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2tsVDJIYnRUTnQ3MWNXWmk1TjdobmdCOVE4WWs4OFFINjIyMDNfX3R4VnZUMnZDeUREcTJlblR5S2Zlb2phUTMzUmxvX190THlXNFhoRXlHQkR0djJrUFAxOUFGZm5FaUpCYzlSbTIwWVlWMk43R0VHT215eXhuc2plUDlJUTNsTDZ0OXQ0cw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ea3a2f9ad65c3c981ab6a9f",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T00:45:10+00:00",
+      "event": "Oil rebounds",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "oil",
+        "rebounds"
+      ],
+      "source_excerpt": "Oil rebounds Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mRDV1aVJaOF8zNXVBd1A5U2VPNWVaVGgzck5OZXFrcEV0RmdQQ0lybGQ3U2JrTmJwYjhybE0wOXFGMWJKbXc2NVRDLVN6azBON3FNWlpJdlZUQQ?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mRDV1aVJaOF8zNXVBd1A5U2VPNWVaVGgzck5OZXFrcEV0RmdQQ0lybGQ3U2JrTmJwYjhybE0wOXFGMWJKbXc2NVRDLVN6azBON3FNWlpJdlZUQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9a020486dae544d64cd8f1a",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "CDF stresses defence self-reliance, inter-services synergy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cdf",
+        "dawn",
+        "defence",
+        "inter",
+        "reliance",
+        "self",
+        "services",
+        "stresses",
+        "synergy"
+      ],
+      "source_excerpt": "CDF stresses defence self-reliance, inter-services synergy Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHdYTWxSZkFnUktQOWo4UzVicUdTZkFXUC15YmpmcGdkOElGVWlCS0MzOXVwNjY5OUZNc1loMlRWWk5vYXlIOG9UOFZSUnBacGl3RHJVSkRQZUVqWWk2eW1kSlQ4dzJRYUVNTHp2OERsZURBYTRUWS1FWldfekhUTkVfdUMyb1d3VzVwWXY3a0FnSklNWmc?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHdYTWxSZkFnUktQOWo4UzVicUdTZkFXUC15YmpmcGdkOElGVWlCS0MzOXVwNjY5OUZNc1loMlRWWk5vYXlIOG9UOFZSUnBacGl3RHJVSkRQZUVqWWk2eW1kSlQ4dzJRYUVNTHp2OERsZURBYTRUWS1FWldfekhUTkVfdUMyb1d3VzVwWXY3a0FnSklNWmc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4741f71609cd4c2e91cf8ac",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T00:45:10+00:00",
+      "event": "FPCCI elects new chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chief",
+        "dawn",
+        "elects",
+        "fpcci",
+        "new"
+      ],
+      "source_excerpt": "FPCCI elects new chief Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rYS1fcXEtVmJBNVZLR2lZaVRmTVZ3Ni1wYkV5MFhaOHhxNG9hUUhuU0l5ZnBRSkk1UEVWTXZkYkZiUExTZlpZZzhBdlJTdUtlLW9aZ3ExTlQ5ZzFqU1ZpdW5XWC1qTTg?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rYS1fcXEtVmJBNVZLR2lZaVRmTVZ3Ni1wYkV5MFhaOHhxNG9hUUhuU0l5ZnBRSkk1UEVWTXZkYkZiUExTZlpZZzhBdlJTdUtlLW9aZ3ExTlQ5ZzFqU1ZpdW5XWC1qTTg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de6e7b4a1d9ae3cae08efd38",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T00:45:10+00:00",
+      "event": "Current account turns red in Nov",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "account",
+        "current",
+        "dawn",
+        "nov",
+        "red",
+        "turns"
+      ],
+      "source_excerpt": "Current account turns red in Nov Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "50912925128d5ab983872f09",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:56+00:00",
+      "last_update": "2026-12-18T00:44:56+00:00",
+      "event": "Petty behaviour",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "behaviour",
+        "dawn",
+        "petty"
+      ],
+      "source_excerpt": "Petty behaviour Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkX2pYN3RiNVloVElvTDdOUU90cW1Bc3NvazJTVVd5T3VXV1VZLWtaUTRQWnpaN2kzNFlPOTJxXy05U3k2b1BGbnpsanFwZl9wVVhIRkd2dVZTRUE2Tmc?oc=5",
+          "published_at": "2026-12-18T00:44:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkX2pYN3RiNVloVElvTDdOUU90cW1Bc3NvazJTVVd5T3VXV1VZLWtaUTRQWnpaN2kzNFlPOTJxXy05U3k2b1BGbnpsanFwZl9wVVhIRkd2dVZTRUE2Tmc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "11c6844eabccb58630bc0f95",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:56+00:00",
+      "last_update": "2026-12-18T00:44:56+00:00",
+      "event": "Going hungry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "going",
+        "hungry"
+      ],
+      "source_excerpt": "Going hungry Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwYkhCYUtVeVJJU1c4WTZVSklCNXIwY3dxYXFsckl1NXJqNklyX1BORi1qTEcxd2RqTVMyZVp5T3p2a2cwemxoM0JNV1lRMkdORzI2dll0M0YxZw?oc=5",
+          "published_at": "2026-12-18T00:44:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwYkhCYUtVeVJJU1c4WTZVSklCNXIwY3dxYXFsckl1NXJqNklyX1BORi1qTEcxd2RqTVMyZVp5T3p2a2cwemxoM0JNV1lRMkdORzI2dll0M0YxZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e56365d5072dc2e166af0ee3",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:42+00:00",
+      "last_update": "2026-12-18T00:43:42+00:00",
+      "event": "Tunisians take to the streets over living conditions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "conditions",
+        "dawn",
+        "living",
+        "over",
+        "streets",
+        "take",
+        "the",
+        "tunisians"
+      ],
+      "source_excerpt": "Tunisians take to the streets over living conditions Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z3cTUwR244eTBoYmRlaGVONFgtdXFuQm9UeTNTUkVfUVFLNG9ieGhnUXZnX1M4bTZ0M1Rlek43LU96X3ZYTS1HdTktaDVRT0VCLXdadnVpVVFZb0JIbW5GOXVGeUFoQ29CekZvYVV4RGplNGdwSEtOOFNpN21ZWW0waE1kQmJ1ZFc4MFZUUQ?oc=5",
+          "published_at": "2026-12-18T00:43:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z3cTUwR244eTBoYmRlaGVONFgtdXFuQm9UeTNTUkVfUVFLNG9ieGhnUXZnX1M4bTZ0M1Rlek43LU96X3ZYTS1HdTktaDVRT0VCLXdadnVpVVFZb0JIbW5GOXVGeUFoQ29CekZvYVV4RGplNGdwSEtOOFNpN21ZWW0waE1kQmJ1ZFc4MFZUUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76cc640b61b0d007ad2062cd",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:23+00:00",
+      "last_update": "2026-12-18T00:45:23+00:00",
+      "event": "Napoli’s McTominay apologises after red card for Fiorentina brawl",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "apologises",
+        "brawl",
+        "card",
+        "dawn",
+        "fiorentina",
+        "for",
+        "mctominay",
+        "napoli",
+        "red"
+      ],
+      "source_excerpt": "Napoli’s McTominay apologises after red card for Fiorentina brawl Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTJ1WkVtZEFVY3VnbG03YWNrZDhmb1ZHTGhSYUZENEhfa0psWFhFR0xueHJkMUlvWW1Bb1BsMXVMSWNNWTY3Zlk0VGtxTWl1NnNwRzkwbFBZY0VNZktZdnRkMFFqV2NKOVNGUS02ek9Ec05fZzFfMVJ2ZTlwOHpUT1JBZUduY2pjNjVvbEJwai1OeWpreWpmMWttbEpkcEE?oc=5",
+          "published_at": "2026-12-18T00:45:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTJ1WkVtZEFVY3VnbG03YWNrZDhmb1ZHTGhSYUZENEhfa0psWFhFR0xueHJkMUlvWW1Bb1BsMXVMSWNNWTY3Zlk0VGtxTWl1NnNwRzkwbFBZY0VNZktZdnRkMFFqV2NKOVNGUS02ek9Ec05fZzFfMVJ2ZTlwOHpUT1JBZUduY2pjNjVvbEJwai1OeWpreWpmMWttbEpkcEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5356dc3cfefe3464d793fae",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:42+00:00",
+      "last_update": "2026-12-18T00:43:42+00:00",
+      "event": "13 killed as mudslide buries hillside homes in Peru",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "buries",
+        "dawn",
+        "hillside",
+        "homes",
+        "killed",
+        "mudslide",
+        "peru"
+      ],
+      "source_excerpt": "13 killed as mudslide buries hillside homes in Peru Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVNWZ3pKUURSRDBBNFRJYnM0M1ZvbGU2M05YTU5yeEtTcXp3QkhNNTVVNlJxbkdEUGs1dUwwRk1FYUhCaFQ0NTBxNkJMcFRTdTdQNm9qUXZETTlQQnZOWWdRM1dwVUJZZHFqMDl1aEEzY0ZwUTVjMjQ4WUhleUtJRkFGRmNHSURVVGRzRzh3?oc=5",
+          "published_at": "2026-12-18T00:43:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVNWZ3pKUURSRDBBNFRJYnM0M1ZvbGU2M05YTU5yeEtTcXp3QkhNNTVVNlJxbkdEUGs1dUwwRk1FYUhCaFQ0NTBxNkJMcFRTdTdQNm9qUXZETTlQQnZOWWdRM1dwVUJZZHFqMDl1aEEzY0ZwUTVjMjQ4WUhleUtJRkFGRmNHSURVVGRzRzh3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8dce13bb9b340e33bb1a746b",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:42+00:00",
+      "last_update": "2026-12-18T00:43:42+00:00",
+      "event": "Philippines VP removed from office",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "from",
+        "office",
+        "philippines",
+        "removed"
+      ],
+      "source_excerpt": "Philippines VP removed from office Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iS1JCYXRWOV9hYnlRZ1N6cUV5V2UwQ05KVzlTbVRia20yMC02X0V3Vm1sc2IwTHA2R24teWszX1BxMDRHMTU0aWd3TTd3TUVYTU1iMG5WZHQ5YmwzZzdpbDJlR25EeDV5TlNWc3BoM1VSalNBMUlv?oc=5",
+          "published_at": "2026-12-18T00:43:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iS1JCYXRWOV9hYnlRZ1N6cUV5V2UwQ05KVzlTbVRia20yMC02X0V3Vm1sc2IwTHA2R24teWszX1BxMDRHMTU0aWd3TTd3TUVYTU1iMG5WZHQ5YmwzZzdpbDJlR25EeDV5TlNWc3BoM1VSalNBMUlv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7cf291d8662b524e6f71943",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:42+00:00",
+      "last_update": "2026-12-18T00:43:42+00:00",
+      "event": "Au revoir: France-born pandas head to China",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "born",
+        "china",
+        "dawn",
+        "france",
+        "head",
+        "pandas",
+        "revoir"
+      ],
+      "source_excerpt": "Au revoir: France-born pandas head to China Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXFCUm52bGVvdE0weU9WX0ZWWTVVb3NjYjU3VWo5TE1CT3VaYkl6LUlsVERMWjZiaDFURmQzNHYzZWlnSzdoV0RZdS1CZFVjanMybWpIVkcwUEJCdHRta29vSTJyLWxMMFBubkpKZTRsYmNVYU9SdzdHSzYxbmpYQlBR?oc=5",
+          "published_at": "2026-12-18T00:43:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXFCUm52bGVvdE0weU9WX0ZWWTVVb3NjYjU3VWo5TE1CT3VaYkl6LUlsVERMWjZiaDFURmQzNHYzZWlnSzdoV0RZdS1CZFVjanMybWpIVkcwUEJCdHRta29vSTJyLWxMMFBubkpKZTRsYmNVYU9SdzdHSzYxbmpYQlBR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d830cad3c0b9499dc9f26bc8",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:42+00:00",
+      "last_update": "2026-12-18T00:43:42+00:00",
+      "event": "Netanyahu asks supporters to end violence against Arabs",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "arabs",
+        "asks",
+        "dawn",
+        "end",
+        "netanyahu",
+        "supporters",
+        "violence"
+      ],
+      "source_excerpt": "Netanyahu asks supporters to end violence against Arabs Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1BJZ0RpTVdPU1JremlyOGlMT25pQXV0Z0pISmE3cXcwNUZRQk1LYjV0d25YNlEtTjdkT2lfcGxidzRhOVlabHZWX2ZFNWR4X3FfbVRiSENzcFgxeHNFNjAzY2U4SFcxbnZLaVlvZGs5NEZiREN2a2oteW5ieWZkOHZ5RjhRYWdWekFxcFphX1MwRGM?oc=5",
+          "published_at": "2026-12-18T00:43:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1BJZ0RpTVdPU1JremlyOGlMT25pQXV0Z0pISmE3cXcwNUZRQk1LYjV0d25YNlEtTjdkT2lfcGxidzRhOVlabHZWX2ZFNWR4X3FfbVRiSENzcFgxeHNFNjAzY2U4SFcxbnZLaVlvZGs5NEZiREN2a2oteW5ieWZkOHZ5RjhRYWdWekFxcFphX1MwRGM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "edcc827fae0eb81c6e0a3162",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:23+00:00",
+      "last_update": "2026-12-18T00:45:23+00:00",
+      "event": "Brazil backs Infantino’s FIFA re-election bid, citing stronger ties",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backs",
+        "bid",
+        "brazil",
+        "citing",
+        "dawn",
+        "election",
+        "fifa",
+        "infantino",
+        "stronger",
+        "ties"
+      ],
+      "source_excerpt": "Brazil backs Infantino’s FIFA re-election bid, citing stronger ties Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVB1dGRvckx2Ul81cUNZMVIySFlQQVdaaUVqVEFuUkVjcWdja2Joem9FM093YTBTTG5rNDJUNWdtRUhlS1J3OEVBNm9SMUlyV2hjVldCZXdFWF9VcXhDX3dOOTJGZ3BNUjdlNlpuUnRzSW0yOE1VaXAtRHpnN2ItZDRRSjNadVF4NkJfUjNIZW11VWUwUDRCUlNUTDl6VnBT?oc=5",
+          "published_at": "2026-12-18T00:45:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVB1dGRvckx2Ul81cUNZMVIySFlQQVdaaUVqVEFuUkVjcWdja2Joem9FM093YTBTTG5rNDJUNWdtRUhlS1J3OEVBNm9SMUlyV2hjVldCZXdFWF9VcXhDX3dOOTJGZ3BNUjdlNlpuUnRzSW0yOE1VaXAtRHpnN2ItZDRRSjNadVF4NkJfUjNIZW11VWUwUDRCUlNUTDl6VnBT?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5f3ee86712e5813190fe9e6e",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:56+00:00",
+      "last_update": "2026-12-18T00:44:56+00:00",
+      "event": "Delayed devolution",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "delayed",
+        "devolution"
+      ],
+      "source_excerpt": "Delayed devolution Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4RGo4MWYzQ1BfMWJVNHVPVng3b21uYXJUQkE5NUEzNE9rN1dka3VSbUE4VERtYURRR2ZSeEpLcmYzR2FjdmY4aGdXSm5nRkt1Yi04UnJybkpld0JVYTczUzJn?oc=5",
+          "published_at": "2026-12-18T00:44:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4RGo4MWYzQ1BfMWJVNHVPVng3b21uYXJUQkE5NUEzNE9rN1dka3VSbUE4VERtYURRR2ZSeEpLcmYzR2FjdmY4aGdXSm5nRkt1Yi04UnJybkpld0JVYTczUzJn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c3ce09f82f01b57192bd98bc",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T00:45:10+00:00",
+      "event": "Textile exports rise 7.21pc",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "21pc",
+        "dawn",
+        "exports",
+        "rise",
+        "textile"
+      ],
+      "source_excerpt": "Textile exports rise 7.21pc Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MmV1eElhRWVhX0otSkF1VWRUZkVtYVVOQjdoaW94T1d5Z2hnSFY5R01aSjh4M2ZmakNmNm1UV1NaSG1obUN3TFZJOFFoZl9URUxyRkhTSW9YV1YwSU5vd1VvVHRId2toektCcw?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MmV1eElhRWVhX0otSkF1VWRUZkVtYVVOQjdoaW94T1d5Z2hnSFY5R01aSjh4M2ZmakNmNm1UV1NaSG1obUN3TFZJOFFoZl9URUxyRkhTSW9YV1YwSU5vd1VvVHRId2toektCcw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "57365315d8fa475f65bcdcab",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T00:45:10+00:00",
+      "event": "LSM contracts 1.41pc in October",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "41pc",
+        "contracts",
+        "dawn",
+        "lsm",
+        "october"
+      ],
+      "source_excerpt": "LSM contracts 1.41pc in October Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ucWVEX21OZGx4dFVSRENFZlZqZGxZdUFnQzczTDNQZ3EwZXNjSkJ0blNyZ1J3eGFxSk0waEQ0dkZlVG8wOWx3aEhqckctMEJCcXdnbVIzdklRaFA4RmNoVjB1SVJKcXhfTmh2b2xucE4xQQ?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ucWVEX21OZGx4dFVSRENFZlZqZGxZdUFnQzczTDNQZ3EwZXNjSkJ0blNyZ1J3eGFxSk0waEQ0dkZlVG8wOWx3aEhqckctMEJCcXdnbVIzdklRaFA4RmNoVjB1SVJKcXhfTmh2b2xucE4xQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ae31046043591927ee73a7a",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "Rules for support to terror victims notified, IHC told",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "ihc",
+        "notified",
+        "rules",
+        "support",
+        "terror",
+        "told",
+        "victims"
+      ],
+      "source_excerpt": "Rules for support to terror victims notified, IHC told Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUG10MDczdjVrUW43RW90VDdWYkoxYlBxcFJTYVhya2tnTmJzZDRmRFlOT3NXdlJKcC1vbVUteTBhYkpWdW5nWUE2UHRmd3lUS1Iyc09Ebjh0TlNxbTA5VzBSQXBJRXBaRE9jREdsOXpDS2ZvbmdJR0xJa3NET3d3VWp4UHFWNGtyczVoRjUtTGQ?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUG10MDczdjVrUW43RW90VDdWYkoxYlBxcFJTYVhya2tnTmJzZDRmRFlOT3NXdlJKcC1vbVUteTBhYkpWdW5nWUE2UHRmd3lUS1Iyc09Ebjh0TlNxbTA5VzBSQXBJRXBaRE9jREdsOXpDS2ZvbmdJR0xJa3NET3d3VWp4UHFWNGtyczVoRjUtTGQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c065b1724b64182fa57ade47",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:43:54+00:00",
+      "last_update": "2026-12-18T00:43:54+00:00",
+      "event": "Dar, Miliband discuss next UN chief selection",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chief",
+        "dar",
+        "dawn",
+        "discuss",
+        "miliband",
+        "next",
+        "selection"
+      ],
+      "source_excerpt": "Dar, Miliband discuss next UN chief selection Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEVHZ3kyYUg0SFc5TFBMOUlzWTdLanl1ZXhVWlBneGhibW5aZkpueGxNbEktdjgzV3R0SEhXeUJZeHljeXB4VTVySWd5eE11MVVpR096S09maFV5SWxJLUtaN0R2VXBHUlpqUXI0WlhSSEdBX1R4ZzktWXo5aURmUDQyOVA?oc=5",
+          "published_at": "2026-12-18T00:43:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEVHZ3kyYUg0SFc5TFBMOUlzWTdLanl1ZXhVWlBneGhibW5aZkpueGxNbEktdjgzV3R0SEhXeUJZeHljeXB4VTVySWd5eE11MVVpR096S09maFV5SWxJLUtaN0R2VXBHUlpqUXI0WlhSSEdBX1R4ZzktWXo5aURmUDQyOVA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7430ce51605f122694ee344",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:55+00:00",
+      "last_update": "2026-12-18T00:44:55+00:00",
+      "event": "Distracted hearts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "distracted",
+        "hearts"
+      ],
+      "source_excerpt": "Distracted hearts Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oV3oyNXh6aVlVWHEyOFMzaXRIUlFxSGdRWHlCdVVqUWZCd3RSNHdBRWF6MUo1SWZFR0lSeE5FaC0yT19aUUlkMzFoRlpmbW80RWY2QXdjZkhyNENVOHlYMQ?oc=5",
+          "published_at": "2026-12-18T00:44:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oV3oyNXh6aVlVWHEyOFMzaXRIUlFxSGdRWHlCdVVqUWZCd3RSNHdBRWF6MUo1SWZFR0lSeE5FaC0yT19aUUlkMzFoRlpmbW80RWY2QXdjZkhyNENVOHlYMQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6c94449820662900fcf1db8b",
+      "remembered_at": "2026-12-18T00:47:20.518333+00:00",
+      "event_date": "2026-12-18T00:44:56+00:00",
+      "last_update": "2026-12-18T00:44:56+00:00",
+      "event": "Development hoax",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "development",
+        "hoax"
+      ],
+      "source_excerpt": "Development hoax Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sQ0J1N3NBTUdUaG93TktXbUN2akVqZUZ5T05Lc041REQ5V2ptLU5GTm9BdVh3M1RBbUFHMEpscGdiV0VaNmU1RjA3TmFSbG9kd05aT2RUWnU3bFdEQThz?oc=5",
+          "published_at": "2026-12-18T00:44:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sQ0J1N3NBTUdUaG93TktXbUN2akVqZUZ5T05Lc041REQ5V2ptLU5GTm9BdVh3M1RBbUFHMEpscGdiV0VaNmU1RjA3TmFSbG9kd05aT2RUWnU3bFdEQThz?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-17T21:20:18.052788+00:00"
+  "updated_at": "2026-12-18T00:47:20.518333+00:00"
 }

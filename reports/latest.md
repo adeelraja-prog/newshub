@@ -1,15 +1,14 @@
-# News Hub report - Fri 18 Dec, 02:20 AM PKT
+# News Hub report - Fri 18 Dec, 05:47 AM PKT
 
 ## Collection
-- New items this run: 158 | items in rolling pool: 462
-- Unique story clusters: 411 (duplicates merged: 51)
-- Clusters dropped as already published/queued: 11; unchanged since last analysis: 2
-- Items per outlet: Geo News 21, Al Jazeera 20, The Express Tribune 13, UrduPoint 11, TechCrunch 8, Pakistan Today 8, ARY News 7, The News International 6, The Verge 6, Engadget 5, Wired 5, samaa tv 4
+- New items this run: 107 | items in rolling pool: 298
+- Unique story clusters: 260 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 6
+- Items per outlet: Dawn 34, The Express Tribune 14, Al Jazeera 9, Geo News 7, The Verge 5, BBC World 4, The News International 3, Engadget 3, Business Recorder 3, Jang Urdu 2, TechCrunch 2, GSMArena 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MOHSIN NAQVI | WHERE IS SOHAIL AFRIDI? | https://www.youtube.com/watch?v=xCNmm1KkVJc
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,164 +24,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sports Venue Intact  [NORMAL]
-- Poster: کراچی کے کے جی اے گراؤنڈ تلے بی آر ٹی ڈپو کی منظوری / Sindh OKs Underground BRT Depot at Karachi's KGA Ground | category politics
-- Alternative headline: Karachi KGA Ground to Host Underground BRT Bus Depot Under Cabinet Plan
+### US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein Files Legislation  [NORMAL]
+- Poster: ایوانِ نمائندگان کی ٹرمپ کے خلاف کھلی بغاوت، ایپسٹین فائلز ویٹو مسترد / US House Overrides Trump's Veto on Epstein Files | category us_politics
+- Alternative headline: US House Votes 415 to 5 to Override Donald Trump's Epstein Veto
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/sindh-cabinet-approves-brt-red-line-facility-at-kga-ground
-- Supporting coverage: ARY News
-- Keywords: BRT Red Line, Sindh Cabinet, KGA Ground, Karachi transport, Trans Karachi, KMC | hashtags: #Karachi #BRTRedLine #SindhCabinet #PublicTransport #Pakistan
-- Scheduled: Fri 18 Dec, 02:20 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance
+- Supporting coverage: Dawn Latest, Geo News, Geo News, Geo News, ARY News, Al Jazeera
+- Keywords: Epstein files veto, US House override, Donald Trump, Jeffrey Epstein, John Thune, US Congress | hashtags: #EpsteinFiles #TrumpVeto #USCongress #USPolitics #JeffreyEpstein
+- Scheduled: Fri 18 Dec, 05:47 AM PKT
 - Caption:
 ```
-The Sindh cabinet has approved an underground bus depot for the BRT Red Line beneath Karachi’s KGA Ground while preserving cricket above.
+In a rare show of defiance, the Republican-led US House voted 415 to 5 to override Donald Trump's veto.
 
-The Sindh cabinet approved an underground staging facility for Karachi's BRT Red Line at KGA Ground. The two-tier basement will house a bus depot and commercial spaces, preserving the surface for cricket under a tripartite deal renewing KGA's lease for 99 years.
+The Republican-controlled US House voted 415-5 to override President Donald Trump's veto of legislation requiring the release of Jeffrey Epstein files. The overwhelming vote surpassed the two-thirds threshold, sending the bill to the Senate for a final vote before it automatically becomes law.
 
-سندھ کابینہ نے کراچی میں بی آر ٹی ریڈ لائن کے لیے کے جی اے گراؤنڈ میں زیر زمین بس ڈپو کی منظوری دے دی ہے۔ منصوبے کے تحت زیر زمین ڈپو اور تجارتی مراکز بنیں گے جبکہ اوپر کرکٹ گراؤنڈ برقرار رہے گا۔
+امریکی ایوانِ نمائندگان نے صدر ڈونلڈ ٹرمپ کے ویٹو کو کچلتے ہوئے جیفری ایپسٹین کی خفیہ فائلز جاری کرنے کا بل بھاری اکثریت سے منظور کر لیا۔ بل کے حق میں 415 اور مخالفت میں صرف 5 ووٹ پڑے، جس کے بعد معاملہ حتمی منظوری کے لیے سینیٹ چلا گیا ہے۔
+
+First reported by Dawn Latest
+
+#EpsteinFiles #TrumpVeto #USCongress #USPolitics #JeffreyEpstein
+```
+
+### SAPM Huzaifa Rehman Steps Down Over Controversy Surrounding Recent Podcast Appearance  [NORMAL]
+- Poster: پوڈکاسٹ تنازع: معاون خصوصی حذیفہ رحمان اپنے عہدے سے مستعفی / SAPM Huzaifa Rehman Resigns After Podcast Criticism | category politics
+- Alternative headline: Minister of State Huzaifa Rehman Resigns Following Intense Podcast Backlash
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif
+- Supporting coverage: ARY News, samaa tv, The Express Tribune
+- Keywords: Huzaifa Rehman resignation, Shehbaz Sharif, SAPM resigns, NCCIA, podcast controversy, defamation notice | hashtags: #HuzaifaRehman #ShehbazSharif #Islamabad #PakistanPolitics #BreakingNews
+- Scheduled: Fri 18 Dec, 05:57 AM PKT
+- Caption:
+```
+Special Assistant to Prime Minister Huzaifa Rehman announced his resignation via video statement following public backlash over a podcast.
+
+Minister of State and Special Assistant to the Prime Minister Huzaifa Rehman has submitted his resignation to Prime Minister Shehbaz Sharif. In a video statement, Rehman cited an alleged coordinated smear campaign after a recent podcast appearance and announced plans to pursue legal action through the NCCIA.
+
+وزیر مملکت اور وزیر اعظم کے معاون خصوصی حذیفہ رحمان نے حالیہ پوڈکاسٹ پر تنقید کے بعد وزیر اعظم شہباز شریف کو استعفیٰ پیش کر دیا۔ انہوں نے الزام لگایا کہ ان کے خلاف مہم چلائی گئی اور وہ این سی سی آئی اے سے رجوع کر کے ہتک عزت کا مقدمہ لڑیں گے۔
 
 First reported by ARY News
 
-#Karachi #BRTRedLine #SindhCabinet #PublicTransport #Pakistan
+#HuzaifaRehman #ShehbazSharif #Islamabad #PakistanPolitics #BreakingNews
 ```
 
-### The Express Tribune Releases Karachi E-Paper Edition for December 18, 2026  [NORMAL]
-- Poster: دی ایکسپریس ٹریبیون: 18 دسمبر 2026 کا ای پیپر ایڈیشن / The Express Tribune E-Paper December 18, 2026 | category other
-- Alternative headline: Daily Newspaper Highlights from The Express Tribune December 18 Edition
+### Four Key Reasons Behind Donald Trump's Veto of the Epstein Transparency Bill  [NORMAL]
+- Poster: ڈونلڈ ٹرمپ نے ایپسٹین فائلز بل کو کیوں ویٹو کیا؟ اہم وجوہات سامنے آ گئیں / Why Trump Vetoed the Epstein Files Transparency Act | category us_politics
+- Alternative headline: Why Donald Trump Refused to Sign the Epstein Files Transparency Act
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDRZNlVQNER1QkZ2U25pYWlTWU5nSlk1SVRRdE5CTll1d1FNMVJRUUE1MEJoSG54UGJGMGF3TldpSV81aFo5UGg0R0RlVW82SnZrM2lmYTJtYTNBcE9UcmdVU3JUVUkwNHpQRHE4ZlJpWkI3YlJ3d2ZoamI2Q1BIdGZIWUJISHhxMXpjVmRZcGFqc3NDMk9ObkljcWo2UnJ3LV9tOW9QcHpTVHBvbTFB?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune
-- Keywords: E-paper, The Express Tribune, Karachi news, Pakistan newspaper, December 18 2026 | hashtags: #ExpressTribune #Epaper #PakistanNews #Karachi
-- Scheduled: Fri 18 Dec, 02:30 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act
+- Supporting coverage: Al Jazeera, Geo News
+- Keywords: Trump Epstein veto, Epstein Transparency Act, Donald Trump, DOJ Epstein files, victim privacy, US Department of Justice | hashtags: #DonaldTrump #EpsteinFiles #USPolitics #DOJ #JeffreyEpstein
+- Scheduled: Fri 18 Dec, 06:07 AM PKT
 - Caption:
 ```
-The Express Tribune has published its daily e-paper edition covering national and Karachi city developments for December 18, 2026.
+President Donald Trump rejected the Epstein Files Transparency Act just minutes before deadline, citing victim privacy and state interference.
 
-The Express Tribune issued its daily electronic paper edition for December 18, 2026, compiling regional and national reporting, editorial views, and Karachi urban coverage. The publication serves digital readers through its online platform.
+Donald Trump vetoed the Epstein Files Transparency Act II shortly before the midnight deadline, stating the Justice Department had already disclosed over 3.5 million pages. Trump argued the legislation would endanger victims' identities and allow state and local attorneys to improperly sue the Attorney General.
 
-دی ایکسپریس ٹریبیون نے 18 دسمبر 2026 کے لیے اپنا روزانہ کا ای پیپر ایڈیشن جاری کر دیا ہے جس میں قومی اور کراچی کی اہم خبریں شامل ہیں۔
+ڈونلڈ ٹرمپ نے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کو ویٹو کرنے کی وجوہات بیان کرتے ہوئے کہا کہ محکمہ انصاف پہلے ہی 35 لاکھ سے زائد صفحات جاری کر چکا ہے۔ انہوں نے دعویٰ کیا کہ یہ بل متاثرین کی شناخت اور رازداری کو خطرے میں ڈالے گا۔
 
-First reported by The Express Tribune
+First reported by Geo News
 
-#ExpressTribune #Epaper #PakistanNews #Karachi
+#DonaldTrump #EpsteinFiles #USPolitics #DOJ #JeffreyEpstein
 ```
 
-### Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence  [NORMAL]
-- Poster: سابق چیف جسٹس گلزار احمد کی سالی کراچی میں مردہ پائی گئیں / Ex-CJP Gulzar Ahmed's Sister-in-Law Found Dead in Karachi | category crime
-- Alternative headline: Police Probe Death of Former Chief Justice Gulzar Ahmed's Sister-in-Law
+### Pakistan Stands Ready to Offer More Aid to Maldives, Prime Minister Affirms  [NORMAL]
+- Poster: پاکستان مالدیپ کو مزید امداد فراہم کرنے کے لیے تیار ہے: وزیر اعظم / Pakistan Ready to Provide More Aid to Maldives: PM | category world
+- Alternative headline: Prime Minister Announces Pakistan's Willingness to Provide Further Aid to Maldives
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/former-cjp-gulzar-ahmeds-sister-found-dead-at-karachi-residence
-- Supporting coverage: ARY News, Dawn
-- Keywords: Gulzar Ahmed, Karachi police, Delhi Colony, SSP South, unnatural death, post-mortem | hashtags: #Karachi #PoliceInvestigation #GulzarAhmed #SindhPolice
-- Scheduled: Fri 18 Dec, 02:40 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5
+- Supporting coverage: Dawn
+- Keywords: Pakistan Maldives aid, Prime Minister, Pakistan Maldives, bilateral relations, foreign aid | hashtags: #Pakistan #Maldives #BilateralRelations #ForeignAid
+- Scheduled: Fri 18 Dec, 06:17 AM PKT
 - Caption:
 ```
-Police in Karachi are investigating after the 62-year-old sister-in-law of former CJP Gulzar Ahmed was discovered dead in her apartment.
+The Prime Minister has confirmed Pakistan's readiness to extend additional humanitarian and bilateral assistance to the Maldives.
 
-A 62-year-old woman, identified as the sister-in-law of former Chief Justice Gulzar Ahmed, was found dead in her Delhi Colony apartment in Karachi. Police said an autopsy will establish whether the demise was a homicide or suicide.
+Pakistan's Prime Minister has stated that the country stands ready to provide further aid and assistance to the Maldives, reflecting Islamabad's ongoing diplomatic and regional cooperation with the island nation.
 
-کراچی کے علاقے دہلی کالونی میں سابق چیف جسٹس گلزار احمد کی 62 سالہ سالی فلیٹ میں مردہ حالت میں پائی گئیں۔ پولیس کا کہنا ہے کہ موت کی حتمی وجہ پوسٹ مارٹم کے بعد معلوم ہوگی۔
+وزیر اعظم نے کہا ہے کہ پاکستان مالدیپ کو مزید امداد اور معاونت فراہم کرنے کے لیے مکمل طور پر تیار ہے، جس کا مقصد دونوں برادر ممالک کے تعلقات کو مزید مستحکم بنانا ہے۔
 
-First reported by ARY News
+First reported by Dawn
 
-#Karachi #PoliceInvestigation #GulzarAhmed #SindhPolice
+#Pakistan #Maldives #BilateralRelations #ForeignAid
 ```
 
-### Pakistan Welcomes Chinese Proposal to Build Tech-Driven Smart Agriculture Park  [NORMAL]
-- Poster: پاکستان میں اسمارٹ ایگریکلچر پارک کے قیام پر پاک چین بات چیت / Pakistan Welcomes Chinese Smart Agriculture Park Initiative | category economy
-- Alternative headline: Pakistan and China Discuss Plan to Launch Smart Agriculture Park
+### UN General Assembly Backs Pakistan-Sponsored Resolution on Universal Right to Self-Determination  [NORMAL]
+- Poster: حق خود ارادیت پر پاکستان کی پیش کردہ قرارداد اقوام متحدہ میں منظور / UN Assembly Backs Pakistan's Self-Determination Resolution | category world
+- Alternative headline: UN Assembly Adopts Pakistan-Led Resolution Supporting the Right to Self-Determination
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-welcomes-chinas-proposal-to-establish-smart-agriculture-park
-- Supporting coverage: ARY News
-- Keywords: Smart Agriculture Park, Pakistan China agriculture, Rana Tanveer Hussain, Dr Ma Jun, farm mechanization, precision irrigation | hashtags: #Agriculture #PakistanChina #AgriTech #Farming #Economy
-- Scheduled: Fri 18 Dec, 02:50 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5
+- Supporting coverage: Dawn
+- Keywords: UN self-determination resolution, Pakistan UNGA, United Nations General Assembly, right to self-determination, Pakistan diplomacy | hashtags: #UNGA #PakistanDiplomacy #SelfDetermination #UnitedNations
+- Scheduled: Fri 18 Dec, 06:27 AM PKT
 - Caption:
 ```
-Pakistan has welcomed a proposal from China to launch a Smart Agriculture Park aimed at modernising local farming via technology transfer.
+The United Nations General Assembly has overwhelmingly approved a Pakistan-sponsored resolution reaffirming the fundamental right to self-determination.
 
-Pakistan and a Chinese delegation discussed setting up a Smart Agriculture Park to modernize agriculture. Talks between Food Security Minister Rana Tanveer Hussain and Dr Ma Jun focused on precision irrigation, improved seed varieties, farm mechanization, and research commercialization.
+The United Nations General Assembly has adopted a Pakistan-led resolution affirming the universal right to self-determination for people under foreign occupation, marking a continued diplomatic achievement for Islamabad at the multilateral forum.
 
-پاکستان اور چین کے مابین اسمارٹ ایگریکلچر پارک کے قیام پر بات چیت ہوئی ہے۔ وفاقی وزیر رانا تنویر حسین اور چینی وفد کے سربراہ ڈاکٹر ما جن نے جدید زراعتی ٹیکنالوجی اور بہتر بیجوں کی منتقلی پر تبادلہ خیال کیا۔
+اقوام متحدہ کی جنرل اسمبلی نے حق خودارادیت سے متعلق پاکستان کی پیش کردہ قرارداد کی باضابطہ منظوری دے دی۔ اس قرارداد میں غیر ملکی تسلط کے زیر اثر عوام کے بنیادی حقوق کا اعادہ کیا گیا ہے۔
 
-First reported by ARY News
+First reported by Dawn
 
-#Agriculture #PakistanChina #AgriTech #Farming #Economy
+#UNGA #PakistanDiplomacy #SelfDetermination #UnitedNations
 ```
 
-### BEOE Issues Complete Guide for Germany Skilled Worker Visa Applicants in Pakistan  [NORMAL]
-- Poster: جرمنی کے اسکلڈ ورکر ویزا کے لیے پاکستانیوں کے لیے مکمل گائیڈ جاری / Germany Skilled Worker Visa: BEOE Issues Guide for Pakistanis | category world
-- Alternative headline: How Pakistanis Can Apply for Germany Skilled Worker Visa: Criteria Explained
+### Balochistan Chief Minister Bugti Pledges Comprehensive Uplift in Remote Areas  [NORMAL]
+- Poster: بلوچستان کے دور دراز علاقوں میں ترقی کا وعدہ: وزیر اعلیٰ بگٹی / Bugti Vows Uplift in Remote Balochistan Areas | category politics
+- Alternative headline: Sarfraz Bugti Vows Extensive Development Projects Across Balochistan's Remote Regions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/germany-skilled-worker-visa-a-complete-guide-for-pakistani-applicants
-- Supporting coverage: ARY News
-- Keywords: Germany Skilled Worker Visa, BEOE, Pakistani workers, German embassy, work permit, overseas employment | hashtags: #GermanyVisa #SkilledWorker #OverseasPakistanis #JobsInGermany
-- Scheduled: Fri 18 Dec, 03:00 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5
+- Supporting coverage: Dawn
+- Keywords: Bugti Balochistan development, Sarfraz Bugti, Balochistan uplift, remote areas development, Balochistan government | hashtags: #Balochistan #SarfrazBugti #BalochistanUplift #PakistanNews
+- Scheduled: Fri 18 Dec, 06:37 AM PKT
 - Caption:
 ```
-Pakistan's Bureau of Emigration has released a five-stage guide detailing eligibility and application steps for Germany's Skilled Worker Visa program.
+Balochistan Chief Minister Sarfraz Bugti has vowed to prioritize development and public welfare across the province's far-flung districts.
 
-The Bureau of Emigration and Overseas Employment issued a step-by-step guide for Pakistani nationals seeking Germany's Skilled Worker Visa. Key requirements include recognized educational credentials, a local job offer meeting a €55,770 annual salary threshold for 2026, and a €75 application fee.
+Balochistan Chief Minister Sarfraz Bugti reaffirmed his provincial government's commitment to expediting infrastructure and socioeconomic uplift in Balochistan's neglected and remote regions to improve basic amenities.
 
-بیورو آف امیگریشن نے پاکستانیوں کے لیے جرمنی کے اسکلڈ ورکر ویزا کی رہنمائی جاری کر دی۔ امیدواروں کے لیے تسلیم شدہ ڈگری، جرمنی سے ملازمت کی پیشکش اور 2026 کے لیے سالانہ 55,770 یورو تنخواہ کی حد مقرر ہے۔
+وزیر اعلیٰ بلوچستان سرفراز بگٹی نے صوبے کے پسماندہ اور دور دراز علاقوں کی ترقی اور بنیادی سہولیات کی فراہمی کے لیے جامع اقدامات کرنے کا عزم ظاہر کیا ہے۔
 
-First reported by ARY News
+First reported by Dawn
 
-#GermanyVisa #SkilledWorker #OverseasPakistanis #JobsInGermany
+#Balochistan #SarfrazBugti #BalochistanUplift #PakistanNews
 ```
 
-### The Express Tribune Examines Deepening Crisis of Child Nutrition in Pakistan  [NORMAL]
-- Poster: پاکستان میں بچوں کی غذائی قلت کا سنگین مسئلہ زیر بحث / Analysis Highlights Pakistan's Severe Child Malnutrition Crisis | category health
-- Alternative headline: Child Malnutrition Challenges Highlighted in Latest National Analysis
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cb19kQ1JwQmxiTmZ1QkQ1Z2k2UWpUdTdaNmdGMkNtSmJDbFAwbnVxWEdKYk5WNU1VbncyZXpyWkFxR2pQdzQ5bHAzYW51eVR6enoyLVJxdHlscTgyQUV1UWluWjVOY19CYjRncnJfMHlrWUZ0cEtyTNIBgAFBVV95cUxPbDBnLWJTWUdLVUxwUzR1WEtJQlFoVXBYaUQxSlBWZjVaanZJNmlWVzVGUjd1SjV3c2Q2SWxnSE9fSGFrT21KaV9FaTdpTU9pa2RLT1g4RzlNcFE1R1FOSFhtdUwzeklqNVU0YUFwdHlaMjNuUjlVdzU4MHN5WTlFMw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: child nutrition crisis, malnutrition, child health, Pakistan healthcare, food security, public health | hashtags: #ChildNutrition #Malnutrition #PakistanHealth #PublicHealth
-- Scheduled: Fri 18 Dec, 03:10 AM PKT
-- Caption:
-```
-Child malnutrition remains a critical public health emergency across Pakistan, demanding systemic intervention and targeted social welfare programs.
-
-The Express Tribune reported on Pakistan's enduring child nutrition crisis. The piece underscores the urgent need to address widespread malnutrition, stunting, and food insecurity affecting children across vulnerable populations nationwide through comprehensive policy intervention.
-
-دی ایکسپریس ٹریبیون نے پاکستان میں بچوں کی غذائی قلت اور غذائی عدم تحفظ کے بحران پر روشنی ڈالی ہے، جس میں بچوں کی صحت اور خوراک کے تحفظ کے لیے فوری اقدامات کی ضرورت پر زور دیا گیا ہے۔
-
-First reported by The Express Tribune
-
-#ChildNutrition #Malnutrition #PakistanHealth #PublicHealth
-```
-
-- Indian outlets blocked this run: 7 items
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -305,7 +303,6 @@ First reported by The Express Tribune
 - [published] promo | [YouTube] KHAWAJA ASIF WARNS OF DISASTER! GANDAPUR’S MOHSIN NAQVI CLAI | Tue 15 Dec, 04:24 PM PKT
 - [published] normal | Two killed and three injured in Khairpur police station explosion | Tue 15 Dec, 04:24 PM PKT
 - [published] promo | [YouTube] PAKISTAN TV’S RS2.83 BILLION SCANDAL! ADIL SHAHZEB EXPOSED | | Wed 16 Dec, 11:08 PM PKT
-- [queued] promo | [YouTube] PAKISTAN’S POLITICAL THEATRE: FALL OF DHAKA, PTI’S IDENTITY  | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
@@ -313,22 +310,23 @@ First reported by The Express Tribune
 - [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
 - [queued] promo | [YouTube] SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING | Thu 17 Dec, 10:15 PM PKT
 - [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
-- [queued] normal | House overrides Trump's veto on Epstein Files Act | Thu 17 Dec, 10:25 PM PKT
-- [queued] normal | UK PM Burnham unveils sweeping 10-year plan to reshape Britain | Thu 17 Dec, 10:35 PM PKT
-- [queued] normal | US Air Force officer receives first conscientious objector discharge a | Thu 17 Dec, 10:45 PM PKT
-- [queued] normal | Iran’s economy contracts by 10.8pc amid ongoing war with US | Thu 17 Dec, 10:55 PM PKT
-- [queued] normal | FCC suspends ECP schedule for local govt polls in 21 Punjab districts | Thu 17 Dec, 11:05 PM PKT
 - [queued] promo | [YouTube] HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MO | Fri 18 Dec, 02:20 AM PKT
-- [queued] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
+- [published] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
 - [queued] normal | The Express Tribune Releases Karachi E-Paper Edition for December 18,  | Fri 18 Dec, 02:30 AM PKT
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
 - [queued] normal | Pakistan Welcomes Chinese Proposal to Build Tech-Driven Smart Agricult | Fri 18 Dec, 02:50 AM PKT
 - [queued] normal | BEOE Issues Complete Guide for Germany Skilled Worker Visa Applicants  | Fri 18 Dec, 03:00 AM PKT
 - [queued] normal | The Express Tribune Examines Deepening Crisis of Child Nutrition in Pa | Fri 18 Dec, 03:10 AM PKT
+- [queued] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
+- [queued] normal | SAPM Huzaifa Rehman Steps Down Over Controversy Surrounding Recent Pod | Fri 18 Dec, 05:57 AM PKT
+- [queued] normal | Four Key Reasons Behind Donald Trump's Veto of the Epstein Transparenc | Fri 18 Dec, 06:07 AM PKT
+- [queued] normal | Pakistan Stands Ready to Offer More Aid to Maldives, Prime Minister Af | Fri 18 Dec, 06:17 AM PKT
+- [queued] normal | UN General Assembly Backs Pakistan-Sponsored Resolution on Universal R | Fri 18 Dec, 06:27 AM PKT
+- [queued] normal | Balochistan Chief Minister Bugti Pledges Comprehensive Uplift in Remot | Fri 18 Dec, 06:37 AM PKT
 
 ## Publishing this run
-- Published 'PTI moves NA seeking 'proof of life' for detained KP leaders'.
+- Published 'Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sports Venue Intact'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 6637 | output tokens: 4295
+- Calls: 1 | prompt tokens: 6580 | output tokens: 5260
 - Errors: 0
