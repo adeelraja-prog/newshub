@@ -274380,7 +274380,1359 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "13183e20cb4175a56b6b5e96",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:07:17+00:00",
+      "last_update": "2026-12-18T11:04:43+00:00",
+      "event": "Pemra directs TV channels to refrain from using AI-generated images, videos of Quaid-i-Azam",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azam",
+        "channels",
+        "dawn",
+        "directs",
+        "from",
+        "generated",
+        "images",
+        "pemra",
+        "quaid",
+        "refrain",
+        "using",
+        "videos"
+      ],
+      "source_excerpt": "Pemra directs TV channels to refrain from using AI-generated images, videos of Quaid-i-Azam Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5",
+          "published_at": "2026-12-18T09:07:17+00:00"
+        },
+        {
+          "name": "PhoneWorld",
+          "url": "https://www.phoneworld.com.pk/pemra-bans-ai-generated-images-and-videos-of-quaid-e-azam-on-tv-heres-why/",
+          "published_at": "2026-12-18T09:39:43+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/pemra-ai-generated-images-quaid-e-azam-jinnah/",
+          "published_at": "2026-12-18T09:52:32+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2pjZzRnLTk4WFFTS3VCVFFqcXNKTXZZdHZPRHlBX3FfcDFPNlNWV1JkenNyTHpLanBLMnFMQUxzbXpjZ3F3MWo0Y0M5RHBIdTViUHBmalFKaERhT1N1NEhmcGlQSldQTEVBZG5zX19iRjdMdEh4aGY4SldYamNkYlRkVlByZ1l3NmxVZ2gwSzE0TlZkOGhkZFhWYkdoU3ZEZzQxUUlYMkJlaFp0Mkt6QnlRONIBuwFBVV95cUxNeDJWR2RkQ2syWl9VTmJlckVmRU91ei00cHp4cFNnVjVsN1JUWFY0RmRxV09Zcms0MUI2SDBnbWM3LTdEaXdsM2xxWHJBc3AzTjJMeWdLTld0cjJqYUFYZ2I5aDNTRC1ianVVWTZPNUFtQ1FJc2N6N2RYbDZvWW5YTEl3M0lZb1dWdzRIb0N5OWlReThfUEpsaVpBV3h0NWQ4dUFSM3k2Q0NQUXBMZC1wWFNnMUdMZkdVYlBn?oc=5",
+          "published_at": "2026-12-18T10:03:51+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052115/pemra-directs-tv-channels-to-refrain-from-using-ai-generated-images-videos-of-quaid-i-azam",
+          "published_at": "2026-12-18T10:43:40+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/govt-bans-ai-generated-images-of-quaid-e-azam-on-tv/",
+          "published_at": "2026-12-18T11:04:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "75e2ad12b94562e76e5c725c",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:43:17+00:00",
+      "last_update": "2026-12-18T11:16:55+00:00",
+      "event": "South Africa cricket board breaks silence on Marco Jansen’s PSL NOC",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "board",
+        "breaks",
+        "cricket",
+        "jansen",
+        "marco",
+        "noc",
+        "psl",
+        "samaa",
+        "silence",
+        "south"
+      ],
+      "source_excerpt": "South Africa cricket board breaks silence on Marco Jansen’s PSL NOC samaa tv",
+      "sources": [
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/cricket-south-africa-issues-statement-on-reports-of-marco-jansens-psl-move/",
+          "published_at": "2026-12-18T10:43:17+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5",
+          "published_at": "2026-12-18T10:44:16+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXJWVmZnWkJuUmVWMnFpZXFra3lpOVBwQVNoNi13R21aRlQzZGh4MnZCSUJ6Mjh0MG1kYld4a2RMS18zVzVQR1dVYmxmVGVqVENCX2hOa3ZNTmFYLWlnbUd4Z2ZvWUhPSUdqMERCT0F3MEVNUnpkQzV0Y01ERXcyNnRoRVpMaGlmYUJjT1FGZlh1MEVfM0RSUDFycEZ1OWhQa1JOcnRZZGpWcEx6VHFVa1B1RjA3RU5OYzNUdUZ0Zw?oc=5",
+          "published_at": "2026-12-18T10:47:57+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052130/cricket-south-africa-denies-blocking-marco-jansens-psl-move-says-no-noc-request-received",
+          "published_at": "2026-12-18T10:53:28+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/cricket-south-africa-breaks-silence-on-marco-jansens-psl-noc-controversy/",
+          "published_at": "2026-12-18T11:16:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e4a0552da2ecb3dbb544cdf7",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:08:09+00:00",
+      "last_update": "2026-12-18T11:14:50+00:00",
+      "event": "CDF Munir praises security forces’ readiness, coordination during Karachi visit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cdf",
+        "coordination",
+        "dawn",
+        "during",
+        "forces",
+        "karachi",
+        "munir",
+        "praises",
+        "readiness",
+        "security",
+        "visit"
+      ],
+      "source_excerpt": "CDF Munir praises security forces’ readiness, coordination during Karachi visit Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5",
+          "published_at": "2026-12-18T11:08:09+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052127/cdf-munir-commends-readiness-coordination-among-armed-forces-law-enforcement-agencies-during-karachi-visit",
+          "published_at": "2026-12-18T11:14:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "edb619bbc165267fac2b35ec",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:19:00+00:00",
+      "last_update": "2026-12-18T09:19:00+00:00",
+      "event": "Cabinet approves Rs5 million compensation for families of terrorism victims",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "approval",
+        "approves",
+        "attack",
+        "cabinet",
+        "compensation",
+        "completed",
+        "damaged",
+        "directives",
+        "facility",
+        "families",
+        "following",
+        "for",
+        "framework",
+        "gathered",
+        "gives",
+        "image",
+        "kohat",
+        "million",
+        "mosque",
+        "payments",
+        "people",
+        "police",
+        "policy",
+        "representational",
+        "reuters",
+        "rs5",
+        "september",
+        "shehbaz",
+        "six",
+        "special",
+        "suicide",
+        "terrorism",
+        "victims",
+        "within"
+      ],
+      "source_excerpt": "Representational image of people gathered at a damaged mosque following a suicide attack at a police facility in Kohat, September 18, 2026. — Reuters PM Shehbaz gives special directives for policy framework approval.Compensation payments to be completed within six...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695562-cabinet-approves-rs5m-compensation-for-families-of-terrorism-victims",
+          "published_at": "2026-12-18T09:19:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVk50dEZqNnpoaVBYQ215ZE1CcmhfQ1lYb0hTb0pOOFRBQ1Bod2VIT2FJSld1WHUyeS16WTJpY0pwZkM3S2Y3NzdtY2JLRkRad2JPMXFzMW9jcUtUaDd0bXUxN0tGTHpjSm8wTm1QMmdpcGk3VlIwak9saGg2WFpMUFVCclVXWk9TM0lMdmhTNWFLcF9ISm5nWUItUHJUbVdCWXlj?oc=5",
+          "published_at": "2026-12-18T09:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695562-cabinet-approves-rs5m-compensation-for-families-of-terrorism-victims",
+        "publisher_url": "https://www.geo.tv/latest/695562-cabinet-approves-rs5m-compensation-for-families-of-terrorism-victims",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7b437b03868d9fcffa47dfa",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:12:58+00:00",
+      "last_update": "2026-12-18T11:15:53+00:00",
+      "event": "کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزمان گرفتار",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "الاقوامی",
+        "انویسٹی",
+        "ایجنسی",
+        "بین",
+        "خواتین",
+        "ذریعے",
+        "ذہانت",
+        "سائبر",
+        "سمیت",
+        "فائل",
+        "فراڈ",
+        "فوٹونیشنل",
+        "مالیاتی",
+        "مصنوعی",
+        "ملزمان",
+        "ملوث",
+        "میں",
+        "کرائم",
+        "کراچی",
+        "گرفتار",
+        "گیشن"
+      ],
+      "source_excerpt": "— فائل فوٹونیشنل سائبر کرائم انویسٹی گیشن ایجنسی کراچی نے مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 2 خواتین سمیت 5...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643093",
+          "published_at": "2026-12-18T10:12:58+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5049856",
+          "published_at": "2026-12-18T11:15:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643093",
+        "publisher_url": "https://jang.com.pk/news/1643093",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b7d57e4e0122b4ef7a561d2",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:56:25+00:00",
+      "last_update": "2026-12-18T10:56:25+00:00",
+      "event": "Pakistan’s weekly inflation falls 0.67%, annual rate at 8.78%",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "annual",
+        "falls",
+        "inflation",
+        "pakistan",
+        "rate",
+        "samaa",
+        "weekly"
+      ],
+      "source_excerpt": "Pakistan’s weekly inflation falls 0.67%, annual rate at 8.78% samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVU5dUFKWFdoRVdnQXlDYm5Oc2hpeUt6M05fNTRhZ2FqeUk0RHluemNIY1hXaXJCZkVHS0I3d3ZWOVlQUmpsTDdQQWg4b0QzRkE0NWNaRWlnREJkU2hkM1NJZ1VZWkNVQU5oT3o2SlpnU3RUcW03d3pkVzNWQ2I3ejVfWjR1MUV3ZF9SWHlwRkRPaHVM?oc=5",
+          "published_at": "2026-12-18T10:56:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVU5dUFKWFdoRVdnQXlDYm5Oc2hpeUt6M05fNTRhZ2FqeUk0RHluemNIY1hXaXJCZkVHS0I3d3ZWOVlQUmpsTDdQQWg4b0QzRkE0NWNaRWlnREJkU2hkM1NJZ1VZWkNVQU5oT3o2SlpnU3RUcW03d3pkVzNWQ2I3ejVfWjR1MUV3ZF9SWHlwRkRPaHVM?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23d35c79a423ca45e1a8f2cf",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:24:03+00:00",
+      "last_update": "2026-12-18T10:44:15+00:00",
+      "event": "Punjani singer Guru Randhawa’s home targeted in firing incident",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "firing",
+        "guru",
+        "home",
+        "incident",
+        "punjani",
+        "randhawa",
+        "samaa",
+        "singer",
+        "targeted"
+      ],
+      "source_excerpt": "Punjani singer Guru Randhawa’s home targeted in firing incident samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1FxNDRRWHUtbDFXckhXWl9ZdWZDSkVmMDBGSEs5Mi0weDQ3MG9tMk5teVBTVWVnM25UV3pRS3ZWQ1A1OC1oVEVPTGdaSFZfa01PTmFvNkNKUVg1dDdIS0JYck5saS13Rkp3Z0h3S1JNSE14SXlGWGZmUUJpR2lmVk9meVR3eVRlaHJXZ1Z5V01UOTl3eWZMR2lFUQ?oc=5",
+          "published_at": "2026-12-18T10:24:03+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpta0NCMnl6MVc1UWxIZWJPVGp1MzVoMEItbTRfWDV4TFNlempmRmV5amU0WXRKTXIzOXhBZ0dUbEJlZGVnazVnQ3FJbEE5eHpZLU1FbFJMRXRsWl9UbzBKRVQ3djdoZVVnM0NQbEMxX1F2d21jdkg1dFc5YUxNV01qYndBai1VUGp1TVJnUWVGNHprcmR2aGJUcw?oc=5",
+          "published_at": "2026-12-18T10:44:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1FxNDRRWHUtbDFXckhXWl9ZdWZDSkVmMDBGSEs5Mi0weDQ3MG9tMk5teVBTVWVnM25UV3pRS3ZWQ1A1OC1oVEVPTGdaSFZfa01PTmFvNkNKUVg1dDdIS0JYck5saS13Rkp3Z0h3S1JNSE14SXlGWGZmUUJpR2lmVk9meVR3eVRlaHJXZ1Z5V01UOTl3eWZMR2lFUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "32c5187be4e35aa40004504a",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:39:23+00:00",
+      "last_update": "2026-12-18T10:39:23+00:00",
+      "event": "Peshawar gears up to host three South Asian Games events",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asian",
+        "events",
+        "express",
+        "games",
+        "gears",
+        "host",
+        "peshawar",
+        "south",
+        "the",
+        "three",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar gears up to host three South Asian Games events The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmtUOVUzWEphZ2FlYVJ1ZTU1am1KYTJQYkV6dE1JQi1PZXp1ZnJxUFNBZlM5ZzlXbUMwcWNDZnVZVmd0UDRoUFEyS2xtUVdiM2g5cnpqcEc4cUl4bmFVdTY0eVhsY2lYOE9zZ1BwNVNHYjZjT0VianNHaHBoUlQxMEtESjZmcEVfVFZxalYwb3V1czR5LTV0MtIBoAFBVV95cUxPVFVpMnZscDZ3a3c0VFE3cVpjUmdzX0xDNWxLMDNjdHVZUXVWX2NVZXZpeDliQmk3dmlZcU8xS1lxSUpKQ1V6OFN5SGZiZENqX2l4REJydUJsbVlaY3N4YVI0ZGJMQlYtLWR2UHNXLWNndXJ3VTktWTBsXy10M3BULVZnQ25pYXpqWF9iNGVrZ1dfVmV4V2VRNktjSGlhQmhN?oc=5",
+          "published_at": "2026-12-18T10:39:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmtUOVUzWEphZ2FlYVJ1ZTU1am1KYTJQYkV6dE1JQi1PZXp1ZnJxUFNBZlM5ZzlXbUMwcWNDZnVZVmd0UDRoUFEyS2xtUVdiM2g5cnpqcEc4cUl4bmFVdTY0eVhsY2lYOE9zZ1BwNVNHYjZjT0VianNHaHBoUlQxMEtESjZmcEVfVFZxalYwb3V1czR5LTV0MtIBoAFBVV95cUxPVFVpMnZscDZ3a3c0VFE3cVpjUmdzX0xDNWxLMDNjdHVZUXVWX2NVZXZpeDliQmk3dmlZcU8xS1lxSUpKQ1V6OFN5SGZiZENqX2l4REJydUJsbVlaY3N4YVI0ZGJMQlYtLWR2UHNXLWNndXJ3VTktWTBsXy10M3BULVZnQ25pYXpqWF9iNGVrZ1dfVmV4V2VRNktjSGlhQmhN?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3add39cc5dfe39f90b57e386",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:02:57+00:00",
+      "last_update": "2026-12-18T11:02:57+00:00",
+      "event": "Field Marshal Asim Munir's Important Visit to Sindh! Major Developments in Karachi | Breaking News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asim",
+        "breaking",
+        "developments",
+        "dunya",
+        "field",
+        "important",
+        "karachi",
+        "major",
+        "marshal",
+        "munir",
+        "news",
+        "sindh",
+        "visit"
+      ],
+      "source_excerpt": "Field Marshal Asim Munir's Important Visit to Sindh! Major Developments in Karachi | Breaking News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcng2TVdoQmVGZktHZzhVWFRoQW9KdXY5WVYzU2stMFVybHNqeG44M040aWdudkFvOFEzeU9XWHY3a1MxRVJNZGVXNVc1R0o0ejZxeUl0ZXpXdDk3dDdQdFQ4YnhSMU96Yk9tRTFvWUZKb3d6Z0tjYWNMRnBZbEFhVTRCc2lFMGFRU1NpeU1YQ3k1QWlXX0hZZ0JkVnFHTF9wWVpXRnhPUGQyR2pGSHoxSkw3QzZ0Rk9SbTJjVWZGVGtkdGR2c3E2X25XNkZ5S0ZFMThDeVBGWTc1c01NeFNENi1jWl9aVEx1?oc=5",
+          "published_at": "2026-12-18T11:02:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcng2TVdoQmVGZktHZzhVWFRoQW9KdXY5WVYzU2stMFVybHNqeG44M040aWdudkFvOFEzeU9XWHY3a1MxRVJNZGVXNVc1R0o0ejZxeUl0ZXpXdDk3dDdQdFQ4YnhSMU96Yk9tRTFvWUZKb3d6Z0tjYWNMRnBZbEFhVTRCc2lFMGFRU1NpeU1YQ3k1QWlXX0hZZ0JkVnFHTF9wWVpXRnhPUGQyR2pGSHoxSkw3QzZ0Rk9SbTJjVWZGVGtkdGR2c3E2X25XNkZ5S0ZFMThDeVBGWTc1c01NeFNENi1jWl9aVEx1?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a990138939e879001cca3684",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:59:56+00:00",
+      "last_update": "2026-12-18T11:59:56+00:00",
+      "event": "KP Assembly to be restored after governor’s rule, but not PTI government: minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "after",
+        "assembly",
+        "but",
+        "centre",
+        "chaudhry",
+        "end",
+        "fazal",
+        "for",
+        "friday",
+        "government",
+        "governor",
+        "imposed",
+        "initial",
+        "khyber",
+        "minister",
+        "month",
+        "not",
+        "oct",
+        "pakhtunkhwa",
+        "parliamentary",
+        "period",
+        "province",
+        "provincial",
+        "pti",
+        "restored",
+        "rule",
+        "said",
+        "tariq",
+        "the",
+        "two",
+        "will"
+      ],
+      "source_excerpt": "Parliamentary Affairs Minister Tariq Fazal Chaudhry on Friday said the Khyber Pakhtunkhwa Assembly will be restored at the end of the governor’s rule in the province, but not the PTI’s provincial government. The Centre imposed governor’s rule in the province on Oct 11 for an initial two-month period",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
+          "published_at": "2026-12-18T11:59:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
+        "publisher_url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77fee304d1668207834223a8",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:54:07+00:00",
+      "last_update": "2026-12-18T11:54:07+00:00",
+      "event": "Pakistan directs ports to develop plan for productive land use",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "develop",
+        "directs",
+        "for",
+        "land",
+        "pakistan",
+        "plan",
+        "ports",
+        "productive",
+        "use"
+      ],
+      "source_excerpt": "Pakistan directs ports to develop plan for productive land use",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-directs-ports-to-develop-plan-for-productive-land-use",
+          "published_at": "2026-12-18T11:54:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-directs-ports-to-develop-plan-for-productive-land-use",
+        "publisher_url": "https://arynews.tv/pakistan-directs-ports-to-develop-plan-for-productive-land-use",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "461a663f21987f8d92e0516e",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:38:22+00:00",
+      "last_update": "2026-12-18T10:38:22+00:00",
+      "event": "Is Pakistan’s petrol relief scheme ending?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ending",
+        "pakistan",
+        "petrol",
+        "relief",
+        "scheme"
+      ],
+      "source_excerpt": "Is Pakistan’s petrol relief scheme ending?",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/is-pakistans-petrol-relief-scheme-ending",
+          "published_at": "2026-12-18T10:38:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/is-pakistans-petrol-relief-scheme-ending",
+        "publisher_url": "https://arynews.tv/is-pakistans-petrol-relief-scheme-ending",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1959302f9b774a4d840b4f71",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:32:57+00:00",
+      "last_update": "2026-12-18T10:32:57+00:00",
+      "event": "Major Crackdown Across Punjab! Police Launch Raids in Multiple Areas | Breaking News | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "areas",
+        "breaking",
+        "crackdown",
+        "dunya",
+        "launch",
+        "major",
+        "multiple",
+        "news",
+        "police",
+        "punjab",
+        "raids"
+      ],
+      "source_excerpt": "Major Crackdown Across Punjab! Police Launch Raids in Multiple Areas | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaDhjNDFjTFpzeWJ2N2VHRUxtOFlqeHBHN2xTM2JYZ19nT3NFSE94NExKYWpmWkd2UUFiMG1UUmlsQXo3dzJ1LUx4cGl4N3MyT242WFp2enR3WDBvbGM2S0VQcm9BQ3d0bjh0bml2bFlKYWVCTXZ1Mm5tV0E0bXdxRnNRSU1rci1KclFIOFB6dGhScEIySkp4ZG8zQ0lnOFZTQTJ2djhyVmxlRU54NmQ4N01Jb0VoU2NhOGNoRUVqT1hCVjd3Mmxtd0dSSVZ6TVRvUFZzUVRFeks2dHNrbU5oSlBxZkJ3UQ?oc=5",
+          "published_at": "2026-12-18T10:32:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaDhjNDFjTFpzeWJ2N2VHRUxtOFlqeHBHN2xTM2JYZ19nT3NFSE94NExKYWpmWkd2UUFiMG1UUmlsQXo3dzJ1LUx4cGl4N3MyT242WFp2enR3WDBvbGM2S0VQcm9BQ3d0bjh0bml2bFlKYWVCTXZ1Mm5tV0E0bXdxRnNRSU1rci1KclFIOFB6dGhScEIySkp4ZG8zQ0lnOFZTQTJ2djhyVmxlRU54NmQ4N01Jb0VoU2NhOGNoRUVqT1hCVjd3Mmxtd0dSSVZ6TVRvUFZzUVRFeks2dHNrbU5oSlBxZkJ3UQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9da12f478eeda1664ba47f95",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:56:28+00:00",
+      "last_update": "2026-12-18T09:56:28+00:00",
+      "event": "Pakistan reports 1,620 deaths on highways, motorways in 3 years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "620",
+        "deaths",
+        "highways",
+        "motorways",
+        "pakistan",
+        "reports",
+        "samaa",
+        "years"
+      ],
+      "source_excerpt": "Pakistan reports 1,620 deaths on highways, motorways in 3 years samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUhqNmN6NXZ2QXRKUWZqT09IcS1SZ0Ruems5UERCQjBfRkxvQWlBdDNEbUJrN2kwLUZIcjRWZWJLOTVJWFg0dEZheGJSU3NiR0xYeGl4UG1pWmxHUHB2YkhLRWxBaW1GT21TeTgtTHE3SWxvN2gzVWo2RVF0NVZ4T2JnbjVuSFAtakdVVkhCOUlLeW9LRnpCY1dn?oc=5",
+          "published_at": "2026-12-18T09:56:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUhqNmN6NXZ2QXRKUWZqT09IcS1SZ0Ruems5UERCQjBfRkxvQWlBdDNEbUJrN2kwLUZIcjRWZWJLOTVJWFg0dEZheGJSU3NiR0xYeGl4UG1pWmxHUHB2YkhLRWxBaW1GT21TeTgtTHE3SWxvN2gzVWo2RVF0NVZ4T2JnbjVuSFAtakdVVkhCOUlLeW9LRnpCY1dn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f2239848082acef8e729c70",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:56:15+00:00",
+      "last_update": "2026-12-18T09:56:15+00:00",
+      "event": "Pakistan crash out of Under-19 Asia Cup after Sri Lanka defeat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "asia",
+        "crash",
+        "cup",
+        "defeat",
+        "express",
+        "lanka",
+        "out",
+        "pakistan",
+        "sri",
+        "the",
+        "tribune",
+        "under"
+      ],
+      "source_excerpt": "Pakistan crash out of Under-19 Asia Cup after Sri Lanka defeat The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZlcVloQUdzajF6X1daVDdFaTlKNXFzTGRUOWZxOEV1QksxS2tGQ1MwX3NBM0NzeWtXT01RdW4tNGdJNFdLckV5UktBU2dMVndXa1ZZbVE3NTZReEIxZUJ1MG8yX3UxZVp0V1ZTcERPTHhSU1JTNkZPV19GUGE0LVJPdnQtb3NjSVVFTktTamM4TGF5ZzRQbGFZZlR4S2xR0gGoAUFVX3lxTE1mWmExZGxKcHc2QzNVTktkSWpWSHBpY01TbV9hRU5IcDY5UC1hTXh0c3hCNkYwVGViWWNwdkxnRDRaYkpKQjUyVTY1QmVWSWlRMjY2c21XWUNUSFJ0RmxjMi1rTWxIdVpTMlZxZ1BDNzNoamM4TGlDUzJxd2xBek9YbWk2ekZJZnFuSTdBSzRBZktnWUNmMjB2alIzM1RZemZWN3UxZXZaMQ?oc=5",
+          "published_at": "2026-12-18T09:56:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZlcVloQUdzajF6X1daVDdFaTlKNXFzTGRUOWZxOEV1QksxS2tGQ1MwX3NBM0NzeWtXT01RdW4tNGdJNFdLckV5UktBU2dMVndXa1ZZbVE3NTZReEIxZUJ1MG8yX3UxZVp0V1ZTcERPTHhSU1JTNkZPV19GUGE0LVJPdnQtb3NjSVVFTktTamM4TGF5ZzRQbGFZZlR4S2xR0gGoAUFVX3lxTE1mWmExZGxKcHc2QzNVTktkSWpWSHBpY01TbV9hRU5IcDY5UC1hTXh0c3hCNkYwVGViWWNwdkxnRDRaYkpKQjUyVTY1QmVWSWlRMjY2c21XWUNUSFJ0RmxjMi1rTWxIdVpTMlZxZ1BDNzNoamM4TGlDUzJxd2xBek9YbWk2ekZJZnFuSTdBSzRBZktnWUNmMjB2alIzM1RZemZWN3UxZXZaMQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d2111c86c1534e66b41a35f1",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:56:12+00:00",
+      "last_update": "2026-12-18T09:56:12+00:00",
+      "event": "Khyber Pakhtunkhwa decides to change school uniforms for female students",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "change",
+        "decides",
+        "female",
+        "for",
+        "khyber",
+        "pakhtunkhwa",
+        "school",
+        "students",
+        "uniforms"
+      ],
+      "source_excerpt": "Khyber Pakhtunkhwa decides to change school uniforms for female students",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/school-uniforms-for-female-students-to-change-in-kp",
+          "published_at": "2026-12-18T09:56:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/school-uniforms-for-female-students-to-change-in-kp",
+        "publisher_url": "https://arynews.tv/school-uniforms-for-female-students-to-change-in-kp",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba15e8564516e88af18a449f",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:45:00+00:00",
+      "last_update": "2026-12-18T09:45:00+00:00",
+      "event": "Pakistan launches first Internet of Things network in Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "first",
+        "internet",
+        "islamabad",
+        "launches",
+        "network",
+        "pakistan",
+        "the",
+        "things",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan launches first Internet of Things network in Islamabad The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcURJcDcxMmZyWFg1RW5xS01kVTdSSHlfSk5TcTQwamItX1FyMWJSMWtEWm9PRzVuSl93ZGhlcXhURzFiNXBfODV6MVJUNzZyQU5WUEkxdGdUSkNHUjJYQlRlT3lLc0lvOVdIeVVDVWZnYS1XRVp4dzhrV0pIMmhUeUprR28ya0gwNktGLW9DT2dKc29EWERJSFRzcmZTaUJDX2c?oc=5",
+          "published_at": "2026-12-18T09:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcURJcDcxMmZyWFg1RW5xS01kVTdSSHlfSk5TcTQwamItX1FyMWJSMWtEWm9PRzVuSl93ZGhlcXhURzFiNXBfODV6MVJUNzZyQU5WUEkxdGdUSkNHUjJYQlRlT3lLc0lvOVdIeVVDVWZnYS1XRVp4dzhrV0pIMmhUeUprR28ya0gwNktGLW9DT2dKc29EWERJSFRzcmZTaUJDX2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6de3b77cad3e5a88ddaea64a",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:38:00+00:00",
+      "last_update": "2026-12-18T09:38:00+00:00",
+      "event": "Sri Lanka knock Pakistan out to book place in U19 Women's Asia T20 Cup final",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "academy",
+        "acc",
+        "against",
+        "asia",
+        "between",
+        "book",
+        "cricketers",
+        "cup",
+        "december",
+        "dubai",
+        "during",
+        "final",
+        "first",
+        "ground",
+        "icc",
+        "knock",
+        "lanka",
+        "out",
+        "over",
+        "pakistan",
+        "place",
+        "run",
+        "secured",
+        "semi",
+        "six",
+        "sri",
+        "t20",
+        "the",
+        "u19",
+        "victory",
+        "wicket",
+        "wickets",
+        "women"
+      ],
+      "source_excerpt": "Sri Lanka Women's U19 cricketers run between the wickets during the first semi-final of the ACC Women's U19 Asia T20 Cup 2026 against Pakistan at the ICC Academy Ground No 2 in Dubai on December 18, 2026. — ACC DUBAI: Sri Lanka secured a six-wicket victory over Pakistan in the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695568-sri-lanka-knock-pakistan-out-to-book-place-in-u19-womens-asia-t20-cup-final",
+          "published_at": "2026-12-18T09:38:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUVQVi1nRzFSYUNzRmU0TmFzd1p0MkNiaWpiUjE5UUFuUTNpUmsyV09CaWZKc0Z2cGxXeFlvbmNaX0lvSThaV2RjX3Fzb0dtS2hnTTJNUXR4MWJzSU5KcFpEYTBwUmpJREtTaFhrNHU5SGczd1EzbjZqZEdSbGMwbURGRE9ZRkItVHhCQWlzQmpkWnNkYkZ6QUs2cVJ3bU1vRVVreFY2dHdYYnk5?oc=5",
+          "published_at": "2026-12-18T09:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695568-sri-lanka-knock-pakistan-out-to-book-place-in-u19-womens-asia-t20-cup-final",
+        "publisher_url": "https://www.geo.tv/latest/695568-sri-lanka-knock-pakistan-out-to-book-place-in-u19-womens-asia-t20-cup-final",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2229021c7773730f6cf49f4c",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:37:41+00:00",
+      "last_update": "2026-12-18T09:37:41+00:00",
+      "event": "PM Shehbaz Sharif directs banks to expand SME loans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "banks",
+        "directs",
+        "expand",
+        "loans",
+        "sharif",
+        "shehbaz",
+        "sme"
+      ],
+      "source_excerpt": "PM Shehbaz Sharif directs banks to expand SME loans",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/shehbaz-sharif-directs-banks-to-expand-sme-loans",
+          "published_at": "2026-12-18T09:37:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/shehbaz-sharif-directs-banks-to-expand-sme-loans",
+        "publisher_url": "https://arynews.tv/shehbaz-sharif-directs-banks-to-expand-sme-loans",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b18d278e1b46c120f6b405d",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:34:40+00:00",
+      "last_update": "2026-12-18T09:34:40+00:00",
+      "event": "Pakistan progresses in women's access to mobile phones, internet",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "internet",
+        "mobile",
+        "pakistan",
+        "phones",
+        "progresses",
+        "samaa",
+        "women"
+      ],
+      "source_excerpt": "Pakistan progresses in women's access to mobile phones, internet samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnpBMlRzOFZ0NFUxU1pyanZraEpSa2pPanJ2RUktY25fZVJIQnQxUDZpUWxSdmE2OFpUdmdpLS0xVzJPSkNPcWJxZU9qZTd2ZXVpSHFEOUVSeGF2NlR6aG5HUTlVbTg2RHJaeHZHVnlDMWVILTBUeDZpZDMwSkJ6LXRFRVpwQ0prZTd6QXA3MjJNQ0c0dEVXbXh0bw?oc=5",
+          "published_at": "2026-12-18T09:34:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnpBMlRzOFZ0NFUxU1pyanZraEpSa2pPanJ2RUktY25fZVJIQnQxUDZpUWxSdmE2OFpUdmdpLS0xVzJPSkNPcWJxZU9qZTd2ZXVpSHFEOUVSeGF2NlR6aG5HUTlVbTg2RHJaeHZHVnlDMWVILTBUeDZpZDMwSkJ6LXRFRVpwQ0prZTd6QXA3MjJNQ0c0dEVXbXh0bw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4629e034b519d85b57558130",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T09:14:40+00:00",
+      "last_update": "2026-12-18T09:14:40+00:00",
+      "event": "PM Shehbaz sets Rs2,000bn SME loan target by June 2028",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000bn",
+        "2028",
+        "june",
+        "loan",
+        "rs2",
+        "samaa",
+        "sets",
+        "shehbaz",
+        "sme",
+        "target"
+      ],
+      "source_excerpt": "PM Shehbaz sets Rs2,000bn SME loan target by June 2028 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTQ0dHhuWm1IOFVHWmZCWUt5WmhENTRRV0xzQ3VYdzYxRzRVZUc1Vk1Mc2VaVjIxUm9na015MHRKUC1vYV9ZZTdJT2t2QTg1Rllta1lSU2FyaXZ2UWQ2cXlQMEpEOVlnUmYxY1NlbFZOb3E4NWFaSGFRaUU3SmIzcU5ReDcyNjN3bU9Mem53TQ?oc=5",
+          "published_at": "2026-12-18T09:14:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTQ0dHhuWm1IOFVHWmZCWUt5WmhENTRRV0xzQ3VYdzYxRzRVZUc1Vk1Mc2VaVjIxUm9na015MHRKUC1vYV9ZZTdJT2t2QTg1Rllta1lSU2FyaXZ2UWQ2cXlQMEpEOVlnUmYxY1NlbFZOb3E4NWFaSGFRaUU3SmIzcU5ReDcyNjN3bU9Mem53TQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4f52eac7a3784e6c48097b14",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T08:59:40+00:00",
+      "last_update": "2026-12-18T08:59:40+00:00",
+      "event": "Ireland announce squad for Pakistan tour 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "announce",
+        "for",
+        "ireland",
+        "pakistan",
+        "samaa",
+        "squad",
+        "tour"
+      ],
+      "source_excerpt": "Ireland announce squad for Pakistan tour 2027 Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVEzSE1HMTBzbEpKd0VoQjR5M2NNT0Rja0dxc09sbnVnR0xrUFRPY0VXWmhyNE9HR1ZKUi1wZFhERU1UWENWak16S3ZDS19mOHhZcEpRREUwdnJQMGF1YVZPdVZybEdhb0V3dHdUUGpqM2syeUhoSTY4dlNTWUUzSGNQT2FDdkVL?oc=5",
+          "published_at": "2026-12-18T08:59:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVEzSE1HMTBzbEpKd0VoQjR5M2NNT0Rja0dxc09sbnVnR0xrUFRPY0VXWmhyNE9HR1ZKUi1wZFhERU1UWENWak16S3ZDS19mOHhZcEpRREUwdnJQMGF1YVZPdVZybEdhb0V3dHdUUGpqM2syeUhoSTY4dlNTWUUzSGNQT2FDdkVL?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "445dbd99007b15f99525a2f8",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:06:00+00:00",
+      "last_update": "2026-12-18T10:06:00+00:00",
+      "event": "UAE busts international drug trafficking, money laundering network",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "busts",
+        "drug",
+        "geo",
+        "international",
+        "laundering",
+        "money",
+        "network",
+        "news",
+        "trafficking",
+        "uae"
+      ],
+      "source_excerpt": "UAE busts international drug trafficking, money laundering network Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUIxWEU4ckJvV1NHbUpEdTlCLTd2ejN5UHZwVTlWd2pKVkJ0UEh0VVc5VXNVdWxXdGwzQkxqYURMSjZjNGQ0b0JOd29jVXg3bHQyLU5DdHN5aWExbjA1ZzhLVHBpaUtZcjVlMWRnY3k4ZDdKSlhWNi1IQldMUFhneUhLNDZMUXRtaHlxNTdaSWJ6c2pLc3ZHbjhmWGNTUlk?oc=5",
+          "published_at": "2026-12-18T10:06:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695573-uae-busts-international-drug-trafficking-money-laundering-network",
+          "published_at": "2026-12-18T10:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUIxWEU4ckJvV1NHbUpEdTlCLTd2ejN5UHZwVTlWd2pKVkJ0UEh0VVc5VXNVdWxXdGwzQkxqYURMSjZjNGQ0b0JOd29jVXg3bHQyLU5DdHN5aWExbjA1ZzhLVHBpaUtZcjVlMWRnY3k4ZDdKSlhWNi1IQldMUFhneUhLNDZMUXRtaHlxNTdaSWJ6c2pLc3ZHbjhmWGNTUlk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77d83decc1e3c7770fb34f4b",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:16:18+00:00",
+      "last_update": "2026-12-18T11:16:18+00:00",
+      "event": "Epstein survivors file lawsuits against US Justice Department",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "department",
+        "epstein",
+        "file",
+        "justice",
+        "lawsuits",
+        "samaa",
+        "survivors"
+      ],
+      "source_excerpt": "Epstein survivors file lawsuits against US Justice Department samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUN4ODBNNE1kWGlvdlZseml1RFB3WVctb1NOcWhJY3pJd3RCRlNZRmpKZ0RXRjVHM2NRejNndXdpaUhGSXBsN1JEY3dMaXVMV25oamNSNDJRbkVEdnZ6YWt3cUJZRTVRTFpkU1ZHMHVZbE4xMTZuWVplRU8xeDlHU29pR181QVI2c0xKbnNUb0R5a0c1RWJhaA?oc=5",
+          "published_at": "2026-12-18T11:16:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUN4ODBNNE1kWGlvdlZseml1RFB3WVctb1NOcWhJY3pJd3RCRlNZRmpKZ0RXRjVHM2NRejNndXdpaUhGSXBsN1JEY3dMaXVMV25oamNSNDJRbkVEdnZ6YWt3cUJZRTVRTFpkU1ZHMHVZbE4xMTZuWVplRU8xeDlHU29pR181QVI2c0xKbnNUb0R5a0c1RWJhaA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04a7dfc19430839d08052da1",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:59:42+00:00",
+      "last_update": "2026-12-18T10:59:42+00:00",
+      "event": "PIA sets baggage limits for flight attendants - check here",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attendants",
+        "baggage",
+        "check",
+        "flight",
+        "for",
+        "here",
+        "limits",
+        "pia",
+        "samaa",
+        "sets"
+      ],
+      "source_excerpt": "PIA sets baggage limits for flight attendants - check here samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWNYNVUtN1k5X0pkMzE1dkxDeTA4aTBIQU5oeUJfckI4Z1pwZmRPaF9wMlN0VERiQ1V3eXVNaXV4QzRyNVFfN2wycFZuRk5WempxTVY2UWxhWDZZSVU0c3o5bGx0ZHB6Um1YWE9sajloYTdFT2FIN0ZKZWFkYl9oRjRjRlFuWHRBU1JkNUc1dFJVUQ?oc=5",
+          "published_at": "2026-12-18T10:59:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWNYNVUtN1k5X0pkMzE1dkxDeTA4aTBIQU5oeUJfckI4Z1pwZmRPaF9wMlN0VERiQ1V3eXVNaXV4QzRyNVFfN2wycFZuRk5WempxTVY2UWxhWDZZSVU0c3o5bGx0ZHB6Um1YWE9sajloYTdFT2FIN0ZKZWFkYl9oRjRjRlFuWHRBU1JkNUc1dFJVUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ec8dca8c1495dc90b508f55",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:59:04+00:00",
+      "last_update": "2026-12-18T11:59:04+00:00",
+      "event": "Travis Head emerges as top PSL target, Australian media reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australian",
+        "emerges",
+        "head",
+        "media",
+        "psl",
+        "reports",
+        "samaa",
+        "target",
+        "top",
+        "travis"
+      ],
+      "source_excerpt": "Travis Head emerges as top PSL target, Australian media reports samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1ZIQl82WTF0RXFtSXdGaDdnSThoWXlLWWRjWGNneXNJOXJvZjhHcXg5UTc2MFBxOV9DOG1rb2t1SmFRLXhET2ZuU2ZhQ2JhS2UySTdJY0stb0s2dnNEWGhSbnR1ZFFJQ3g1dmphd1hDZlp5eVZvbUZlNmFEaHpXTmVGWm96NXVnekhoMW1GS19TUGtWTGZTbW9R?oc=5",
+          "published_at": "2026-12-18T11:59:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1ZIQl82WTF0RXFtSXdGaDdnSThoWXlLWWRjWGNneXNJOXJvZjhHcXg5UTc2MFBxOV9DOG1rb2t1SmFRLXhET2ZuU2ZhQ2JhS2UySTdJY0stb0s2dnNEWGhSbnR1ZFFJQ3g1dmphd1hDZlp5eVZvbUZlNmFEaHpXTmVGWm96NXVnekhoMW1GS19TUGtWTGZTbW9R?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f08f6ccdb70ff582125790da",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T11:51:59+00:00",
+      "last_update": "2026-12-18T11:51:59+00:00",
+      "event": "Minal Khan, Ken Doll entertain fans with humorous video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "doll",
+        "entertain",
+        "fans",
+        "humorous",
+        "ken",
+        "khan",
+        "minal",
+        "samaa",
+        "video",
+        "with"
+      ],
+      "source_excerpt": "Minal Khan, Ken Doll entertain fans with humorous video samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlZBeXNtaVc3bjNtWlJ2SnkzZE9DTmVNdm8wcWU4UWZ0MzVhVnB4akVPd3N5Z00tc3UxdXlQN21hXzRqQi1FUFJXMVFkVHBtd01mVmZENzlkSm9YSldDcGJxWEtDbV93b1N3OU5ZSmZvOHdMWGFPMnV2cVZLbmtRSVlPNXhjLUs4T1pFVGVHdw?oc=5",
+          "published_at": "2026-12-18T11:51:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlZBeXNtaVc3bjNtWlJ2SnkzZE9DTmVNdm8wcWU4UWZ0MzVhVnB4akVPd3N5Z00tc3UxdXlQN21hXzRqQi1FUFJXMVFkVHBtd01mVmZENzlkSm9YSldDcGJxWEtDbV93b1N3OU5ZSmZvOHdMWGFPMnV2cVZLbmtRSVlPNXhjLUs4T1pFVGVHdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee299ca54e56625ac4a33b4a",
+      "remembered_at": "2026-12-18T12:00:37.814205+00:00",
+      "event_date": "2026-12-18T10:32:08+00:00",
+      "last_update": "2026-12-18T10:32:08+00:00",
+      "event": "Oil Gains 5% as Middle East Tensions Lift Markets | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "east",
+        "english",
+        "gains",
+        "lift",
+        "markets",
+        "middle",
+        "news",
+        "oil",
+        "tensions"
+      ],
+      "source_excerpt": "Oil Gains 5% as Middle East Tensions Lift Markets | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEtIV0Z0M2pFUkI1NlZ5ZmZHY25XRDNKajdwV00yMFUyak5CNU5XRklqaWxLZlFxV2V1eElfVTZFdS1jYlNWR2d6UTBzNmVYeWxoU2pvdUdKNTdjTlN5anJjTWtJWDc2bEY1ekJfMlFTaThVX2dhYUxUaGNUQWlwVWloN19zR3gxRDNmN0NKaXE0VFlralJzVGpFeDNtbldabEE?oc=5",
+          "published_at": "2026-12-18T10:32:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEtIV0Z0M2pFUkI1NlZ5ZmZHY25XRDNKajdwV00yMFUyak5CNU5XRklqaWxLZlFxV2V1eElfVTZFdS1jYlNWR2d6UTBzNmVYeWxoU2pvdUdKNTdjTlN5anJjTWtJWDc2bEY1ekJfMlFTaThVX2dhYUxUaGNUQWlwVWloN19zR3gxRDNmN0NKaXE0VFlralJzVGpFeDNtbldabEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-18T05:58:51.890707+00:00"
+  "updated_at": "2026-12-18T12:00:37.814205+00:00"
 }

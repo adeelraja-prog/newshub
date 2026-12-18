@@ -1,14 +1,15 @@
-# News Hub report - Fri 18 Dec, 10:58 AM PKT
+# News Hub report - Fri 18 Dec, 05:00 PM PKT
 
 ## Collection
-- New items this run: 125 | items in rolling pool: 226
-- Unique story clusters: 190 (duplicates merged: 36)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 3
-- Items per outlet: The Express Tribune 15, Investify 15, Dawn Pakistan 11, Dawn Latest 10, Al Jazeera 10, Profit by Pakistan Today 7, Geo News 6, ARY News 6, ProPakistani 6, The News International 5, Samaa TV 4, Dawn 4
+- New items this run: 280 | items in rolling pool: 365
+- Unique story clusters: 319 (duplicates merged: 46)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 4
+- Items per outlet: UrduPoint 100, Geo News 19, Al Jazeera 15, TechJuice 14, samaa tv 13, ARY News 12, Dawn 9, Wired 9, ProPakistani 9, Jang Urdu 7, The Express Tribune 6, PhoneWorld 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: A NEW PLAN TO FOOL THE ESTABLISHMENT? | GREATER ISLAMABAD, KARACHI & GWADAR | https://www.youtube.com/watch?v=ku68NIAwiEA
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,140 +25,143 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 1
+- Overall feeds with entries: 112/120 | empty: 5 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: X Search · Judiciary | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: AP World | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: BBC India sports and culture | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Planning Minister Sets Sights on Ambitious $100 Billion National Export Target  [NORMAL]
-- Poster: وفاقی وزیر کا پاکستان کی برآمدات 100 ارب ڈالر تک لے جانے کا ہدف / Planning Minister Eyes $100bn Export Target | category economy
-- Alternative headline: Pakistan Targets $100 Billion in Exports Under Ambitious Economic Strategy
+### Pemra bars TV channels from using AI-generated images, videos of Quaid-e-Azam  [NORMAL]
+- Poster: پیمرا کی جانب سے قائدِ اعظم کی اے آئی تصاویر اور ویڈیوز پر پابندی / PEMRA Bans AI Images and Videos of Quaid-e-Azam on TV | category tech_ai
+- Alternative headline: PEMRA directs television networks to refrain from broadcasting AI-generated content of Quaid-i-Azam
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: exports, planning minister, trade target, Pakistan economy, foreign exchange, trade growth | hashtags: #PakistanEconomy #Exports #Trade #EconomicGrowth #Pakistan
-- Scheduled: Fri 18 Dec, 10:58 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGJlT3doV1Zpc1lhSlF6bDh3eHdKWkRIVGw4VnhUXzFkM0dHWklPRUI1M2NKQ203V2x3YlpqUUNhSXRKTWQ5ek9Edk1hczJlYnVnbkF3cHJVWmR6V2JkU3dTUHpMcVY5UEExZ3pSN2l2TjJaYmdtQ015VkE1c09pbG95X3VnQlhlcG9vdVJ5ckJmV0xVaVFjaWxPcGNhSEhqQW9SblI4aFZvZGxtU01uYkMydFg2eHF3Q1JUSWZQZ21WUQ?oc=5
+- Supporting coverage: Dawn, PhoneWorld, TechJuice, The Express Tribune, Dawn Pakistan, ProPakistani
+- Keywords: PEMRA AI Quaid-e-Azam, artificial intelligence, PEMRA, Quaid-i-Azam, TV channels, Pakistan media | hashtags: #PEMRA #QuaidECAzam #ArtificialIntelligence #PakistanMedia #News
+- Scheduled: Fri 18 Dec, 05:00 PM PKT
 - Caption:
 ```
-Pakistan's planning minister has outlined a roadmap targeting $100 billion in exports to boost national economic growth.
+The Pakistan Electronic Media Regulatory Authority has issued strict directives barring television channels from broadcasting artificial intelligence-generated images and videos of Quaid-i-Azam.
 
-Pakistan's planning minister has set a target of achieving $100 billion in national exports. The ambitious economic benchmark aims to drastically transform the country's trade trajectory and enhance foreign exchange inflows through focused industrial and trade strategies.
+The Pakistan Electronic Media Regulatory Authority (PEMRA) has officially directed all television channels to refrain from using artificial intelligence-generated images and videos of the founder of the nation, Quaid-i-Azam Muhammad Ali Jinnah, across their broadcasts.
 
-وفاقی وزیر منصوبہ بندی نے ملک کی برآمدات کو 100 ارب ڈالر تک پہنچانے کا اہم ہدف مقرر کیا ہے۔ اس حکمت عملی کا مقصد برآمدی شعبے کی صلاحیتوں کو بڑھا کر بیرونی تجارت اور ملکی معیشت کو مستحکم بنانا ہے۔
+پاکستان الیکٹرانک میڈیا ریگولیٹری اتھارٹی (پیمرا) نے تمام ٹی وی چینلز کو ہدایت کی ہے کہ وہ بانیِ پاکستان قائدِ اعظم محمد علی جناح کی مصنوعی ذہانت (اے آئی) سے تیار کردہ تصاویر اور ویڈیوز نشر کرنے سے گریز کریں۔
 
-First reported by Dawn
+First reported by Dawn; also reported by ProPakistani and TechJuice.
 
-#PakistanEconomy #Exports #Trade #EconomicGrowth #Pakistan
+#PEMRA #QuaidECAzam #ArtificialIntelligence #PakistanMedia #News
 ```
 
-### Pakistan's Current Account Reverses to Deficit in November With $158 Million Shortfall  [NORMAL]
-- Poster: کرنٹ اکاؤنٹ خسارہ: نومبر میں 158 ملین ڈالر کا منفی بیلنس ریکارڈ / Current Account Balance Turns Red in November | category economy
-- Alternative headline: Current Account Balance Enters Negative Territory in November at $158 Million
+### Cricket South Africa denies blocking Marco Jansen’s PSL move  [NORMAL]
+- Poster: کرکٹ جنوبی افریقہ نے مارکو جانسن کے پی ایس ایل این او سی پر تردید کر دی / CSA Denies Blocking Marco Jansen's PSL Move | category sports
+- Alternative headline: Cricket South Africa breaks silence on Marco Jansen’s PSL NOC controversy
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5
-- Supporting coverage: Dawn, Dawn Latest, Investify, Profit by Pakistan Today, Bol News
-- Keywords: current account deficit, November trade, external account, State Bank, economic deficit, five month deficit | hashtags: #CurrentAccount #PakistanEconomy #TradeDeficit #EconomyUpdate #SBP
-- Scheduled: Fri 18 Dec, 11:08 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlVBa3ZQVXVmMmtoTHNWM1NhSTAxcU9sdnhvWjNjd1BzSE1kVDhINllZc3R0WnRhanpFcElEanA1R2VJRVRSTEdrSnVwUzc5b3c0ai1EbHR4X1QwOFRjWnNaT0Q4T09FaUFVUk5HbXlnLTI4X0xTVlp1dzlod0xFVVBmUERvUDdFSjdIdU55OHRZdjZWQVpPTEQ0U1NoZ0JQ?oc=5
+- Supporting coverage: The Current, samaa tv, Dawn, Dawn Latest, ProPakistani
+- Keywords: Marco Jansen PSL NOC, Cricket South Africa, PSL, Marco Jansen, NOC controversy, cricket news | hashtags: #PSL #MarcoJansen #CricketSouthAfrica #PSL2026 #Cricket
+- Scheduled: Fri 18 Dec, 05:10 PM PKT
 - Caption:
 ```
-Pakistan's current account slipped back into the red in November, logging a deficit of $158 million.
+Cricket South Africa has broken its silence regarding reports of Marco Jansen's Pakistan Super League NOC, clarifying that no request has been received.
 
-Pakistan recorded a current account deficit of $158 million in November, reversing previous trends and taking the five-month cumulative shortfall to $982 million. The widening gap highlights recurring pressures on external balance and foreign exchange buffers.
+Cricket South Africa has issued an official statement denying reports that it blocked fast bowler Marco Jansen from participating in the Pakistan Super League (PSL), clarifying that the board has not received any NOC request for him.
 
-پاکستان کا کرنٹ اکاؤنٹ نومبر کے دوران دوبارہ خسارے میں تبدیل ہو گیا جہاں 158 ملین ڈالر کا خسارہ ریکارڈ کیا گیا، جس سے رواں مالی سال کے پہلے پانچ ماہ کا مجموعی خسارہ 982 ملین ڈالر تک پہنچ گیا۔
+کرکٹ جنوبی افریقہ نے مارکو جانسن کے پاکستان سپر لیگ (پی ایس ایل) میں حصہ لینے کے حوالے سے خبروں کی تردید کرتے ہوئے کہا ہے کہ بورڈ کو اس سلسلے میں کوئی این او سی کی درخواست موصول نہیں ہوئی۔
 
-First reported by Dawn; also reported by Investify and Profit
+First reported by samaa tv; also reported by Dawn and ProPakistani.
 
-#CurrentAccount #PakistanEconomy #TradeDeficit #EconomyUpdate #SBP
+#PSL #MarcoJansen #CricketSouthAfrica #PSL2026 #Cricket
 ```
 
-### National Newspaper Editions and Daily Market Updates for December 18 Released  [NORMAL]
-- Poster: قومی اخبارات کے 18 دسمبر کے خصوصی ایڈیشنز اور اہم اپڈیٹس جاری / Today's Newspaper Editions Released | category other
-- Alternative headline: Daily Newspaper Editions and Morning Commodity Summaries Published Across Outlets
+### Two-state solution becoming 'geographical impossibility' due to Israeli settlements: Pakistan  [NORMAL]
+- Poster: اسرائیلی بستیوں کی وجہ سے دو ریاستی حل ناممکن ہوتا جا رہا ہے: پاکستان / Two-State Solution Nearing Geographical Impossibility: Pakistan at UNSC | category world
+- Alternative headline: At UNSC, Pakistan warns Israeli settlements in West Bank threaten two-state solution
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5
-- Supporting coverage: The Express Tribune, Dawn, Investify, TechJuice, TechJuice
-- Keywords: newspaper epaper, daily edition, press release, news update, The Express Tribune, market rates | hashtags: #TodaysPaper #EPaper #PakistanNews #Headlines #Press
-- Scheduled: Fri 18 Dec, 11:18 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un
+- Supporting coverage: Geo News, Geo News, Dawn, Dawn Pakistan
+- Keywords: two-state solution Pakistan UN, UNSC, Israeli settlements, Syed Haider Shah, Palestine, Pakistan UN | hashtags: #Pakistan #UNSC #Palestine #TwoStateSolution #Gaza
+- Scheduled: Fri 18 Dec, 05:20 PM PKT
 - Caption:
 ```
-Major publications have published their morning e-paper editions alongside daily updates on commodities and market rates.
+Addressing the UN Security Council, Pakistan warned that continued Israeli settlement expansion and land confiscations are making the two-state solution a geographical impossibility.
 
-Daily newspaper print editions and e-papers for December 18 were published across major Pakistani outlets, featuring ongoing developments, editorial cartoons, and market price movements in fuel and bullion.
+At a United Nations Security Council meeting, Pakistan's Permanent Representative Ambassador Syed Haider Shah warned that ongoing Israeli settlement expansion, land confiscations, and forced displacements are turning the two-state solution into a geographical impossibility, calling for an immediate cessation of settlement activities.
 
-ملک کے تمام بڑے روزناموں نے 18 دسمبر کے اپنے ای پیپرز اور پرنٹ ایڈیشن جاری کر دیے ہیں، جن میں ملکی سیاسی اور معاشی حالات کے ساتھ اجناس اور نرخوں کی تفصیلات شامل ہیں۔
+اقوام متحدہ کی سلامتی کونسل کے اجلاس سے خطاب کرتے ہوئے پاکستان کے مستقل مندوب سید حیدر شاہ نے خبردار کیا ہے کہ اسرائیل کی جانب سے بستیوں کی توسیع اور جبری بے دخلیوں سے دو ریاستی حل جغرافیائی طور پر ناممکن ہوتا جا رہا ہے۔
 
-First reported by The Express Tribune; also published by Dawn
+First reported by Geo News; also reported by Dawn.
 
-#TodaysPaper #EPaper #PakistanNews #Headlines #Press
+#Pakistan #UNSC #Palestine #TwoStateSolution #Gaza
 ```
 
-### SBP Governor Demands Deep Structural Reforms as FDI Lingers at 8.9% of GDP  [NORMAL]
-- Poster: غیر ملکی سرمایہ کاری صرف 8.9 فیصد: گورنر اسٹیٹ بینک کا اصلاحات پر زور / SBP Governor Calls for Deep Reforms for FDI | category economy
-- Alternative headline: Central Bank Chief Warns Urgent Policy Action Needed to Attract Foreign Investment
+### CDF Munir praises security forces’ readiness, coordination during Karachi visit  [NORMAL]
+- Poster: آرمی چیف منیر کا دورہ کراچی، سیکیورٹی فورسز کی تیاری کی تعریف / CDF Munir Commends Security Forces' Readiness During Karachi Visit | category security
+- Alternative headline: CDF Munir commends armed forces and law enforcement coordination on Karachi visit
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5
-- Supporting coverage: Dawn, ProPakistani
-- Keywords: SBP governor, FDI, foreign direct investment, economic reforms, State Bank of Pakistan, GDP ratio | hashtags: #SBP #Economy #FDI #Investment #Reforms
-- Scheduled: Fri 18 Dec, 11:28 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG9mQ2hvbEcwMm5pd2lFN3FtbloxQTNVQkJnNzJ6LUs0VWFrakJxT3Q3QTBGMTVWZXFxWjBfS011NDNpSFhEYkJ2TUExbUtrek15Yjh4d1FkOU5iMUVRVEJlQ1drWU9WbzZNZWxtbEJBa3JaMUZuS19zMXY1anpWc3NQbU91b2VZN3YxRE5ab3B4Yk10Q3pGN1RHOVczOVdJTzRvUWpoVWJCRUY0M2NycA?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: CDF Munir Karachi visit, CDF Munir, security forces, Karachi, law enforcement, Pakistan military | hashtags: #CDFMunir #Karachi #SecurityForces #PakistanArmy #News
+- Scheduled: Fri 18 Dec, 05:30 PM PKT
 - Caption:
 ```
-State Bank of Pakistan's governor has urged rapid structural reforms, noting that foreign direct investment remains stuck at an underwhelming 8.9% of GDP.
+Chief of Defence Forces Munir commended the operational readiness and seamless coordination among armed forces and law enforcement agencies during his visit to Karachi.
 
-The State Bank of Pakistan governor stressed the need for deep economic reforms to revive foreign investment inflows. With Pakistan's FDI stagnating at approximately 8.9% of GDP, the central bank chief underscored that structural changes are vital for long-term macroeconomic stability.
+Chief of Defence Forces (CDF) Munir visited Karachi, where he praised the high level of operational readiness and effective coordination among the armed forces and various law enforcement agencies in ensuring regional security.
 
-اسٹیٹ بینک آف پاکستان کے گورنر نے غیر ملکی سرمایہ کاری کے فروغ کے لیے فوری معاشی اصلاحات پر زور دیا ہے۔ ان کا کہنا ہے کہ جی ڈی پی کے تناسب سے ایف ڈی آئی صرف 8.9 فیصد تک محدود ہے جس کے حل کے لیے گہری اصلاحات ناگزیر ہیں۔
+چیف آف ڈیفنس فورسز (سی ڈی ایف) منیر نے کراچی کے دورے کے دوران مسلح افواج اور قانون نافذ کرنے والے اداروں کے درمیان آپریشنل تیاری اور باہمی تعاون کی تعریف کی۔
 
-First reported by Dawn; also reported by ProPakistani
+First reported by Dawn.
 
-#SBP #Economy #FDI #Investment #Reforms
+#CDFMunir #Karachi #SecurityForces #PakistanArmy #News
 ```
 
-### Netflix Secures Historic US Broadcast Rights for 2030 and 2034 FIFA World Cups  [NORMAL]
-- Poster: نیٹ فلکس نے 2030 اور 2034 کے فیفا ورلڈ کپ نشریات کے حقوق حاصل کر لیے / Netflix Wins US Rights for 2030 and 2034 World Cups | category sports
-- Alternative headline: Streaming Giant Netflix Lands Exclusive US Broadcasting Rights for Future Men's World Cups
+### کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزمان گرفتار  [NORMAL]
+- Poster: کراچی میں اے آئی کے ذریعے مالی فراڈ کرنے والا گروہ گرفتار / Five Arrested in Karachi for AI-Driven Financial Fraud | category crime
+- Alternative headline: این سی سی آئی اے نے کراچی میں کارروائی کر کے اے آئی فراڈ رنگ کے 5 کارندے دبوچ لیے
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Samaa TV https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Samaa TV https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5
-- Supporting coverage: The Verge, Samaa TV
-- Keywords: FIFA World Cup rights, Netflix sports, 2030 World Cup, 2034 World Cup, sports streaming, FIFA broadcasting | hashtags: #FIFAWorldCup #Netflix #Football #SportsStreaming #WorldCup
-- Scheduled: Fri 18 Dec, 11:38 AM PKT
+- Original source: published_report - Jang Urdu https://jang.com.pk/news/1643093 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Jang Urdu https://jang.com.pk/news/1643093
+- Supporting coverage: Jang Urdu, UrduPoint
+- Keywords: NCCIA Karachi AI fraud, NCCIA, Karachi cyber crime, AI financial fraud, Gulshan-e-Iqbal, PECA | hashtags: #NCCIA #CyberCrime #Karachi #AIFraud #PakistanNews
+- Scheduled: Fri 18 Dec, 05:40 PM PKT
 - Caption:
 ```
-In a major sports streaming milestone, Netflix has secured exclusive rights to broadcast the 2030 and 2034 FIFA World Cups in the US.
+نیشنل سائبر کرائم انویسٹی گیشن ایجنسی نے کراچی میں کارروائی کرتے ہوئے مصنوعی ذہانت سے غیر ملکی شہریوں کو لوٹنے والے کال سینٹر کا پردہ فاش کر دیا۔
 
-Netflix has acquired the US broadcast rights for the 2030 and 2034 FIFA World Cups, marking a landmark expansion of the streaming service into premier global live sports broadcasting. The move secures two future editions of the tournament for the digital platform.
+The National Cyber Crime Investigation Agency (NCCIA) arrested five suspects, including two women, during a raid on an illegal call center in Gulshan-e-Iqbal, Karachi. The gang used artificial intelligence to generate fake medical bills and steal international citizens' credit and debit card information.
 
-نیٹ فلکس نے امریکا میں 2030 اور 2034 کے فیفا فٹبال ورلڈ کپ کی نشریات کے حقوق حاصل کر لیے ہیں۔ یہ ڈیل اسٹریمنگ پلیٹ فارم کے لائیو اسپورٹس کے میدان میں داخلے کی ایک تاریخی پیش رفت سمجھی جا رہی ہے۔
+نیشنل سائبر کرائم انویسٹی گیشن ایجنسی (این سی سی آئی اے) نے کراچی کے علاقے گلشنِ اقبال میں چھاپہ مار کر 2 خواتین سمیت 5 ملزمان کو گرفتار کر لیا جو مصنوعی ذہانت کے ذریعے جعلی میڈیکل بلز تیار کر کے غیر ملکی شہریوں سے مالی فراڈ میں ملوث تھے۔
 
-First reported by Samaa TV; also reported by The Verge
+First reported by Jang Urdu; also reported by UrduPoint.
 
-#FIFAWorldCup #Netflix #Football #SportsStreaming #WorldCup
+#NCCIA #CyberCrime #Karachi #AIFraud #PakistanNews
 ```
 
-- Indian outlets blocked this run: 14 items
+- Indian outlets blocked this run: 11 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -283,7 +287,6 @@ First reported by Samaa TV; also reported by The Verge
 - [published] normal | ECP freezes electoral rolls in 21 Punjab districts | Thu 17 Dec, 04:58 AM PKT
 - [published] normal | Govt slashes petrol price by Rs5, diesel by Rs4 | Thu 17 Dec, 05:08 AM PKT
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
-- [queued] promo | [YouTube] ALI AMIN GANDAPUR BETRAYED IMRAN KHAN? WHY IS IMRAN KHAN STI | Thu 17 Dec, 04:18 PM PKT
 - [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
 - [queued] promo | [YouTube] SHEHBAZ SHARIF’S POLITICAL DRAMA! WHY IS MARYAM NAWAZ ACTING | Thu 17 Dec, 10:15 PM PKT
 - [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
@@ -291,24 +294,38 @@ First reported by Samaa TV; also reported by The Verge
 - [published] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
 - [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
-- [queued] normal | SAPM Huzaifa Rehman Steps Down Over Controversy Surrounding Recent Pod | Fri 18 Dec, 05:57 AM PKT
-- [queued] normal | Four Key Reasons Behind Donald Trump's Veto of the Epstein Transparenc | Fri 18 Dec, 06:07 AM PKT
-- [queued] normal | Pakistan Stands Ready to Offer More Aid to Maldives, Prime Minister Af | Fri 18 Dec, 06:17 AM PKT
-- [queued] normal | UN General Assembly Backs Pakistan-Sponsored Resolution on Universal R | Fri 18 Dec, 06:27 AM PKT
-- [queued] normal | Balochistan Chief Minister Bugti Pledges Comprehensive Uplift in Remot | Fri 18 Dec, 06:37 AM PKT
-- [queued] normal | Planning Minister Sets Sights on Ambitious $100 Billion National Expor | Fri 18 Dec, 10:58 AM PKT
-- [queued] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
+- [published] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
 - [queued] normal | National Newspaper Editions and Daily Market Updates for December 18 R | Fri 18 Dec, 11:18 AM PKT
 - [queued] normal | SBP Governor Demands Deep Structural Reforms as FDI Lingers at 8.9% of | Fri 18 Dec, 11:28 AM PKT
 - [queued] normal | Netflix Secures Historic US Broadcast Rights for 2030 and 2034 FIFA Wo | Fri 18 Dec, 11:38 AM PKT
+- [queued] promo | [YouTube] A NEW PLAN TO FOOL THE ESTABLISHMENT? | GREATER ISLAMABAD, K | Fri 18 Dec, 05:00 PM PKT
+- [queued] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
+- [queued] normal | Cricket South Africa denies blocking Marco Jansen’s PSL move | Fri 18 Dec, 05:10 PM PKT
+- [queued] normal | Two-state solution becoming 'geographical impossibility' due to Israel | Fri 18 Dec, 05:20 PM PKT
+- [queued] normal | CDF Munir praises security forces’ readiness, coordination during Kara | Fri 18 Dec, 05:30 PM PKT
+- [queued] normal | کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزم | Fri 18 Dec, 05:40 PM PKT
 
 ## Publishing this run
-- Published 'US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein Files Legislation'.
+- Published 'Pakistan's Current Account Reverses to Deficit in November With $158 Million Shortfall'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 6954 | output tokens: 4451
-- Errors: 1
+- Calls: 8 | prompt tokens: 18435 | output tokens: 8028
+- Errors: 6
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting value: line 146 column 9 (char 7696)
