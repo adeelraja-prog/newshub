@@ -277164,7 +277164,1058 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b5c6b675bf11fdf2d804fb4",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T15:18:04+00:00",
+      "last_update": "2026-12-18T18:27:27+00:00",
+      "event": "James Bond game '007 First Light' to get sequel",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "007",
+        "bond",
+        "dawn",
+        "first",
+        "game",
+        "get",
+        "james",
+        "light",
+        "sequel"
+      ],
+      "source_excerpt": "James Bond game '007 First Light' to get sequel Dawn",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+          "published_at": "2026-12-18T15:18:04+00:00"
+        },
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T18:08:57+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVNyanh5WGx3MG1WYnhtekxJR1NtTGtpV0xtSjRiejZsV2lBVTd0LUJ2aUtlMUNPdEo0M2dkUUhLRDZsTnNucE16UmNGOXljUDE5aFQ0SkI4cGxqTHpiaDY0QWlGRWNCb3VBSXp3cWJ0NGJQZmIzT1Z4b1lmSUJ3N0o2eW5tdw?oc=5",
+          "published_at": "2026-12-18T18:27:27+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052182/james-bond-game-007-first-light-to-get-sequel",
+          "published_at": "2026-12-18T18:27:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVNyanh5WGx3MG1WYnhtekxJR1NtTGtpV0xtSjRiejZsV2lBVTd0LUJ2aUtlMUNPdEo0M2dkUUhLRDZsTnNucE16UmNGOXljUDE5aFQ0SkI4cGxqTHpiaDY0QWlGRWNCb3VBSXp3cWJ0NGJQZmIzT1Z4b1lmSUJ3N0o2eW5tdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a228425785d695cdacdb95c",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T16:58:03+00:00",
+      "last_update": "2026-12-18T18:10:05+00:00",
+      "event": "Petrol, diesel prices set for next three days by OGRA",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "days",
+        "diesel",
+        "for",
+        "next",
+        "ogra",
+        "petrol",
+        "prices",
+        "set",
+        "three"
+      ],
+      "source_excerpt": "Petrol, diesel prices set for next three days by OGRA",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3FZWUdFNXBjLUdpZ3BXTTRRWGQwQjR1OGhEM2ZpU2VXb3BoLVpzOUlxbngxbG9NZldHckk5bXlNWTNTQ0Z4eWdZQ18zWlRuSEMwYVNrNnc0dndnc2JOSmdQem5OcVJwM2JnZ1Y1YnpMbUp4MlhXQXpXVUE0TXR5LTRqQdIBVkFVX3lxTE5IY19qUUJxeUNEQW11QmVFYlhFNHpkbjJLMk9XdFZiNzlBcnROdm5TR05DaG1mQnZMSnBqNl9qbGRHbkItOFlQNmU2TjhhTmRmQ0tNMG5R?oc=5",
+          "published_at": "2026-12-18T16:58:03+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification",
+          "published_at": "2026-12-18T17:02:42+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DblNOd3RfdGtCZkh2UnpHNy1vX2lrM05TVkRsMjdtclQ2MHVfUFdQNXJpbFdNYmpOMmdCaUR3UlNuQV9Pa2d3SFNJUnowWUlodXhJaDU5UG9wTlJaUzBpZnNCSUZ2TXAxTDBxM3FHOXZKNU8tTnJLRQ?oc=5",
+          "published_at": "2026-12-18T17:03:51+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged",
+          "published_at": "2026-12-18T17:06:16+00:00"
+        },
+        {
+          "name": "Aaj English TV",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHI4TWw4THo0dmRtUl9HSEl3RGRyWWZObjJDc2ZGck5mcVhneGNpWUt5ZDBadzBBUXFwdTlzMUM2LW41bUNZNDh4TVlGRWluTlhqaURObHJVTlhXS0Q1SjVOQWI1TlFWVnc1NC01ekhsMlhnZ1MyMXdpMWduVTU3U3ZocEN6UdIBU0FVX3lxTE9VSF9zWUZZdWVqMzFzUWozYXpTdF9mU28xLTJsRWRMLTkzYmhvaGxDNlVQWU1OT0ZEcE5YVkY4N28xT3lLQXBPNHdrQUp1UFBDQWkw?oc=5",
+          "published_at": "2026-12-18T17:17:48+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlJkSWRyT3o4elVnejktalRsSU4tU2dndmFKMUs0TzNLTWJuRzNJb1dpcFhMTjFtOHloZGI0ZWN1V3NWT2lDcEZvTFVaTnQyejZrckZyQ0ZFNkdmZVFvcFlTUjFfajVJTEFJZ29lS0drNzhxM0RaR2x5Sk1RMmFRTzlMWUJxam5tTEhlQzA2ek50bXJoWFB5RmotdFhuVnZkQnNETFM3MA?oc=5",
+          "published_at": "2026-12-18T17:28:01+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/petrol-and-diesel-prices-remain-unchanged-for-three-days/",
+          "published_at": "2026-12-18T18:10:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification",
+        "publisher_url": "https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7570c82b1702a491803e797e",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T16:35:57+00:00",
+      "last_update": "2026-12-18T19:28:10+00:00",
+      "event": "Iran's ambassador sets conditions for lasting end to war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambassador",
+        "conditions",
+        "end",
+        "for",
+        "iran",
+        "lasting",
+        "samaa",
+        "sets",
+        "war"
+      ],
+      "source_excerpt": "Iran's ambassador sets conditions for lasting end to war samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXQ4SWpKOXgtXzZWaXNRY1EzUE1aMmM5MnR5WlVjRkVFLTBJMWxXdjBrcWppWWhoVEdaSHpySmFlWlU1alNxbG9WU1J1aHRZaGNRdG9wMzVQaDNVa2xYaDJDNldRZTRSN0hiVXAtcld5Z05fYTltWF9MOEc4OWM3X0dLRUZpNHBYTWFDZG5WRU5hUQ?oc=5",
+          "published_at": "2026-12-18T16:35:57+00:00"
+        },
+        {
+          "name": "Caspian Post",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83aXVueDY5QkRZQkVMOWJhZDZ3VmR0Qm45eTJFOXBnWms2MkRmOU1pZmhhVE1BNzgzT0VJTU1qWEVSQTFycUhUSVAwdzFmS1VhaGdkbVBvNkdXanhzN3F4eXN6Z2RSWHlxbWpPV2xUSS1xNjExZWpzZURkNy0?oc=5",
+          "published_at": "2026-12-18T19:28:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXQ4SWpKOXgtXzZWaXNRY1EzUE1aMmM5MnR5WlVjRkVFLTBJMWxXdjBrcWppWWhoVEdaSHpySmFlWlU1alNxbG9WU1J1aHRZaGNRdG9wMzVQaDNVa2xYaDJDNldRZTRSN0hiVXAtcld5Z05fYTltWF9MOEc4OWM3X0dLRUZpNHBYTWFDZG5WRU5hUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b49a02174bee259211df881e",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:18:38+00:00",
+      "last_update": "2026-12-18T19:18:38+00:00",
+      "event": "Qatar, UAE cricket officials visit Lahore's Gaddafi Stadium",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cricket",
+        "gaddafi",
+        "lahore",
+        "officials",
+        "qatar",
+        "samaa",
+        "stadium",
+        "uae",
+        "visit"
+      ],
+      "source_excerpt": "Qatar, UAE cricket officials visit Lahore's Gaddafi Stadium samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5",
+          "published_at": "2026-12-18T19:18:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb715904c0a156b64d9cc1d4",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T16:47:43+00:00",
+      "last_update": "2026-12-18T16:47:43+00:00",
+      "event": "Travis Head's fifty sees Australia to 108-2, trailing New Zealand by 276",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "108",
+        "276",
+        "adelaide",
+        "after",
+        "australia",
+        "captain",
+        "close",
+        "day",
+        "evening",
+        "faced",
+        "fifty",
+        "first",
+        "friday",
+        "head",
+        "innings",
+        "long",
+        "new",
+        "not",
+        "out",
+        "play",
+        "runs",
+        "second",
+        "sees",
+        "session",
+        "smith",
+        "stand",
+        "steve",
+        "stumps",
+        "test",
+        "the",
+        "their",
+        "trailing",
+        "travis",
+        "tricky",
+        "two",
+        "was",
+        "were",
+        "with",
+        "zealand"
+      ],
+      "source_excerpt": "Australia were 108-2 in their first innings at the close of play on day two of the second Test in Adelaide on Friday, trailing New Zealand by 276 runs. Travis Head was 65 not out at stumps, with stand-in Australia captain Steve Smith on 23. Australia faced a long, tricky evening session after New Ze",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052170/travis-heads-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276",
+          "published_at": "2026-12-18T16:47:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052170/travis-heads-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276",
+        "publisher_url": "https://www.dawn.com/news/2052170/travis-heads-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c9631c690f2fb3e4718457f",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:05:36+00:00",
+      "last_update": "2026-12-18T19:05:36+00:00",
+      "event": "Pakistan, R4 and E4 countries call for immediate de-escalation in Middle East",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "call",
+        "countries",
+        "east",
+        "escalation",
+        "for",
+        "immediate",
+        "middle",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan, R4 and E4 countries call for immediate de-escalation in Middle East samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5",
+          "published_at": "2026-12-18T19:05:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "39aa0386a245d755843b1465",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T18:32:39+00:00",
+      "last_update": "2026-12-18T18:32:39+00:00",
+      "event": "IMF urges political consensus on tax reforms to boost Pakistan’s revenue",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boost",
+        "consensus",
+        "imf",
+        "pakistan",
+        "political",
+        "reforms",
+        "revenue",
+        "samaa",
+        "tax",
+        "urges"
+      ],
+      "source_excerpt": "IMF urges political consensus on tax reforms to boost Pakistan’s revenue samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHA1ZUMtUlZHQjJUZnpZTE40VnVBeGIyZmFackl3el8xU2M5UTJPUURERG0zcUpUbXhNa1ptV0pBZ3djZ0RZdlg3X3hXQzQ3bTVwS2d0WEdjRHMzYmVGSExKWnhIRW80cmtJV1I4aXFLbnVqTEkzYWN4dW9oc0hRUGRXclh2dFo2R01obVk1c1djVGNfTHdWN0xkQU03dmFHYncxa2FIaHkyTnBTSkQ1cHI0eHpMcjlibnc?oc=5",
+          "published_at": "2026-12-18T18:32:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHA1ZUMtUlZHQjJUZnpZTE40VnVBeGIyZmFackl3el8xU2M5UTJPUURERG0zcUpUbXhNa1ptV0pBZ3djZ0RZdlg3X3hXQzQ3bTVwS2d0WEdjRHMzYmVGSExKWnhIRW80cmtJV1I4aXFLbnVqTEkzYWN4dW9oc0hRUGRXclh2dFo2R01obVk1c1djVGNfTHdWN0xkQU03dmFHYncxa2FIaHkyTnBTSkQ1cHI0eHpMcjlibnc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86cbfabc34f823f1658091d2",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:30:46+00:00",
+      "last_update": "2026-12-18T19:30:46+00:00",
+      "event": "Dominic McLaughlin is making HBO’s Harry Potter ‘Sassier’ than ever",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "dominic",
+        "ever",
+        "harry",
+        "hbo",
+        "making",
+        "mclaughlin",
+        "potter",
+        "sassier",
+        "than"
+      ],
+      "source_excerpt": "Dominic McLaughlin is making HBO’s Harry Potter ‘Sassier’ than ever ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU14NE1HdTBYMEJtYmRLeFBuUVBuTVF6SndHYVdrRUlUdmxSVGdPZnk5V180NFF5YlktQXFCYVdLcy1TNm56Nm1SZERqRjVNUmtsMnp5X21pS09YNWdqQ1lIMU9sQVRBUXBhMFRIUWNfVVJ1bjJoWWhvd19HR0ZjX2xLUXNiaDdSeHp3?oc=5",
+          "published_at": "2026-12-18T19:30:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU14NE1HdTBYMEJtYmRLeFBuUVBuTVF6SndHYVdrRUlUdmxSVGdPZnk5V180NFF5YlktQXFCYVdLcy1TNm56Nm1SZERqRjVNUmtsMnp5X21pS09YNWdqQ1lIMU9sQVRBUXBhMFRIUWNfVVJ1bjJoWWhvd19HR0ZjX2xLUXNiaDdSeHp3?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9cefd69772ab2e1c042aecf4",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:27:00+00:00",
+      "last_update": "2026-12-18T19:27:00+00:00",
+      "event": "Elton John reveals his Christmas plans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "elton",
+        "his",
+        "international",
+        "john",
+        "news",
+        "plans",
+        "reveals",
+        "the"
+      ],
+      "source_excerpt": "Elton John reveals his Christmas plans The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDhOSFYzaFl2OWxwTm4zOURBYTA3Nm9BS3p2c3BhUnJUa1F5RWJBWUZjTmxvcVNSUElYZFJrTlRTbzlsMG1vc2lqemFPUDF3T0h0YXhQOTYwOHBGRGR2Tjd6d2hxdzA0dmRpWnNoXzdiZ3lkbkgwck16QXJDOXIwc3ktONIBgwFBVV95cUxOMDhOSFYzaFl2OWxwTm4zOURBYTA3Nm9BS3p2c3BhUnJUa1F5RWJBWUZjTmxvcVNSUElYZFJrTlRTbzlsMG1vc2lqemFPUDF3T0h0YXhQOTYwOHBGRGR2Tjd6d2hxdzA0dmRpWnNoXzdiZ3lkbkgwck16QXJDOXIwc3ktOA?oc=5",
+          "published_at": "2026-12-18T19:27:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDhOSFYzaFl2OWxwTm4zOURBYTA3Nm9BS3p2c3BhUnJUa1F5RWJBWUZjTmxvcVNSUElYZFJrTlRTbzlsMG1vc2lqemFPUDF3T0h0YXhQOTYwOHBGRGR2Tjd6d2hxdzA0dmRpWnNoXzdiZ3lkbkgwck16QXJDOXIwc3ktONIBgwFBVV95cUxOMDhOSFYzaFl2OWxwTm4zOURBYTA3Nm9BS3p2c3BhUnJUa1F5RWJBWUZjTmxvcVNSUElYZFJrTlRTbzlsMG1vc2lqemFPUDF3T0h0YXhQOTYwOHBGRGR2Tjd6d2hxdzA0dmRpWnNoXzdiZ3lkbkgwck16QXJDOXIwc3ktOA?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6590bad48d9e10cd1b7575af",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:05:00+00:00",
+      "last_update": "2026-12-18T20:05:00+00:00",
+      "event": "Luigi Mangione sentenced to life in prison for killing UnitedHealthcare CEO Brian Thompson",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2024",
+        "and",
+        "anger",
+        "brian",
+        "capping",
+        "ceo",
+        "court",
+        "december",
+        "federal",
+        "filled",
+        "for",
+        "friday",
+        "hearing",
+        "killing",
+        "life",
+        "luigi",
+        "mangione",
+        "manhattan",
+        "prison",
+        "sentenced",
+        "tears",
+        "the",
+        "thompson",
+        "unitedhealthcare",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "Luigi Mangione sentenced to life in prison for killing UnitedHealthcare CEO Brian Thompson Luigi Mangione was sentenced Friday, December 18, in Manhattan federal court for the December 2024 killing of UnitedHealthcare CEO Brian Thompson, capping a hearing filled with tears, anger, and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson",
+          "published_at": "2026-12-18T20:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson",
+        "publisher_url": "https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c44bddf2a17393e742702e7",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:48:00+00:00",
+      "last_update": "2026-12-18T19:48:00+00:00",
+      "event": "AI could end private messaging within two years, warns Signal chief. Should WhatsApp users worry?",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accessible",
+        "apps",
+        "assistants",
+        "become",
+        "chief",
+        "conversations",
+        "could",
+        "end",
+        "even",
+        "fears",
+        "meredith",
+        "messaging",
+        "next",
+        "president",
+        "private",
+        "should",
+        "signal",
+        "that",
+        "the",
+        "two",
+        "use",
+        "users",
+        "warns",
+        "whatsapp",
+        "whittaker",
+        "within",
+        "worry",
+        "years"
+      ],
+      "source_excerpt": "AI could end private messaging within two years, warns Signal chief. Should WhatsApp users worry? Signal president Meredith Whittaker fears that private conversations could become accessible to AI assistants within the next two years, even on messaging apps that use end-to-end...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry",
+          "published_at": "2026-12-18T19:48:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry",
+        "publisher_url": "https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "acc15f34d38857fa2cd133a3",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:32:20+00:00",
+      "last_update": "2026-12-18T20:32:20+00:00",
+      "event": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "after",
+        "bitcoin",
+        "likely",
+        "next",
+        "painful",
+        "remain",
+        "subdued",
+        "year"
+      ],
+      "source_excerpt": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026",
+          "published_at": "2026-12-18T20:32:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026",
+        "publisher_url": "https://arynews.tv/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "faa75ef2561bc61034fd8f74",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:13:13+00:00",
+      "last_update": "2026-12-18T20:13:13+00:00",
+      "event": "Los Angeles container port set to break volume record after US-China trade truce",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "angeles",
+        "break",
+        "china",
+        "container",
+        "los",
+        "port",
+        "record",
+        "set",
+        "trade",
+        "truce",
+        "volume"
+      ],
+      "source_excerpt": "Los Angeles container port set to break volume record after US-China trade truce",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce",
+          "published_at": "2026-12-18T20:13:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce",
+        "publisher_url": "https://arynews.tv/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "03d7ab548f6da6f2680118e1",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:12:34+00:00",
+      "last_update": "2026-12-18T20:12:34+00:00",
+      "event": "بلاول بھٹو کے محمود اچکزئی اور ایمل ولی سے فون پر رابطے",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اختلاف",
+        "اسمبلی",
+        "اور",
+        "اچکزئی",
+        "ایمل",
+        "بلاول",
+        "بھٹو",
+        "حزب",
+        "خان",
+        "رابطے",
+        "زرداری",
+        "عوامی",
+        "فون",
+        "قائد",
+        "قومی",
+        "محمود",
+        "مرکزی",
+        "میں",
+        "نیشنل",
+        "ولی",
+        "پارٹی",
+        "پاکستان",
+        "پیپلز",
+        "چیئرمین"
+      ],
+      "source_excerpt": "پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے قومی اسمبلی میں قائد حزب اختلاف محمود خان اچکزئی اور عوامی نیشنل پارٹی کے مرکزی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643164",
+          "published_at": "2026-12-18T20:12:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643164",
+        "publisher_url": "https://jang.com.pk/news/1643164",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f3d5b1a48baa354d340a30b",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:36:18+00:00",
+      "last_update": "2026-12-18T20:36:18+00:00",
+      "event": "Growing hunger",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "growing",
+        "hunger",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Growing hunger The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5",
+          "published_at": "2026-12-18T20:36:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7d0c008abab6c0dd3a2a23c",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:36:18+00:00",
+      "last_update": "2026-12-18T20:36:18+00:00",
+      "event": "Beyond borders",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beyond",
+        "borders",
+        "express",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Beyond borders The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5",
+          "published_at": "2026-12-18T20:36:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "487a3e165777f01e659f2fee",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:26:08+00:00",
+      "last_update": "2026-12-18T20:26:08+00:00",
+      "event": "Motorcycle theft",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "motorcycle",
+        "the",
+        "theft",
+        "tribune"
+      ],
+      "source_excerpt": "Motorcycle theft The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xQlQ5VnJobXRkS3QweGJmelJYVEcwYjJ2UjVyakdHLWxMS2ZfYThqdXJ6Wktpa2taQkZIVVR3Y3ZwbXY4V3ZJdHRWeFZ1UDlfZHJiVFVWR3VYTkU1SDlRVkIxQjE?oc=5",
+          "published_at": "2026-12-18T20:26:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xQlQ5VnJobXRkS3QweGJmelJYVEcwYjJ2UjVyakdHLWxMS2ZfYThqdXJ6Wktpa2taQkZIVVR3Y3ZwbXY4V3ZJdHRWeFZ1UDlfZHJiVFVWR3VYTkU1SDlRVkIxQjE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "62db76e93acfc08ff7dd6520",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T20:23:40+00:00",
+      "last_update": "2026-12-18T20:23:40+00:00",
+      "event": "Poverty emergency",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "emergency",
+        "express",
+        "poverty",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Poverty emergency The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wYVpJWU41cDVEN1R1VEVkQkdrb21PcWZyX1Z5Y1Z5eXRRVU80VUxEVDVtSWhZQ1ZZNE9xdWUzTWFMeElpeUl5VDI5dkhfSk9tUXh1R3ZhQ3I4OEVaWUZheEttdHNpdlHSAW9BVV95cUxQaHVtbHZfOEdxZHZTa1Ria0RmOFpDNFp3WVp3cHV3TEF1TjdHTDljcmQ3aEZKNzJXeXBFeXliQl9fVkdlM0NqRncyYkZoeUJBWjNFaE5CWUNrUmpKOUJHZW9pRjg1UFJpenZya0luOUE?oc=5",
+          "published_at": "2026-12-18T20:23:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wYVpJWU41cDVEN1R1VEVkQkdrb21PcWZyX1Z5Y1Z5eXRRVU80VUxEVDVtSWhZQ1ZZNE9xdWUzTWFMeElpeUl5VDI5dkhfSk9tUXh1R3ZhQ3I4OEVaWUZheEttdHNpdlHSAW9BVV95cUxQaHVtbHZfOEdxZHZTa1Ria0RmOFpDNFp3WVp3cHV3TEF1TjdHTDljcmQ3aEZKNzJXeXBFeXliQl9fVkdlM0NqRncyYkZoeUJBWjNFaE5CWUNrUmpKOUJHZW9pRjg1UFJpenZya0luOUE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f1dfc64573ebdf37a55ee21b",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:14:00+00:00",
+      "last_update": "2026-12-18T19:14:00+00:00",
+      "event": "Zendaya makes unexpected revelation about her pregnancy costume",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "costume",
+        "her",
+        "international",
+        "makes",
+        "news",
+        "pregnancy",
+        "revelation",
+        "the",
+        "unexpected",
+        "zendaya"
+      ],
+      "source_excerpt": "Zendaya makes unexpected revelation about her pregnancy costume The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRktuMlJPbk8wNmJEdlJhTlNXdGVFckd1N053XzZCT2s4MjY2ZEp3S0Z5OFVmMTIxX01TVkNHNHRiMUJEeFloR29RaDE3QkNkQ0lKZjF0VEhuYnZjR05zVjRidF8yQWNLdzBhcnBvbmIwZEZYd3pZLTU5YUs4dFY4Q1RQcnVXUndMT0pxVmdPXzZXR3IweURNbDlxaktJNEprSTNDVNIBpAFBVV95cUxPRktuMlJPbk8wNmJEdlJhTlNXdGVFckd1N053XzZCT2s4MjY2ZEp3S0Z5OFVmMTIxX01TVkNHNHRiMUJEeFloR29RaDE3QkNkQ0lKZjF0VEhuYnZjR05zVjRidF8yQWNLdzBhcnBvbmIwZEZYd3pZLTU5YUs4dFY4Q1RQcnVXUndMT0pxVmdPXzZXR3IweURNbDlxaktJNEprSTNDVA?oc=5",
+          "published_at": "2026-12-18T19:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRktuMlJPbk8wNmJEdlJhTlNXdGVFckd1N053XzZCT2s4MjY2ZEp3S0Z5OFVmMTIxX01TVkNHNHRiMUJEeFloR29RaDE3QkNkQ0lKZjF0VEhuYnZjR05zVjRidF8yQWNLdzBhcnBvbmIwZEZYd3pZLTU5YUs4dFY4Q1RQcnVXUndMT0pxVmdPXzZXR3IweURNbDlxaktJNEprSTNDVNIBpAFBVV95cUxPRktuMlJPbk8wNmJEdlJhTlNXdGVFckd1N053XzZCT2s4MjY2ZEp3S0Z5OFVmMTIxX01TVkNHNHRiMUJEeFloR29RaDE3QkNkQ0lKZjF0VEhuYnZjR05zVjRidF8yQWNLdzBhcnBvbmIwZEZYd3pZLTU5YUs4dFY4Q1RQcnVXUndMT0pxVmdPXzZXR3IweURNbDlxaktJNEprSTNDVA?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "963ddf4aaa4fa5b8d2a96812",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:14:00+00:00",
+      "last_update": "2026-12-18T19:14:00+00:00",
+      "event": "Richard Allen's conviction in Delphi murders overturned in 2-1 appeals ruling",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allen",
+        "and",
+        "appeals",
+        "because",
+        "case",
+        "conviction",
+        "convictions",
+        "court",
+        "decision",
+        "delphi",
+        "denied",
+        "fair",
+        "friday",
+        "indiana",
+        "murders",
+        "must",
+        "overturned",
+        "retrial",
+        "reversed",
+        "richard",
+        "ruling",
+        "the",
+        "through",
+        "trial",
+        "was"
+      ],
+      "source_excerpt": "Richard Allen’s conviction in Delphi murders overturned in 2-1 appeals ruling On Friday, the Indiana Court of Appeals reversed the convictions of Richard Allen in the Delphi murders case in a 2-1 decision because Allen was denied a fair trial and must go through a retrial. Allen...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695636-richard-allens-conviction-in-delphi-murders-overturned-in-2-1-appeals-ruling",
+          "published_at": "2026-12-18T19:14:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTZNQUc5MmF2NWJaNEVKQUNVNkhsRW8wSnk1b3gxdmZfcER0c055OHVNMjYxUWJtUUFRVV9oMWQ4YjlXME84UVJ1TVN3M1ZhQ1k3bVJ4V2xhWnlBbjNka3ltQzhrWFZwa1FPOW5mY3JmVkJlRm1BbGJkUFpTZkR1YU5zSHU4MjA5cmg4SlVQSFR3a3ZyT0VrU1paRUxPaFNUU0h1Q3VhVDNJYTY1Nmc?oc=5",
+          "published_at": "2026-12-18T19:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695636-richard-allens-conviction-in-delphi-murders-overturned-in-2-1-appeals-ruling",
+        "publisher_url": "https://www.geo.tv/latest/695636-richard-allens-conviction-in-delphi-murders-overturned-in-2-1-appeals-ruling",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fcb0e0183166f47c31f447d9",
+      "remembered_at": "2026-12-18T21:17:48.940099+00:00",
+      "event_date": "2026-12-18T19:14:00+00:00",
+      "last_update": "2026-12-18T19:14:00+00:00",
+      "event": "Watch: Father in Nepal sprints to catch falling son mid-air from second floor",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "alerted",
+        "balcony",
+        "bikash",
+        "catch",
+        "chatting",
+        "falling",
+        "father",
+        "floor",
+        "from",
+        "fuyal",
+        "grocery",
+        "hanging",
+        "him",
+        "his",
+        "home",
+        "looked",
+        "mid",
+        "month",
+        "neighbour",
+        "nepal",
+        "old",
+        "railing",
+        "second",
+        "shopkeeper",
+        "son",
+        "sprints",
+        "the",
+        "their",
+        "time",
+        "was",
+        "watch",
+        "when",
+        "with"
+      ],
+      "source_excerpt": "Watch: Father in Nepal sprints to catch falling son mid-air from second floor A father in Nepal was chatting with a grocery shopkeeper when a neighbour alerted him to his 13-month-old son hanging from the balcony railing of their home. By the time Bikash Fuyal looked up, his son was...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695635-watch-father-in-nepal-sprints-to-catch-falling-son-mid-air-from-second-floor",
+          "published_at": "2026-12-18T19:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695635-watch-father-in-nepal-sprints-to-catch-falling-son-mid-air-from-second-floor",
+        "publisher_url": "https://www.geo.tv/latest/695635-watch-father-in-nepal-sprints-to-catch-falling-son-mid-air-from-second-floor",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-18T17:31:40.817309+00:00"
+  "updated_at": "2026-12-18T21:17:48.940099+00:00"
 }
