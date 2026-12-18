@@ -272980,7 +272980,1407 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "171bbbbbe0a9003c4d124137",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-17T22:27:17+00:00",
+      "last_update": "2026-12-18T05:13:26+00:00",
+      "event": "TODAY’S PAPER | December 18, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 18, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5",
+          "published_at": "2026-12-17T22:27:17+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSUhXOU9QQXEyd19sQmxFa3EwY2pnMDN4YTVhcTNsMlFEdTd4YXRSRjZMNkZFTGNYS3dRZEx6bXJGVGQxREVOVmlTd2VQRkNOMDlVQWh5OHVybU9HVEJuWXVBSHZibFFIalE?oc=5",
+          "published_at": "2026-12-18T00:44:56+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0xCbk8wVWRYZTBVZE5iOWFJTGM0bXVuQ0JRbFdxeXI2Rm9JZkVBTFREeFdQbmt2ajdqdkwtbGVnZHVUY2NZcWxmcHR5MFhVM2xtTzhtNnMtdWNMSEtJYlBtMzF5aGdBc2FiZVQtbTdVLVljbU5XTkNpbmxDZVNDU25mcTdndFJNSjhnbDVkcVc2U3VyYThJ?oc=5",
+          "published_at": "2026-12-18T04:29:40+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/petrol-diesel-price-update-for-today-18-dec-2026/",
+          "published_at": "2026-12-18T05:08:33+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/gold-silver-price-update-for-today-18-dec-2026/",
+          "published_at": "2026-12-18T05:13:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff4ccfdbe7010044eeb4bb66",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T04:32:05+00:00",
+      "event": "SBP governor stresses reforms for FDI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fdi",
+        "for",
+        "governor",
+        "reforms",
+        "sbp",
+        "stresses"
+      ],
+      "source_excerpt": "SBP governor stresses reforms for FDI Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/sbp-governor-calls-for-deep-reforms-as-pakistans-fdi-stuck-at-just-8-9-of-gdp/",
+          "published_at": "2026-12-18T04:32:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed9363c537a9d1c16c733ca3",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-17T23:04:20+00:00",
+      "last_update": "2026-12-18T05:57:43+00:00",
+      "event": "Netflix wins US broadcast rights for 2030, 2034 FIFA World Cups",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2030",
+        "2034",
+        "broadcast",
+        "cups",
+        "fifa",
+        "for",
+        "netflix",
+        "rights",
+        "samaa",
+        "wins",
+        "world"
+      ],
+      "source_excerpt": "Netflix wins US broadcast rights for 2030, 2034 FIFA World Cups Samaa TV",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+          "published_at": "2026-12-17T23:04:20+00:00"
+        },
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5",
+          "published_at": "2026-12-18T05:57:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac4df407c4d7f3c215cb89db",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T03:18:30+00:00",
+      "last_update": "2026-12-18T03:18:30+00:00",
+      "event": "Federation of Pakistan Chambers of Commerce and Industry elects new chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "chambers",
+        "chief",
+        "commerce",
+        "dawn",
+        "elects",
+        "federation",
+        "industry",
+        "new",
+        "pakistan"
+      ],
+      "source_excerpt": "Federation of Pakistan Chambers of Commerce and Industry elects new chief Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGxBSFNuU2Zuak5SaGE2U0k3ZmM4MTRaeXJhc20tUzFyc2FGU0JZRXVUWVVZUXhPaTAxdVJaX2dHa09wRi1HWG1lVFRyRzg1dTNNanpBVm9vLUlqYTAxenI3MDU2T25Zc2FURDEzdWFXTHFYMjJUQ0hfZjFRdDFvZ1dzbk1ld1cwZDhvaUs3T29YdXlSV3NVSXROcV9Pc1JoVFFSajh2bEw2LVk?oc=5",
+          "published_at": "2026-12-18T03:18:30+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ09zSWFHXzVUeVlrc0R4MUtxOEhoVjVnV2YtcDhEeEtvNTNWZFZPYmRWOEoyR0pNaldpY0VKX2JoZkNWY2VESHBscXU3TnRiWEdkVEVfczVsNm4yUF9wdEM4SU00NzJfVkRlQmZoRWgtbjdtVE85Z3FOZUlwZ0ZUVHhybndzRG9ucjFBYWhqVlJnSjZwSFprSjdvZEw2VTF4S2J0QkNZbUxCQkNwRlFwbnJvTG9welU?oc=5",
+          "published_at": "2026-12-18T03:18:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGxBSFNuU2Zuak5SaGE2U0k3ZmM4MTRaeXJhc20tUzFyc2FGU0JZRXVUWVVZUXhPaTAxdVJaX2dHa09wRi1HWG1lVFRyRzg1dTNNanpBVm9vLUlqYTAxenI3MDU2T25Zc2FURDEzdWFXTHFYMjJUQ0hfZjFRdDFvZ1dzbk1ld1cwZDhvaUs3T29YdXlSV3NVSXROcV9Pc1JoVFFSajh2bEw2LVk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "245774230a4c6685eea6a2d5",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T00:45:10+00:00",
+      "last_update": "2026-12-18T02:48:24+00:00",
+      "event": "Minister eyes $100bn exports",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100bn",
+        "dawn",
+        "exports",
+        "eyes",
+        "minister"
+      ],
+      "source_excerpt": "Minister eyes $100bn exports Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5",
+          "published_at": "2026-12-18T00:45:10+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052087/planning-minister-eyes-100bn-export-target",
+          "published_at": "2026-12-18T02:48:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a067477d677dc6df14bcd67",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:23:40+00:00",
+      "last_update": "2026-12-18T04:23:40+00:00",
+      "event": "Saudi Crown Prince Mohammed bin Salman receives rare purple gold junaih",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "bin",
+        "crown",
+        "gold",
+        "junaih",
+        "mohammed",
+        "prince",
+        "purple",
+        "rare",
+        "receives",
+        "salman",
+        "saudi"
+      ],
+      "source_excerpt": "Saudi Crown Prince Mohammed bin Salman receives rare purple gold junaih ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTNWakYwSTg3SDZ5ajdOSXBCM0dOazI0QVM2WHI5OURLX2V3N09Ra09PdnhKRm5IT2VHa3RGMGQwRU5YUm1NN2hUeVJMaDIyZDI3Qi1VQUJ1akNySlJ0MU9kY0VsbmMtUTZ2V2dOcFAtbk5rSHN5d3JFQ29GTk8ydmxPZjFGdjVy?oc=5",
+          "published_at": "2026-12-18T04:23:40+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/saudi-crown-prince-mohammed-bin-salman-gets-purple-gold-junaih",
+          "published_at": "2026-12-18T04:23:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTNWakYwSTg3SDZ5ajdOSXBCM0dOazI0QVM2WHI5OURLX2V3N09Ra09PdnhKRm5IT2VHa3RGMGQwRU5YUm1NN2hUeVJMaDIyZDI3Qi1VQUJ1akNySlJ0MU9kY0VsbmMtUTZ2V2dOcFAtbk5rSHN5d3JFQ29GTk8ydmxPZjFGdjVy?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0bd786becad29915a843ec5a",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:28:04+00:00",
+      "last_update": "2026-12-18T05:28:04+00:00",
+      "event": "US Congressional watchdog recommends dismissing allegations against Congresswoman Ilhan Omar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "allegations",
+        "congressional",
+        "congresswoman",
+        "dawn",
+        "dismissing",
+        "ilhan",
+        "omar",
+        "recommends",
+        "watchdog"
+      ],
+      "source_excerpt": "US Congressional watchdog recommends dismissing allegations against Congresswoman Ilhan Omar Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenpER0lrckFFTTctTUd2Znl4RHpjSzh0emtUS0l3UmlVQWpTOVk5TDhYTDZ6M29PT2F3cHB6V3h3eEhkN0Y4MUdfTlRLSlFndmlTWGwzMEotbmVNMmpzZ2xNWmpIWVdHOWZHV3pTbUFYRUdXNmotOWNpZUNCdVphdDlySDU2M3dnUXRFTVNlT1BEcDBlSzloQnUxTEN6LXpnMy1XbEs0cW1oMGpybE5oS19MeVVhS0tEdThQSTM3bjduWUx2?oc=5",
+          "published_at": "2026-12-18T05:28:04+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052100/us-congressional-watchdog-recommends-dismissing-allegations-against-congresswoman-ilhan-omar",
+          "published_at": "2026-12-18T05:28:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenpER0lrckFFTTctTUd2Znl4RHpjSzh0emtUS0l3UmlVQWpTOVk5TDhYTDZ6M29PT2F3cHB6V3h3eEhkN0Y4MUdfTlRLSlFndmlTWGwzMEotbmVNMmpzZ2xNWmpIWVdHOWZHV3pTbUFYRUdXNmotOWNpZUNCdVphdDlySDU2M3dnUXRFTVNlT1BEcDBlSzloQnUxTEN6LXpnMy1XbEs0cW1oMGpybE5oS19MeVVhS0tEdThQSTM3bjduWUx2?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5f8763da372e2c0ce3c1b055",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:27:29+00:00",
+      "last_update": "2026-12-18T05:27:29+00:00",
+      "event": "How Afghan women are resisting the medical school ban",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "are",
+        "ban",
+        "dawn",
+        "how",
+        "medical",
+        "resisting",
+        "school",
+        "the",
+        "women"
+      ],
+      "source_excerpt": "How Afghan women are resisting the medical school ban Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT19tSlNLMHNZNnpLX1MwbzlmcHlTalZFS3IxaFBZSmlQTklpNVpQSHZ0OFJjcEpLZ09LeEhJZnFQb3phTWJNNXdfOVpORXItb0h2OFRZUGhxNUFRdnU2OVFCRjhWWS02eVg4M2xYblZqSHlZSnQ5bHdPal8tS091VFQ2c2hBTERtbDZrOFVqUGg?oc=5",
+          "published_at": "2026-12-18T05:27:29+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052102/how-afghan-women-are-resisting-the-medical-school-ban",
+          "published_at": "2026-12-18T05:27:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT19tSlNLMHNZNnpLX1MwbzlmcHlTalZFS3IxaFBZSmlQTklpNVpQSHZ0OFJjcEpLZ09LeEhJZnFQb3phTWJNNXdfOVpORXItb0h2OFRZUGhxNUFRdnU2OVFCRjhWWS02eVg4M2xYblZqSHlZSnQ5bHdPal8tS091VFQ2c2hBTERtbDZrOFVqUGg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "024e7a2285f048e0c503b721",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:56:20+00:00",
+      "last_update": "2026-12-18T05:40:43+00:00",
+      "event": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "east",
+        "for",
+        "gain",
+        "heads",
+        "middle",
+        "oil",
+        "premium",
+        "reboot",
+        "risk",
+        "tanker",
+        "weekly"
+      ],
+      "source_excerpt": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+          "published_at": "2026-12-18T04:56:20+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEs2UGh2ZjV5WnZmT1ZyaHEzVjlWdHVQMzdwbWd5QlAxNG9IZjZYVXJRUzJLb1JUQkJiVzlBTVFXNk4wVEFZV1hqSHBfTVhaeWdwS0toWmdielV1czZ1eW1OUW9JLVVnZG9nd29RaUVtRnlRN3hmb1NkUXRGV1drTE9tUnAySHhMSFkxZllwdWhROHFlZ25qZDZqRURYX29POFFaVjg4VFhZWG5Pbk56QlNtbEzSAbwBQVVfeXFMT09qTm1QSFdpZTEzTVBLU050ak1QS3lhVnEwamhSTnVvbEx2NGJkWWxNVkdCb0xwNkthcW85SUhMcHI2TjZkdFlTVzNUMUVhaVIybHdNSzM2UGFaRHQyaUdqNGh6cHNOQXlUY3FsSDZ1V3BCSkdiRERQdFZSYUJIUlN4cm8zNFAwb0VNV1R1OWNZOUpFdzNEOEdzdzJBNENxS1ZjeXV4OUpMakRmbTUxb2gtc09Ld05Hcmt5a2M?oc=5",
+          "published_at": "2026-12-18T05:40:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+        "publisher_url": "https://arynews.tv/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2de4ac1d8b4f4d0731ddd2ac",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:52:25+00:00",
+      "last_update": "2026-12-18T05:52:25+00:00",
+      "event": "Pakistan exports surge 23% to $3.78bn in November",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "78bn",
+        "exports",
+        "november",
+        "pakistan",
+        "samaa",
+        "surge"
+      ],
+      "source_excerpt": "Pakistan exports surge 23% to $3.78bn in November Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYURoUldfTGNEcGpBTExGSkhJZWJpQ25jLWItU21GbkZiVnBrYng3WEN1V1BPbGRVcWxOOGZ3MlpmM1RNU2R5TWwzdzJHOWVLM2lwR0RtU24wOGk5QlhpT000R09XUVplU1ZMdU9OLWs0SUc2STdzZkxGcEt3X05mY1pn?oc=5",
+          "published_at": "2026-12-18T05:52:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYURoUldfTGNEcGpBTExGSkhJZWJpQ25jLWItU21GbkZiVnBrYng3WEN1V1BPbGRVcWxOOGZ3MlpmM1RNU2R5TWwzdzJHOWVLM2lwR0RtU24wOGk5QlhpT000R09XUVplU1ZMdU9OLWs0SUc2STdzZkxGcEt3X05mY1pn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "32ef0fbdb239829298d0f128",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:46:21+00:00",
+      "last_update": "2026-12-18T05:46:21+00:00",
+      "event": "3 terrorists killed in joint CTD-army operation in Peshawar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "army",
+        "ctd",
+        "joint",
+        "killed",
+        "operation",
+        "peshawar",
+        "samaa",
+        "terrorists"
+      ],
+      "source_excerpt": "3 terrorists killed in joint CTD-army operation in Peshawar Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnFBQTNIYWVzUTRQLVBJNU1LWTg4dHk3aVl4MmVTQk9KVHJzUXdsYldjOVVEQzU4cFl6bGhMVHhnT1psbzJsblpKQkdWWHJjelRZQkJFVkJOY0xCV3R1N1hVSEt3TDlhNzRLNnFLYTc5Mkw4dDRNVUxFZDNFNDhsSHpIbUdaWXUtY2RhN0dRM005RUp4R1E?oc=5",
+          "published_at": "2026-12-18T05:46:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnFBQTNIYWVzUTRQLVBJNU1LWTg4dHk3aVl4MmVTQk9KVHJzUXdsYldjOVVEQzU4cFl6bGhMVHhnT1psbzJsblpKQkdWWHJjelRZQkJFVkJOY0xCV3R1N1hVSEt3TDlhNzRLNnFLYTc5Mkw4dDRNVUxFZDNFNDhsSHpIbUdaWXUtY2RhN0dRM005RUp4R1E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1163b76a853547a87da13812",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:39:20+00:00",
+      "last_update": "2026-12-18T04:39:20+00:00",
+      "event": "Millions in Sindh left without health insurance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "health",
+        "insurance",
+        "left",
+        "millions",
+        "sindh",
+        "the",
+        "tribune",
+        "without"
+      ],
+      "source_excerpt": "Millions in Sindh left without health insurance The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSk9EVnA5NGpQX1ZPUTNJdHVsbzA0WXB0VTkydjNiTE5McTg4QmdNc19mRDZ3Y3U1azV6eVdocWNJV2JFeWFpS0k1SDkwTG5kYzBta1RXbElmQWppVzd3V0c0VEVPbE5jQ2ptdTVyazBZYjBCRDhuaDVrUzh6NGxHeEtnNW9BalNWSkFEUNIBlAFBVV95cUxQSXI2VGVkd0xZZUlRNVc4Ty1QRUltZGdjNFFQWFhubEZRMF9HSnhmeTU1ZWZtbjhxM2JUSzZ3YkJaSzBSWUIxTWVVYjhsMnc1U2ZJbjcydndBTl9mV3k0SzdKZk5YeEZBSGljaXdta1VjNTFMcXFleDFpREVnMUlod1J5aFJEMk9sMDNJMlFGTjRGUHN0?oc=5",
+          "published_at": "2026-12-18T04:39:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSk9EVnA5NGpQX1ZPUTNJdHVsbzA0WXB0VTkydjNiTE5McTg4QmdNc19mRDZ3Y3U1azV6eVdocWNJV2JFeWFpS0k1SDkwTG5kYzBta1RXbElmQWppVzd3V0c0VEVPbE5jQ2ptdTVyazBZYjBCRDhuaDVrUzh6NGxHeEtnNW9BalNWSkFEUNIBlAFBVV95cUxQSXI2VGVkd0xZZUlRNVc4Ty1QRUltZGdjNFFQWFhubEZRMF9HSnhmeTU1ZWZtbjhxM2JUSzZ3YkJaSzBSWUIxTWVVYjhsMnc1U2ZJbjcydndBTl9mV3k0SzdKZk5YeEZBSGljaXdta1VjNTFMcXFleDFpREVnMUlod1J5aFJEMk9sMDNJMlFGTjRGUHN0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "891a09e1739ba7bbf0e1aaa8",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:26:45+00:00",
+      "last_update": "2026-12-18T04:26:45+00:00",
+      "event": "Investigation reports: Lahore High Court asks FIA DG not to replicate police system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aalia",
+        "agency",
+        "are",
+        "asks",
+        "chief",
+        "computer",
+        "court",
+        "directed",
+        "director",
+        "federal",
+        "fia",
+        "general",
+        "high",
+        "introduced",
+        "investigation",
+        "justice",
+        "lahore",
+        "neelum",
+        "not",
+        "operators",
+        "police",
+        "prepared",
+        "punjab",
+        "replicate",
+        "reports",
+        "supplementary",
+        "system",
+        "the",
+        "thursday",
+        "under",
+        "which",
+        "zimnis"
+      ],
+      "source_excerpt": "LAHORE: Lahore High Court Chief Justice Aalia Neelum on Thursday directed the Federal Investigation Agency (FIA) director general not to replicate in the agency a system introduced in Punjab Police under which supplementary investigation reports (Zimnis) are prepared by computer operators. The chief",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051937/investigation-reports-lahore-high-court-asks-fia-dg-not-to-replicate-police-system",
+          "published_at": "2026-12-18T04:26:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051937/investigation-reports-lahore-high-court-asks-fia-dg-not-to-replicate-police-system",
+        "publisher_url": "https://www.dawn.com/news/2051937/investigation-reports-lahore-high-court-asks-fia-dg-not-to-replicate-police-system",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "799f94f7d27a37a3a1e5fb4e",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:33:20+00:00",
+      "last_update": "2026-12-18T04:33:20+00:00",
+      "event": "Girl student ‘raped’ by academy owner in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "academy",
+        "accompany",
+        "allegedly",
+        "alongside",
+        "area",
+        "arrested",
+        "asked",
+        "car",
+        "female",
+        "for",
+        "girl",
+        "here",
+        "him",
+        "his",
+        "lahore",
+        "owner",
+        "parked",
+        "per",
+        "place",
+        "police",
+        "pretext",
+        "private",
+        "raped",
+        "raping",
+        "reports",
+        "sabzazar",
+        "second",
+        "some",
+        "student",
+        "suspect",
+        "the",
+        "thursday",
+        "travelling",
+        "was",
+        "while",
+        "year"
+      ],
+      "source_excerpt": "LAHORE: The owner of a private academy was arrested for allegedly raping a second-year female student in the Sabzazar area here on Thursday. As per police reports, the suspect asked the student to accompany him to a place in his car on some pretext. While travelling, he parked the car alongside a ro",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051934/girl-student-raped-by-academy-owner-in-lahore",
+          "published_at": "2026-12-18T04:33:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051934/girl-student-raped-by-academy-owner-in-lahore",
+        "publisher_url": "https://www.dawn.com/news/2051934/girl-student-raped-by-academy-owner-in-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "62049a8d3b701793d34e4236",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:30:57+00:00",
+      "last_update": "2026-12-18T04:30:57+00:00",
+      "event": "PPP blames Punjab govt for LG polls’ suspension",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accused",
+        "alleged",
+        "blames",
+        "deliberately",
+        "elections",
+        "faisal",
+        "for",
+        "government",
+        "govt",
+        "lacunae",
+        "lahore",
+        "leaving",
+        "legislation",
+        "local",
+        "mir",
+        "pakistan",
+        "party",
+        "peoples",
+        "polls",
+        "postponement",
+        "ppp",
+        "president",
+        "punjab",
+        "repeated",
+        "result",
+        "resulting",
+        "statement",
+        "suspension",
+        "that",
+        "the",
+        "thursday",
+        "was"
+      ],
+      "source_excerpt": "LAHORE: Pakistan Peoples Party (PPP) Lahore President Faisal Mir on Thursday accused the Punjab government of deliberately leaving lacunae in legislation, resulting in suspension of local government elections. In a statement, Mr Mir alleged that the repeated postponement of the polls was a result of",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051939/ppp-blames-punjab-govt-for-lg-polls-suspension",
+          "published_at": "2026-12-18T04:30:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051939/ppp-blames-punjab-govt-for-lg-polls-suspension",
+        "publisher_url": "https://www.dawn.com/news/2051939/ppp-blames-punjab-govt-for-lg-polls-suspension",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "501b8220f8db8d63b7e02e11",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:20:56+00:00",
+      "last_update": "2026-12-18T04:20:56+00:00",
+      "event": "Four held in child sexual exploitation cases in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abuse",
+        "agency",
+        "alleged",
+        "and",
+        "arrested",
+        "cases",
+        "child",
+        "creation",
+        "crime",
+        "cyber",
+        "director",
+        "distribution",
+        "exploitation",
+        "four",
+        "has",
+        "hassan",
+        "held",
+        "investigation",
+        "involving",
+        "jahangir",
+        "lahore",
+        "material",
+        "media",
+        "multan",
+        "national",
+        "nccia",
+        "possession",
+        "region",
+        "said",
+        "separate",
+        "sexual",
+        "social",
+        "suspe",
+        "suspects",
+        "the",
+        "through",
+        "two",
+        "wattoo"
+      ],
+      "source_excerpt": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) has arrested four suspects in two separate cases involving the alleged creation, possession and distribution of child sexual abuse material through social media in Multan region. Multan NCCIA Director Jahangir Hassan Wattoo said the suspe",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2051946/four-held-in-child-sexual-exploitation-cases-in-lahore",
+          "published_at": "2026-12-18T04:20:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2051946/four-held-in-child-sexual-exploitation-cases-in-lahore",
+        "publisher_url": "https://www.dawn.com/news/2051946/four-held-in-child-sexual-exploitation-cases-in-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "69d4545f6ca1d9232bdb5694",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:55:00+00:00",
+      "last_update": "2026-12-18T05:55:00+00:00",
+      "event": "Two-state solution becoming 'geographical impossibility' amid Israeli illegal settlements, Pakistan warns UN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "2026",
+        "780",
+        "ambassador",
+        "amid",
+        "becoming",
+        "calls",
+        "ceasefire",
+        "cessation",
+        "deceber",
+        "envoy",
+        "for",
+        "gaza",
+        "geographical",
+        "haider",
+        "illegal",
+        "immediate",
+        "impossibility",
+        "islamabad",
+        "israeli",
+        "killed",
+        "oct",
+        "pakistan",
+        "pakistanun_nypakistan",
+        "palestinians",
+        "permanent",
+        "representative",
+        "session",
+        "settlements",
+        "shah",
+        "since",
+        "solution",
+        "speaks",
+        "state",
+        "syed",
+        "the",
+        "two",
+        "unsc",
+        "warns"
+      ],
+      "source_excerpt": "Pakistan's Permanent Representative to the UN Ambassador Syed Haider Shah speaks at a UNSC session on Deceber 17, 2026. — X@PakistanUN_NYPakistan calls for immediate cessation of Israeli settlements.1,780 Palestinians killed in Gaza since Oct 2025 ceasefire: envoy.Islamabad...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un",
+          "published_at": "2026-12-18T05:55:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUU5YbGRrVGlNWnpEdlZyQTlNSjBaelpuYlQzM0t1NWZGMFV5UDBfcnptM20zbEpudGVxUldZUEpMUTg4b19qaW16NGlUVkJCV2RwZDl2OEQ3N3E4N25oYlc1QThyemFwcUlaeWU5ek9GalllenpMc2tmdmZRQjY4WTdEV3pjbFFyRF9FWm0wWms2c21pSEdVTmJEQl8zOVJOT0tULVNwMFZzVUV2U0RueVJkWjZrY3dWTW14SS1faWJOYkVJQVZhNzBTc0VQSG1tRG5pWg?oc=5",
+          "published_at": "2026-12-18T05:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un",
+        "publisher_url": "https://www.geo.tv/latest/695546-two-state-solution-becoming-geographical-impossibility-amid-israeli-illegal-settlements-pakistan-warns-un",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35c69ef2873611766384ba78",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:36:11+00:00",
+      "last_update": "2026-12-18T05:36:11+00:00",
+      "event": "Karachi Book Fair: Awais Qadir Shah calls on youth to promote reading culture",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "awais",
+        "book",
+        "calls",
+        "culture",
+        "fair",
+        "karachi",
+        "promote",
+        "qadir",
+        "reading",
+        "shah",
+        "youth"
+      ],
+      "source_excerpt": "Karachi Book Fair: Awais Qadir Shah calls on youth to promote reading culture",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-book-fair-awais-qadir-shah-calls-on-youth-to-promote-reading-culture",
+          "published_at": "2026-12-18T05:36:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-book-fair-awais-qadir-shah-calls-on-youth-to-promote-reading-culture",
+        "publisher_url": "https://arynews.tv/karachi-book-fair-awais-qadir-shah-calls-on-youth-to-promote-reading-culture",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "efcd001a9834c1dcd1c61c78",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:07:10+00:00",
+      "last_update": "2026-12-18T04:07:10+00:00",
+      "event": "Pakistan: A beacon of religious harmony",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beacon",
+        "express",
+        "harmony",
+        "pakistan",
+        "religious",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan: A beacon of religious harmony The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFlMRXhnU0pjcjRFWWJ4MUMwcDd4ellUZ3YxT2xjREI2b1JqcFVaRzRiWHpRS25DeGpPQTVDWG5xRTdfNWdodEEzdGphTjdOZjM3dk5reWNOdGZrZXU5cTA1Z29CVXQ4Q2syUlJpdWtGSlZ4NWxiTHVqWXVBanNIadIBiAFBVV95cUxPM1pYUVMxWFlJMDR2WUtKcHNRRVluMU40VEhDdHh4UmRaN25XMkhwRUtHVnFYZzJTVl9OenFWdmI4bkhsc1ZjcHZwQy1KYVZZczJPRndaUU8zb1NWb3VlekRtSGIySWF1dVZ5VFlkVDY2eTFtVXVmUWtIYURkeERDaG5NQkdwNUJv?oc=5",
+          "published_at": "2026-12-18T04:07:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFlMRXhnU0pjcjRFWWJ4MUMwcDd4ellUZ3YxT2xjREI2b1JqcFVaRzRiWHpRS25DeGpPQTVDWG5xRTdfNWdodEEzdGphTjdOZjM3dk5reWNOdGZrZXU5cTA1Z29CVXQ4Q2syUlJpdWtGSlZ4NWxiTHVqWXVBanNIadIBiAFBVV95cUxPM1pYUVMxWFlJMDR2WUtKcHNRRVluMU40VEhDdHh4UmRaN25XMkhwRUtHVnFYZzJTVl9OenFWdmI4bkhsc1ZjcHZwQy1KYVZZczJPRndaUU8zb1NWb3VlekRtSGIySWF1dVZ5VFlkVDY2eTFtVXVmUWtIYURkeERDaG5NQkdwNUJv?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0aa2fda7e647619af0f999a3",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:02:42+00:00",
+      "last_update": "2026-12-18T04:02:42+00:00",
+      "event": "Pakistan urges action on global youth pledges",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "express",
+        "global",
+        "pakistan",
+        "pledges",
+        "the",
+        "tribune",
+        "urges",
+        "youth"
+      ],
+      "source_excerpt": "Pakistan urges action on global youth pledges The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWZUd0xROUlHdWlVRTROZElFSnc5YmxCb3k2RUJFNVRnODR3eEVTM2NLZ2VPeXFIQjQyaWUyUnhvaGZSTXFha1I1SU1VVklsU2tJQXZMcnZLU09aUGZ2bmthU0U1cnVudFdGaXVVVHRvQWFER3EyLUpnd2l3SjBxUlF1aTg3M3lXWnfSAZIBQVVfeXFMUHdxeTRRWUpLTWlVMUQxRGZ0RGhaQmRpY2M3QVVYRTBWRFM4SVN5ZVd2Q29LbmN0NlFnMGNCcHVHRHhBRTdXc1N2T09SSHlISkxDMzdNLW9XbFF3MjlCaTlZMEc5Z3F3NzY0RS1VOVluOC1CSHNqZnMtaTRmcENCeGJZdnBmcDZULU1aNWxFTTBRNFE?oc=5",
+          "published_at": "2026-12-18T04:02:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWZUd0xROUlHdWlVRTROZElFSnc5YmxCb3k2RUJFNVRnODR3eEVTM2NLZ2VPeXFIQjQyaWUyUnhvaGZSTXFha1I1SU1VVklsU2tJQXZMcnZLU09aUGZ2bmthU0U1cnVudFdGaXVVVHRvQWFER3EyLUpnd2l3SjBxUlF1aTg3M3lXWnfSAZIBQVVfeXFMUHdxeTRRWUpLTWlVMUQxRGZ0RGhaQmRpY2M3QVVYRTBWRFM4SVN5ZVd2Q29LbmN0NlFnMGNCcHVHRHhBRTdXc1N2T09SSHlISkxDMzdNLW9XbFF3MjlCaTlZMEc5Z3F3NzY0RS1VOVluOC1CSHNqZnMtaTRmcENCeGJZdnBmcDZULU1aNWxFTTBRNFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a493c006194c7254ec93a967",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:36:57+00:00",
+      "last_update": "2026-12-18T04:36:57+00:00",
+      "event": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+          "published_at": "2026-12-18T04:36:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31ceb836e0cfe620eb0806e6",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T03:48:24+00:00",
+      "last_update": "2026-12-18T03:48:24+00:00",
+      "event": "WWF-P launches project to assess stingray fisheries in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "announced",
+        "assess",
+        "assessment",
+        "comprehensive",
+        "conserv",
+        "conservation",
+        "first",
+        "fisheries",
+        "for",
+        "fund",
+        "held",
+        "hotel",
+        "karachi",
+        "launch",
+        "launches",
+        "local",
+        "month",
+        "nature",
+        "pakistan",
+        "project",
+        "shark",
+        "stingray",
+        "supported",
+        "the",
+        "thursday",
+        "wide",
+        "workshop",
+        "world",
+        "wwf"
+      ],
+      "source_excerpt": "KARACHI: The World Wide Fund for Nature-Pakistan (WWF-P) announced on Thursday the launch of Pakistan’s first comprehensive assessment of stingray fisheries at a workshop held at a local hotel. Supported by the Shark Conservation Fund, the 18-month project — Stingray Fisheries Assessment and Conserv",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052001/wwf-p-launches-project-to-assess-stingray-fisheries-in-karachi",
+          "published_at": "2026-12-18T03:48:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052001/wwf-p-launches-project-to-assess-stingray-fisheries-in-karachi",
+        "publisher_url": "https://www.dawn.com/news/2052001/wwf-p-launches-project-to-assess-stingray-fisheries-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9e42afc8d97ada959705433",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T03:45:35+00:00",
+      "last_update": "2026-12-18T03:45:35+00:00",
+      "event": "Sindh cabinet extends Rangers’ deployment for another year",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abled",
+        "also",
+        "and",
+        "another",
+        "approval",
+        "approved",
+        "cabinet",
+        "courts",
+        "decisions",
+        "deployment",
+        "differently",
+        "division",
+        "exte",
+        "extends",
+        "extension",
+        "for",
+        "important",
+        "including",
+        "karachi",
+        "one",
+        "other",
+        "pakistan",
+        "persons",
+        "rangers",
+        "reforms",
+        "registration",
+        "seminaries",
+        "series",
+        "sindh",
+        "special",
+        "the",
+        "thursday",
+        "took",
+        "year"
+      ],
+      "source_excerpt": "KARACHI: The Sindh cabinet on Thursday approved a one-year extension in the deployment of Pakistan Rangers (Sindh) in Karachi Division. It also took a series of other important decisions including approval for seminaries registration reforms and special courts for differently-abled persons. The exte",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052005/sindh-cabinet-extends-rangers-deployment-for-another-year",
+          "published_at": "2026-12-18T03:45:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052005/sindh-cabinet-extends-rangers-deployment-for-another-year",
+        "publisher_url": "https://www.dawn.com/news/2052005/sindh-cabinet-extends-rangers-deployment-for-another-year",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5bd7b67f9ac263f2a61be971",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T03:35:38+00:00",
+      "last_update": "2026-12-18T03:35:38+00:00",
+      "event": "Retail fresh milk price raised by Rs10 a litre in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "250",
+        "and",
+        "commissioner",
+        "commodities",
+        "control",
+        "effect",
+        "essential",
+        "fresh",
+        "from",
+        "hassan",
+        "immediate",
+        "increase",
+        "increased",
+        "issued",
+        "karachi",
+        "litre",
+        "milk",
+        "naqvi",
+        "notification",
+        "notified",
+        "officially",
+        "preventio",
+        "price",
+        "raised",
+        "retail",
+        "rs10",
+        "rs240",
+        "said",
+        "section",
+        "sindh",
+        "syed",
+        "the",
+        "this",
+        "thursday",
+        "under",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "KARACHI: Fresh milk price was officially increased from Rs240 to 250 a litre with immediate effect. A notification to this effect was issued by Commissioner Syed Hassan Naqvi on Thursday. It said the increase was notified under Section 7 of the Sindh Essential Commodities Price Control and Preventio",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052009/retail-fresh-milk-price-raised-by-rs10-a-litre-in-karachi",
+          "published_at": "2026-12-18T03:35:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052009/retail-fresh-milk-price-raised-by-rs10-a-litre-in-karachi",
+        "publisher_url": "https://www.dawn.com/news/2052009/retail-fresh-milk-price-raised-by-rs10-a-litre-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e99e7c1244f936790011d1d",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T03:28:03+00:00",
+      "last_update": "2026-12-18T03:28:03+00:00",
+      "event": "Prosperity rings hollow when Pakistan’s resource-rich peripheries remain impoverished",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "hollow",
+        "impoverished",
+        "pakistan",
+        "peripheries",
+        "prosperity",
+        "remain",
+        "resource",
+        "rich",
+        "rings",
+        "when"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052096/prosperity-rings-hollow-when-pakistans-resource-rich-peripheries-remain-impoverished",
+          "published_at": "2026-12-18T03:28:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052096/prosperity-rings-hollow-when-pakistans-resource-rich-peripheries-remain-impoverished",
+        "publisher_url": "https://www.dawn.com/news/2052096/prosperity-rings-hollow-when-pakistans-resource-rich-peripheries-remain-impoverished",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f02070dd8ad2a8aad7e83e67",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T05:29:16+00:00",
+      "last_update": "2026-12-18T05:29:16+00:00",
+      "event": "Gold set for second weekly fall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fall",
+        "for",
+        "gold",
+        "samaa",
+        "second",
+        "set",
+        "weekly"
+      ],
+      "source_excerpt": "Gold set for second weekly fall Samaa TV",
+      "sources": [
+        {
+          "name": "Samaa TV",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucTlLazV6b2R0UldQUFU2MkxxemtRaGdsOHY5bFQ1TS11NmpwSEdFTnIxUXA5Z0lBenNDSk5OLUdwLUtuRk1uaWNZM2R1NzVYMkhqcDdCSWxFQmFKcXNhR3d4WEJDNjZuUmtFTVRYRlI?oc=5",
+          "published_at": "2026-12-18T05:29:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Samaa TV",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucTlLazV6b2R0UldQUFU2MkxxemtRaGdsOHY5bFQ1TS11NmpwSEdFTnIxUXA5Z0lBenNDSk5OLUdwLUtuRk1uaWNZM2R1NzVYMkhqcDdCSWxFQmFKcXNhR3d4WEJDNjZuUmtFTVRYRlI?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9bd48f3d35af3831ecac1178",
+      "remembered_at": "2026-12-18T05:58:51.890707+00:00",
+      "event_date": "2026-12-18T04:19:26+00:00",
+      "last_update": "2026-12-18T04:19:26+00:00",
+      "event": "News stories for Fahd Ali",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "dawn",
+        "fahd",
+        "for",
+        "news",
+        "stories"
+      ],
+      "source_excerpt": "News stories for Fahd Ali Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yZy02bmJQNHhneXJXU3hWelJQWTBLbUtkUEhUTVVwanJ5aU5LRGdIQ0dnQTVDY2prejhHX0w0MWJhT3pna1pnU3luOGctQjB5UG92V1VR?oc=5",
+          "published_at": "2026-12-18T04:19:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yZy02bmJQNHhneXJXU3hWelJQWTBLbUtkUEhUTVVwanJ5aU5LRGdIQ0dnQTVDY2prejhHX0w0MWJhT3pna1pnU3luOGctQjB5UG92V1VR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-18T00:47:20.518333+00:00"
+  "updated_at": "2026-12-18T05:58:51.890707+00:00"
 }

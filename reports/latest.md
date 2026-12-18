@@ -1,10 +1,10 @@
-# News Hub report - Fri 18 Dec, 05:47 AM PKT
+# News Hub report - Fri 18 Dec, 10:58 AM PKT
 
 ## Collection
-- New items this run: 107 | items in rolling pool: 298
-- Unique story clusters: 260 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 6
-- Items per outlet: Dawn 34, The Express Tribune 14, Al Jazeera 9, Geo News 7, The Verge 5, BBC World 4, The News International 3, Engadget 3, Business Recorder 3, Jang Urdu 2, TechCrunch 2, GSMArena 2
+- New items this run: 125 | items in rolling pool: 226
+- Unique story clusters: 190 (duplicates merged: 36)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 3
+- Items per outlet: The Express Tribune 15, Investify 15, Dawn Pakistan 11, Dawn Latest 10, Al Jazeera 10, Profit by Pakistan Today 7, Geo News 6, ARY News 6, ProPakistani 6, The News International 5, Samaa TV 4, Dawn 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,163 +24,140 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 115/120 | empty: 5 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Gilgit-Baltistan Desk | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein Files Legislation  [NORMAL]
-- Poster: ایوانِ نمائندگان کی ٹرمپ کے خلاف کھلی بغاوت، ایپسٹین فائلز ویٹو مسترد / US House Overrides Trump's Veto on Epstein Files | category us_politics
-- Alternative headline: US House Votes 415 to 5 to Override Donald Trump's Epstein Veto
+### Planning Minister Sets Sights on Ambitious $100 Billion National Export Target  [NORMAL]
+- Poster: وفاقی وزیر کا پاکستان کی برآمدات 100 ارب ڈالر تک لے جانے کا ہدف / Planning Minister Eyes $100bn Export Target | category economy
+- Alternative headline: Pakistan Targets $100 Billion in Exports Under Ambitious Economic Strategy
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance
-- Supporting coverage: Dawn Latest, Geo News, Geo News, Geo News, ARY News, Al Jazeera
-- Keywords: Epstein files veto, US House override, Donald Trump, Jeffrey Epstein, John Thune, US Congress | hashtags: #EpsteinFiles #TrumpVeto #USCongress #USPolitics #JeffreyEpstein
-- Scheduled: Fri 18 Dec, 05:47 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRlJ6T2hyMGVqZGFVYUR0MWxlOVQ0V18zaU9hUFhLUV9IR0dGN0xBZFlwenNBYlNnMnhLaFlBU0JQWjFFdEFUbGZKWWtGd3JMcS13bkgzVm9GWEhlZTNDYzVOeWY3Zm9zYktjTHlB?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: exports, planning minister, trade target, Pakistan economy, foreign exchange, trade growth | hashtags: #PakistanEconomy #Exports #Trade #EconomicGrowth #Pakistan
+- Scheduled: Fri 18 Dec, 10:58 AM PKT
 - Caption:
 ```
-In a rare show of defiance, the Republican-led US House voted 415 to 5 to override Donald Trump's veto.
+Pakistan's planning minister has outlined a roadmap targeting $100 billion in exports to boost national economic growth.
 
-The Republican-controlled US House voted 415-5 to override President Donald Trump's veto of legislation requiring the release of Jeffrey Epstein files. The overwhelming vote surpassed the two-thirds threshold, sending the bill to the Senate for a final vote before it automatically becomes law.
+Pakistan's planning minister has set a target of achieving $100 billion in national exports. The ambitious economic benchmark aims to drastically transform the country's trade trajectory and enhance foreign exchange inflows through focused industrial and trade strategies.
 
-امریکی ایوانِ نمائندگان نے صدر ڈونلڈ ٹرمپ کے ویٹو کو کچلتے ہوئے جیفری ایپسٹین کی خفیہ فائلز جاری کرنے کا بل بھاری اکثریت سے منظور کر لیا۔ بل کے حق میں 415 اور مخالفت میں صرف 5 ووٹ پڑے، جس کے بعد معاملہ حتمی منظوری کے لیے سینیٹ چلا گیا ہے۔
-
-First reported by Dawn Latest
-
-#EpsteinFiles #TrumpVeto #USCongress #USPolitics #JeffreyEpstein
-```
-
-### SAPM Huzaifa Rehman Steps Down Over Controversy Surrounding Recent Podcast Appearance  [NORMAL]
-- Poster: پوڈکاسٹ تنازع: معاون خصوصی حذیفہ رحمان اپنے عہدے سے مستعفی / SAPM Huzaifa Rehman Resigns After Podcast Criticism | category politics
-- Alternative headline: Minister of State Huzaifa Rehman Resigns Following Intense Podcast Backlash
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif
-- Supporting coverage: ARY News, samaa tv, The Express Tribune
-- Keywords: Huzaifa Rehman resignation, Shehbaz Sharif, SAPM resigns, NCCIA, podcast controversy, defamation notice | hashtags: #HuzaifaRehman #ShehbazSharif #Islamabad #PakistanPolitics #BreakingNews
-- Scheduled: Fri 18 Dec, 05:57 AM PKT
-- Caption:
-```
-Special Assistant to Prime Minister Huzaifa Rehman announced his resignation via video statement following public backlash over a podcast.
-
-Minister of State and Special Assistant to the Prime Minister Huzaifa Rehman has submitted his resignation to Prime Minister Shehbaz Sharif. In a video statement, Rehman cited an alleged coordinated smear campaign after a recent podcast appearance and announced plans to pursue legal action through the NCCIA.
-
-وزیر مملکت اور وزیر اعظم کے معاون خصوصی حذیفہ رحمان نے حالیہ پوڈکاسٹ پر تنقید کے بعد وزیر اعظم شہباز شریف کو استعفیٰ پیش کر دیا۔ انہوں نے الزام لگایا کہ ان کے خلاف مہم چلائی گئی اور وہ این سی سی آئی اے سے رجوع کر کے ہتک عزت کا مقدمہ لڑیں گے۔
-
-First reported by ARY News
-
-#HuzaifaRehman #ShehbazSharif #Islamabad #PakistanPolitics #BreakingNews
-```
-
-### Four Key Reasons Behind Donald Trump's Veto of the Epstein Transparency Bill  [NORMAL]
-- Poster: ڈونلڈ ٹرمپ نے ایپسٹین فائلز بل کو کیوں ویٹو کیا؟ اہم وجوہات سامنے آ گئیں / Why Trump Vetoed the Epstein Files Transparency Act | category us_politics
-- Alternative headline: Why Donald Trump Refused to Sign the Epstein Files Transparency Act
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695514-why-did-trump-veto-epstein-transparency-act
-- Supporting coverage: Al Jazeera, Geo News
-- Keywords: Trump Epstein veto, Epstein Transparency Act, Donald Trump, DOJ Epstein files, victim privacy, US Department of Justice | hashtags: #DonaldTrump #EpsteinFiles #USPolitics #DOJ #JeffreyEpstein
-- Scheduled: Fri 18 Dec, 06:07 AM PKT
-- Caption:
-```
-President Donald Trump rejected the Epstein Files Transparency Act just minutes before deadline, citing victim privacy and state interference.
-
-Donald Trump vetoed the Epstein Files Transparency Act II shortly before the midnight deadline, stating the Justice Department had already disclosed over 3.5 million pages. Trump argued the legislation would endanger victims' identities and allow state and local attorneys to improperly sue the Attorney General.
-
-ڈونلڈ ٹرمپ نے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کو ویٹو کرنے کی وجوہات بیان کرتے ہوئے کہا کہ محکمہ انصاف پہلے ہی 35 لاکھ سے زائد صفحات جاری کر چکا ہے۔ انہوں نے دعویٰ کیا کہ یہ بل متاثرین کی شناخت اور رازداری کو خطرے میں ڈالے گا۔
-
-First reported by Geo News
-
-#DonaldTrump #EpsteinFiles #USPolitics #DOJ #JeffreyEpstein
-```
-
-### Pakistan Stands Ready to Offer More Aid to Maldives, Prime Minister Affirms  [NORMAL]
-- Poster: پاکستان مالدیپ کو مزید امداد فراہم کرنے کے لیے تیار ہے: وزیر اعظم / Pakistan Ready to Provide More Aid to Maldives: PM | category world
-- Alternative headline: Prime Minister Announces Pakistan's Willingness to Provide Further Aid to Maldives
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilAFBVV95cUxPbEljXzNjSkJXM3ZiVDhNVEFmR29LMGpLbE1DR0Y1X2NyLUF5X2NQd3FDOE5WMl9qR0tQSV9DTC1wMGVUazAxekpfLWNCRVhuNkluMHd4TklKMDJJVlB0cVNmZXd4MEdrQ3EyQ3JSWEV1LW1jZy1BWXVxV2NVV0JDRGdzSUU0WXQtcEYxMlFJVzFfSDJk?oc=5
-- Supporting coverage: Dawn
-- Keywords: Pakistan Maldives aid, Prime Minister, Pakistan Maldives, bilateral relations, foreign aid | hashtags: #Pakistan #Maldives #BilateralRelations #ForeignAid
-- Scheduled: Fri 18 Dec, 06:17 AM PKT
-- Caption:
-```
-The Prime Minister has confirmed Pakistan's readiness to extend additional humanitarian and bilateral assistance to the Maldives.
-
-Pakistan's Prime Minister has stated that the country stands ready to provide further aid and assistance to the Maldives, reflecting Islamabad's ongoing diplomatic and regional cooperation with the island nation.
-
-وزیر اعظم نے کہا ہے کہ پاکستان مالدیپ کو مزید امداد اور معاونت فراہم کرنے کے لیے مکمل طور پر تیار ہے، جس کا مقصد دونوں برادر ممالک کے تعلقات کو مزید مستحکم بنانا ہے۔
+وفاقی وزیر منصوبہ بندی نے ملک کی برآمدات کو 100 ارب ڈالر تک پہنچانے کا اہم ہدف مقرر کیا ہے۔ اس حکمت عملی کا مقصد برآمدی شعبے کی صلاحیتوں کو بڑھا کر بیرونی تجارت اور ملکی معیشت کو مستحکم بنانا ہے۔
 
 First reported by Dawn
 
-#Pakistan #Maldives #BilateralRelations #ForeignAid
+#PakistanEconomy #Exports #Trade #EconomicGrowth #Pakistan
 ```
 
-### UN General Assembly Backs Pakistan-Sponsored Resolution on Universal Right to Self-Determination  [NORMAL]
-- Poster: حق خود ارادیت پر پاکستان کی پیش کردہ قرارداد اقوام متحدہ میں منظور / UN Assembly Backs Pakistan's Self-Determination Resolution | category world
-- Alternative headline: UN Assembly Adopts Pakistan-Led Resolution Supporting the Right to Self-Determination
+### Pakistan's Current Account Reverses to Deficit in November With $158 Million Shortfall  [NORMAL]
+- Poster: کرنٹ اکاؤنٹ خسارہ: نومبر میں 158 ملین ڈالر کا منفی بیلنس ریکارڈ / Current Account Balance Turns Red in November | category economy
+- Alternative headline: Current Account Balance Enters Negative Territory in November at $158 Million
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPVG1VSEk3VzZSZ0NNV3VfOHNHNC1pWjJWa2xQck5pZkdOWG5OTmdlU1AycG8zZ21YcUJPTVlvSVZfVGVndkVrdjJDaVlZMGFUN1gwcmg1elRoQTRzWUhtbXQ4RHdYNXFwVHV1QWEtYzl1MjVNVHlRNHpVRVVZcm92T25GSnNmeVJWVmg5ZFlmMTNicmhwSEE?oc=5
-- Supporting coverage: Dawn
-- Keywords: UN self-determination resolution, Pakistan UNGA, United Nations General Assembly, right to self-determination, Pakistan diplomacy | hashtags: #UNGA #PakistanDiplomacy #SelfDetermination #UnitedNations
-- Scheduled: Fri 18 Dec, 06:27 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE1reHBHaXU3YVN4VUdIZFBVcWFLa2wwTlZ6X2xkTUhYV01zRE9iVnpfdDVwMXZQd2lJRXRXaVBWZl8zQ2FMWjdSNHotbHVhLVRaUGgyekxfWjA0bl9WcjNIal9sek1aeUlPTHQ3OUJ6YThEVkhZ?oc=5
+- Supporting coverage: Dawn, Dawn Latest, Investify, Profit by Pakistan Today, Bol News
+- Keywords: current account deficit, November trade, external account, State Bank, economic deficit, five month deficit | hashtags: #CurrentAccount #PakistanEconomy #TradeDeficit #EconomyUpdate #SBP
+- Scheduled: Fri 18 Dec, 11:08 AM PKT
 - Caption:
 ```
-The United Nations General Assembly has overwhelmingly approved a Pakistan-sponsored resolution reaffirming the fundamental right to self-determination.
+Pakistan's current account slipped back into the red in November, logging a deficit of $158 million.
 
-The United Nations General Assembly has adopted a Pakistan-led resolution affirming the universal right to self-determination for people under foreign occupation, marking a continued diplomatic achievement for Islamabad at the multilateral forum.
+Pakistan recorded a current account deficit of $158 million in November, reversing previous trends and taking the five-month cumulative shortfall to $982 million. The widening gap highlights recurring pressures on external balance and foreign exchange buffers.
 
-اقوام متحدہ کی جنرل اسمبلی نے حق خودارادیت سے متعلق پاکستان کی پیش کردہ قرارداد کی باضابطہ منظوری دے دی۔ اس قرارداد میں غیر ملکی تسلط کے زیر اثر عوام کے بنیادی حقوق کا اعادہ کیا گیا ہے۔
+پاکستان کا کرنٹ اکاؤنٹ نومبر کے دوران دوبارہ خسارے میں تبدیل ہو گیا جہاں 158 ملین ڈالر کا خسارہ ریکارڈ کیا گیا، جس سے رواں مالی سال کے پہلے پانچ ماہ کا مجموعی خسارہ 982 ملین ڈالر تک پہنچ گیا۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Investify and Profit
 
-#UNGA #PakistanDiplomacy #SelfDetermination #UnitedNations
+#CurrentAccount #PakistanEconomy #TradeDeficit #EconomyUpdate #SBP
 ```
 
-### Balochistan Chief Minister Bugti Pledges Comprehensive Uplift in Remote Areas  [NORMAL]
-- Poster: بلوچستان کے دور دراز علاقوں میں ترقی کا وعدہ: وزیر اعلیٰ بگٹی / Bugti Vows Uplift in Remote Balochistan Areas | category politics
-- Alternative headline: Sarfraz Bugti Vows Extensive Development Projects Across Balochistan's Remote Regions
+### National Newspaper Editions and Daily Market Updates for December 18 Released  [NORMAL]
+- Poster: قومی اخبارات کے 18 دسمبر کے خصوصی ایڈیشنز اور اہم اپڈیٹس جاری / Today's Newspaper Editions Released | category other
+- Alternative headline: Daily Newspaper Editions and Morning Commodity Summaries Published Across Outlets
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdtMWkySGx1eVNaSkZPZkhiUzZUTHkzeHQ5SmtyclZnYnJZblNTQThnak9iWHlDZ0RXTDVtX0NXRGVjTDZHdlpMTm5JcUFldTFIbzljN1pwSXc3RFZZT3ZzR19sUXV4a3JJUnZZYzh2YmRrNHdneUdBVGVycjY4N2dIRTdzVUE?oc=5
-- Supporting coverage: Dawn
-- Keywords: Bugti Balochistan development, Sarfraz Bugti, Balochistan uplift, remote areas development, Balochistan government | hashtags: #Balochistan #SarfrazBugti #BalochistanUplift #PakistanNews
-- Scheduled: Fri 18 Dec, 06:37 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhtbmZrYjF3bWk1ZjAza1hVQ3hXSkhCeEVhSWFFUDFHNTNOUGpLRWd5WWtiT19fRlMwOWI3djU5MXhIOHhNakRGU3VBb1dPOC1vb3REREttZWx6QkJFWnFvSTZpTDc2emNITVNBa1loRXdzTHZIZXI1UHVHM1pLcF94ei1faUtfV1B4ZFd0R1VZdXpnWUxrUTdDVDREM2M2UjdXel90dTNZQjlmRi1J?oc=5
+- Supporting coverage: The Express Tribune, Dawn, Investify, TechJuice, TechJuice
+- Keywords: newspaper epaper, daily edition, press release, news update, The Express Tribune, market rates | hashtags: #TodaysPaper #EPaper #PakistanNews #Headlines #Press
+- Scheduled: Fri 18 Dec, 11:18 AM PKT
 - Caption:
 ```
-Balochistan Chief Minister Sarfraz Bugti has vowed to prioritize development and public welfare across the province's far-flung districts.
+Major publications have published their morning e-paper editions alongside daily updates on commodities and market rates.
 
-Balochistan Chief Minister Sarfraz Bugti reaffirmed his provincial government's commitment to expediting infrastructure and socioeconomic uplift in Balochistan's neglected and remote regions to improve basic amenities.
+Daily newspaper print editions and e-papers for December 18 were published across major Pakistani outlets, featuring ongoing developments, editorial cartoons, and market price movements in fuel and bullion.
 
-وزیر اعلیٰ بلوچستان سرفراز بگٹی نے صوبے کے پسماندہ اور دور دراز علاقوں کی ترقی اور بنیادی سہولیات کی فراہمی کے لیے جامع اقدامات کرنے کا عزم ظاہر کیا ہے۔
+ملک کے تمام بڑے روزناموں نے 18 دسمبر کے اپنے ای پیپرز اور پرنٹ ایڈیشن جاری کر دیے ہیں، جن میں ملکی سیاسی اور معاشی حالات کے ساتھ اجناس اور نرخوں کی تفصیلات شامل ہیں۔
 
-First reported by Dawn
+First reported by The Express Tribune; also published by Dawn
 
-#Balochistan #SarfrazBugti #BalochistanUplift #PakistanNews
+#TodaysPaper #EPaper #PakistanNews #Headlines #Press
 ```
 
-- Indian outlets blocked this run: 4 items
+### SBP Governor Demands Deep Structural Reforms as FDI Lingers at 8.9% of GDP  [NORMAL]
+- Poster: غیر ملکی سرمایہ کاری صرف 8.9 فیصد: گورنر اسٹیٹ بینک کا اصلاحات پر زور / SBP Governor Calls for Deep Reforms for FDI | category economy
+- Alternative headline: Central Bank Chief Warns Urgent Policy Action Needed to Attract Foreign Investment
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbGc5TS1RNExqT3hxTmlGSWpZbGtSRl9CaHJzZmt0WGRNS2xIRnJtTGgzWkJnaXFXSThVaTBreHY0X1IxMExnajZPcG1CVm5rWGxydElWVjZoejNjeW8yLWNobnduajE3VnA0N1NPRzNPQjJoQ0ZwbHFXbw?oc=5
+- Supporting coverage: Dawn, ProPakistani
+- Keywords: SBP governor, FDI, foreign direct investment, economic reforms, State Bank of Pakistan, GDP ratio | hashtags: #SBP #Economy #FDI #Investment #Reforms
+- Scheduled: Fri 18 Dec, 11:28 AM PKT
+- Caption:
+```
+State Bank of Pakistan's governor has urged rapid structural reforms, noting that foreign direct investment remains stuck at an underwhelming 8.9% of GDP.
+
+The State Bank of Pakistan governor stressed the need for deep economic reforms to revive foreign investment inflows. With Pakistan's FDI stagnating at approximately 8.9% of GDP, the central bank chief underscored that structural changes are vital for long-term macroeconomic stability.
+
+اسٹیٹ بینک آف پاکستان کے گورنر نے غیر ملکی سرمایہ کاری کے فروغ کے لیے فوری معاشی اصلاحات پر زور دیا ہے۔ ان کا کہنا ہے کہ جی ڈی پی کے تناسب سے ایف ڈی آئی صرف 8.9 فیصد تک محدود ہے جس کے حل کے لیے گہری اصلاحات ناگزیر ہیں۔
+
+First reported by Dawn; also reported by ProPakistani
+
+#SBP #Economy #FDI #Investment #Reforms
+```
+
+### Netflix Secures Historic US Broadcast Rights for 2030 and 2034 FIFA World Cups  [NORMAL]
+- Poster: نیٹ فلکس نے 2030 اور 2034 کے فیفا ورلڈ کپ نشریات کے حقوق حاصل کر لیے / Netflix Wins US Rights for 2030 and 2034 World Cups | category sports
+- Alternative headline: Streaming Giant Netflix Lands Exclusive US Broadcasting Rights for Future Men's World Cups
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Samaa TV https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Samaa TV https://news.google.com/rss/articles/CBMijAFBVV95cUxOclNNeXVQdFpmcW1WOFBmWVNnSTAtR20zWVBGOUVqdVB2b3VPTzl5VktTZlZqUWZwclNBQlRhVzJ4cm9wbzluNnhkZXVEUFBRV09LVDZRMHlMUWZ0UUFpa1dwS1Azd2hISDYwVHhDLXZwOVFFTUVvVVptOUdWdjFhdUpweFNUM3pLdzdaRQ?oc=5
+- Supporting coverage: The Verge, Samaa TV
+- Keywords: FIFA World Cup rights, Netflix sports, 2030 World Cup, 2034 World Cup, sports streaming, FIFA broadcasting | hashtags: #FIFAWorldCup #Netflix #Football #SportsStreaming #WorldCup
+- Scheduled: Fri 18 Dec, 11:38 AM PKT
+- Caption:
+```
+In a major sports streaming milestone, Netflix has secured exclusive rights to broadcast the 2030 and 2034 FIFA World Cups in the US.
+
+Netflix has acquired the US broadcast rights for the 2030 and 2034 FIFA World Cups, marking a landmark expansion of the streaming service into premier global live sports broadcasting. The move secures two future editions of the tournament for the digital platform.
+
+نیٹ فلکس نے امریکا میں 2030 اور 2034 کے فیفا فٹبال ورلڈ کپ کی نشریات کے حقوق حاصل کر لیے ہیں۔ یہ ڈیل اسٹریمنگ پلیٹ فارم کے لائیو اسپورٹس کے میدان میں داخلے کی ایک تاریخی پیش رفت سمجھی جا رہی ہے۔
+
+First reported by Samaa TV; also reported by The Verge
+
+#FIFAWorldCup #Netflix #Football #SportsStreaming #WorldCup
+```
+
+- Indian outlets blocked this run: 14 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -312,21 +289,26 @@ First reported by Dawn
 - [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
 - [queued] promo | [YouTube] HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MO | Fri 18 Dec, 02:20 AM PKT
 - [published] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
-- [queued] normal | The Express Tribune Releases Karachi E-Paper Edition for December 18,  | Fri 18 Dec, 02:30 AM PKT
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
-- [queued] normal | Pakistan Welcomes Chinese Proposal to Build Tech-Driven Smart Agricult | Fri 18 Dec, 02:50 AM PKT
-- [queued] normal | BEOE Issues Complete Guide for Germany Skilled Worker Visa Applicants  | Fri 18 Dec, 03:00 AM PKT
-- [queued] normal | The Express Tribune Examines Deepening Crisis of Child Nutrition in Pa | Fri 18 Dec, 03:10 AM PKT
-- [queued] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
+- [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
 - [queued] normal | SAPM Huzaifa Rehman Steps Down Over Controversy Surrounding Recent Pod | Fri 18 Dec, 05:57 AM PKT
 - [queued] normal | Four Key Reasons Behind Donald Trump's Veto of the Epstein Transparenc | Fri 18 Dec, 06:07 AM PKT
 - [queued] normal | Pakistan Stands Ready to Offer More Aid to Maldives, Prime Minister Af | Fri 18 Dec, 06:17 AM PKT
 - [queued] normal | UN General Assembly Backs Pakistan-Sponsored Resolution on Universal R | Fri 18 Dec, 06:27 AM PKT
 - [queued] normal | Balochistan Chief Minister Bugti Pledges Comprehensive Uplift in Remot | Fri 18 Dec, 06:37 AM PKT
+- [queued] normal | Planning Minister Sets Sights on Ambitious $100 Billion National Expor | Fri 18 Dec, 10:58 AM PKT
+- [queued] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
+- [queued] normal | National Newspaper Editions and Daily Market Updates for December 18 R | Fri 18 Dec, 11:18 AM PKT
+- [queued] normal | SBP Governor Demands Deep Structural Reforms as FDI Lingers at 8.9% of | Fri 18 Dec, 11:28 AM PKT
+- [queued] normal | Netflix Secures Historic US Broadcast Rights for 2030 and 2034 FIFA Wo | Fri 18 Dec, 11:38 AM PKT
 
 ## Publishing this run
-- Published 'Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sports Venue Intact'.
+- Published 'US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein Files Legislation'.
 
 ## Gemini usage
-- Calls: 1 | prompt tokens: 6580 | output tokens: 5260
-- Errors: 0
+- Calls: 2 | prompt tokens: 6954 | output tokens: 4451
+- Errors: 1
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
