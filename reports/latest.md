@@ -1,14 +1,17 @@
-# News Hub report - Sat 19 Dec, 05:40 AM PKT
+# News Hub report - Sat 19 Dec, 10:43 AM PKT
 
 ## Collection
-- New items this run: 34 | items in rolling pool: 170
-- Unique story clusters: 152 (duplicates merged: 18)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 2
-- Items per outlet: Al Jazeera 12, BBC World 4, The Verge 3, TechCrunch 3, Ars Technica 3, Engadget 2, Wired 2, GSMArena 2, BBC 1, BBC Health 1, BBC Business 1, Geo News Fast Lane 0
+- New items this run: 116 | items in rolling pool: 147
+- Unique story clusters: 124 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
+- Items per outlet: The Express Tribune 25, Dawn Pakistan 15, Dawn 11, Dawn Latest 10, Profit by Pakistan Today 9, Al Jazeera 8, ARY News 7, Investify 6, Geo News 5, The News International 4, samaa tv 2, BBC World 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,174 +27,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 23/120 | empty: 1 | failed: 96 | malformed/partial: 97
-- Trusted publisher desks with at least one healthy source: 3/10
-- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: ARY News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express Tribune Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dunya News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Pakistan | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Latest | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Geo News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Geo News, Samaa, Express News, Dawn, The News International, Dunya News, Dunya News TV
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Trusted publisher desks with at least one healthy source: 9/10
+- ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### AI Could End Private Messaging In Two Years, Warns Signal Chief  [NORMAL]
-- Poster: مصنوعی ذہانت دو سال میں نجی پیغامات کا خاتمہ کر سکتی ہے: سگنل سربراہ / AI Could End Private Messaging In Two Years, Signal Chief Warns | category tech_ai
-- Alternative headline: Signal Head Warns Rapid AI Advances Threaten Private Messaging Within Two Years
+### Government tables bill in Senate to establish Islamabad Capital Territory Education Authority  [NORMAL]
+- Poster: اسلام آباد میں تعلیمی اتھارٹی کے قیام کا بل سینیٹ میں پیش / Bill tabled in Senate to set up Islamabad education authority | category politics
+- Alternative headline: New education authority proposed in Senate to regulate public and private schools in Islamabad
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry
-- Supporting coverage: Geo News
-- Keywords: AI private messaging, Signal app, artificial intelligence, data privacy, WhatsApp, encryption | hashtags: #ArtificialIntelligence #Signal #TechNews #Privacy #WhatsApp
-- Scheduled: Sat 19 Dec, 05:40 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052208/bill-tabled-in-senate-to-set-up-education-authority-for-islamabad | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052208/bill-tabled-in-senate-to-set-up-education-authority-for-islamabad
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: ICT Education Authority, Senate, Islamabad, Federal Directorate of Education, Peira, education bill | hashtags: #Islamabad #Senate #EducationAuthority #Pakistan
+- Scheduled: Sat 19 Dec, 10:43 AM PKT
 - Caption:
 ```
-Signal's chief warns artificial intelligence could end private messaging within two years, raising fresh concerns for everyday chat app users.
+The federal government has tabled a bill in the Senate seeking to establish an autonomous Islamabad Capital Territory Education Authority.
 
-The head of encrypted messaging service Signal has warned that rapid advancements in artificial intelligence could bring an end to private messaging within two years, sparking questions regarding privacy risks for billions of users across global communication platforms.
+The government has tabled a bill in the Senate to establish the Islamabad Capital Territory Education Authority to manage public education and regulate private schools. The bill converts the Federal Directorate of Education into the ICT Education Agency and merges Peira into the School Performance Evaluation Agency.
 
-میسجنگ ایپ سگنل کے سربراہ نے خبردار کیا ہے کہ مصنوعی ذہانت کی تیز رفتار ترقی اگلے دو سالوں میں پرائیویٹ میسجنگ کا خاتمہ کر سکتی ہے، جس سے دنیا بھر میں صارفین کے نجی ڈیٹا اور چیٹ ایپس کے تحفظ پر سنگین سوالات کھڑے ہو گئے ہیں۔
+حکومت نے سینیٹ میں ایک بل پیش کیا ہے جس کا مقصد اسلام آباد میں وفاقی دارالحکومت تعلیمی اتھارٹی کا قیام ہے، جو سرکاری تعلیمی اداروں کا انتظام چلائے گی اور نجی اسکولوں کو ریگولیٹ کرے گی۔
 
-First reported by Geo News
+According to Dawn Pakistan
 
-#ArtificialIntelligence #Signal #TechNews #Privacy #WhatsApp
+#Islamabad #Senate #EducationAuthority #Pakistan
 ```
 
-### Luigi Mangione Sentenced to Prison for Killing UnitedHealthcare CEO Brian Thompson  [NORMAL]
-- Poster: امریکی ہیلتھ کیئر سی ای او کے قتل پر لوئیجی مینجیونی کو قید کی سزا / Luigi Mangione Sentenced Over Killing of Healthcare CEO | category crime
-- Alternative headline: US Court Sentences Luigi Mangione Over Fatal Shooting of Healthcare Executive
+### Pakistan agrees to IMF conditions to avoid fuel subsidies and cross-subsidies  [NORMAL]
+- Poster: پاکستان کا آئی ایم ایف سے ایندھن پر سبسڈی نہ دینے کا وعدہ / Pakistan commits to IMF against fuel subsidies | category economy
+- Alternative headline: Pakistan commits to four new IMF benchmarks, avoiding fuel and cross-subsidies
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson
-- Supporting coverage: Geo News, Al Jazeera, BBC World
-- Keywords: Luigi Mangione, Brian Thompson, UnitedHealthcare, CEO killing, court sentencing, US crime | hashtags: #LuigiMangione #BrianThompson #USNews #CrimeNews #UnitedHealthcare
-- Scheduled: Sat 19 Dec, 05:50 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695662-pakistan-commits-to-imf-against-fuel-cross-subsidies | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695662-pakistan-commits-to-imf-against-fuel-cross-subsidies
+- Supporting coverage: Investify, Profit by Pakistan Today, Investify, Geo News, Geo News
+- Keywords: IMF subsidies, Pakistan, fuel subsidies, structural benchmarks, economy, tax exemptions | hashtags: #Pakistan #IMF #Economy #FuelSubsidy
+- Scheduled: Sat 19 Dec, 10:53 AM PKT
 - Caption:
 ```
-Luigi Mangione has been sentenced to prison for the fatal shooting of UnitedHealthcare CEO Brian Thompson.
+Pakistan has agreed to IMF conditions to refrain from introducing fuel subsidies while committing to structural benchmarks.
 
-Luigi Mangione has been sentenced to prison in the United States following his conviction for the killing of UnitedHealthcare Chief Executive Officer Brian Thompson, concluding a high-profile legal proceeding surrounding the executive's murder.
+Pakistan has agreed to International Monetary Fund conditions to refrain from fuel subsidies or cross-subsidy schemes. The government also committed to implementing 39 structural benchmarks, assessing public sector development projects, and avoiding preferential tax treatments without proper cost-benefit analysis.
 
-امریکہ میں یونائیٹڈ ہیلتھ کیئر کے چیف ایگزیکٹو برائن تھامپسن کے قتل کے مقدمے میں نامزد ملزم لوئیجی مینجیونی کو عدالت کی جانب سے قید کی سزا سنا دی گئی ہے، جس کے بعد یہ ہائی پروفائل کیس انجام کو پہنچ گیا۔
+پاکستان نے بین الاقوامی مالیاتی فنڈ کی شرائط سے اتفاق کرتے ہوئے ایندھن پر سبسڈی یا کراس سبسڈی اسکیمیں نہ دینے کا عہد کیا ہے، جبکہ 39 ساختیاتی پیمانے بھی لاگو کیے جائیں گے۔
 
-Reported by Geo News, Al Jazeera, and BBC World
+According to Geo News
 
-#LuigiMangione #BrianThompson #USNews #CrimeNews #UnitedHealthcare
+#Pakistan #IMF #Economy #FuelSubsidy
 ```
 
-### Qatar and UAE Cricket Officials Visit Lahore's Gaddafi Stadium  [NORMAL]
-- Poster: قطر اور یو اے ای کرکٹ حکام کا قذافی اسٹیڈیم لاہور کا دورہ / Qatar, UAE Cricket Officials Tour Lahore's Gaddafi Stadium | category sports
-- Alternative headline: Cricket Officials From Qatar and UAE Inspect Gaddafi Stadium in Lahore
+### At least 200 attacks reported on shipping in Strait of Hormuz since Iran war  [NORMAL]
+- Poster: ایران جنگ کے بعد آبنائے ہرمز میں جہازوں پر کم از کم 200 حملے / At least 200 attacks on ships in Hormuz since Iran war | category war
+- Alternative headline: Hormuz shipping faces over 200 attacks and 27 seafarer deaths since war started
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Gaddafi Stadium, Qatar cricket, UAE cricket, Lahore, Pakistan cricket, PCB | hashtags: #Cricket #PakistanCricket #GaddafiStadium #Lahore #SportsNews
-- Scheduled: Sat 19 Dec, 06:00 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQazJ0ZVFPRlNoQ1lTU3JFaTNwN1poNVk2cDFpZDFtRlNDRkhiZGFoSXgtWG1fWE9YeFc1U1hSMzVHWEZkbjhTdnhwUXpWMldGcGcxSm5fQ0VMdjlNeVpNZVk1MDNxcl96NUg0MEs2VFFtUU5XNjM0SWNLTmZISUtmVUw2MkdvTThDaTA3VldqUkZEc29LNHlhS1BJbkE0UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQazJ0ZVFPRlNoQ1lTU3JFaTNwN1poNVk2cDFpZDFtRlNDRkhiZGFoSXgtWG1fWE9YeFc1U1hSMzVHWEZkbjhTdnhwUXpWMldGcGcxSm5fQ0VMdjlNeVpNZVk1MDNxcl96NUg0MEs2VFFtUU5XNjM0SWNLTmZISUtmVUw2MkdvTThDaTA3VldqUkZEc29LNHlhS1BJbkE0UQ?oc=5
+- Supporting coverage: Iran International, Middle East Eye, Dawn, The Express Tribune
+- Keywords: Strait of Hormuz, shipping attacks, Iran war, AFP, maritime security | hashtags: #Hormuz #IranWar #Shipping #MiddleEast
+- Scheduled: Sat 19 Dec, 11:03 AM PKT
 - Caption:
 ```
-Cricket officials from Qatar and the United Arab Emirates visited Lahore's Gaddafi Stadium on a formal tour.
+Shipping in and around the Strait of Hormuz has faced at least 200 attacks since the onset of the Iran war.
 
-Cricket delegates representing Qatar and the United Arab Emirates conducted an official visit to Gaddafi Stadium in Lahore, marking ongoing regional engagement and sports cooperation involving Pakistani cricket venues.
+Shipping in and around the Strait of Hormuz has come under at least 200 attacks since the war involving Iran began, according to reports citing AFP. The ongoing maritime security crisis has severely impacted regional trade routes and global oil shipping.
 
-قطر اور متحدہ عرب امارات کے کرکٹ حکام نے لاہور کے قذافی اسٹیڈیم کا باضابطہ دورہ کیا، جس کا مقصد اسٹیڈیم کا معائنہ اور خطے میں کرکٹ کے شعبے میں باہمی تعاون کو فروغ دینا ہے۔
+ایران کے ساتھ جنگ شروع ہونے کے بعد سے آبنائے ہرمز اور اس کے اطراف میں جہازوں پر کم از کم 200 حملے ہو چکے ہیں، جس سے بحری تجارت کو شدید خطرات لاحق ہیں۔
 
-First reported by samaa tv
+First reported by Dawn
 
-#Cricket #PakistanCricket #GaddafiStadium #Lahore #SportsNews
+#Hormuz #IranWar #Shipping #MiddleEast
 ```
 
-### Pakistan, R4 and E4 Nations Urge Immediate Middle East De-Escalation  [NORMAL]
-- Poster: پاکستان اور اتحادی ممالک کا مشرق وسطیٰ میں کشیدگی فوری ختم کرنے کا مطالبہ / Pakistan, Partner Nations Demand Immediate Middle East De-Escalation | category world
-- Alternative headline: Pakistan Joins Regional Groups Calling for De-Escalation in Middle East
+### Five arrested including two women in Karachi call centre raid over AI financial fraud  [NORMAL]
+- Poster: کراچی میں کال سینٹر پر چھاپہ، دو خواتین سمیت پانچ ملزمان گرفتار / Five arrested in Karachi call centre raid over AI fraud | category crime
+- Alternative headline: NCCIA busts Karachi call centre targeting foreigners with AI-generated fake medical bills
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Middle East de-escalation, Pakistan diplomacy, R4 countries, E4 countries, Middle East crisis, foreign affairs | hashtags: #Pakistan #MiddleEast #Diplomacy #Peace #ForeignPolicy
-- Scheduled: Sat 19 Dec, 06:10 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052236/two-women-among-five-held-in-call-centre-raid-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052236/two-women-among-five-held-in-call-centre-raid-in-karachi
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: NCCIA raid, Karachi, call centre, AI fraud, cyber crime, Gulshan-i-Iqbal | hashtags: #Karachi #NCCIA #CyberCrime #AIFraud
+- Scheduled: Sat 19 Dec, 11:13 AM PKT
 - Caption:
 ```
-Pakistan alongside R4 and E4 partner countries has issued an urgent call for de-escalation across the Middle East.
+The National Cyber Crime Investigation Agency arrested five suspects during a raid on a call centre in Karachi's Gulshan-i-Iqbal.
 
-Pakistan, together with partner nations from the R4 and E4 groupings, has issued a joint call demanding immediate de-escalation in the Middle East, urging all regional parties to exercise restraint and pursue peaceful diplomatic solutions.
+The National Cyber Crime Investigation Agency arrested five suspects, including two women, during a raid on a call centre in Gulshan-i-Iqbal, Karachi. Officials seized digital devices used to defraud foreign nationals through AI-generated fake medical bills and unauthorized credit card transactions.
 
-پاکستان نے آر 4 اور ای 4 ممالک کے ساتھ مل کر مشرق وسطیٰ میں فوری طور پر کشیدگی کم کرنے کا پرزور مطالبہ کیا ہے اور تمام فریقین پر زور دیا ہے کہ وہ خطے میں امن کے قیام کے لیے سفارتی راستہ اختیار کریں۔
+نیشنل سائبر کرائم انویسٹی گیشن ایجنسی نے کراچی کے علاقے گلشن اقبال میں ایک کال سینٹر پر چھاپہ مار کر دو خواتین سمیت پانچ افراد کو گرفتار کر لیا جو جعلی اے آئی میڈیکل بلوں کے ذریعے فراڈ میں ملوث تھے۔
 
-First reported by samaa tv
+According to Dawn Pakistan
 
-#Pakistan #MiddleEast #Diplomacy #Peace #ForeignPolicy
+#Karachi #NCCIA #CyberCrime #AIFraud
 ```
 
-### Growing Hunger Crisis Raises Alarms Over Food Insecurity and Poverty  [NORMAL]
-- Poster: بڑھتی ہوئی بھوک اور غذائی قلت پر شدید تشویش / Alarm Raised Over Mounting Hunger and Food Insecurity | category economy
-- Alternative headline: Escalating Hunger Highlights Urgent Need to Address Food Insecurity
+### US State Department clears path to deport thousands of Somali refugees without permanent residence  [NORMAL]
+- Poster: امریکہ کا مستقل رہائشی نہ رکھنے والے صومالی پناہ گزینوں کی ملک بدری کا اعلان / US says Somali refugees without permanent residence can be deported | category world
+- Alternative headline: US says Somali refugees lacking permanent resident status face imminent deportation
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: hunger crisis, food insecurity, poverty, inflation, Pakistan economy, malnutrition | hashtags: #FoodSecurity #Poverty #Economy #Pakistan #HungerCrisis
-- Scheduled: Sat 19 Dec, 06:20 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/us-says-somali-refugees-without-permanent-residence-can-be-deported | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/us-says-somali-refugees-without-permanent-residence-can-be-deported
+- Supporting coverage: Al Jazeera, ARY News
+- Keywords: Somali refugees, US State Department, deportation, Refugees, Washington | hashtags: #US #SomaliRefugees #Deportation #News
+- Scheduled: Sat 19 Dec, 11:23 AM PKT
 - Caption:
 ```
-Rising levels of hunger and food insecurity continue to place severe pressure on vulnerable populations.
+The US State Department announced that Somali refugees living in the United States without permanent resident status can now be deported.
 
-Editorial analysis highlights the escalating crisis of food insecurity, emphasizing the pressing burden of hunger on impoverished households and calling for targeted economic and social interventions to safeguard essential food supplies.
+The US State Department announced that Somali refugees in the United States lacking permanent resident status can be deported for presenting adverse foreign policy consequences. The measure affects over 4,440 Somali nationals who entered as refugees but failed to secure permanent residency.
 
-غذائی عدم تحفظ اور بڑھتی ہوئی بھوک کے بحران پر شدید تشویش کا اظہار کیا گیا ہے، جس میں پسماندہ طبقات کو ریلیف فراہم کرنے اور خوراک کی بنیادی ضروریات کو پورا کرنے کے لیے ہنگامی اقدامات پر زور دیا گیا ہے۔
+امریکی محکمہ خارجہ نے کہا ہے کہ مستقل رہائش نہ رکھنے والے صومالی پناہ گزینوں کو ملک بدر کیا جا سکتا ہے، جس سے 4,440 سے زائد صومالی شہری متاثر ہوں گے۔
 
-First reported by The Express Tribune
+First reported by ARY News
 
-#FoodSecurity #Poverty #Economy #Pakistan #HungerCrisis
+#US #SomaliRefugees #Deportation #News
 ```
 
-### Beyond Borders: Examining Pakistan's Regional Dilemmas and Foreign Relations  [NORMAL]
-- Poster: سرحدوں کے پار: خارجہ پالیسی اور علاقائی چیلنجز کا جائزہ / Beyond Borders: Navigating Regional and Foreign Challenges | category world
-- Alternative headline: Beyond Borders: Analyzing Cross-Border Challenges and Foreign Policy Dynamics
+### White House bypasses Congress to approve $6 billion in arms sales to Israel  [NORMAL]
+- Poster: امریکہ نے اسرائیل کے لیے 6 ارب ڈالر کے ہتھیاروں کی فروخت کی منظوری دے دی / US approves $6bn in arms sales to Israel | category world
+- Alternative headline: US approves $6bn in arms sales to Israel despite congressional opposition
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: foreign policy, geopolitics, border security, regional diplomacy, Pakistan foreign relations, cross-border trade | hashtags: #ForeignPolicy #Geopolitics #Pakistan #BorderSecurity #Diplomacy
-- Scheduled: Sat 19 Dec, 06:30 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/us-approves-6-bn-arms-sales-israel | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/us-approves-6-bn-arms-sales-israel
+- Supporting coverage: ARY News, Dawn, Dawn Latest
+- Keywords: arms sales to Israel, White House, Israel, US weapons, Jeanne Shaheen, Gaza | hashtags: #US #Israel #ArmsSales #Gaza
+- Scheduled: Sat 19 Dec, 11:33 AM PKT
 - Caption:
 ```
-A critical look at the complex foreign policy and geopolitical dynamics shaping relationships beyond national borders.
+The White House has approved $6 billion in weapon sales to Israel by bypassing congressional approval, drawing criticism from lawmakers.
 
-A perspective piece examines Pakistan's regional dynamics and diplomatic ties, assessing how geopolitical shifts and cross-border developments influence national security, trade routes, and international cooperation across neighboring territories.
+The White House approved the sale of $6 billion worth of weapons to Israel by bypassing congressional approval. Democratic Senator Jeanne Shaheen condemned the move, raising concerns over delivering offensive bombs while ongoing military strikes continue in Gaza.
 
-ایک تجزیاتی جائزے میں پاکستان کے ہمسایہ ممالک کے ساتھ سفارتی و سکیورٹی تعلقات اور خطے کی بدلتی ہوئی جیو پولیٹیکل صورتحال پر روشنی ڈالی گئی ہے جس سے سرحدی تحفظ اور خارجہ پالیسی کے تقاضے وابستہ ہیں۔
+وائٹ ہاؤس نے کانگریس کی منظوری کے بغیر اسرائیل کے لیے 6 ارب ڈالر کے ہتھیاروں کی فروخت کی منظوری دے دی ہے، جس پر ڈیموکریٹک سینیٹر نے تنقید کی ہے۔
 
-First reported by The Express Tribune
+First reported by ARY News
 
-#ForeignPolicy #Geopolitics #Pakistan #BorderSecurity #Diplomacy
+#US #Israel #ArmsSales #Gaza
 ```
 
-- Indian outlets blocked this run: 0 items
+- Indian outlets blocked this run: 9 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -328,20 +319,24 @@ First reported by The Express Tribune
 - [queued] promo | [YouTube] IMRAN KHAN SHOULD END PTI? FORMULA FINALISED | SHIBLI FARAZ’ | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | IMF urges political consensus on tax reforms to boost Pakistan’s reven | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | James Bond game '007 First Light' to get sequel | Sat 19 Dec, 02:27 AM PKT
-- [queued] normal | OGRA maintains petrol and diesel prices for next three days | Sat 19 Dec, 02:37 AM PKT
-- [queued] normal | Eisenkot says Israel won't leave Gaza for 'foreseeable future' | Sat 19 Dec, 02:47 AM PKT
-- [queued] normal | Pakistan to share Reko Diq attack dossier with foreign missions: FO | Sat 19 Dec, 02:57 AM PKT
-- [queued] normal | Iran's ambassador sets conditions for lasting end to war | Sat 19 Dec, 03:07 AM PKT
-- [queued] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
+- [published] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
 - [queued] normal | Luigi Mangione Sentenced to Prison for Killing UnitedHealthcare CEO Br | Sat 19 Dec, 05:50 AM PKT
 - [queued] normal | Qatar and UAE Cricket Officials Visit Lahore's Gaddafi Stadium | Sat 19 Dec, 06:00 AM PKT
 - [queued] normal | Pakistan, R4 and E4 Nations Urge Immediate Middle East De-Escalation | Sat 19 Dec, 06:10 AM PKT
 - [queued] normal | Growing Hunger Crisis Raises Alarms Over Food Insecurity and Poverty | Sat 19 Dec, 06:20 AM PKT
 - [queued] normal | Beyond Borders: Examining Pakistan's Regional Dilemmas and Foreign Rel | Sat 19 Dec, 06:30 AM PKT
+- [queued] normal | Government tables bill in Senate to establish Islamabad Capital Territ | Sat 19 Dec, 10:43 AM PKT
+- [queued] normal | Pakistan agrees to IMF conditions to avoid fuel subsidies and cross-su | Sat 19 Dec, 10:53 AM PKT
+- [queued] normal | At least 200 attacks reported on shipping in Strait of Hormuz since Ir | Sat 19 Dec, 11:03 AM PKT
+- [queued] normal | Five arrested including two women in Karachi call centre raid over AI  | Sat 19 Dec, 11:13 AM PKT
+- [queued] normal | US State Department clears path to deport thousands of Somali refugees | Sat 19 Dec, 11:23 AM PKT
+- [queued] normal | White House bypasses Congress to approve $6 billion in arms sales to I | Sat 19 Dec, 11:33 AM PKT
 
 ## Publishing this run
-- Published 'James Bond game '007 First Light' to get sequel'.
+- Published 'AI Could End Private Messaging In Two Years, Warns Signal Chief'.
 
 ## Gemini usage
-- Calls: 1 | prompt tokens: 5569 | output tokens: 3170
-- Errors: 0
+- Calls: 3 | prompt tokens: 8121 | output tokens: 3447
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
