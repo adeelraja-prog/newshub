@@ -281339,7 +281339,1624 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a54bec4955051521d5867e07",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:34:32+00:00",
+      "last_update": "2026-12-19T15:26:10+00:00",
+      "event": "US Senate will probe how Trump took US to war in Iran: senior lawmaker",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "air",
+        "allies",
+        "board",
+        "donald",
+        "force",
+        "hearing",
+        "how",
+        "iran",
+        "israel",
+        "lawmaker",
+        "looks",
+        "media",
+        "members",
+        "october",
+        "one",
+        "plans",
+        "president",
+        "priority",
+        "probe",
+        "reinforce",
+        "relations",
+        "reset",
+        "reuters",
+        "route",
+        "says",
+        "senate",
+        "senator",
+        "senior",
+        "speaks",
+        "the",
+        "ties",
+        "took",
+        "top",
+        "traditional",
+        "trump",
+        "war",
+        "will",
+        "with"
+      ],
+      "source_excerpt": "US President Donald Trump speaks to members of the media on board Air Force One en route to the US, October 30, 2025. — Reuters US senator says hearing on Iran war top priority. He looks to reinforce ties with traditional US allies.Says plans to \"reset\" Israel relations,...",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb09OTUtQY0dQdmZtT2VFM3pSclMzaUJWVGdYUW9ERjFwTjZwNlBkX1lBam5HaU11c0JsY3pZY04teDMxVzgtZVVmQmJiYnVWNFhVZlhqSFNXRzhHUkdPbzdZZzhsV0hfaFM1YjJJblBUMEg2ckNYWUVxZVREVGIzZzFRVXpnbWktejhzNk4ycmJVajljcE1KQjg5SC1TdTJiR2gxN1JvTzBUN19ocG9wQmQ1LXHSAVZBVV95cUxQLUE5Y2gwVm55eHJHTW55YncwNnFKbi1QTjM0TC1ORHBrbW1jOWVEcTdfb2tibmw3RUt0aXo5bi1lVXZPOFBYY0d5ZURqZEpWTE84dnJGdw?oc=5",
+          "published_at": "2026-12-19T12:34:32+00:00"
+        },
+        {
+          "name": "جريدة القدس",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWmkzTGkzMGNDa0UxbkFNYmozNGtXUF84ZmVmanJjeHdvWlVnVDNDTVNJOFpTNUt0U1M0MnpfcnNSZnJQU0F2MEtvc2QtQnIwZ0NjTFhYdDktMU1IVVUxQzFEY2RSdHc1N2VxVVViUi1RUXFyLVo2Ny1YM25XbEg5cW9BUVBXLVZJOXNNOGhHUHNZM2lXLWhwX2lxOHZUTV9abzQxTUV2amNLQXEzVlJCMQ?oc=5",
+          "published_at": "2026-12-19T13:30:03+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker",
+          "published_at": "2026-12-19T14:13:00+00:00"
+        },
+        {
+          "name": "Modern Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVWQ1ejdJM050TXB0aEQyQnNkQ2tGMC1TNTBneUFReWpnZl9adXlndFBWQ21ELUhSdTFaQUFoTUJHcU1Wb0RfOXNacHN6M194OHFKNHZkZ0dodGMxaDBLSGdydkZYckEtWHFRSThpUDY1RlMtbkNQTkNCM1k4YkoxZ1MzZFZGTnhQQ3E3aF9LUkNYUGRFbjdDNi1ZOFI2N2JKQmpRUWdLbm1lLWY3M0lUNnZ3?oc=5",
+          "published_at": "2026-12-19T14:13:37+00:00"
+        },
+        {
+          "name": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSFpuZ0FnOTVXT3NRNUFkbHhMT0NVYkxzaG1rbHg2a2tXdmNEeGk0V3p2ZU9XSkxJRVBlN3VMWTVuN3JjSG45aFQ2NEZxZEhEYmVN?oc=5",
+          "published_at": "2026-12-19T14:45:18+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazBDMDZIVnZsRmEzcFg2MjkzWDZFRWs1al9kUUxfUzQxTkpHaXczQ2RZREdqMFo0SVY3TXJJemV6ai1pbENZMnBGUDlORkQ2U2toWGZ0TlNTM0Q3VUJUMnhmdkl2M2pva1BrMksxYmhpVkEtM3A1YUd1M3BsVUJ6YWRVbm5Eekx6OTR3X1pGbVVPY25ITzd1alhCZVdOX1BhM3R0bnRqemtzUWQzektzaWlOcWdDUV9SOFE?oc=5",
+          "published_at": "2026-12-19T15:26:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker",
+        "publisher_url": "https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7212f53d64808bb011cddf6",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:58:43+00:00",
+      "last_update": "2026-12-19T13:04:03+00:00",
+      "event": "‘Jansen's exit disrupted Punjab's plans’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disrupted",
+        "exit",
+        "express",
+        "jansen",
+        "plans",
+        "punjab",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "‘Jansen's exit disrupted Punjab's plans’ The Express Tribune",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+          "published_at": "2026-12-19T12:58:43+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1WjBKazFlOFg1MjQtYWdTek8tTlpTYmZGUW9IeTBUSi1wZlNxRnJ5d1NPVER6SjhuU0RUalB1UEZST1ZkUU0yRFAtTGpBV0FaNS1MR1YwSjlFa2xPN1JaVGFGU3NfRW5nVHVyZDY1dmhsOXRiM0lFZ3dPaUFOZ9IBhgFBVV95cUxOemNNazJ5dEN3c3FNckEtQ2pYTXhnRVUxbHFoNGJYMkM2cG1GbnFPNUJhdXhHcUJXS0hkeWxnTW5aNnoyOGg3M3U5Y0xLcXRGYXRNaVRLNHc4bXpZY0RwOGY4NUVuLXhzekZOMlpSMGhSbEYxMXljaTNFUEVsOEp3ak16OHhLQQ?oc=5",
+          "published_at": "2026-12-19T13:04:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1WjBKazFlOFg1MjQtYWdTek8tTlpTYmZGUW9IeTBUSi1wZlNxRnJ5d1NPVER6SjhuU0RUalB1UEZST1ZkUU0yRFAtTGpBV0FaNS1MR1YwSjlFa2xPN1JaVGFGU3NfRW5nVHVyZDY1dmhsOXRiM0lFZ3dPaUFOZ9IBhgFBVV95cUxOemNNazJ5dEN3c3FNckEtQ2pYTXhnRVUxbHFoNGJYMkM2cG1GbnFPNUJhdXhHcUJXS0hkeWxnTW5aNnoyOGg3M3U5Y0xLcXRGYXRNaVRLNHc4bXpZY0RwOGY4NUVuLXhzekZOMlpSMGhSbEYxMXljaTNFUEVsOEp3ak16OHhLQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ec3654e4bf55404cb2bcb44",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:50:48+00:00",
+      "last_update": "2026-12-19T15:08:45+00:00",
+      "event": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "dawn",
+        "hit",
+        "houthis",
+        "jazan",
+        "power",
+        "region",
+        "saudi",
+        "say",
+        "stations",
+        "they",
+        "three",
+        "yemen"
+      ],
+      "source_excerpt": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5",
+          "published_at": "2026-12-19T12:50:48+00:00"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUw2eG9MOVExQ3BKU0owUTRrWWpWdW5HUENYSDFsQ2xBN3VGU2lpOTBqaDNuM1JBQTNubFZjbEdyZTRueFU2djhBQy1rSUtmNjNHdkZVMjN5clFmV3VzZTZfUjducE5RdUo4Y2czN3dXRUYxb1VseF9rTkoxeVh3dVpEZDlfelJyZ3M1SUkwMC1rdHZnZ0lxVjRTeUZtZWdHUmNPcjBNZ3pfSlFPVDdBTU1R0gFWQVVfeXFMTWExNU5PdGdYV29rTEp2aGFNRnZwLTFtQVRQSUgzbWRfYjV4WHpfNk03OVpwcldsVi1NajdhYkJvbkVzMS1TWElrTnlHbGp5M2FlYmhIQWc?oc=5",
+          "published_at": "2026-12-19T14:25:26+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/yemens-houthis-say-they-hit-power-stations-in-saudi-arabias-jazan-region",
+          "published_at": "2026-12-19T15:08:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2937af105ce785ee2276d19e",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:38:52+00:00",
+      "last_update": "2026-12-19T12:38:52+00:00",
+      "event": "Pakistan dispatches 100 tonnes of humanitarian aid to Maldives in wake of Cyclone Kaani",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "150",
+        "affected",
+        "aid",
+        "bringing",
+        "cargo",
+        "carrying",
+        "communities",
+        "cyclone",
+        "dispatched",
+        "dispatches",
+        "first",
+        "flight",
+        "for",
+        "foreign",
+        "has",
+        "hit",
+        "humanitarian",
+        "kaani",
+        "last",
+        "maldives",
+        "office",
+        "pakistan",
+        "rain",
+        "said",
+        "saturday",
+        "special",
+        "storm",
+        "the",
+        "time",
+        "tonnes",
+        "torrential",
+        "wake",
+        "was",
+        "week",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "Pakistan has dispatched a special cargo flight carrying 100 tonnes of humanitarian aid for communities affected by Cyclone Kaani in the Maldives, the Foreign Office (FO) said on Saturday. Maldives was hit by a cyclone for the first time in 150 years last week, with the storm bringing torrential rain",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+          "published_at": "2026-12-19T12:38:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+        "publisher_url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "112a3b1ec361ddf5521e9337",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:09:43+00:00",
+      "last_update": "2026-12-19T14:58:45+00:00",
+      "event": "Wife retains right to dower even if details omitted from nikahnama, rules SC",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "details",
+        "dower",
+        "even",
+        "from",
+        "nikahnama",
+        "omitted",
+        "retains",
+        "right",
+        "rules",
+        "wife"
+      ],
+      "source_excerpt": "Wife retains right to dower even if details omitted from nikahnama, rules SC Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2NKVGg3MWZ6WmJILUVlaFVHZk52dTJnSWtRaHpPNlNQRFh5ZGkwTUVMUVQxWlhId2ZBM2N0M25wSmhVRDltWXh2TUdvcVpEc1RMaW9TUm5rajZGdWF4QnM1cTlwaEwzdnJ1eV9vWEpkX2RrTVlBRHBsQ2xwWlVXQ3R6X3luaFVtOWZLYUQ3YjZjUjZTM3hqbTR3U2tRSVlrbUM4bmpzdk5tbGJLTFE?oc=5",
+          "published_at": "2026-12-19T13:09:43+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052356/wife-retains-right-to-dower-even-if-details-omitted-from-nikahnama-rules-sc",
+          "published_at": "2026-12-19T13:19:34+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORnZicXVzYkg4X21na0xldnFwSUxSQ2FqX0pMcE1DYmMteURGTjBwZnZGamN3S25QWDZObjc3Q0NaQVZBWTZCRk9MLWMtR1lURzV4Uzc0bzlQN1hveDMwRDV1NHR4NDh4UVRGQ0hNSHNhSElPVzZvWW5LcEFMVXQ2dUVldDBNOGNuX3JHVFg0VG1iV2g4dkx6WUNRcEtuTVU?oc=5",
+          "published_at": "2026-12-19T14:58:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2NKVGg3MWZ6WmJILUVlaFVHZk52dTJnSWtRaHpPNlNQRFh5ZGkwTUVMUVQxWlhId2ZBM2N0M25wSmhVRDltWXh2TUdvcVpEc1RMaW9TUm5rajZGdWF4QnM1cTlwaEwzdnJ1eV9vWEpkX2RrTVlBRHBsQ2xwWlVXQ3R6X3luaFVtOWZLYUQ3YjZjUjZTM3hqbTR3U2tRSVlrbUM4bmpzdk5tbGJLTFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a6fbaeb0dc928488792b077",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T10:50:11+00:00",
+      "last_update": "2026-12-19T14:01:18+00:00",
+      "event": "Cameras down: 'No phone' concerts catch on around the world",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "around",
+        "cameras",
+        "catch",
+        "concerts",
+        "down",
+        "phone",
+        "the",
+        "world"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052344/cameras-down-no-phone-concerts-catch-on-around-the-world",
+          "published_at": "2026-12-19T10:50:11+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDNEY2VEd1llX0VFQjdUN09nb1VEc2YyVFZzbUhSdDlXVmNoTUtWRDJ5M3RxUTJoOThtZlhOTzdxZTRVWng2bmhwT3VMY2lHVml6SHZSd3ZjWV9BTkpSRi0xMUNZMWsyY3pYYWxpRWlFaUl5NW8wRjBZNjZEbEk3clZB?oc=5",
+          "published_at": "2026-12-19T14:01:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052344/cameras-down-no-phone-concerts-catch-on-around-the-world",
+        "publisher_url": "https://www.dawn.com/news/2052344/cameras-down-no-phone-concerts-catch-on-around-the-world",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "192f0ded995d5a17fbbadf54",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T10:35:00+00:00",
+      "last_update": "2026-12-19T14:10:32+00:00",
+      "event": "US mulls AI role in air traffic control: report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "190ar",
+        "administration",
+        "air",
+        "airlines",
+        "airplane",
+        "airport",
+        "american",
+        "are",
+        "artificial",
+        "aviation",
+        "control",
+        "controllers",
+        "embraer",
+        "erj",
+        "federal",
+        "file",
+        "flies",
+        "for",
+        "intelligence",
+        "mulls",
+        "national",
+        "officials",
+        "over",
+        "past",
+        "pushing",
+        "reagan",
+        "report",
+        "reuters",
+        "role",
+        "some",
+        "take",
+        "the",
+        "tower",
+        "traffic",
+        "washington",
+        "where",
+        "work"
+      ],
+      "source_excerpt": "An American Airlines Embraer ERJ-190AR airplane flies past the tower where air traffic controllers work at Reagan National Airport in Washington, US. — Reuters/File WASHINGTON: US Federal Aviation Administration officials are pushing for artificial intelligence to take over some...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695696-us-mulls-ai-role-in-air-traffic-control-report",
+          "published_at": "2026-12-19T10:35:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYklMb2F0bmg0d1NlSzR6bEJsLWhFT2ozY1BTYnpCOG1kRklhNG9mb2Q5UHprc1l3X24xOWdQelRfMGIyQlZGV0xwZmxOVy0zSlZPWTNrUkxXWG9xUEd2RWdKMGNvYUFYNm1DX2dIQk1NdTBKbHE3VlNHWFBqT2FvSDhjYk5yUQ?oc=5",
+          "published_at": "2026-12-19T10:35:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMXUxSmFrTlR3di1admotbDB1NHNqVnFTdkRtczV0dkkxYVBxeTlQdnNIWkRzLVBtTXlJYWFMMGdUSGsyMEx6SVRnOE51MFV5bVBxNl8yOVBmWVh4WHcxU3Yxa1NTZTJ4d09NSFFmZ1BSODJoVTlYRWZnT1VkUXMyMVJzbmxiT1k?oc=5",
+          "published_at": "2026-12-19T14:10:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695696-us-mulls-ai-role-in-air-traffic-control-report",
+        "publisher_url": "https://www.geo.tv/latest/695696-us-mulls-ai-role-in-air-traffic-control-report",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bf053c6bc4abf5a0ad7af678",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T09:46:34+00:00",
+      "last_update": "2026-12-19T14:36:17+00:00",
+      "event": "New Zealand build 46-run lead over Australia despite Head’s 151",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "151",
+        "australia",
+        "build",
+        "despite",
+        "head",
+        "lead",
+        "new",
+        "over",
+        "run",
+        "zealand"
+      ],
+      "source_excerpt": "New Zealand build 46-run lead over Australia despite Head’s 151",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/new-zealand-build-46-run-lead-over-australia-despite-heads-151",
+          "published_at": "2026-12-19T09:46:34+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052366/new-zealand-build-46-run-lead-over-australia-despite-heads-151",
+          "published_at": "2026-12-19T14:36:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/new-zealand-build-46-run-lead-over-australia-despite-heads-151",
+        "publisher_url": "https://arynews.tv/new-zealand-build-46-run-lead-over-australia-despite-heads-151",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bdafd77cf6ec539890a1472f",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T08:05:41+00:00",
+      "last_update": "2026-12-19T12:50:06+00:00",
+      "event": "China pulls Dune: Part Three screenings in reported furore over costume inspiration from Dalai Lama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "costume",
+        "dalai",
+        "dune",
+        "from",
+        "furore",
+        "inspiration",
+        "lama",
+        "over",
+        "part",
+        "pulls",
+        "reported",
+        "screenings",
+        "three"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052339/china-pulls-dune-part-three-screenings-in-reported-furore-over-costume-inspiration-from-dalai-lama",
+          "published_at": "2026-12-19T08:05:41+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXpJRjh0bUY3Y0lHdjE1SGdaRmRkNjZwcjRYZGNacnZaX2N0WVZTbGVaM24xRXhmSTItbWtNTUJlVE00QXRnYVByRzYzY0Y5blJhNDdYT0RHSk40T3UxWEljNHE3QjAyZEQ3Y2dHTXR2SW1fczE3bXVhaG55R2FWSFUteGRTZjhROE5qM2wtWHYyZ1hGX3pKMzVLS1pCbjUyMTI5MzJvX1NUZnBxQ3VXeDZWMllhdW9TSjhicU1OONIBxwFBVV95cUxNckprbDBuckpsbWRRb2ljTFFabEdIR1VJaWwzdkFkdFhvenk1ZEJYNkIwSmJjWWFvNXJsVzk0bi1EQnhNbzNfSlBrbFlXZkNjMmZUazktSkwzLTNVUzRydFE1QTgzMWVaNlA3MVAybi1QbC1UakRVeldiZC1kbF9LWUxYbGNTSXU3U1FFbnpzWXl3dDVNX0RLY18tT0dyTHV6MU1yTUFHUUpRTkktcy1EcWtRZjEyUDgyU3BPNTRPUkxZNzFnMlhR?oc=5",
+          "published_at": "2026-12-19T12:50:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052339/china-pulls-dune-part-three-screenings-in-reported-furore-over-costume-inspiration-from-dalai-lama",
+        "publisher_url": "https://www.dawn.com/news/2052339/china-pulls-dune-part-three-screenings-in-reported-furore-over-costume-inspiration-from-dalai-lama",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b1c943dd43eea85d8614f8b",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:00:36+00:00",
+      "last_update": "2026-12-19T14:19:00+00:00",
+      "event": "‘Beef’ creator Lee Sung Jin has big plans for season 3 as casting mystery heats up",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beef",
+        "big",
+        "casting",
+        "creator",
+        "express",
+        "for",
+        "has",
+        "heats",
+        "jin",
+        "lee",
+        "mystery",
+        "plans",
+        "season",
+        "sung",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "‘Beef’ creator Lee Sung Jin has big plans for season 3 as casting mystery heats up The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWpzazUxVHBQNU5rR01fN0ZCV2dBTy0xV2hNaVlidFgzclByT00wVy1ZdEpPRnpucW9KdlNxcnlkendYamUtdm1ia3BRQjYxS204SnZ3NzV2R01PalJ2bmMxNDZDSzc1dnMxVzlXRmw1dlVGX3U4dThreFZjTUxWcVFwYzUyakUtM25oSU41TkFFLWRSdmlrRVluekw3VHBadmhmemFPVG4tLVByVENGZ2NvbUlYS3NB0gHAAUFVX3lxTE9wTTRMS2U2ZGRnQXNwNzRBajljYzBQUGpuaVNIX05VLUNXcFZIVFdJYzhfTTRTZm9tZlRWSWRTRUlpcDlQbWpjalZmRnVmU3FNUDZVMDdRaFlqT1QwdzJxcFl5VUVlY182WXByUE9ZS29RUUp1LXdTbGZhRWpNNGptcDItRW9jS2ZnNElwMHN3WUdkcGtLZ090TE95WTgxZDFSYURIZ1NzUHVJVk9oWkM4dlBGMFdTWVU4NlRzcjNNNQ?oc=5",
+          "published_at": "2026-12-19T13:00:36+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695733-beef-season-3-major-casting-update-revealed-by-creator",
+          "published_at": "2026-12-19T14:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWpzazUxVHBQNU5rR01fN0ZCV2dBTy0xV2hNaVlidFgzclByT00wVy1ZdEpPRnpucW9KdlNxcnlkendYamUtdm1ia3BRQjYxS204SnZ3NzV2R01PalJ2bmMxNDZDSzc1dnMxVzlXRmw1dlVGX3U4dThreFZjTUxWcVFwYzUyakUtM25oSU41TkFFLWRSdmlrRVluekw3VHBadmhmemFPVG4tLVByVENGZ2NvbUlYS3NB0gHAAUFVX3lxTE9wTTRMS2U2ZGRnQXNwNzRBajljYzBQUGpuaVNIX05VLUNXcFZIVFdJYzhfTTRTZm9tZlRWSWRTRUlpcDlQbWpjalZmRnVmU3FNUDZVMDdRaFlqT1QwdzJxcFl5VUVlY182WXByUE9ZS29RUUp1LXdTbGZhRWpNNGptcDItRW9jS2ZnNElwMHN3WUdkcGtLZ090TE95WTgxZDFSYURIZ1NzUHVJVk9oWkM4dlBGMFdTWVU4NlRzcjNNNQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e13451ae5c46b290a490fc93",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:54:22+00:00",
+      "last_update": "2026-12-19T15:11:46+00:00",
+      "event": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "190",
+        "190m",
+        "2023",
+        "abroad",
+        "and",
+        "aug",
+        "barrister",
+        "before",
+        "case",
+        "corruption",
+        "counsel",
+        "court",
+        "dec",
+        "defence",
+        "for",
+        "former",
+        "founder",
+        "goes",
+        "gone",
+        "has",
+        "hearing",
+        "high",
+        "ihc",
+        "imprisoned",
+        "imran",
+        "islamabad",
+        "khan",
+        "lead",
+        "million",
+        "minister",
+        "prime",
+        "proceed",
+        "pti",
+        "safdar",
+        "salman",
+        "scheduled",
+        "since",
+        "the",
+        "unlikely",
+        "wednesday"
+      ],
+      "source_excerpt": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+          "published_at": "2026-12-19T14:54:22+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOWJ0UWwzTi13U2lFYzFVVC1TU1V4MEZEZmQyMUZyQlVUQnY1bV9JMlg0bzB1LVJhN2pMQXBsa0tVNlVQaEthcnFJUTZyWmVvNENrVkU2MUl1UlFYYWUtbnRsZVZZbU5QdXVYcmM4ZlBWTWEyQnVuRXY3cjFFRDYtZWFjUkJpQmpGUGktSTM3bE9iQTZkU2dMZHRhRG9TLUFtRGZzSXpwRDBsZ0Z1THc2cQ?oc=5",
+          "published_at": "2026-12-19T15:11:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+        "publisher_url": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b546fafc8bfc7f72e400f9c4",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:38:44+00:00",
+      "last_update": "2026-12-19T15:09:10+00:00",
+      "event": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ability",
+        "advancement",
+        "and",
+        "announced",
+        "artificial",
+        "capabilities",
+        "deepmind",
+        "development",
+        "ensure",
+        "existing",
+        "fast",
+        "friday",
+        "from",
+        "google",
+        "his",
+        "industry",
+        "intelligence",
+        "interp",
+        "moving",
+        "nanda",
+        "neel",
+        "outpacing",
+        "posts",
+        "rapid",
+        "researcher",
+        "resignation",
+        "resigns",
+        "safety",
+        "said",
+        "senior",
+        "series",
+        "technology",
+        "that",
+        "the",
+        "too",
+        "warning",
+        "warns"
+      ],
+      "source_excerpt": "Senior artificial intelligence researcher Neel Nanda announced his resignation from Google DeepMind on Friday, warning that the rapid advancement of AI capabilities is outpacing the industry’s ability to ensure the technology’s safety. In a series of posts on X, Nanda said existing safety and interp",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
+          "published_at": "2026-12-19T13:38:44+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEJnZzc4bENtdU9PMVhBbEcwQUhBbkZvb09mcDlfY1JaczBNOXp4V0NtWFRvT1ZyNmJVcV9zWnU4Mmp1RElUZTdORUFFcVo0Sm5vbm45RkVUSnhLTC1tMTRCZnBPWEdfOE8zSDFpdmZUMWNJWGNBVDNZYjBCWERfMTdxNHhkdTB2QWllUDJNYzRnVE5QRXp6RXRYYnBOanFHQlVfaENtRUhBQTBxcmFUbExfZVA4ekE5N3NrRXpyOTh0Y2lNakQ0?oc=5",
+          "published_at": "2026-12-19T15:09:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
+        "publisher_url": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4fe09a75f93bd7ffacb999ed",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:12:06+00:00",
+      "last_update": "2026-12-19T14:36:06+00:00",
+      "event": "عظمیٰ بخاری کی بیٹی کی شادی، اہم شخصیات کی شرکت",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اطلاعات",
+        "اہم",
+        "ایکس",
+        "بخاری",
+        "بیٹی",
+        "تقریب",
+        "شادی",
+        "شادی،",
+        "شخصیات",
+        "شرکت",
+        "عظمیٰ",
+        "فوٹو",
+        "لاہور",
+        "منعقد",
+        "میں",
+        "وزیر",
+        "پنجاب",
+        "کی۔",
+        "ہوئی،"
+      ],
+      "source_excerpt": "فوٹو: ایکس وزیر اطلاعات پنجاب عظمیٰ بخاری کی بیٹی کی شادی کی تقریب لاہور میں منعقد ہوئی، جس میں اہم شخصیات نے شرکت کی۔ عظمیٰ بخاری...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643385",
+          "published_at": "2026-12-19T14:12:06+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051621",
+          "published_at": "2026-12-19T14:36:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643385",
+        "publisher_url": "https://jang.com.pk/news/1643385",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56fec61a441514c1c82dc976",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:12:25+00:00",
+      "last_update": "2026-12-19T15:12:05+00:00",
+      "event": "سندھ کی تقسیم کی سازش ہورہی ہے، بلاول بھٹو زرداری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "ایک",
+        "بلاول",
+        "بھٹو",
+        "تقسیم",
+        "رہے",
+        "زرداری",
+        "سازش",
+        "سندھ",
+        "صوبے",
+        "فائل",
+        "فوٹو",
+        "پارٹی",
+        "پاکستان",
+        "پیپلز",
+        "چیئرمین",
+        "کہا",
+        "گا،",
+        "ہمیشہ",
+        "ہورہی",
+        "ہے،"
+      ],
+      "source_excerpt": "بلاول بھٹو زرداری : فائل فوٹو چیئرمین پاکستان پیپلز پارٹی بلاول بھٹو زرداری نے کہا ہے کہ سندھ ایک ہے اور ہمیشہ ایک رہے گا، صوبے کی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643375",
+          "published_at": "2026-12-19T13:12:25+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051594",
+          "published_at": "2026-12-19T14:16:13+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051668",
+          "published_at": "2026-12-19T15:12:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643375",
+        "publisher_url": "https://jang.com.pk/news/1643375",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea9b0c40d4c4f93755f13b83",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:40:58+00:00",
+      "last_update": "2026-12-19T13:40:58+00:00",
+      "event": "SC decides to institutionalise psychosocial support services at family, gender-based violence courts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "based",
+        "children",
+        "come",
+        "conflict",
+        "considerable",
+        "contact",
+        "court",
+        "courts",
+        "decided",
+        "decides",
+        "distress",
+        "emotional",
+        "experience",
+        "family",
+        "gender",
+        "institutionalise",
+        "into",
+        "islamabad",
+        "law",
+        "often",
+        "psychological",
+        "psychosocial",
+        "recognising",
+        "saturday",
+        "services",
+        "social",
+        "support",
+        "supreme",
+        "that",
+        "the",
+        "they",
+        "trauma",
+        "violence",
+        "vulnerability",
+        "when",
+        "with",
+        "women"
+      ],
+      "source_excerpt": "ISLAMABAD: Recognising that women and children often experience considerable emotional distress, psychological trauma and social vulnerability when they come into contact or conflict with the law, the Supreme Court on Saturday decided to institutionalise psychosocial support services in family court",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+          "published_at": "2026-12-19T13:40:58+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWIzMVVScDJIeGd4QkJjOWw5UTJTTVdUcVdQRXU0ZGgtYVJjdGdCVEF6bnpsa2w3VFM3anNZT0FKV2ZfV2VCZlVEYzM1UUZDb0RLMllqMm9kNkp6NDRJcEVhNFROTGsxcFczaWhkbW1rZjFfTEZjdk9CYThzUEYwLWJBV0V3RmhLeUdha19RbEd5Y1FEN0ZvLW9CS0lpTVE3S3JETWk5Ym5IU3BsUnZIT01YZW96N3BUaTF1TlVMcVQtNjg4OUExdEFTUG9ldw?oc=5",
+          "published_at": "2026-12-19T13:40:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+        "publisher_url": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f6588e3caf5ba564d819b34",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:13:13+00:00",
+      "last_update": "2026-12-19T13:34:00+00:00",
+      "event": "Marvel stars’ eye-watering salaries exposed as Robert Downey Jr leads Hollywood’s richest heroes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "downey",
+        "exposed",
+        "express",
+        "eye",
+        "heroes",
+        "hollywood",
+        "leads",
+        "marvel",
+        "richest",
+        "robert",
+        "salaries",
+        "stars",
+        "the",
+        "tribune",
+        "watering"
+      ],
+      "source_excerpt": "Marvel stars’ eye-watering salaries exposed as Robert Downey Jr leads Hollywood’s richest heroes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmRCT3plWEhkWUUtU25lYjd1Ymo2NXlMU3FzdTA4c1BRVldKMzN0enZfMG8zRkpXQ1p2bTZmZkE2MlhuSVlqMUZYTkpaZ1NRclBsYnpYblRZZjE2a1pWQWEtVEdRbHlQbjBYLUh5bEdMb3dXanFjNU9CZ1ZHWEhDQUtWZ2ZnRjZhT3JwNjFGaGVBcDJRVHJ1Vm16amk1OWJTTTQ2OGNBeVdGNnhvT1RESW9pVGJEckdXc2dLb2RrZ00tVl82NUdBbkFvd9IB0wFBVV95cUxPSHBqZk13cDUxSjVHUWZMYi1hZTRLRGRfZ00zRGluUGp4cmUySjdhUWRuRTdWN2draGdsYXFCRDR4Rmo4UkRDUGRuWmVtUGtseFVDVnc4ekIzZUc1TVI5cXhHWmhxd015MnZsQ1VWc2g1alVQR3NTaFA1OFBsVmd3MUhHTE5lcDFuV3BGSmRFLUhvcF9KSERUUUQzNG9jTkw4Ul9Ja0JXWmQzaWZCZXZfVXN2dkVRcDhkMG5yd0VLbmdxQjFDVFFPNWZsZ1IyWlpibGcw?oc=5",
+          "published_at": "2026-12-19T13:13:13+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695731-marvel-stars-salaries-revealed-as-downey-jr-leads",
+          "published_at": "2026-12-19T13:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmRCT3plWEhkWUUtU25lYjd1Ymo2NXlMU3FzdTA4c1BRVldKMzN0enZfMG8zRkpXQ1p2bTZmZkE2MlhuSVlqMUZYTkpaZ1NRclBsYnpYblRZZjE2a1pWQWEtVEdRbHlQbjBYLUh5bEdMb3dXanFjNU9CZ1ZHWEhDQUtWZ2ZnRjZhT3JwNjFGaGVBcDJRVHJ1Vm16amk1OWJTTTQ2OGNBeVdGNnhvT1RESW9pVGJEckdXc2dLb2RrZ00tVl82NUdBbkFvd9IB0wFBVV95cUxPSHBqZk13cDUxSjVHUWZMYi1hZTRLRGRfZ00zRGluUGp4cmUySjdhUWRuRTdWN2draGdsYXFCRDR4Rmo4UkRDUGRuWmVtUGtseFVDVnc4ekIzZUc1TVI5cXhHWmhxd015MnZsQ1VWc2g1alVQR3NTaFA1OFBsVmd3MUhHTE5lcDFuV3BGSmRFLUhvcF9KSERUUUQzNG9jTkw4Ul9Ja0JXWmQzaWZCZXZfVXN2dkVRcDhkMG5yd0VLbmdxQjFDVFFPNWZsZ1IyWlpibGcw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f56bda51b8cd65fb61c384a",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T15:00:25+00:00",
+      "last_update": "2026-12-19T15:00:25+00:00",
+      "event": "Lahore announces schedule and fares for trackless tram service",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "announces",
+        "fares",
+        "for",
+        "lahore",
+        "samaa",
+        "schedule",
+        "service",
+        "trackless",
+        "tram"
+      ],
+      "source_excerpt": "Lahore announces schedule and fares for trackless tram service samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHZSY193ck9jMm53Y0ZaSDRYeGp5Q2luYVhEcFdnWnhUNVZ1azZubjZYNkgwZWwyZ2o2Y0tDZ2F5WXlJWkZCd0tBR2Z5a0ZOQzVaT0pLeFpvS1RRZzJhcTZBcE03ZnQ0aG1CRkstc200Qnk3MUhfVUU3U1JwbWRuLWhiby1XR0RzNW1SMVBTNUNqd2dWVTl5MGZnVnpjbmstQlFtX2RoTnBTN3Jl?oc=5",
+          "published_at": "2026-12-19T15:00:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHZSY193ck9jMm53Y0ZaSDRYeGp5Q2luYVhEcFdnWnhUNVZ1azZubjZYNkgwZWwyZ2o2Y0tDZ2F5WXlJWkZCd0tBR2Z5a0ZOQzVaT0pLeFpvS1RRZzJhcTZBcE03ZnQ0aG1CRkstc200Qnk3MUhfVUU3U1JwbWRuLWhiby1XR0RzNW1SMVBTNUNqd2dWVTl5MGZnVnpjbmstQlFtX2RoTnBTN3Jl?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ec9ad98c46165479701beab",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:57:43+00:00",
+      "last_update": "2026-12-19T14:57:43+00:00",
+      "event": "Political figures attend Azma Bokhari’s daughter’s wedding in Lahore",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attend",
+        "azma",
+        "bokhari",
+        "daughter",
+        "figures",
+        "lahore",
+        "political",
+        "samaa",
+        "wedding"
+      ],
+      "source_excerpt": "Political figures attend Azma Bokhari’s daughter’s wedding in Lahore samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzN0d2hZOHlCMGd2NXZkSGhUVEtWa29Cano5NURoN2JhVG44NXUycy16a3BmV0hRNDJUT1A4S0J1R2RDTGZoRXd0MmhfckhRUXhDSkxiRFZjRmotaFl6RTZhMFJ5VERvZzJqTG1raVplUkZuSHQ2d1VaLXhJWVRxMjRsM1cxWTh4VURPcEZwLXhMOGhYbEY3VnZTdk1LTzBGdlM3eDBkeGZCTmpZLTBzekI3Vzc?oc=5",
+          "published_at": "2026-12-19T14:57:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzN0d2hZOHlCMGd2NXZkSGhUVEtWa29Cano5NURoN2JhVG44NXUycy16a3BmV0hRNDJUT1A4S0J1R2RDTGZoRXd0MmhfckhRUXhDSkxiRFZjRmotaFl6RTZhMFJ5VERvZzJqTG1raVplUkZuSHQ2d1VaLXhJWVRxMjRsM1cxWTh4VURPcEZwLXhMOGhYbEY3VnZTdk1LTzBGdlM3eDBkeGZCTmpZLTBzekI3Vzc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "37e689856558fdf4078f295a",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:30:49+00:00",
+      "last_update": "2026-12-19T14:30:49+00:00",
+      "event": "Guru Randhawa reacts after shots fired outside Punjab home",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "fired",
+        "guru",
+        "home",
+        "outside",
+        "punjab",
+        "randhawa",
+        "reacts",
+        "samaa",
+        "shots"
+      ],
+      "source_excerpt": "Guru Randhawa reacts after shots fired outside Punjab home samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlBqNHlYTGdqS1MxMUJlbDBpSnJFTWx4cTFzODhSc2d1TEVSWVlXZGtaZE1QZkU1YVUyS2FiSUU5TkhQQlNZdVpxY1ZraU1YRU9FaEhUTzhsU19FV0dLSU9YQzlmVFN4OFlrQVJVYTliSDdEam5rX3lBdnQwSmdLbG1FeTgtQjhzUlJWRkVsX1U5VEJF?oc=5",
+          "published_at": "2026-12-19T14:30:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlBqNHlYTGdqS1MxMUJlbDBpSnJFTWx4cTFzODhSc2d1TEVSWVlXZGtaZE1QZkU1YVUyS2FiSUU5TkhQQlNZdVpxY1ZraU1YRU9FaEhUTzhsU19FV0dLSU9YQzlmVFN4OFlrQVJVYTliSDdEam5rX3lBdnQwSmdLbG1FeTgtQjhzUlJWRkVsX1U5VEJF?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f43b6ba1944dc9a83f134822",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T15:38:59+00:00",
+      "last_update": "2026-12-19T15:38:59+00:00",
+      "event": "Lahore holds cycle rally to raise smog awareness and promote Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "awareness",
+        "christmas",
+        "cycle",
+        "holds",
+        "lahore",
+        "promote",
+        "raise",
+        "rally",
+        "samaa",
+        "smog"
+      ],
+      "source_excerpt": "Lahore holds cycle rally to raise smog awareness and promote Christmas samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzdFRUxJTEtTYmVKYVg3d3JOTVVmTkFXM3pHRUxyY0Y3eHotQ2lVbTFNYnVLT2t5X1VaMUJOWWRkenVSUG5KY2ZUOXhfY0pHd0V5RUI0VUhnQTZvVW1IRkJJc0p0ZXNnOGg5bktPSF80T1Q1a0NxbE5sRmFpTURyZHJxMDA1NFE2SUQxSmp1SnAwMkU5Mk1KVzE0WWxYV0lnTUkxTnZYR0syQ2ZacDB4aHBB?oc=5",
+          "published_at": "2026-12-19T15:38:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzdFRUxJTEtTYmVKYVg3d3JOTVVmTkFXM3pHRUxyY0Y3eHotQ2lVbTFNYnVLT2t5X1VaMUJOWWRkenVSUG5KY2ZUOXhfY0pHd0V5RUI0VUhnQTZvVW1IRkJJc0p0ZXNnOGg5bktPSF80T1Q1a0NxbE5sRmFpTURyZHJxMDA1NFE2SUQxSmp1SnAwMkU5Mk1KVzE0WWxYV0lnTUkxTnZYR0syQ2ZacDB4aHBB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "37069b85e5c3995e0c46cc4a",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T15:24:42+00:00",
+      "last_update": "2026-12-19T15:24:42+00:00",
+      "event": "PMD warns of heavy rain, snowfall across northern Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "express",
+        "heavy",
+        "northern",
+        "pakistan",
+        "pmd",
+        "rain",
+        "snowfall",
+        "the",
+        "tribune",
+        "warns"
+      ],
+      "source_excerpt": "PMD warns of heavy rain, snowfall across northern Pakistan The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5",
+          "published_at": "2026-12-19T15:24:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "431b2a37f6e3c3f0def4f1e1",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:33:25+00:00",
+      "last_update": "2026-12-19T12:47:19+00:00",
+      "event": "Door closed to Endrick exit from Real Madrid: Mourinho",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "closed",
+        "door",
+        "endrick",
+        "exit",
+        "express",
+        "from",
+        "madrid",
+        "mourinho",
+        "real",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Door closed to Endrick exit from Real Madrid: Mourinho The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXBGejQtQmZHNkF1d0JMcVp3VnUzUjROQ1hUX2QwTERRczQwWkdXR1NUdE5VNklYYWhnQkJHVlFCWU4tT3lKNVk0RFgtdzhQV2J1SWpETjdfWTMtYTQ5TkJzOHhMSGJRS09MbXNqdURGWjVKYkEyNjJBZFh3SnVPYWhCZC1SLUN1UFJlZU1PWFpQa0050gGcAUFVX3lxTE5GbWpidXU2N2R0d1drajltLVQ1VExQMExsWnFVZmYwQVYyMXBRXzhCMTl6TFNVUGtsaTZ0M20yZEZXcDFWNWZ3Z0J2OFRBX2I3dkViVDZpS2lQdWhsS0hLS2NreVR2MnNMUW5ESFFQR0pDTDRaZ1BUcUVReWI2MUgyVlN3a3lPYlBtMmxhWl9FS096VGg5Y1NSeU10dw?oc=5",
+          "published_at": "2026-12-19T12:33:25+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/door-closed-to-endrick-exit-from-real-madrid-mourinho",
+          "published_at": "2026-12-19T12:47:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXBGejQtQmZHNkF1d0JMcVp3VnUzUjROQ1hUX2QwTERRczQwWkdXR1NUdE5VNklYYWhnQkJHVlFCWU4tT3lKNVk0RFgtdzhQV2J1SWpETjdfWTMtYTQ5TkJzOHhMSGJRS09MbXNqdURGWjVKYkEyNjJBZFh3SnVPYWhCZC1SLUN1UFJlZU1PWFpQa0050gGcAUFVX3lxTE5GbWpidXU2N2R0d1drajltLVQ1VExQMExsWnFVZmYwQVYyMXBRXzhCMTl6TFNVUGtsaTZ0M20yZEZXcDFWNWZ3Z0J2OFRBX2I3dkViVDZpS2lQdWhsS0hLS2NreVR2MnNMUW5ESFFQR0pDTDRaZ1BUcUVReWI2MUgyVlN3a3lPYlBtMmxhWl9FS096VGg5Y1NSeU10dw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "914c131dc41f0d8f7ca4d357",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:11:00+00:00",
+      "last_update": "2026-12-19T13:11:00+00:00",
+      "event": "HBL Zarai and Green Accelerator partner to advance Pakistan's agricultural transformation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accelerator",
+        "advance",
+        "agricultural",
+        "agriculture",
+        "and",
+        "based",
+        "green",
+        "hbl",
+        "hong",
+        "international",
+        "investment",
+        "kong",
+        "launch",
+        "limited",
+        "marking",
+        "memorandum",
+        "owned",
+        "pakistan",
+        "partner",
+        "platform",
+        "services",
+        "signed",
+        "strategy",
+        "subsidiary",
+        "technology",
+        "the",
+        "transformation",
+        "understanding",
+        "wholly",
+        "zarai"
+      ],
+      "source_excerpt": "HBL Zarai Services Limited , a wholly owned subsidiary of HBL, and Green Accelerator, a Hong Kong based international green technology and investment platform, signed a Memorandum of Understanding marking the launch of Pakistan’s Agriculture Transformation Strategy. The...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695721-hbl-zarai-and-green-accelerator-partner-to-advance-pakistans-agricultural-transformation",
+          "published_at": "2026-12-19T13:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695721-hbl-zarai-and-green-accelerator-partner-to-advance-pakistans-agricultural-transformation",
+        "publisher_url": "https://www.geo.tv/latest/695721-hbl-zarai-and-green-accelerator-partner-to-advance-pakistans-agricultural-transformation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "341d667935aced1de175602f",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:47:23+00:00",
+      "last_update": "2026-12-19T12:47:23+00:00",
+      "event": "Gold price rises Rs900 per tola in Pakistan - Dec 19, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dec",
+        "gold",
+        "pakistan",
+        "per",
+        "price",
+        "rises",
+        "rs900",
+        "samaa",
+        "tola"
+      ],
+      "source_excerpt": "Gold price rises Rs900 per tola in Pakistan - Dec 19, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUpXajVIemRSMXBRbEZQZHkycU1CV3lGX0pUOV9fMWFJX0FsQ0FnSFZfTkpxYW80WkdyaTJZRE5NTUYxRzVwUlZvVkJ4UTdLeUMyWXpNUjJmQjAzMkJ0empJQ3FKQlk3bEVVMmkwaGZJdzh5dzV3d29LZThlWXIza1MxMVNUY21HZExiTHhwLWc?oc=5",
+          "published_at": "2026-12-19T12:47:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUpXajVIemRSMXBRbEZQZHkycU1CV3lGX0pUOV9fMWFJX0FsQ0FnSFZfTkpxYW80WkdyaTJZRE5NTUYxRzVwUlZvVkJ4UTdLeUMyWXpNUjJmQjAzMkJ0empJQ3FKQlk3bEVVMmkwaGZJdzh5dzV3d29LZThlWXIza1MxMVNUY21HZExiTHhwLWc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e58c36de6d89dd060b01afd",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T12:33:45+00:00",
+      "last_update": "2026-12-19T12:33:45+00:00",
+      "event": "Pakistan seeks to strengthen trade ties with Russia, Tatarstan: PM Shehbaz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "pakistan",
+        "russia",
+        "seeks",
+        "shehbaz",
+        "strengthen",
+        "tatarstan",
+        "the",
+        "ties",
+        "trade",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "Pakistan seeks to strengthen trade ties with Russia, Tatarstan: PM Shehbaz The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQU5kQW9GV2NRd0JoSzAyRC0wQWZyUkxtTF9sUHdMclJtSEd5U2dhbzVHS3dpa2RudUZVVlFCZkRhR2tCTXhFRGFDa2k4T1hTZy0yTWJneUx2VjJYejA0X1JfSldqMGhuM0lvUGtLTmlMUUpwNm45dk4yN202VlRVRDBmd3pnZ2RuZ2h3S2YtbTVESE5JNFdrRFJRSGxoeTFTZDBXelI3SVdUdHZ5NXc?oc=5",
+          "published_at": "2026-12-19T12:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQU5kQW9GV2NRd0JoSzAyRC0wQWZyUkxtTF9sUHdMclJtSEd5U2dhbzVHS3dpa2RudUZVVlFCZkRhR2tCTXhFRGFDa2k4T1hTZy0yTWJneUx2VjJYejA0X1JfSldqMGhuM0lvUGtLTmlMUUpwNm45dk4yN202VlRVRDBmd3pnZ2RuZ2h3S2YtbTVESE5JNFdrRFJRSGxoeTFTZDBXelI3SVdUdHZ5NXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f0e7dca05c3d11e2aa2ad20",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:29:00+00:00",
+      "last_update": "2026-12-19T14:29:00+00:00",
+      "event": "Two inmates escape Belgian prison using BEDSHEETS: Here's how",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bedsheets",
+        "belgian",
+        "escape",
+        "geo",
+        "here",
+        "how",
+        "inmates",
+        "news",
+        "prison",
+        "two",
+        "using"
+      ],
+      "source_excerpt": "Two inmates escape Belgian prison using BEDSHEETS: Here's how Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXVHaGxEUFIwZGRuSlh5V0U5S1BYeUlNSW1oYUM3dVRCLXc1UUNRSGhQUUxyQXhqMG1DR3hUczhYTl9yLW9iYjU1ZDNab2lLd2g0alZOOGtDMmJkTWJ0VWpVd0RYeVBGV3g0Rl9TNkRxZHpMWmFDX2Y5aXY1ZEtEdmdRdUk0VVBENXY3NWdSN0h6dDI1OE04?oc=5",
+          "published_at": "2026-12-19T14:29:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695738-two-inmates-escape-belgian-prison-using-bedsheets-heres-how",
+          "published_at": "2026-12-19T14:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXVHaGxEUFIwZGRuSlh5V0U5S1BYeUlNSW1oYUM3dVRCLXc1UUNRSGhQUUxyQXhqMG1DR3hUczhYTl9yLW9iYjU1ZDNab2lLd2g0alZOOGtDMmJkTWJ0VWpVd0RYeVBGV3g0Rl9TNkRxZHpMWmFDX2Y5aXY1ZEtEdmdRdUk0VVBENXY3NWdSN0h6dDI1OE04?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "095cd618656715febf3bd4ee",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:00:00+00:00",
+      "last_update": "2026-12-19T14:00:51+00:00",
+      "event": "Venezuelan oil tankers divert to Southeast Asia, delaying China shipments",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anticipated",
+        "arrival",
+        "asia",
+        "barrels",
+        "carrying",
+        "china",
+        "crude",
+        "delaying",
+        "divert",
+        "first",
+        "have",
+        "maduro",
+        "million",
+        "nicolas",
+        "oil",
+        "redirected",
+        "roughly",
+        "shipments",
+        "since",
+        "southeast",
+        "tankers",
+        "the",
+        "toward",
+        "two",
+        "venezuelan"
+      ],
+      "source_excerpt": "Venezuelan oil tankers divert to Southeast Asia, delaying China shipments Two oil tankers carrying roughly 1.3 million barrels of Venezuelan crude have redirected toward Southeast Asia, delaying the anticipated arrival of the first Venezuelan oil shipments to China since Nicolas Maduro...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695729-venezuelan-oil-tankers-divert-to-southeast-asia-delaying-china-shipments",
+          "published_at": "2026-12-19T14:00:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFlDaXZpcnMta0o3RFJJazlCVWZoMkdLZTBITjJiT3c2Mk9JeVIyYXJaV3RjNWkwcGpaWnVCMm5UZjNFWXNEMDFqX2NISDVxdGNmUUZVZklic24tSmsweG9vdDhXQ2NSdi16Tl9hYWJBS2hFMWNIbU9kekRMNUJLMDJtUXo1ZXdiOF9MMEhjWDhzSjhWU0J5QlhrbjdqZ2dTRzluellQdlU?oc=5",
+          "published_at": "2026-12-19T14:00:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695729-venezuelan-oil-tankers-divert-to-southeast-asia-delaying-china-shipments",
+        "publisher_url": "https://www.geo.tv/latest/695729-venezuelan-oil-tankers-divert-to-southeast-asia-delaying-china-shipments",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "949ebe5ffbe0f552d02f21bf",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T14:26:40+00:00",
+      "last_update": "2026-12-19T14:26:40+00:00",
+      "event": "Shah Rukh Khan’s King crosses ₹6 crore in pre-sales",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crore",
+        "crosses",
+        "khan",
+        "king",
+        "pre",
+        "rukh",
+        "sales",
+        "samaa",
+        "shah"
+      ],
+      "source_excerpt": "Shah Rukh Khan’s King crosses ₹6 crore in pre-sales samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWnpFRG9YX19hOS1ybDJlZzJ0UUxYYXZZNDVQMUpMZmQ3TEJWbFNFdHNVVHR0NDhERllWNWd2WVNGX1llSTlPVm5zOEpPcGFHOG0zbXN1ZjF5SU95YTNYQ2VUT1pYdzkyeEkwTHR2aVlWWVBMVFMteGM3cUtUUVA5R2hhX3BOeGJ6Ync?oc=5",
+          "published_at": "2026-12-19T14:26:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWnpFRG9YX19hOS1ybDJlZzJ0UUxYYXZZNDVQMUpMZmQ3TEJWbFNFdHNVVHR0NDhERllWNWd2WVNGX1llSTlPVm5zOEpPcGFHOG0zbXN1ZjF5SU95YTNYQ2VUT1pYdzkyeEkwTHR2aVlWWVBMVFMteGM3cUtUUVA5R2hhX3BOeGJ6Ync?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f138f6b14bbda6a0c59168e",
+      "remembered_at": "2026-12-19T15:44:50.789457+00:00",
+      "event_date": "2026-12-19T13:46:45+00:00",
+      "last_update": "2026-12-19T13:46:45+00:00",
+      "event": "Snowfall. rising fuel prices add to public hardships in GB",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "add",
+        "fuel",
+        "hardships",
+        "prices",
+        "public",
+        "rising",
+        "samaa",
+        "snowfall"
+      ],
+      "source_excerpt": "Snowfall. rising fuel prices add to public hardships in GB samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODBJcFZpcktGdFRuSlBPLV9fVkYta01OM0JhZzdWaXE5cTFQb1dwZzdFMzBjMW5Xa2s3a2U3Y0pTeUZia090Z0dYN2ZnQzRmRUloazdJdnYzTmYtUEY2WVBpclhmcVd6elR3WlpzYmp5Z2RTc3RzT1FzOUtfMERkdms5bzBIVG13MVlQSmU3Ul9IWVdGVFAxdzZ4YVp2UTN0eVJJQW93?oc=5",
+          "published_at": "2026-12-19T13:46:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODBJcFZpcktGdFRuSlBPLV9fVkYta01OM0JhZzdWaXE5cTFQb1dwZzdFMzBjMW5Xa2s3a2U3Y0pTeUZia090Z0dYN2ZnQzRmRUloazdJdnYzTmYtUEY2WVBpclhmcVd6elR3WlpzYmp5Z2RTc3RzT1FzOUtfMERkdms5bzBIVG13MVlQSmU3Ul9IWVdGVFAxdzZ4YVp2UTN0eVJJQW93?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-19T11:00:50.073877+00:00"
+  "updated_at": "2026-12-19T15:44:50.789457+00:00"
 }

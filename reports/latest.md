@@ -1,14 +1,15 @@
-# News Hub report - Sat 19 Dec, 04:00 PM PKT
+# News Hub report - Sat 19 Dec, 08:44 PM PKT
 
 ## Collection
-- New items this run: 238 | items in rolling pool: 341
-- Unique story clusters: 300 (duplicates merged: 41)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 0
-- Items per outlet: UrduPoint 100, Geo News 19, The Express Tribune 14, ARY News 13, samaa tv 11, Al Jazeera 10, ProPakistani 9, TechJuice 8, The News International 6, The Current 6, Dawn 5, Dunya News 5
+- New items this run: 264 | items in rolling pool: 502
+- Unique story clusters: 444 (duplicates merged: 58)
+- Clusters dropped as already published/queued: 8; unchanged since last analysis: 5
+- Items per outlet: UrduPoint 100, Geo News 27, Al Jazeera 15, The Express Tribune 14, Engadget 13, samaa tv 12, Jang Urdu 11, ProPakistani 10, Pakistan Today 8, ARY News 7, Dawn 6, Dawn Pakistan 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNMENT LAW EXPOSED | https://www.youtube.com/watch?v=RsoQF7p3nk0
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,167 +25,18 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 112/120 | empty: 3 | failed: 5 | malformed/partial: 5
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Pakistan Government Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Al Jazeera India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Dar meets Saudi, British, and French FMs in Berlin to boost ties  [NORMAL]
-- Poster: برلن میں وزیر خارجہ اسحاق ڈار کی سعودی، برطانوی اور فرانسیسی ہم منصبوں سے ملاقات / Dar meets Saudi, British, and French FMs in Berlin | category politics
-- Alternative headline: Islamabad and Riyadh hail special bond during Berlin ministerial meeting
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin
-- Supporting coverage: Dawn Pakistan
-- Keywords: Ishaq Dar, Saudi Arabia, Berlin, Foreign Office, R4+E4 meeting, diplomacy | hashtags: #IshaqDar #PakistanSaudiArabia #Berlin #Diplomacy #ForeignOffice
-- Scheduled: Sat 19 Dec, 04:00 PM PKT
-- Caption:
-```
-Deputy Prime Minister Ishaq Dar and Saudi Foreign Minister Prince Faisal bin Farhan Al Saud met in Berlin to reaffirm their nations' special bond.
-
-Deputy Prime Minister and Foreign Minister Ishaq Dar met with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud, UK's Ed Miliband, and France's Jean-Noël Barrot on the sidelines of the R4+E4 ministerial gathering in Berlin. The leaders discussed regional issues and reaffirmed their commitment to strengthening bilateral ties.
-
-نائب وزیر اعظم اور وزیر خارجہ اسحاق ڈار نے برلن میں آر فور پلس ای فور کے وزارتی اجلاس کے موقع پر سعودی وزیر خارجہ شہزادہ فیصل بن فرحان آل سعود، برطانیہ کے ایڈ ملිබینڈ اور فرانس کے ژاں نوویل باروٹ سے ملاقات کی۔ رہنماؤں نے علاقائی امور پر تبادلہ خیال کیا اور دوطرفہ تعلقات کو مضبوط بنانے کے عزم کا اعادہ کیا۔
-
-According to statements issued by the Foreign Office; first reported by Dawn Pakistan.
-
-#IshaqDar #PakistanSaudiArabia #Berlin #Diplomacy #ForeignOffice
-```
-
-### Lahore air quality plummets as AQI crosses 400 and hits hazardous levels  [NORMAL]
-- Poster: لاہور کی ہوا پھر زہریلی، اے کیو آئی 400 سے تجاوز کر گیا / Lahore AQI crosses 400 as pollution worsens | category other
-- Alternative headline: Lahore ranks among world's most polluted cities with AQI exceeding 400
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400
-- Supporting coverage: Dawn Pakistan, The Current
-- Keywords: Lahore AQI, air pollution, IQAir, hazardous smog, diesel generators, environment | hashtags: #LahoreAQI #Smog #AirPollution #LahoreSmog #IQAir
-- Scheduled: Sat 19 Dec, 04:10 PM PKT
-- Caption:
-```
-Lahore's air quality deteriorated sharply, with the Air Quality Index surpassing 400 and entering the hazardous category.
-
-Lahore was ranked among the world's most polluted major cities as its Air Quality Index crossed 400. Real-time data from IQAir showed high pollution levels driven by emissions and backup diesel generators, placing several areas in the hazardous category.
-
-لاہور میں ایئر کوالٹی انڈیکس 400 سے تجاوز کرنے کے بعد شہر کو دنیا کے آلودہ ترین بڑے شہروں میں شمار کیا گیا۔ آئی کیو ایئر کے رئیل ٹائم ڈیٹا کے مطابق اخراج اور بیک اپ ڈیزل جنریٹرز کے استعمال سے آلودگی میں اضافہ ہوا، جس سے متعدد علاقوں میں فضا خطرناک درجے میں پہنچ گئی۔
-
-According to real-time data released by IQAir; first reported by Dawn Pakistan.
-
-#LahoreAQI #Smog #AirPollution #LahoreSmog #IQAir
-```
-
-### US soldier convicted for making $400,000 on prediction market bet regarding Maduro  [NORMAL]
-- Poster: نکولس مادورو کی گرفتاری پر شرط لگا کر چار لاکھ ڈالر کمانے والا امریکی فوجی مجرم قرار / US soldier convicted for betting on Maduro's capture | category other
-- Alternative headline: US soldier found guilty of insider trading over Nicolas Maduro capture bets
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/us-soldier-convicted-bets-maduros-capture | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/us-soldier-convicted-bets-maduros-capture
-- Supporting coverage: ARY News, Engadget
-- Keywords: US soldier, Nicolas Maduro, Polymarket, prediction market, wire fraud, New York | hashtags: #USSoldier #NicolasMaduro #Polymarket #InsiderTrading #NewYork
-- Scheduled: Sat 19 Dec, 04:20 PM PKT
-- Caption:
-```
-A US soldier was convicted by a jury for making $400,000 by wagering on the ouster of former Venezuelan president Nicolas Maduro.
-
-A US soldier, Gannon Ken van Dyke, was convicted by a jury for making $400,000 by wagering on former Venezuelan president Nicolas Maduro's ouster using the prediction market Polymarket. Prosecutors stated he misused classified information for personal financial gain.
-
-ایک امریکی فوجی گینن کین وان ڈائیک کو وینزویلا کے سابق صدر نکولس مادورو کی برطرفی پر پولیمارکیٹ کے ذریعے شرط لگا کر چار لاکھ ڈالر کمانے پر جیوری نے مجرم قرار دیا۔ استغاثہ کے مطابق اس نے ذاتی مالی فائدے کے لیے خفیہ معلومات کا غلط استعمال کیا۔
-
-According to prosecutors and US Attorney Sean Buckley; first reported by ARY News.
-
-#USSoldier #NicolasMaduro #Polymarket #InsiderTrading #NewYork
-```
-
-### Pakistan assures IMF that no new tax amnesty schemes will be introduced  [NORMAL]
-- Poster: پاکستان کی آئی ایم ایف کو یقین دہانی، کوئی نئی ٹیکس ایمنسٹی اسکیم نہیں لائی جائے گی / No new tax amnesty schemes, Pakistan assures IMF | category economy
-- Alternative headline: No new tax amnesties or special concessions, Pakistan tells the IMF
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMihgFBVV95cUxNNi1uVUNqVFY5S2VsZGZQOXVETmpIUzU1Mm1HbjlqVjZLVDRacFoyNW56LTZYZlJBS1hqbDd3ODZzSWFoNHQ2ODdib3lMUEFGYTg1S1dqLXpLVFJpNXhMZjYwZ0JzbUQtQjU4N1hjR0NONDJMVUs1VWVVLTgxd011eVhoR2Zndw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMihgFBVV95cUxNNi1uVUNqVFY5S2VsZGZQOXVETmpIUzU1Mm1HbjlqVjZLVDRacFoyNW56LTZYZlJBS1hqbDd3ODZzSWFoNHQ2ODdib3lMUEFGYTg1S1dqLXpLVFJpNXhMZjYwZ0JzbUQtQjU4N1hjR0NONDJMVUs1VWVVLTgxd011eVhoR2Zndw?oc=5
-- Supporting coverage: samaa tv, ARY News
-- Keywords: tax amnesty, IMF, Pakistan economy, tax reforms, concessions, government | hashtags: #PakistanEconomy #IMF #TaxAmnesty #FBR #Finance
-- Scheduled: Sat 19 Dec, 04:30 PM PKT
-- Caption:
-```
-Pakistan has assured the International Monetary Fund that no new tax amnesty schemes or special concessions will be introduced.
-
-Pakistan has given assurances to the International Monetary Fund (IMF) that the government will not introduce any new tax amnesty schemes or special concessions, aligning with ongoing fiscal reforms and economic conditions required under program targets.
-
-پاکستان نے بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) کو یقین دہانی کرائی ہے کہ حکومت کوئی نئی ٹیکس ایمنسٹی اسکیم یا خصوصی رعایتیں متعارف نہیں کرائے گی، جو کہ جاری اصلاحات اور پروگرام کے اہداف کے عین مطابق ہے۔
-
-First reported by samaa tv and ARY News.
-
-#PakistanEconomy #IMF #TaxAmnesty #FBR #Finance
-```
-
-### Balochistan CM Bugti reviews security situation during visit to Pasni  [NORMAL]
-- Poster: بلوچستان کے وزیراعلیٰ بگٹی کا دورہ پسنی، سیکیورٹی صورتحال کا جائزہ لیا / Balochistan CM Bugti reviews security in Pasni | category security
-- Alternative headline: CM Bugti evaluates security measures and local situation in Pasni
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0prTlNOSTNwMWlGRUVfVnhlTzVNNW1kZC1GWS15V1ZGM2lwTEVIZThQVmhSQUxlRkFUV0hoMjJtMmp5V0lPSTNDeUZ2eXRLZXRpQkhod19WdzZ3aDBKVF9wVnpMZ1VSa0d0X0pjVkt4TVFkeGUyRmV5cFNtLUNLZzRCaXBmZEUtNFB3QVF6eElxUjBxdGR5X2JVSXN5dzBSdUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0prTlNOSTNwMWlGRUVfVnhlTzVNNW1kZC1GWS15V1ZGM2lwTEVIZThQVmhSQUxlRkFUV0hoMjJtMmp5V0lPSTNDeUZ2eXRLZXRpQkhod19WdzZ3aDBKVF9wVnpMZ1VSa0d0X0pjVkt4TVFkeGUyRmV5cFNtLUNLZzRCaXBmZEUtNFB3QVF6eElxUjBxdGR5X2JVSXN5dzBSdUE?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Sarfraz Bugti, Balochistan CM, Pasni visit, security review, law and order, government | hashtags: #SarfrazBugti #Balochistan #Pasni #Security #Pakistan
-- Scheduled: Sat 19 Dec, 04:40 PM PKT
-- Caption:
-```
-Balochistan Chief Minister Sarfraz Bugti visited Pasni to review the prevailing security situation and administrative measures.
-
-Balochistan Chief Minister Sarfraz Bugti conducted a visit to Pasni during which he thoroughly reviewed the security situation, law and order arrangements, and governance measures in the area.
-
-بلوچستان کے وزیراعلیٰ سرفراز بگٹی نے پسنی کا دورہ کیا جس کے دوران انہوں نے علاقے میں سیکیورٹی کی صورتحال، امن و امان کے انتظامات اور انتظامی امور کا تفصیلی جائزہ لیا۔
-
-First reported by Dawn Pakistan.
-
-#SarfrazBugti #Balochistan #Pasni #Security #Pakistan
-```
-
-### Punjab and Azerbaijan sign MoU to boost agriculture and livestock sectors  [NORMAL]
-- Poster: پنجاب اور آذربایجان کے درمیان زراعت اور لائیو سٹاک کے فروغ کے لیے معاہدہ / Punjab and Azerbaijan sign agricultural MoU | category other
-- Alternative headline: Punjab government partners with Azerbaijan to enhance livestock and agriculture
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEtxLXUzaDZlWlBqOU4tdzZWYmVNNVVhRTFQQzJ0ZGp4aU9rV05Ea1VDcHZKMThFMWI4dGVvMlRXVklPalprbTNMa1MtZ0cwbmN1ZzNuRXFxUkpxbE5iSHhSbHAtUG45UE9ua2dZb1ZVVzE2MWNrUTM3R1hCM1pacEE4dDJsbWVFVG55UDBYSVFfclNBSGZtcFZjVHVjTnJO?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEtxLXUzaDZlWlBqOU4tdzZWYmVNNVVhRTFQQzJ0ZGp4aU9rV05Ea1VDcHZKMThFMWI4dGVvMlRXVklPalprbTNMa1MtZ0cwbmN1ZzNuRXFxUkpxbE5iSHhSbHAtUG45UE9ua2dZb1ZVVzE2MWNrUTM3R1hCM1pacEE4dDJsbWVFVG55UDBYSVFfclNBSGZtcFZjVHVjTnJO?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Punjab Azerbaijan MoU, agriculture sector, livestock, international cooperation, Punjab government, Azerbaijan | hashtags: #Punjab #Azerbaijan #Agriculture #Livestock #MoU
-- Scheduled: Sat 19 Dec, 04:50 PM PKT
-- Caption:
-```
-Punjab and Azerbaijan have signed a Memorandum of Understanding to enhance bilateral cooperation in the agriculture and livestock sectors.
-
-The government of Punjab and Azerbaijan signed a Memorandum of Understanding (MoU) aimed at boosting collaboration and development within the agriculture and livestock sectors between the two regions.
-
-حکومت پنجاب اور آذربایجان نے زراعت اور لائیو سٹاک کے شعبوں میں دوطرفہ تعاون اور ترقی کو فروغ دینے کے لیے مفاہمت کی یادداشت (ایم او یو) پر دستخط کیے ہیں۔
-
-First reported by Dawn Pakistan.
-
-#Punjab #Azerbaijan #Agriculture #Livestock #MoU
-```
-
-- Indian outlets blocked this run: 20 items
+- Indian outlets blocked this run: 11 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -316,30 +168,29 @@ First reported by Dawn Pakistan.
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
 - [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
 - [published] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
-- [queued] promo | [YouTube] A NEW PLAN TO FOOL THE ESTABLISHMENT? | GREATER ISLAMABAD, K | Fri 18 Dec, 05:00 PM PKT
 - [published] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
 - [queued] promo | [YouTube] IMRAN KHAN SHOULD END PTI? FORMULA FINALISED | SHIBLI FARAZ’ | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | IMF urges political consensus on tax reforms to boost Pakistan’s reven | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | James Bond game '007 First Light' to get sequel | Sat 19 Dec, 02:27 AM PKT
 - [published] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
 - [published] normal | Government tables bill in Senate to establish Islamabad Capital Territ | Sat 19 Dec, 10:43 AM PKT
-- [queued] normal | Pakistan agrees to IMF conditions to avoid fuel subsidies and cross-su | Sat 19 Dec, 10:53 AM PKT
-- [queued] normal | At least 200 attacks reported on shipping in Strait of Hormuz since Ir | Sat 19 Dec, 11:03 AM PKT
-- [queued] normal | Five arrested including two women in Karachi call centre raid over AI  | Sat 19 Dec, 11:13 AM PKT
-- [queued] normal | US State Department clears path to deport thousands of Somali refugees | Sat 19 Dec, 11:23 AM PKT
-- [queued] normal | White House bypasses Congress to approve $6 billion in arms sales to I | Sat 19 Dec, 11:33 AM PKT
-- [queued] normal | Dar meets Saudi, British, and French FMs in Berlin to boost ties | Sat 19 Dec, 04:00 PM PKT
+- [published] normal | Dar meets Saudi, British, and French FMs in Berlin to boost ties | Sat 19 Dec, 04:00 PM PKT
 - [queued] normal | Lahore air quality plummets as AQI crosses 400 and hits hazardous leve | Sat 19 Dec, 04:10 PM PKT
 - [queued] normal | US soldier convicted for making $400,000 on prediction market bet rega | Sat 19 Dec, 04:20 PM PKT
 - [queued] normal | Pakistan assures IMF that no new tax amnesty schemes will be introduce | Sat 19 Dec, 04:30 PM PKT
 - [queued] normal | Balochistan CM Bugti reviews security situation during visit to Pasni | Sat 19 Dec, 04:40 PM PKT
 - [queued] normal | Punjab and Azerbaijan sign MoU to boost agriculture and livestock sect | Sat 19 Dec, 04:50 PM PKT
+- [queued] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
 
 ## Publishing this run
-- Published 'Government tables bill in Senate to establish Islamabad Capital Territory Education Authority'.
+- Published 'Dar meets Saudi, British, and French FMs in Berlin to boost ties'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7353 | output tokens: 3421
-- Errors: 2
+- Calls: 6 | prompt tokens: 8454 | output tokens: 3633
+- Errors: 6
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: Expecting value: line 227 column 29 (char 9458)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting value: line 227 column 29 (char 9458)
