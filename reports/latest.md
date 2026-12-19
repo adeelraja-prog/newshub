@@ -1,15 +1,14 @@
-# News Hub report - Sat 19 Dec, 02:17 AM PKT
+# News Hub report - Sat 19 Dec, 05:40 AM PKT
 
 ## Collection
-- New items this run: 93 | items in rolling pool: 363
-- Unique story clusters: 325 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 2
-- Items per outlet: Al Jazeera 10, Geo News 9, Engadget 7, Pakistan Today 6, The Express Tribune 5, samaa tv 4, Dawn 4, ARY News 4, Ars Technica 4, BBC World 4, TechJuice 4, Jang Urdu 3
+- New items this run: 34 | items in rolling pool: 170
+- Unique story clusters: 152 (duplicates merged: 18)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 2
+- Items per outlet: Al Jazeera 12, BBC World 4, The Verge 3, TechCrunch 3, Ars Technica 3, Engadget 2, Wired 2, GSMArena 2, BBC 1, BBC Health 1, BBC Business 1, Geo News Fast Lane 0
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IMRAN KHAN SHOULD END PTI? FORMULA FINALISED | SHIBLI FARAZ’S OPTIONS & NEW POLITICAL SYSTEM | https://www.youtube.com/watch?v=Ww35hA27cHQ
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,162 +24,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
-- Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- Trusted publisher desks with no healthy source: Express News
+- Overall feeds with entries: 23/120 | empty: 1 | failed: 96 | malformed/partial: 97
+- Trusted publisher desks with at least one healthy source: 3/10
+- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: ARY News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express Tribune Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dunya News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Pakistan | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Latest | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Geo News | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Geo News, Samaa, Express News, Dawn, The News International, Dunya News, Dunya News TV
 
 ## Selected for the queue
-### IMF urges political consensus on tax reforms to boost Pakistan’s revenue  [NORMAL]
-- Poster: محصولات میں اضافے کے لیے آئی ایم ایف کا سیاسی اتفاق رائے پر زور / IMF urges political consensus on tax reforms | category politics
-- Alternative headline: Tax reforms require urgent political consensus, insists IMF
+### AI Could End Private Messaging In Two Years, Warns Signal Chief  [NORMAL]
+- Poster: مصنوعی ذہانت دو سال میں نجی پیغامات کا خاتمہ کر سکتی ہے: سگنل سربراہ / AI Could End Private Messaging In Two Years, Signal Chief Warns | category tech_ai
+- Alternative headline: Signal Head Warns Rapid AI Advances Threaten Private Messaging Within Two Years
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHA1ZUMtUlZHQjJUZnpZTE40VnVBeGIyZmFackl3el8xU2M5UTJPUURERG0zcUpUbXhNa1ptV0pBZ3djZ0RZdlg3X3hXQzQ3bTVwS2d0WEdjRHMzYmVGSExKWnhIRW80cmtJV1I4aXFLbnVqTEkzYWN4dW9oc0hRUGRXclh2dFo2R01obVk1c1djVGNfTHdWN0xkQU03dmFHYncxa2FIaHkyTnBTSkQ1cHI0eHpMcjlibnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHA1ZUMtUlZHQjJUZnpZTE40VnVBeGIyZmFackl3el8xU2M5UTJPUURERG0zcUpUbXhNa1ptV0pBZ3djZ0RZdlg3X3hXQzQ3bTVwS2d0WEdjRHMzYmVGSExKWnhIRW80cmtJV1I4aXFLbnVqTEkzYWN4dW9oc0hRUGRXclh2dFo2R01obVk1c1djVGNfTHdWN0xkQU03dmFHYncxa2FIaHkyTnBTSkQ1cHI0eHpMcjlibnc?oc=5
+- Original source: published_report - Geo News https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry
+- Supporting coverage: Geo News
+- Keywords: AI private messaging, Signal app, artificial intelligence, data privacy, WhatsApp, encryption | hashtags: #ArtificialIntelligence #Signal #TechNews #Privacy #WhatsApp
+- Scheduled: Sat 19 Dec, 05:40 AM PKT
+- Caption:
+```
+Signal's chief warns artificial intelligence could end private messaging within two years, raising fresh concerns for everyday chat app users.
+
+The head of encrypted messaging service Signal has warned that rapid advancements in artificial intelligence could bring an end to private messaging within two years, sparking questions regarding privacy risks for billions of users across global communication platforms.
+
+میسجنگ ایپ سگنل کے سربراہ نے خبردار کیا ہے کہ مصنوعی ذہانت کی تیز رفتار ترقی اگلے دو سالوں میں پرائیویٹ میسجنگ کا خاتمہ کر سکتی ہے، جس سے دنیا بھر میں صارفین کے نجی ڈیٹا اور چیٹ ایپس کے تحفظ پر سنگین سوالات کھڑے ہو گئے ہیں۔
+
+First reported by Geo News
+
+#ArtificialIntelligence #Signal #TechNews #Privacy #WhatsApp
+```
+
+### Luigi Mangione Sentenced to Prison for Killing UnitedHealthcare CEO Brian Thompson  [NORMAL]
+- Poster: امریکی ہیلتھ کیئر سی ای او کے قتل پر لوئیجی مینجیونی کو قید کی سزا / Luigi Mangione Sentenced Over Killing of Healthcare CEO | category crime
+- Alternative headline: US Court Sentences Luigi Mangione Over Fatal Shooting of Healthcare Executive
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695638-luigi-mangione-sentenced-to-life-in-prison-for-killing-unitedhealthcare-ceo-brian-thompson
+- Supporting coverage: Geo News, Al Jazeera, BBC World
+- Keywords: Luigi Mangione, Brian Thompson, UnitedHealthcare, CEO killing, court sentencing, US crime | hashtags: #LuigiMangione #BrianThompson #USNews #CrimeNews #UnitedHealthcare
+- Scheduled: Sat 19 Dec, 05:50 AM PKT
+- Caption:
+```
+Luigi Mangione has been sentenced to prison for the fatal shooting of UnitedHealthcare CEO Brian Thompson.
+
+Luigi Mangione has been sentenced to prison in the United States following his conviction for the killing of UnitedHealthcare Chief Executive Officer Brian Thompson, concluding a high-profile legal proceeding surrounding the executive's murder.
+
+امریکہ میں یونائیٹڈ ہیلتھ کیئر کے چیف ایگزیکٹو برائن تھامپسن کے قتل کے مقدمے میں نامزد ملزم لوئیجی مینجیونی کو عدالت کی جانب سے قید کی سزا سنا دی گئی ہے، جس کے بعد یہ ہائی پروفائل کیس انجام کو پہنچ گیا۔
+
+Reported by Geo News, Al Jazeera, and BBC World
+
+#LuigiMangione #BrianThompson #USNews #CrimeNews #UnitedHealthcare
+```
+
+### Qatar and UAE Cricket Officials Visit Lahore's Gaddafi Stadium  [NORMAL]
+- Poster: قطر اور یو اے ای کرکٹ حکام کا قذافی اسٹیڈیم لاہور کا دورہ / Qatar, UAE Cricket Officials Tour Lahore's Gaddafi Stadium | category sports
+- Alternative headline: Cricket Officials From Qatar and UAE Inspect Gaddafi Stadium in Lahore
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnQXlESW1qQ1NvZUJ6c0Q3Q013bmVkTC04OGFyT0tySXdjTC1aVElLT3p6QVFBdG04OF9BcmZfN0xjSGlaMmNBa0ZxSG9UMmhrRlNWa2RyR2wyZFhrdTk0M2ZWdkpuNllrWjBEdE5tQ3BfUHlCam04cFRTMXVuZ3AwTW1xanpoa1BDUUc1YmJTT2hhSUp2ZzBCdnRfakFHOUxHX1BSMA?oc=5
 - Supporting coverage: samaa tv
-- Keywords: IMF tax reforms, Pakistan revenue, tax policy, political consensus, IMF Pakistan | hashtags: #IMF #TaxReforms #PakistanEconomy #SamaaTV
-- Scheduled: Sat 19 Dec, 02:17 AM PKT
+- Keywords: Gaddafi Stadium, Qatar cricket, UAE cricket, Lahore, Pakistan cricket, PCB | hashtags: #Cricket #PakistanCricket #GaddafiStadium #Lahore #SportsNews
+- Scheduled: Sat 19 Dec, 06:00 AM PKT
 - Caption:
 ```
-The International Monetary Fund has called for a broad political consensus on tax reforms to strengthen Pakistan's revenue generation.
+Cricket officials from Qatar and the United Arab Emirates visited Lahore's Gaddafi Stadium on a formal tour.
 
-The IMF has emphasized the critical need for political consensus on tax reforms in Pakistan to enhance national revenue collection. The international lender stresses that domestic political alignment is essential for implementing sustainable fiscal policies and stabilizing the country's economy.
+Cricket delegates representing Qatar and the United Arab Emirates conducted an official visit to Gaddafi Stadium in Lahore, marking ongoing regional engagement and sports cooperation involving Pakistani cricket venues.
 
-آئی ایم ایف نے پاکستان میں قومی ریونیو بڑھانے کے لیے ٹیکس اصلاحات پر سیاسی اتفاق رائے کی اشد ضرورت پر زور دیا ہے۔ عالمی ادارے کا کہنا ہے کہ پائیدار مالیاتی پالیسیوں کے نفاذ اور ملکی معیشت کے استحکام کے لیے سیاسی اتحاد ناگزیر ہے۔
+قطر اور متحدہ عرب امارات کے کرکٹ حکام نے لاہور کے قذافی اسٹیڈیم کا باضابطہ دورہ کیا، جس کا مقصد اسٹیڈیم کا معائنہ اور خطے میں کرکٹ کے شعبے میں باہمی تعاون کو فروغ دینا ہے۔
 
-First reported by samaa tv.
+First reported by samaa tv
 
-#IMF #TaxReforms #PakistanEconomy #SamaaTV
+#Cricket #PakistanCricket #GaddafiStadium #Lahore #SportsNews
 ```
 
-### James Bond game '007 First Light' to get sequel  [NORMAL]
-- Poster: جیمز بانڈ کی نئی ویڈیو گیم کا سیکوئل بنانے کا اعلان / James Bond game sequel confirmed | category other
-- Alternative headline: 007 First Light sequel officially confirmed to be in development
+### Pakistan, R4 and E4 Nations Urge Immediate Middle East De-Escalation  [NORMAL]
+- Poster: پاکستان اور اتحادی ممالک کا مشرق وسطیٰ میں کشیدگی فوری ختم کرنے کا مطالبہ / Pakistan, Partner Nations Demand Immediate Middle East De-Escalation | category world
+- Alternative headline: Pakistan Joins Regional Groups Calling for De-Escalation in Middle East
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVNyanh5WGx3MG1WYnhtekxJR1NtTGtpV0xtSjRiejZsV2lBVTd0LUJ2aUtlMUNPdEo0M2dkUUhLRDZsTnNucE16UmNGOXljUDE5aFQ0SkI4cGxqTHpiaDY0QWlGRWNCb3VBSXp3cWJ0NGJQZmIzT1Z4b1lmSUJ3N0o2eW5tdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVNyanh5WGx3MG1WYnhtekxJR1NtTGtpV0xtSjRiejZsV2lBVTd0LUJ2aUtlMUNPdEo0M2dkUUhLRDZsTnNucE16UmNGOXljUDE5aFQ0SkI4cGxqTHpiaDY0QWlGRWNCb3VBSXp3cWJ0NGJQZmIzT1Z4b1lmSUJ3N0o2eW5tdw?oc=5
-- Supporting coverage: The Verge, BBC Technology, Dawn, Dawn Latest
-- Keywords: 007 First Light sequel, James Bond game, Dawn, gaming news | hashtags: #007FirstLight #JamesBond #GamingNews
-- Scheduled: Sat 19 Dec, 02:27 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmxoejlnRkVHTllnUmxlRkdSMHBDWHNTR3dWNld1TklIYXNkSWl4cHRNZFBPb0F4YXZDUkY0R2FXOERwcmwyNDloOW9PdDV2VFVBdTNzVFBibEoxLWhnU0N2VjNkbVh1OUFrcERjd19jZlhQT1Q0OFRGeTF5U3l3MDJhMktqRW9UZmE0bm9WcW0tckN3QlVJYlFIMEhEbXhGZmlkVU9xN2FqYUVvVTh5aG5fNGdiUmhNVVVPcWVIZw?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Middle East de-escalation, Pakistan diplomacy, R4 countries, E4 countries, Middle East crisis, foreign affairs | hashtags: #Pakistan #MiddleEast #Diplomacy #Peace #ForeignPolicy
+- Scheduled: Sat 19 Dec, 06:10 AM PKT
 - Caption:
 ```
-Gamers have something to celebrate as reports confirm a sequel is in the works for the James Bond game '007 First Light'.
+Pakistan alongside R4 and E4 partner countries has issued an urgent call for de-escalation across the Middle East.
 
-Popular reports indicate that a sequel to the James Bond video game '007 First Light' is officially in development. Fans of the iconic spy franchise can look forward to continuing the gaming experience as further details about the project emerge.
+Pakistan, together with partner nations from the R4 and E4 groupings, has issued a joint call demanding immediate de-escalation in the Middle East, urging all regional parties to exercise restraint and pursue peaceful diplomatic solutions.
 
-رپورٹس کے مطابق جیمز بانڈ کی ویڈیو گیم '007 فرسٹ لائٹ' کا سیکوئل بنانے کا باضابطہ اعلان کر دیا گیا ہے۔ مشہور جاسوسی فرنچائز کے مداح اس نئے گیمنگ پروجیکٹ کے منتظر ہیں۔
+پاکستان نے آر 4 اور ای 4 ممالک کے ساتھ مل کر مشرق وسطیٰ میں فوری طور پر کشیدگی کم کرنے کا پرزور مطالبہ کیا ہے اور تمام فریقین پر زور دیا ہے کہ وہ خطے میں امن کے قیام کے لیے سفارتی راستہ اختیار کریں۔
 
-First reported by Dawn.
+First reported by samaa tv
 
-#007FirstLight #JamesBond #GamingNews
+#Pakistan #MiddleEast #Diplomacy #Peace #ForeignPolicy
 ```
 
-### OGRA maintains petrol and diesel prices for next three days  [NORMAL]
-- Poster: پٹرول اور ڈیزل کی قیمتوں میں کوئی ردوبدل نہیں کیا گیا / Petrol and diesel prices remain unchanged | category other
-- Alternative headline: Govt keeps petrol and diesel prices unchanged as IMF urges subsidy end
+### Growing Hunger Crisis Raises Alarms Over Food Insecurity and Poverty  [NORMAL]
+- Poster: بڑھتی ہوئی بھوک اور غذائی قلت پر شدید تشویش / Alarm Raised Over Mounting Hunger and Food Insecurity | category economy
+- Alternative headline: Escalating Hunger Highlights Urgent Need to Address Food Insecurity
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification
-- Supporting coverage: Business Recorder, ARY News, Dawn, Dawn Latest, Aaj English TV, samaa tv
-- Keywords: petrol prices OGRA, diesel prices Pakistan, OGRA notification, fuel subsidy, IMF Pakistan | hashtags: #PetrolPrices #OGRA #PakistanEconomy #ARYNews
-- Scheduled: Sat 19 Dec, 02:37 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xcmcxTHVzaml0V1RnS2JDb1hZVXE0VEkzVEN5dlUtZmlreWpscXZmLUF0NnplTjcwSXhHdHRyY205VUVCa3hpVmd5N3c2bm55a1pLZ0EzTFhwc2dUWUlqUnBR?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: hunger crisis, food insecurity, poverty, inflation, Pakistan economy, malnutrition | hashtags: #FoodSecurity #Poverty #Economy #Pakistan #HungerCrisis
+- Scheduled: Sat 19 Dec, 06:20 AM PKT
 - Caption:
 ```
-The Oil and Gas Regulatory Authority has kept petrol and diesel prices unchanged for the next three days.
+Rising levels of hunger and food insecurity continue to place severe pressure on vulnerable populations.
 
-The Oil and Gas Regulatory Authority (OGRA) has maintained current petroleum prices, keeping petrol at Rs301 and diesel at Rs314 per litre for the next three days. Meanwhile, the IMF has urged Pakistan to end its petrol relief scheme, prompting the government to plan its discontinuation.
+Editorial analysis highlights the escalating crisis of food insecurity, emphasizing the pressing burden of hunger on impoverished households and calling for targeted economic and social interventions to safeguard essential food supplies.
 
-آئل اینڈ گیس ریگولیٹری اتھارٹی (اوگرا) نے اگلے تین دنوں کے لیے پٹرول کی قیمت 301 روپے اور ڈیزل کی قیمت 314 روپے فی لیٹر برقرار رکھی ہے۔ دریں اثنا، آئی ایم ایف نے پاکستان پر زور دیا ہے کہ وہ پٹرول ریلیف اسکیم کو ختم کرے۔
+غذائی عدم تحفظ اور بڑھتی ہوئی بھوک کے بحران پر شدید تشویش کا اظہار کیا گیا ہے، جس میں پسماندہ طبقات کو ریلیف فراہم کرنے اور خوراک کی بنیادی ضروریات کو پورا کرنے کے لیے ہنگامی اقدامات پر زور دیا گیا ہے۔
 
-According to an OGRA notification; first reported by ARY News.
+First reported by The Express Tribune
 
-#PetrolPrices #OGRA #PakistanEconomy #ARYNews
+#FoodSecurity #Poverty #Economy #Pakistan #HungerCrisis
 ```
 
-### Eisenkot says Israel won't leave Gaza for 'foreseeable future'  [NORMAL]
-- Poster: اسرائیل قابلِ ذکر مستقبل تک غزہ نہیں چھوڑے گا، آئزن کوٹ / Israel won't leave Gaza: Eisenkot | category other
-- Alternative headline: Israel will remain in Gaza for foreseeable future, states Eisenkot
+### Beyond Borders: Examining Pakistan's Regional Dilemmas and Foreign Relations  [NORMAL]
+- Poster: سرحدوں کے پار: خارجہ پالیسی اور علاقائی چیلنجز کا جائزہ / Beyond Borders: Navigating Regional and Foreign Challenges | category world
+- Alternative headline: Beyond Borders: Analyzing Cross-Border Challenges and Foreign Policy Dynamics
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmtLelNEU01fSVQ1aEhjX2h2SjVNZG5mYjlfVGV5RVdMdDJGMy1OZHNDUEItSkdzWEpnSmdILVVwR0tYNXplN252NU15OUNmTFVWV1dyZzJ3QVYwbTZVNmRCei0wakZsc2FXVDRkOWxDMTZ4MHJsSy12LTBlTWRNYzBqWlF3UWVaQ0d2dU5TN2pDam5haU14Zg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmtLelNEU01fSVQ1aEhjX2h2SjVNZG5mYjlfVGV5RVdMdDJGMy1OZHNDUEItSkdzWEpnSmdILVVwR0tYNXplN252NU15OUNmTFVWV1dyZzJ3QVYwbTZVNmRCei0wakZsc2FXVDRkOWxDMTZ4MHJsSy12LTBlTWRNYzBqWlF3UWVaQ0d2dU5TN2pDam5haU14Zg?oc=5
-- Supporting coverage: Dawn, Dawn Latest, Geo News, Geo News
-- Keywords: Eisenkot Gaza, Israel Gaza war, Gaza withdrawal, Dawn news | hashtags: #Gaza #Israel #MiddleEast #DawnNews
-- Scheduled: Sat 19 Dec, 02:47 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0pQdk12N1RISFpTSURmWlh1Y2JfRU5vQ1kyWjJ5dEhZNHdLRDQ2Z2x6RTJ3dWxZRGJfWjlnNmlha0RFM1J1RW4zTHZKYy15YkE2aU1QZDJnNm9Fd01vMll3?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: foreign policy, geopolitics, border security, regional diplomacy, Pakistan foreign relations, cross-border trade | hashtags: #ForeignPolicy #Geopolitics #Pakistan #BorderSecurity #Diplomacy
+- Scheduled: Sat 19 Dec, 06:30 AM PKT
 - Caption:
 ```
-Israeli official Eisenkot has stated that the military will not withdraw from Gaza for the foreseeable future.
+A critical look at the complex foreign policy and geopolitical dynamics shaping relationships beyond national borders.
 
-Reports indicate that Eisenkot has announced that Israel will not leave Gaza for the foreseeable future. The statement highlights ongoing military positioning and casts uncertainty over potential long-term withdrawal timelines in the conflict zone.
+A perspective piece examines Pakistan's regional dynamics and diplomatic ties, assessing how geopolitical shifts and cross-border developments influence national security, trade routes, and international cooperation across neighboring territories.
 
-رپورٹس کے مطابق آئزن کوٹ کا کہنا ہے کہ اسرائیل قابلِ ذکر مستقبل تک غزہ سے باہر نہیں نکلے گا۔ اس بیان سے تنازع کے شکار علاقے میں طویل مدتی فوجی موجودگی کے جاری رہنے کا عندیہ ملتا ہے۔
+ایک تجزیاتی جائزے میں پاکستان کے ہمسایہ ممالک کے ساتھ سفارتی و سکیورٹی تعلقات اور خطے کی بدلتی ہوئی جیو پولیٹیکل صورتحال پر روشنی ڈالی گئی ہے جس سے سرحدی تحفظ اور خارجہ پالیسی کے تقاضے وابستہ ہیں۔
 
-First reported by Dawn.
+First reported by The Express Tribune
 
-#Gaza #Israel #MiddleEast #DawnNews
+#ForeignPolicy #Geopolitics #Pakistan #BorderSecurity #Diplomacy
 ```
 
-### Pakistan to share Reko Diq attack dossier with foreign missions: FO  [NORMAL]
-- Poster: پاکستان ریکوڈک حملے کا ڈوزیئر غیر ملکی سفارت خانوں سے شیئر کرے گا / Reko Diq dossier for foreign missions | category other
-- Alternative headline: Foreign Office prepares comprehensive dossier on Reko Diq attack for international missions
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wQ2x1OTdaaGhZU3VCS0hYT0dFWG5IdDdkbl9YRklZTTViOU9sM194RWhMbU5odlpWbDZLZVJuSjU0dVNXNGY4N3kyQXlDOURv0gFWQVVfeXFMTm00MVRKeEJZZ3B0NUZnYk1kRnlJNUxpR19wMGtDdkdENVBkaVBiVS1VcVBoZ05tV3ZrYkpYQ0UyUkNJcHZlTnJkb1BXZ2hlTmlkdm1zTnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wQ2x1OTdaaGhZU3VCS0hYT0dFWG5IdDdkbl9YRklZTTViOU9sM194RWhMbU5odlpWbDZLZVJuSjU0dVNXNGY4N3kyQXlDOURv0gFWQVVfeXFMTm00MVRKeEJZZ3B0NUZnYk1kRnlJNUxpR19wMGtDdkdENVBkaVBiVS1VcVBoZ05tV3ZrYkpYQ0UyUkNJcHZlTnJkb1BXZ2hlTmlkdm1zTnc?oc=5
-- Supporting coverage: Dunya News, ARY News
-- Keywords: Reko Diq attack dossier, Foreign Office Pakistan, Reko Diq security, Dunya News | hashtags: #RekoDiq #ForeignOffice #Pakistan #DunyaNews
-- Scheduled: Sat 19 Dec, 02:57 AM PKT
-- Caption:
-```
-The Foreign Office has announced plans to share an official dossier on the Reko Diq attack with foreign missions.
-
-The Foreign Office (FO) has confirmed that Pakistan will share a detailed dossier regarding the Reko Diq attack with foreign missions. This step aims to brief international partners on the findings and security measures following the incident.
-
-ترجمان دفتر خارجہ نے تصدیق کی ہے کہ پاکستان ریکوڈک حملے کے حوالے سے ایک تفصیلی ڈوزیئر غیر ملکی سفارت خانوں کے ساتھ شیئر کرے گا۔ اس اقدام کا مقصد عالمی شراکت داروں کو واقعے کی تحقیقات سے آگاہ کرنا ہے۔
-
-First reported by Dunya News.
-
-#RekoDiq #ForeignOffice #Pakistan #DunyaNews
-```
-
-### Iran's ambassador sets conditions for lasting end to war  [NORMAL]
-- Poster: ایرانی سفیر نے جنگ کے مستقل خاتمے کے لیے شرائط بتا دیں / Iran sets conditions to end war | category other
-- Alternative headline: Conditions for a lasting end to war outlined by Iran's ambassador
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXQ4SWpKOXgtXzZWaXNRY1EzUE1aMmM5MnR5WlVjRkVFLTBJMWxXdjBrcWppWWhoVEdaSHpySmFlWlU1alNxbG9WU1J1aHRZaGNRdG9wMzVQaDNVa2xYaDJDNldRZTRSN0hiVXAtcld5Z05fYTltWF9MOEc4OWM3X0dLRUZpNHBYTWFDZG5WRU5hUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXQ4SWpKOXgtXzZWaXNRY1EzUE1aMmM5MnR5WlVjRkVFLTBJMWxXdjBrcWppWWhoVEdaSHpySmFlWlU1alNxbG9WU1J1aHRZaGNRdG9wMzVQaDNVa2xYaDJDNldRZTRSN0hiVXAtcld5Z05fYTltWF9MOEc4OWM3X0dLRUZpNHBYTWFDZG5WRU5hUQ?oc=5
-- Supporting coverage: samaa tv, Caspian Post
-- Keywords: Iran ambassador war conditions, Iran war end, diplomacy, Samaa TV | hashtags: #Iran #WarConditions #MiddleEast #SamaaTV
-- Scheduled: Sat 19 Dec, 03:07 AM PKT
-- Caption:
-```
-Iran's ambassador has outlined specific conditions required to achieve a lasting end to the ongoing conflict.
-
-Iran's ambassador has detailed the essential conditions required for a permanent and lasting resolution to the ongoing war. The remarks outline Tehran's official stance on peace talks and regional security requirements.
-
-ایرانی سفیر نے جاری جنگ کے مستقل اور پائیدار خاتمے کے لیے ضروری شرائط واضح کر دی ہیں۔ ان بیانات سے خطے میں امن مذاکرات کے حوالے سے تہران کا موقف سامنے آتا ہے۔
-
-First reported by samaa tv.
-
-#Iran #WarConditions #MiddleEast #SamaaTV
-```
-
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 0 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -308,7 +319,6 @@ First reported by samaa tv.
 - [published] normal | Ex-Judge Raheel Kamran Urges Judicial Commission to Introduce Mandator | Thu 17 Dec, 10:20 AM PKT
 - [published] normal | US Senate Approves Chinese Car Ban That Could Last Decades | Thu 17 Dec, 04:18 PM PKT
 - [published] normal | PTI moves NA seeking 'proof of life' for detained KP leaders | Thu 17 Dec, 10:15 PM PKT
-- [queued] promo | [YouTube] HUZAIFA REHMAN RESIGNATION? THE INSIDE STORY | BILAWAL VS MO | Fri 18 Dec, 02:20 AM PKT
 - [published] normal | Sindh Approves Underground BRT Depot at KGA Ground While Keeping Sport | Fri 18 Dec, 02:20 AM PKT
 - [failed] normal | Sister-in-Law of Ex-CJP Gulzar Ahmed Found Dead at Karachi Residence | Fri 18 Dec, 02:40 AM PKT
 - [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
@@ -317,26 +327,21 @@ First reported by samaa tv.
 - [published] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
 - [queued] promo | [YouTube] IMRAN KHAN SHOULD END PTI? FORMULA FINALISED | SHIBLI FARAZ’ | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | IMF urges political consensus on tax reforms to boost Pakistan’s reven | Sat 19 Dec, 02:17 AM PKT
-- [queued] normal | James Bond game '007 First Light' to get sequel | Sat 19 Dec, 02:27 AM PKT
+- [published] normal | James Bond game '007 First Light' to get sequel | Sat 19 Dec, 02:27 AM PKT
 - [queued] normal | OGRA maintains petrol and diesel prices for next three days | Sat 19 Dec, 02:37 AM PKT
 - [queued] normal | Eisenkot says Israel won't leave Gaza for 'foreseeable future' | Sat 19 Dec, 02:47 AM PKT
 - [queued] normal | Pakistan to share Reko Diq attack dossier with foreign missions: FO | Sat 19 Dec, 02:57 AM PKT
 - [queued] normal | Iran's ambassador sets conditions for lasting end to war | Sat 19 Dec, 03:07 AM PKT
+- [queued] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
+- [queued] normal | Luigi Mangione Sentenced to Prison for Killing UnitedHealthcare CEO Br | Sat 19 Dec, 05:50 AM PKT
+- [queued] normal | Qatar and UAE Cricket Officials Visit Lahore's Gaddafi Stadium | Sat 19 Dec, 06:00 AM PKT
+- [queued] normal | Pakistan, R4 and E4 Nations Urge Immediate Middle East De-Escalation | Sat 19 Dec, 06:10 AM PKT
+- [queued] normal | Growing Hunger Crisis Raises Alarms Over Food Insecurity and Poverty | Sat 19 Dec, 06:20 AM PKT
+- [queued] normal | Beyond Borders: Examining Pakistan's Regional Dilemmas and Foreign Rel | Sat 19 Dec, 06:30 AM PKT
 
 ## Publishing this run
-- Published 'IMF urges political consensus on tax reforms to boost Pakistan’s revenue'.
+- Published 'James Bond game '007 First Light' to get sequel'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 18781 | output tokens: 6694
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 114 column 7 (char 5138)
+- Calls: 1 | prompt tokens: 5569 | output tokens: 3170
+- Errors: 0

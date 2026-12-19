@@ -278215,7 +278215,325 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c5478e8926099369cb14354",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T19:12:42+00:00",
+      "last_update": "2026-12-18T19:12:42+00:00",
+      "event": "پاکستان فلائٹ آپریشن کی بلندی، ایک دن میں ریکارڈ 529 پروازیں آپریٹ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "529",
+        "آپریشن",
+        "آپریٹ",
+        "آپریٹ",
+        "ایئرپورٹ",
+        "ایک",
+        "بلندی",
+        "بلندی،",
+        "بھر",
+        "تمام",
+        "جانب",
+        "جبکہ",
+        "جمعہ",
+        "ریکارڈ",
+        "فلائٹ",
+        "مسلسل",
+        "ملک",
+        "منسوخ",
+        "میں",
+        "پاکستان",
+        "پاکستانی",
+        "پروازیں",
+        "گئیں",
+        "گامزن",
+        "ہوئیں",
+        "ہے،"
+      ],
+      "source_excerpt": "پاکستانی فلائٹ آپریشن مسلسل بلندی کی جانب گامزن ہے، جمعہ کو ملک بھر کے تمام ایئرپورٹ سے 529 پروازیں آپریٹ کی گئیں 99 منسوخ ہوئیں جبکہ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643145",
+          "published_at": "2026-12-18T19:12:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643145",
+        "publisher_url": "https://jang.com.pk/news/1643145",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "03561f349e2099cf14010196",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T19:12:03+00:00",
+      "last_update": "2026-12-18T19:12:03+00:00",
+      "event": "کراچی بار ایسوسی ایشن کے انتخابات، ٹریفک ایڈوائزری جاری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اطراف",
+        "انتخابات",
+        "انتخابات،",
+        "ایسوسی",
+        "ایشن",
+        "ایڈوائزری",
+        "بار",
+        "باعث",
+        "جاری",
+        "مطابق",
+        "ٹریفک",
+        "پولیس",
+        "کراچی",
+        "کردی۔ٹریفک",
+        "کیلئے",
+        "ہائیکورٹ"
+      ],
+      "source_excerpt": "کراچی بار ایسوسی ایشن کے انتخابات کے باعث ٹریفک پولیس نے آج کیلئے ٹریفک ایڈوائزری جاری کردی۔ٹریفک پولیس کے مطابق ہائیکورٹ کے اطراف ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643150",
+          "published_at": "2026-12-18T19:12:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643150",
+        "publisher_url": "https://jang.com.pk/news/1643150",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "28f0662bba5855dc0645f822",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T19:00:46+00:00",
+      "last_update": "2026-12-18T19:00:46+00:00",
+      "event": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "encryption",
+        "express",
+        "microsoft",
+        "nsa",
+        "overhaul",
+        "post",
+        "quantum",
+        "speeds",
+        "the",
+        "threats",
+        "tribune",
+        "warning"
+      ],
+      "source_excerpt": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeG03cGZFaE9QRjFFX1B4WUJEZVZQbUJ0Ym4teEw1aXNKY3lqTFJieVVqQlBjYnlEMm43SEdwQ0RtVHJDMHJ2eEkyaGVfdUFqRVpwRGVKTDRBSGZncVkyVjdoUnJkTkltQTBLb001Nzh3MDFaV2hJX1VIdEJKQ2ZDZjVHRWVJR0lEVk8wMGc4MG94WG1hWjBFY0t2OW5oYmR4NDdEV0JSYVE4Z3AyY2xKcm4zU3lHUEhHcVh1WURR0gHGAUFVX3lxTE9NNDQtX09qSlVHd0pzeW1JQ0xsWmYzLTRMc2FYSS05Wl9MNEktbGYtT1FqWUlHNlNlV0NDM21MZ0s1cXBmVXk0bXBaU0J5Y3VDZE10Nm9jUUFSMjRqLVh3NWk4cjNWbmF3TTgwQTVBQ0hRZGFyV1A3aGJJQWUxNzRGOXctYm1VaWJzekxtZzZDYlBfaktQTmNRRmtiQmNHa18zeXpzWURMN2ZEcXMtTVlmZndERkpCUjdXaUpubnBzTHRJT1lldw?oc=5",
+          "published_at": "2026-12-18T19:00:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeG03cGZFaE9QRjFFX1B4WUJEZVZQbUJ0Ym4teEw1aXNKY3lqTFJieVVqQlBjYnlEMm43SEdwQ0RtVHJDMHJ2eEkyaGVfdUFqRVpwRGVKTDRBSGZncVkyVjdoUnJkTkltQTBLb001Nzh3MDFaV2hJX1VIdEJKQ2ZDZjVHRWVJR0lEVk8wMGc4MG94WG1hWjBFY0t2OW5oYmR4NDdEV0JSYVE4Z3AyY2xKcm4zU3lHUEhHcVh1WURR0gHGAUFVX3lxTE9NNDQtX09qSlVHd0pzeW1JQ0xsWmYzLTRMc2FYSS05Wl9MNEktbGYtT1FqWUlHNlNlV0NDM21MZ0s1cXBmVXk0bXBaU0J5Y3VDZE10Nm9jUUFSMjRqLVh3NWk4cjNWbmF3TTgwQTVBQ0hRZGFyV1A3aGJJQWUxNzRGOXctYm1VaWJzekxtZzZDYlBfaktQTmNRRmtiQmNHa18zeXpzWURMN2ZEcXMtTVlmZndERkpCUjdXaUpubnBzTHRJT1lldw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2c1d15f9d6a89fb60daf8dd",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T18:53:27+00:00",
+      "last_update": "2026-12-18T18:53:27+00:00",
+      "event": "SBP brings 550 datasets from 170 agencies under one digital platform",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "170",
+        "550",
+        "agencies",
+        "brings",
+        "datasets",
+        "digital",
+        "from",
+        "one",
+        "platform",
+        "sbp",
+        "under"
+      ],
+      "source_excerpt": "SBP brings 550 datasets from 170 agencies under one digital platform",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/state-bank-of-pakistan-launches-new-data-platform",
+          "published_at": "2026-12-18T18:53:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/state-bank-of-pakistan-launches-new-data-platform",
+        "publisher_url": "https://arynews.tv/state-bank-of-pakistan-launches-new-data-platform",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7ed4eac0f9de29e0f4e6611",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T18:49:06+00:00",
+      "last_update": "2026-12-18T18:49:06+00:00",
+      "event": "Electricity distribution system in Saudi Arabia's Jizan struck by Houthis: coalition",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "coalition",
+        "dawn",
+        "distribution",
+        "electricity",
+        "houthis",
+        "jizan",
+        "saudi",
+        "struck",
+        "system"
+      ],
+      "source_excerpt": "Electricity distribution system in Saudi Arabia's Jizan struck by Houthis: coalition Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOW1qTjllbXJ5ZnNWVTNzaU9QbG5uMS1YalZwdURPeExwTlJmRWNmLU41RjRyR3U5YmxXUWRpZDJEbExRS3lwQkxHNlo4dFo1VmtCMnpfNHhVbnNHR1RiZHQtNnFSeThfZ1BCMVpJUW9PXzNWWk1CaE1ycU1oMzZrdmdyQ2tOTGd4S05YSlVGcVNyZVo0YlNqa3dTUVVkZXE3SG5MbkxiUHBjTDBodFpQVnJwU0VnUXc?oc=5",
+          "published_at": "2026-12-18T18:49:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOW1qTjllbXJ5ZnNWVTNzaU9QbG5uMS1YalZwdURPeExwTlJmRWNmLU41RjRyR3U5YmxXUWRpZDJEbExRS3lwQkxHNlo4dFo1VmtCMnpfNHhVbnNHR1RiZHQtNnFSeThfZ1BCMVpJUW9PXzNWWk1CaE1ycU1oMzZrdmdyQ2tOTGd4S05YSlVGcVNyZVo0YlNqa3dTUVVkZXE3SG5MbkxiUHBjTDBodFpQVnJwU0VnUXc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b4f27b4f786f791003513cb5",
+      "remembered_at": "2026-12-19T00:40:16.907575+00:00",
+      "event_date": "2026-12-18T18:43:00+00:00",
+      "last_update": "2026-12-18T18:43:00+00:00",
+      "event": "Can OpenAI's GPT-6.3 Astra really guess your PIN from video? Viral ‘spy clips' put to test",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "artificial",
+        "astra",
+        "based",
+        "can",
+        "clips",
+        "concerns",
+        "december",
+        "ever",
+        "experiment",
+        "figure",
+        "francisco",
+        "from",
+        "gpt",
+        "guess",
+        "has",
+        "intelligence",
+        "latest",
+        "model",
+        "openai",
+        "out",
+        "over",
+        "person",
+        "phone",
+        "pin",
+        "put",
+        "raised",
+        "really",
+        "results",
+        "san",
+        "screen",
+        "seeing",
+        "shared",
+        "someone",
+        "spy",
+        "startup",
+        "test",
+        "the",
+        "their",
+        "unlocking",
+        "video",
+        "viral",
+        "whether",
+        "without",
+        "your"
+      ],
+      "source_excerpt": "A video of someone unlocking their phone has raised concerns over whether OpenAI's latest artificial intelligence model can figure out a person's PIN without ever seeing the screen. San Francisco-based AI startup Intelligence shared the results of an experiment on X on December 16,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695634-can-openais-gpt-63-astra-really-guess-your-pin-from-video-viral-spy-clips-put-to-test",
+          "published_at": "2026-12-18T18:43:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695634-can-openais-gpt-63-astra-really-guess-your-pin-from-video-viral-spy-clips-put-to-test",
+        "publisher_url": "https://www.geo.tv/latest/695634-can-openais-gpt-63-astra-really-guess-your-pin-from-video-viral-spy-clips-put-to-test",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-18T21:17:48.940099+00:00"
+  "updated_at": "2026-12-19T00:40:16.907575+00:00"
 }
