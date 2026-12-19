@@ -1,15 +1,14 @@
-# News Hub report - Sun 20 Dec, 12:22 AM PKT
+# News Hub report - Sun 20 Dec, 03:21 AM PKT
 
 ## Collection
-- New items this run: 197 | items in rolling pool: 461
-- Unique story clusters: 401 (duplicates merged: 60)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 5
-- Items per outlet: UrduPoint 100, Engadget 13, Geo News 11, Pakistan Today 11, ARY News 8, Al Jazeera 6, samaa tv 5, Dawn 5, The News International 5, ProPakistani 5, Jang Urdu 4, Dawn Latest 3
+- New items this run: 87 | items in rolling pool: 436
+- Unique story clusters: 400 (duplicates merged: 36)
+- Clusters dropped as already published/queued: 11; unchanged since last analysis: 5
+- Items per outlet: Geo News 18, Al Jazeera 13, The Express Tribune 12, Pakistan Today 11, Engadget 8, TechCrunch 3, Dunya News 2, ARY News 2, BBC World 2, Jang Urdu 1, News of Bahrain 1, Ars Technica 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF IMRAN KHAN RUNS DEEP! | https://www.youtube.com/watch?v=DYCqYuACZ1Y
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +32,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US Senate to Investigate How Trump Took Country into War with Iran  [NORMAL]
-- Poster: ٹرمپ نے امریکا کو ایران جنگ میں کیسے دھکیلا؟ سینیٹ تحقیقات کرے گی / US Senate to Probe How Trump Entered Iran War | category us_politics
-- Alternative headline: Incoming Senate Foreign Relations Chair Plans Probe into Trump's Iran War Decision
+### French Police Arrest Hundreds as Protests Hit Christmas Shopping Rush  [NORMAL]
+- Poster: فرانس میں مہنگائی کے خلاف احتجاج، سینکڑوں افراد گرفتار / Hundreds Arrested as Protests Grip France | category world
+- Alternative headline: France Mobilises 70,000 Officers as Cost-of-Living Protests Erupt Nationwide
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker
-- Supporting coverage: Business Recorder, جريدة القدس, Geo News, Modern Diplomacy, سانا, Pakistan Today
-- Keywords: US Senate Iran war probe, Chris Coons, Donald Trump, Iran war, Foreign Relations Committee, US midterms | hashtags: #USSenate #DonaldTrump #IranWar #ChrisCoons #USPolitics
-- Scheduled: Sun 20 Dec, 12:22 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052379/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2052379/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush
+- Supporting coverage: Dawn Latest, Geo News
+- Keywords: France protests, Paris protests, cost of living, French police, Christmas shopping | hashtags: #FranceProtests #Paris #CostOfLiving #France #WorldNews
+- Scheduled: Sun 20 Dec, 03:21 AM PKT
 - Caption:
 ```
-The incoming US Senate Foreign Relations Committee chair says investigating Trump's path to the Iran war will be an early priority.
+French authorities deployed 70,000 security personnel and arrested hundreds as cost-of-living demonstrations disrupted pre-holiday shopping across multiple major cities.
 
-Incoming US Senate Foreign Relations Committee Chairman Chris Coons announced plans to investigate how President Donald Trump entered the war with Iran. Following midterm election victories, Democrats will take committee gavels in January, prioritizing public hearings on the war's origins and its economic impact on American families.
+French police fired tear gas and arrested at least 370 people, including 44 in Paris, during nationwide protests against rising living costs. Around 73,000 demonstrators took to the streets across France, prompting authorities to ban public gatherings in several areas.
 
-امریکی سینیٹ کی خارجہ تعلقات کمیٹی کے نامزد چیئرمین کرس کونز نے اعلان کیا ہے کہ وہ اس بات کی تحقیقات کریں گے کہ صدر ڈونلڈ ٹرمپ نے ملک کو ایران جنگ میں کیسے دھکیلا۔ ڈیموکریٹس جنوری میں کمیٹیوں کا کنٹرول سنبھال کر جنگ کی وجوہات پر باقاعدہ سماعتیں کریں گے۔
+فرانس بھر میں بڑھتی ہوئی مہنگائی کے خلاف تقریباً 73 ہزار افراد سڑکوں پر نکل آئے۔ پولیس نے آنسو گیس کا استعمال کرتے ہوئے 370 افراد کو گرفتار کر لیا۔ مظاہروں کے باعث کرسمس کی خریداری شدید متاثر ہوئی ہے۔
 
-First reported by Geo News
+First reported by Dawn; also reported by Geo News
 
-#USSenate #DonaldTrump #IranWar #ChrisCoons #USPolitics
+#FranceProtests #Paris #CostOfLiving #France #WorldNews
 ```
 
-### Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20  [NORMAL]
-- Poster: وزیراعظم کا فیول ریلیف سبسڈی پروگرام 20 دسمبر کو ختم ہوگا / PM's Fuel Relief Subsidy Scheme Concludes Dec 20 | category politics
-- Alternative headline: Government Concludes Rs80 Billion Petrol Relief Subsidy on December 20
+### Federal Government Fixes Sugarcane Purchase Rate at Rs425 Per Maund  [NORMAL]
+- Poster: وفاقی حکومت نے گنے کی قیمت 425 روپے فی من مقرر کر دی / Govt Fixes Sugarcane Price at Rs425 Per Maund | category economy
+- Alternative headline: Govt Fixes Sugarcane Support Price at Rs425 Per Maund
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5
-- Supporting coverage: Dunya News, Dawn Pakistan, samaa tv
-- Keywords: fuel relief subsidy, Prime Minister scheme, petrol subsidy, Pakistan economy, fuel prices | hashtags: #FuelRelief #PetrolPrice #PakistanEconomy #SubsidyUpdate #PakistanNews
-- Scheduled: Sun 20 Dec, 12:32 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5
+- Supporting coverage: ProPakistani, samaa tv, ARY News
+- Keywords: sugarcane price, sugar mills, Pakistan agriculture, per maund, economic policy | hashtags: #SugarcanePrice #PakistanEconomy #Agriculture #Farmers #Pakistan
+- Scheduled: Sun 20 Dec, 03:31 AM PKT
 - Caption:
 ```
-Pakistan's government will officially end the prime minister's fuel relief subsidy scheme on December 20.
+The federal government has set the official purchase price for sugarcane at Rs425 per maund across the country.
 
-The Prime Minister's Fuel Relief Subsidy Scheme is set to conclude on December 20, according to official sources. The initiative provided substantial targeted financial relief to the public on petroleum purchases before reaching its scheduled completion.
+The federal government has officially fixed the sugarcane purchase price at Rs425 per maund. The decision sets the benchmark procurement rate for growers and sugar mills for the current crushing season across Pakistan.
 
-ذرائع کے مطابق وزیراعظم کا فیول ریلیف سبسڈی پروگرام 20 دسمبر کو باضابطہ طور پر ختم ہو رہا ہے۔ اس اسکیم کے تحت عوام کو پیٹرولیم مصنوعات کی خریداری پر ریلیف فراہم کیا گیا تھا۔
+وفاقی حکومت نے گنے کی سرکاری خریداری قیمت 425 روپے فی من مقرر کر دی ہے۔ اس فیصلے کا اطلاق ملک بھر کی شوگر ملوں اور کاشتکاروں پر ہوگا۔
 
-First reported by Dunya News; also reported by Dawn
+First reported by samaa tv; also reported by ProPakistani and ARY News
 
-#FuelRelief #PetrolPrice #PakistanEconomy #SubsidyUpdate #PakistanNews
+#SugarcanePrice #PakistanEconomy #Agriculture #Farmers #Pakistan
 ```
 
-### Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Putin  [NORMAL]
-- Poster: روسی فلم 'برتھ آف این ایمپائر' میں پیوٹن کے پسندیدہ زار کی عکاسی / Russian Epic 'Birth of an Empire' Celebrates Historic Tsar | category world
-- Alternative headline: Russian State-Backed Film Celebrates Historic Tsar Amid Ongoing Modern Conflicts
+### Geo News Airs Report Card Episode for December 19  [NORMAL]
+- Poster: جیو نیوز کا پروگرام 'رپورٹ کارڈ' 19 دسمبر / Geo News Airs 'Report Card' 19th December | category other
+- Alternative headline: Geo News Releases New Episode of Political Talk Show Report Card
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5
-- Supporting coverage: Reuters, The News International
-- Keywords: Birth of an Empire movie, Vladimir Putin, Russian cinema, Russian tsar, Russian state media | hashtags: #BirthOfAnEmpire #Russia #Putin #RussianFilm #WorldNews
-- Scheduled: Sun 20 Dec, 12:42 AM PKT
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMif0FVX3lxTFBjb3dPeW1YdE9HN0JhbkZ1RGtVUWZWR292clZvMmRoMVhIbFhqS2RjR0xfcWVJRldEZVdKWi1WUXNPNGtFNTY5M3ozVF9mMkxqUWdwME9Pb0xqc05DYVJ1bkF6Z2thWkF3dFZ6MUpwNWstcGxRb3BNOHB0ZW9JTmc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMif0FVX3lxTFBjb3dPeW1YdE9HN0JhbkZ1RGtVUWZWR292clZvMmRoMVhIbFhqS2RjR0xfcWVJRldEZVdKWi1WUXNPNGtFNTY5M3ozVF9mMkxqUWdwME9Pb0xqc05DYVJ1bkF6Z2thWkF3dFZ6MUpwNWstcGxRb3BNOHB0ZW9JTmc?oc=5
+- Supporting coverage: Geo News, Geo News
+- Keywords: Report Card, Geo News, current affairs, Pakistan talk show, television broadcast | hashtags: #GeoNews #ReportCard #PakistanPolitics #TalkShow
+- Scheduled: Sun 20 Dec, 03:41 AM PKT
 - Caption:
 ```
-A new Russian state-backed blockbuster film glorifies the historic tsar frequently praised by Vladimir Putin.
+Geo News aired the December 19 episode of its current affairs discussion show Report Card.
 
-A new Russian state-backed blockbuster movie titled 'Birth of an Empire' has been released, focusing on the historical tsar admired and praised by President Vladimir Putin. The cinematic release highlights imperial themes aligned with Moscow's contemporary political narratives.
+Geo News aired the December 19, 2026 edition of its current affairs programme Report Card, featuring panel analyses of prevailing national political developments and contemporary issues.
 
-روس میں 'برتھ آف این ایمپائر' کے نام سے نئی فلم ریلیز کی گئی ہے جس میں اس تاریخی زار کی تعریف کی گئی ہے جسے صدر ولادیمیر پیوٹن پسند کرتے ہیں۔ یہ فلم روسی شاہی دور کے موضوعات کو اجاگر کرتی ہے۔
+جیو نیوز پر 19 دسمبر 2026 کو حالاتِ حاضرہ کے پروگرام 'رپورٹ کارڈ' کی نئی قسط نشر کی گئی جس میں ملکی سیاسی امور پر گفتگو کی گئی۔
 
-First reported by The News International; also reported by Reuters
+According to Geo News
 
-#BirthOfAnEmpire #Russia #Putin #RussianFilm #WorldNews
+#GeoNews #ReportCard #PakistanPolitics #TalkShow
 ```
 
-### PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan  [NORMAL]
-- Poster: محکمہ موسمیات کی شمالی علاقوں میں بارش اور برفباری کی پیشگوئی / PMD Forecasts Rain and Snow Across Northern Pakistan | category weather
-- Alternative headline: Met Department Issues Heavy Rain and Snow Alert for Northern Areas
+### Pakistan Urged to Boost Trade and Tap US Consumer Market  [NORMAL]
+- Poster: پاکستان کو امریکی مارکیٹ سے فائدہ اٹھانے کا مشورہ / Pakistan Urged to Tap US Market | category economy
+- Alternative headline: Experts Call on Pakistan to Expand Exports into US Market
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: PMD snowfall alert, Northern Pakistan weather, heavy rain warning, Pakistan Meteorological Department, winter weather | hashtags: #WeatherUpdate #PMDAlert #NorthernPakistan #Snowfall #WinterWeather
-- Scheduled: Sun 20 Dec, 12:52 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Pakistan US trade, US market, Pakistan exports, trade expansion, economy | hashtags: #PakistanTrade #USMarket #Exports #PakistanEconomy #Commerce
+- Scheduled: Sun 20 Dec, 03:51 AM PKT
 - Caption:
 ```
-The Pakistan Meteorological Department has issued a weather advisory forecasting heavy rain and snowfall across the country's northern regions.
+Economic observers and trade stakeholders have stressed the urgent need for Pakistan to boost exports and tap into the lucrative United States market.
 
-The Pakistan Meteorological Department has cautioned residents and travelers about incoming heavy rains and snowfall across northern parts of the country. Authorities advise adopting safety measures against chilly conditions, transport disruption, and possible road closures in mountainous regions.
+Pakistan has been urged to actively explore and expand its footprint in the United States market to enhance export revenues and strengthen foreign trade, according to reported industry calls.
 
-محکمہ موسمیات نے ملک کے شمالی علاقوں میں تیز بارشوں اور شدید برفباری کا الرٹ جاری کیا ہے۔ شہریوں اور مسافروں کو پہاڑی علاقوں میں آمدورفت کے دوران احتیاطی تدابیر اختیار کرنے کی ہدایت کی گئی ہے۔
+ماہرین نے برآمدات میں اضافے اور تجارتی تعلقات کے استحکام کے لیے پاکستان پر امریکی مارکیٹ کے وسیع مواقع سے بھرپور فائدہ اٹھانے پر زور دیا ہے۔
 
-First reported by The Express Tribune; also reported by Pakistan Today
+According to The Express Tribune
 
-#WeatherUpdate #PMDAlert #NorthernPakistan #Snowfall #WinterWeather
+#PakistanTrade #USMarket #Exports #PakistanEconomy #Commerce
 ```
 
-### Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subsidy  [NORMAL]
-- Poster: حکومت کا اتوار سے پیٹرول ریلیف اسکیم ختم کرنے کا اعلان / Govt to End Petrol Relief Scheme on Sunday | category economy
-- Alternative headline: Pakistan's Fuel Subsidy Scheme to Conclude as Petrol Falls to Rs301
+### Biggest Supermoon in Eight Years Arrives December 23  [NORMAL]
+- Poster: 8 سال کا سب سے بڑا سُپرمون 23 دسمبر کو نمودار ہوگا / Biggest Supermoon in 8 Years Coming Dec 23 | category science
+- Alternative headline: Earth Prepares for Closest and Brightest Supermoon Since 2018
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday
-- Supporting coverage: ARY News, Arab News PK, ARY News
-- Keywords: petrol relief scheme end, fuel subsidy, petrol price Pakistan, Ministry of IT, Shehbaz Sharif | hashtags: #PetrolRelief #PetrolPricePK #PakistanEconomy #FuelSubsidy #Islamabad
-- Scheduled: Sun 20 Dec, 01:02 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/695752-december-full-moon-biggest-supermoon-in-8-years-arrives-december-23 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695752-december-full-moon-biggest-supermoon-in-8-years-arrives-december-23
+- Supporting coverage: Geo News
+- Keywords: December supermoon, cold moon, astronomy, full moon 2026, skywatchers | hashtags: #Supermoon #ColdMoon #Astronomy #Space #Skywatchers
+- Scheduled: Sun 20 Dec, 04:01 AM PKT
 - Caption:
 ```
-Pakistan's petrol relief scheme will end on Sunday, December 20, after distributing Rs80 billion in fuel subsidies.
+Stargazers are set for a rare celestial event as the closest and brightest full moon in eight years lights up the night sky on December 23.
 
-The federal government announced that its petrol relief subsidy scheme will conclude on Sunday, December 20. Launched on September 13 when fuel stood at Rs 411 per litre, the program disbursed Rs 80 billion across 140 million redeemed tokens as rates eased to Rs 301 per litre.
+The brightest full moon since 2018, known as the 'cold moon', will peak on December 23. Passing just 221,667 miles from Earth, it represents the closest supermoon in eight years, with another this close not expected until February 2028.
 
-حکومت نے 20 دسمبر بروز اتوار پیٹرول ریلیف اسکیم ختم کرنے کا باضابطہ اعلان کر دیا ہے۔ 13 ستمبر کو شروع کی گئی اس اسکیم کے تحت 80 ارب روپے کی سبسڈی دی گئی، جب پیٹرول کی قیمت 411 سے کم ہو کر 301 روپے پر آ گئی۔
+23 دسمبر کو 2018 کے بعد کا سب سے بڑا اور روشن ترین 'سُپرمون' آسمان پر نمودار ہوگا۔ یہ چاند زمین سے 221,667 میل کے فاصلے پر ہوگا، اور ایسا نظارہ اب دوبارہ فروری 2028 میں دیکھا جا سکے گا۔
 
-First reported by ARY News; also reported by Arab News PK
+According to Geo News
 
-#PetrolRelief #PetrolPricePK #PakistanEconomy #FuelSubsidy #Islamabad
+#Supermoon #ColdMoon #Astronomy #Space #Skywatchers
 ```
 
-### Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan  [NORMAL]
-- Poster: حوثیوں کا سعودی عرب کے علاقے جازان میں تین پاور اسٹیشنز پر حملے کا دعویٰ / Houthis Claim Hitting Three Power Stations in Saudi Jazan | category war
-- Alternative headline: Houthis Claim Responsibility for Strikes on Power Stations in Southern Saudi Arabia
+### Bilawal Claims 'Conspiracy' Underway to Divide Sindh After Shehbaz Talks  [NORMAL]
+- Poster: سندھ کو تقسیم کرنے کی سازش ہو رہی ہے: بلاول بھٹو کا دعویٰ / Bilawal Warns of 'Conspiracy' to Break Sindh | category politics
+- Alternative headline: Bilawal Warns Against Any 'Conspiracy' to Break Up Sindh
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5
-- Supporting coverage: Dawn, Business Recorder, ARY News
-- Keywords: Houthi Saudi power stations strike, Jazan power stations, Yemen conflict, Saudi Arabia Houthis, Middle East tensions | hashtags: #SaudiArabia #Houthis #Yemen #Jazan #MiddleEast
-- Scheduled: Sun 20 Dec, 01:12 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Bilawal Bhutto, Sindh division, Shehbaz Sharif, new provinces, PPP | hashtags: #BilawalBhutto #Sindh #PakistanPolitics #ShehbazSharif #PPP
+- Scheduled: Sun 20 Dec, 04:11 AM PKT
 - Caption:
 ```
-Yemen's Houthis claim to have targeted three power stations in the Jazan region of southwestern Saudi Arabia.
+PPP Chairman Bilawal Bhutto Zardari has warned of a conspiracy to divide Sindh, days after discussions with Prime Minister Shehbaz Sharif regarding provinces.
 
-Yemen's Houthi movement announced that it carried out strikes targeting three power stations in Saudi Arabia's southern Jazan province. Saudi officials have not immediately verified the extent of damage or reported on casualties following the claim.
+PPP Chairman Bilawal Bhutto-Zardari stated that a conspiracy is underway to break Sindh, coming shortly after his meeting with Prime Minister Shehbaz Sharif on provincial matters. Bilawal strongly voiced opposition to any plans aiming to divide the province.
 
-یمن کے حوثی باغیوں نے سعودی عرب کے جنوبی خطے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ سعودی حکام کی جانب سے فوری طور پر کسی نقصان یا ہلاکت کی تصدیق نہیں کی گئی۔
+پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے دعویٰ کیا ہے کہ سندھ کو توڑنے کی سازش کی جا رہی ہے۔ یہ بیان وزیراعظم شہباز شریف سے صوبوں کے معاملے پر بات چیت کے چند روز بعد سامنے آیا ہے۔
 
-First reported by Dawn; also reported by Business Recorder and ARY News
+According to The Express Tribune
 
-#SaudiArabia #Houthis #Yemen #Jazan #MiddleEast
+#BilawalBhutto #Sindh #PakistanPolitics #ShehbazSharif #PPP
 ```
 
-- Indian outlets blocked this run: 11 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -313,7 +312,6 @@ First reported by Dawn; also reported by Business Recorder and ARY News
 - [published] normal | US House Defies Trump, Overwhelmingly Overriding His Veto on Epstein F | Fri 18 Dec, 05:47 AM PKT
 - [published] normal | Pakistan's Current Account Reverses to Deficit in November With $158 M | Fri 18 Dec, 11:08 AM PKT
 - [published] normal | Pemra bars TV channels from using AI-generated images, videos of Quaid | Fri 18 Dec, 05:00 PM PKT
-- [queued] promo | [YouTube] IMRAN KHAN SHOULD END PTI? FORMULA FINALISED | SHIBLI FARAZ’ | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | IMF urges political consensus on tax reforms to boost Pakistan’s reven | Sat 19 Dec, 02:17 AM PKT
 - [published] normal | James Bond game '007 First Light' to get sequel | Sat 19 Dec, 02:27 AM PKT
 - [published] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
@@ -322,17 +320,21 @@ First reported by Dawn; also reported by Business Recorder and ARY News
 - [queued] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
 - [queued] promo | [YouTube] BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF  | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
-- [queued] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
+- [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
 - [queued] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [queued] normal | PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan | Sun 20 Dec, 12:52 AM PKT
 - [queued] normal | Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subs | Sun 20 Dec, 01:02 AM PKT
 - [queued] normal | Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan | Sun 20 Dec, 01:12 AM PKT
+- [queued] normal | French Police Arrest Hundreds as Protests Hit Christmas Shopping Rush | Sun 20 Dec, 03:21 AM PKT
+- [queued] normal | Federal Government Fixes Sugarcane Purchase Rate at Rs425 Per Maund | Sun 20 Dec, 03:31 AM PKT
+- [queued] normal | Geo News Airs Report Card Episode for December 19 | Sun 20 Dec, 03:41 AM PKT
+- [queued] normal | Pakistan Urged to Boost Trade and Tap US Consumer Market | Sun 20 Dec, 03:51 AM PKT
+- [queued] normal | Biggest Supermoon in Eight Years Arrives December 23 | Sun 20 Dec, 04:01 AM PKT
+- [queued] normal | Bilawal Claims 'Conspiracy' Underway to Divide Sindh After Shehbaz Tal | Sun 20 Dec, 04:11 AM PKT
 
 ## Publishing this run
-- Published 'US Senate to Investigate How Trump Took Country into War with Iran'.
+- Published 'Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 10554 | output tokens: 4750
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 1 | prompt tokens: 6968 | output tokens: 3950
+- Errors: 0
