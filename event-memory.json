@@ -282956,7 +282956,892 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b57b5c6725a2594a4bb019b7",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T13:09:39+00:00",
+      "last_update": "2026-12-19T17:38:16+00:00",
+      "event": "Prime Minister's Fuel Relief Subsidy Scheme to end on December 20: sources",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "december",
+        "dunya",
+        "end",
+        "fuel",
+        "minister",
+        "news",
+        "prime",
+        "relief",
+        "scheme",
+        "sources",
+        "subsidy"
+      ],
+      "source_excerpt": "Prime Minister's Fuel Relief Subsidy Scheme to end on December 20: sources Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5",
+          "published_at": "2026-12-19T13:09:39+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+          "published_at": "2026-12-19T14:59:03+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazUyU2lQNDdjNE1SZFZYbEROVDdlUE15aS00eXU5RksyWVJwTFZ2eWxsQXZXUkFlTWxqdmNZYVVUUllOZzRERTg4bjFqcmJ5YkJBTzZhSEdoVFV3djlTeHRXTXN1Vmh2OGRNeloxLUQtd3RjVFEwOVdqT2ZGdGpBM04wZktwOG8?oc=5",
+          "published_at": "2026-12-19T17:38:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "838846704603448adafc9271",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T12:52:02+00:00",
+      "last_update": "2026-12-19T16:11:00+00:00",
+      "event": "‘Birth of an Empire’: Blockbuster film glorifies tsar praised by Putin",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "birth",
+        "blockbuster",
+        "empire",
+        "film",
+        "glorifies",
+        "international",
+        "news",
+        "praised",
+        "putin",
+        "the",
+        "tsar"
+      ],
+      "source_excerpt": "‘Birth of an Empire’: Blockbuster film glorifies tsar praised by Putin The News International",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+          "published_at": "2026-12-19T12:52:02+00:00"
+        },
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5",
+          "published_at": "2026-12-19T16:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed9acd700be0315fb8c68ad3",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T14:19:51+00:00",
+      "last_update": "2026-12-19T17:55:59+00:00",
+      "event": "Government to end petrol relief scheme on Sunday",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "end",
+        "government",
+        "petrol",
+        "relief",
+        "scheme",
+        "sunday"
+      ],
+      "source_excerpt": "Government to end petrol relief scheme on Sunday",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday",
+          "published_at": "2026-12-19T14:19:51+00:00"
+        },
+        {
+          "name": "Arab News PK",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0Rsc05SVS1ONFFOZHE5ZWRScXJzVXdiRU1oWGZmX2JkZWpGRVBjMm5RTVhveGZUay1KMEdRVHJiNUI2Q0hTMW5seC0yY2ZDY09ZbDlWLXZuZ2lyWmdhUThER0xiMjF6QjRoSjRBeExzU1dEWExPQUFXMkhxUm9BN1ZrdmU5ekdSam1pdWRlVDhZdTNlaWhwbFJYUmF5M2d0aFBBUUdSaTA0VXhaSFBqR0FXVGV6dVVZQXZKYzFzRU4ySm5kd1JpTjlzZkZGMW9sMmdQTmhYYXNoQQ?oc=5",
+          "published_at": "2026-12-19T16:12:05+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ji-seeks-extension-of-petrol-relief-scheme-as-govt-moves-to-end-subsidy",
+          "published_at": "2026-12-19T17:55:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday",
+        "publisher_url": "https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "58e6421fd8a2d0594ffeaa48",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:33:58+00:00",
+      "last_update": "2026-12-19T17:42:00+00:00",
+      "event": "Centre fixes sugarcane purchase price at Rs425 per maund",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "centre",
+        "fixes",
+        "maund",
+        "per",
+        "price",
+        "purchase",
+        "rs425",
+        "samaa",
+        "sugarcane"
+      ],
+      "source_excerpt": "Centre fixes sugarcane purchase price at Rs425 per maund samaa tv",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/govt-fixes-sugarcane-price-at-rs-425-per-maund-clears-500000-tons-more-sugar-exports/",
+          "published_at": "2026-12-19T17:33:58+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5",
+          "published_at": "2026-12-19T17:42:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb7ba56ea365d965539985b5",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T16:12:36+00:00",
+      "last_update": "2026-12-19T17:15:23+00:00",
+      "event": "پاکستان کا بھارتی فائرنگ سے نہتے شہری کی شہادت پر باضابطہ احتجاج کا فیصلہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "احتجاج",
+        "بارڈر",
+        "باضابطہ",
+        "بھارتی",
+        "ذرائع",
+        "سیکٹر",
+        "شہادت",
+        "شہری",
+        "فائرنگ",
+        "فورسز",
+        "فیصلہ",
+        "قصور",
+        "مطابق",
+        "میں",
+        "نہتے",
+        "پاکستان",
+        "کرلیا۔سفارتی"
+      ],
+      "source_excerpt": "پاکستان نے قصور سیکٹر میں بھارتی بارڈر فورسز کی فائرنگ میں نہتے شہری کی شہادت پر باضابطہ احتجاج کا فیصلہ کرلیا۔سفارتی ذرائع کے مطابق...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643392",
+          "published_at": "2026-12-19T16:12:36+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051868",
+          "published_at": "2026-12-19T17:15:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643392",
+        "publisher_url": "https://jang.com.pk/news/1643392",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "014784fcfdf612d9cc3d0257",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:10:08+00:00",
+      "last_update": "2026-12-19T17:15:21+00:00",
+      "event": "اسحاق ڈار، عباس عراقچی کا جلد ملاقات کرنے پر اتفاق",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اتفاق",
+        "اسحاق",
+        "اور",
+        "ایرانی",
+        "جلد",
+        "خارجہ",
+        "دفتر",
+        "سینیٹر",
+        "عباس",
+        "عراقچی",
+        "ملاقات",
+        "نائب",
+        "وزیر",
+        "وزیراعظم",
+        "ڈار",
+        "ڈار،",
+        "کرنے",
+        "کیا",
+        "ہے۔ترجمان"
+      ],
+      "source_excerpt": "نائب وزیراعظم و وزیر خارجہ سینیٹر اسحاق ڈار اور ایرانی وزیر خارجہ عباس عراقچی نے جلد ملاقات کرنے پر اتفاق کیا ہے۔ترجمان دفتر خارجہ...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051863",
+          "published_at": "2026-12-19T17:10:08+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643398",
+          "published_at": "2026-12-19T17:12:16+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5051867",
+          "published_at": "2026-12-19T17:15:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643398",
+        "publisher_url": "https://jang.com.pk/news/1643398",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "32338a79749a785fad53acfc",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:32:19+00:00",
+      "last_update": "2026-12-19T17:32:19+00:00",
+      "event": "Bilawal says 'conspiracies' afoot to divide Sindh",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "afoot",
+        "alleged",
+        "allow",
+        "amid",
+        "and",
+        "being",
+        "bhutto",
+        "bilawal",
+        "chairman",
+        "come",
+        "conspiracies",
+        "creation",
+        "divide",
+        "fruition",
+        "growing",
+        "hatched",
+        "not",
+        "people",
+        "plan",
+        "political",
+        "ppp",
+        "remarks",
+        "saturday",
+        "says",
+        "sentiment",
+        "sindh",
+        "spectrum",
+        "stand",
+        "such",
+        "supporting",
+        "that",
+        "the",
+        "together",
+        "vowing",
+        "were",
+        "would",
+        "zardari"
+      ],
+      "source_excerpt": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of ne",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+          "published_at": "2026-12-19T17:32:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+        "publisher_url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df6b2df54f619baea9974022",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:22:15+00:00",
+      "last_update": "2026-12-19T17:22:15+00:00",
+      "event": "First Lady inaugurates Sindh craft festival, support women artisans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "artisans",
+        "craft",
+        "festival",
+        "first",
+        "inaugurates",
+        "lady",
+        "sindh",
+        "support",
+        "women"
+      ],
+      "source_excerpt": "First Lady inaugurates Sindh craft festival, support women artisans",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/first-lady-inaugurates-sindh-craft-festival-support-women-artisans",
+          "published_at": "2026-12-19T17:22:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/first-lady-inaugurates-sindh-craft-festival-support-women-artisans",
+        "publisher_url": "https://arynews.tv/first-lady-inaugurates-sindh-craft-festival-support-women-artisans",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ce671871953bd201c4a3082",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T18:31:12+00:00",
+      "last_update": "2026-12-19T18:31:12+00:00",
+      "event": "'Conspiracy' underway to break Sindh, Bilawal says days after talk with PM Shehbaz on provinces",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "bilawal",
+        "break",
+        "conspiracy",
+        "days",
+        "express",
+        "provinces",
+        "says",
+        "shehbaz",
+        "sindh",
+        "talk",
+        "the",
+        "tribune",
+        "underway",
+        "with"
+      ],
+      "source_excerpt": "'Conspiracy' underway to break Sindh, Bilawal says days after talk with PM Shehbaz on provinces The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5",
+          "published_at": "2026-12-19T18:31:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ab191365881e59934e4c19f",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T18:30:20+00:00",
+      "last_update": "2026-12-19T18:30:20+00:00",
+      "event": "Higher payments for top Pakistani T20 performers under consideration for PSL 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "consideration",
+        "for",
+        "higher",
+        "pakistani",
+        "payments",
+        "performers",
+        "psl",
+        "samaa",
+        "t20",
+        "top",
+        "under"
+      ],
+      "source_excerpt": "Higher payments for top Pakistani T20 performers under consideration for PSL 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmR0WGRsUTFpV1FyZUxJNUFDdWFzZV81M0ZWemVEUXVQRWpwNVNlUFNMdE56NUVkQndzekFWMDlOZDRwVXIwaHZjUW11MjlQbHVRdmVNQjhtZXFxZC1YN3VPRFZvX2o0ekVZckRjaVpSWW1hZXhWRmVPSlNwU1BCYjNUdHBNM1VwZHZDZjVMQUhVbi1iZzNUR3RERm9TckRrZ013RW5mX291UlBRNHh3aENxOA?oc=5",
+          "published_at": "2026-12-19T18:30:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmR0WGRsUTFpV1FyZUxJNUFDdWFzZV81M0ZWemVEUXVQRWpwNVNlUFNMdE56NUVkQndzekFWMDlOZDRwVXIwaHZjUW11MjlQbHVRdmVNQjhtZXFxZC1YN3VPRFZvX2o0ekVZckRjaVpSWW1hZXhWRmVPSlNwU1BCYjNUdHBNM1VwZHZDZjVMQUhVbi1iZzNUR3RERm9TckRrZ013RW5mX291UlBRNHh3aENxOA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1cf0d6c415596d8f31c419ba",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T16:46:56+00:00",
+      "last_update": "2026-12-19T16:46:56+00:00",
+      "event": "Ackerman century boosts South Africa's quest for mission impossible",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ackerman",
+        "africa",
+        "boosts",
+        "century",
+        "dawn",
+        "for",
+        "impossible",
+        "mission",
+        "quest",
+        "south"
+      ],
+      "source_excerpt": "Ackerman century boosts South Africa's quest for mission impossible Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHpyQl9RaWwtRHFKNUtNa2VoRGNKZEFDUlVWcDIwSmVHX0Z6dEtfcDZTWERzbXJiUi1HVTZnUmFlWklNRGVQQ3FpZXlueWEwVWpqaHVoODlNRUNXbzFrX2F3eFFVWjh1SVF0dkRoZllmdW9vN1ZyMEw2amVObW9aSXdGdmJ1QmFDWmUwTFVSbU1EelA3ODd2T29UN242WWtWRHc?oc=5",
+          "published_at": "2026-12-19T16:46:56+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052378/ackerman-century-boosts-south-africas-quest-for-mission-impossible",
+          "published_at": "2026-12-19T16:46:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHpyQl9RaWwtRHFKNUtNa2VoRGNKZEFDUlVWcDIwSmVHX0Z6dEtfcDZTWERzbXJiUi1HVTZnUmFlWklNRGVQQ3FpZXlueWEwVWpqaHVoODlNRUNXbzFrX2F3eFFVWjh1SVF0dkRoZllmdW9vN1ZyMEw2amVObW9aSXdGdmJ1QmFDWmUwTFVSbU1EelA3ODd2T29UN242WWtWRHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "193e5c7f646d47d6a10ae1c7",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T12:50:06+00:00",
+      "last_update": "2026-12-19T16:29:00+00:00",
+      "event": "China cancels ‘Dune: Part Three’ screenings after costume designer references Dalai Lama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cancels",
+        "china",
+        "costume",
+        "dalai",
+        "designer",
+        "dune",
+        "express",
+        "lama",
+        "part",
+        "references",
+        "screenings",
+        "the",
+        "three",
+        "tribune"
+      ],
+      "source_excerpt": "China cancels ‘Dune: Part Three’ screenings after costume designer references Dalai Lama The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXpJRjh0bUY3Y0lHdjE1SGdaRmRkNjZwcjRYZGNacnZaX2N0WVZTbGVaM24xRXhmSTItbWtNTUJlVE00QXRnYVByRzYzY0Y5blJhNDdYT0RHSk40T3UxWEljNHE3QjAyZEQ3Y2dHTXR2SW1fczE3bXVhaG55R2FWSFUteGRTZjhROE5qM2wtWHYyZ1hGX3pKMzVLS1pCbjUyMTI5MzJvX1NUZnBxQ3VXeDZWMllhdW9TSjhicU1OONIBxwFBVV95cUxNckprbDBuckpsbWRRb2ljTFFabEdIR1VJaWwzdkFkdFhvenk1ZEJYNkIwSmJjWWFvNXJsVzk0bi1EQnhNbzNfSlBrbFlXZkNjMmZUazktSkwzLTNVUzRydFE1QTgzMWVaNlA3MVAybi1QbC1UakRVeldiZC1kbF9LWUxYbGNTSXU3U1FFbnpzWXl3dDVNX0RLY18tT0dyTHV6MU1yTUFHUUpRTkktcy1EcWtRZjEyUDgyU3BPNTRPUkxZNzFnMlhR?oc=5",
+          "published_at": "2026-12-19T12:50:06+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695749-who-is-dalai-lama-why-china-cancels-dune-part-three-premier-over-this-controversy",
+          "published_at": "2026-12-19T16:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXpJRjh0bUY3Y0lHdjE1SGdaRmRkNjZwcjRYZGNacnZaX2N0WVZTbGVaM24xRXhmSTItbWtNTUJlVE00QXRnYVByRzYzY0Y5blJhNDdYT0RHSk40T3UxWEljNHE3QjAyZEQ3Y2dHTXR2SW1fczE3bXVhaG55R2FWSFUteGRTZjhROE5qM2wtWHYyZ1hGX3pKMzVLS1pCbjUyMTI5MzJvX1NUZnBxQ3VXeDZWMllhdW9TSjhicU1OONIBxwFBVV95cUxNckprbDBuckpsbWRRb2ljTFFabEdIR1VJaWwzdkFkdFhvenk1ZEJYNkIwSmJjWWFvNXJsVzk0bi1EQnhNbzNfSlBrbFlXZkNjMmZUazktSkwzLTNVUzRydFE1QTgzMWVaNlA3MVAybi1QbC1UakRVeldiZC1kbF9LWUxYbGNTSXU3U1FFbnpzWXl3dDVNX0RLY18tT0dyTHV6MU1yTUFHUUpRTkktcy1EcWtRZjEyUDgyU3BPNTRPUkxZNzFnMlhR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a3932ed32015758c2917c6e",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T16:53:56+00:00",
+      "last_update": "2026-12-19T16:53:56+00:00",
+      "event": "Bizarre theft in Karachi: Man posing as customer flees with phone",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bizarre",
+        "customer",
+        "flees",
+        "karachi",
+        "man",
+        "phone",
+        "posing",
+        "theft",
+        "with"
+      ],
+      "source_excerpt": "Bizarre theft in Karachi: Man posing as customer flees with phone",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/bizarre-theft-in-karachi-man-posing-as-customer-flees-with-phone",
+          "published_at": "2026-12-19T16:53:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/bizarre-theft-in-karachi-man-posing-as-customer-flees-with-phone",
+        "publisher_url": "https://arynews.tv/bizarre-theft-in-karachi-man-posing-as-customer-flees-with-phone",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cecc0f5fd628d136579ea790",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T16:16:04+00:00",
+      "last_update": "2026-12-19T16:16:04+00:00",
+      "event": "CM Sindh announces uniform sugarcane price after emergency talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "announces",
+        "emergency",
+        "price",
+        "sindh",
+        "sugarcane",
+        "talks",
+        "uniform"
+      ],
+      "source_excerpt": "CM Sindh announces uniform sugarcane price after emergency talks",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/cm-sindh-announces-uniform-sugarcane-price-after-emergency-talks",
+          "published_at": "2026-12-19T16:16:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/cm-sindh-announces-uniform-sugarcane-price-after-emergency-talks",
+        "publisher_url": "https://arynews.tv/cm-sindh-announces-uniform-sugarcane-price-after-emergency-talks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "46e34b8e332c0428f0e1f8c0",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:40:00+00:00",
+      "last_update": "2026-12-19T17:40:00+00:00",
+      "event": "Kate Garraway enjoys star studded festive party with boyfriend Liam Halligan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boyfriend",
+        "enjoys",
+        "festive",
+        "garraway",
+        "geo",
+        "halligan",
+        "kate",
+        "liam",
+        "news",
+        "party",
+        "star",
+        "studded",
+        "with"
+      ],
+      "source_excerpt": "Kate Garraway enjoys star studded festive party with boyfriend Liam Halligan Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SdFpvc1h3aWo4NFVrd1h2TWtZWERTdk43VVNJUHBZeGdMaC12V0hxUG0xcW0zSGRDTUF1R3ZTZlU3anFLM0pfc056RFZKZHhjS2MyVy1taXlwWDdTczdGZnhlVFY0OEtlei00X2ZGemEzZw?oc=5",
+          "published_at": "2026-12-19T17:40:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695754-kate-garraway-looks-sensational",
+          "published_at": "2026-12-19T17:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SdFpvc1h3aWo4NFVrd1h2TWtZWERTdk43VVNJUHBZeGdMaC12V0hxUG0xcW0zSGRDTUF1R3ZTZlU3anFLM0pfc056RFZKZHhjS2MyVy1taXlwWDdTczdGZnhlVFY0OEtlei00X2ZGemEzZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ce12b47885c0cd95c7c086bb",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:38:16+00:00",
+      "last_update": "2026-12-19T17:38:16+00:00",
+      "event": "Falak Shabir calls wife Sarah Khan his 'queen' in heartfelt tribute",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "falak",
+        "heartfelt",
+        "his",
+        "khan",
+        "queen",
+        "samaa",
+        "sarah",
+        "shabir",
+        "tribute",
+        "wife"
+      ],
+      "source_excerpt": "Falak Shabir calls wife Sarah Khan his 'queen' in heartfelt tribute samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnF3N2VIeGwtNXZWbWh5dmxHcXNQVng1b3gwUU9tenJEdHVQdGVrOUpXTFFvMEZ0T3RDN2hEVDNCNE1lZ2NGcGpGaWU4bUhJZlNTSmRwcnhyV3U0SkdUMF9nZGtaZWxLSFBxX056SWZiUG9kd2FGYVNHZ2tpVElhTzNXTktPYTZRT1hySXVVUXJTbjktbWh3a04wd1JKTWRCTUt5UE53WDQxWDU4Xzd6aw?oc=5",
+          "published_at": "2026-12-19T17:38:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnF3N2VIeGwtNXZWbWh5dmxHcXNQVng1b3gwUU9tenJEdHVQdGVrOUpXTFFvMEZ0T3RDN2hEVDNCNE1lZ2NGcGpGaWU4bUhJZlNTSmRwcnhyV3U0SkdUMF9nZGtaZWxLSFBxX056SWZiUG9kd2FGYVNHZ2tpVElhTzNXTktPYTZRT1hySXVVUXJTbjktbWh3a04wd1JKTWRCTUt5UE53WDQxWDU4Xzd6aw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bf1b55185653c574953a3100",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T17:59:44+00:00",
+      "last_update": "2026-12-19T17:59:44+00:00",
+      "event": "Dar tells Araghchi to resolve longstanding disputes through dialogue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "araghchi",
+        "dar",
+        "dialogue",
+        "disputes",
+        "longstanding",
+        "resolve",
+        "samaa",
+        "tells",
+        "through"
+      ],
+      "source_excerpt": "Dar tells Araghchi to resolve longstanding disputes through dialogue samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTV9RUFdYbG43dXpodjZHb2VTcHNseXFyMGt0NVgyMG1ic0VVQ2RUWUhxWURUTmNDT29OWHJYTzNoLUJ6R0ZKdUE3eDhTVHZzcEpCY3N5N3lDZ090RnoxSHdpbGU2blZaemRKbG5TWDhpOEdXVWpTSHJRYmxFUjRiYWRSU0hna1FRdk90WnA0cVVWcUZiU2I2WExpQkViSXlMZmFJZDZYbG1iSlpUa211TzBJby0?oc=5",
+          "published_at": "2026-12-19T17:59:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTV9RUFdYbG43dXpodjZHb2VTcHNseXFyMGt0NVgyMG1ic0VVQ2RUWUhxWURUTmNDT29OWHJYTzNoLUJ6R0ZKdUE3eDhTVHZzcEpCY3N5N3lDZ090RnoxSHdpbGU2blZaemRKbG5TWDhpOEdXVWpTSHJRYmxFUjRiYWRSU0hna1FRdk90WnA0cVVWcUZiU2I2WExpQkViSXlMZmFJZDZYbG1iSlpUa211TzBJby0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bc6e123f6e05302583f18c60",
+      "remembered_at": "2026-12-19T19:22:04.859412+00:00",
+      "event_date": "2026-12-19T18:31:18+00:00",
+      "last_update": "2026-12-19T18:31:18+00:00",
+      "event": "Saudi-led coalition strikes Houthi supplies at Yemeni port",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "coalition",
+        "dawn",
+        "houthi",
+        "led",
+        "port",
+        "saudi",
+        "strikes",
+        "supplies",
+        "yemeni"
+      ],
+      "source_excerpt": "Saudi-led coalition strikes Houthi supplies at Yemeni port Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOci05dkxUdXNPcDloMnkzTDRhVnRVRjBjMTg0YmFNMlgwU3cyVWZJMlk1NFNIZU45dVh0ZHNzOVpSbnhadDFYWVVnZUZOcTdBYWJkUmZJUGJ5dEhBSHg0VkhtYXItM0t6WEI3U0JmN0xhN2J6QzN6YWlOVXZWNUlWMVdmeVNtNzVyM2g2VGlXNDJOZExDVzlR?oc=5",
+          "published_at": "2026-12-19T18:31:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOci05dkxUdXNPcDloMnkzTDRhVnRVRjBjMTg0YmFNMlgwU3cyVWZJMlk1NFNIZU45dVh0ZHNzOVpSbnhadDFYWVVnZUZOcTdBYWJkUmZJUGJ5dEhBSHg0VkhtYXItM0t6WEI3U0JmN0xhN2J6QzN6YWlOVXZWNUlWMVdmeVNtNzVyM2g2VGlXNDJOZExDVzlR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-19T15:44:50.789457+00:00"
+  "updated_at": "2026-12-19T19:22:04.859412+00:00"
 }

@@ -1,15 +1,15 @@
-# News Hub report - Sat 19 Dec, 08:44 PM PKT
+# News Hub report - Sun 20 Dec, 12:22 AM PKT
 
 ## Collection
-- New items this run: 264 | items in rolling pool: 502
-- Unique story clusters: 444 (duplicates merged: 58)
-- Clusters dropped as already published/queued: 8; unchanged since last analysis: 5
-- Items per outlet: UrduPoint 100, Geo News 27, Al Jazeera 15, The Express Tribune 14, Engadget 13, samaa tv 12, Jang Urdu 11, ProPakistani 10, Pakistan Today 8, ARY News 7, Dawn 6, Dawn Pakistan 5
+- New items this run: 197 | items in rolling pool: 461
+- Unique story clusters: 401 (duplicates merged: 60)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 5
+- Items per outlet: UrduPoint 100, Engadget 13, Geo News 11, Pakistan Today 11, ARY News 8, Al Jazeera 6, samaa tv 5, Dawn 5, The News International 5, ProPakistani 5, Jang Urdu 4, Dawn Latest 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNMENT LAW EXPOSED | https://www.youtube.com/watch?v=RsoQF7p3nk0
+- Adeel Raja: BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF IMRAN KHAN RUNS DEEP! | https://www.youtube.com/watch?v=DYCqYuACZ1Y
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,10 +33,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
+### US Senate to Investigate How Trump Took Country into War with Iran  [NORMAL]
+- Poster: ٹرمپ نے امریکا کو ایران جنگ میں کیسے دھکیلا؟ سینیٹ تحقیقات کرے گی / US Senate to Probe How Trump Entered Iran War | category us_politics
+- Alternative headline: Incoming Senate Foreign Relations Chair Plans Probe into Trump's Iran War Decision
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/695732-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker
+- Supporting coverage: Business Recorder, جريدة القدس, Geo News, Modern Diplomacy, سانا, Pakistan Today
+- Keywords: US Senate Iran war probe, Chris Coons, Donald Trump, Iran war, Foreign Relations Committee, US midterms | hashtags: #USSenate #DonaldTrump #IranWar #ChrisCoons #USPolitics
+- Scheduled: Sun 20 Dec, 12:22 AM PKT
+- Caption:
+```
+The incoming US Senate Foreign Relations Committee chair says investigating Trump's path to the Iran war will be an early priority.
+
+Incoming US Senate Foreign Relations Committee Chairman Chris Coons announced plans to investigate how President Donald Trump entered the war with Iran. Following midterm election victories, Democrats will take committee gavels in January, prioritizing public hearings on the war's origins and its economic impact on American families.
+
+امریکی سینیٹ کی خارجہ تعلقات کمیٹی کے نامزد چیئرمین کرس کونز نے اعلان کیا ہے کہ وہ اس بات کی تحقیقات کریں گے کہ صدر ڈونلڈ ٹرمپ نے ملک کو ایران جنگ میں کیسے دھکیلا۔ ڈیموکریٹس جنوری میں کمیٹیوں کا کنٹرول سنبھال کر جنگ کی وجوہات پر باقاعدہ سماعتیں کریں گے۔
+
+First reported by Geo News
+
+#USSenate #DonaldTrump #IranWar #ChrisCoons #USPolitics
+```
+
+### Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20  [NORMAL]
+- Poster: وزیراعظم کا فیول ریلیف سبسڈی پروگرام 20 دسمبر کو ختم ہوگا / PM's Fuel Relief Subsidy Scheme Concludes Dec 20 | category politics
+- Alternative headline: Government Concludes Rs80 Billion Petrol Relief Subsidy on December 20
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5xZVFlMXRBMkQ4b0w5V3hHRW1VS1JqZU5qdGIyMnZwWGI4VDhycXpuYVB6UnRuRnNfcWlkX3p3Z1JCVFBIbzRCeUNSQ19LRTRXSUpkQTRtVXkyVnh1STVQLTFGNERBNHZLS0JjVS1ZWXhFd0R4SmdHTEhkQzVjUUY2SGQ3bUpjanhlYU9QeGZwM0RjUVcwdkNOZEJwbE9qV2QycWxMamF0czd10gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5
+- Supporting coverage: Dunya News, Dawn Pakistan, samaa tv
+- Keywords: fuel relief subsidy, Prime Minister scheme, petrol subsidy, Pakistan economy, fuel prices | hashtags: #FuelRelief #PetrolPrice #PakistanEconomy #SubsidyUpdate #PakistanNews
+- Scheduled: Sun 20 Dec, 12:32 AM PKT
+- Caption:
+```
+Pakistan's government will officially end the prime minister's fuel relief subsidy scheme on December 20.
+
+The Prime Minister's Fuel Relief Subsidy Scheme is set to conclude on December 20, according to official sources. The initiative provided substantial targeted financial relief to the public on petroleum purchases before reaching its scheduled completion.
+
+ذرائع کے مطابق وزیراعظم کا فیول ریلیف سبسڈی پروگرام 20 دسمبر کو باضابطہ طور پر ختم ہو رہا ہے۔ اس اسکیم کے تحت عوام کو پیٹرولیم مصنوعات کی خریداری پر ریلیف فراہم کیا گیا تھا۔
+
+First reported by Dunya News; also reported by Dawn
+
+#FuelRelief #PetrolPrice #PakistanEconomy #SubsidyUpdate #PakistanNews
+```
+
+### Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Putin  [NORMAL]
+- Poster: روسی فلم 'برتھ آف این ایمپائر' میں پیوٹن کے پسندیدہ زار کی عکاسی / Russian Epic 'Birth of an Empire' Celebrates Historic Tsar | category world
+- Alternative headline: Russian State-Backed Film Celebrates Historic Tsar Amid Ongoing Modern Conflicts
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQdIBqgFBVV95cUxNeDVVTHlzUVdtUEZiTkplZUFneGMyYkVtQlVRX0Zyc1l6WXRlUVdPR2pVdWRXRUZGQ09IRzF0aVhVVDkyb2RHVDN3VzdDd044b09jZFBmNklWdmFKMlFUSzZPR1Y2Y1puRF93TVE3bmpEeGw1a3ZLV3YzUmFHMUV2ZDFBdV9sZWdlMllJajlyZ1RkQUJDTEFNNTVvQlNBZ084UkV4R1VBc1BBQQ?oc=5
+- Supporting coverage: Reuters, The News International
+- Keywords: Birth of an Empire movie, Vladimir Putin, Russian cinema, Russian tsar, Russian state media | hashtags: #BirthOfAnEmpire #Russia #Putin #RussianFilm #WorldNews
+- Scheduled: Sun 20 Dec, 12:42 AM PKT
+- Caption:
+```
+A new Russian state-backed blockbuster film glorifies the historic tsar frequently praised by Vladimir Putin.
+
+A new Russian state-backed blockbuster movie titled 'Birth of an Empire' has been released, focusing on the historical tsar admired and praised by President Vladimir Putin. The cinematic release highlights imperial themes aligned with Moscow's contemporary political narratives.
+
+روس میں 'برتھ آف این ایمپائر' کے نام سے نئی فلم ریلیز کی گئی ہے جس میں اس تاریخی زار کی تعریف کی گئی ہے جسے صدر ولادیمیر پیوٹن پسند کرتے ہیں۔ یہ فلم روسی شاہی دور کے موضوعات کو اجاگر کرتی ہے۔
+
+First reported by The News International; also reported by Reuters
+
+#BirthOfAnEmpire #Russia #Putin #RussianFilm #WorldNews
+```
+
+### PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan  [NORMAL]
+- Poster: محکمہ موسمیات کی شمالی علاقوں میں بارش اور برفباری کی پیشگوئی / PMD Forecasts Rain and Snow Across Northern Pakistan | category weather
+- Alternative headline: Met Department Issues Heavy Rain and Snow Alert for Northern Areas
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVFpRGlYc05yeGkyVjBSQjFhX2JMb2xGODg3V1VFUmVhd3ZXSklmSU1DNkluQTdrdU4yNDUyVE5NaHhkUFNTMVlfOXlQeXFQZUVNd2thaE9fS3htY0QtdkJ4MXowdjROUFhNblp3dnZBRU1TcWlFVHE3RUZzZkJVMzM0bE04YzlFenRyUUVLdXA1UWlOdl9NNThn?oc=5
+- Supporting coverage: The Express Tribune, Pakistan Today
+- Keywords: PMD snowfall alert, Northern Pakistan weather, heavy rain warning, Pakistan Meteorological Department, winter weather | hashtags: #WeatherUpdate #PMDAlert #NorthernPakistan #Snowfall #WinterWeather
+- Scheduled: Sun 20 Dec, 12:52 AM PKT
+- Caption:
+```
+The Pakistan Meteorological Department has issued a weather advisory forecasting heavy rain and snowfall across the country's northern regions.
+
+The Pakistan Meteorological Department has cautioned residents and travelers about incoming heavy rains and snowfall across northern parts of the country. Authorities advise adopting safety measures against chilly conditions, transport disruption, and possible road closures in mountainous regions.
+
+محکمہ موسمیات نے ملک کے شمالی علاقوں میں تیز بارشوں اور شدید برفباری کا الرٹ جاری کیا ہے۔ شہریوں اور مسافروں کو پہاڑی علاقوں میں آمدورفت کے دوران احتیاطی تدابیر اختیار کرنے کی ہدایت کی گئی ہے۔
+
+First reported by The Express Tribune; also reported by Pakistan Today
+
+#WeatherUpdate #PMDAlert #NorthernPakistan #Snowfall #WinterWeather
+```
+
+### Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subsidy  [NORMAL]
+- Poster: حکومت کا اتوار سے پیٹرول ریلیف اسکیم ختم کرنے کا اعلان / Govt to End Petrol Relief Scheme on Sunday | category economy
+- Alternative headline: Pakistan's Fuel Subsidy Scheme to Conclude as Petrol Falls to Rs301
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday
+- Supporting coverage: ARY News, Arab News PK, ARY News
+- Keywords: petrol relief scheme end, fuel subsidy, petrol price Pakistan, Ministry of IT, Shehbaz Sharif | hashtags: #PetrolRelief #PetrolPricePK #PakistanEconomy #FuelSubsidy #Islamabad
+- Scheduled: Sun 20 Dec, 01:02 AM PKT
+- Caption:
+```
+Pakistan's petrol relief scheme will end on Sunday, December 20, after distributing Rs80 billion in fuel subsidies.
+
+The federal government announced that its petrol relief subsidy scheme will conclude on Sunday, December 20. Launched on September 13 when fuel stood at Rs 411 per litre, the program disbursed Rs 80 billion across 140 million redeemed tokens as rates eased to Rs 301 per litre.
+
+حکومت نے 20 دسمبر بروز اتوار پیٹرول ریلیف اسکیم ختم کرنے کا باضابطہ اعلان کر دیا ہے۔ 13 ستمبر کو شروع کی گئی اس اسکیم کے تحت 80 ارب روپے کی سبسڈی دی گئی، جب پیٹرول کی قیمت 411 سے کم ہو کر 301 روپے پر آ گئی۔
+
+First reported by ARY News; also reported by Arab News PK
+
+#PetrolRelief #PetrolPricePK #PakistanEconomy #FuelSubsidy #Islamabad
+```
+
+### Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan  [NORMAL]
+- Poster: حوثیوں کا سعودی عرب کے علاقے جازان میں تین پاور اسٹیشنز پر حملے کا دعویٰ / Houthis Claim Hitting Three Power Stations in Saudi Jazan | category war
+- Alternative headline: Houthis Claim Responsibility for Strikes on Power Stations in Southern Saudi Arabia
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXlSb3Z3TVBkZkZvNmZRQkl3cjZMVTNaS1pVVFJ1R0VnUkFlaXJMU1ZwcEotNktuZTQzcUZZbi1LX0tsb3p5WXU0YzZ2Yl9lMkpyOTBBbWowV3duN0tsT2FDeDBVeXU1VUl0ejBRcGkwbXZUTjhPQ1QwNUZiQnhrczhwU3h1WWZIUXBoVDlZS2MyYTR1Wk11Zm9xR0NhdWRXR3VDWVhuYS16XzBmSlNULWtn?oc=5
+- Supporting coverage: Dawn, Business Recorder, ARY News
+- Keywords: Houthi Saudi power stations strike, Jazan power stations, Yemen conflict, Saudi Arabia Houthis, Middle East tensions | hashtags: #SaudiArabia #Houthis #Yemen #Jazan #MiddleEast
+- Scheduled: Sun 20 Dec, 01:12 AM PKT
+- Caption:
+```
+Yemen's Houthis claim to have targeted three power stations in the Jazan region of southwestern Saudi Arabia.
+
+Yemen's Houthi movement announced that it carried out strikes targeting three power stations in Saudi Arabia's southern Jazan province. Saudi officials have not immediately verified the extent of damage or reported on casualties following the claim.
+
+یمن کے حوثی باغیوں نے سعودی عرب کے جنوبی خطے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ سعودی حکام کی جانب سے فوری طور پر کسی نقصان یا ہلاکت کی تصدیق نہیں کی گئی۔
+
+First reported by Dawn; also reported by Business Recorder and ARY News
+
+#SaudiArabia #Houthis #Yemen #Jazan #MiddleEast
+```
+
 - Indian outlets blocked this run: 11 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -175,22 +319,20 @@
 - [published] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
 - [published] normal | Government tables bill in Senate to establish Islamabad Capital Territ | Sat 19 Dec, 10:43 AM PKT
 - [published] normal | Dar meets Saudi, British, and French FMs in Berlin to boost ties | Sat 19 Dec, 04:00 PM PKT
-- [queued] normal | Lahore air quality plummets as AQI crosses 400 and hits hazardous leve | Sat 19 Dec, 04:10 PM PKT
-- [queued] normal | US soldier convicted for making $400,000 on prediction market bet rega | Sat 19 Dec, 04:20 PM PKT
-- [queued] normal | Pakistan assures IMF that no new tax amnesty schemes will be introduce | Sat 19 Dec, 04:30 PM PKT
-- [queued] normal | Balochistan CM Bugti reviews security situation during visit to Pasni | Sat 19 Dec, 04:40 PM PKT
-- [queued] normal | Punjab and Azerbaijan sign MoU to boost agriculture and livestock sect | Sat 19 Dec, 04:50 PM PKT
 - [queued] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
+- [queued] promo | [YouTube] BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF  | Sun 20 Dec, 12:22 AM PKT
+- [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
+- [queued] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
+- [queued] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
+- [queued] normal | PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan | Sun 20 Dec, 12:52 AM PKT
+- [queued] normal | Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subs | Sun 20 Dec, 01:02 AM PKT
+- [queued] normal | Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan | Sun 20 Dec, 01:12 AM PKT
 
 ## Publishing this run
-- Published 'Dar meets Saudi, British, and French FMs in Berlin to boost ties'.
+- Published 'US Senate to Investigate How Trump Took Country into War with Iran'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8454 | output tokens: 3633
-- Errors: 6
+- Calls: 4 | prompt tokens: 10554 | output tokens: 4750
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting value: line 227 column 29 (char 9458)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting value: line 227 column 29 (char 9458)
