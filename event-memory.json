@@ -280081,7 +280081,1265 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5113d3c07e0ca83c3318246",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T05:36:51+00:00",
+      "last_update": "2026-12-19T10:10:37+00:00",
+      "event": "US soldier convicted of bets on Maduro’s capture",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bets",
+        "capture",
+        "convicted",
+        "maduro",
+        "soldier"
+      ],
+      "source_excerpt": "US soldier convicted of bets on Maduro’s capture",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-soldier-convicted-bets-maduros-capture",
+          "published_at": "2026-12-19T05:36:51+00:00"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+          "published_at": "2026-12-19T10:10:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/us-soldier-convicted-bets-maduros-capture",
+        "publisher_url": "https://arynews.tv/us-soldier-convicted-bets-maduros-capture",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e838f7892208436f355dfa2",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:33:36+00:00",
+      "last_update": "2026-12-19T09:03:01+00:00",
+      "event": "No new tax amnesty schemes, Pakistan assures IMF",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amnesty",
+        "assures",
+        "imf",
+        "new",
+        "pakistan",
+        "samaa",
+        "schemes",
+        "tax"
+      ],
+      "source_excerpt": "No new tax amnesty schemes, Pakistan assures IMF samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNi1uVUNqVFY5S2VsZGZQOXVETmpIUzU1Mm1HbjlqVjZLVDRacFoyNW56LTZYZlJBS1hqbDd3ODZzSWFoNHQ2ODdib3lMUEFGYTg1S1dqLXpLVFJpNXhMZjYwZ0JzbUQtQjU4N1hjR0NONDJMVUs1VWVVLTgxd011eVhoR2Zndw?oc=5",
+          "published_at": "2026-12-19T08:33:36+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-assures-imf-no-new-tax-amnesty-and-special-concessions",
+          "published_at": "2026-12-19T09:03:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNi1uVUNqVFY5S2VsZGZQOXVETmpIUzU1Mm1HbjlqVjZLVDRacFoyNW56LTZYZlJBS1hqbDd3ODZzSWFoNHQ2ODdib3lMUEFGYTg1S1dqLXpLVFJpNXhMZjYwZ0JzbUQtQjU4N1hjR0NONDJMVUs1VWVVLTgxd011eVhoR2Zndw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3b3eadfa715384d3b2ae92d2",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:01:48+00:00",
+      "last_update": "2026-12-19T10:40:36+00:00",
+      "event": "Balochistan CM Bugti reviews security situation during Pasni visit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "bugti",
+        "dawn",
+        "during",
+        "pasni",
+        "reviews",
+        "security",
+        "situation",
+        "visit"
+      ],
+      "source_excerpt": "Balochistan CM Bugti reviews security situation during Pasni visit Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0prTlNOSTNwMWlGRUVfVnhlTzVNNW1kZC1GWS15V1ZGM2lwTEVIZThQVmhSQUxlRkFUV0hoMjJtMmp5V0lPSTNDeUZ2eXRLZXRpQkhod19WdzZ3aDBKVF9wVnpMZ1VSa0d0X0pjVkt4TVFkeGUyRmV5cFNtLUNLZzRCaXBmZEUtNFB3QVF6eElxUjBxdGR5X2JVSXN5dzBSdUE?oc=5",
+          "published_at": "2026-12-19T10:01:48+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052343/balochistan-cm-bugti-reviews-security-situation-during-pasni-visit",
+          "published_at": "2026-12-19T10:40:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0prTlNOSTNwMWlGRUVfVnhlTzVNNW1kZC1GWS15V1ZGM2lwTEVIZThQVmhSQUxlRkFUV0hoMjJtMmp5V0lPSTNDeUZ2eXRLZXRpQkhod19WdzZ3aDBKVF9wVnpMZ1VSa0d0X0pjVkt4TVFkeGUyRmV5cFNtLUNLZzRCaXBmZEUtNFB3QVF6eElxUjBxdGR5X2JVSXN5dzBSdUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bd89e088c7d72970fdc5afaf",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:04:46+00:00",
+      "last_update": "2026-12-19T09:04:46+00:00",
+      "event": "Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agriculture",
+        "azerbaijan",
+        "boost",
+        "dawn",
+        "livestock",
+        "mou",
+        "punjab",
+        "sectors",
+        "sign"
+      ],
+      "source_excerpt": "Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEtxLXUzaDZlWlBqOU4tdzZWYmVNNVVhRTFQQzJ0ZGp4aU9rV05Ea1VDcHZKMThFMWI4dGVvMlRXVklPalprbTNMa1MtZ0cwbmN1ZzNuRXFxUkpxbE5iSHhSbHAtUG45UE9ua2dZb1ZVVzE2MWNrUTM3R1hCM1pacEE4dDJsbWVFVG55UDBYSVFfclNBSGZtcFZjVHVjTnJO?oc=5",
+          "published_at": "2026-12-19T09:04:46+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052342/punjab-azerbaijan-sign-mou-to-boost-agriculture-livestock-sectors",
+          "published_at": "2026-12-19T09:04:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEtxLXUzaDZlWlBqOU4tdzZWYmVNNVVhRTFQQzJ0ZGp4aU9rV05Ea1VDcHZKMThFMWI4dGVvMlRXVklPalprbTNMa1MtZ0cwbmN1ZzNuRXFxUkpxbE5iSHhSbHAtUG45UE9ua2dZb1ZVVzE2MWNrUTM3R1hCM1pacEE4dDJsbWVFVG55UDBYSVFfclNBSGZtcFZjVHVjTnJO?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27decae3098359f52a28515a",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:44:38+00:00",
+      "last_update": "2026-12-19T09:44:38+00:00",
+      "event": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arynews",
+        "further",
+        "japan",
+        "magnitude",
+        "quakes",
+        "risk",
+        "tremor",
+        "warns"
+      ],
+      "source_excerpt": "Japan warns of risk of further quakes after magnitude 7.2 tremor ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVWpRR04xMU9CZFhTT2ozYmhIbFRzZ3I3bmhkUENGdlQtSXJ4MEcxT2E5WXNfNVZJY0J2eFBHX1JFQU8zSlF3WTNwNEJEYTlKRzNPUVFvMVVJZE1TdE9IUjhMcmhTUXd1MnMtWWpxcEU4SHc5MGJzNw?oc=5",
+          "published_at": "2026-12-19T09:44:38+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/japan-warns-risk-quakes-after-magnitude-7-2-tremor",
+          "published_at": "2026-12-19T09:44:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVWpRR04xMU9CZFhTT2ozYmhIbFRzZ3I3bmhkUENGdlQtSXJ4MEcxT2E5WXNfNVZJY0J2eFBHX1JFQU8zSlF3WTNwNEJEYTlKRzNPUVFvMVVJZE1TdE9IUjhMcmhTUXd1MnMtWWpxcEU4SHc5MGJzNw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f3477a568b6566bded4034b8",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:22:02+00:00",
+      "last_update": "2026-12-19T10:30:00+00:00",
+      "event": "'No more American blood for Israel,' former US representative says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "american",
+        "blood",
+        "express",
+        "for",
+        "former",
+        "israel",
+        "more",
+        "representative",
+        "says",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "'No more American blood for Israel,' former US representative says The Express Tribune",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2plUzF6UnRtSy10Q2RKWldXTjBRRjF4Rk9rel9RbU5iTjhoSXFzdU4wc2l2Nm93NFl1aldDeVBja3BjVDNOTURyZ1ppX21UREMyaW8yQ0tycHBaMEtUNXFicjdmMU84U3E5VFlpdU9yWXNTNXVhTC04c0VVWUMyZ3NuQWlMNktYS3R4ci1fdE9JUk9Nc1NNN3c3TGRnSXZWMlFBLS13bw?oc=5",
+          "published_at": "2026-12-19T08:22:02+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUdhdjNBbFY2M1h1OTNSbXI0QXRnWTFRRWRYVDJWQzBsdEY2Z1RKbDJKTElLYzFuWjU5aEs1aUdKVHBTeDl5T3lKd0pHSjBhYUJ5bndsWjBHbmRBaWQ2X08wMWdCTDhhMnAxNDRKd3NYelpiTlpHQ1h0S285MmJuZndYOENRY3o1X1h4NWxHMTdaWkFpZ0hYOWVIZVBmVzRRQXc?oc=5",
+          "published_at": "2026-12-19T10:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUdhdjNBbFY2M1h1OTNSbXI0QXRnWTFRRWRYVDJWQzBsdEY2Z1RKbDJKTElLYzFuWjU5aEs1aUdKVHBTeDl5T3lKd0pHSjBhYUJ5bndsWjBHbmRBaWQ2X08wMWdCTDhhMnAxNDRKd3NYelpiTlpHQ1h0S285MmJuZndYOENRY3o1X1h4NWxHMTdaWkFpZ0hYOWVIZVBmVzRRQXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35571b637d0ca004b0ec8cb2",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:00:16+00:00",
+      "last_update": "2026-12-19T09:12:01+00:00",
+      "event": "قصور میں بھارتی سرحدی فورس کی فائرنگ سے شہری شہید، پاکستان کا شدید احتجاج",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "احتجاج",
+        "اسلم",
+        "بلااشتعال",
+        "بھارتی",
+        "حیدر",
+        "خان",
+        "سجاد",
+        "سرحد",
+        "سرحدی",
+        "شدید",
+        "شہادت",
+        "شہری",
+        "شہید،",
+        "فائرنگ",
+        "فائل",
+        "فورس",
+        "فوٹوپاکستان",
+        "قصور",
+        "مذمت",
+        "میں",
+        "پاکستان",
+        "پاکستانی"
+      ],
+      "source_excerpt": "سجاد حیدر خان---فائل فوٹوپاکستان نے قصور کی سرحد پر بھارتی سرحدی فورس کی بلااشتعال فائرنگ سے پاکستانی شہری اسلم کی شہادت کی شدید مذمت...",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5050925",
+          "published_at": "2026-12-19T09:00:16+00:00"
+        },
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643341",
+          "published_at": "2026-12-19T09:12:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643341",
+        "publisher_url": "https://jang.com.pk/news/1643341",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4cbda4063bc7bf421246cc85",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:12:42+00:00",
+      "last_update": "2026-12-19T09:46:30+00:00",
+      "event": "میرے شہر میں 80 فیصد لوگ دوپہر کی روٹی نہیں کھاتے: شیخ رشید",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "دوپہر",
+        "رشید",
+        "روٹی",
+        "سابق",
+        "شہر",
+        "شیخ",
+        "فائل",
+        "فوٹوسابق",
+        "فیصد",
+        "لوگ",
+        "میرے",
+        "میں",
+        "نہیں",
+        "وزیر",
+        "وفاقی",
+        "پاتے۔اے",
+        "کھا",
+        "کھاتے",
+        "کہنا"
+      ],
+      "source_excerpt": "سابق وفاقی وزیر شیخ رشید—فائل فوٹوسابق وفاقی وزیر شیخ رشید کا کہنا ہے کہ میرے شہر میں 80 فیصد لوگ دوپہر کی روٹی نہیں کھا پاتے۔اے ٹی سی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643339",
+          "published_at": "2026-12-19T09:12:42+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://urdupoint.com/n/5050995",
+          "published_at": "2026-12-19T09:46:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643339",
+        "publisher_url": "https://jang.com.pk/news/1643339",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d7ed20d91f38486a68105db",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:07:08+00:00",
+      "last_update": "2026-12-19T09:07:08+00:00",
+      "event": "Pakistan’s foreign loans, grants double to $6.3bn in 5 months",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "3bn",
+        "double",
+        "foreign",
+        "grants",
+        "loans",
+        "months",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan’s foreign loans, grants double to $6.3bn in 5 months samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmlWbHdZazU5RXFkM3lST2FwWnFFX3BwSEFyaC1MZW1kZFJMdnlMd3VaenpjYUFTWHM3N09aUzhJbzhVY1F0LU40R0xHZVV4UEpqM3N5MmdkeElBY0RRbDJFRkJFRlY3SVRWbmltcGowVWNTT0FaY1lfMjYzR2FpMGx2eER4Q0FBZW8weEZxUmp0X0Jxbmc?oc=5",
+          "published_at": "2026-12-19T09:07:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmlWbHdZazU5RXFkM3lST2FwWnFFX3BwSEFyaC1MZW1kZFJMdnlMd3VaenpjYUFTWHM3N09aUzhJbzhVY1F0LU40R0xHZVV4UEpqM3N5MmdkeElBY0RRbDJFRkJFRlY3SVRWbmltcGowVWNTT0FaY1lfMjYzR2FpMGx2eER4Q0FBZW8weEZxUmp0X0Jxbmc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8bb76c76ee2714f98971ac00",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:24:33+00:00",
+      "last_update": "2026-12-19T10:24:33+00:00",
+      "event": "Google's most-searched movies, dramas in Pakistan in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dramas",
+        "google",
+        "most",
+        "movies",
+        "pakistan",
+        "samaa",
+        "searched"
+      ],
+      "source_excerpt": "Google's most-searched movies, dramas in Pakistan in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3Vtc0FhbXE5SjRBY3ZDQjcyVGpjVHY2SWdEN25KOWNTU1VkMTY2elNweDlJZkZ3V0FsMUlYaGF2aHU0QnM0a2loem9PM0drUWpkc0pXYnlPT3AtNEJJQVY3N25FMlhsZF9HVmVjMWpnZTF5VkRsQVlHYjZCc1h6VEVLd0ZuSWNtMUhyTERQcVBCQQ?oc=5",
+          "published_at": "2026-12-19T10:24:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3Vtc0FhbXE5SjRBY3ZDQjcyVGpjVHY2SWdEN25KOWNTU1VkMTY2elNweDlJZkZ3V0FsMUlYaGF2aHU0QnM0a2loem9PM0drUWpkc0pXYnlPT3AtNEJJQVY3N25FMlhsZF9HVmVjMWpnZTF5VkRsQVlHYjZCc1h6VEVLd0ZuSWNtMUhyTERQcVBCQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c6f338c026711b4ab5decec",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:43:46+00:00",
+      "last_update": "2026-12-19T09:43:46+00:00",
+      "event": "Section 144 extended across Punjab with ban on covert recording devices",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "144",
+        "across",
+        "ban",
+        "covert",
+        "devices",
+        "extended",
+        "punjab",
+        "recording",
+        "samaa",
+        "section",
+        "with"
+      ],
+      "source_excerpt": "Section 144 extended across Punjab with ban on covert recording devices samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGlhTWpVdDVXMlpOcDhwanJUTTJOZWh3WElIZlZMSmxnZFNRN2N3ZnJ3N0RlZTFPY3NDU2FqaWp2Y0gwekNVWkRnbDJKcW9IWFl5YXhLLXBNWmNRVlAzcXl2ajJqTWFGdzJzZmE0SmZlWHZ0RW9faVJiUFNfMWJxcEZFeVpoOE9uWDh6ZmdWc29hdC1kWWhfOVRMZjRIajRQaUJNM29R?oc=5",
+          "published_at": "2026-12-19T09:43:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGlhTWpVdDVXMlpOcDhwanJUTTJOZWh3WElIZlZMSmxnZFNRN2N3ZnJ3N0RlZTFPY3NDU2FqaWp2Y0gwekNVWkRnbDJKcW9IWFl5YXhLLXBNWmNRVlAzcXl2ajJqTWFGdzJzZmE0SmZlWHZ0RW9faVJiUFNfMWJxcEZFeVpoOE9uWDh6ZmdWc29hdC1kWWhfOVRMZjRIajRQaUJNM29R?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ff9187407e40d23058902b2",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:33:45+00:00",
+      "last_update": "2026-12-19T09:33:45+00:00",
+      "event": "Pakistan crush South Africa to finish ninth in World Squash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "crush",
+        "express",
+        "finish",
+        "ninth",
+        "pakistan",
+        "south",
+        "squash",
+        "the",
+        "tribune",
+        "world"
+      ],
+      "source_excerpt": "Pakistan crush South Africa to finish ninth in World Squash The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDVhbTBSM3FZUE1LejA0RGdSWXpGZnZEV01YVHJfbV9jZUYyQXhnbTU5ZE4xNVlUMGJJaTQ3ZzdtRG9saXl5cGI4dDY3SzB4bDhBbVIyUk13RGg4dDdlUngzXzJsZkJidjRkVkNGbDVnQ1dWMXFrdFU4MW1nX29nYUZaMkZQcUlWSzZGVUZPcnNZTTR5NU8tX3NhSnjSAbwBQVVfeXFMTWVVTGJyNmZueGl3ZGluYzZlODZrVC1UYm90TkQ0YVdxUVdMdlJrQW1uVzVZRW9TQU1KV3RJNWtzTGpWWFp3TXdiVU8zYzZmSEh2X3lJSS1HNmxwY1VoRXdrUTByWFJhR0FfQjVyQVJVck9fTndjcHdKVmJhZFZ2QTJCR1BBS19lUTlJTFBHeHhQc1dpeXY0N2QwQjN0Z3NROWIycjM2SXhzYWxGcTVjUzVaVDdRSzRHdEcwbzc?oc=5",
+          "published_at": "2026-12-19T09:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDVhbTBSM3FZUE1LejA0RGdSWXpGZnZEV01YVHJfbV9jZUYyQXhnbTU5ZE4xNVlUMGJJaTQ3ZzdtRG9saXl5cGI4dDY3SzB4bDhBbVIyUk13RGg4dDdlUngzXzJsZkJidjRkVkNGbDVnQ1dWMXFrdFU4MW1nX29nYUZaMkZQcUlWSzZGVUZPcnNZTTR5NU8tX3NhSnjSAbwBQVVfeXFMTWVVTGJyNmZueGl3ZGluYzZlODZrVC1UYm90TkQ0YVdxUVdMdlJrQW1uVzVZRW9TQU1KV3RJNWtzTGpWWFp3TXdiVU8zYzZmSEh2X3lJSS1HNmxwY1VoRXdrUTByWFJhR0FfQjVyQVJVck9fTndjcHdKVmJhZFZ2QTJCR1BBS19lUTlJTFBHeHhQc1dpeXY0N2QwQjN0Z3NROWIycjM2SXhzYWxGcTVjUzVaVDdRSzRHdEcwbzc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ada20985f5d03a8d68f75107",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:01:25+00:00",
+      "last_update": "2026-12-19T10:01:25+00:00",
+      "event": "Pakistan's Debt Keeps Rising! IMF Reveals New Financing Gap | Breaking News | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "debt",
+        "dunya",
+        "financing",
+        "gap",
+        "imf",
+        "keeps",
+        "new",
+        "news",
+        "pakistan",
+        "reveals",
+        "rising"
+      ],
+      "source_excerpt": "Pakistan's Debt Keeps Rising! IMF Reveals New Financing Gap | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWZINDhUTkpCUXhGRm5aR2tTc2ExTWZBT2txSWxIbE9LeXNGZnpPRWN4LUx1Q1ZNNDVUUU01eVZ3aUx1OXJJX2MzQWNxRGUxRFVrRXN4RXBrR2MzakVkVnBuaUxPcEFWTGo0bmZkMDd1WS1KWDdNQW1IbENITnRMd29fY1p1WnR5WkdpRUJfLUxsc3pyNncwWlVqTHo4d3FXTE5iUF9SMkozOUhMaGtBQ1JwVlVXYkpUdmtOWExoU3pOLVRNNjg2NXdEc2IxUXlzcktiNWtITWF6dw?oc=5",
+          "published_at": "2026-12-19T10:01:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWZINDhUTkpCUXhGRm5aR2tTc2ExTWZBT2txSWxIbE9LeXNGZnpPRWN4LUx1Q1ZNNDVUUU01eVZ3aUx1OXJJX2MzQWNxRGUxRFVrRXN4RXBrR2MzakVkVnBuaUxPcEFWTGo0bmZkMDd1WS1KWDdNQW1IbENITnRMd29fY1p1WnR5WkdpRUJfLUxsc3pyNncwWlVqTHo4d3FXTE5iUF9SMkozOUhMaGtBQ1JwVlVXYkpUdmtOWExoU3pOLVRNNjg2NXdEc2IxUXlzcktiNWtITWF6dw?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc22111d291ea674f52ecbb9",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:28:31+00:00",
+      "last_update": "2026-12-19T10:28:31+00:00",
+      "event": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addressing",
+        "always",
+        "and",
+        "backs",
+        "been",
+        "called",
+        "calls",
+        "chief",
+        "city",
+        "conference",
+        "creating",
+        "declared",
+        "demands",
+        "expressed",
+        "favour",
+        "for",
+        "had",
+        "his",
+        "islami",
+        "jamaat",
+        "karachi",
+        "manageable",
+        "mega",
+        "naeem",
+        "naeemur",
+        "new",
+        "party",
+        "press",
+        "provinces",
+        "recognised",
+        "rehman",
+        "saturday",
+        "small",
+        "smaller",
+        "stressed",
+        "suppo",
+        "support",
+        "that"
+      ],
+      "source_excerpt": "Jamaat-i-Islami chief Naeemur Rehman on Saturday expressed his support for creating new, smaller provinces and called for Karachi to be declared a “mega-city”. Addressing a press conference in Karachi, Naeem stressed that his party had always been in favour of small, manageable provinces. JI’s suppo",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
+          "published_at": "2026-12-19T10:28:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
+        "publisher_url": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a977209440fb4f51db919617",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:11:53+00:00",
+      "last_update": "2026-12-19T09:11:53+00:00",
+      "event": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2nd",
+        "and",
+        "attended",
+        "berlin",
+        "between",
+        "bin",
+        "bond",
+        "british",
+        "countries",
+        "dar",
+        "deputy",
+        "dpm",
+        "faisal",
+        "farhan",
+        "fms",
+        "foreign",
+        "french",
+        "gathering",
+        "hail",
+        "ishaq",
+        "islamabad",
+        "leaders",
+        "meets",
+        "met",
+        "minister",
+        "ministerial",
+        "prime",
+        "prince",
+        "riyadh",
+        "saturday",
+        "saud",
+        "saudi",
+        "sidelines",
+        "special",
+        "the",
+        "their",
+        "two",
+        "underscored",
+        "where"
+      ],
+      "source_excerpt": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
+          "published_at": "2026-12-19T09:11:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
+        "publisher_url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d5d7b15a8146435a3041d3f9",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:35:37+00:00",
+      "last_update": "2026-12-19T10:35:37+00:00",
+      "event": "NCCIA Lahore arrest 72 under various cybercrime charges",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "charges",
+        "cybercrime",
+        "lahore",
+        "nccia",
+        "under",
+        "various"
+      ],
+      "source_excerpt": "NCCIA Lahore arrest 72 under various cybercrime charges",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nccia-lahore-arrest-72-cybercrime-charges",
+          "published_at": "2026-12-19T10:35:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nccia-lahore-arrest-72-cybercrime-charges",
+        "publisher_url": "https://arynews.tv/nccia-lahore-arrest-72-cybercrime-charges",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "62538a35f90776d64bdc5f08",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:43:06+00:00",
+      "last_update": "2026-12-19T09:43:06+00:00",
+      "event": "PTI MNA Maulana Nasim Shah’s detention extended",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "detention",
+        "extended",
+        "maulana",
+        "mna",
+        "nasim",
+        "pti",
+        "shah"
+      ],
+      "source_excerpt": "PTI MNA Maulana Nasim Shah’s detention extended",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pti-mna-maulana-nasim-shahs-detention-extended",
+          "published_at": "2026-12-19T09:43:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pti-mna-maulana-nasim-shahs-detention-extended",
+        "publisher_url": "https://arynews.tv/pti-mna-maulana-nasim-shahs-detention-extended",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8498553ba2df802bcc790495",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:29:17+00:00",
+      "last_update": "2026-12-19T09:29:17+00:00",
+      "event": "Two young men killed as trailer runs over motorcycle in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "karachi",
+        "killed",
+        "men",
+        "motorcycle",
+        "over",
+        "runs",
+        "trailer",
+        "two",
+        "young"
+      ],
+      "source_excerpt": "Two young men killed as trailer runs over motorcycle in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/two-young-men-killed-as-trailer-runs-over-motorcycle-in-karachi",
+          "published_at": "2026-12-19T09:29:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/two-young-men-killed-as-trailer-runs-over-motorcycle-in-karachi",
+        "publisher_url": "https://arynews.tv/two-young-men-killed-as-trailer-runs-over-motorcycle-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "52ffe393c8e330dde493b27c",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:36:18+00:00",
+      "last_update": "2026-12-19T09:36:18+00:00",
+      "event": "'Unsubstantiated allegations': FO condemns 'unprovoked' BSF firing that killed Pakistani farmer",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegations",
+        "bsf",
+        "condemns",
+        "dawn",
+        "farmer",
+        "firing",
+        "killed",
+        "pakistani",
+        "that",
+        "unprovoked",
+        "unsubstantiated"
+      ],
+      "source_excerpt": "'Unsubstantiated allegations': FO condemns 'unprovoked' BSF firing that killed Pakistani farmer Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDVLWWROd0NXaWVJM291WURGRmI3cXV2ZDhQbnFEazNzRzF1S0xNMW9SUnNFZXVfS0JpZDFWeEFLbFlPdGQtcFBjZkJNdndVeG4xVXBBVFpsV0YwbUNRMk1QWUxTSFE2Wm9ra1NlcGswdzRMb3BSb2RCcTI2Vi1RQVlhaXg5ZXVyTVc4OFQ4R0RKOV9RUGVscXI1WE9Gb1pKQzBfZ3RzcTg5emFqVHh2NzBvVnJ3Mm5aVGt1TkpLT2FrUQ?oc=5",
+          "published_at": "2026-12-19T09:36:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDVLWWROd0NXaWVJM291WURGRmI3cXV2ZDhQbnFEazNzRzF1S0xNMW9SUnNFZXVfS0JpZDFWeEFLbFlPdGQtcFBjZkJNdndVeG4xVXBBVFpsV0YwbUNRMk1QWUxTSFE2Wm9ra1NlcGswdzRMb3BSb2RCcTI2Vi1RQVlhaXg5ZXVyTVc4OFQ4R0RKOV9RUGVscXI1WE9Gb1pKQzBfZ3RzcTg5emFqVHh2NzBvVnJ3Mm5aVGt1TkpLT2FrUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a97590ee4ed68ff390556b1b",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:22:55+00:00",
+      "last_update": "2026-12-19T08:22:55+00:00",
+      "event": "Spanish hunter pays $52,500 for Markhor trophy hunt in Chitral",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "500",
+        "chitral",
+        "dawn",
+        "for",
+        "hunt",
+        "hunter",
+        "markhor",
+        "pays",
+        "spanish",
+        "trophy"
+      ],
+      "source_excerpt": "Spanish hunter pays $52,500 for Markhor trophy hunt in Chitral Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2RVSHF5NUlGanhTcXRidExCSU1JRG9CVXVZU0xGVnFmdWRnZ2NqQWYtRlRBbmloc0F0WmZ5SGtZYkdGVTl5b25TMFNOTW1hN1NvZjlRSndZODh4RHFFUGpkaXA4ekd6S2QzUmtaNUNRelFPT2J0Vm5JYVV5ck5OU045WlVlVjAxX0FFSVhuR2hQNENQc0VvSG9B?oc=5",
+          "published_at": "2026-12-19T08:22:55+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
+          "published_at": "2026-12-19T08:22:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2RVSHF5NUlGanhTcXRidExCSU1JRG9CVXVZU0xGVnFmdWRnZ2NqQWYtRlRBbmloc0F0WmZ5SGtZYkdGVTl5b25TMFNOTW1hN1NvZjlRSndZODh4RHFFUGpkaXA4ekd6S2QzUmtaNUNRelFPT2J0Vm5JYVV5ck5OU045WlVlVjAxX0FFSVhuR2hQNENQc0VvSG9B?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "767286e95e921b24d55c416f",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:39:44+00:00",
+      "last_update": "2026-12-19T08:39:44+00:00",
+      "event": "Pakistan to finance power transmission projects through Sukuk bonds",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bonds",
+        "finance",
+        "pakistan",
+        "power",
+        "projects",
+        "samaa",
+        "sukuk",
+        "through",
+        "transmission"
+      ],
+      "source_excerpt": "Pakistan to finance power transmission projects through Sukuk bonds samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFVBQ0ZWY2hSenprcFNLSHZXalZSUnpBVHB3Q1BYUGJpd2hqalNNaWJ3UDJfckNJTVVJc19qMXNQMnB3bUFtanljUTRTTHBwOFBqWFdIQmpzaklOX1VfTk1rTlllZE9JX3FhRnZocDREQ1JPZnRvWE04WDItQXNDMU1zWHJsSXItM1ZoX2NjTlhLNW9ReVFWR2R1LVN1RHpz?oc=5",
+          "published_at": "2026-12-19T08:39:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFVBQ0ZWY2hSenprcFNLSHZXalZSUnpBVHB3Q1BYUGJpd2hqalNNaWJ3UDJfckNJTVVJc19qMXNQMnB3bUFtanljUTRTTHBwOFBqWFdIQmpzaklOX1VfTk1rTlllZE9JX3FhRnZocDREQ1JPZnRvWE04WDItQXNDMU1zWHJsSXItM1ZoX2NjTlhLNW9ReVFWR2R1LVN1RHpz?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc7ad1f897d91797a2e0fc09",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:31:49+00:00",
+      "last_update": "2026-12-19T08:31:49+00:00",
+      "event": "Pakistan's Digital Revolution Pays Off! IT Exports and Freelancer Earnings Hit Records | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "digital",
+        "dunya",
+        "earnings",
+        "exports",
+        "freelancer",
+        "hit",
+        "news",
+        "off",
+        "pakistan",
+        "pays",
+        "records",
+        "revolution"
+      ],
+      "source_excerpt": "Pakistan's Digital Revolution Pays Off! IT Exports and Freelancer Earnings Hit Records | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYkNkYk9tLVhuS20yVElMU1BGVHdBWTJ1TUNqdW50YzJ1T2lUMzBkVDZ6YjlJUDdmUTZleHpvQ3R4Y19lYXdZVlRlUzlzUDFOekZRZ2IxM0dhcTVnYXZXTjZUYlphTWhlTjhYYmJReWlmb0ZmS0lLV1JNUDVNZTZtNmprSUlyelBkZWJkbS1zVGpTWm9Sdm9yNTNhOG1MWlFHb2M4ZzlWQktnVVlXQ2Q0dkRPOGVxalRWdkxwUVB4MlFMMHh2LVlDT1l5TGxQOGlCSFJLbFJQSl91cTBiQUNLYTh0UUZXR3dPdndQSW44SQ?oc=5",
+          "published_at": "2026-12-19T08:31:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYkNkYk9tLVhuS20yVElMU1BGVHdBWTJ1TUNqdW50YzJ1T2lUMzBkVDZ6YjlJUDdmUTZleHpvQ3R4Y19lYXdZVlRlUzlzUDFOekZRZ2IxM0dhcTVnYXZXTjZUYlphTWhlTjhYYmJReWlmb0ZmS0lLV1JNUDVNZTZtNmprSUlyelBkZWJkbS1zVGpTWm9Sdm9yNTNhOG1MWlFHb2M4ZzlWQktnVVlXQ2Q0dkRPOGVxalRWdkxwUVB4MlFMMHh2LVlDT1l5TGxQOGlCSFJLbFJQSl91cTBiQUNLYTh0UUZXR3dPdndQSW44SQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8f113f10c9618abb4a7ab66",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T08:10:00+00:00",
+      "last_update": "2026-12-19T08:10:00+00:00",
+      "event": "Islamabad reaffirms 'full support' for Saudi sovereignty amid Houthi attacks",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "amid",
+        "and",
+        "attacks",
+        "berlin",
+        "bin",
+        "dar",
+        "december",
+        "deputy",
+        "faisal",
+        "farhan",
+        "for",
+        "foreign",
+        "foreignofficepkdpm",
+        "full",
+        "germany",
+        "greets",
+        "houthi",
+        "ishaq",
+        "islamabad",
+        "meetings",
+        "minister",
+        "ministerial",
+        "prime",
+        "prince",
+        "reaffirms",
+        "reiterates",
+        "saud",
+        "saudi",
+        "sidelines",
+        "solidarity",
+        "sovereignty",
+        "support",
+        "the",
+        "unwavering",
+        "with"
+      ],
+      "source_excerpt": "Deputy Prime Minister and Foreign Minister Ishaq Dar greets Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on the sidelines of the R4 and R4+E4 ministerial meetings in Berlin, Germany, December 19, 2026. — X/@ForeignOfficePkDPM Dar reiterates unwavering solidarity with...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks",
+          "published_at": "2026-12-19T08:10:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFpXb19lYWM0N2VkdjlnWGxHWGtNc2JQNmk4Ulkza2NpMWJZRXBlbTlhVEVpT0NYZFZmRjNnbmRxNEEydEV2OGdEX0FQT2VITWpCbUxPMDM3aDd0enpLdnY2OGdCVkprNkczRVpPWDZIZmdSMEFPMlB2RFlpd1ZpSmtnejdzNVh4aGxjdDc2VjM4ZzJCSHJQN1ZZa2Y0NXVVbHgtdnFDcUNnWWROMXg5VHJMam9PdHV4bFY4dnVYRVk?oc=5",
+          "published_at": "2026-12-19T08:10:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks",
+        "publisher_url": "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1cabbe5123c603c9c43c0720",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T07:49:16+00:00",
+      "last_update": "2026-12-19T07:49:16+00:00",
+      "event": "Pakistan moves to export another 200,000 tons of sugar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "200",
+        "another",
+        "export",
+        "moves",
+        "pakistan",
+        "sugar",
+        "tons"
+      ],
+      "source_excerpt": "Pakistan moves to export another 200,000 tons of sugar",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-moves-to-export-another-200000-tons-of-sugar",
+          "published_at": "2026-12-19T07:49:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-moves-to-export-another-200000-tons-of-sugar",
+        "publisher_url": "https://arynews.tv/pakistan-moves-to-export-another-200000-tons-of-sugar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ac52db254e12e7cae9332f3",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T09:03:00+00:00",
+      "last_update": "2026-12-19T09:03:00+00:00",
+      "event": "Princess Eugenie's emotional message before revealing bombshell move",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "before",
+        "bombshell",
+        "emotional",
+        "eugenie",
+        "geo",
+        "message",
+        "move",
+        "news",
+        "princess",
+        "revealing"
+      ],
+      "source_excerpt": "Princess Eugenie's emotional message before revealing bombshell move Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1hxRWgyQ0NCOHNPelFKZGpDY2JCZUZLNGJWN0NUZUVmZHg2OUttaUlUUjZOZm5YWkRscDJENmo4UjIzUG5Qc1Q5UlhyZUlfXzAtbWJrSUJta2FYYjFJaTBBTF9UbHNadnNsdWJrbmd6TVhXWDJweDdGMnFUWWJ1WVlEQm92eUlsTHlqVHpWM24tdmxlQTJHWng4TmF2MkpaQnc?oc=5",
+          "published_at": "2026-12-19T09:03:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695686-princess-eugenies-emotional-message-before-revealing-bombshell-move",
+          "published_at": "2026-12-19T09:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1hxRWgyQ0NCOHNPelFKZGpDY2JCZUZLNGJWN0NUZUVmZHg2OUttaUlUUjZOZm5YWkRscDJENmo4UjIzUG5Qc1Q5UlhyZUlfXzAtbWJrSUJta2FYYjFJaTBBTF9UbHNadnNsdWJrbmd6TVhXWDJweDdGMnFUWWJ1WVlEQm92eUlsTHlqVHpWM24tdmxlQTJHWng4TmF2MkpaQnc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ce75cb432a628a8fb872fc72",
+      "remembered_at": "2026-12-19T11:00:50.073877+00:00",
+      "event_date": "2026-12-19T10:09:22+00:00",
+      "last_update": "2026-12-19T10:09:22+00:00",
+      "event": "KP bans soft drinks in school canteens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bans",
+        "canteens",
+        "drinks",
+        "samaa",
+        "school",
+        "soft"
+      ],
+      "source_excerpt": "KP bans soft drinks in school canteens samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cd2p1Q19VZWpPXzIweExhcU00eDdxRWQ2Y2RONXlhckk2V0xLNzVrYUs4ZmhRaDl6Wld3Zm4wcWxRcFI0eXVqU3VJb19uWW1IX0VkeHhiU1VJUVhRS3pYM0RndHI4N3NBM2RhTGY4ZnBWSXBQdnM3em53?oc=5",
+          "published_at": "2026-12-19T10:09:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cd2p1Q19VZWpPXzIweExhcU00eDdxRWQ2Y2RONXlhckk2V0xLNzVrYUs4ZmhRaDl6Wld3Zm4wcWxRcFI0eXVqU3VJb19uWW1IX0VkeHhiU1VJUVhRS3pYM0RndHI4N3NBM2RhTGY4ZnBWSXBQdnM3em53?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-19T05:43:19.182534+00:00"
+  "updated_at": "2026-12-19T11:00:50.073877+00:00"
 }
