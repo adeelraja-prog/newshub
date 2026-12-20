@@ -287821,7 +287821,1442 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "290e2bde5b95d200b55498c4",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T05:26:43+00:00",
+      "last_update": "2026-12-20T11:38:20+00:00",
+      "event": "Cyberattack hits Australia's Home Affairs department",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2021",
+        "affairs",
+        "and",
+        "are",
+        "australia",
+        "binary",
+        "code",
+        "computers",
+        "cyber",
+        "cyberattack",
+        "department",
+        "displayed",
+        "front",
+        "hacker",
+        "hits",
+        "home",
+        "illustration",
+        "incident",
+        "investigating",
+        "joining",
+        "july",
+        "men",
+        "model",
+        "printed",
+        "reuters",
+        "said",
+        "scores",
+        "seen",
+        "sunday",
+        "sydney",
+        "taken",
+        "this",
+        "was",
+        "words",
+        "working"
+      ],
+      "source_excerpt": "A 3D printed model of men working on computers are seen in front of displayed binary code and words \"Hacker\" in this illustration taken, July 5, 2021. — Reuters SYDNEY: Australia's Home Affairs department said on Sunday it was investigating a \"cyber incident\", joining scores of...",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T05:26:43+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+          "published_at": "2026-12-20T09:04:55+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695841-cyberattack-hits-australias-home-affairs-department",
+          "published_at": "2026-12-20T11:38:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695841-cyberattack-hits-australias-home-affairs-department",
+        "publisher_url": "https://www.geo.tv/latest/695841-cyberattack-hits-australias-home-affairs-department",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "984007ada91802502671372b",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:09:17+00:00",
+      "last_update": "2026-12-20T09:55:22+00:00",
+      "event": "Multan Sultans table record-breaking PSL offer for Australia's Travis Head",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australia",
+        "breaking",
+        "dunya",
+        "for",
+        "head",
+        "multan",
+        "news",
+        "offer",
+        "psl",
+        "record",
+        "sultans",
+        "table",
+        "travis"
+      ],
+      "source_excerpt": "Multan Sultans table record-breaking PSL offer for Australia's Travis Head Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGRvOFhYNHpLV2F6UGtNMnBmdXA4SXdpQ0RjVWtjWS1QSTdBYl9nSkh4UXkxbUZHc0dYWE5MM0dib3FDeWJfS2RuRDZvUkhMLWhYUGxkRTROdnZwTDE2T0J4MGhpX1ZDcHpjbjQ3YTl1TldQQUNlNzd6LXZNUEF4WkFUdGhUSjA5XzkzLTNWUjNEcVNLTFRuNktpdF9hZEhqaDBaeGhGa3F6d9IBVkFVX3lxTE9jMC1yWFIzTGVEdno0SHFtaUppbTBsU1plR1BqQUM1S1AtcXhlVm9FaDZaSnB6UmFfZ0V4aUZtOEFRZmJNN3hJWXJpV0V5bFUxX21ld1pR?oc=5",
+          "published_at": "2026-12-20T09:09:17+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObW81UmFXVmxvYzBHRzJsQ0dwdjhJYlJWQnExZTRXalZjdkl2eFUwcnNVNDVHYWpHbnkxYURmMDlERVczMW9WbVNiUDJLalBUR2Y1SG9KTFhmTnhQbkhzRkRueC1WYkhiay1qb1lJbjNwa3F0ZEVyS285bEJZVGFOckZjRmxMd3l0WGpGLWxFZTZlU1dJekxJQnUxd2xXMVEzcWg0dm80M3kwQ0ozSEx3?oc=5",
+          "published_at": "2026-12-20T09:55:22+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052564/australias-travis-head-offered-record-psl-deal-by-multan-sultans-reports-say",
+          "published_at": "2026-12-20T09:55:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGRvOFhYNHpLV2F6UGtNMnBmdXA4SXdpQ0RjVWtjWS1QSTdBYl9nSkh4UXkxbUZHc0dYWE5MM0dib3FDeWJfS2RuRDZvUkhMLWhYUGxkRTROdnZwTDE2T0J4MGhpX1ZDcHpjbjQ3YTl1TldQQUNlNzd6LXZNUEF4WkFUdGhUSjA5XzkzLTNWUjNEcVNLTFRuNktpdF9hZEhqaDBaeGhGa3F6d9IBVkFVX3lxTE9jMC1yWFIzTGVEdno0SHFtaUppbTBsU1plR1BqQUM1S1AtcXhlVm9FaDZaSnB6UmFfZ0V4aUZtOEFRZmJNN3hJWXJpV0V5bFUxX21ld1pR?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7aa9446008ca38a63a1d18c1",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T06:11:00+00:00",
+      "last_update": "2026-12-20T09:37:08+00:00",
+      "event": "Iran bans GTA VI over violence, nudity: gaming regulator",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "and",
+        "angeles",
+        "authorities",
+        "auto",
+        "banned",
+        "bans",
+        "building",
+        "california",
+        "content",
+        "december",
+        "displayed",
+        "distribution",
+        "gaming",
+        "giant",
+        "grand",
+        "gta",
+        "have",
+        "including",
+        "instalment",
+        "iran",
+        "iranian",
+        "judicial",
+        "latest",
+        "los",
+        "nudity",
+        "over",
+        "poster",
+        "regulator",
+        "release",
+        "reuters",
+        "tehran",
+        "the",
+        "theft",
+        "violence"
+      ],
+      "source_excerpt": "A giant poster of Grand Theft Auto VI is displayed on a building in Los Angeles, California, US, December 8, 2026. — Reuters TEHRAN: Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto, GTA VI, over content including...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695804-iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+          "published_at": "2026-12-20T06:11:00+00:00"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T09:37:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695804-iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+        "publisher_url": "https://www.geo.tv/latest/695804-iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb94dc1ef2deda256e668d56",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T04:33:52+00:00",
+      "last_update": "2026-12-20T11:03:42+00:00",
+      "event": "'Avengers: Doomsday' breaks all-time box office opening record",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "avengers",
+        "box",
+        "breaks",
+        "doomsday",
+        "office",
+        "opening",
+        "record",
+        "samaa",
+        "time"
+      ],
+      "source_excerpt": "'Avengers: Doomsday' breaks all-time box office opening record samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzlGQlNMVjlsTTh6ZDZpWnZGMjdGOGh6Y3UweFlXdHRWeUpRZXRyYkJwak00RFBSM01tbWZQcTZreHAyMGJpbTdVMWpDcGtuNGhRVUFfT2Item43Rnd5Z2UxT2V1ZnlNaEZyNUR5N3pISnNGekJXdk9yd29JSTVObkpDOHpVcFU0TGFDa3JpUF8tdXJfQmc?oc=5",
+          "published_at": "2026-12-20T04:33:52+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5",
+          "published_at": "2026-12-20T11:03:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzlGQlNMVjlsTTh6ZDZpWnZGMjdGOGh6Y3UweFlXdHRWeUpRZXRyYkJwak00RFBSM01tbWZQcTZreHAyMGJpbTdVMWpDcGtuNGhRVUFfT2Item43Rnd5Z2UxT2V1ZnlNaEZyNUR5N3pISnNGekJXdk9yd29JSTVObkpDOHpVcFU0TGFDa3JpUF8tdXJfQmc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71aed4298dd81230ce40535a",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:36:50+00:00",
+      "last_update": "2026-12-20T11:36:50+00:00",
+      "event": "Apple job listing hints at on-device AI agents for Siri",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agents",
+        "apple",
+        "device",
+        "for",
+        "hints",
+        "job",
+        "listing",
+        "siri"
+      ],
+      "source_excerpt": "Apple job listing hints at on-device AI agents for Siri",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/apple-job-listing-hints-at-on-device-ai-agents-for-siri",
+          "published_at": "2026-12-20T11:36:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/apple-job-listing-hints-at-on-device-ai-agents-for-siri",
+        "publisher_url": "https://arynews.tv/apple-job-listing-hints-at-on-device-ai-agents-for-siri",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2a77e5ff8a420efa3ac23594",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:58:34+00:00",
+      "last_update": "2026-12-20T09:58:34+00:00",
+      "event": "14 attacks by Israeli occupiers recorded across occupied West Bank in 24 hours",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "attacks",
+        "bank",
+        "express",
+        "hours",
+        "israeli",
+        "occupied",
+        "occupiers",
+        "recorded",
+        "the",
+        "tribune",
+        "west"
+      ],
+      "source_excerpt": "14 attacks by Israeli occupiers recorded across occupied West Bank in 24 hours The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUxOcWVna3NVbzE1ZEp0LWFHQzBNZUpCWVByT29WcGJPd25uNnlDWkxkenRzUkxJY3R2T0RBSGxWdXU1ZTh0R1hBSlRjRHJvbFYteXJ1RzN1eHM4NU5LU1dvSWZfdXZaSVowbDBKX2RqYTVva0dkWWxWaDdaVEsyRlQ0VlVHX2pPUElvM3h5TjBNdmpxQnNKY1dKOVo2a3lhYVNlRExXRUtOTU9qUzBMMmlYSHRFUdIBvgFBVV95cUxPbkZ5YlNROFJsM0xzV05zdy1hRU9rYmxLVlJ6VEVSalZHWVdfamc4VjNSMDBxazZHMHEySEFFUjhRZHFSVmt1NjRBb3RjOHBwWUNrUEt1SE9LaklkQWtpLWZnYWprenI0a1FIMkI1SDZDREQzd21sckVIRVZ0SDBHeGtjbUhDc2EzcmdjVDZqN1BwcmVBel9xY1lKR1g3OUdBUk9sM3B1WHdiMXhWenozMWYtQmNYYWNVZE0xOUZR?oc=5",
+          "published_at": "2026-12-20T09:58:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUxOcWVna3NVbzE1ZEp0LWFHQzBNZUpCWVByT29WcGJPd25uNnlDWkxkenRzUkxJY3R2T0RBSGxWdXU1ZTh0R1hBSlRjRHJvbFYteXJ1RzN1eHM4NU5LU1dvSWZfdXZaSVowbDBKX2RqYTVva0dkWWxWaDdaVEsyRlQ0VlVHX2pPUElvM3h5TjBNdmpxQnNKY1dKOVo2a3lhYVNlRExXRUtOTU9qUzBMMmlYSHRFUdIBvgFBVV95cUxPbkZ5YlNROFJsM0xzV05zdy1hRU9rYmxLVlJ6VEVSalZHWVdfamc4VjNSMDBxazZHMHEySEFFUjhRZHFSVmt1NjRBb3RjOHBwWUNrUEt1SE9LaklkQWtpLWZnYWprenI0a1FIMkI1SDZDREQzd21sckVIRVZ0SDBHeGtjbUhDc2EzcmdjVDZqN1BwcmVBel9xY1lKR1g3OUdBUk9sM3B1WHdiMXhWenozMWYtQmNYYWNVZE0xOUZR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0cee6ea2675310f014d1a68",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:53:24+00:00",
+      "last_update": "2026-12-20T09:53:24+00:00",
+      "event": "BCCI says funds secure after bank cyberattack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "bank",
+        "bcci",
+        "cyberattack",
+        "express",
+        "funds",
+        "says",
+        "secure",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "BCCI says funds secure after bank cyberattack The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVhGQWRTMkJIVGIzekw5RlpRRVFxYzJSdTFTc2YzR01ESkc4VWczVjBMRDFYNmZaZHM2QkNtMXE5VUQwSlNReWhrOXdyakZ4SEhLNEVlWlBJVHo1OWlBa0ktMzBGSnNFeUlqMTFOQldnZ2RCSFBCbER6eU4yYWdYLXA2RWJHa1dDZ1HSAZIBQVVfeXFMUF9IbDBLMXJHYkhOTnFUbnNqeGI1R0tlbHlhMGhkZWpXanNSQ3A1dmtKTTdWVGZWZERjMDVoOU5wdFliblZUTlJGcVMzaWw0NHpucExJczRsQkxTdTI5bktKQk9OYUQ4Ylhtd0ZwbTVVQjdac0hZLUxnRk9HYU5INDlDMHJ1X3UySFpCN01VcEtoTFE?oc=5",
+          "published_at": "2026-12-20T09:53:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVhGQWRTMkJIVGIzekw5RlpRRVFxYzJSdTFTc2YzR01ESkc4VWczVjBMRDFYNmZaZHM2QkNtMXE5VUQwSlNReWhrOXdyakZ4SEhLNEVlWlBJVHo1OWlBa0ktMzBGSnNFeUlqMTFOQldnZ2RCSFBCbER6eU4yYWdYLXA2RWJHa1dDZ1HSAZIBQVVfeXFMUF9IbDBLMXJHYkhOTnFUbnNqeGI1R0tlbHlhMGhkZWpXanNSQ3A1dmtKTTdWVGZWZERjMDVoOU5wdFliblZUTlJGcVMzaWw0NHpucExJczRsQkxTdTI5bktKQk9OYUQ4Ylhtd0ZwbTVVQjdac0hZLUxnRk9HYU5INDlDMHJ1X3UySFpCN01VcEtoTFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb90adfa0d39375c4b2e0b0f",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:41:05+00:00",
+      "last_update": "2026-12-20T11:41:05+00:00",
+      "event": "Pakistan’s energy sector circular debt reaches Rs5,306bn, IMF report says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "306bn",
+        "circular",
+        "debt",
+        "energy",
+        "imf",
+        "pakistan",
+        "reaches",
+        "report",
+        "rs5",
+        "samaa",
+        "says",
+        "sector"
+      ],
+      "source_excerpt": "Pakistan’s energy sector circular debt reaches Rs5,306bn, IMF report says samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMTZtYmV1cmtLb0lSVFlySjZZeFYtMm9sXzAyTWdQY0x5ekRpdzdTYWsxSVNUTGJLWlRQcWkxTVNYX1lKMGdWUHNSNlhTVC1KNVdlcG9TNzJsdnZESGdCc0tzRHhjdEFsR1NwcV9HWWJoU2pEMnRJaG9JMEJacmxoazVSci1TMlVBbkY3U3hHa0V1N1JjMmFOSVBwakFIVWg2TlBEa1VFdGFIQk5IcElTN3dRekxrSXlhcGc?oc=5",
+          "published_at": "2026-12-20T11:41:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMTZtYmV1cmtLb0lSVFlySjZZeFYtMm9sXzAyTWdQY0x5ekRpdzdTYWsxSVNUTGJLWlRQcWkxTVNYX1lKMGdWUHNSNlhTVC1KNVdlcG9TNzJsdnZESGdCc0tzRHhjdEFsR1NwcV9HWWJoU2pEMnRJaG9JMEJacmxoazVSci1TMlVBbkY3U3hHa0V1N1JjMmFOSVBwakFIVWg2TlBEa1VFdGFIQk5IcElTN3dRekxrSXlhcGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01b7848218f2fecd63923dff",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:22:47+00:00",
+      "last_update": "2026-12-20T10:22:47+00:00",
+      "event": "LPG Consumers in Lahore Continue to Face Difficulties | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "consumers",
+        "continue",
+        "difficulties",
+        "dunya",
+        "face",
+        "lahore",
+        "lpg",
+        "news"
+      ],
+      "source_excerpt": "LPG Consumers in Lahore Continue to Face Difficulties | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzhINkw4RzFfN3p1dXZGS1FzbTRZTHd1MHgtNi1tMUl3RnVUY0VBR3Q4cV82N1JQY19rVHZlMXhFTkxYeHdydmZQSWt6Tjk1SjJBMkJOclhhbS16UDllemlZbTl5Y1BnaGpNU1h3U3RsOThGZ0trSnpQaVdOMjdKdTJ2MXJ2RE95c2k0VWZVZHdmNGpvdTBickZYdGVSc3FnYVhXQ1N0WGVxU1N1Tk9oTVN2WExZanRIQWlQNzhTX2hDdHhBVDFZcWV5NEowbHN2Rzgw?oc=5",
+          "published_at": "2026-12-20T10:22:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzhINkw4RzFfN3p1dXZGS1FzbTRZTHd1MHgtNi1tMUl3RnVUY0VBR3Q4cV82N1JQY19rVHZlMXhFTkxYeHdydmZQSWt6Tjk1SjJBMkJOclhhbS16UDllemlZbTl5Y1BnaGpNU1h3U3RsOThGZ0trSnpQaVdOMjdKdTJ2MXJ2RE95c2k0VWZVZHdmNGpvdTBickZYdGVSc3FnYVhXQ1N0WGVxU1N1Tk9oTVN2WExZanRIQWlQNzhTX2hDdHhBVDFZcWV5NEowbHN2Rzgw?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d106a1855cbfd02686b2732",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:42:52+00:00",
+      "last_update": "2026-12-20T10:42:52+00:00",
+      "event": "Flour Prices Rise in Peshawar! Citizens Struggle With Rising Costs | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "citizens",
+        "costs",
+        "dunya",
+        "flour",
+        "news",
+        "peshawar",
+        "prices",
+        "rise",
+        "rising",
+        "struggle",
+        "with"
+      ],
+      "source_excerpt": "Flour Prices Rise in Peshawar! Citizens Struggle With Rising Costs | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQjlUelNhZHAtalYwbWRsTWlnUDRnTTFIcmhyN3lxTjFoVVNXZC0wZmlNQmNuS054SWUybENsSVItZWxOTGplNlB4RTdJSzZ0ZVp0cVgza2Rsd2dVVFA2RnlISkwyQ2pfOE92d282QmxfUXYwQ213cGlSVU9TSFF4bVZ4Qy1qX1FLVjJZdi1WZlV4YS1udzM2b3B4R05KbmNmY1JGRmVwdVA2T3VjSlhiaV91OGo3M0JSVHRZM2RkNUEtcDRWYUpwdlhidkRmLTA?oc=5",
+          "published_at": "2026-12-20T10:42:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQjlUelNhZHAtalYwbWRsTWlnUDRnTTFIcmhyN3lxTjFoVVNXZC0wZmlNQmNuS054SWUybENsSVItZWxOTGplNlB4RTdJSzZ0ZVp0cVgza2Rsd2dVVFA2RnlISkwyQ2pfOE92d282QmxfUXYwQ213cGlSVU9TSFF4bVZ4Qy1qX1FLVjJZdi1WZlV4YS1udzM2b3B4R05KbmNmY1JGRmVwdVA2T3VjSlhiaV91OGo3M0JSVHRZM2RkNUEtcDRWYUpwdlhidkRmLTA?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7ad9d880a2a2cdf5e1f4cff3",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:22:47+00:00",
+      "last_update": "2026-12-20T10:22:47+00:00",
+      "event": "Heavy Rain in Peshawar! Cold Weather Intensifies Across the City | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "city",
+        "cold",
+        "dunya",
+        "heavy",
+        "intensifies",
+        "news",
+        "peshawar",
+        "rain",
+        "the",
+        "weather"
+      ],
+      "source_excerpt": "Heavy Rain in Peshawar! Cold Weather Intensifies Across the City | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPXzlHYnNKeGZtSEFMM1dQRnFrdklXbWh5UVRYdlpCVmd6QnpBU1NicklqZ3F5WXFpdldQWFpsakFiRGwwb2VWVmVLTGlXa1RFSWVvQ2dwMnp3bFhMUjRQNk0wbnBpOTVGVFI2Q0VZUmdNV1lfVGl5MHdDTzV2c2ZOUGNrS0dvdEdTdmdnSEx2bDJTWnVQcVJvYmZJajl2X3AzTWlEX3o4a3loelFnc2dYNzh2dVlMUjJ4RnU5ZGl6YVluUUxwNk9VcTlSWXJxQQ?oc=5",
+          "published_at": "2026-12-20T10:22:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPXzlHYnNKeGZtSEFMM1dQRnFrdklXbWh5UVRYdlpCVmd6QnpBU1NicklqZ3F5WXFpdldQWFpsakFiRGwwb2VWVmVLTGlXa1RFSWVvQ2dwMnp3bFhMUjRQNk0wbnBpOTVGVFI2Q0VZUmdNV1lfVGl5MHdDTzV2c2ZOUGNrS0dvdEdTdmdnSEx2bDJTWnVQcVJvYmZJajl2X3AzTWlEX3o4a3loelFnc2dYNzh2dVlMUjJ4RnU5ZGl6YVluUUxwNk9VcTlSWXJxQQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8bac05f0a5075d925dc25534",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:42:47+00:00",
+      "last_update": "2026-12-20T10:42:47+00:00",
+      "event": "IMF Targets at Risk? Pakistan Faces Shortfall in Agricultural Income Tax Collection| Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agricultural",
+        "collection",
+        "dunya",
+        "faces",
+        "imf",
+        "income",
+        "news",
+        "pakistan",
+        "risk",
+        "shortfall",
+        "targets",
+        "tax"
+      ],
+      "source_excerpt": "IMF Targets at Risk? Pakistan Faces Shortfall in Agricultural Income Tax Collection| Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcXROMHg3NkxIQlJEU3RodVl4OWdrWm9TVDNvbXpwWkFaM3VoRE1HaFBuUVhQdlBBMDVZUV9SOU5xcXl5dk9fVFJLaGhnYW50anhlTzQ0anFndE9PbzE1VDdROTF4ZkZTVTV1V3hIVUk0SmtvY0M2aThLQ3doWWltdHpuV3puRlBYQmp5eVo3LTFVLXdzWGJRcjJxRW4xdFAzSnV6clIwRVZCU2dxaEdEYVRWSTR6RU1jeGZCSExWSFZvRXZidjNobTdQY25ncklkMzNmWVo5NVJBNmUzRmxRcFdma3kxUQ?oc=5",
+          "published_at": "2026-12-20T10:42:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcXROMHg3NkxIQlJEU3RodVl4OWdrWm9TVDNvbXpwWkFaM3VoRE1HaFBuUVhQdlBBMDVZUV9SOU5xcXl5dk9fVFJLaGhnYW50anhlTzQ0anFndE9PbzE1VDdROTF4ZkZTVTV1V3hIVUk0SmtvY0M2aThLQ3doWWltdHpuV3puRlBYQmp5eVo3LTFVLXdzWGJRcjJxRW4xdFAzSnV6clIwRVZCU2dxaEdEYVRWSTR6RU1jeGZCSExWSFZvRXZidjNobTdQY25ncklkMzNmWVo5NVJBNmUzRmxRcFdma3kxUQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "be61f5394844ec48cdab2a5f",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:12:40+00:00",
+      "last_update": "2026-12-20T10:12:40+00:00",
+      "event": "Pakistan's first IoT network becomes operational",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "becomes",
+        "first",
+        "iot",
+        "network",
+        "operational",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan's first IoT network becomes operational samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWNDSTRTMEJVeE8wdkxmM1p4M3E3RzZwR3ZKY1V0QzkzVmhwTXQ4Q0lpSUNjQ2JtUjRHdlBNZ3FjUWdFcnQzSDVKa3oxeUpHcjhwZm5TNVJqdGtFbUNXQi1RRkNCd011Rm5iTmFSV2ZtZnRYWTM3eF8wMzhwQW5NTEtVaVo1bjg?oc=5",
+          "published_at": "2026-12-20T10:12:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWNDSTRTMEJVeE8wdkxmM1p4M3E3RzZwR3ZKY1V0QzkzVmhwTXQ4Q0lpSUNjQ2JtUjRHdlBNZ3FjUWdFcnQzSDVKa3oxeUpHcjhwZm5TNVJqdGtFbUNXQi1RRkNCd011Rm5iTmFSV2ZtZnRYWTM3eF8wMzhwQW5NTEtVaVo1bjg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bfb396b56a355f20b7a53d23",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:11:15+00:00",
+      "last_update": "2026-12-20T09:11:15+00:00",
+      "event": "Pakistan pledges greater transparency in public officials' assets under IMF agreement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agreement",
+        "assets",
+        "dunya",
+        "greater",
+        "imf",
+        "news",
+        "officials",
+        "pakistan",
+        "pledges",
+        "public",
+        "transparency",
+        "under"
+      ],
+      "source_excerpt": "Pakistan pledges greater transparency in public officials' assets under IMF agreement Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ21RME9tbVRHWDdsblJGMnUza29Xc1ZDdGFPczZWVUJRenNmbjEtNHhKSFFBcGx2cWlFRkw3Zzk0Tmt1S3VvTmV5MU9DdDl0amQ1Nk5XWUxVVG4xbjF2Vjd1dkhHU19TWjVxUDJRbXo3aEhYaGFFRWFzSEpNV3hubE11eHQzVVVlSHUyWlNKaFBacWVleUxHZWZBQUhZYzl0aHowcEVHQVRUVHfSAVZBVV95cUxOdlNJQzZIZGdtS3B3ZHMwbGFHdXQ4dUZDb2RzUjNYcmlGRVFkb0puNWE5TkdxUy1jbk1vajU0QzBNU2V5WlJiSl9TMjlaUTItZFBxd3hmUQ?oc=5",
+          "published_at": "2026-12-20T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ21RME9tbVRHWDdsblJGMnUza29Xc1ZDdGFPczZWVUJRenNmbjEtNHhKSFFBcGx2cWlFRkw3Zzk0Tmt1S3VvTmV5MU9DdDl0amQ1Nk5XWUxVVG4xbjF2Vjd1dkhHU19TWjVxUDJRbXo3aEhYaGFFRWFzSEpNV3hubE11eHQzVVVlSHUyWlNKaFBacWVleUxHZWZBQUhZYzl0aHowcEVHQVRUVHfSAVZBVV95cUxOdlNJQzZIZGdtS3B3ZHMwbGFHdXQ4dUZDb2RzUjNYcmlGRVFkb0puNWE5TkdxUy1jbk1vajU0QzBNU2V5WlJiSl9TMjlaUTItZFBxd3hmUQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4001e9a7a4422d4cfe6f655e",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:11:15+00:00",
+      "last_update": "2026-12-20T09:11:15+00:00",
+      "event": "Motorway Police recruitment drive opens job opportunities for Balochistan youth",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "drive",
+        "dunya",
+        "for",
+        "job",
+        "motorway",
+        "news",
+        "opens",
+        "opportunities",
+        "police",
+        "recruitment",
+        "youth"
+      ],
+      "source_excerpt": "Motorway Police recruitment drive opens job opportunities for Balochistan youth Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0JWYXZBUTluOHJlN2k1SUhzeHdTTUNYQ1QwN2ktR0M0TXZRZE9VUzJxd05tZWdJT3FwcEZHb2l4YVgxcVlkZ2xjM2l0OHpxaC1tY1JuY0VNV3gwS2Z4eE9mSDdoUGJtak10M2ZKYXV1VzN3TVhTQkRWUGNkQWQ3YmxKVzJlZkFhRHlTWV9wSEJQeXFib1RSd29PMjByUVkzRVJLVWlXeXdnMXFrazJv0gFWQVVfeXFMT0Y3bEViWUFGb1pDanl5bjVvS3RuVXVsdUZtUC1tT1FyczR1U1RQOF9IZktWZC10UTZxRnQwUUNTRDlsb2JqU29TbWtRSjU5NTIxaTlVUWc?oc=5",
+          "published_at": "2026-12-20T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0JWYXZBUTluOHJlN2k1SUhzeHdTTUNYQ1QwN2ktR0M0TXZRZE9VUzJxd05tZWdJT3FwcEZHb2l4YVgxcVlkZ2xjM2l0OHpxaC1tY1JuY0VNV3gwS2Z4eE9mSDdoUGJtak10M2ZKYXV1VzN3TVhTQkRWUGNkQWQ3YmxKVzJlZkFhRHlTWV9wSEJQeXFib1RSd29PMjByUVkzRVJLVWlXeXdnMXFrazJv0gFWQVVfeXFMT0Y3bEViWUFGb1pDanl5bjVvS3RuVXVsdUZtUC1tT1FyczR1U1RQOF9IZktWZC10UTZxRnQwUUNTRDlsb2JqU29TbWtRSjU5NTIxaTlVUWc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89f98949beb7bb47ffd8f536",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:11:15+00:00",
+      "last_update": "2026-12-20T09:11:15+00:00",
+      "event": "SIFC steps up efforts to strengthen Pakistan-EU business ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "business",
+        "dunya",
+        "efforts",
+        "news",
+        "pakistan",
+        "sifc",
+        "steps",
+        "strengthen",
+        "ties"
+      ],
+      "source_excerpt": "SIFC steps up efforts to strengthen Pakistan-EU business ties Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3BROUFNQS1XVGVqQVBuSXBQWU90RFpIbG9ycmlyX1lwcWxnTDJRVXJVLVAxQTBRSWN2MW9PckpsSDZFZW54Wk9HWWdWVk8tVk4zZjVJbWpqMFdybGRzanZrU0NVYklwbTlnUXBNU3d1X1ZUWnc2YjNvR0dzeVgwR0JHT2pVUWxrWGtCcVF0Q3BfYkJEZjREdUU0aXRMeDlBbUHSAVZBVV95cUxOa0dJMnZyNkRpVWQ3TXBHYXFCRGRMTXhOTWN1RnFOWHcyNWQ0eHhQWVF0VWNRdmswN200M2FGOHhfanhoUnBNaUpsRFcyMUpka0N0R0lsQQ?oc=5",
+          "published_at": "2026-12-20T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3BROUFNQS1XVGVqQVBuSXBQWU90RFpIbG9ycmlyX1lwcWxnTDJRVXJVLVAxQTBRSWN2MW9PckpsSDZFZW54Wk9HWWdWVk8tVk4zZjVJbWpqMFdybGRzanZrU0NVYklwbTlnUXBNU3d1X1ZUWnc2YjNvR0dzeVgwR0JHT2pVUWxrWGtCcVF0Q3BfYkJEZjREdUU0aXRMeDlBbUHSAVZBVV95cUxOa0dJMnZyNkRpVWQ3TXBHYXFCRGRMTXhOTWN1RnFOWHcyNWQ0eHhQWVF0VWNRdmswN200M2FGOHhfanhoUnBNaUpsRFcyMUpka0N0R0lsQQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "026e02b238e66a596b4c2fe4",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:11:15+00:00",
+      "last_update": "2026-12-20T09:11:15+00:00",
+      "event": "Netflix introduces local payment system to make subscriptions cheaper in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cheaper",
+        "dunya",
+        "introduces",
+        "local",
+        "make",
+        "netflix",
+        "news",
+        "pakistan",
+        "payment",
+        "subscriptions",
+        "system"
+      ],
+      "source_excerpt": "Netflix introduces local payment system to make subscriptions cheaper in Pakistan Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdzZsWUlzWUJJamNUa19BOVVKUjFjaFZrZXBTU3BENUpLeURYQnZoaFI4Q1hQQ1hZeURZY2JVVGxzX0hoUFZ1b3FMY0pyVU16dDg4Z1BGejRJSTlPMjBsZ29UcjREUHFUOWNGTVlCQW55Y2VPRHBGeUpwWFFaQ0xseHNHRWxxaVV3UlJQUkpuZFdRUlgybmlYdEthNWhzVWtnM3NnUDQ0UUZ6ZkR5VHJwREk2U3M4UdIBVkFVX3lxTFBjYkVBUXZOS2FvN055Zkx5RjZyVzFZaTM0Nk5HbkEyTDM4cTU3alFvZ1BLTnNTVmxzMzUxRV9VV1E2T1RCaUduWXhzdnZPM0VReW16RFBB?oc=5",
+          "published_at": "2026-12-20T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdzZsWUlzWUJJamNUa19BOVVKUjFjaFZrZXBTU3BENUpLeURYQnZoaFI4Q1hQQ1hZeURZY2JVVGxzX0hoUFZ1b3FMY0pyVU16dDg4Z1BGejRJSTlPMjBsZ29UcjREUHFUOWNGTVlCQW55Y2VPRHBGeUpwWFFaQ0xseHNHRWxxaVV3UlJQUkpuZFdRUlgybmlYdEthNWhzVWtnM3NnUDQ0UUZ6ZkR5VHJwREk2U3M4UdIBVkFVX3lxTFBjYkVBUXZOS2FvN055Zkx5RjZyVzFZaTM0Nk5HbkEyTDM4cTU3alFvZ1BLTnNTVmxzMzUxRV9VV1E2T1RCaUduWXhzdnZPM0VReW16RFBB?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "029577aa6605acab18430e93",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T09:03:28+00:00",
+      "last_update": "2026-12-20T09:03:28+00:00",
+      "event": "Islamabad airport overtakes Karachi to become Pakistan’s busiest airport",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "become",
+        "busiest",
+        "islamabad",
+        "karachi",
+        "overtakes",
+        "pakistan"
+      ],
+      "source_excerpt": "Islamabad airport overtakes Karachi to become Pakistan’s busiest airport",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-airport-overtakes-karachi-in-passenger-traffic-2025-26",
+          "published_at": "2026-12-20T09:03:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/islamabad-airport-overtakes-karachi-in-passenger-traffic-2025-26",
+        "publisher_url": "https://arynews.tv/islamabad-airport-overtakes-karachi-in-passenger-traffic-2025-26",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a37e6a53bf6b94afcf93a5d",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:20:03+00:00",
+      "last_update": "2026-12-20T11:20:03+00:00",
+      "event": "GEO HEADLINES 03PM- 20 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "03pm",
+        "2026",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "GEO HEADLINES 03PM- 20 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVJRcENhOXZBSk9LaVdwSVJKZExTQWNUbjdMZWhSaUp5enBOcktLZ3M0QkFNcjJ0SF9ZOXdVTnhWY3B3WDBtcjRvRmFGcnZ1WUl1V3VfUlRnM1YybGI1Wmxyb044emY2LXZGVzdOMk0tR3drdGVoR2Uwb2RSYkotQ3l0anBHaFpN?oc=5",
+          "published_at": "2026-12-20T11:20:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVJRcENhOXZBSk9LaVdwSVJKZExTQWNUbjdMZWhSaUp5enBOcktLZ3M0QkFNcjJ0SF9ZOXdVTnhWY3B3WDBtcjRvRmFGcnZ1WUl1V3VfUlRnM1YybGI1Wmxyb044emY2LXZGVzdOMk0tR3drdGVoR2Uwb2RSYkotQ3l0anBHaFpN?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54060d1934bf08213f120176",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:43:37+00:00",
+      "last_update": "2026-12-20T10:43:37+00:00",
+      "event": "Sidhu Moose Wala’s ‘Phantom Ferrari’ released after legal dispute settled",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "dispute",
+        "ferrari",
+        "legal",
+        "moose",
+        "phantom",
+        "released",
+        "samaa",
+        "settled",
+        "sidhu",
+        "wala"
+      ],
+      "source_excerpt": "Sidhu Moose Wala’s ‘Phantom Ferrari’ released after legal dispute settled samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE5QVmh2LW5ZZEZlMk1PU0pZdVBScW4xMTJCcFlUYkh5LUtEbVh4MUtJVjF1dFZXc081ZG5BTGxLenR6YVFDek5oSi1lTTJydU00OFhHbkZYWFdfWkxmUkkwMUQyWEFzMThOUWRhb2hCZnp3YnczLVNJN0RXZ1M2MUppeXpEb1p3SHNjUGdQU2pBWHdTT213WEJxRmlaVVg1WDRBcG5R?oc=5",
+          "published_at": "2026-12-20T10:43:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE5QVmh2LW5ZZEZlMk1PU0pZdVBScW4xMTJCcFlUYkh5LUtEbVh4MUtJVjF1dFZXc081ZG5BTGxLenR6YVFDek5oSi1lTTJydU00OFhHbkZYWFdfWkxmUkkwMUQyWEFzMThOUWRhb2hCZnp3YnczLVNJN0RXZ1M2MUppeXpEb1p3SHNjUGdQU2pBWHdTT213WEJxRmlaVVg1WDRBcG5R?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27ac22cb633f689d33be23b3",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:51:52+00:00",
+      "last_update": "2026-12-20T11:51:52+00:00",
+      "event": "Atif Aslam sees humility, hard work key to success",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aslam",
+        "atif",
+        "hard",
+        "humility",
+        "key",
+        "samaa",
+        "sees",
+        "success",
+        "work"
+      ],
+      "source_excerpt": "Atif Aslam sees humility, hard work key to success samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWJOSV9teUtTanZTTDRNaFhGRGg4RjJ4dDdieENUT3IyTk9KQzZFalBLdUtLTjk4a2dYR284Z013amxGRl9sUG9PZDRzMENJMW16ck1rT2RnNXRnTGI0ZE9HSTlyTTJrOFhBVU1vSmFTX0NpZ3BVY2hVNmlhNlZ6S0JuRklvbUJvUGNuVllBY0FfTE4zN3dfQ2hNVQ?oc=5",
+          "published_at": "2026-12-20T11:51:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWJOSV9teUtTanZTTDRNaFhGRGg4RjJ4dDdieENUT3IyTk9KQzZFalBLdUtLTjk4a2dYR284Z013amxGRl9sUG9PZDRzMENJMW16ck1rT2RnNXRnTGI0ZE9HSTlyTTJrOFhBVU1vSmFTX0NpZ3BVY2hVNmlhNlZ6S0JuRklvbUJvUGNuVllBY0FfTE4zN3dfQ2hNVQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ea65c6ff9b38bcc6dda9392",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:33:20+00:00",
+      "last_update": "2026-12-20T10:33:20+00:00",
+      "event": "Asim Azhar threatens legal action after Taste Fest controversy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "after",
+        "asim",
+        "azhar",
+        "controversy",
+        "fest",
+        "legal",
+        "samaa",
+        "taste",
+        "threatens"
+      ],
+      "source_excerpt": "Asim Azhar threatens legal action after Taste Fest controversy samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJsakJRUXJ6WWh0bUt0djMtckthZkNiejA4UHJqUVRGLVdHa3NfOVVXLUtnQzVlbHJLb0dIUHVvRVhHTEtBNmtTekVPRGp6UUtweFBYaXY4MDdOQnFuT1A0ZEtqVGRjekFjaXNfNU5yR3JydUZRWDNJOGFLeUNYc24wVEFSanNjMmJaM29NNl9Cd0xnQkxxcWFn?oc=5",
+          "published_at": "2026-12-20T10:33:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJsakJRUXJ6WWh0bUt0djMtckthZkNiejA4UHJqUVRGLVdHa3NfOVVXLUtnQzVlbHJLb0dIUHVvRVhHTEtBNmtTekVPRGp6UUtweFBYaXY4MDdOQnFuT1A0ZEtqVGRjekFjaXNfNU5yR3JydUZRWDNJOGFLeUNYc24wVEFSanNjMmJaM29NNl9Cd0xnQkxxcWFn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7be41f8d2e532f3712311f86",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:03:11+00:00",
+      "last_update": "2026-12-20T11:03:11+00:00",
+      "event": "Iranian diplomat says US wants Iraq 'stripped of defensive capabilities'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capabilities",
+        "dawn",
+        "defensive",
+        "diplomat",
+        "iranian",
+        "iraq",
+        "says",
+        "stripped",
+        "wants"
+      ],
+      "source_excerpt": "Iranian diplomat says US wants Iraq 'stripped of defensive capabilities' Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ01FZUhNZm5KWEtaX0xWTEdkWm8yUVhZMGR4R2o5UmlBZnI1X0djQUUtQjVpOGpTZ0x3bmdQeURrLXJZUTNrOTlBRmRoUnZaNnVkTzJ2QVRURFZLdVY5V0FJekZMWjdQd3VTandPWWhRaGZQLUQ0bmFoR3JDQXBQZUxvcV9yNy1JWXVWcWNfSno1X3gtRklTdmdnckgxU0NNMU1Rbkk0RQ?oc=5",
+          "published_at": "2026-12-20T11:03:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ01FZUhNZm5KWEtaX0xWTEdkWm8yUVhZMGR4R2o5UmlBZnI1X0djQUUtQjVpOGpTZ0x3bmdQeURrLXJZUTNrOTlBRmRoUnZaNnVkTzJ2QVRURFZLdVY5V0FJekZMWjdQd3VTandPWWhRaGZQLUQ0bmFoR3JDQXBQZUxvcV9yNy1JWXVWcWNfSno1X3gtRklTdmdnckgxU0NNMU1Rbkk0RQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac1dde2dbb62fe16b4442ede",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:18:50+00:00",
+      "last_update": "2026-12-20T10:18:50+00:00",
+      "event": "Saudi authorities survey damage after attack on Jeddah gas site",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attack",
+        "authorities",
+        "damage",
+        "dawn",
+        "gas",
+        "jeddah",
+        "saudi",
+        "site",
+        "survey"
+      ],
+      "source_excerpt": "Saudi authorities survey damage after attack on Jeddah gas site Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGhGTU9oMm83WVhtV1lfRXRyMWJndHlBSVBXTWhGaUpzMFZQamY0elB4R0FxY2QzYndCY2JZRGFPaGFWU1VaWXBIWU53SUhrZmFjNGpaelc5WUFfbTk5UUpfM0ZTSEVDWU0tTkVPY2ZndXYxRnU0X0Q3TmtEeUdZUjZNX0prY3ZjeG55TFJQVkZvam5oS3g4cXVuQTZEQQ?oc=5",
+          "published_at": "2026-12-20T10:18:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGhGTU9oMm83WVhtV1lfRXRyMWJndHlBSVBXTWhGaUpzMFZQamY0elB4R0FxY2QzYndCY2JZRGFPaGFWU1VaWXBIWU53SUhrZmFjNGpaelc5WUFfbTk5UUpfM0ZTSEVDWU0tTkVPY2ZndXYxRnU0X0Q3TmtEeUdZUjZNX0prY3ZjeG55TFJQVkZvam5oS3g4cXVuQTZEQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66a716f83a87eb26c4950d98",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:28:39+00:00",
+      "last_update": "2026-12-20T10:28:39+00:00",
+      "event": "US warships 'highly vulnerable' as they cannot dock, says IRGC official",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cannot",
+        "dawn",
+        "dock",
+        "highly",
+        "irgc",
+        "official",
+        "says",
+        "they",
+        "vulnerable",
+        "warships"
+      ],
+      "source_excerpt": "US warships 'highly vulnerable' as they cannot dock, says IRGC official Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXRQNlRxTlByd1dLS0ozY1c3aUxlY05DQWRDNnhlUW1IS25qa0Z1UWhZTGNNNF9qemZzb3ZSNml2T2NOYUx0UG9RX05kck9uTFJMTzhGTHRqX0xja18tM1BMbHpwQkppWVU0Vl9sT0oyTXhDckExYUpMd2JOWUJJZzFqdFkyZTlLV21pU1BjWUxpdGloQmNncHNOenRUdHZaellzQQ?oc=5",
+          "published_at": "2026-12-20T10:28:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXRQNlRxTlByd1dLS0ozY1c3aUxlY05DQWRDNnhlUW1IS25qa0Z1UWhZTGNNNF9qemZzb3ZSNml2T2NOYUx0UG9RX05kck9uTFJMTzhGTHRqX0xja18tM1BMbHpwQkppWVU0Vl9sT0oyTXhDckExYUpMd2JOWUJJZzFqdFkyZTlLV21pU1BjWUxpdGloQmNncHNOenRUdHZaellzQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5a463bcf354de30b14adf82",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:29:00+00:00",
+      "last_update": "2026-12-20T10:29:00+00:00",
+      "event": "Meghan Markle, Prince Harry issued stark warning after returning to California for Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "california",
+        "christmas",
+        "for",
+        "harry",
+        "international",
+        "issued",
+        "markle",
+        "meghan",
+        "news",
+        "prince",
+        "returning",
+        "stark",
+        "the",
+        "warning"
+      ],
+      "source_excerpt": "Meghan Markle, Prince Harry issued stark warning after returning to California for Christmas The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeGhfb0J5dW5QYV9ULW0zMG5LY01fZUdkSGxNZ1Jta29JWXE5a2hZZDRmRWgzSHJjNXp0M0d4ZTZZQURrUno2WDRob290MGFKejNSaEFGd18xMTNzVGlYRkIxRlNZWk9rWDlDUDVGTllKbjFfR3IyU1d0ek0tcGZEazRFY1AxZm10TjVUVm03OTdTVUY3VDBLTjFwT09XQmp5bEFXSjE5Z0JfbFg4UVhzeHprazhCR1FBSklvOTN0a2lEYXVzNWNNNHFR0gHKAUFVX3lxTE14aF9vQnl1blBhX1QtbTMwbktjTV9lR2RIbE1nUm1rb0lZcTlraFlkNGZFaDNIcmM1enQzR3hlNllBRGtSejZYNGhvb3QwYUp6M1JoQUZ3XzExM3NUaVhGQjFGU1laT2tYOUNQNUZOWUpuMV9HcjJTV3R6TS1wZkRrNEVjUDFmbXRONVRWbTc5N1NVRjdUMEtOMXBPT1dCanlsQVdKMTlnQl9sWDhRWHN4emtrOEJHUUFKSW85M3RraURhdXM1Y000cVE?oc=5",
+          "published_at": "2026-12-20T10:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeGhfb0J5dW5QYV9ULW0zMG5LY01fZUdkSGxNZ1Jta29JWXE5a2hZZDRmRWgzSHJjNXp0M0d4ZTZZQURrUno2WDRob290MGFKejNSaEFGd18xMTNzVGlYRkIxRlNZWk9rWDlDUDVGTllKbjFfR3IyU1d0ek0tcGZEazRFY1AxZm10TjVUVm03OTdTVUY3VDBLTjFwT09XQmp5bEFXSjE5Z0JfbFg4UVhzeHprazhCR1FBSklvOTN0a2lEYXVzNWNNNHFR0gHKAUFVX3lxTE14aF9vQnl1blBhX1QtbTMwbktjTV9lR2RIbE1nUm1rb0lZcTlraFlkNGZFaDNIcmM1enQzR3hlNllBRGtSejZYNGhvb3QwYUp6M1JoQUZ3XzExM3NUaVhGQjFGU1laT2tYOUNQNUZOWUpuMV9HcjJTV3R6TS1wZkRrNEVjUDFmbXRONVRWbTc5N1NVRjdUMEtOMXBPT1dCanlsQVdKMTlnQl9sWDhRWHN4emtrOEJHUUFKSW85M3RraURhdXM1Y000cVE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6fc689aa81642bf08ed534c5",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T10:37:00+00:00",
+      "last_update": "2026-12-20T10:37:00+00:00",
+      "event": "Chase Chrisley's wife drops a rare update on life after welcoming son",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "chase",
+        "chrisley",
+        "drops",
+        "international",
+        "life",
+        "news",
+        "rare",
+        "son",
+        "the",
+        "update",
+        "welcoming",
+        "wife"
+      ],
+      "source_excerpt": "Chase Chrisley's wife drops a rare update on life after welcoming son The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlV2TEs1SVBrVWJiN3p3a1FFYkhOZXhhWXcyZlhiR0JyR1NiNFI4SjdoRTRwdGpBV1hYa1BjRXNUWVB6Y3JUNEFFSnVtZ0xKeFhiOWZhdWVQRWxVempHRVRybElub2JXVjAwU01oOHo0OWZLN1lsai05bGRjREZ1RmE2YkVzN2RXcExmeFlDYU05anI1bFF6QTgtWFBoVjFXX1dNNk12TU1FNVnSAasBQVVfeXFMTkpVdkxLNUlQa1ViYjd6d2tRRWJITmV4YVl3MmZYYkdCckdTYjRSOEo3aEU0cHRqQVdYWGtQY0VzVFlQemNyVDRBRUp1bWdMSnhYYjlmYXVlUEVsVXpqR0VUcmxJbm9iV1YwMFNNaDh6NDlmSzdZbGotOWxkY0RGdUZhNmJFczdkV3BMZnhZQ2FNOWpyNWxRekE4LVhQaFYxV19XTTZNdk1NRTVZ?oc=5",
+          "published_at": "2026-12-20T10:37:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlV2TEs1SVBrVWJiN3p3a1FFYkhOZXhhWXcyZlhiR0JyR1NiNFI4SjdoRTRwdGpBV1hYa1BjRXNUWVB6Y3JUNEFFSnVtZ0xKeFhiOWZhdWVQRWxVempHRVRybElub2JXVjAwU01oOHo0OWZLN1lsai05bGRjREZ1RmE2YkVzN2RXcExmeFlDYU05anI1bFF6QTgtWFBoVjFXX1dNNk12TU1FNVnSAasBQVVfeXFMTkpVdkxLNUlQa1ViYjd6d2tRRWJITmV4YVl3MmZYYkdCckdTYjRSOEo3aEU0cHRqQVdYWGtQY0VzVFlQemNyVDRBRUp1bWdMSnhYYjlmYXVlUEVsVXpqR0VUcmxJbm9iV1YwMFNNaDh6NDlmSzdZbGotOWxkY0RGdUZhNmJFczdkV3BMZnhZQ2FNOWpyNWxRekE4LVhQaFYxV19XTTZNdk1NRTVZ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cfba75bc3207c3525aa2f686",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T12:06:46+00:00",
+      "last_update": "2026-12-20T12:06:46+00:00",
+      "event": "‘This drama triggers you’: Sania Saeed discusses ‘Dar-e-Nijaat’, the conversations it sparks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "conversations",
+        "dar",
+        "discusses",
+        "drama",
+        "express",
+        "nijaat",
+        "saeed",
+        "sania",
+        "sparks",
+        "the",
+        "this",
+        "tribune",
+        "triggers",
+        "you"
+      ],
+      "source_excerpt": "‘This drama triggers you’: Sania Saeed discusses ‘Dar-e-Nijaat’, the conversations it sparks The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmt4ODhDbDRNQjVTTk53cUQxYW1RWGc5cGpQeGRRLVlPb0xUNC0xMUNlVGxRd1lTeTgwb3NzT1gtLVZKQUU1QzZmNXV0TG5wR252R2xMdm52NXBFZG1kbUpBMDhtaUlGb1FacGxkeHMxcjNrVHkxM09aRnJ1MGk0WE9pVWEzSWlBN2xsUURqOXFZNE0xbUhXQ2tvenBkS3RMSW80TlZfaWw5RXVlVFREanktbVgta2VYM0pCWEZLLUPSAcgBQVVfeXFMTml2UWpKTHk0T05PdVVIalpEQURzTFNzU3I1aGhoWnEzR1BUTUZhd09nS1pISUE3Ujl6VWkyTGt1QXZFZUNfVVlBd2ROcDdrRklMZDZNbFBuN0x5TGJqajNkV0FwN0FfWnJnYlRWWlV6NmlyUUZBX2J6OXlTTVFMNG52ZnpDQ3BjQ2FCZG5vS1lJREt0OVVYbGFPYWpZSG1tTkNNNXJzR3lNNXlESlRwRHNDT01vTzdHQVVISkJ6MzZxUWk0ei1pSlk?oc=5",
+          "published_at": "2026-12-20T12:06:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmt4ODhDbDRNQjVTTk53cUQxYW1RWGc5cGpQeGRRLVlPb0xUNC0xMUNlVGxRd1lTeTgwb3NzT1gtLVZKQUU1QzZmNXV0TG5wR252R2xMdm52NXBFZG1kbUpBMDhtaUlGb1FacGxkeHMxcjNrVHkxM09aRnJ1MGk0WE9pVWEzSWlBN2xsUURqOXFZNE0xbUhXQ2tvenBkS3RMSW80TlZfaWw5RXVlVFREanktbVgta2VYM0pCWEZLLUPSAcgBQVVfeXFMTml2UWpKTHk0T05PdVVIalpEQURzTFNzU3I1aGhoWnEzR1BUTUZhd09nS1pISUE3Ujl6VWkyTGt1QXZFZUNfVVlBd2ROcDdrRklMZDZNbFBuN0x5TGJqajNkV0FwN0FfWnJnYlRWWlV6NmlyUUZBX2J6OXlTTVFMNG52ZnpDQ3BjQ2FCZG5vS1lJREt0OVVYbGFPYWpZSG1tTkNNNXJzR3lNNXlESlRwRHNDT01vTzdHQVVISkJ6MzZxUWk0ei1pSlk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fdf5d3f93897f08aaec526e2",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T12:11:00+00:00",
+      "last_update": "2026-12-20T12:11:00+00:00",
+      "event": "King Charles plans strict action if Meghan proceeds with memoir",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "been",
+        "careful",
+        "charles",
+        "claimed",
+        "deprive",
+        "duchess",
+        "forward",
+        "going",
+        "has",
+        "have",
+        "her",
+        "king",
+        "make",
+        "making",
+        "markle",
+        "meghan",
+        "memoir",
+        "money",
+        "move",
+        "palace",
+        "peace",
+        "perks",
+        "plans",
+        "proceeds",
+        "ready",
+        "royal",
+        "rumours",
+        "set",
+        "she",
+        "steps",
+        "strict",
+        "sussex",
+        "take",
+        "that",
+        "the",
+        "there",
+        "this",
+        "way",
+        "which",
+        "will",
+        "with"
+      ],
+      "source_excerpt": "Meghan Markle has to take careful steps going forward as the Palace is ready to take strict action, which will deprive her of royal perks. There have been rumours that the Duchess of Sussex is set to make a money-making move: a peace memoir. It has been claimed that in this way she...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695844-king-charles-plans-strict-action-if-meghan-proceeds-with-memoir",
+          "published_at": "2026-12-20T12:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695844-king-charles-plans-strict-action-if-meghan-proceeds-with-memoir",
+        "publisher_url": "https://www.geo.tv/latest/695844-king-charles-plans-strict-action-if-meghan-proceeds-with-memoir",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7b389988645ae749e8d0d81",
+      "remembered_at": "2026-12-20T12:15:00.177577+00:00",
+      "event_date": "2026-12-20T11:47:00+00:00",
+      "last_update": "2026-12-20T11:47:00+00:00",
+      "event": "Andrew Mountbatten-Windsor receives surprise from King ahead of Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "andrew",
+        "annual",
+        "around",
+        "away",
+        "christmas",
+        "disgraced",
+        "farm",
+        "former",
+        "from",
+        "gathering",
+        "his",
+        "house",
+        "invited",
+        "just",
+        "king",
+        "marsh",
+        "miles",
+        "mountbatten",
+        "norfolk",
+        "not",
+        "property",
+        "receives",
+        "royal",
+        "sandringham",
+        "surprise",
+        "the",
+        "two",
+        "will",
+        "windsor"
+      ],
+      "source_excerpt": "Andrew Mountbatten-Windsor receives surprise from King ahead of Christmas Andrew Mountbatten-Windsor will be just be around two miles away in his Marsh Farm house from the annual royal gathering at Sandringham House on the Norfolk property. The disgraced former royal is not invited...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695840-andrew-mountbatten-windsor-receives-surprise-from-king-ahead-of-christmas",
+          "published_at": "2026-12-20T11:47:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695840-andrew-mountbatten-windsor-receives-surprise-from-king-ahead-of-christmas",
+        "publisher_url": "https://www.geo.tv/latest/695840-andrew-mountbatten-windsor-receives-surprise-from-king-ahead-of-christmas",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T06:13:57.494647+00:00"
+  "updated_at": "2026-12-20T12:15:00.177577+00:00"
 }

@@ -1,17 +1,15 @@
-# News Hub report - Sun 20 Dec, 11:13 AM PKT
+# News Hub report - Sun 20 Dec, 05:15 PM PKT
 
 ## Collection
-- New items this run: 130 | items in rolling pool: 253
-- Unique story clusters: 221 (duplicates merged: 32)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 4
-- Items per outlet: The Express Tribune 20, Dawn Pakistan 17, samaa tv 11, Dawn Latest 9, Geo News 9, ARY News 9, Al Jazeera 8, Dunya News 7, Dawn 6, Howl.link 6, The News International 4, Bol News 3
+- New items this run: 133 | items in rolling pool: 213
+- Unique story clusters: 194 (duplicates merged: 19)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 5
+- Items per outlet: Geo News 14, Dunya News 13, Al Jazeera 13, samaa tv 9, The Express Tribune 9, Dawn 8, Profit by Pakistan Today 8, The News International 6, Bol News 6, ProPakistani 6, Jang Urdu 5, Wired 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLISHMENT FACES ANOTHER DEFEAT? | https://www.youtube.com/watch?v=HFmd7cm5gYo
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,21 +25,21 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
+- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: The Nation | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Khyber Pakhtunkhwa Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: BBC India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 18 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -179,35 +177,26 @@
 - [published] normal | AI Could End Private Messaging In Two Years, Warns Signal Chief | Sat 19 Dec, 05:40 AM PKT
 - [published] normal | Government tables bill in Senate to establish Islamabad Capital Territ | Sat 19 Dec, 10:43 AM PKT
 - [published] normal | Dar meets Saudi, British, and French FMs in Berlin to boost ties | Sat 19 Dec, 04:00 PM PKT
-- [queued] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
+- [published] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
 - [queued] promo | [YouTube] BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF  | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
 - [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [published] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
-- [queued] normal | Pakistan dispatches 100 tonnes of emergency relief to cyclone-hit Mald | Sun 20 Dec, 06:20 AM PKT
-- [queued] normal | Bilawal vows to fiercely resist alleged conspiracies aimed at dividing | Sun 20 Dec, 06:30 AM PKT
-- [queued] normal | Pakistan and Saudi Arabia reaffirm strategic partnership and enduring  | Sun 20 Dec, 06:40 AM PKT
-- [queued] normal | China halts Dune screening following controversy over Dalai Lama costu | Sun 20 Dec, 06:50 AM PKT
-- [queued] normal | Juventus dominate Roma 3-0 while Milan stumble against Como in Serie A | Sun 20 Dec, 07:00 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
 
 ## Publishing this run
-- Published 'State's writ matters more than political power, Tariq Fazal declares'.
+- Published '[YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNMENT LAW EXPOSED'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 0 | output tokens: 0
-- Errors: 5
+- Calls: 6 | prompt tokens: 7293 | output tokens: 4122
+- Errors: 6
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message"
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 180 column 5 (char 8783)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
