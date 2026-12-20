@@ -1,15 +1,14 @@
-# News Hub report - Sun 20 Dec, 05:15 PM PKT
+# News Hub report - Sun 20 Dec, 10:25 PM PKT
 
 ## Collection
-- New items this run: 133 | items in rolling pool: 213
-- Unique story clusters: 194 (duplicates merged: 19)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 5
-- Items per outlet: Geo News 14, Dunya News 13, Al Jazeera 13, samaa tv 9, The Express Tribune 9, Dawn 8, Profit by Pakistan Today 8, The News International 6, Bol News 6, ProPakistani 6, Jang Urdu 5, Wired 5
+- New items this run: 122 | items in rolling pool: 227
+- Unique story clusters: 208 (duplicates merged: 19)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 2
+- Items per outlet: Al Jazeera 16, Engadget 15, Bol News 14, The Express Tribune 12, ARY News 9, Pakistan Today 8, samaa tv 6, Jang Urdu 6, Dawn 4, The News International 4, ARYnews.tv 3, BBC World 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLISHMENT FACES ANOTHER DEFEAT? | https://www.youtube.com/watch?v=HFmd7cm5gYo
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,21 +24,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Khyber Pakhtunkhwa Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: BBC India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 18 items
+### Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Mayor  [NORMAL]
+- Poster: عظمیٰ بخاری کی سندھ کے بلدیاتی نظام پر تنقید، کراچی کے میئر کو آڑے ہاتھوں لیا / Azma Bukhari Slams Sindh's LG System | category politics
+- Alternative headline: Punjab Minister Azma Bukhari Criticises Sindh LG System and PPP
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor
+- Supporting coverage: ARY News
+- Keywords: Azma Bukhari, Sindh local government, Sharjeel Memon, Punjab government, PML-N, PPP | hashtags: #AzmaBukhari #SindhGovt #PunjabGovt #Karachi #LocalElections
+- Scheduled: Sun 20 Dec, 10:25 PM PKT
+- Caption:
+```
+Punjab Information Minister Azma Bukhari has lashed out at Sindh's local government system, questioning PPP's policies and targeting the Karachi mayor.
+
+Punjab Information Minister Azma Bukhari responded to Sindh Information Minister Sharjeel Inam Memon, stating that Punjab was fully prepared for local government polls. She pointed out that the Federal Constitutional Court suspended the election schedule and questioned whether the PPP in Sindh and Punjab operate under separate policies, claiming the party's vote bank in Punjab has drastically reduced.
+
+پنجاب کی اطلاعات کی وزیر عظمیٰ بخاری نے سندھ کے وزیر اطلاعات شرجیل انعام میمن کے بیان پر جواب دیتے ہوئے کہا ہے کہ پنجاب حکومت بلدیاتی انتخابات کے لیے مکمل تیار تھی۔ انہوں نے کہا کہ وفاقی آئینی عدالت نے بلدیاتی انتخاب کا شیڈول معطل کیا، اور سوال کیا کہ کیا پیپلز پارٹی سندھ اور پنجاب میں الگ پالیسیاں رکھتی ہے؟ انہوں نے دعویٰ کیا کہ پنجاب میں پیپلز پارٹی کا ووٹ بینک چوتھے یا پانچویں نمبر پر آچکا ہے۔
+
+First reported by ARY News.
+
+#AzmaBukhari #SindhGovt #PunjabGovt #Karachi #LocalElections
+```
+
+### Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four Nationals  [NORMAL]
+- Poster: ایران میں دہشتگردانہ حملہ، چار پاکستانی جاں بحق / Four Pakistanis Killed in Iran Attack | category security
+- Alternative headline: Four Pakistanis Killed in Sistan-Baluchistan Attack: Foreign Office
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5
+- Supporting coverage: Reuters, The Express Tribune, Dawn, Dawn Latest, samaa tv
+- Keywords: Foreign Office, Sistan-Baluchistan, Pakistanis killed in Iran, attack in Iran, FO condemnation | hashtags: #ForeignOffice #Pakistan #Iran #SistanBaluchistan
+- Scheduled: Sun 20 Dec, 10:35 PM PKT
+- Caption:
+```
+The Foreign Office has strongly condemned a cowardly attack in Iran's Sistan-Baluchistan province that resulted in the deaths of four Pakistani nationals.
+
+The Foreign Office has strongly condemned a deadly attack in Iran's Sistan-Baluchistan province which left four Pakistani nationals dead and two others injured. Authorities expressed deep grief over the incident and demanded swift accountability for the perpetrators behind the violence.
+
+دفتر خارجہ نے ایران کے صوبے سیستان بلوچستان میں ایک بزدلانہ حملے کی شدید مذمت کی ہے جس کے نتیجے میں چار پاکستانی شہری جاں بحق اور دو زخمی ہو گئے۔ حکام نے اس واقعے پر گہرے دکھ کا اظہار کیا ہے۔
+
+First reported by The Express Tribune; also reported by Dawn and Samaa TV.
+
+#ForeignOffice #Pakistan #Iran #SistanBaluchistan
+```
+
+### Prime Minister Shehbaz Sharif Begins Two-Day Official Visit to Oman  [NORMAL]
+- Poster: وزیراعظم شہباز شریف دو روزہ دورے پر عمان روانہ / PM Shehbaz Begins Oman Visit | category politics
+- Alternative headline: PM Shehbaz to Embark on Oman Visit to Strengthen Bilateral Ties
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5
+- Supporting coverage: The Express Tribune, Bol News
+- Keywords: Shehbaz Sharif, Oman visit, Pakistan Oman relations, prime minister, bilateral ties | hashtags: #ShehbazSharif #Oman #PakistanOman #ForeignPolicy
+- Scheduled: Sun 20 Dec, 10:45 PM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif has embarked on a two-day official visit to Oman aimed at strengthening bilateral relations and economic cooperation.
+
+Prime Minister Shehbaz Sharif has started a two-day visit to Oman. The diplomatic trip is focused on enhancing bilateral cooperation, boosting trade ties, and exploring new avenues of partnership between Pakistan and Oman in key sectors.
+
+وزیراعظم شہباز شریف دو روزہ سرکاری دورے پر عمان روانہ ہو گئے ہیں۔ اس دورے کا مقصد دونوں ممالک کے درمیان دوطرفہ تعلقات کو مستحکم کرنا، تجارتی تعاون بڑھانا اور اہم شعبوں میں شراکت داری کے نئے مواقع تلاش کرنا ہے۔
+
+First reported by The Express Tribune; also reported by Bol News.
+
+#ShehbazSharif #Oman #PakistanOman #ForeignPolicy
+```
+
+### England Crush South Africa by 218 Runs to Take 1-0 Series Lead  [NORMAL]
+- Poster: پہلا ٹیسٹ: انگلینڈ نے جنوبی افریقہ کو 218 رنز سے شکست دیدی / England Crush South Africa in First Test | category sports
+- Alternative headline: England Beat South Africa Comfortably in First Test Match
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5
+- Supporting coverage: Al Jazeera, The Express Tribune
+- Keywords: England vs South Africa, first Test, cricket match, Test series, England win | hashtags: #ENGvSA #TestCricket #EnglandCricket #SouthAfrica
+- Scheduled: Sun 20 Dec, 10:55 PM PKT
+- Caption:
+```
+England dominated South Africa in the first Test, clinching a massive 218-run victory to take a 1-0 lead in the series.
+
+England secured a comprehensive 218-run victory against South Africa in the first Test match. The stellar performance allowed the visiting side to take a decisive 1-0 lead in the ongoing series, showcasing strong bowling and batting displays.
+
+انگلینڈ نے پہلے ٹیسٹ میچ میں جنوبی افریقہ کو 218 رنز کے بڑے مارجن سے شکست دے دی۔ اس شاندار فتح کے ساتھ ہی انگلینڈ نے سیریز میں 1-0 کی برتری حاصل کر لی ہے۔
+
+First reported by The Express Tribune; also reported by Al Jazeera.
+
+#ENGvSA #TestCricket #EnglandCricket #SouthAfrica
+```
+
+### 'Avengers: Doomsday' Smashes Box Office Records With $370 Million Debut  [NORMAL]
+- Poster: 'ایوینجرز: ڈومز ڈے' نے باکس آفس پر 370 ملین ڈالر کے ساتھ ریکارڈ قائم کر دیا / Avengers: Doomsday Sets Box Office Record | category other
+- Alternative headline: 'Avengers: Doomsday' Sets New Box Office Opening Record With $370 Million
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5
+- Supporting coverage: The Express Tribune, Bol News
+- Keywords: Avengers Doomsday, box office opening, 370 million debut, movie record, Marvel film | hashtags: #AvengersDoomsday #BoxOffice #Marvel #Cinema
+- Scheduled: Sun 20 Dec, 11:05 PM PKT
+- Caption:
+```
+'Avengers: Doomsday' has shattered global box office records, raking in an unprecedented $370 million during its opening weekend debut.
+
+'Avengers: Doomsday' has set an all-time box office opening record, pulling in a massive $370 million debut worldwide. The highly anticipated film surpassed expectations, delivering one of the biggest opening weekends in cinematic history.
+
+'ایوینجرز: ڈومز ڈے' نے باکس آفس پر تاریخ رقم کرتے ہوئے اپنے پہلے ہفتے کے دوران 370 ملین ڈالر کی ریکارڈ کمائی کی ہے۔ اس فلم نے دنیا بھر میں شاندار بزنس کر کے نئے ریکارڈز قائم کیے ہیں۔
+
+First reported by The Express Tribune; also reported by Bol News.
+
+#AvengersDoomsday #BoxOffice #Marvel #Cinema
+```
+
+### Punjab Official Suspended Over Alleged Misuse of Pera Vehicle  [NORMAL]
+- Poster: پیرہ گاڑی کے مبینہ غلط استعمال پر پنجاب کا ایک اور افسر معطل / Punjab Official Suspended Over Vehicle Misuse | category crime
+- Alternative headline: Official Suspended Over Alleged Misuse of Pera Vehicle in Punjab
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Punjab official suspended, misuse of vehicle, Pera vehicle, official suspended, punjab government | hashtags: #Punjab #Suspension #GoodGovernance #DawnNews
+- Scheduled: Sun 20 Dec, 11:15 PM PKT
+- Caption:
+```
+A Punjab government official has been suspended from service following allegations of misusing a Pera department vehicle.
+
+A government official in Punjab has faced suspension over the alleged misuse of a Pera vehicle. Authorities took strict notice of the unauthorized use of official transport, leading to the immediate disciplinary action.
+
+پیرہ کے محکمے کی گاڑی کا مبینہ غلط استعمال کرنے پر پنجاب میں ایک سرکاری افسر کو معطل کر دیا گیا ہے۔ حکام نے سرکاری وسائل کے غلط استعمال پر سخت نوٹس لیتے ہوئے یہ کارروائی کی ہے۔
+
+First reported by Dawn.
+
+#Punjab #Suspension #GoodGovernance #DawnNews
+```
+
+- Indian outlets blocked this run: 12 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 6 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -184,19 +324,22 @@
 - [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [published] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
+- [published] normal | Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Ma | Sun 20 Dec, 10:25 PM PKT
+- [queued] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
+- [queued] normal | Prime Minister Shehbaz Sharif Begins Two-Day Official Visit to Oman | Sun 20 Dec, 10:45 PM PKT
+- [queued] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
+- [queued] normal | 'Avengers: Doomsday' Smashes Box Office Records With $370 Million Debu | Sun 20 Dec, 11:05 PM PKT
+- [queued] normal | Punjab Official Suspended Over Alleged Misuse of Pera Vehicle | Sun 20 Dec, 11:15 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNMENT LAW EXPOSED'.
+- Published 'Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Mayor'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7293 | output tokens: 4122
-- Errors: 6
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 4 | prompt tokens: 17742 | output tokens: 6856
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 180 column 5 (char 8783)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 174 column 7 (char 7350)

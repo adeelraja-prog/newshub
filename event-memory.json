@@ -289256,7 +289256,1429 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3def871d43565b4b54efc3b9",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:47:30+00:00",
+      "last_update": "2026-12-20T17:05:41+00:00",
+      "event": "FO condemns 'cowardly' attack in Iran's Sistan-Baluchistan province that killed four Pakistanis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "baluchistan",
+        "condemns",
+        "cowardly",
+        "express",
+        "four",
+        "iran",
+        "killed",
+        "pakistanis",
+        "province",
+        "sistan",
+        "that",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "FO condemns 'cowardly' attack in Iran's Sistan-Baluchistan province that killed four Pakistanis The Express Tribune",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+          "published_at": "2026-12-20T15:47:30+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5",
+          "published_at": "2026-12-20T16:04:07+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpLZDYyRlZxcGNkaUF6WDhYQVY3LUdiNzl3QmN2NHI5eG1pVHpmZUw4elNYckVaeHBERE5rM3ZmNjZJdGVMZ1B2TkNDTnVkRm1WZk9EV1RMSkVfZEtDWDI2YzNZcFMwYWpwNThlcVdMSVBqVFAwXzVNX0hIVk1pdXFWQ1YwM3VZVklKeWhEVkZ3Q2laN1dKanJFNVZqekdVYWNLMkpHbw?oc=5",
+          "published_at": "2026-12-20T16:13:31+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+          "published_at": "2026-12-20T16:42:40+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdm9GYUQwVU9XRmZ6MGk0d2ZnMEg2Z2JTQmt6OUJDTkt4cFJBRHM4Sk00dmlrOXJ1MFYtNk01cDBIZUZwU3JqdjZWd0xDeXFrczhoS0htRnEzU2Q2M2ZjUmlObjNZajBGdmxSb2ZuLVpJYTZLSnNYVnJteWhULTdKSXZJUmlUVUdPa3A2MS0wRGVlcGs2VHZ2RWM3dldObGxIZUkwaW1hNkc?oc=5",
+          "published_at": "2026-12-20T17:05:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0dc84af2cccd11d9178a03e1",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:58:13+00:00",
+      "last_update": "2026-12-20T16:07:07+00:00",
+      "event": "PM Shehbaz to embark on two-day Oman visit to strengthen bilateral ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilateral",
+        "day",
+        "embark",
+        "express",
+        "oman",
+        "shehbaz",
+        "strengthen",
+        "the",
+        "ties",
+        "tribune",
+        "two",
+        "visit"
+      ],
+      "source_excerpt": "PM Shehbaz to embark on two-day Oman visit to strengthen bilateral ties The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5",
+          "published_at": "2026-12-20T15:58:13+00:00"
+        },
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlN3UmstOUZjYUZwMlA4Qld3LVZHa1VuTlB3Q3ZZVnBWUW8xWWUtRkdhUXU0M1FGVDJRLVlfZFpsbmRIMF84SDdLNnJkUEp0WHFDcmtzTjNnY3JtenB4dXZGQTU2ZjRtMUFZRWRGN1BpT0VxVDBOdVp1dklFTGhVZXJLTzhLMHRPRmRoZDJtV3hyb0g4UmNiTFFqdF9QT04xNnJV?oc=5",
+          "published_at": "2026-12-20T16:07:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "180ad103b6891cdce360ebcf",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:38:12+00:00",
+      "last_update": "2026-12-20T16:19:49+00:00",
+      "event": "England crush South Africa comfortably",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "comfortably",
+        "crush",
+        "england",
+        "express",
+        "south",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "England crush South Africa comfortably The Express Tribune",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+          "published_at": "2026-12-20T15:38:12+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5",
+          "published_at": "2026-12-20T16:19:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d8ef834985d74ba395cf9c33",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T11:03:42+00:00",
+      "last_update": "2026-12-20T16:26:35+00:00",
+      "event": "‘Avengers: Doomsday’ sets new box office opening record with $370 million debut",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "370",
+        "avengers",
+        "box",
+        "debut",
+        "doomsday",
+        "express",
+        "million",
+        "new",
+        "office",
+        "opening",
+        "record",
+        "sets",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "‘Avengers: Doomsday’ sets new box office opening record with $370 million debut The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5",
+          "published_at": "2026-12-20T11:03:42+00:00"
+        },
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmRUTTJuSU1aTkF5amdrbWN2TFp1aVFjQW1vNGhBTkpvRTZjejZJR2Y0eFRDNFpweUQ5V0Z0aVEzMWM3Y3ZENGVHa2ktVFFoaS1HQVpiQWN5UWV0RF9hbklaTDZpSnBwVTI1VzljWlhaQkpXNEFMNzgzUVVSWVZUb3lIUFM0ekhTRElCMGxpb0RsWTFtYW9nbjMzTFdMLTNM?oc=5",
+          "published_at": "2026-12-20T16:26:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2a4d6f66213a06539de18b7",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T14:54:02+00:00",
+      "last_update": "2026-12-20T16:49:13+00:00",
+      "event": "Official suspended over alleged misuse of Pera vehicle",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "dawn",
+        "misuse",
+        "official",
+        "over",
+        "pera",
+        "suspended",
+        "vehicle"
+      ],
+      "source_excerpt": "Official suspended over alleged misuse of Pera vehicle Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5",
+          "published_at": "2026-12-20T14:54:02+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052587/punjab-official-suspended-over-alleged-misuse-of-pera-vehicle",
+          "published_at": "2026-12-20T16:49:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "03fe0b19c1da5a91908dcade",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:32:39+00:00",
+      "last_update": "2026-12-20T16:32:39+00:00",
+      "event": "Glacier slide traps tourists in Swat's Mahodand area",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "area",
+        "arynews",
+        "glacier",
+        "mahodand",
+        "slide",
+        "swat",
+        "tourists",
+        "traps"
+      ],
+      "source_excerpt": "Glacier slide traps tourists in Swat's Mahodand area ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6R0FDVjNwY1BqZnU5NkxrelJ3NXdEQzBQN1B6YXE3LTdVTXRhaGVNeXc1V2FMMGFWS1g2Wi1GVVpSM0JIdUluQjM1RTdpQ21uV041Z3NpZDJETXdDTlJrbk5IZGJYUFJ1TGVGZVk1VWl1anhKWFFncEZ3?oc=5",
+          "published_at": "2026-12-20T16:32:39+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/glacier-slide-traps-tourists-in-swats-mahodand-area",
+          "published_at": "2026-12-20T16:32:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6R0FDVjNwY1BqZnU5NkxrelJ3NXdEQzBQN1B6YXE3LTdVTXRhaGVNeXc1V2FMMGFWS1g2Wi1GVVpSM0JIdUluQjM1RTdpQ21uV041Z3NpZDJETXdDTlJrbk5IZGJYUFJ1TGVGZVk1VWl1anhKWFFncEZ3?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c482d1ffc66cabda31a5291",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:30:47+00:00",
+      "last_update": "2026-12-20T16:30:47+00:00",
+      "event": "Karachi’s Landhi mystery solved as mother confesses to killing two children",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "children",
+        "confesses",
+        "karachi",
+        "killing",
+        "landhi",
+        "mother",
+        "mystery",
+        "solved",
+        "two"
+      ],
+      "source_excerpt": "Karachi’s Landhi mystery solved as mother confesses to killing two children",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachis-landhi-mystery-solved-as-mother-confesses-to-killing-two-children",
+          "published_at": "2026-12-20T16:30:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachis-landhi-mystery-solved-as-mother-confesses-to-killing-two-children",
+        "publisher_url": "https://arynews.tv/karachis-landhi-mystery-solved-as-mother-confesses-to-killing-two-children",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4431829917c93f472d5cf0a5",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:02:45+00:00",
+      "last_update": "2026-12-20T16:02:45+00:00",
+      "event": "PSMA North Zone announces shutdown of Punjab sugar mills from tomorrow",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "from",
+        "mills",
+        "north",
+        "psma",
+        "punjab",
+        "shutdown",
+        "sugar",
+        "tomorrow",
+        "zone"
+      ],
+      "source_excerpt": "PSMA North Zone announces shutdown of Punjab sugar mills from tomorrow",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/psma-north-zone-announces-shutdown-of-punjab-sugar-mills-from-tomorrow",
+          "published_at": "2026-12-20T16:02:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/psma-north-zone-announces-shutdown-of-punjab-sugar-mills-from-tomorrow",
+        "publisher_url": "https://arynews.tv/psma-north-zone-announces-shutdown-of-punjab-sugar-mills-from-tomorrow",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f07d90fc27712ef78aecf21",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:49:34+00:00",
+      "last_update": "2026-12-20T15:49:34+00:00",
+      "event": "PM orders uninterrupted gas supply in cold areas of Balochistan from 6am to 11pm",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "11pm",
+        "6am",
+        "areas",
+        "balochistan",
+        "cold",
+        "from",
+        "gas",
+        "orders",
+        "supply",
+        "uninterrupted"
+      ],
+      "source_excerpt": "PM orders uninterrupted gas supply in cold areas of Balochistan from 6am to 11pm",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pm-orders-uninterrupted-gas-supply-in-cold-areas-of-balochistan-from-6am-to-11pm",
+          "published_at": "2026-12-20T15:49:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pm-orders-uninterrupted-gas-supply-in-cold-areas-of-balochistan-from-6am-to-11pm",
+        "publisher_url": "https://arynews.tv/pm-orders-uninterrupted-gas-supply-in-cold-areas-of-balochistan-from-6am-to-11pm",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "97141102b34a431126cfae04",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:40:43+00:00",
+      "last_update": "2026-12-20T15:40:43+00:00",
+      "event": "Azma Bukhari criticises Sindh’s local government system, takes swipe at Karachi mayor",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azma",
+        "bukhari",
+        "criticises",
+        "government",
+        "karachi",
+        "local",
+        "mayor",
+        "sindh",
+        "swipe",
+        "system",
+        "takes"
+      ],
+      "source_excerpt": "Azma Bukhari criticises Sindh’s local government system, takes swipe at Karachi mayor",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor",
+          "published_at": "2026-12-20T15:40:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor",
+        "publisher_url": "https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a856f83289f4fc715779e8b5",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:15:06+00:00",
+      "last_update": "2026-12-20T15:15:06+00:00",
+      "event": "Kite string kills six-year-old Boy in Karachi’s Gulshan-e-Maymar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boy",
+        "gulshan",
+        "karachi",
+        "kills",
+        "kite",
+        "maymar",
+        "old",
+        "six",
+        "string",
+        "year"
+      ],
+      "source_excerpt": "Kite string kills six-year-old Boy in Karachi’s Gulshan-e-Maymar",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kite-string-kills-six-year-old-boy-in-karachis-gulshan-e-maymar",
+          "published_at": "2026-12-20T15:15:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kite-string-kills-six-year-old-boy-in-karachis-gulshan-e-maymar",
+        "publisher_url": "https://arynews.tv/kite-string-kills-six-year-old-boy-in-karachis-gulshan-e-maymar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4d8205602baf40788d1fd5fe",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T14:51:40+00:00",
+      "last_update": "2026-12-20T14:51:40+00:00",
+      "event": "Only Zardari capable of uniting Pakistan, says Sharjeel Memon",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capable",
+        "memon",
+        "only",
+        "pakistan",
+        "samaa",
+        "says",
+        "sharjeel",
+        "uniting",
+        "zardari"
+      ],
+      "source_excerpt": "Only Zardari capable of uniting Pakistan, says Sharjeel Memon samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmdlM3l5S2huc3FNeENiY1RfazVza2haaUhrU1NYSVJmdHJ5VDhVX3hGNnpyeWg1dlE1MV9HWXFNV1hlSHNHVVFJZi1BcW03aXJPeHJHRUVWQm92Z3hsV0xIN0VUaGZzdXFuMlRkaFdEVUxtYS1OUTV2YTVISC0wTmVBSWhheV9WR05yb2Q3S0ZDdHZEdWFDMVFXWmZvOFE2TFA2OTZ0QzM4Zw?oc=5",
+          "published_at": "2026-12-20T14:51:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmdlM3l5S2huc3FNeENiY1RfazVza2haaUhrU1NYSVJmdHJ5VDhVX3hGNnpyeWg1dlE1MV9HWXFNV1hlSHNHVVFJZi1BcW03aXJPeHJHRUVWQm92Z3hsV0xIN0VUaGZzdXFuMlRkaFdEVUxtYS1OUTV2YTVISC0wTmVBSWhheV9WR05yb2Q3S0ZDdHZEdWFDMVFXWmZvOFE2TFA2OTZ0QzM4Zw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "96013b730ed28ef2366d68fd",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:40:43+00:00",
+      "last_update": "2026-12-20T15:40:43+00:00",
+      "event": "Saad Rafique calls for empowered local govts across provinces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "calls",
+        "empowered",
+        "for",
+        "govts",
+        "local",
+        "provinces",
+        "rafique",
+        "saad",
+        "samaa"
+      ],
+      "source_excerpt": "Saad Rafique calls for empowered local govts across provinces samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmk5Vlp5bFg4TXNZWVVkQWhNNmZsVHlJMHEzUU13UGRYZFQxZWYxa0FHb0xncEI1bFFJd0JzbWt1NGFBNGZPWThOZHNuN0ZpbGY3SndaWWdsaUpiYnVQRUxMbjREa04ydHdSclNWeVd3QmxHRkVrMUdDbkJwUHZWR3NwcjdRM2dvcnhqdXRvQVBkQVJrSVJWMWxmcDZ4WDBicmhpMnlwamk3WE0?oc=5",
+          "published_at": "2026-12-20T15:40:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmk5Vlp5bFg4TXNZWVVkQWhNNmZsVHlJMHEzUU13UGRYZFQxZWYxa0FHb0xncEI1bFFJd0JzbWt1NGFBNGZPWThOZHNuN0ZpbGY3SndaWWdsaUpiYnVQRUxMbjREa04ydHdSclNWeVd3QmxHRkVrMUdDbkJwUHZWR3NwcjdRM2dvcnhqdXRvQVBkQVJrSVJWMWxmcDZ4WDBicmhpMnlwamk3WE0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a43d6c0c7ef239d627262969",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:04:00+00:00",
+      "last_update": "2026-12-20T16:04:00+00:00",
+      "event": "'Avengers: Secret Wars': What comes next for the MCU?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avengers",
+        "comes",
+        "for",
+        "international",
+        "mcu",
+        "news",
+        "next",
+        "secret",
+        "the",
+        "wars",
+        "what"
+      ],
+      "source_excerpt": "'Avengers: Secret Wars': What comes next for the MCU? The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0tjQ3ltVEJtdGhEbFJ1cC1Odm0yTFExdzVUNDhGc0hzczc5dTFLLU5pMm9CWlFyOG0zSWlJamE2aVRlTktGRnRTc2RDY2VUR2VnWHF1SEtKVktIc2NOOXl5R0Nab1ZmRjUxSGRvcnZsc0JpTUpUTkpyczdIMWFKa3FSc3ZGUUg0VmlIMmtKS1LSAZABQVVfeXFMTW9LY0N5bVRCbXRoRGxSdXAtTnZtMkxRMXc1VDQ4RnNIc3M3OXUxSy1OaTJvQlpRcjhtM0lpSWphNmlUZU5LRkZ0U3NkQ2NlVEdlZ1hxdUhLSlZLSHNjTjl5eUdDWm9WZkY1MUhkb3J2bHNCaU1KVE5KcnM3SDFhSmtxUnN2RlFINFZpSDJrSktS?oc=5",
+          "published_at": "2026-12-20T16:04:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0tjQ3ltVEJtdGhEbFJ1cC1Odm0yTFExdzVUNDhGc0hzczc5dTFLLU5pMm9CWlFyOG0zSWlJamE2aVRlTktGRnRTc2RDY2VUR2VnWHF1SEtKVktIc2NOOXl5R0Nab1ZmRjUxSGRvcnZsc0JpTUpUTkpyczdIMWFKa3FSc3ZGUUg0VmlIMmtKS1LSAZABQVVfeXFMTW9LY0N5bVRCbXRoRGxSdXAtTnZtMkxRMXc1VDQ4RnNIc3M3OXUxSy1OaTJvQlpRcjhtM0lpSWphNmlUZU5LRkZ0U3NkQ2NlVEdlZ1hxdUhLSlZLSHNjTjl5eUdDWm9WZkY1MUhkb3J2bHNCaU1KVE5KcnM3SDFhSmtxUnN2RlFINFZpSDJrSktS?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "569278eac7894e1f92e559ff",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:06:00+00:00",
+      "last_update": "2026-12-20T16:06:00+00:00",
+      "event": "Eamonn Holmes private proposal to beau Katie comes to light post demise",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beau",
+        "comes",
+        "demise",
+        "eamonn",
+        "holmes",
+        "international",
+        "katie",
+        "light",
+        "news",
+        "post",
+        "private",
+        "proposal",
+        "the"
+      ],
+      "source_excerpt": "Eamonn Holmes private proposal to beau Katie comes to light post demise The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTM1U2NqcG5WNFF0Y1lKXzZ2cjR5VlFwMVlXWUotODFjV0ZMajFZZFN4SFhGcTFBQ2tES1JpSTlzN3VSRmpsaUhYUUM5djctdDFXUVU3Q3ZDMmd1b2pvZGxsMWwzWDVvazdoeWNoSWNKeVU5eVVsMmlvN3FXNkFrdVRMLWppb21YRDdOV3FIazh2bjZTMlg1YUlHcWp5dW5RNkJWalQ3RDVEUTJfMnZr0gGvAUFVX3lxTE9xMzVTY2pwblY0UXRjWUpfNnZyNHlWUXAxWVdZSi04MWNXRkxqMVlkU3hIWEZxMUFDa0RLUmlJOXM3dVJGamxpSFhRQzl2Ny10MVdRVTdDdkMyZ3Vvam9kbGwxbDNYNW9rN2h5Y2hJY0p5VTl5VWwyaW83cVc2QWt1VEwtamlvbVhEN05XcUhrOHZuNlMyWDVhSUdxanl1blE2QlZqVDdENURRMl8ydms?oc=5",
+          "published_at": "2026-12-20T16:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTM1U2NqcG5WNFF0Y1lKXzZ2cjR5VlFwMVlXWUotODFjV0ZMajFZZFN4SFhGcTFBQ2tES1JpSTlzN3VSRmpsaUhYUUM5djctdDFXUVU3Q3ZDMmd1b2pvZGxsMWwzWDVvazdoeWNoSWNKeVU5eVVsMmlvN3FXNkFrdVRMLWppb21YRDdOV3FIazh2bjZTMlg1YUlHcWp5dW5RNkJWalQ3RDVEUTJfMnZr0gGvAUFVX3lxTE9xMzVTY2pwblY0UXRjWUpfNnZyNHlWUXAxWVdZSi04MWNXRkxqMVlkU3hIWEZxMUFDa0RLUmlJOXM3dVJGamxpSFhRQzl2Ny10MVdRVTdDdkMyZ3Vvam9kbGwxbDNYNW9rN2h5Y2hJY0p5VTl5VWwyaW83cVc2QWt1VEwtamlvbVhEN05XcUhrOHZuNlMyWDVhSUdxanl1blE2QlZqVDdENURRMl8ydms?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15fa2694297162efca9b8e82",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:31:00+00:00",
+      "last_update": "2026-12-20T16:31:00+00:00",
+      "event": "Skydance announces 'Warcraft' television series with 'Fallout' producers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "fallout",
+        "international",
+        "news",
+        "producers",
+        "series",
+        "skydance",
+        "television",
+        "the",
+        "warcraft",
+        "with"
+      ],
+      "source_excerpt": "Skydance announces 'Warcraft' television series with 'Fallout' producers The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUnhiRlB6TktIV3hQeS1weFJhUksxQk1fNm1HYXl4dHlzRVFsQk9VS3JfSDM4Ry1TSnlmZm5BM1doN3huMFpxWkh4V2tsVGNDWXlxWlRzWG8weWdtV2dJd2RCUERBM09BUnNOWXlja3Rwb05scGJzelRlWnFhSUx5RTJfbUlVamNjXzk4TVViS1NzWjNLSVRRQlBhU3dyLVRIdEF0Q21MRU5vVHfSAasBQVVfeXFMTlJ4YkZQek5LSFd4UHktcHhSYVJLMUJNXzZtR2F5eHR5c0VRbEJPVUtyX0gzOEctU0p5ZmZuQTNXaDd4bjBacVpIeFdrbFRjQ1l5cVpUc1hvMHlnbVdnSXdkQlBEQTNPQVJzTll5Y2t0cG9ObHBic3pUZVpxYUlMeUUyX21JVWpjY185OE1VYktTc1ozS0lUUUJQYVN3ci1USHRBdENtTEVOb1R3?oc=5",
+          "published_at": "2026-12-20T16:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUnhiRlB6TktIV3hQeS1weFJhUksxQk1fNm1HYXl4dHlzRVFsQk9VS3JfSDM4Ry1TSnlmZm5BM1doN3huMFpxWkh4V2tsVGNDWXlxWlRzWG8weWdtV2dJd2RCUERBM09BUnNOWXlja3Rwb05scGJzelRlWnFhSUx5RTJfbUlVamNjXzk4TVViS1NzWjNLSVRRQlBhU3dyLVRIdEF0Q21MRU5vVHfSAasBQVVfeXFMTlJ4YkZQek5LSFd4UHktcHhSYVJLMUJNXzZtR2F5eHR5c0VRbEJPVUtyX0gzOEctU0p5ZmZuQTNXaDd4bjBacVpIeFdrbFRjQ1l5cVpUc1hvMHlnbVdnSXdkQlBEQTNPQVJzTll5Y2t0cG9ObHBic3pUZVpxYUlMeUUyX21JVWpjY185OE1VYktTc1ozS0lUUUJQYVN3ci1USHRBdENtTEVOb1R3?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2667db72caad79f6ffdf1c7",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T17:03:35+00:00",
+      "last_update": "2026-12-20T17:03:35+00:00",
+      "event": "Australia's Home Affairs hit by cyber attack on online services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "attack",
+        "australia",
+        "cyber",
+        "express",
+        "hit",
+        "home",
+        "online",
+        "services",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Australia's Home Affairs hit by cyber attack on online services The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdF9OcEdoMm9SaEFkRkJHLUpnMGZjT0lnellOc3g4bkJkMHFXc19GRi1XNFBwQjI5NTY3Ui1pOGxlV2tob1ZjUHROS1U2SUhReXZTNG9OZzB4VU5iejZoc1NmenZOa3o3Smd5Z3czcjdFLUlBYkJpZ2ZTbzVOSGJLRllGLVdZT0Z5eWx6NVljNkJlV2gtVGJRdm1Vdmd1UFNG0gGoAUFVX3lxTE96SHdJcC1rMG9fRkV2dUdYcXc2NDFPTFFjSkcxaVQ5VHBveDd6R1ZTSDlMME9VWDhENmJlRTQwRmxrMFVONENGUzNWT2R1dnd6eVREMHRWdS12Qm1IZzJmdllVX0lsSHNnWkdTLUl3VVdQV2I5QzlUckQ2NDJVV19uQmNlQzBKdDVFV0p0eXNVa2ltckpaVFQtSXBibmxrUzdDOWRQTHdPTw?oc=5",
+          "published_at": "2026-12-20T17:03:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdF9OcEdoMm9SaEFkRkJHLUpnMGZjT0lnellOc3g4bkJkMHFXc19GRi1XNFBwQjI5NTY3Ui1pOGxlV2tob1ZjUHROS1U2SUhReXZTNG9OZzB4VU5iejZoc1NmenZOa3o3Smd5Z3czcjdFLUlBYkJpZ2ZTbzVOSGJLRllGLVdZT0Z5eWx6NVljNkJlV2gtVGJRdm1Vdmd1UFNG0gGoAUFVX3lxTE96SHdJcC1rMG9fRkV2dUdYcXc2NDFPTFFjSkcxaVQ5VHBveDd6R1ZTSDlMME9VWDhENmJlRTQwRmxrMFVONENGUzNWT2R1dnd6eVREMHRWdS12Qm1IZzJmdllVX0lsSHNnWkdTLUl3VVdQV2I5QzlUckQ2NDJVV19uQmNlQzBKdDVFV0p0eXNVa2ltckpaVFQtSXBibmxrUzdDOWRQTHdPTw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "63bfae2b5e9642963dcce998",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:38:21+00:00",
+      "last_update": "2026-12-20T16:38:21+00:00",
+      "event": "OpenAI faces harsher demands from lenders, FT reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demands",
+        "express",
+        "faces",
+        "from",
+        "harsher",
+        "lenders",
+        "openai",
+        "reports",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "OpenAI faces harsher demands from lenders, FT reports The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHQ3Y0hzWnBlYUZDQ0FxVzJ0U3d3MVZYZTlhOGFBQS1yNXlrOG9tVlZHNzBnNFRfbDJKYWNHYUFySzFSMUZoYVZqVTBXZUFKX2tNeTdyQld0ckE4bDNGczZFLUM0MmpPYmdlR3ppZ3JLeUswYnU5UWNGMGdzbFBZU2o2alIzeXNSU0lua2ZlM2xsLW_SAZsBQVVfeXFMUDhRLWlKdDBxYk5CSUVxLWY0QnZlU0Ytd19tdzBUaXh5STNMTzNaUkxVNzMwS3B5akJxMzFxZTNYMjYxM1BORWx0WTgyMFRXVUtaWElEM1hyN1lNTjBTN1h0ODBwNlNrLUxETEo1c1lwNVE2ZEZuRm9SOHBiMXVQcXoxM0pGOENQWFdIVmw1WndTemlNaE9qZlctMVU?oc=5",
+          "published_at": "2026-12-20T16:38:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHQ3Y0hzWnBlYUZDQ0FxVzJ0U3d3MVZYZTlhOGFBQS1yNXlrOG9tVlZHNzBnNFRfbDJKYWNHYUFySzFSMUZoYVZqVTBXZUFKX2tNeTdyQld0ckE4bDNGczZFLUM0MmpPYmdlR3ppZ3JLeUswYnU5UWNGMGdzbFBZU2o2alIzeXNSU0lua2ZlM2xsLW_SAZsBQVVfeXFMUDhRLWlKdDBxYk5CSUVxLWY0QnZlU0Ytd19tdzBUaXh5STNMTzNaUkxVNzMwS3B5akJxMzFxZTNYMjYxM1BORWx0WTgyMFRXVUtaWElEM1hyN1lNTjBTN1h0ODBwNlNrLUxETEo1c1lwNVE2ZEZuRm9SOHBiMXVQcXoxM0pGOENQWFdIVmw1WndTemlNaE9qZlctMVU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d246e519e187b4b2659a6c52",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T17:06:54+00:00",
+      "last_update": "2026-12-20T17:06:54+00:00",
+      "event": "Vanity Fair writer forced to flee apartment after harassment over Taylor Swift exposé",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "apartment",
+        "expos",
+        "express",
+        "fair",
+        "flee",
+        "forced",
+        "harassment",
+        "over",
+        "swift",
+        "taylor",
+        "the",
+        "tribune",
+        "vanity",
+        "writer"
+      ],
+      "source_excerpt": "Vanity Fair writer forced to flee apartment after harassment over Taylor Swift exposé The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzJ2XzFCYTU3N25oLXp2VTUyN2x2TUQxZ3RfUnU1WFlFUFNvdDNJWnRDcXlOQkxiQUxseUpmSjRKcWdrSklKWEVDcU5NN3J2czBzS0hpYmFrdFUzYkZRTVlxLUd5THhBaWdHaVRvQ2ZLMXVJSGtpdTBsQ21HY3VuV283bFhCUVQ5TnJlbzNTT0tCdl9JZDkwaHQ1d2ppVEhheU1Uemg5RTJTTV9iOWxQanB1TTV6Y2RLbWg3b0U5Y9IBxwFBVV95cUxOREJ5TnNwaWJCSUJrZE53NTNGYWRELXhRYXE4X0I1MVJicVl3M0NUX20tX3Z5YXM4WnVyMzdsZTQ3UHZnU2otNGQ4N1hPVGZrTmZhc2RZeFdYcHJ4SldhUl9PclNhcTdFMk1icnFpbldOcXlwRHA5MGJSeF9aMVpUSGE0YWpGNEFzcnFvTl9Ga2xHVnFSVUZ3WUNQNDB3dGZkTzg5eXByUjVPN3FvTHNVbjRXVDlpQzZiS0ZKeFZwYnlTLWs4ZC1F?oc=5",
+          "published_at": "2026-12-20T17:06:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzJ2XzFCYTU3N25oLXp2VTUyN2x2TUQxZ3RfUnU1WFlFUFNvdDNJWnRDcXlOQkxiQUxseUpmSjRKcWdrSklKWEVDcU5NN3J2czBzS0hpYmFrdFUzYkZRTVlxLUd5THhBaWdHaVRvQ2ZLMXVJSGtpdTBsQ21HY3VuV283bFhCUVQ5TnJlbzNTT0tCdl9JZDkwaHQ1d2ppVEhheU1Uemg5RTJTTV9iOWxQanB1TTV6Y2RLbWg3b0U5Y9IBxwFBVV95cUxOREJ5TnNwaWJCSUJrZE53NTNGYWRELXhRYXE4X0I1MVJicVl3M0NUX20tX3Z5YXM4WnVyMzdsZTQ3UHZnU2otNGQ4N1hPVGZrTmZhc2RZeFdYcHJ4SldhUl9PclNhcTdFMk1icnFpbldOcXlwRHA5MGJSeF9aMVpUSGE0YWpGNEFzcnFvTl9Ga2xHVnFSVUZ3WUNQNDB3dGZkTzg5eXByUjVPN3FvTHNVbjRXVDlpQzZiS0ZKeFZwYnlTLWs4ZC1F?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "437f9a82b22f9b5cd9739d59",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:52:30+00:00",
+      "last_update": "2026-12-20T16:52:30+00:00",
+      "event": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "362",
+        "alphabet",
+        "billion",
+        "despite",
+        "european",
+        "express",
+        "ireland",
+        "million",
+        "outside",
+        "pays",
+        "sales",
+        "tax",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVVTd05rRXFsalF1RmUzNGIxUk1hQUlOTmVraC1SZHJnVldlNE5vbWQxV3BEWnpUeUNUVU0tbi1hOEFsTUE0Nm9UU2k5MF95c2dObTVRamdrdlpDYU5FX240cEtxRWhPeDhQQ2dMVWxFYnRBbUhkV09OanhiVmxWcnI3TTl2RXJ4NjBxVFQwaTdOb0RoZGZ1QlFJSXNPT210QUZjMTFYN2E0TEVwd1laMDdfMXhTUjlfUnNZdXd1QjBpR1BI0gHMAUFVX3lxTFBvQThUdHhmeGcwQnRxcGhlb1lNdnFDWjU5Um83b0F0TVd0emtxLTJEc1lTUWFkOWhINnVYUGIzM2FuRjItM0FOUjQ3elFlazhxeHNLWXJsbkdMYkxGNTVWZjZUcWlhLWc5cXRpcFI2dFlIOW9aR3M2WktJMDIxNlg5X1NacHFnTmp0WkZNR0ZGN3J0Y2hpSTBUSl9VMDAycTAxd2h5RElyRlg4ZEJqeUJQbFdjQlFaQ0FxUDRzcjlSZnE0emRmV0ZOMFBsWg?oc=5",
+          "published_at": "2026-12-20T16:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVVTd05rRXFsalF1RmUzNGIxUk1hQUlOTmVraC1SZHJnVldlNE5vbWQxV3BEWnpUeUNUVU0tbi1hOEFsTUE0Nm9UU2k5MF95c2dObTVRamdrdlpDYU5FX240cEtxRWhPeDhQQ2dMVWxFYnRBbUhkV09OanhiVmxWcnI3TTl2RXJ4NjBxVFQwaTdOb0RoZGZ1QlFJSXNPT210QUZjMTFYN2E0TEVwd1laMDdfMXhTUjlfUnNZdXd1QjBpR1BI0gHMAUFVX3lxTFBvQThUdHhmeGcwQnRxcGhlb1lNdnFDWjU5Um83b0F0TVd0emtxLTJEc1lTUWFkOWhINnVYUGIzM2FuRjItM0FOUjQ3elFlazhxeHNLWXJsbkdMYkxGNTVWZjZUcWlhLWc5cXRpcFI2dFlIOW9aR3M2WktJMDIxNlg5X1NacHFnTmp0WkZNR0ZGN3J0Y2hpSTBUSl9VMDAycTAxd2h5RElyRlg4ZEJqeUJQbFdjQlFaQ0FxUDRzcjlSZnE0emRmV0ZOMFBsWg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8f8175dc1c10000a9ea7e44",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:52:30+00:00",
+      "last_update": "2026-12-20T16:52:30+00:00",
+      "event": "Ugandan runner wins Sukkur International Marathon",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "international",
+        "marathon",
+        "runner",
+        "sukkur",
+        "the",
+        "tribune",
+        "ugandan",
+        "wins"
+      ],
+      "source_excerpt": "Ugandan runner wins Sukkur International Marathon The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDFKRXJvZWpkUWRCUGszcXNYWWFjb3JqZHBmU3dLc2ZzUkdOR1FPbm1CZnAwWlJibEZVSmhjd0VfSXp6Y2RxV2Jxajd5QmhaQWwwT0hQUEhXOHJJWnFwaUpQMmJ6N3RzMHVpYnB0QTgzOUtuaVkyVnFwYmxabXJ6a3p3Tk9OeW1TeVRPM01sQdIBpAFBVV95cUxPY3pzbkVjazlidWxDRGhVdmlvblIyejI4VHIwTnlBZjZpeXU4cXBxYng2NG5JRU9qVHpNRUVYSGU2YThqXzRXRHo1UjBzMVBjZGhoMG9OV0RMY2lMN2ttWW9xY3M1ZVU2Q1JPaHFCSDRFcDZna3NObnphd0FrM2YwV2JDaDVpZG85YzJzWmV2VlZ0NzNIRktrOERScHliRG9YT0l6VQ?oc=5",
+          "published_at": "2026-12-20T16:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDFKRXJvZWpkUWRCUGszcXNYWWFjb3JqZHBmU3dLc2ZzUkdOR1FPbm1CZnAwWlJibEZVSmhjd0VfSXp6Y2RxV2Jxajd5QmhaQWwwT0hQUEhXOHJJWnFwaUpQMmJ6N3RzMHVpYnB0QTgzOUtuaVkyVnFwYmxabXJ6a3p3Tk9OeW1TeVRPM01sQdIBpAFBVV95cUxPY3pzbkVjazlidWxDRGhVdmlvblIyejI4VHIwTnlBZjZpeXU4cXBxYng2NG5JRU9qVHpNRUVYSGU2YThqXzRXRHo1UjBzMVBjZGhoMG9OV0RMY2lMN2ttWW9xY3M1ZVU2Q1JPaHFCSDRFcDZna3NObnphd0FrM2YwV2JDaDVpZG85YzJzWmV2VlZ0NzNIRktrOERScHliRG9YT0l6VQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6c3d298bfe80a554cefdc9fd",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:52:30+00:00",
+      "last_update": "2026-12-20T16:52:30+00:00",
+      "event": "JoJo Siwa belts out breakup anthems weeks after split from Chris Hughes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "anthems",
+        "belts",
+        "breakup",
+        "chris",
+        "express",
+        "from",
+        "hughes",
+        "jojo",
+        "out",
+        "siwa",
+        "split",
+        "the",
+        "tribune",
+        "weeks"
+      ],
+      "source_excerpt": "JoJo Siwa belts out breakup anthems weeks after split from Chris Hughes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlpkTFNHTXREeUtGdUd6NVZWQXBsaFE5S3B2OGJRaHZPS0ZHMzhnR0xmWE9ZNWNJN0MxbnpOREV0b1hZc2xxMUFRR3B3SFlJbS1OYmdpbnFBMXY4OFFkLVJqbXRpNUhlSXZvMWFFMG4tZjk3aW5tTlJrb2M4d3YybHJBZThIeURyNmVOUkE4SnFNaHVSVi1oZnBINHMzRXVTYWkwdnc1NTRGZ1pR?oc=5",
+          "published_at": "2026-12-20T16:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlpkTFNHTXREeUtGdUd6NVZWQXBsaFE5S3B2OGJRaHZPS0ZHMzhnR0xmWE9ZNWNJN0MxbnpOREV0b1hZc2xxMUFRR3B3SFlJbS1OYmdpbnFBMXY4OFFkLVJqbXRpNUhlSXZvMWFFMG4tZjk3aW5tTlJrb2M4d3YybHJBZThIeURyNmVOUkE4SnFNaHVSVi1oZnBINHMzRXVTYWkwdnc1NTRGZ1pR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0c815d6efd32e69f630f8cf6",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:47:00+00:00",
+      "last_update": "2026-12-20T15:47:00+00:00",
+      "event": "Kat Dennings calls out studio that body shamed her in first lead role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "behind",
+        "body",
+        "broke",
+        "calls",
+        "came",
+        "denning",
+        "dennings",
+        "experience",
+        "first",
+        "for",
+        "girls",
+        "her",
+        "kat",
+        "lead",
+        "lot",
+        "new",
+        "opened",
+        "out",
+        "posted",
+        "role",
+        "romantic",
+        "saturday",
+        "scenes",
+        "shamed",
+        "shaming",
+        "star",
+        "studio",
+        "that",
+        "the",
+        "tiktok",
+        "time",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "Kat Dennings calls out studio that body shamed her in first lead role Kat Denning’s first romantic lead role came with a lot of body-shaming behind the scenes. The 2 Broke Girls star opened up about the experience for the first time in 15 years in a new TikTok posted on Saturday,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695859-kat-dennings-calls-out-studio-that-body-shamed-her-in-first-lead-role",
+          "published_at": "2026-12-20T15:47:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695859-kat-dennings-calls-out-studio-that-body-shamed-her-in-first-lead-role",
+        "publisher_url": "https://www.geo.tv/latest/695859-kat-dennings-calls-out-studio-that-body-shamed-her-in-first-lead-role",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "824bf3fd88cc9ce25c8666b0",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T17:08:47+00:00",
+      "last_update": "2026-12-20T17:08:47+00:00",
+      "event": "For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "conservatives",
+        "crackdown",
+        "enough",
+        "far",
+        "for",
+        "gone",
+        "hasn",
+        "immigration",
+        "some",
+        "trump",
+        "young"
+      ],
+      "source_excerpt": "For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/for-some-young-conservatives-trumps-immigration-crackdown-hasnt-gone-far-enough",
+          "published_at": "2026-12-20T17:08:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/for-some-young-conservatives-trumps-immigration-crackdown-hasnt-gone-far-enough",
+        "publisher_url": "https://arynews.tv/for-some-young-conservatives-trumps-immigration-crackdown-hasnt-gone-far-enough",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "19eb9239abd5dea753f4d009",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:12:46+00:00",
+      "last_update": "2026-12-20T16:12:46+00:00",
+      "event": "اب بلاول کے سامنے صرف ایم کیو ایم نہیں، پورے ملک کے عوام کھڑے ہیں: وسیم اختر",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اختر",
+        "ایم",
+        "بلاول",
+        "بھٹو",
+        "رہنما",
+        "سامنے",
+        "صرف",
+        "عوام",
+        "فائلمتحدہ",
+        "فوٹو",
+        "قومی",
+        "ملک",
+        "موومنٹ",
+        "نہیں،",
+        "وسیم",
+        "پاکستان",
+        "پورے",
+        "کھڑے",
+        "کہا",
+        "کیو",
+        "ہیں"
+      ],
+      "source_excerpt": "فوٹو: فائلمتحدہ قومی موومنٹ پاکستان کے رہنما وسیم اختر نے کہا ہے کہ اب بلاول بھٹو کے سامنے صرف ایم کیو ایم نہیں، پورے ملک کے عوام کھڑے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643658",
+          "published_at": "2026-12-20T16:12:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643658",
+        "publisher_url": "https://jang.com.pk/news/1643658",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b1954fe79835ef571b72f41",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T16:12:39+00:00",
+      "last_update": "2026-12-20T16:12:39+00:00",
+      "event": "لاہور محفوظ ترین شہر، جرائم میں 48 فیصد کمی کا دعویٰ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "آئی",
+        "آپریشنز",
+        "ترین",
+        "توشہر",
+        "جرائم",
+        "دعویٰ",
+        "دیتے",
+        "شہر",
+        "شہر،",
+        "فیصد",
+        "قرار",
+        "لاہور",
+        "محفوظ",
+        "مطابق",
+        "میں",
+        "پولیس",
+        "کمی",
+        "کیا",
+        "ہوئے",
+        "ہے۔ڈی"
+      ],
+      "source_excerpt": "لاہور پولیس نے 2026 میں شہر کو محفوظ ترین قرار دیتے ہوئے جرائم میں 48 فیصد کمی کا دعویٰ کیا ہے۔ڈی آئی جی آپریشنز کے مطابق اب نہ توشہر...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643659",
+          "published_at": "2026-12-20T16:12:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643659",
+        "publisher_url": "https://jang.com.pk/news/1643659",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8aa0247334af6ff9e29cb9d",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:20:31+00:00",
+      "last_update": "2026-12-20T15:20:31+00:00",
+      "event": "Dar-e-Nijaat getting a Khushbakht-themed prequel?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "dar",
+        "getting",
+        "khushbakht",
+        "nijaat",
+        "prequel",
+        "themed"
+      ],
+      "source_excerpt": "Dar-e-Nijaat getting a Khushbakht-themed prequel? ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbDN1QUxBVmxsOGE2RXdFaDdiME81ZHJjYTNZYnJPdllBSVhaeXhqV28xeldJZEQwQS1Sb0RoMTBUNWM4ZHN0ZWVvUGIxX1VJSUVRMlhXWGxjTXptX0pxT2d1YUR4RndQanZ6Xy1qRDFzeHFYQVE?oc=5",
+          "published_at": "2026-12-20T15:20:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbDN1QUxBVmxsOGE2RXdFaDdiME81ZHJjYTNZYnJPdllBSVhaeXhqV28xeldJZEQwQS1Sb0RoMTBUNWM4ZHN0ZWVvUGIxX1VJSUVRMlhXWGxjTXptX0pxT2d1YUR4RndQanZ6Xy1qRDFzeHFYQVE?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42f209bcac96e435202c4070",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:14:22+00:00",
+      "last_update": "2026-12-20T15:14:22+00:00",
+      "event": "Lily Collins’ husband Charlie McDowell praises her decision to skip JD Vance event",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "charlie",
+        "collins",
+        "decision",
+        "event",
+        "express",
+        "her",
+        "husband",
+        "lily",
+        "mcdowell",
+        "praises",
+        "skip",
+        "the",
+        "tribune",
+        "vance"
+      ],
+      "source_excerpt": "Lily Collins’ husband Charlie McDowell praises her decision to skip JD Vance event The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGlpN2hIeHprUW5vNExBYXlJczhEaWFYQ0I0SlUxb2MtOW5qeFdoZUttVWNUM04tMEh0dWNfVGMtOUI2YU9qTmd2UWlhb2puNmVzbEpLNEJhNlYwTWlsVXJsc1BxdVU3N1pEdUlHYUpaSzYxTHZSWXNONENDMzlXc2NtZjBYa2pNd3dkM3ZtWjNrbGhFWEdvTVRoeWNXOUFJWU5DWmU5VEs3Q2s3V1UtdnFDX3RVWkNndnfSAcIBQVVfeXFMTlNQdnlQVXZiTXNIMUhnRE1oMEpld0tNWk1GSHNGNVFzd1JxTzZSWnpmMVd4eVc5NjItQ21OeDNMN3RhYnNhMGVkb0drS1BNYXNQaXNPcVdrRVpzU0JwQk1YTmVhX29XelM0Q2l4bGRNN1BzVG5BNDBIa2VPZmUyQ0pMODNlSktqUVN3S2xLNGxYd1dRN1FGdzd2RVh2Ym5OcURTR01WWTg3cVdwUnh1MVdUVzhISE9vWEMzZjRTY3ZqcEE?oc=5",
+          "published_at": "2026-12-20T15:14:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGlpN2hIeHprUW5vNExBYXlJczhEaWFYQ0I0SlUxb2MtOW5qeFdoZUttVWNUM04tMEh0dWNfVGMtOUI2YU9qTmd2UWlhb2puNmVzbEpLNEJhNlYwTWlsVXJsc1BxdVU3N1pEdUlHYUpaSzYxTHZSWXNONENDMzlXc2NtZjBYa2pNd3dkM3ZtWjNrbGhFWEdvTVRoeWNXOUFJWU5DWmU5VEs3Q2s3V1UtdnFDX3RVWkNndnfSAcIBQVVfeXFMTlNQdnlQVXZiTXNIMUhnRE1oMEpld0tNWk1GSHNGNVFzd1JxTzZSWnpmMVd4eVc5NjItQ21OeDNMN3RhYnNhMGVkb0drS1BNYXNQaXNPcVdrRVpzU0JwQk1YTmVhX29XelM0Q2l4bGRNN1BzVG5BNDBIa2VPZmUyQ0pMODNlSktqUVN3S2xLNGxYd1dRN1FGdzd2RVh2Ym5OcURTR01WWTg3cVdwUnh1MVdUVzhISE9vWEMzZjRTY3ZqcEE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "089240a7fa1bf2c20ae6fafb",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:12:45+00:00",
+      "last_update": "2026-12-20T15:12:45+00:00",
+      "event": "قومی اسمبلی اجلاس کل، 12 نکاتی ایجنڈا جاری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اجلاس",
+        "اسمبلی",
+        "ایجنڈا",
+        "بجے",
+        "جاری",
+        "شام",
+        "فائل",
+        "فوٹو",
+        "قومی",
+        "میں",
+        "نکاتی",
+        "پارلیمنٹ",
+        "کردیا",
+        "کل،",
+        "گیا۔اجلاس",
+        "ہاوس",
+        "ہوگا،"
+      ],
+      "source_excerpt": "فائل فوٹو: قومی اسمبلی قومی اسمبلی کا اجلاس کل شام 5 بجے پارلیمنٹ ہاوس میں ہوگا، جس کا 12 نکاتی ایجنڈا جاری کردیا گیا۔اجلاس...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643657",
+          "published_at": "2026-12-20T15:12:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643657",
+        "publisher_url": "https://jang.com.pk/news/1643657",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31e972de7a0475206fad896c",
+      "remembered_at": "2026-12-20T17:25:28.177156+00:00",
+      "event_date": "2026-12-20T15:12:34+00:00",
+      "last_update": "2026-12-20T15:12:34+00:00",
+      "event": "کراچی کے جناح انٹرنیشنل ایئر پورٹ کی ڈراپ آف لین پر گاڑیوں کا رش لگ گیا",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اتھارٹی",
+        "انٹرنیشنل",
+        "آف",
+        "ایئر",
+        "ایئرپورٹس",
+        "باعث",
+        "تاخیر",
+        "جناح",
+        "دھند",
+        "لین",
+        "میں",
+        "پروازوں",
+        "پورٹ",
+        "ڈراپ",
+        "کراچی",
+        "گاڑیوں",
+        "گیا",
+        "گیا۔پاکستان"
+      ],
+      "source_excerpt": "دھند کے باعث پروازوں میں تاخیر سے جناح انٹرنیشنل ایئر پورٹ کراچی کی ڈراپ آف لین پر گاڑیوں کا رش لگ گیا۔پاکستان ایئرپورٹس اتھارٹی کے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643651",
+          "published_at": "2026-12-20T15:12:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643651",
+        "publisher_url": "https://jang.com.pk/news/1643651",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T12:15:00.177577+00:00"
+  "updated_at": "2026-12-20T17:25:28.177156+00:00"
 }
