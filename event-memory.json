@@ -285138,7 +285138,1281 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4547d8b8e65ade4c03ae2c2",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T19:00:36+00:00",
+      "last_update": "2026-12-19T23:52:28+00:00",
+      "event": "Pakistan dispatches 100 tonnes of relief to cyclone-hit Maldives",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "cyclone",
+        "dispatches",
+        "express",
+        "hit",
+        "maldives",
+        "pakistan",
+        "relief",
+        "the",
+        "tonnes",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan dispatches 100 tonnes of relief to cyclone-hit Maldives The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE5XZ2RuQlRDQ2dQaGdjR2VQYTdGN0wyU1gwTUNjd1hiWmlJTkh6WXE4c0dpbXRuYjdRWnRHREFuelVFWmE0eTltOF9GVjVnU2dJSTZVSk56dkUzcmkteUl4QjRYR1JnSXhKY0REY0x1QTBZUXQzWks0UmlBbndKdllhU3RyZUdvbGVlWkF0MGw1LTI1cnlOMG1SYk9YNko2LXFIc3VmVGl2QQ?oc=5",
+          "published_at": "2026-12-19T19:00:36+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5",
+          "published_at": "2026-12-19T22:29:24+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVd6MVcteGxEdEhsYWFzNnZwV01qeFllT0xsRHVkejUzUEppcVFOdUVYQktlZUt4S0RqZ2JaSXB6RVlaRjBsWklEZGRsQ1dMRGswR3JIenNLbE5pZVJ0bE53bnRQSlFsMFZUclkyZ3RfRk9NQ0liZzVPWWRHT1pMWUM4aXFqYVZL?oc=5",
+          "published_at": "2026-12-19T23:52:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ebec4fc0ddb1a6dc6b37ea5d",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T18:53:39+00:00",
+      "last_update": "2026-12-19T23:51:58+00:00",
+      "event": "State's writ above political power: minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "above",
+        "express",
+        "minister",
+        "political",
+        "power",
+        "state",
+        "the",
+        "tribune",
+        "writ"
+      ],
+      "source_excerpt": "State's writ above political power: minister The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmNmVWZ4ZTE3Uk04X1cyUDJJT0hTTmZtaUYyUl9UY1ZFMXduc3prUDZibl9zT3RaMHBqWHdfbVBnUkF3WEd4Q2M4ZVNZLUI1b2l2ZnBxbGRLaS04QzlNNzlVeG5UZjFSeS11QXJfSWVYT0hVMzVVQWp4UlNVd0ZIQ1Fkc2V6UnhIemZyenRRRVJ3NmtXNjdZT3BEMWlWRVNfTkJRZ05mcDdVV0lKWFE?oc=5",
+          "published_at": "2026-12-19T18:53:39+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5",
+          "published_at": "2026-12-19T23:15:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1ZLRWxWNzNMejJKWGFLMzNEeWFZQXA3QmhITEVoOEZoOGxYN3JRbDhwWkVudmJfQ1R5MTR5RWtDWDhXN0VzZ253Y2N2ZDRheHF0VVNDLTluZ2FmVzhBdzlKVHVjelVjS1U1cXdOU2lzbW9PbC1YLWFzYUxLblNGN000SFN3dlpsRUgzcVZWRQ?oc=5",
+          "published_at": "2026-12-19T23:51:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "97b415fa5c86dfb9d0dadcfb",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T17:40:42+00:00",
+      "last_update": "2026-12-20T00:40:43+00:00",
+      "event": "Bilawal vows to resist Sindh's division",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "division",
+        "express",
+        "resist",
+        "sindh",
+        "the",
+        "tribune",
+        "vows"
+      ],
+      "source_excerpt": "Bilawal vows to resist Sindh's division The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzhRUTg2aXZCM3VjcUpCbVhwZlRJSGJMU1dIQnlvaGJlVHQwMWRDRjFVejFSX3lKdjlDMDU5a2dCb0RuUGNsM3ZLLXN6RGx0VTNHdlRFUVFyejZ4c1lMU01IMkUtaGRwRmdpZkx5WkVJemQ3ZVBrb1NtSEtVVVZCbEtOT0JFWnFnSHhlZl8tV1JPTW5HMDc2aW9Tc1ppZ2lT?oc=5",
+          "published_at": "2026-12-19T17:40:42+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5",
+          "published_at": "2026-12-20T00:40:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2fd833ae85b69f156c8eef6b",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T19:36:13+00:00",
+      "last_update": "2026-12-19T23:51:58+00:00",
+      "event": "Saudi Arabia, Pakistan hail ‘special bond’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "bond",
+        "dawn",
+        "hail",
+        "pakistan",
+        "saudi",
+        "special"
+      ],
+      "source_excerpt": "Saudi Arabia, Pakistan hail ‘special bond’ Dawn",
+      "sources": [
+        {
+          "name": "News of Bahrain",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWhPLVN6UzdXWnBNSmlPSTBxWnRqR3NvR0VVMk02NnNkcXU5NDNfYTIwVW9tSFB0aVdPZGprZkVwNzZGbGQycjZ6TzZUbTVPRkYxczlIc0MyVmc3ZEg1ZVVreE11ZjFnczhfWkZsLXI2NmVvcWxUWTVqdkt0b2pBNnc2YTY0UUc4cGFkcHhPdmhiV1hL?oc=5",
+          "published_at": "2026-12-19T19:36:13+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5",
+          "published_at": "2026-12-19T23:51:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54f3ac1b390ece88934b7fcc",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:53:08+00:00",
+      "last_update": "2026-12-19T23:53:08+00:00",
+      "event": "China cancels Dune screening after furore over Dalai Lama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cancels",
+        "china",
+        "dalai",
+        "dawn",
+        "dune",
+        "furore",
+        "lama",
+        "over",
+        "screening"
+      ],
+      "source_excerpt": "China cancels Dune screening after furore over Dalai Lama Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5",
+          "published_at": "2026-12-19T23:53:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "707019c3b4f3f67589c790ec",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:35:24+00:00",
+      "last_update": "2026-12-19T23:35:24+00:00",
+      "event": "Juventus increase Roma misery as Como hold Milan in Serie A",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "before",
+        "break",
+        "comfortable",
+        "como",
+        "consecutive",
+        "cruised",
+        "defeat",
+        "ended",
+        "gave",
+        "held",
+        "hold",
+        "hopefuls",
+        "increase",
+        "juve",
+        "juventus",
+        "kolo",
+        "lead",
+        "league",
+        "milan",
+        "misery",
+        "muani",
+        "nick",
+        "olimpico",
+        "penalty",
+        "randal",
+        "roma",
+        "saturday",
+        "serie",
+        "stadio",
+        "strike",
+        "substit",
+        "the",
+        "third",
+        "title",
+        "were",
+        "while",
+        "win",
+        "with",
+        "woltemade",
+        "year"
+      ],
+      "source_excerpt": "Serie A title hopefuls AS Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and a Nick Woltemade penalty gave Juve a comfortable lead at the break before substit",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a",
+          "published_at": "2026-12-19T23:35:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a",
+        "publisher_url": "https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2a4e0d3f822917df048512a0",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:55:02+00:00",
+      "last_update": "2026-12-19T23:55:02+00:00",
+      "event": "Rawalpindi admin hosts Christmas event",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admin",
+        "christmas",
+        "dawn",
+        "event",
+        "hosts",
+        "rawalpindi"
+      ],
+      "source_excerpt": "Rawalpindi admin hosts Christmas event Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yZEptTm1CRzFrNW1oa2Z6RDZsMjBqc3Myd09xdWFVbjNuLWU3TGFmbmc2RVhUMk05QTdqUHllZlItejlTRDV2UjhYVHkwaVdwTE1IMkhyaUdpQTNfUDVOWkFua2t0MDFQSmN6MjgtQmx2Tl9rYWdlTjFNNk4?oc=5",
+          "published_at": "2026-12-19T23:55:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yZEptTm1CRzFrNW1oa2Z6RDZsMjBqc3Myd09xdWFVbjNuLWU3TGFmbmc2RVhUMk05QTdqUHllZlItejlTRDV2UjhYVHkwaVdwTE1IMkhyaUdpQTNfUDVOWkFua2t0MDFQSmN6MjgtQmx2Tl9rYWdlTjFNNk4?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "090c8e8e5bb9fe26d40a2b98",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:51:58+00:00",
+      "last_update": "2026-12-19T23:51:58+00:00",
+      "event": "Punjab ban on ‘spying gadgets’ extended",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ban",
+        "dawn",
+        "extended",
+        "gadgets",
+        "punjab",
+        "spying"
+      ],
+      "source_excerpt": "Punjab ban on ‘spying gadgets’ extended Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53YlpMNHByb0VXZWszdkpCZGI1ZmJpZS0zXy0xWU15enk4WW5Mcm1KZW5mT2pKUGx1eXlfQ2RpaGIxNDB2a2FDeXZ1NWdvWW03M0lFM1VRamVrUGhPYlkzemRnalhYRlhaSDAtNEctbUhMLUpzVlN0M3dTOA?oc=5",
+          "published_at": "2026-12-19T23:51:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53YlpMNHByb0VXZWszdkpCZGI1ZmJpZS0zXy0xWU15enk4WW5Mcm1KZW5mT2pKUGx1eXlfQ2RpaGIxNDB2a2FDeXZ1NWdvWW03M0lFM1VRamVrUGhPYlkzemRnalhYRlhaSDAtNEctbUhMLUpzVlN0M3dTOA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "278c5988c770bd06d200dd04",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:52:47+00:00",
+      "last_update": "2026-12-19T23:52:47+00:00",
+      "event": "Punjab, Baku sign MoU on agricultural cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agricultural",
+        "baku",
+        "cooperation",
+        "dawn",
+        "mou",
+        "punjab",
+        "sign"
+      ],
+      "source_excerpt": "Punjab, Baku sign MoU on agricultural cooperation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5",
+          "published_at": "2026-12-19T23:52:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b487ac0f80f7a7e3d8f1252e",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:55:23+00:00",
+      "last_update": "2026-12-19T23:55:23+00:00",
+      "event": "Sindhis won’t tolerate division of motherland, warns Jamil Soomro",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "division",
+        "jamil",
+        "motherland",
+        "sindhis",
+        "soomro",
+        "tolerate",
+        "warns",
+        "won"
+      ],
+      "source_excerpt": "Sindhis won’t tolerate division of motherland, warns Jamil Soomro Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSllaMnM3dmctcDFhX3R2OHJzNjJTMHphWEFHZm9OYVNiNWtwRUQzNy05SHh6SHZUWXRNN2xSZEQtYkFjN0R6OTM2SFNibEVGWGxFVWNFUGcwV3ltek81YTZPcmJ2bmZHN0hQbG5IN3d3Wl9yRFg4OVJzUnJCNGxlOHdlZmZueEp3YzhPc2Q0aFZjMXc3d0dKUzBaTEZEZw?oc=5",
+          "published_at": "2026-12-19T23:55:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSllaMnM3dmctcDFhX3R2OHJzNjJTMHphWEFHZm9OYVNiNWtwRUQzNy05SHh6SHZUWXRNN2xSZEQtYkFjN0R6OTM2SFNibEVGWGxFVWNFUGcwV3ltek81YTZPcmJ2bmZHN0hQbG5IN3d3Wl9yRFg4OVJzUnJCNGxlOHdlZmZueEp3YzhPc2Q0aFZjMXc3d0dKUzBaTEZEZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2857d613f6dfd4490d50f39f",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:53:58+00:00",
+      "last_update": "2026-12-19T23:53:58+00:00",
+      "event": "Punjab’s sudden ‘love’ for heritage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "heritage",
+        "love",
+        "punjab",
+        "sudden"
+      ],
+      "source_excerpt": "Punjab’s sudden ‘love’ for heritage Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwNUNvTVo2bXNTMnJIX2dXV2pQYzl2eS01R0YycE5YU213VWd3QVFjTWR2SFAwVlRlVXl0RjJoZFQzbzN1RW9qMWlLOVpFd1g4M25KekFyMDhtc0txNXAtc0RmdUJDeUd6WDh0NjlJeUVLSTRW?oc=5",
+          "published_at": "2026-12-19T23:53:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwNUNvTVo2bXNTMnJIX2dXV2pQYzl2eS01R0YycE5YU213VWd3QVFjTWR2SFAwVlRlVXl0RjJoZFQzbzN1RW9qMWlLOVpFd1g4M25KekFyMDhtc0txNXAtc0RmdUJDeUd6WDh0NjlJeUVLSTRW?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a70e3efe076aeea98dcb64b",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:51:58+00:00",
+      "last_update": "2026-12-19T23:51:58+00:00",
+      "event": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "eyes",
+        "pakistan",
+        "russia",
+        "stronger",
+        "tatarstan",
+        "ties",
+        "trade",
+        "with"
+      ],
+      "source_excerpt": "Pakistan eyes stronger trade ties with Russia, Tatarstan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
+          "published_at": "2026-12-19T23:51:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8447dc9ca02918b5e714057",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:29:02+00:00",
+      "last_update": "2026-12-19T23:29:02+00:00",
+      "event": "Punjab plans digital identity checks for litigants",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "checks",
+        "digital",
+        "express",
+        "for",
+        "identity",
+        "litigants",
+        "plans",
+        "punjab",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Punjab plans digital identity checks for litigants The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHBFZjdVeUlmLUVXX2hHekEwSEZNUVBWNlcyYWp1WG9mVHNQdHZySHBib1ZEZ29fNm5JbVEybnQ2N3p6elhCNUYtUlNqSjNMSl9EZWdfVlJnVGZCZEdlRkRIdVVNZDltSGp0aGI5T1o5Nm0wOEt2UHcwNzlHT3Q0Z0Ixb0FSU0w0YW5iQ3hiTHLSAZgBQVVfeXFMT0lZY1E5b1hFTGdQUk5xcnppY0lvZVA1bGVXZHplTnZMS2l6ZU5zTlFqdnlfaTNUY3NPM1VZbll3WE95NzdjWGp5VmtlVF9IX1lnam9NNVpEUUkzaWtDNVFZTXlxVkZMSEZXeWMzNTFodzFWUkFJLVBfTjk4Qk5ZWENRczJoVERTSzZZcjVMaVc5RFFnTXR3d1g?oc=5",
+          "published_at": "2026-12-19T23:29:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHBFZjdVeUlmLUVXX2hHekEwSEZNUVBWNlcyYWp1WG9mVHNQdHZySHBib1ZEZ29fNm5JbVEybnQ2N3p6elhCNUYtUlNqSjNMSl9EZWdfVlJnVGZCZEdlRkRIdVVNZDltSGp0aGI5T1o5Nm0wOEt2UHcwNzlHT3Q0Z0Ixb0FSU0w0YW5iQ3hiTHLSAZgBQVVfeXFMT0lZY1E5b1hFTGdQUk5xcnppY0lvZVA1bGVXZHplTnZMS2l6ZU5zTlFqdnlfaTNUY3NPM1VZbll3WE95NzdjWGp5VmtlVF9IX1lnam9NNVpEUUkzaWtDNVFZTXlxVkZMSEZXeWMzNTFodzFWUkFJLVBfTjk4Qk5ZWENRczJoVERTSzZZcjVMaVc5RFFnTXR3d1g?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66400e338af61261f631d525",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:56:47+00:00",
+      "last_update": "2026-12-19T23:56:47+00:00",
+      "event": "TOTAL GIVING IN PAKISTAN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "giving",
+        "pakistan",
+        "total"
+      ],
+      "source_excerpt": "TOTAL GIVING IN PAKISTAN Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZlRkWTN0d2prSVVkZlhYcXF3cEkxQzNIMHA4MVBOaDA0d2ZxOVNpMzR2SGlQNEJxOGlRVkFBMUFjME1IMDdjYVB3T1ZTeG5rMmw3bFlGRzFodVVBS1ZjYTVSb2Y0VnFmOGc?oc=5",
+          "published_at": "2026-12-19T23:56:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZlRkWTN0d2prSVVkZlhYcXF3cEkxQzNIMHA4MVBOaDA0d2ZxOVNpMzR2SGlQNEJxOGlRVkFBMUFjME1IMDdjYVB3T1ZTeG5rMmw3bFlGRzFodVVBS1ZjYTVSb2Y0VnFmOGc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7532ee7d1fe9bb79ab21409",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:53:27+00:00",
+      "last_update": "2026-12-19T23:53:27+00:00",
+      "event": "Saving industrial Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "industrial",
+        "pakistan",
+        "saving"
+      ],
+      "source_excerpt": "Saving industrial Pakistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5azBRbUJIQkgtWDhxOTJ6anZ3T0JZdFZicHVCREhKbFZjY0JOZlBJQ0FGbjU2UFJHaGZkcVRuOHdxUUdaYjRUZE9tTHZYZGp6dEFFTlIybmlHMFZHUlQ0MWxLQ1JENnU0aElLUw?oc=5",
+          "published_at": "2026-12-19T23:53:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5azBRbUJIQkgtWDhxOTJ6anZ3T0JZdFZicHVCREhKbFZjY0JOZlBJQ0FGbjU2UFJHaGZkcVRuOHdxUUdaYjRUZE9tTHZYZGp6dEFFTlIybmlHMFZHUlQ0MWxLQ1JENnU0aElLUw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f976c0bd07bf90b0542fc8ca",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:56:47+00:00",
+      "last_update": "2026-12-19T23:56:47+00:00",
+      "event": "PAKISTAN’S SHADOW SOCIAL SAFETY NET",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "net",
+        "pakistan",
+        "safety",
+        "shadow",
+        "social"
+      ],
+      "source_excerpt": "PAKISTAN’S SHADOW SOCIAL SAFETY NET Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QdDExTThmbGZuNHFxbmhHbTFiMmV1ZlFpZ2ZDclhlZXJTcmNhcWdvVHhCYm5RVjc5NzJXcjE3QWNvZTVYMm5TaUpBcXU1aVc5cmhZZGRKR1JCN05QNGFkeWRVX1dHZWE3dmZoQks5ZDl0ckpSWE5j?oc=5",
+          "published_at": "2026-12-19T23:56:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QdDExTThmbGZuNHFxbmhHbTFiMmV1ZlFpZ2ZDclhlZXJTcmNhcWdvVHhCYm5RVjc5NzJXcjE3QWNvZTVYMm5TaUpBcXU1aVc5cmhZZGRKR1JCN05QNGFkeWRVX1dHZWE3dmZoQks5ZDl0ckpSWE5j?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bdbbd7e18353ea9595339988",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:56:47+00:00",
+      "last_update": "2026-12-19T23:56:47+00:00",
+      "event": "FOOTBALL: THE GREAT DANE OF PAKISTAN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dane",
+        "dawn",
+        "football",
+        "great",
+        "pakistan",
+        "the"
+      ],
+      "source_excerpt": "FOOTBALL: THE GREAT DANE OF PAKISTAN Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWUpCQVduSW5idjlVdFdheUVqWnBHVGV4aHFCV1N4MEZ5eXlQcFNERms3OEg3Q2hTa0NUbWgtT2l5MkpqejdnTndhSENCOW9Wc191MVV5MFJuN1U1ZTJXT0xWYV9taHIzSlF3T1BhbjJSeHplNzVpaw?oc=5",
+          "published_at": "2026-12-19T23:56:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWUpCQVduSW5idjlVdFdheUVqWnBHVGV4aHFCV1N4MEZ5eXlQcFNERms3OEg3Q2hTa0NUbWgtT2l5MkpqejdnTndhSENCOW9Wc191MVV5MFJuN1U1ZTJXT0xWYV9taHIzSlF3T1BhbjJSeHplNzVpaw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c46eda34c5ecfbbbbfe11267",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:52:28+00:00",
+      "last_update": "2026-12-19T23:52:28+00:00",
+      "event": "‘No compromise on Pakistan’s sovereignty, territorial integrity’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "compromise",
+        "dawn",
+        "integrity",
+        "pakistan",
+        "sovereignty",
+        "territorial"
+      ],
+      "source_excerpt": "‘No compromise on Pakistan’s sovereignty, territorial integrity’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkJDNURQa2pPMUNzeXVEaGZLS0s5LXpEeThLT3NtNmtPaF9HV2VpWDNHRE03UkRRRUxmWXpaZWZGMndmTDg0b19GeU5NcDQ0STRLN1BjZ05lZE9Qa2xxcE5iU1B3QXBYUkRDM2tVcTM4V3VSYV9NSWZmaUNTQ29iWloyMVZfdUlYOW1GSEVCQmJnQS1xSnptZ3F3?oc=5",
+          "published_at": "2026-12-19T23:52:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkJDNURQa2pPMUNzeXVEaGZLS0s5LXpEeThLT3NtNmtPaF9HV2VpWDNHRE03UkRRRUxmWXpaZWZGMndmTDg0b19GeU5NcDQ0STRLN1BjZ05lZE9Qa2xxcE5iU1B3QXBYUkRDM2tVcTM4V3VSYV9NSWZmaUNTQ29iWloyMVZfdUlYOW1GSEVCQmJnQS1xSnptZ3F3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fadd61304f08289a505af8c9",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:20:32+00:00",
+      "last_update": "2026-12-19T23:20:32+00:00",
+      "event": "Pakistan receives $6.3b in loans in five months",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "five",
+        "loans",
+        "months",
+        "pakistan",
+        "receives",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan receives $6.3b in loans in five months The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmRTSW9SYnB3MDhBZjB1VHJWSmkyS3BDVzVLM2NYS19RNjBPX3p5blNZTTItZ0hUaHZkYkFXY1EzQ3NvT0lKWmpmdXAxRlF6VlRUV3d1V1pMU3B4N2xrTE9zYWh6UFpaclU3X2dUaGlndm1YQlFqaFA4alFLd1d1TWZZRU85NVljdWfSAZIBQVVfeXFMTmx3bDFSV3VJUU1rLXJiSnl2bS1feEFOTHU2c1BRYWlReWU2X25XUlZmRXZVWmgtWGI5cW1hczNfdVBhcDVDZWtlMkl6VlduR2VhdS1RQWVDcThDRS1UT19fSzBiTmpsZjBwYTJWNTFVblIxaGtFT05WZDZKaDMzMDZ5aWlvS2pTaTJ6ZEpFZmRHdnc?oc=5",
+          "published_at": "2026-12-19T23:20:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmRTSW9SYnB3MDhBZjB1VHJWSmkyS3BDVzVLM2NYS19RNjBPX3p5blNZTTItZ0hUaHZkYkFXY1EzQ3NvT0lKWmpmdXAxRlF6VlRUV3d1V1pMU3B4N2xrTE9zYWh6UFpaclU3X2dUaGlndm1YQlFqaFA4alFLd1d1TWZZRU85NVljdWfSAZIBQVVfeXFMTmx3bDFSV3VJUU1rLXJiSnl2bS1feEFOTHU2c1BRYWlReWU2X25XUlZmRXZVWmgtWGI5cW1hczNfdVBhcDVDZWtlMkl6VlduR2VhdS1RQWVDcThDRS1UT19fSzBiTmpsZjBwYTJWNTFVblIxaGtFT05WZDZKaDMzMDZ5aWlvS2pTaTJ6ZEpFZmRHdnc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c410c7d5820692cd1d6681e5",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:51:31+00:00",
+      "last_update": "2026-12-19T23:51:31+00:00",
+      "event": "'Kabootra' brings Norwegian, Pakistani artists together",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "artists",
+        "brings",
+        "express",
+        "kabootra",
+        "norwegian",
+        "pakistani",
+        "the",
+        "together",
+        "tribune"
+      ],
+      "source_excerpt": "'Kabootra' brings Norwegian, Pakistani artists together The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZGWndES204LXd0VzVJRDkybk56OElrYUtGMVFxNnE5MHBvdTBIYUJ2eUFIZUd1QnZRUENMV2phX3JLYkozX0FjQ0xKMnZQVlRJTENGTGJvcFR4aHhNeHFFdHQ0OEIwOTBLWFpEWUU4WHc3N2t0WWo1eno0ZmxiT0xfZko3ckJHQUFsOFhqcFp3cmvSAZsBQVVfeXFMT21NejJxYkZNVlVELTl3UFREZnlxa1cwdW1UYWQ2SEhSMmhNdUVrU0tzZVZ6d0dGMU82THBOSXBxMmpPbkhxVTA0VDNucmFuZG43cWc1X3A5LUpLenVjN0RfT0duOHl2VUFOVEp4bW8zTHllV3AweWVtUFFQeWN1dURTOVRibXd5YTZYbkFSLXRYRVVjM1RNelVjWU0?oc=5",
+          "published_at": "2026-12-19T23:51:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZGWndES204LXd0VzVJRDkybk56OElrYUtGMVFxNnE5MHBvdTBIYUJ2eUFIZUd1QnZRUENMV2phX3JLYkozX0FjQ0xKMnZQVlRJTENGTGJvcFR4aHhNeHFFdHQ0OEIwOTBLWFpEWUU4WHc3N2t0WWo1eno0ZmxiT0xfZko3ckJHQUFsOFhqcFp3cmvSAZsBQVVfeXFMT21NejJxYkZNVlVELTl3UFREZnlxa1cwdW1UYWQ2SEhSMmhNdUVrU0tzZVZ6d0dGMU82THBOSXBxMmpPbkhxVTA0VDNucmFuZG43cWc1X3A5LUpLenVjN0RfT0duOHl2VUFOVEp4bW8zTHllV3AweWVtUFFQeWN1dURTOVRibXd5YTZYbkFSLXRYRVVjM1RNelVjWU0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8b21e54ee04324a7dab3e667",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:57:04+00:00",
+      "last_update": "2026-12-19T23:57:04+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Homage to Quaid",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "dawn",
+        "fifty",
+        "from",
+        "homage",
+        "pages",
+        "past",
+        "quaid",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Homage to Quaid Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmcwdDFJMlNLZnJYa2lTMFFmMTVTWmdwQllGUktHSGQ0YUE1YUlKVVZpRWR4TWZXeFVYSFhoY2JTZDVWU0JUSHRIOFgwb3NjWnZUVDQza1ZPc3lmVXV3SEFpV2NpSUMyUEVqcWpVcHVFMW13dTUzMTJsbVhmdkdUTmRVRjRQTDI4d0lfUjRLa3lEaG1tSDBRZ0dqQnVrR1E?oc=5",
+          "published_at": "2026-12-19T23:57:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmcwdDFJMlNLZnJYa2lTMFFmMTVTWmdwQllGUktHSGQ0YUE1YUlKVVZpRWR4TWZXeFVYSFhoY2JTZDVWU0JUSHRIOFgwb3NjWnZUVDQza1ZPc3lmVXV3SEFpV2NpSUMyUEVqcWpVcHVFMW13dTUzMTJsbVhmdkdUTmRVRjRQTDI4d0lfUjRLa3lEaG1tSDBRZ0dqQnVrR1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "24f2767b88a100f668aabd01",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:52:28+00:00",
+      "last_update": "2026-12-19T23:52:28+00:00",
+      "event": "Two IEDs defused; one killed in S. Waziristan blast",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blast",
+        "dawn",
+        "defused",
+        "ieds",
+        "killed",
+        "one",
+        "two",
+        "waziristan"
+      ],
+      "source_excerpt": "Two IEDs defused; one killed in S. Waziristan blast Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGp1QnZ3R3NyX1ZZS3RaWl9HRDhJX0ZlWi1LYUtjTG85cFpVZ2JnQ29UaXhVVjVnNWRTVEZ4dVVzWXBHWVdDNHJPU1pYUUJJN29FdnhYTl8wOUFCbUpvVjBlYmIwT1RRSnVCYWZnZWUydFB2NlVkNHMxZWNzak5INlN3VzV3U3NLc2Yw?oc=5",
+          "published_at": "2026-12-19T23:52:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGp1QnZ3R3NyX1ZZS3RaWl9HRDhJX0ZlWi1LYUtjTG85cFpVZ2JnQ29UaXhVVjVnNWRTVEZ4dVVzWXBHWVdDNHJPU1pYUUJJN29FdnhYTl8wOUFCbUpvVjBlYmIwT1RRSnVCYWZnZWUydFB2NlVkNHMxZWNzak5INlN3VzV3U3NLc2Yw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77a00bc4dcd47d4fcf179e1f",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:55:24+00:00",
+      "last_update": "2026-12-19T23:55:24+00:00",
+      "event": "Asad Qizilbash entertains music lovers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asad",
+        "dawn",
+        "entertains",
+        "lovers",
+        "music",
+        "qizilbash"
+      ],
+      "source_excerpt": "Asad Qizilbash entertains music lovers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KMDZ6dWlTQktha3lIZkp4b1dKOFl6ZmpOZXpvXzdfaEplT3YycnpkRFpHR1lfTVFVZElxWEdrcEFmaU9ZQXlmemJRSjFyWnBFR21LM0VTV0VydlowZGNoVHZ1MUlGejdPTThvMEYyUHRaTkdVUGk4eWx5RUY?oc=5",
+          "published_at": "2026-12-19T23:55:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KMDZ6dWlTQktha3lIZkp4b1dKOFl6ZmpOZXpvXzdfaEplT3YycnpkRFpHR1lfTVFVZElxWEdrcEFmaU9ZQXlmemJRSjFyWnBFR21LM0VTV0VydlowZGNoVHZ1MUlGejdPTThvMEYyUHRaTkdVUGk4eWx5RUY?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "679033bd96af1de10cc6a667",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:54:42+00:00",
+      "last_update": "2026-12-19T23:54:42+00:00",
+      "event": "Fresh list of most wanted traffickers prepared, says FIA",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fia",
+        "fresh",
+        "list",
+        "most",
+        "prepared",
+        "says",
+        "traffickers",
+        "wanted"
+      ],
+      "source_excerpt": "Fresh list of most wanted traffickers prepared, says FIA Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQzZYbl9yNEVzeXFLVTJ0b1QtRFQ1ZVBQdlJLQ1YtZVduYWt3cFBRN2ZtbXRFZzZoXzdBOHNUT2xaYlZZMmg1SVVtV0pYUVFfYU9pemJPd2xrRDhFdGNSNHZ4bGJFd2pBUmxhS3FXYXVhakpoMTBHWG5ETjhQeUFHSUY4VXc1R0VHVkl2cTJjS1hUSDQ?oc=5",
+          "published_at": "2026-12-19T23:54:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQzZYbl9yNEVzeXFLVTJ0b1QtRFQ1ZVBQdlJLQ1YtZVduYWt3cFBRN2ZtbXRFZzZoXzdBOHNUT2xaYlZZMmg1SVVtV0pYUVFfYU9pemJPd2xrRDhFdGNSNHZ4bGJFd2pBUmxhS3FXYXVhakpoMTBHWG5ETjhQeUFHSUY4VXc1R0VHVkl2cTJjS1hUSDQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fe5b10d23481c63be07b132c",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:54:20+00:00",
+      "last_update": "2026-12-19T23:54:20+00:00",
+      "event": "Malgari Wakeelan leads in PHCBA polls",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "leads",
+        "malgari",
+        "phcba",
+        "polls",
+        "wakeelan"
+      ],
+      "source_excerpt": "Malgari Wakeelan leads in PHCBA polls Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBicFI0V3ZYa3hFOE9wcXMyaDFaRkpIR25qWjZSNGlYcndHM3E3aUQ2cE8tellnUExIbW9kNlZHcjBRN3N3R2JPanBiWFRTaFBqeWMtN1NCUHR3T0xBQlZsRkZhRWtKLUZXeWJoN1RXU2RSd0NOR2tZRzFZWQ?oc=5",
+          "published_at": "2026-12-19T23:54:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBicFI0V3ZYa3hFOE9wcXMyaDFaRkpIR25qWjZSNGlYcndHM3E3aUQ2cE8tellnUExIbW9kNlZHcjBRN3N3R2JPanBiWFRTaFBqeWMtN1NCUHR3T0xBQlZsRkZhRWtKLUZXeWJoN1RXU2RSd0NOR2tZRzFZWQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "523f20191e75272c3e9a5511",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:55:02+00:00",
+      "last_update": "2026-12-19T23:55:02+00:00",
+      "event": "Students display over 140 projects at expo",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "140",
+        "dawn",
+        "display",
+        "expo",
+        "over",
+        "projects",
+        "students"
+      ],
+      "source_excerpt": "Students display over 140 projects at expo Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUkySDlaWTFLX1VCWUM5RGR6WVRQYVZZMVVONzJOa3FsSnNlTmR0bWVlTFNSOEc3VjhUekNQcldMZ0xoZi1vaFc3aU1ZbkNram9VYkFWQXFpaFhOUmY4eURkR3F3N1FJU1ZPWFphLVljTXR0NkdtYXdCNGFlbXFUaDNB?oc=5",
+          "published_at": "2026-12-19T23:55:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUkySDlaWTFLX1VCWUM5RGR6WVRQYVZZMVVONzJOa3FsSnNlTmR0bWVlTFNSOEc3VjhUekNQcldMZ0xoZi1vaFc3aU1ZbkNram9VYkFWQXFpaFhOUmY4eURkR3F3N1FJU1ZPWFphLVljTXR0NkdtYXdCNGFlbXFUaDNB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "50bbec393895ec46f261ff4c",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:56:05+00:00",
+      "last_update": "2026-12-19T23:56:05+00:00",
+      "event": "Angers dumped out of French Cup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "angers",
+        "cup",
+        "dawn",
+        "dumped",
+        "french",
+        "out"
+      ],
+      "source_excerpt": "Angers dumped out of French Cup Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZVRHRkxjRTNSNHNWVWx2VDNvWGdCVUpnYkhZWU5fMUpfbGJPQ3JwQ2h3b3Qzb0dQV3FWdW5jMm9qVzdTd0hOVkRackwtbHoxYThwOGV0ZktmdENZSDBRb2JWRms4VTUwUWlENWZUNVRtYW8?oc=5",
+          "published_at": "2026-12-19T23:56:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZVRHRkxjRTNSNHNWVWx2VDNvWGdCVUpnYkhZWU5fMUpfbGJPQ3JwQ2h3b3Qzb0dQV3FWdW5jMm9qVzdTd0hOVkRackwtbHoxYThwOGV0ZktmdENZSDBRb2JWRms4VTUwUWlENWZUNVRtYW8?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44718a5783808239d03957e7",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:54:42+00:00",
+      "last_update": "2026-12-19T23:54:42+00:00",
+      "event": "Man rapes minor boy in Gojra",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boy",
+        "dawn",
+        "gojra",
+        "man",
+        "minor",
+        "rapes"
+      ],
+      "source_excerpt": "Man rapes minor boy in Gojra Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1melptUE5qM3pxaXVPOW1NMHVqc0lQWTgtS1NUaW5HcVp2NEhqeTJDNG1mUmRZMVZYNWlnREM2clAwNExnalVpZnhkcFVBWmthcjAxSmhFUWE2Sl8ycENfV1ZWR0o2RnQzRzFWeW1Zaw?oc=5",
+          "published_at": "2026-12-19T23:54:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1melptUE5qM3pxaXVPOW1NMHVqc0lQWTgtS1NUaW5HcVp2NEhqeTJDNG1mUmRZMVZYNWlnREM2clAwNExnalVpZnhkcFVBWmthcjAxSmhFUWE2Sl8ycENfV1ZWR0o2RnQzRzFWeW1Zaw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a35d7313c831e51978f34ef",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:56:05+00:00",
+      "last_update": "2026-12-19T23:56:05+00:00",
+      "event": "Martinez set to take over as US coach: reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "coach",
+        "dawn",
+        "martinez",
+        "over",
+        "reports",
+        "set",
+        "take"
+      ],
+      "source_excerpt": "Martinez set to take over as US coach: reports Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWtkZXBuNHFtdWUwLXBWZVJmeUttYUdGNHZoc2kySGZManlYd3JWMjhfNTBFVzljWXFYTS1SSEk3eU1kSXlvNVMyd3R3SW9TOFdwQnFmU1VwbHBHdVVlQ0cxdGdtSERkaE5yaExsTGR4ZEdRUFlHenlTNnZIRXQ1bTZyMklsZw?oc=5",
+          "published_at": "2026-12-19T23:56:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWtkZXBuNHFtdWUwLXBWZVJmeUttYUdGNHZoc2kySGZManlYd3JWMjhfNTBFVzljWXFYTS1SSEk3eU1kSXlvNVMyd3R3SW9TOFdwQnFmU1VwbHBHdVVlQ0cxdGdtSERkaE5yaExsTGR4ZEdRUFlHenlTNnZIRXQ1bTZyMklsZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e78a287682997651d2bd5f9",
+      "remembered_at": "2026-12-20T01:10:00.676972+00:00",
+      "event_date": "2026-12-19T23:55:03+00:00",
+      "last_update": "2026-12-19T23:55:03+00:00",
+      "event": "Cycle rally reaches Lower Topa",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cycle",
+        "dawn",
+        "lower",
+        "rally",
+        "reaches",
+        "topa"
+      ],
+      "source_excerpt": "Cycle rally reaches Lower Topa Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUNmVLVDJTeXc2Y0VMVVdHVy1KTE43dkcwaXJqZGExa1VwZFVKaFZQemJPQUpQX3ZCLWtyVV9ObGloSld2TjIxOUY2VkYyNGpqdmVpajN4bi16NkFRWGxnRlRMM3VmZi1pZkZOc0FkNHd0Zw?oc=5",
+          "published_at": "2026-12-19T23:55:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUNmVLVDJTeXc2Y0VMVVdHVy1KTE43dkcwaXJqZGExa1VwZFVKaFZQemJPQUpQX3ZCLWtyVV9ObGloSld2TjIxOUY2VkYyNGpqdmVpajN4bi16NkFRWGxnRlRMM3VmZi1pZkZOc0FkNHd0Zw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-19T22:21:40.140142+00:00"
+  "updated_at": "2026-12-20T01:10:00.676972+00:00"
 }

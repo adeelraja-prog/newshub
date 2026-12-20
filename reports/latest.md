@@ -1,10 +1,10 @@
-# News Hub report - Sun 20 Dec, 03:21 AM PKT
+# News Hub report - Sun 20 Dec, 06:10 AM PKT
 
 ## Collection
-- New items this run: 87 | items in rolling pool: 436
-- Unique story clusters: 400 (duplicates merged: 36)
-- Clusters dropped as already published/queued: 11; unchanged since last analysis: 5
-- Items per outlet: Geo News 18, Al Jazeera 13, The Express Tribune 12, Pakistan Today 11, Engadget 8, TechCrunch 3, Dunya News 2, ARY News 2, BBC World 2, Jang Urdu 1, News of Bahrain 1, Ars Technica 1
+- New items this run: 123 | items in rolling pool: 287
+- Unique story clusters: 260 (duplicates merged: 27)
+- Clusters dropped as already published/queued: 11; unchanged since last analysis: 3
+- Items per outlet: Dawn 77, The Express Tribune 13, Al Jazeera 9, Engadget 6, Dawn Latest 5, The News International 2, Geo News 2, Jang Urdu 2, BBC 1, GSMArena 1, BBC Technology 1, BBC Science 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,162 +24,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 104/120 | empty: 4 | failed: 12 | malformed/partial: 13
 - Trusted publisher desks with at least one healthy source: 9/10
+- ATTENTION: ARY News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: 92 News | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PTI and Imran Khan Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: AP | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: Prices | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### French Police Arrest Hundreds as Protests Hit Christmas Shopping Rush  [NORMAL]
-- Poster: فرانس میں مہنگائی کے خلاف احتجاج، سینکڑوں افراد گرفتار / Hundreds Arrested as Protests Grip France | category world
-- Alternative headline: France Mobilises 70,000 Officers as Cost-of-Living Protests Erupt Nationwide
+### State's writ matters more than political power, Tariq Fazal declares  [NORMAL]
+- Poster: ریاست کی رٹ سیاسی طاقت سے زیادہ اہم ہے: طارق فضل / State Writ Above Political Power, Says Minister | category politics
+- Alternative headline: Minister insists state writ takes clear priority over political power
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052379/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2052379/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush
-- Supporting coverage: Dawn Latest, Geo News
-- Keywords: France protests, Paris protests, cost of living, French police, Christmas shopping | hashtags: #FranceProtests #Paris #CostOfLiving #France #WorldNews
-- Scheduled: Sun 20 Dec, 03:21 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune, Dawn
+- Keywords: state writ, Tariq Fazal Chaudhry, KP politics, political power, Pakistan governance | hashtags: #PakistanPolitics #StateWrit #TariqFazal #KPNews
+- Scheduled: Sun 20 Dec, 06:10 AM PKT
 - Caption:
 ```
-French authorities deployed 70,000 security personnel and arrested hundreds as cost-of-living demonstrations disrupted pre-holiday shopping across multiple major cities.
+Federal minister Tariq Fazal Chaudhry asserts that maintaining the state's writ is far more important than political authority.
 
-French police fired tear gas and arrested at least 370 people, including 44 in Paris, during nationwide protests against rising living costs. Around 73,000 demonstrators took to the streets across France, prompting authorities to ban public gatherings in several areas.
+Federal minister Tariq Fazal Chaudhry emphasized that maintaining the state's writ takes precedence over political power. Speaking regarding political tensions and administrative challenges, he reiterated that law and order cannot be compromised for political considerations.
 
-فرانس بھر میں بڑھتی ہوئی مہنگائی کے خلاف تقریباً 73 ہزار افراد سڑکوں پر نکل آئے۔ پولیس نے آنسو گیس کا استعمال کرتے ہوئے 370 افراد کو گرفتار کر لیا۔ مظاہروں کے باعث کرسمس کی خریداری شدید متاثر ہوئی ہے۔
+وفاقی وزیر طارق فضل چوہدری نے زور دے کر کہا ہے کہ ریاست کی رٹ برقرار رکھنا کسی بھی سیاسی طاقت سے زیادہ اہم ہے۔ ان کا کہنا تھا کہ امن و امان پر کوئی سمجھوتہ نہیں کیا جا سکتا۔
 
-First reported by Dawn; also reported by Geo News
+First reported by The Express Tribune
 
-#FranceProtests #Paris #CostOfLiving #France #WorldNews
+#PakistanPolitics #StateWrit #TariqFazal #KPNews
 ```
 
-### Federal Government Fixes Sugarcane Purchase Rate at Rs425 Per Maund  [NORMAL]
-- Poster: وفاقی حکومت نے گنے کی قیمت 425 روپے فی من مقرر کر دی / Govt Fixes Sugarcane Price at Rs425 Per Maund | category economy
-- Alternative headline: Govt Fixes Sugarcane Support Price at Rs425 Per Maund
+### Pakistan dispatches 100 tonnes of emergency relief to cyclone-hit Maldives  [NORMAL]
+- Poster: پاکستان نے سمندری طوفان سے متاثرہ مالدیپ کو 100 ٹن امداد بھیج دی / Pakistan Sends 100 Tonnes Relief to Cyclone-Hit Maldives | category disaster
+- Alternative headline: Maldives receives 100 tonnes of humanitarian relief aid from Pakistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5
-- Supporting coverage: ProPakistani, samaa tv, ARY News
-- Keywords: sugarcane price, sugar mills, Pakistan agriculture, per maund, economic policy | hashtags: #SugarcanePrice #PakistanEconomy #Agriculture #Farmers #Pakistan
-- Scheduled: Sun 20 Dec, 03:31 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune, Dawn
+- Keywords: Maldives relief, humanitarian aid, cyclone relief, Pakistan aid, emergency cargo | hashtags: #PakistanAid #Maldives #DisasterRelief #HumanitarianAssistance
+- Scheduled: Sun 20 Dec, 06:20 AM PKT
 - Caption:
 ```
-The federal government has set the official purchase price for sugarcane at Rs425 per maund across the country.
+Pakistan has dispatched 100 tonnes of critical humanitarian relief supplies to support the Maldives following severe cyclone damage.
 
-The federal government has officially fixed the sugarcane purchase price at Rs425 per maund. The decision sets the benchmark procurement rate for growers and sugar mills for the current crushing season across Pakistan.
+Pakistan has dispatched a consignment of 100 tonnes of humanitarian relief goods to the Maldives to assist the island nation in recovering from the destruction caused by a severe cyclone, providing vital supplies to affected communities.
 
-وفاقی حکومت نے گنے کی سرکاری خریداری قیمت 425 روپے فی من مقرر کر دی ہے۔ اس فیصلے کا اطلاق ملک بھر کی شوگر ملوں اور کاشتکاروں پر ہوگا۔
+پاکستان نے شدید سمندری طوفان سے متاثر ہونے والے مالدیپ کے لیے 100 ٹن وزنی امدادی سامان روانہ کر دیا ہے۔ یہ سامان متاثرہ علاقوں کے عوام کی فوری ضروریات پوری کرنے کے لیے بھیجا گیا ہے۔
 
-First reported by samaa tv; also reported by ProPakistani and ARY News
+First reported by The Express Tribune
 
-#SugarcanePrice #PakistanEconomy #Agriculture #Farmers #Pakistan
+#PakistanAid #Maldives #DisasterRelief #HumanitarianAssistance
 ```
 
-### Geo News Airs Report Card Episode for December 19  [NORMAL]
-- Poster: جیو نیوز کا پروگرام 'رپورٹ کارڈ' 19 دسمبر / Geo News Airs 'Report Card' 19th December | category other
-- Alternative headline: Geo News Releases New Episode of Political Talk Show Report Card
+### Bilawal vows to fiercely resist alleged conspiracies aimed at dividing Sindh  [NORMAL]
+- Poster: سندھ کو تقسیم کرنے کی کسی بھی سازش کا بھرپور مقابلہ کریں گے: بلاول / Bilawal Vows to Resist Any Division of Sindh | category politics
+- Alternative headline: PPP Chairman Bilawal strongly rejects any move to divide Sindh province
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMif0FVX3lxTFBjb3dPeW1YdE9HN0JhbkZ1RGtVUWZWR292clZvMmRoMVhIbFhqS2RjR0xfcWVJRldEZVdKWi1WUXNPNGtFNTY5M3ozVF9mMkxqUWdwME9Pb0xqc05DYVJ1bkF6Z2thWkF3dFZ6MUpwNWstcGxRb3BNOHB0ZW9JTmc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMif0FVX3lxTFBjb3dPeW1YdE9HN0JhbkZ1RGtVUWZWR292clZvMmRoMVhIbFhqS2RjR0xfcWVJRldEZVdKWi1WUXNPNGtFNTY5M3ozVF9mMkxqUWdwME9Pb0xqc05DYVJ1bkF6Z2thWkF3dFZ6MUpwNWstcGxRb3BNOHB0ZW9JTmc?oc=5
-- Supporting coverage: Geo News, Geo News
-- Keywords: Report Card, Geo News, current affairs, Pakistan talk show, television broadcast | hashtags: #GeoNews #ReportCard #PakistanPolitics #TalkShow
-- Scheduled: Sun 20 Dec, 03:41 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune
+- Keywords: Bilawal Bhutto, Sindh division, PPP, Sindh politics, provincial autonomy | hashtags: #BilawalBhutto #Sindh #PPP #PakistanPolitics
+- Scheduled: Sun 20 Dec, 06:30 AM PKT
 - Caption:
 ```
-Geo News aired the December 19 episode of its current affairs discussion show Report Card.
+PPP Chairman Bilawal Bhutto-Zardari declared that any conspiracy or effort aimed at dividing Sindh will face unyielding resistance.
 
-Geo News aired the December 19, 2026 edition of its current affairs programme Report Card, featuring panel analyses of prevailing national political developments and contemporary issues.
+PPP Chairman Bilawal Bhutto-Zardari firmly rejected any notion of dividing Sindh province, pledging full resistance against any alleged political moves aimed at territorial division. He insisted the people of Sindh remain united against divisive politics.
 
-جیو نیوز پر 19 دسمبر 2026 کو حالاتِ حاضرہ کے پروگرام 'رپورٹ کارڈ' کی نئی قسط نشر کی گئی جس میں ملکی سیاسی امور پر گفتگو کی گئی۔
+پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے سندھ کی تقسیم سے متعلق تمام تر سازشوں کا ڈٹ کر مقابلہ کرنے کا عزم ظاہر کیا ہے اور کہا ہے کہ صوبے کی تقسیم کو کسی صورت قبول نہیں کیا جائے گا۔
 
-According to Geo News
+First reported by The Express Tribune
 
-#GeoNews #ReportCard #PakistanPolitics #TalkShow
+#BilawalBhutto #Sindh #PPP #PakistanPolitics
 ```
 
-### Pakistan Urged to Boost Trade and Tap US Consumer Market  [NORMAL]
-- Poster: پاکستان کو امریکی مارکیٹ سے فائدہ اٹھانے کا مشورہ / Pakistan Urged to Tap US Market | category economy
-- Alternative headline: Experts Call on Pakistan to Expand Exports into US Market
+### Pakistan and Saudi Arabia reaffirm strategic partnership and enduring historical bond  [NORMAL]
+- Poster: پاکستان اور سعودی عرب کا اپنے خصوصی اور اسٹریٹجک تعلقات کا اعادہ / Pakistan and Saudi Arabia Reaffirm Special Strategic Bond | category world
+- Alternative headline: Saudi Arabia and Pakistan hail special fraternal relationship and mutual ties
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan US trade, US market, Pakistan exports, trade expansion, economy | hashtags: #PakistanTrade #USMarket #Exports #PakistanEconomy #Commerce
-- Scheduled: Sun 20 Dec, 03:51 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5
+- Supporting coverage: News of Bahrain, Dawn
+- Keywords: Pak-Saudi relations, strategic bond, diplomacy, bilateral ties, Saudi Arabia | hashtags: #PakSaudiTies #Pakistan #SaudiArabia #Diplomacy
+- Scheduled: Sun 20 Dec, 06:40 AM PKT
 - Caption:
 ```
-Economic observers and trade stakeholders have stressed the urgent need for Pakistan to boost exports and tap into the lucrative United States market.
+Pakistan and Saudi Arabia have reaffirmed their deep, historical bond, vowing to strengthen strategic cooperation across key diplomatic and economic areas.
 
-Pakistan has been urged to actively explore and expand its footprint in the United States market to enhance export revenues and strengthen foreign trade, according to reported industry calls.
+Officials from Pakistan and Saudi Arabia reiterated the strength of their enduring bilateral relationship, describing it as a special strategic bond. Both sides reaffirmed their mutual dedication to expanding cooperation across diplomatic, economic, and regional security initiatives.
 
-ماہرین نے برآمدات میں اضافے اور تجارتی تعلقات کے استحکام کے لیے پاکستان پر امریکی مارکیٹ کے وسیع مواقع سے بھرپور فائدہ اٹھانے پر زور دیا ہے۔
+پاکستان اور سعودی عرب نے اپنے گہرے اور تاریخی تعلقات کا اعادہ کرتے ہوئے باہمی اسٹریٹجک شراکت داری کو مزید فروغ دینے کے عزم کا اظہار کیا ہے۔ دونوں ممالک نے ہر شعبے میں تعاون بڑھانے پر زور دیا ہے۔
 
-According to The Express Tribune
+First reported by Dawn
 
-#PakistanTrade #USMarket #Exports #PakistanEconomy #Commerce
+#PakSaudiTies #Pakistan #SaudiArabia #Diplomacy
 ```
 
-### Biggest Supermoon in Eight Years Arrives December 23  [NORMAL]
-- Poster: 8 سال کا سب سے بڑا سُپرمون 23 دسمبر کو نمودار ہوگا / Biggest Supermoon in 8 Years Coming Dec 23 | category science
-- Alternative headline: Earth Prepares for Closest and Brightest Supermoon Since 2018
+### China halts Dune screening following controversy over Dalai Lama costume inspiration  [NORMAL]
+- Poster: دوبارہ تنازع: چین نے دلائی لاما کے حوالے پر فلم ڈِون کی نمائش روک دی / China Cancels Dune Screening Over Dalai Lama Costume Row | category world
+- Alternative headline: China cancels Dune screenings amid public uproar over Dalai Lama link
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/695752-december-full-moon-biggest-supermoon-in-8-years-arrives-december-23 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/695752-december-full-moon-biggest-supermoon-in-8-years-arrives-december-23
-- Supporting coverage: Geo News
-- Keywords: December supermoon, cold moon, astronomy, full moon 2026, skywatchers | hashtags: #Supermoon #ColdMoon #Astronomy #Space #Skywatchers
-- Scheduled: Sun 20 Dec, 04:01 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5
+- Supporting coverage: Dawn
+- Keywords: China Dune screening, Dalai Lama controversy, Dune cinema, Hollywood in China, film censorship | hashtags: #China #Dune #DalaiLama #Hollywood
+- Scheduled: Sun 20 Dec, 06:50 AM PKT
 - Caption:
 ```
-Stargazers are set for a rare celestial event as the closest and brightest full moon in eight years lights up the night sky on December 23.
+Screenings of the Dune franchise were abruptly cancelled in China following intense backlash over remarks linking costume inspiration to the Dalai Lama.
 
-The brightest full moon since 2018, known as the 'cold moon', will peak on December 23. Passing just 221,667 miles from Earth, it represents the closest supermoon in eight years, with another this close not expected until February 2028.
+Cinemas in China cancelled screenings related to the Dune franchise after public controversy erupted over a costume designer citing the Dalai Lama as inspiration. The decision followed intense online backlash concerning political sensitivities surrounding Tibetan leadership.
 
-23 دسمبر کو 2018 کے بعد کا سب سے بڑا اور روشن ترین 'سُپرمون' آسمان پر نمودار ہوگا۔ یہ چاند زمین سے 221,667 میل کے فاصلے پر ہوگا، اور ایسا نظارہ اب دوبارہ فروری 2028 میں دیکھا جا سکے گا۔
+چین میں ہالی ووڈ فلم فرنچائز ڈِون کی نمائش اس وقت منسوخ کر دی گئی جب فلم کے ملبوسات سے متعلق دلائی لاما کے حوالے پر عوام اور سوشل میڈیا میں شدید تنازع کھڑا ہو گیا۔
 
-According to Geo News
+First reported by Dawn
 
-#Supermoon #ColdMoon #Astronomy #Space #Skywatchers
+#China #Dune #DalaiLama #Hollywood
 ```
 
-### Bilawal Claims 'Conspiracy' Underway to Divide Sindh After Shehbaz Talks  [NORMAL]
-- Poster: سندھ کو تقسیم کرنے کی سازش ہو رہی ہے: بلاول بھٹو کا دعویٰ / Bilawal Warns of 'Conspiracy' to Break Sindh | category politics
-- Alternative headline: Bilawal Warns Against Any 'Conspiracy' to Break Up Sindh
+### Juventus dominate Roma 3-0 while Milan stumble against Como in Serie A  [NORMAL]
+- Poster: سیری اے: یووینٹس نے روما کو 3-0 سے ہرا دیا، میلان اور کومو کا میچ برابر / Juventus Cruise Past Roma 3-0; Milan Held by Como | category sports
+- Alternative headline: Juventus cruise past Roma as Como hold AC Milan to draw
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlUzMHBndWs4Y3RvbTFGdGpzQnd6R0xXM1FyZVdEdDk2cjk5bE1pVkVrX0tleVlUNXl4VmlndEtwdmhsdmV5bkFSb3pha1A5Y0c3MjJXX2tDa1lTWWpiSDNxVDJpRXRQRGkyTVVpNG8ybWFrU2Q2YnQ2MllaVzFCQjFQTi1HR3hyNEt2OE5NTFBnR3djejlxbC1scVhiRDd1a2hxdDVERFU3Q2JrWEVTeTJJZGVOdkhQOFRHU1JlV3NqUE1MV0Vydw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Bilawal Bhutto, Sindh division, Shehbaz Sharif, new provinces, PPP | hashtags: #BilawalBhutto #Sindh #PakistanPolitics #ShehbazSharif #PPP
-- Scheduled: Sun 20 Dec, 04:11 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a
+- Supporting coverage: Dawn Latest
+- Keywords: Juventus vs Roma, Serie A, AC Milan, Como, Luciano Spalletti | hashtags: #SerieA #Juventus #ASRoma #ACMilan
+- Scheduled: Sun 20 Dec, 07:00 AM PKT
 - Caption:
 ```
-PPP Chairman Bilawal Bhutto Zardari has warned of a conspiracy to divide Sindh, days after discussions with Prime Minister Shehbaz Sharif regarding provinces.
+Juventus secured a commanding 3-0 victory over AS Roma at the Stadio Olimpico, while AC Milan dropped points in a 1-1 draw against Como.
 
-PPP Chairman Bilawal Bhutto-Zardari stated that a conspiracy is underway to break Sindh, coming shortly after his meeting with Prime Minister Shehbaz Sharif on provincial matters. Bilawal strongly voiced opposition to any plans aiming to divide the province.
+Juventus defeated AS Roma 3-0 courtesy of goals from Randal Kolo Muani, Nick Woltemade, and Francisco Conceicao, lifting coach Luciano Spalletti's team to sixth place in Serie A. Meanwhile, AC Milan were held to a 1-1 draw at home by Como.
 
-پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے دعویٰ کیا ہے کہ سندھ کو توڑنے کی سازش کی جا رہی ہے۔ یہ بیان وزیراعظم شہباز شریف سے صوبوں کے معاملے پر بات چیت کے چند روز بعد سامنے آیا ہے۔
+اطالوی لیگ سیری اے میں یووینٹس نے اے ایس روما کو 3-0 سے آؤٹ کلاس کر دیا۔ رینڈل کولو میوانی، نک وولٹماڈے اور فرانسسکو کونسیکاؤ نے گول اسکور کیے۔ دوسری جانب اے سی میلان اور کومو کا میچ 1-1 سے برابر رہا۔
 
-According to The Express Tribune
+First reported by Dawn Latest
 
-#BilawalBhutto #Sindh #PakistanPolitics #ShehbazSharif #PPP
+#SerieA #Juventus #ASRoma #ACMilan
 ```
 
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 15
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -321,7 +333,7 @@ According to The Express Tribune
 - [queued] promo | [YouTube] BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF  | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
-- [queued] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
+- [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [queued] normal | PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan | Sun 20 Dec, 12:52 AM PKT
 - [queued] normal | Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subs | Sun 20 Dec, 01:02 AM PKT
 - [queued] normal | Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan | Sun 20 Dec, 01:12 AM PKT
@@ -331,10 +343,20 @@ According to The Express Tribune
 - [queued] normal | Pakistan Urged to Boost Trade and Tap US Consumer Market | Sun 20 Dec, 03:51 AM PKT
 - [queued] normal | Biggest Supermoon in Eight Years Arrives December 23 | Sun 20 Dec, 04:01 AM PKT
 - [queued] normal | Bilawal Claims 'Conspiracy' Underway to Divide Sindh After Shehbaz Tal | Sun 20 Dec, 04:11 AM PKT
+- [queued] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
+- [queued] normal | Pakistan dispatches 100 tonnes of emergency relief to cyclone-hit Mald | Sun 20 Dec, 06:20 AM PKT
+- [queued] normal | Bilawal vows to fiercely resist alleged conspiracies aimed at dividing | Sun 20 Dec, 06:30 AM PKT
+- [queued] normal | Pakistan and Saudi Arabia reaffirm strategic partnership and enduring  | Sun 20 Dec, 06:40 AM PKT
+- [queued] normal | China halts Dune screening following controversy over Dalai Lama costu | Sun 20 Dec, 06:50 AM PKT
+- [queued] normal | Juventus dominate Roma 3-0 while Milan stumble against Como in Serie A | Sun 20 Dec, 07:00 AM PKT
 
 ## Publishing this run
-- Published 'Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20'.
+- Published 'Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Putin'.
 
 ## Gemini usage
-- Calls: 1 | prompt tokens: 6968 | output tokens: 3950
-- Errors: 0
+- Calls: 2 | prompt tokens: 7667 | output tokens: 3201
+- Errors: 1
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
