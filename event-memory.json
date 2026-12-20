@@ -291869,7 +291869,1231 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4276c7641dc1acf8e480c682",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:01:56+00:00",
+      "last_update": "2026-12-20T23:29:28+00:00",
+      "event": "Cartoon: 21 December, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "cartoon",
+        "dawn",
+        "december"
+      ],
+      "source_excerpt": "Cartoon: 21 December, 2026 Dawn",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82bHplWWpqd2tvZ2VZTjEyblJZbmxmRnhPYmx5TDVoOUJmSldJTC00dHhtNVZxczgwVU1CeDNLd2JOeWMxdUF4NzhDNVRFeFhuNEMyR3cwSzNmS0VUUzhXS2dFSGQ0MlJMYm5uWjNmTQ?oc=5",
+          "published_at": "2026-12-20T21:01:56+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGY2TThNUjVYQnFtb0wzQl9BYjB1MGFVQTRjZFhnS3QtVG5qN044VmJYVTVMamRKc2ZmY1RZQngxeE1tVV8wOFlLX3dxVjJnZHB6WTBrRGlIbzRMTEhFNG1PMGVpVkVvQkE?oc=5",
+          "published_at": "2026-12-20T22:40:20+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOV8ybWM0Yk9DSWlUZ3BtZ29qMHZ0enk4N0d2MHY3c0Rpc1BxSFZjYmVuQ0Exbjk0YUYxNmF0dDVZenlIUS1SLWhLTFBQS2pMTnlibHgxeDloUWJmU0d0RkRnSFZaOHlzb0I4SGh1Rk1wSW5xT29Ub0drZXljTVRUVFZTODEyekNlVDYwMzdlbGhianlEcUpGSDJtb0g2cnZQWkFFLXpOM1dydGpUNl84?oc=5",
+          "published_at": "2026-12-20T23:29:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGY2TThNUjVYQnFtb0wzQl9BYjB1MGFVQTRjZFhnS3QtVG5qN044VmJYVTVMamRKc2ZmY1RZQngxeE1tVV8wOFlLX3dxVjJnZHB6WTBrRGlIbzRMTEhFNG1PMGVpVkVvQkE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a30d75fa6668f034355a4ed9",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T23:28:05+00:00",
+      "last_update": "2026-12-20T23:28:05+00:00",
+      "event": "Real Madrid down Deportivo to hold Barca gap, Atletico win",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "atletico",
+        "barca",
+        "dawn",
+        "deportivo",
+        "down",
+        "gap",
+        "hold",
+        "madrid",
+        "real",
+        "win"
+      ],
+      "source_excerpt": "Real Madrid down Deportivo to hold Barca gap, Atletico win Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGEzemtxZGJTVi1FNGNNM0dEbkE3aEhqa1E3N2VBc245N0R0a3U4a2duUEk5OTBKU2RnWTF1Vkh3UlJ2cDNtVFJWWmdQbHdsMmU5TTZadUV4dHNSdjFheDVwUEtkVVZ5THh3ZW04MFlZT09aX1pzNXZ2WndrMVhSbUd6Snd4NmI2OEM2OWNmbDhOVTFnc2c?oc=5",
+          "published_at": "2026-12-20T23:28:05+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052729/real-madrid-down-deportivo-to-hold-barca-gap-atletico-win",
+          "published_at": "2026-12-20T23:28:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGEzemtxZGJTVi1FNGNNM0dEbkE3aEhqa1E3N2VBc245N0R0a3U4a2duUEk5OTBKU2RnWTF1Vkh3UlJ2cDNtVFJWWmdQbHdsMmU5TTZadUV4dHNSdjFheDVwUEtkVVZ5THh3ZW04MFlZT09aX1pzNXZ2WndrMVhSbUd6Snd4NmI2OEM2OWNmbDhOVTFnc2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ebce14f93c46aa9fe5cf163",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T20:49:55+00:00",
+      "last_update": "2026-12-20T22:20:47+00:00",
+      "event": "Pakistan's first IoT network goes live",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "first",
+        "goes",
+        "iot",
+        "live",
+        "network",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan's first IoT network goes live The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOakxuRmQwb1ROdHpOQVpxOXM5NlJNVFRaVlRya3N2a29LalVfckM5Y2pmMll6Q1JDYlRvc0hrcHF2ZGthc05Nb0N3ZEZpa1g4ekdFZ3VUTnZ6dGF1Z19EYmJreEJFTVlQVXFXUm5uOU5nQnVtelVaNURxeUp1bjFXU0NhTTVSbjAxeGczY2loWEp3dHZkZ3NXcmpfMjFpWEhYRllXcklnUDFESldkbFRoWnhPb2dfSUc4RGpXWHRoeU1IbzZkblE?oc=5",
+          "published_at": "2026-12-20T20:49:55+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeVUtU0V0MVQ2YmhQSVpTZ1R0RDZtc1YzcThucUlUZ2ZYUXRZNHM4OXhPNjh4REtGV1NLVnVQeVRSYmhQTEdxTVhxWmU5OHJNRjJVajgySDVQYmxxZmhzbW8tc0M2MTd2UlE0MkZTNm9EWGRDZjJwVnlralF4VlHSAYcBQVVfeXFMTnJNVmZXaFJOcmNQZG5WTVNnTU9ZTmJHU3h0NEFKZlhPeEpWakNYendQZEpIUW43emxpa1FCX0lNUE04SUc5T2lublNXbXd4RjNMYUtCZG5aN3EzREpMLW5jS0ZyeXNIbEZOX29RV2VmQjNiLVhFTURNVDJYd3R3RXBCc19ER19B?oc=5",
+          "published_at": "2026-12-20T22:20:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeVUtU0V0MVQ2YmhQSVpTZ1R0RDZtc1YzcThucUlUZ2ZYUXRZNHM4OXhPNjh4REtGV1NLVnVQeVRSYmhQTEdxTVhxWmU5OHJNRjJVajgySDVQYmxxZmhzbW8tc0M2MTd2UlE0MkZTNm9EWGRDZjJwVnlralF4VlHSAYcBQVVfeXFMTnJNVmZXaFJOcmNQZG5WTVNnTU9ZTmJHU3h0NEFKZlhPeEpWakNYendQZEpIUW43emxpa1FCX0lNUE04SUc5T2lublNXbXd4RjNMYUtCZG5aN3EzREpMLW5jS0ZyeXNIbEZOX29RV2VmQjNiLVhFTURNVDJYd3R3RXBCc19ER19B?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9d9e0e81bcbc57bfa9862f81",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:57:26+00:00",
+      "last_update": "2026-12-20T21:57:26+00:00",
+      "event": "The next-door trap in Pakistan's exports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "door",
+        "exports",
+        "express",
+        "next",
+        "pakistan",
+        "the",
+        "trap",
+        "tribune"
+      ],
+      "source_excerpt": "The next-door trap in Pakistan's exports The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2Y2MVF3Y1dDLU9nZXZyQUVabTNSZXdVeFJpekIwOXpTdWNieFZwREpBdmtRVXlXM09KQ3lVcy1DSDNPUkZEcU5xT19wTmMwVlVsdkkxUmVYXzlKckpUd2VmTFdLaDNpVUlwOWdMTDlLcG9nM0VrQmRFemQxYjUtaE1B0gGKAUFVX3lxTE9RYkprU1NUd2xGWmJtY0cxTEdkcUotb0pBSkdlTEpyVUJ1WGMzVWdIcXZ6RzhxNnJVcE9kMkxQZllYSUpYSFJnUXAyQlMydXFmU0tWQm84NE5WTzJuYmJfZVBZd1duNVNMbzUtUmxZMW9GTjJpQVZJcTJxRFU2ZE00RkxHdW01aWtwUQ?oc=5",
+          "published_at": "2026-12-20T21:57:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2Y2MVF3Y1dDLU9nZXZyQUVabTNSZXdVeFJpekIwOXpTdWNieFZwREpBdmtRVXlXM09KQ3lVcy1DSDNPUkZEcU5xT19wTmMwVlVsdkkxUmVYXzlKckpUd2VmTFdLaDNpVUlwOWdMTDlLcG9nM0VrQmRFemQxYjUtaE1B0gGKAUFVX3lxTE9RYkprU1NUd2xGWmJtY0cxTEdkcUotb0pBSkdlTEpyVUJ1WGMzVWdIcXZ6RzhxNnJVcE9kMkxQZllYSUpYSFJnUXAyQlMydXFmU0tWQm84NE5WTzJuYmJfZVBZd1duNVNMbzUtUmxZMW9GTjJpQVZJcTJxRFU2ZE00RkxHdW01aWtwUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e18fd53ad9c3a056dfc0756e",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T23:06:30+00:00",
+      "last_update": "2026-12-20T23:06:30+00:00",
+      "event": "New provinces may give PTI leverage: Fawad",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "fawad",
+        "give",
+        "leverage",
+        "may",
+        "new",
+        "provinces",
+        "pti",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "New provinces may give PTI leverage: Fawad The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUxNaDN6UHdScm5LOEhJcTA5NTY5VXNZaHljdmxXTFF0WGQ4Q0FXVXZ4bkVnSXBiRllQQ1BEUWhZVW5vQ1J2cXF3eF8zamJ0Nk4tOTFNYkJoakFVUTNxRFFMT2pFYVI2ejdmYjNlOU9USXpDMDhpeFI2c0traEpjLUVSQnjSAYwBQVVfeXFMTml1Yk5pdGpEUEZrZUhLaEV3WGNjeS1uaVY4cno1SGlRbWE0R1JITmYwSXFWcmRLNHlwZzNuSG5KeU5heUtMZGMzeFJJT09sY0l6U0JmNURzODRTcmVfY2JHdmcydU5hcVotTEhkSjZHX05IQmRiNTBoU2lWZC1kT1hFT01OMkdaalFBaEI?oc=5",
+          "published_at": "2026-12-20T23:06:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUxNaDN6UHdScm5LOEhJcTA5NTY5VXNZaHljdmxXTFF0WGQ4Q0FXVXZ4bkVnSXBiRllQQ1BEUWhZVW5vQ1J2cXF3eF8zamJ0Nk4tOTFNYkJoakFVUTNxRFFMT2pFYVI2ejdmYjNlOU9USXpDMDhpeFI2c0traEpjLUVSQnjSAYwBQVVfeXFMTml1Yk5pdGpEUEZrZUhLaEV3WGNjeS1uaVY4cno1SGlRbWE0R1JITmYwSXFWcmRLNHlwZzNuSG5KeU5heUtMZGMzeFJJT09sY0l6U0JmNURzODRTcmVfY2JHdmcydU5hcVotTEhkSjZHX05IQmRiNTBoU2lWZC1kT1hFT01OMkdaalFBaEI?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3c1e7cb0200f193c0e26704",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T22:18:45+00:00",
+      "last_update": "2026-12-20T22:18:45+00:00",
+      "event": "Pakistan pledges NAB autonomy under IMF deal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "autonomy",
+        "deal",
+        "express",
+        "imf",
+        "nab",
+        "pakistan",
+        "pledges",
+        "the",
+        "tribune",
+        "under"
+      ],
+      "source_excerpt": "Pakistan pledges NAB autonomy under IMF deal The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZXa0MzcWFSRGwtN2s0QWowcXRKRFlwOFRJRVRzRHVCWm9VYzkydnYzcU02bmV3bEtHbWlpTThDdG9YY3kzMGkweFAtV0l5b0g5Tk44LTZ2NHBHSTBWRFptRUxTTkFia3h3bFFtV3Z5MTJORDhhbmhBSFlxRTA1QjJtRDdVdlgx0gGQAUFVX3lxTE1tZlloM29xZW8yaHA4TVNoYVpWNEhsVnFtNk82TkhmVEdSdWhteDZfNzV0ejFFeEZ1Z3RCa2Z1R2xidTVLTTFCcFduQWtvWk1KbldiTjdRX0tuLWV0Q3NQcnFrOG9pVVRQYnVJVHNFU3I4ajdQN0dwWnFXN29HRDRVTHFKUzlDbWdBSENwbzB0eQ?oc=5",
+          "published_at": "2026-12-20T22:18:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZXa0MzcWFSRGwtN2s0QWowcXRKRFlwOFRJRVRzRHVCWm9VYzkydnYzcU02bmV3bEtHbWlpTThDdG9YY3kzMGkweFAtV0l5b0g5Tk44LTZ2NHBHSTBWRFptRUxTTkFia3h3bFFtV3Z5MTJORDhhbmhBSFlxRTA1QjJtRDdVdlgx0gGQAUFVX3lxTE1tZlloM29xZW8yaHA4TVNoYVpWNEhsVnFtNk82TkhmVEdSdWhteDZfNzV0ejFFeEZ1Z3RCa2Z1R2xidTVLTTFCcFduQWtvWk1KbldiTjdRX0tuLWV0Q3NQcnFrOG9pVVRQYnVJVHNFU3I4ajdQN0dwWnFXN29HRDRVTHFKUzlDbWdBSENwbzB0eQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2bafc3a60e943020a998e3f2",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:45:15+00:00",
+      "last_update": "2026-12-20T21:45:15+00:00",
+      "event": "Pakistan after the IMF",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "express",
+        "imf",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan after the IMF The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NaWlkU0JBVjFmYXVQRWdkSDQ5T1pVM2VNb1NibzdwNkNhVEpsaEJqWU9rZnB2bFdROWxtVUJnQ05PUUZYRHZUbDFyT2NmTFNfSjkxbHNrWW4xLUJrYkRrR2Z4XzZvZVB6Zms00gFzQVVfeXFMUGozSnV2NXg2bkF0VE1Ua1ctUUdqSHRBMlZvLVhudkhvYk1NekRhcGRDTXE5UmJkaUJNUVNxZ3FWWmdORTNFZkMyZTR6Wjcyb0ZUdFpsTlBaNzROMThhYl9UY2pVVWZ2UXl4dms0akF5Q2cxUQ?oc=5",
+          "published_at": "2026-12-20T21:45:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NaWlkU0JBVjFmYXVQRWdkSDQ5T1pVM2VNb1NibzdwNkNhVEpsaEJqWU9rZnB2bFdROWxtVUJnQ05PUUZYRHZUbDFyT2NmTFNfSjkxbHNrWW4xLUJrYkRrR2Z4XzZvZVB6Zms00gFzQVVfeXFMUGozSnV2NXg2bkF0VE1Ua1ctUUdqSHRBMlZvLVhudkhvYk1NekRhcGRDTXE5UmJkaUJNUVNxZ3FWWmdORTNFZkMyZTR6Wjcyb0ZUdFpsTlBaNzROMThhYl9UY2pVVWZ2UXl4dms0akF5Q2cxUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64f3e18a0ac3643b65409493",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:45:00+00:00",
+      "last_update": "2026-12-20T21:45:00+00:00",
+      "event": "Pakistan's rankings: is the tide finally turning?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "finally",
+        "pakistan",
+        "rankings",
+        "the",
+        "tide",
+        "tribune",
+        "turning"
+      ],
+      "source_excerpt": "Pakistan's rankings: is the tide finally turning? The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0xnMFNERkFhYVdBWTNpcGk1ck13bkwtOU5qSXV2VWVZekt1anFORFJjR3k0UE5xanBwV2xhU2dOZTRpSkNNbXlYSHNqSU9ibkRPcG9uUUFIbEtLRG1MMWtOWHFQMTk4Z1VDQXBTZW9RLXBzSUl0emtUc0dQZXZONTZnbjNLVm10UE5R0gGTAUFVX3lxTE94OU5hUUhvTVFudi1FUWZZdDgwS19kSThPZ3VBSkNGUGp0bTdBRUhUbjVZLTV1dEQ4OGlETDJxbzRKa0NZbzFTbFI4aU56MjhMTzVVZHJLWXNQYS1FblJzclhCYVlaTXpkZ2FoZnBTRHdXNndhOGxPU1BJNXhaaEJLQllWZ2Z6SEMzcElfUjVkWWNWSQ?oc=5",
+          "published_at": "2026-12-20T21:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0xnMFNERkFhYVdBWTNpcGk1ck13bkwtOU5qSXV2VWVZekt1anFORFJjR3k0UE5xanBwV2xhU2dOZTRpSkNNbXlYSHNqSU9ibkRPcG9uUUFIbEtLRG1MMWtOWHFQMTk4Z1VDQXBTZW9RLXBzSUl0emtUc0dQZXZONTZnbjNLVm10UE5R0gGTAUFVX3lxTE94OU5hUUhvTVFudi1FUWZZdDgwS19kSThPZ3VBSkNGUGp0bTdBRUhUbjVZLTV1dEQ4OGlETDJxbzRKa0NZbzFTbFI4aU56MjhMTzVVZHJLWXNQYS1FblJzclhCYVlaTXpkZ2FoZnBTRHdXNndhOGxPU1BJNXhaaEJLQllWZ2Z6SEMzcElfUjVkWWNWSQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1f0290d0de1fab81deba0bd",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:03:00+00:00",
+      "last_update": "2026-12-20T21:05:06+00:00",
+      "event": "US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "chip",
+        "controls",
+        "export",
+        "heads",
+        "house",
+        "international",
+        "news",
+        "nvidia",
+        "passes",
+        "scrutiny",
+        "senate",
+        "the"
+      ],
+      "source_excerpt": "US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5",
+          "published_at": "2026-12-20T21:03:00+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "published_at": "2026-12-20T21:05:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b322bd95be902e6acea657c4",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T20:49:10+00:00",
+      "last_update": "2026-12-20T20:49:10+00:00",
+      "event": "Pakistan's rupee strengthens over 1.4% as reserves improve, dollar premium narrows",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "billion",
+        "booth",
+        "cites",
+        "conditions",
+        "counts",
+        "currency",
+        "december",
+        "dollar",
+        "economic",
+        "exchange",
+        "external",
+        "falls",
+        "foreign",
+        "improve",
+        "improving",
+        "july",
+        "market",
+        "narrows",
+        "nearly",
+        "notes",
+        "open",
+        "over",
+        "pakistan",
+        "pakistani",
+        "peshawar",
+        "premium",
+        "reach",
+        "reserves",
+        "reuterskiani",
+        "rupee",
+        "strengthens",
+        "stronger",
+        "trader"
+      ],
+      "source_excerpt": "A trader counts Pakistani rupee notes at a currency exchange booth in Peshawar, Pakistan, July 29, 2025. — ReutersKiani cites stronger reserves, improving external economic conditions.Foreign exchange reserves reach nearly $26.94 billion by December 11.Open-market dollar premium falls to...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695876-rupee-gains-14-against-dollar-in-2026-as-currency-extends-winning-streak",
+          "published_at": "2026-12-20T20:49:10+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnRuMGY4MVhtRHQtekNxTF94WjZrYnNSQmh6blRnRFVTY1Y4cl8wYWNmYkxPQ1VDNmFQU0N4c01xWThRdE0tQlRHcXVmU1otUUpuYXhLd2dYelRBNHhnQlNDVUp1QnpPNS02Q0xaMkFlNVpWSlNBcHIyT1pva3JKY1djWmZ1Qmp3bEJkNkF2R0haaWQ5cENzanJsZ0gzWkczZkxSTVNNd3Q?oc=5",
+          "published_at": "2026-12-20T20:49:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695876-rupee-gains-14-against-dollar-in-2026-as-currency-extends-winning-streak",
+        "publisher_url": "https://www.geo.tv/latest/695876-rupee-gains-14-against-dollar-in-2026-as-currency-extends-winning-streak",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c20636568cab0fcc5eef541c",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T23:42:08+00:00",
+      "last_update": "2026-12-20T23:42:08+00:00",
+      "event": "Freiburg go second in Bundesliga after late Goto dagger sinks Stuttgart",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "before",
+        "break",
+        "bundesliga",
+        "but",
+        "course",
+        "dagger",
+        "draw",
+        "for",
+        "freiburg",
+        "front",
+        "goal",
+        "goto",
+        "had",
+        "home",
+        "hosts",
+        "japan",
+        "keisuke",
+        "late",
+        "match",
+        "mate",
+        "maximilian",
+        "mittelstaedt",
+        "over",
+        "place",
+        "put",
+        "second",
+        "sinks",
+        "snatched",
+        "spend",
+        "stoppage",
+        "stuttgart",
+        "suzuki",
+        "team",
+        "the",
+        "time",
+        "vfb",
+        "will",
+        "win",
+        "winter",
+        "yuito"
+      ],
+      "source_excerpt": "Freiburg will spend the winter break in second place in the Bundesliga after a stoppage-time Keisuke Goto goal snatched a 2-1 home win over VfB Stuttgart. Goto’s Japan team-mate Yuito Suzuki put the hosts in front, but Maximilian Mittelstaedt’s goal had the match on course for a draw, before Goto’s",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052730/freiburg-go-second-in-bundesliga-after-late-goto-dagger-sinks-stuttgart",
+          "published_at": "2026-12-20T23:42:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052730/freiburg-go-second-in-bundesliga-after-late-goto-dagger-sinks-stuttgart",
+        "publisher_url": "https://www.dawn.com/news/2052730/freiburg-go-second-in-bundesliga-after-late-goto-dagger-sinks-stuttgart",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7e93df7effcefa9d4a681f0",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T22:44:00+00:00",
+      "last_update": "2026-12-20T22:44:00+00:00",
+      "event": "Studio banned Kat Dennings' arms from 'Nick and Norah's Infinite Playlist'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "and",
+        "arms",
+        "banned",
+        "before",
+        "big",
+        "brief",
+        "costume",
+        "dennings",
+        "did",
+        "executive",
+        "fitting",
+        "for",
+        "from",
+        "her",
+        "infinite",
+        "kat",
+        "look",
+        "make",
+        "nick",
+        "norah",
+        "not",
+        "one",
+        "playlist",
+        "posted",
+        "said",
+        "saturday",
+        "says",
+        "screen",
+        "sent",
+        "she",
+        "studio",
+        "supervise",
+        "sure",
+        "the",
+        "tiktok",
+        "too",
+        "turned",
+        "was",
+        "who",
+        "with",
+        "woman"
+      ],
+      "source_excerpt": "Kat Dennings says a studio executive was sent to supervise her costume fitting for Nick and Norah's Infinite Playlist with one brief, to make sure she did not look too big on screen. In a TikTok posted on Saturday, the actor said the woman who turned up to the fitting before the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695882-studio-banned-kat-dennings-arms-from-nick-and-norahs-infinite-playlist",
+          "published_at": "2026-12-20T22:44:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695882-studio-banned-kat-dennings-arms-from-nick-and-norahs-infinite-playlist",
+        "publisher_url": "https://www.geo.tv/latest/695882-studio-banned-kat-dennings-arms-from-nick-and-norahs-infinite-playlist",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b229d8acef7ff244104f63f",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T22:31:39+00:00",
+      "last_update": "2026-12-20T22:31:39+00:00",
+      "event": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afp",
+        "and",
+        "attack",
+        "attacks",
+        "billows",
+        "black",
+        "capital",
+        "claim",
+        "claimed",
+        "company",
+        "damage",
+        "east",
+        "erupt",
+        "facility",
+        "filehouthis",
+        "fires",
+        "flames",
+        "follow",
+        "following",
+        "gasco",
+        "group",
+        "hit",
+        "houthi",
+        "houthis",
+        "installations",
+        "jazan",
+        "jeddah",
+        "lpg",
+        "near",
+        "oil",
+        "pipeline",
+        "ports",
+        "reports",
+        "saturday",
+        "saudi",
+        "say",
+        "several",
+        "smoke",
+        "strikes",
+        "target",
+        "targeted",
+        "the",
+        "they",
+        "thick",
+        "west"
+      ],
+      "source_excerpt": "Thick black smoke billows as flames erupt following a Houthi-claimed attack on an oil facility near the Saudi capital on Saturday. — AFP/FileHouthis say they hit GASCO, Jeddah and Jazan ports, oil pipeline.Group reports damage, fires at several targeted Saudi installations.Attacks follow...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "published_at": "2026-12-20T22:31:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+        "publisher_url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f22886ec5603b29dc5865eb",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T23:22:21+00:00",
+      "last_update": "2026-12-20T23:22:21+00:00",
+      "event": "PM expresses grief over Turkiye quake",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "expresses",
+        "grief",
+        "over",
+        "quake",
+        "the",
+        "tribune",
+        "turkiye"
+      ],
+      "source_excerpt": "PM expresses grief over Turkiye quake The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MQUcteU4xekNlVkt4emJCUElGTDBvU0d3am02T3VxVlR3TXltRlZCaGw1YlpJdkdzUGxRVE9YRDRxUU9NelVXS2tFa1JKOXdiRjVxS296N3pSVWtpR2Q0LWhlSV9EVmV3a2xtcFkzalhSOVp2QjdwZG1wZE53WDTSAYcBQVVfeXFMTXlmMF9ISXVRLVJVZVhGYXFTTnpSMnJZQ21OME1VWVp6NjlsbDFrUHJ3V1h4MG94UVdVWVR1cWozLW1zRG9GVzNVYUtUcmtIVTVZNWdWT3A0TXlXcUdNMldxWkh5SHRaUURQQm9XOVNBVWUwcTllZEtnekk0empmRG1pdXJVdy1V?oc=5",
+          "published_at": "2026-12-20T23:22:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MQUcteU4xekNlVkt4emJCUElGTDBvU0d3am02T3VxVlR3TXltRlZCaGw1YlpJdkdzUGxRVE9YRDRxUU9NelVXS2tFa1JKOXdiRjVxS296N3pSVWtpR2Q0LWhlSV9EVmV3a2xtcFkzalhSOVp2QjdwZG1wZE53WDTSAYcBQVVfeXFMTXlmMF9ISXVRLVJVZVhGYXFTTnpSMnJZQ21OME1VWVp6NjlsbDFrUHJ3V1h4MG94UVdVWVR1cWozLW1zRG9GVzNVYUtUcmtIVTVZNWdWT3A0TXlXcUdNMldxWkh5SHRaUURQQm9XOVNBVWUwcTllZEtnekk0empmRG1pdXJVdy1V?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "74103e01b16ef16ce75e5f20",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:52:28+00:00",
+      "last_update": "2026-12-20T21:52:28+00:00",
+      "event": "Railways performance: a make-or-break case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "break",
+        "case",
+        "express",
+        "make",
+        "performance",
+        "railways",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Railways performance: a make-or-break case The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSjktU2t2TzI3SjV3Mm51ZXJIdVAzY3FGeURiWFdrM2U3cGNWTHhhMFA1V1JHckxMWlVzQXNaQkJyMXB0bkxoZGJqczRQQzcwOUhYelhCeEdUczBuekpnMk5NSDZJbkQ0QjFFcWJIY2pTcjRXa3hPeWpZWmZCRXBSc3liaHHSAYwBQVVfeXFMT3hQVlNlbUtsLTExb0dMWUx2NThoQUdyWk9aVm9iVk1fbUxrazlKdkFob2J5QWVVVXRiQ3JxcVh1N2s0MFY1akdpRDdQdnJmLWVINllscExpeENNN2JyRFIxd0plRmxidTlkVTJaQ21lV19kQXlmWTQzdWRTUjRkQzRrMS1kS0R4NWx3bU8?oc=5",
+          "published_at": "2026-12-20T21:52:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSjktU2t2TzI3SjV3Mm51ZXJIdVAzY3FGeURiWFdrM2U3cGNWTHhhMFA1V1JHckxMWlVzQXNaQkJyMXB0bkxoZGJqczRQQzcwOUhYelhCeEdUczBuekpnMk5NSDZJbkQ0QjFFcWJIY2pTcjRXa3hPeWpZWmZCRXBSc3liaHHSAYwBQVVfeXFMT3hQVlNlbUtsLTExb0dMWUx2NThoQUdyWk9aVm9iVk1fbUxrazlKdkFob2J5QWVVVXRiQ3JxcVh1N2s0MFY1akdpRDdQdnJmLWVINllscExpeENNN2JyRFIxd0plRmxidTlkVTJaQ21lV19kQXlmWTQzdWRTUjRkQzRrMS1kS0R4NWx3bU8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02745f3b00a294d36ff30144",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T22:07:56+00:00",
+      "last_update": "2026-12-20T22:07:56+00:00",
+      "event": "Snowfall intensifies northern cold wave",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cold",
+        "express",
+        "intensifies",
+        "northern",
+        "snowfall",
+        "the",
+        "tribune",
+        "wave"
+      ],
+      "source_excerpt": "Snowfall intensifies northern cold wave The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlhPNS04ejUwc3k4dnd2b2VvenZNQUlyd1IzUW9XTWdpeXRTbjljN3BoT3dHeDJrNjdHMXNiX01yM3d2VFZjbnN1aVFJV0RtUHNMZHA1NUl3Z3Y4bFpRU1E4SDZ6TmM5TUNTUlQwYnBuUmVib1hJN2RqOWljRWFiOGpn0gGKAUFVX3lxTE53NTJvX2V3NGYtNHVDUmRad1p4TzBBTEZ5ZjI2VGNrTHVKSUYzYk9UelIxX19RZUYtbU95VWtkWU5wazVqUS15OXhlTGpnWmlyM2plSWxzR1pSTnhYd0FScVNrNVJkXzcwVHAzUUkwV3lZWTR0R0JhX1ZfSlF4Y25IcXlrNERrVmFjQQ?oc=5",
+          "published_at": "2026-12-20T22:07:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlhPNS04ejUwc3k4dnd2b2VvenZNQUlyd1IzUW9XTWdpeXRTbjljN3BoT3dHeDJrNjdHMXNiX01yM3d2VFZjbnN1aVFJV0RtUHNMZHA1NUl3Z3Y4bFpRU1E4SDZ6TmM5TUNTUlQwYnBuUmVib1hJN2RqOWljRWFiOGpn0gGKAUFVX3lxTE53NTJvX2V3NGYtNHVDUmRad1p4TzBBTEZ5ZjI2VGNrTHVKSUYzYk9UelIxX19RZUYtbU95VWtkWU5wazVqUS15OXhlTGpnWmlyM2plSWxzR1pSTnhYd0FScVNrNVJkXzcwVHAzUUkwV3lZWTR0R0JhX1ZfSlF4Y25IcXlrNERrVmFjQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f60bf7d2e2aca71ae3e2517f",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:43:10+00:00",
+      "last_update": "2026-12-20T21:43:10+00:00",
+      "event": "Small farmers need an ecosystem, not just subsidies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ecosystem",
+        "express",
+        "farmers",
+        "just",
+        "need",
+        "not",
+        "small",
+        "subsidies",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Small farmers need an ecosystem, not just subsidies The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2VPWkljQ01GMlBnU2RLRmttei1XSWtSVkdwTG9vdjdLcXdPTXZyck5PMDNpdFdNX3c0c3Q2WDNBMDB1VUNibTh1OVlkLUZyM2RVSG1ickV0enFZWHloaGNmRnNLNi1GQVdSQnRrYTdHcWVVQk1PQnVoNGptcjJ2TkdSX2Ficlo3SkFpZXlwX07SAZgBQVVfeXFMT1RIeGxiOU1JaF9aRlozWGxqQ1dPY2RqYlBRVE12YVpvOHR3MFZ6N3N5Vy03Q1lyWmRsOVNCQjg5dEdEMHJXY3dKMmxwMDJxNlZVd0ZVSDR0OURtMmotRVhBNllyeFh0Ql96d2R6aGlTZWdCVHdudHBCS2tsT3VKU1BSN0xkaW81VHhsa2xjMVJGblFjOUp0NWE?oc=5",
+          "published_at": "2026-12-20T21:43:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2VPWkljQ01GMlBnU2RLRmttei1XSWtSVkdwTG9vdjdLcXdPTXZyck5PMDNpdFdNX3c0c3Q2WDNBMDB1VUNibTh1OVlkLUZyM2RVSG1ickV0enFZWHloaGNmRnNLNi1GQVdSQnRrYTdHcWVVQk1PQnVoNGptcjJ2TkdSX2Ficlo3SkFpZXlwX07SAZgBQVVfeXFMT1RIeGxiOU1JaF9aRlozWGxqQ1dPY2RqYlBRVE12YVpvOHR3MFZ6N3N5Vy03Q1lyWmRsOVNCQjg5dEdEMHJXY3dKMmxwMDJxNlZVd0ZVSDR0OURtMmotRVhBNllyeFh0Ql96d2R6aGlTZWdCVHdudHBCS2tsT3VKU1BSN0xkaW81VHhsa2xjMVJGblFjOUp0NWE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9de724f16a25fcac4a9642d5",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:30:00+00:00",
+      "last_update": "2026-12-20T21:30:00+00:00",
+      "event": "Acting isn't what Jon Favreau admires most about Robert Downey Jr.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "acting",
+        "admires",
+        "ceremony",
+        "downey",
+        "fame",
+        "favreau",
+        "friend",
+        "guessed",
+        "have",
+        "his",
+        "hollywood",
+        "isn",
+        "jon",
+        "list",
+        "make",
+        "most",
+        "near",
+        "not",
+        "nowhere",
+        "people",
+        "point",
+        "robert",
+        "speaking",
+        "that",
+        "the",
+        "top",
+        "used",
+        "walk",
+        "watching",
+        "what",
+        "would"
+      ],
+      "source_excerpt": "Acting isn't what Jon Favreau admires most about Robert Downey Jr. Jon Favreau used Robert Downey Jr's Hollywood Walk of Fame ceremony to make a point about his friend that most people watching would not have guessed at, the acting is nowhere near the top of the list. Speaking at...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695878-jon-favreau-robert-downey-jr",
+          "published_at": "2026-12-20T21:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695878-jon-favreau-robert-downey-jr",
+        "publisher_url": "https://www.geo.tv/latest/695878-jon-favreau-robert-downey-jr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "80874eefb22056f942697cbf",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:19:37+00:00",
+      "last_update": "2026-12-20T21:19:37+00:00",
+      "event": "Economy in 2027 – key priorities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "economy",
+        "express",
+        "key",
+        "priorities",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Economy in 2027 – key priorities The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xeTNPemxtdVQxb1RUdkllWWNNQ21NTjB2UnRUamU0RnlCY3RTOWFQcS1IRjFyYnJnbDJER1NxTVJ5NXQxQmhxdG5Gbldfa1c4SnE4cVJuUTFJVGFKQzJGWGgxNHVkYTdQRGY2cWEwZ05aZlJSWWfSAX5BVV95cUxQNVR5bTRlSjRSWFBFc0V4Nkt4cW1hQUJXaGpRZlpyZVFITzI2QVM3QUg4alVueXk5d3p0SEtpVmU0TWt6QmR1TkVLVVhCT29UaHgtZG5WTGJuNUVZVmRVQnI2VnNpaG5rdU0wbzNqNzNMd1NUV2NZSnNVbk5jUUE?oc=5",
+          "published_at": "2026-12-20T21:19:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xeTNPemxtdVQxb1RUdkllWWNNQ21NTjB2UnRUamU0RnlCY3RTOWFQcS1IRjFyYnJnbDJER1NxTVJ5NXQxQmhxdG5Gbldfa1c4SnE4cVJuUTFJVGFKQzJGWGgxNHVkYTdQRGY2cWEwZ05aZlJSWWfSAX5BVV95cUxQNVR5bTRlSjRSWFBFc0V4Nkt4cW1hQUJXaGpRZlpyZVFITzI2QVM3QUg4alVueXk5d3p0SEtpVmU0TWt6QmR1TkVLVVhCT29UaHgtZG5WTGJuNUVZVmRVQnI2VnNpaG5rdU0wbzNqNzNMd1NUV2NZSnNVbk5jUUE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b4c72741dfd9adaa31c3635",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:12:53+00:00",
+      "last_update": "2026-12-20T21:12:53+00:00",
+      "event": "وزیراعظم فیول سبسڈی اسکیم ختم کردی گئی",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اسکیم",
+        "اور",
+        "ختم",
+        "دسمبر",
+        "رعایتی",
+        "رکشوں",
+        "سائیکلوں",
+        "سبسڈی",
+        "فیول",
+        "ملے",
+        "موٹر",
+        "نہیں",
+        "وزیراعظم",
+        "ٹوکن",
+        "پہلے",
+        "پیٹرول",
+        "کردی",
+        "کسی",
+        "گئی",
+        "گئی،",
+        "گا۔"
+      ],
+      "source_excerpt": "وزیراعظم فیول سبسڈی اسکیم ختم کردی گئی، اب کسی کو رعایتی پیٹرول نہیں ملے گا۔ موٹر سائیکلوں اور رکشوں کو پہلے سے ملے ٹوکن 27 دسمبر اور...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643677",
+          "published_at": "2026-12-20T21:12:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643677",
+        "publisher_url": "https://jang.com.pk/news/1643677",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9a23b21e65723d46cdc66107",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:01:12+00:00",
+      "last_update": "2026-12-20T21:01:12+00:00",
+      "event": "Waiting for disease!",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disease",
+        "express",
+        "for",
+        "the",
+        "tribune",
+        "waiting"
+      ],
+      "source_excerpt": "Waiting for disease! The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbDh5eDdtVjBkNXlGZktJendPQ1VxT09UNnh1aGpUQmNGQktzX3RvWGRHV3R2eHNHbWdzQUZzWkdHcEZ4d0ZNaXRIRTBuU05TZG45TlZUem81UjZzZy1HeDItRF9GMHUw?oc=5",
+          "published_at": "2026-12-20T21:01:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbDh5eDdtVjBkNXlGZktJendPQ1VxT09UNnh1aGpUQmNGQktzX3RvWGRHV3R2eHNHbWdzQUZzWkdHcEZ4d0ZNaXRIRTBuU05TZG45TlZUem81UjZzZy1HeDItRF9GMHUw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a83f7bd8a058baed5503e3a",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T21:01:12+00:00",
+      "last_update": "2026-12-20T21:01:12+00:00",
+      "event": "Cyber threats",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cyber",
+        "express",
+        "the",
+        "threats",
+        "tribune"
+      ],
+      "source_excerpt": "Cyber threats The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRWIyRm51ZVNCeVdUTllvSU92czRRZlg2WldEbEtXWVBMWGl3RFdYdzdrYXctWnZiXzkxYUFOekpsc3NNLWkzRkRlRU5wUnlIMHlOTGZTR0M2d1Z3VTlfdg?oc=5",
+          "published_at": "2026-12-20T21:01:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRWIyRm51ZVNCeVdUTllvSU92czRRZlg2WldEbEtXWVBMWGl3RFdYdzdrYXctWnZiXzkxYUFOekpsc3NNLWkzRkRlRU5wUnlIMHlOTGZTR0M2d1Z3VTlfdg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e92a56ccc754081cbd77f1f",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T20:57:21+00:00",
+      "last_update": "2026-12-20T20:57:21+00:00",
+      "event": "Kat Dennings admits 'body shaming memories' are haunting her for 15 years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admits",
+        "are",
+        "body",
+        "dennings",
+        "for",
+        "haunting",
+        "her",
+        "international",
+        "kat",
+        "memories",
+        "news",
+        "shaming",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "Kat Dennings admits 'body shaming memories' are haunting her for 15 years The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbTFaM09RcDc2NnlGWXZEVm40Ti1iWGE1dEswdFNCU1oxcmhsMGdoemlJNFVBMW1DbGVlM1FRTy1oRnQybDhNdVZMSWVWblZQQ2Rxd3lKbGhqRDkydC1Nd0NxY1BiTEhQb2hhMS1TY2xtUWlGQ2liSndGT011S3IzaE5mVzBNVzVINnRZanloRkNHcWpMbFctU0Y4WW1qS1NrdTVrcWU1MWZaTW1hT0Fj0gGvAUFVX3lxTE9tMVozT1FwNzY2eUZZdkRWbjROLWJYYTV0SzB0U0JTWjFyaGwwZ2h6aUk0VUExbUNsZWUzUVFPLWhGdDJsOE11VkxJZVZuVlBDZHF3eUpsaGpEOTJ0LU13Q3FjUGJMSFBvaGExLVNjbG1RaUZDaWJKd0ZPTXVLcjNoTmZXME1XNUg2dFlqeWhGQ0dxakxsVy1TRjhZbWpLU2t1NWtxZTUxZlpNbWFPQWM?oc=5",
+          "published_at": "2026-12-20T20:57:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbTFaM09RcDc2NnlGWXZEVm40Ti1iWGE1dEswdFNCU1oxcmhsMGdoemlJNFVBMW1DbGVlM1FRTy1oRnQybDhNdVZMSWVWblZQQ2Rxd3lKbGhqRDkydC1Nd0NxY1BiTEhQb2hhMS1TY2xtUWlGQ2liSndGT011S3IzaE5mVzBNVzVINnRZanloRkNHcWpMbFctU0Y4WW1qS1NrdTVrcWU1MWZaTW1hT0Fj0gGvAUFVX3lxTE9tMVozT1FwNzY2eUZZdkRWbjROLWJYYTV0SzB0U0JTWjFyaGwwZ2h6aUk0VUExbUNsZWUzUVFPLWhGdDJsOE11VkxJZVZuVlBDZHF3eUpsaGpEOTJ0LU13Q3FjUGJMSFBvaGExLVNjbG1RaUZDaWJKd0ZPTXVLcjNoTmZXME1XNUg2dFlqeWhGQ0dxakxsVy1TRjhZbWpLU2t1NWtxZTUxZlpNbWFPQWM?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "657d680dd5bfe251df93ffdf",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T20:51:02+00:00",
+      "last_update": "2026-12-20T20:51:02+00:00",
+      "event": "Working children",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "children",
+        "express",
+        "the",
+        "tribune",
+        "working"
+      ],
+      "source_excerpt": "Working children The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QVl4ZDVmd3BQMGZKa3l4ZUdhZHJwbUltMHJFOGFLdXBZRFdtc09JWFhTZWpqUEZsalp6QlFWOW1JV01MV2tQbmNfU1d6NHBfSTUxRWRMT3JQVmU4R0Y1bEFRcEtGQjg?oc=5",
+          "published_at": "2026-12-20T20:51:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QVl4ZDVmd3BQMGZKa3l4ZUdhZHJwbUltMHJFOGFLdXBZRFdtc09JWFhTZWpqUEZsalp6QlFWOW1JV01MV2tQbmNfU1d6NHBfSTUxRWRMT3JQVmU4R0Y1bEFRcEtGQjg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "98bf6aeb166a3d0515dec15a",
+      "remembered_at": "2026-12-20T23:50:04.408370+00:00",
+      "event_date": "2026-12-20T20:41:56+00:00",
+      "last_update": "2026-12-20T20:41:56+00:00",
+      "event": "Unprovoked firing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "firing",
+        "the",
+        "tribune",
+        "unprovoked"
+      ],
+      "source_excerpt": "Unprovoked firing The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrVExkdVMwdklGYXhjQ1I3SXMxZHJsb3MxZDZzQm8wT3VVUkpLRjFRTElEU19UU2xRdnI4N240eWtJODJTakRhUERHRTM5ek9Ub3JYWFlqNElnMmRIdm5CMThkT0jSAWxBVV95cUxOZWpJWXRXdnl3X0FPSE1tOHZtdnhUamQycmJkWmVrXzl1cF9ReU91YzBSQ3lUQnVyVXhlTUkzV2JITEhHZzlzN3ktQ3Vpd0tRNEZHNHNNWjV6TnVtd1haWWxkWFVoTkVJaU9MYzg?oc=5",
+          "published_at": "2026-12-20T20:41:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrVExkdVMwdklGYXhjQ1I3SXMxZHJsb3MxZDZzQm8wT3VVUkpLRjFRTElEU19UU2xRdnI4N240eWtJODJTakRhUERHRTM5ek9Ub3JYWFlqNElnMmRIdm5CMThkT0jSAWxBVV95cUxOZWpJWXRXdnl3X0FPSE1tOHZtdnhUamQycmJkWmVrXzl1cF9ReU91YzBSQ3lUQnVyVXhlTUkzV2JITEhHZzlzN3ktQ3Vpd0tRNEZHNHNNWjV6TnVtd1haWWxkWFVoTkVJaU9MYzg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T20:38:28.326163+00:00"
+  "updated_at": "2026-12-20T23:50:04.408370+00:00"
 }

@@ -1,15 +1,14 @@
-# News Hub report - Mon 21 Dec, 01:38 AM PKT
+# News Hub report - Mon 21 Dec, 04:50 AM PKT
 
 ## Collection
-- New items this run: 89 | items in rolling pool: 211
-- Unique story clusters: 182 (duplicates merged: 29)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 2
-- Items per outlet: Engadget 12, Al Jazeera 11, Pakistan Today 9, The Express Tribune 8, ARY News 8, ARYnews.tv 5, samaa tv 5, Dawn 5, Geo News 4, TechCrunch 2, Tehran Times 2, Anadolu Ajansı 2
+- New items this run: 61 | items in rolling pool: 210
+- Unique story clusters: 181 (duplicates merged: 29)
+- Clusters dropped as already published/queued: 12; unchanged since last analysis: 2
+- Items per outlet: The Express Tribune 17, Pakistan Today 11, Al Jazeera 7, Geo News 5, Engadget 5, Dawn 2, The News International 2, Dawn Latest 2, TechCrunch 2, BBC Health 2, Jang Urdu 1, Daily Times 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | NEW PROVINCES DEADLOCK | https://www.youtube.com/watch?v=te8qFsqDmaU
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,162 +24,23 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 112/120 | empty: 4 | failed: 4 | malformed/partial: 5
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PTI and Imran Khan Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Rights and Accountability Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The Guardian | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: Electricity | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Rubio Terms Cuba a Failed State, Demands Political and Economic Reforms  [NORMAL]
-- Poster: کیوبا ناکام ریاست بن چکا، سیاسی تبدیلی ناگزیر ہے: مارکو روبیو / Rubio Calls Cuba a Failed State, Demands Urgent Reforms | category world
-- Alternative headline: US Secretary Rubio Urges Political Overhaul, Declares Cuba a Failed State
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Cuba, Marco Rubio, failed state, economic reforms, US Cuba relations | hashtags: #Cuba #MarcoRubio #USForeignPolicy #WorldNews
-- Scheduled: Mon 21 Dec, 01:38 AM PKT
-- Caption:
-```
-US Secretary of State Marco Rubio has sharply criticised Cuba, labelling it a failed state and demanding sweeping reforms.
-
-United States Secretary of State Marco Rubio has described Cuba as a failed state, calling for significant political and economic reforms. The comments underline continuing diplomatic tensions and economic scrutiny directed at Havana by Washington.
-
-امریکی وزیر خارجہ مارکو روبیو نے کیوبا کو ایک ناکام ریاست قرار دیتے ہوئے وہاں فوری سیاسی اور معاشی اصلاحات کا مطالبہ کیا ہے۔ ان کے اس بیان نے دونوں ممالک کے درمیان طویل عرصے سے جاری کشیدگی کو مزید نمایاں کر دیا ہے۔
-
-First reported by samaa tv
-
-#Cuba #MarcoRubio #USForeignPolicy #WorldNews
-```
-
-### Fourth Baby Dies of Extreme Cold in Gaza Since November  [NORMAL]
-- Poster: غزہ میں شدید سردی سے چوتھا نوزائیدہ بچہ جاں بحق / Fourth Baby Dies From Severe Cold in Gaza | category disaster
-- Alternative headline: Fourth Baby Dies of Extreme Cold in Gaza Since November
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5
-- Supporting coverage: Al Jazeera, Dawn, Dawn Latest
-- Keywords: Gaza cold deaths, infant death, Gaza crisis, severe cold, displaced Palestinians | hashtags: #Gaza #WinterInGaza #HumanitarianCrisis #Palestine
-- Scheduled: Mon 21 Dec, 01:48 AM PKT
-- Caption:
-```
-Severe winter cold in war-torn Gaza has claimed the life of another infant, marking the fourth such death since November.
-
-Another infant has died from harsh winter conditions and hypothermia in Gaza, bringing the death toll of babies succumbing to freezing temperatures since November to four. Displaced families continue to endure devastating winter weather with minimal shelter and fuel.
-
-غزہ میں شدید سردی اور ایندھن کی قلت کے باعث مزید ایک شیر خوار بچہ دم توڑ گیا، جس کے بعد نومبر سے اب تک شدید سردی سے جاں بحق بچوں کی تعداد چار ہو گئی ہے۔ بے گھر خاندان خیموں میں انتہائی کسمپرسی کی زندگی گزار رہے ہیں۔
-
-First reported by Dawn; also reported by Al Jazeera
-
-#Gaza #WinterInGaza #HumanitarianCrisis #Palestine
-```
-
-### Ishaq Dar Reaffirms Strong Pakistan Support at Gaza Contact Group Meeting  [NORMAL]
-- Poster: غزہ کانٹیکٹ گروپ اجلاس: پاکستان کی فلسطین کی غیر متزلزل حمایت / Pakistan Reaffirms Firm Support for Palestine at Gaza Meeting | category world
-- Alternative headline: Pakistan Pledges Unwavering Solidarity with Palestine at Contact Group Session
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5
-- Supporting coverage: The Express Tribune, Pakistan Today
-- Keywords: Gaza Contact Group, Ishaq Dar, Pakistan Palestine support, foreign policy, Berlin meeting | hashtags: #Pakistan #Palestine #IshaqDar #ForeignAffairs
-- Scheduled: Mon 21 Dec, 01:58 AM PKT
-- Caption:
-```
-Deputy Prime Minister Ishaq Dar has reiterated Pakistan's steadfast diplomatic and humanitarian support for Palestine during the Gaza Contact Group meeting.
-
-Foreign Minister Ishaq Dar attended the Gaza Contact Group meeting, reaffirming Pakistan's unwavering commitment to the Palestinian cause. Dar highlighted the urgent need for humanitarian assistance, immediate cessation of hostilities, and lasting diplomatic resolution for peace in the region.
-
-نائب وزیر اعظم و وزیر خارجہ اسحاق ڈار نے غزہ کانٹیکٹ گروپ کے اجلاس میں شرکت کرتے ہوئے فلسطینی عوام کے لیے پاکستان کی مکمل اور غیر متزلزل حمایت کا اعادہ کیا ہے اور انسانی بحران کے فوری خاتمے پر زور دیا ہے۔
-
-First reported by The Express Tribune; also reported by Pakistan Today
-
-#Pakistan #Palestine #IshaqDar #ForeignAffairs
-```
-
-### Quaid-i-Azam University Denies Media Portrayal, Blames Students for Campus Clash  [NORMAL]
-- Poster: قائد اعظم یونیورسٹی کا تصادم کی خبروں پر ردعمل، طلبہ کو ذمہ دار قرار دیا / QAU Administration Disputes Clash Reports, Blames Students | category other
-- Alternative headline: QAU Administration Rejects Clash Reports, Pins Responsibility on Student Groups
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Quaid-i-Azam University, QAU clash, student dispute, Islamabad, university administration | hashtags: #QAU #Islamabad #Students #PakistanNews
-- Scheduled: Mon 21 Dec, 02:08 AM PKT
-- Caption:
-```
-The administration of Quaid-i-Azam University has contested prevailing accounts regarding recent campus unrest, placing responsibility squarely on student factions.
-
-Quaid-i-Azam University (QAU) in Islamabad has disputed public accounts and media reports concerning a recent clash on its campus. The administration stated that student groups initiated the disturbance, rejecting accusations of institutional failure or biased management handling.
-
-قائد اعظم یونیورسٹی اسلام آباد کی انتظامیہ نے کیمپس میں ہونے والے حالیہ تصادم کی خبروں کو مسترد کرتے ہوئے واقعے کا ذمہ دار طلبہ کو ٹھہرایا ہے۔ انتظامیہ کا کہنا ہے کہ یونیورسٹی کے ماحول کو دانستہ خراب کرنے کی کوشش کی گئی۔
-
-First reported by Dawn
-
-#QAU #Islamabad #Students #PakistanNews
-```
-
-### Qatar Imposes Tough Traffic Law With QAR 50,000 Fines and Jail Sentences  [NORMAL]
-- Poster: قطر: نیا ٹریفک قانون نافذ، 50 ہزار ریال تک جرمانہ اور قید کی سزا / Qatar Introduces Stiff Traffic Penalties and Heavy Fines | category world
-- Alternative headline: Qatar Cracks Down on Traffic Violations With Heavy Fines and Prison
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Qatar traffic law, traffic fines, Qatar penalties, road safety, QAR 50000 | hashtags: #Qatar #TrafficLaw #Doha #GulfNews
-- Scheduled: Mon 21 Dec, 02:18 AM PKT
-- Caption:
-```
-Motorists in Qatar face major legal risks as a stringent traffic law enforcing jail terms and fines up to QAR 50,000 takes effect.
-
-Qatar has implemented a stringent new traffic regulation introducing severe penalties, including fines reaching up to 50,000 Qatari Riyals and potential imprisonment for serious road violations. Authorities aim to curb dangerous driving and enforce road safety across the country.
-
-قطر میں نیا اور سخت ٹریفک قانون نافذ العمل ہو گیا ہے جس کے تحت خلاف ورزیوں پر 50 ہزار قطری ریال تک کے بھاری جرمانے اور قید کی سزائیں دی جائیں گی۔ اس قانون کا مقصد سڑک حادثات کو روکنا ہے۔
-
-First reported by ARYnews.tv
-
-#Qatar #TrafficLaw #Doha #GulfNews
-```
-
-### Kuwait Introduces New Limits on Mobile SIM Cards for Citizens and Expats  [NORMAL]
-- Poster: کویت: شہریوں اور تارکین وطن کے لیے سم کارڈز رکھنے کی حد مقرر / Kuwait Enforces New SIM Card Ownership Limits | category world
-- Alternative headline: Kuwait Imposes Cap on Mobile SIM Cards for Residents and Visitors
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Kuwait SIM limits, Kuwait expats, SIM card regulations, telecom policy, Kuwait news | hashtags: #Kuwait #ExpatsInKuwait #Telecom #GulfNews
-- Scheduled: Mon 21 Dec, 02:28 AM PKT
-- Caption:
-```
-Kuwait has placed new regulatory caps restricting the maximum number of mobile SIM cards permitted per citizen, expatriate, and visitor.
-
-Kuwaiti authorities have enacted fresh regulations establishing limits on the number of SIM cards an individual can register, covering citizens, foreign expatriates, and visiting tourists. The initiative is intended to bolster telecom security and curb fraudulent digital operations.
-
-کویت کی حکومت نے مقامی شہریوں، تارکین وطن اور وزٹرز کے لیے موبائل سم کارڈز کی ملکیت کی زیادہ سے زیادہ حد مقرر کر دی ہے۔ اس اقدام کا مقصد ٹیلی کام سیکیورٹی کو بہتر بنانا اور جعل سازی کو روکنا ہے۔
-
-First reported by ARYnews.tv
-
-#Kuwait #ExpatsInKuwait #Telecom #GulfNews
-```
-
-- Indian outlets blocked this run: 6 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -326,8 +186,7 @@ First reported by ARYnews.tv
 - [queued] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
 - [published] normal | Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Ma | Sun 20 Dec, 10:25 PM PKT
 - [published] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
-- [queued] normal | Prime Minister Shehbaz Sharif Begins Two-Day Official Visit to Oman | Sun 20 Dec, 10:45 PM PKT
-- [queued] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
+- [published] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
 - [queued] normal | 'Avengers: Doomsday' Smashes Box Office Records With $370 Million Debu | Sun 20 Dec, 11:05 PM PKT
 - [queued] normal | Punjab Official Suspended Over Alleged Misuse of Pera Vehicle | Sun 20 Dec, 11:15 PM PKT
 - [queued] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
@@ -339,11 +198,16 @@ First reported by ARYnews.tv
 - [queued] normal | Kuwait Introduces New Limits on Mobile SIM Cards for Citizens and Expa | Mon 21 Dec, 02:28 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four Nationals'.
+- Published 'England Crush South Africa by 218 Runs to Take 1-0 Series Lead'.
 
 ## Gemini usage
-- Calls: 5 | prompt tokens: 6792 | output tokens: 3255
-- Errors: 3
+- Calls: 4 | prompt tokens: 0 | output tokens: 0
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=6.99739
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapi
