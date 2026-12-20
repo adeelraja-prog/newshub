@@ -286412,7 +286412,1416 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "996628be4ba0bb5fd2f88ebc",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:36:15+00:00",
+      "last_update": "2026-12-20T05:26:43+00:00",
+      "event": "Australia's Home Affairs hit by cyber attack on online services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "attack",
+        "australia",
+        "cyber",
+        "dunya",
+        "hit",
+        "home",
+        "news",
+        "online",
+        "services"
+      ],
+      "source_excerpt": "Australia's Home Affairs hit by cyber attack on online services Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBheDRtUHR2c3AzQXg0M2wzTFVmSFJ2MlVreHIzU1FaV2NCcXJOUXl2aFV0c3E4eGVMdU1ucTNfNnh5d0pxUF9relY2OWprTmNrRlYw0gFWQVVfeXFMT0p4MGpyNmJpaG9DTHFaQWo3ZUV1d21kbEc5Tllaa3NLd05DNkdnd3V5d0FrMFBrY1YyLTJWXzF6bjcxUXkzWXNYdjF2VloyQTk0SzBpNEE?oc=5",
+          "published_at": "2026-12-20T03:36:15+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "published_at": "2026-12-20T03:55:02+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T05:26:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBheDRtUHR2c3AzQXg0M2wzTFVmSFJ2MlVreHIzU1FaV2NCcXJOUXl2aFV0c3E4eGVMdU1ucTNfNnh5d0pxUF9relY2OWprTmNrRlYw0gFWQVVfeXFMT0p4MGpyNmJpaG9DTHFaQWo3ZUV1d21kbEc5Tllaa3NLd05DNkdnd3V5d0FrMFBrY1YyLTJWXzF6bjcxUXkzWXNYdjF2VloyQTk0SzBpNEE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9fedd78713fad0b5bb59648",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:56:05+00:00",
+      "last_update": "2026-12-20T05:05:24+00:00",
+      "event": "Asif, Shahid march into IBSF 6-red quarter-finals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asif",
+        "dawn",
+        "finals",
+        "ibsf",
+        "into",
+        "march",
+        "quarter",
+        "red",
+        "shahid"
+      ],
+      "source_excerpt": "Asif, Shahid march into IBSF 6-red quarter-finals Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOW1FOHlxX3VBU0FGVkNRdUotbzZWaDRueWRkY0NPZEVjbTI0VVp1YllFYzMwRkUzOTRfcThJYVphYmM1RDN6N3MzZEFBbUdBbEF4ZzlyYWtEWkZTZW9YMUxUcWNHYUhnMEc4U1NZd0NnUE1Ob0d5MVA4OFJvUGw1TGx6UUNMcHZpN0E?oc=5",
+          "published_at": "2026-12-19T23:56:05+00:00"
+        },
+        {
+          "name": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HckU0cG5HdVM5UXBsel9nUzNReG51ZDRoWkpuWXpQbFF1YzkyZG1QSTVIM3NpdHdQaXh3?oc=5",
+          "published_at": "2026-12-20T05:05:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOW1FOHlxX3VBU0FGVkNRdUotbzZWaDRueWRkY0NPZEVjbTI0VVp1YllFYzMwRkUzOTRfcThJYVphYmM1RDN6N3MzZEFBbUdBbEF4ZzlyYWtEWkZTZW9YMUxUcWNHYUhnMEc4U1NZd0NnUE1Ob0d5MVA4OFJvUGw1TGx6UUNMcHZpN0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c3bee48aea3a13e77f074fd4",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:55:03+00:00",
+      "last_update": "2026-12-20T04:24:48+00:00",
+      "event": "AJK PM announces measures to address public grievances",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "ajk",
+        "announces",
+        "dawn",
+        "grievances",
+        "measures",
+        "public"
+      ],
+      "source_excerpt": "AJK PM announces measures to address public grievances Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUUxaHh1TlNfdFBrTTE5RUY2NzUtZUpvWEtES3F1dENMekU2S3VrLXpDQUUxd2lmb0JGZTJtZ3VkTU9OcWxxUHN6c3pWeEMtaTZ6RkNxcmJqaWxnMDNoeGxYclFLMGpDZmZMbzM3SHQyVzB1eE9paEJmelFRUnRRVDdESjNBeG8yeUZHVWV2R3E2QQ?oc=5",
+          "published_at": "2026-12-19T23:55:03+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052417/ajk-pm-announces-measures-to-address-public-grievances",
+          "published_at": "2026-12-20T04:24:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUUxaHh1TlNfdFBrTTE5RUY2NzUtZUpvWEtES3F1dENMekU2S3VrLXpDQUUxd2lmb0JGZTJtZ3VkTU9OcWxxUHN6c3pWeEMtaTZ6RkNxcmJqaWxnMDNoeGxYclFLMGpDZmZMbzM3SHQyVzB1eE9paEJmelFRUnRRVDdESjNBeG8yeUZHVWV2R3E2QQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31ca2ed4efb92ed740e855a1",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:52:28+00:00",
+      "last_update": "2026-12-20T04:44:28+00:00",
+      "event": "Father seeks consular access as son arrested in Russia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "arrested",
+        "consular",
+        "dawn",
+        "father",
+        "russia",
+        "seeks",
+        "son"
+      ],
+      "source_excerpt": "Father seeks consular access as son arrested in Russia Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1VtM0xQckUzNEU2TF9UWEg5RURPMkU0X3lhVXR4OEZDX0ZMTEloc1dBWEctVkZJQ1dGaUk3V0JwWEtrSkZ3ZXZnOG5FUTdSSXBLVkd4M0NkYXgxd01tNU15VVlJdENTNGRGbmd0Undiay15TmhXMUhwMDcxUkl0UHJENk5ZNmJDak1zeC1nLVp3QQ?oc=5",
+          "published_at": "2026-12-19T23:52:28+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052490/chakwal-father-seeks-consular-access-as-son-arrested-in-russia",
+          "published_at": "2026-12-20T04:44:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1VtM0xQckUzNEU2TF9UWEg5RURPMkU0X3lhVXR4OEZDX0ZMTEloc1dBWEctVkZJQ1dGaUk3V0JwWEtrSkZ3ZXZnOG5FUTdSSXBLVkd4M0NkYXgxd01tNU15VVlJdENTNGRGbmd0Undiay15TmhXMUhwMDcxUkl0UHJENk5ZNmJDak1zeC1nLVp3QQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b1753aa71756189195b97b3",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:55:03+00:00",
+      "last_update": "2026-12-20T05:34:14+00:00",
+      "event": "Tourists throng Murree as Met Office forecasts snowfall today",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "forecasts",
+        "met",
+        "murree",
+        "office",
+        "snowfall",
+        "throng",
+        "today",
+        "tourists"
+      ],
+      "source_excerpt": "Tourists throng Murree as Met Office forecasts snowfall today Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmszTmM0SXEyLVg1MXJtc2VuM1hhOGlZZDhxT3FJVXlSWGRhdTNLWlN4VmhfOTFhMjZNbVYxb2dNNkJXeVpsTTJUSkZlOFdzR2ZXWkhNdHVDWWxxUE9HYXo3N0ZpSVJtTnRBTXpTR19ieUE5LVlDMkIzUDBlNDBTdk1nUmRqa3d2dGdKSlR4Z1lYQ1NkZXh2aE5NSQ?oc=5",
+          "published_at": "2026-12-19T23:55:03+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
+          "published_at": "2026-12-20T05:34:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmszTmM0SXEyLVg1MXJtc2VuM1hhOGlZZDhxT3FJVXlSWGRhdTNLWlN4VmhfOTFhMjZNbVYxb2dNNkJXeVpsTTJUSkZlOFdzR2ZXWkhNdHVDWWxxUE9HYXo3N0ZpSVJtTnRBTXpTR19ieUE5LVlDMkIzUDBlNDBTdk1nUmRqa3d2dGdKSlR4Z1lYQ1NkZXh2aE5NSQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac8d50792563b0d24137dc1b",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T00:08:07+00:00",
+      "last_update": "2026-12-20T04:52:43+00:00",
+      "event": "Schick helps Leverkusen go top as Dortmund melt down in Leipzig",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "again",
+        "and",
+        "bayer",
+        "borussia",
+        "bundesliga",
+        "dortmund",
+        "down",
+        "eintracht",
+        "finishing",
+        "for",
+        "frankfurt",
+        "gauntlet",
+        "helped",
+        "helps",
+        "leipzig",
+        "leverkusen",
+        "loss",
+        "melt",
+        "melting",
+        "men",
+        "nine",
+        "over",
+        "overtake",
+        "patrik",
+        "responded",
+        "saturday",
+        "schick",
+        "scored",
+        "spot",
+        "the",
+        "threw",
+        "top",
+        "who",
+        "win",
+        "with"
+      ],
+      "source_excerpt": "Patrik Schick helped Bayer Leverkusen overtake Borussia Dortmund for the Bundesliga top spot as he scored again in a 4-1 win over Eintracht Frankfurt on Saturday. Leverkusen threw down the gauntlet to Dortmund, who responded by melting down and finishing with nine men in a 2-0 loss at RB Leipzig, wi",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052514/schick-helps-leverkusen-go-top-as-dortmund-melt-down-in-leipzig",
+          "published_at": "2026-12-20T00:08:07+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fMXVVVGhuTUUwY1pEMlRVNnZRTFBTV1h0WmRkbG9zT0JNRmZUZWd1NWtwZXRxdTZOeE9tc2lxeHI0c3hKbURyZmx2NDZyXzI0Rk52c09FQjBaRmVMODlLS2oyMmtCY0xKZHlmLU9PODJVZHpzOFHSAX5BVV95cUxPQWJJTW5wbXExd3h1SGVLQnpiTVZURTNkUUotQUJCZVNCXy1OUS13b0pEc2tPd092N01VVXVmeW92XzhuTHpLbmpZbEN5U0djcnQ1SXhIaDFZRUlxeS1JbDViNnpEcmJIVzBQRDlodnpzRDEyTkMzX2JfNDg3c2c?oc=5",
+          "published_at": "2026-12-20T04:52:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052514/schick-helps-leverkusen-go-top-as-dortmund-melt-down-in-leipzig",
+        "publisher_url": "https://www.dawn.com/news/2052514/schick-helps-leverkusen-go-top-as-dortmund-melt-down-in-leipzig",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f234c7be5f701c9c16bbc1bc",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:46:51+00:00",
+      "last_update": "2026-12-20T04:46:55+00:00",
+      "event": "Raphinha double helps 10-man La Liga leaders Barca beat Real Sociedad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barca",
+        "barcelona",
+        "beat",
+        "before",
+        "brace",
+        "brazilian",
+        "defender",
+        "despite",
+        "double",
+        "first",
+        "five",
+        "game",
+        "gera",
+        "goals",
+        "half",
+        "helps",
+        "into",
+        "lead",
+        "leaders",
+        "league",
+        "liga",
+        "man",
+        "men",
+        "minutes",
+        "netted",
+        "over",
+        "playing",
+        "point",
+        "raphinha",
+        "reach",
+        "real",
+        "romped",
+        "saturday",
+        "season",
+        "sociedad",
+        "struck",
+        "the",
+        "this",
+        "top",
+        "twice",
+        "win",
+        "with"
+      ],
+      "source_excerpt": "Barcelona romped into an 11-point lead at the top of La Liga with a 3-0 win over Real Sociedad on Saturday, despite playing over half the game with 10 men, as Raphinha netted a brace. The Brazilian struck twice in the first five minutes to reach 24 league goals this season before Barca defender Gera",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052513/raphinha-double-helps-10-man-la-liga-leaders-barca-beat-real-sociedad",
+          "published_at": "2026-12-19T23:46:51+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3lZQWhNOWY2RUhPa1FYZGxUcTE4Y0ZYNGRjbnh4TFFiYmF5NFFKeHdxMllnOWlXRHNHTnBHVzgxVEN6bllRZ2pNWE0yWUFqVlRxTkRvRGl2QnVzb2hHWlhWQi1nWkdDQ24tNGw1ZVBFUVhKZm1hdkRHUklFWDlTWnVpZzI5QXNKVUV0TDdrSGnSAZgBQVVfeXFMT2dQX21FS0NxWWFURHVqc2ZhVEwyV0xfUVhESjBValdxdHdLUThnSk05ZHd4RDJab0hRSm5hYUlIVGVwR0lzS25XT0lFX1JPTWJoU3dENUhjRlF6a2YxbUJjalJhSVd2MFRXeXlOYWdwYk4yaUE2bmsxWTBkempQYTQyZktoeWFLLXlrM2pyLUZ6VUM5SEI5T1o?oc=5",
+          "published_at": "2026-12-20T04:46:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052513/raphinha-double-helps-10-man-la-liga-leaders-barca-beat-real-sociedad",
+        "publisher_url": "https://www.dawn.com/news/2052513/raphinha-double-helps-10-man-la-liga-leaders-barca-beat-real-sociedad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7c18a20c52d9bccfee0f64b0",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:54:20+00:00",
+      "last_update": "2026-12-20T04:12:10+00:00",
+      "event": "Two mills sealed over substandard flour supply",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "flour",
+        "mills",
+        "over",
+        "sealed",
+        "substandard",
+        "supply",
+        "two"
+      ],
+      "source_excerpt": "Two mills sealed over substandard flour supply Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWkxbWVnMzJYVkRjd3VzN19pOFU5TG1iaC1ISnd2S3JIcUZkZmtOSTFPWGdNMW1pT3VHU1hBd2k5LUsycWJGdHBsWVVmU1BqM1BjVHZPTGxlUjFXWjIxMEhqdnE2NkNxRTQ3VnpGaVBBNmRZZlVHNmtoWU1KWS1UdzJIRHpacmM?oc=5",
+          "published_at": "2026-12-19T23:54:20+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052432/two-mills-sealed-over-substandard-flour-supply-in-bajaur",
+          "published_at": "2026-12-20T04:12:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWkxbWVnMzJYVkRjd3VzN19pOFU5TG1iaC1ISnd2S3JIcUZkZmtOSTFPWGdNMW1pT3VHU1hBd2k5LUsycWJGdHBsWVVmU1BqM1BjVHZPTGxlUjFXWjIxMEhqdnE2NkNxRTQ3VnpGaVBBNmRZZlVHNmtoWU1KWS1UdzJIRHpacmM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8fe58a46e1e9a1857be49c60",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:55:24+00:00",
+      "last_update": "2026-12-20T03:50:05+00:00",
+      "event": "Two children burn to death in Manghopir home",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "burn",
+        "children",
+        "dawn",
+        "death",
+        "home",
+        "manghopir",
+        "two"
+      ],
+      "source_excerpt": "Two children burn to death in Manghopir home Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDdfWE53YTV3MUl0bDJXaS02VTlrby1BcWFwWVVDT0E1QlM3LU1nTDNHRnFmTmVFN1FMMW43bWlxSXV6ZTZWLWV1WWNjMTVMLUVQajN2LVduQ052QktXX2N2X2trUXhLcjBxZk81SXdaUXdqNmJOMTgweUpwOVNUX0FsMjc?oc=5",
+          "published_at": "2026-12-19T23:55:24+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052409/two-children-burn-to-death-in-manghopir-home",
+          "published_at": "2026-12-20T03:50:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDdfWE53YTV3MUl0bDJXaS02VTlrby1BcWFwWVVDT0E1QlM3LU1nTDNHRnFmTmVFN1FMMW43bWlxSXV6ZTZWLWV1WWNjMTVMLUVQajN2LVduQ052QktXX2N2X2trUXhLcjBxZk81SXdaUXdqNmJOMTgweUpwOVNUX0FsMjc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "33a78f545e3f997aa27795d8",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T05:30:18+00:00",
+      "last_update": "2026-12-20T05:30:18+00:00",
+      "event": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2020",
+        "abraham",
+        "accords",
+        "arab",
+        "been",
+        "bin",
+        "call",
+        "called",
+        "cooperation",
+        "deepening",
+        "discusses",
+        "eisenkot",
+        "emirates",
+        "evening",
+        "first",
+        "gadi",
+        "has",
+        "held",
+        "his",
+        "historically",
+        "holds",
+        "hostile",
+        "israel",
+        "israeli",
+        "minister",
+        "mohamed",
+        "normalised",
+        "office",
+        "part",
+        "phone",
+        "president",
+        "prime",
+        "relations",
+        "said",
+        "saturday",
+        "sheikh",
+        "the",
+        "towards",
+        "uae",
+        "united",
+        "which",
+        "with",
+        "zayed"
+      ],
+      "source_excerpt": "Israeli Prime Minister Gadi Eisenkot held his first phone call with United Arab Emirates (UAE) President Sheikh Mohamed bin Zayed on Saturday evening, his office said. The UAE, which has historically been hostile towards Israel, normalised relations in 2020 as part of the so-called Abraham Accords ,",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
+          "published_at": "2026-12-20T05:30:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
+        "publisher_url": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "290435c45dbe8e272b694538",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:54:42+00:00",
+      "last_update": "2026-12-20T03:29:51+00:00",
+      "event": "Man dies after bitten by rabid donkey",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "bitten",
+        "dawn",
+        "dies",
+        "donkey",
+        "man",
+        "rabid"
+      ],
+      "source_excerpt": "Man dies after bitten by rabid donkey Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GMHJZbDRmZ1JhOG84LU1uQzNtWWlMTWs0NHk3N0hkY0czaXowTUxfV0VkbnNnVkNTdXFSN0tMYUV4QmJjVzRxQnc2ZzIzZlRvdU1adXlCbVJ6dnFqYW5CUnFzVmFmMWR1UlVGdWswaGNSN3ZNcFNJOFVIZw?oc=5",
+          "published_at": "2026-12-19T23:54:42+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052450/man-dies-after-bitten-by-rabid-donkey-in-bahawalnagar",
+          "published_at": "2026-12-20T03:29:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GMHJZbDRmZ1JhOG84LU1uQzNtWWlMTWs0NHk3N0hkY0czaXowTUxfV0VkbnNnVkNTdXFSN0tMYUV4QmJjVzRxQnc2ZzIzZlRvdU1adXlCbVJ6dnFqYW5CUnFzVmFmMWR1UlVGdWswaGNSN3ZNcFNJOFVIZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b5c144b3d776d58b2c7c4786",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:25:26+00:00",
+      "last_update": "2026-12-20T03:25:26+00:00",
+      "event": "Cops among suspects booked for power theft in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "among",
+        "booked",
+        "cops",
+        "dawn",
+        "for",
+        "lahore",
+        "power",
+        "suspects",
+        "theft"
+      ],
+      "source_excerpt": "Cops among suspects booked for power theft in Lahore Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYldBVkZBbVFqM3diLVpIU29WUmdpb3VFVTJNRFRWOGZQNjF2VUVEY01sSWpCRjZzUU96dUVQX2V4aVV3X1NFRUFMN3hHaDRrRWFVWExmbUtCRHQxVmlHRE9BXzZ2V0dLUU5ZQkpCdEFucE5mMmZPeklyVDd5ZTZFWWF3?oc=5",
+          "published_at": "2026-12-20T03:25:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052451/cops-among-suspects-booked-for-power-theft-in-lahore",
+          "published_at": "2026-12-20T03:25:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYldBVkZBbVFqM3diLVpIU29WUmdpb3VFVTJNRFRWOGZQNjF2VUVEY01sSWpCRjZzUU96dUVQX2V4aVV3X1NFRUFMN3hHaDRrRWFVWExmbUtCRHQxVmlHRE9BXzZ2V0dLUU5ZQkpCdEFucE5mMmZPeklyVDd5ZTZFWWF3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8668644557550ed3467c3569",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-19T23:52:47+00:00",
+      "last_update": "2026-12-20T03:24:12+00:00",
+      "event": "UN deadlock opens door to historic interim appointment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appointment",
+        "dawn",
+        "deadlock",
+        "door",
+        "historic",
+        "interim",
+        "opens"
+      ],
+      "source_excerpt": "UN deadlock opens door to historic interim appointment Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVdjdlNnWWs5c3c4MzFvY3J5OXAwa252Vi1jNXJpMF9PUVNoV1J2TjZzVVdSeFc3Nzl0S3ktZXhIZzVqcVNidnBpVHZaMm56NGRpaXdNWXdCOGcxY2VEMFBoLWdpWjItTzczalU1dUI4d3I2VDFOTXl5eTZ0T0xLdFp5cHdvU0ZkTFozME9fLThWUQ?oc=5",
+          "published_at": "2026-12-19T23:52:47+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kZ0tXMUpkR0ItQklpTkZxcHdmN3ExeDZPSC1SWEFtVXU3X195ZjM4MDRLOXNrRjdvczBVbnYycjVTcXowRU1HZQ?oc=5",
+          "published_at": "2026-12-20T03:23:15+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052525/un-deadlock-opens-door-to-historic-interim-chief-appointment",
+          "published_at": "2026-12-20T03:24:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVdjdlNnWWs5c3c4MzFvY3J5OXAwa252Vi1jNXJpMF9PUVNoV1J2TjZzVVdSeFc3Nzl0S3ktZXhIZzVqcVNidnBpVHZaMm56NGRpaXdNWXdCOGcxY2VEMFBoLWdpWjItTzczalU1dUI4d3I2VDFOTXl5eTZ0T0xLdFp5cHdvU0ZkTFozME9fLThWUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66be60cf49b04c3f934f045d",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:08:34+00:00",
+      "last_update": "2026-12-20T05:12:23+00:00",
+      "event": "Govt fuel subsidy scheme to end today: IT ministry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "end",
+        "fuel",
+        "geo",
+        "govt",
+        "ministry",
+        "news",
+        "scheme",
+        "subsidy",
+        "today"
+      ],
+      "source_excerpt": "Govt fuel subsidy scheme to end today: IT ministry Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUngxX0dUa2ZtMW4wcEE4N3AzY2NaMGtPczZXUXU5VGFQdjdzbUJnOFFhd185WWEtbDlzcXd2UmxmcHZweHVhT2NWcW5kRldKVjUyOVNpSk1ITGxtemZidlBvMjl2Qm1JNDBUY2xFX2ZfaEY4ZDl3bXZUVGdYb1FBMWNISTRUNGRTM1lNQWppcXI?oc=5",
+          "published_at": "2026-12-20T03:08:34+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUc4U21PSmtGd1BvZHM5NmFSemxjYVlDOUFIS1gyLVJsSld3NkZwWFBLZ3lmeWlVM3FiSzdkSVNWMk1rOGV5aWpyM1gxOWFZdVRFRFh1MTMzcG0wVTNDZUlUeUtuLURfZXlGd2NQNlplOUZ0SFFHZHBvTDlxa21GTkJTa01kelFZbVEzYjd2NDdIdU5I?oc=5",
+          "published_at": "2026-12-20T05:12:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUngxX0dUa2ZtMW4wcEE4N3AzY2NaMGtPczZXUXU5VGFQdjdzbUJnOFFhd185WWEtbDlzcXd2UmxmcHZweHVhT2NWcW5kRldKVjUyOVNpSk1ITGxtemZidlBvMjl2Qm1JNDBUY2xFX2ZfaEY4ZDl3bXZUVGdYb1FBMWNISTRUNGRTM1lNQWppcXI?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b62ef5a37694e548fca40ff8",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:25:08+00:00",
+      "last_update": "2026-12-20T04:25:08+00:00",
+      "event": "Four Paws expert’s visit brings Madhubala’s health back into focus",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "back",
+        "brings",
+        "dawn",
+        "expert",
+        "focus",
+        "four",
+        "health",
+        "into",
+        "madhubala",
+        "paws",
+        "visit"
+      ],
+      "source_excerpt": "Four Paws expert’s visit brings Madhubala’s health back into focus Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlpDenRhVUcyVjljT3ZiNU9CRDZyeHg3X2k5Q0lSdGZKT2xnTTVYWDFIUkxyVXBKTEp2bFhKRFMzUkptYjhtZFRSMjk4a2JTc3U3NzA1RTJVVEpzUWZiUXR5ZnJ6YTR5ME5xMFVDS3pXVzhUOTk0LUlwOG00TGxvblFMUTR0VzlRdmcwQXktdnpleGVkenNWUjJJZXJJN1E?oc=5",
+          "published_at": "2026-12-20T04:25:08+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052406/four-paws-experts-visit-brings-madhubalas-health-back-into-focus",
+          "published_at": "2026-12-20T04:25:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlpDenRhVUcyVjljT3ZiNU9CRDZyeHg3X2k5Q0lSdGZKT2xnTTVYWDFIUkxyVXBKTEp2bFhKRFMzUkptYjhtZFRSMjk4a2JTc3U3NzA1RTJVVEpzUWZiUXR5ZnJ6YTR5ME5xMFVDS3pXVzhUOTk0LUlwOG00TGxvblFMUTR0VzlRdmcwQXktdnpleGVkenNWUjJJZXJJN1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "867417514db426564dd20926",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:36:33+00:00",
+      "last_update": "2026-12-20T05:58:10+00:00",
+      "event": "Twenty-nine police wounded as protests against new Israeli govt turns violent",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "govt",
+        "israeli",
+        "new",
+        "nine",
+        "police",
+        "protests",
+        "turns",
+        "twenty",
+        "violent",
+        "wounded"
+      ],
+      "source_excerpt": "Twenty-nine police wounded as protests against new Israeli govt turns violent",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/twenty-nine-police-wounded-as-protests-against-new-israeli-govt-turns-violent",
+          "published_at": "2026-12-20T04:36:33+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052543/29-israeli-cops-wounded-as-protests-against-new-govt-turn-violent",
+          "published_at": "2026-12-20T05:58:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/twenty-nine-police-wounded-as-protests-against-new-israeli-govt-turns-violent",
+        "publisher_url": "https://arynews.tv/twenty-nine-police-wounded-as-protests-against-new-israeli-govt-turns-violent",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "556e973540ef7f29530c6d7d",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:18:56+00:00",
+      "last_update": "2026-12-20T04:56:25+00:00",
+      "event": "Trump to meet Israeli PM next week, Iran among topics of discussion: Rubio",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "among",
+        "dawn",
+        "discussion",
+        "iran",
+        "israeli",
+        "meet",
+        "next",
+        "rubio",
+        "topics",
+        "trump",
+        "week"
+      ],
+      "source_excerpt": "Trump to meet Israeli PM next week, Iran among topics of discussion: Rubio Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkYyX01tcEJwajN6ZWNGb2lHNjIzUUFscE45TWF4YkJlTzdpY1g4MllaeUVsVjB2bDEtOVpVMlplOE1xZDJubDYwTWZiUWE1emo2QWIxWmh0cW9Cc2tXcTZBbWxLZUJDR2h0M0lsQkV0eUd0ZklyU2N3VDk3T1dSeU9xM0NnTEw0eW9ycjJrMnhGb1pMbVJHSkp2OU8zbmo0QnU5R2FSNmdRUQ?oc=5",
+          "published_at": "2026-12-20T04:18:56+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnY3ZHM1MzROY2phQW51M2ZpN2lHNDc1RGEwMXR5X0NkTHZxeEV2Si1OQlVldWRNNjhDZnFjZ0xsbHJXaEIycWhhcXl1VmxlQ29mdjVCRUVaS01EXzY3WEtZSnZYaXVsbS1rMU1jS2RReXpKNFR6Zmdnell2Z2ZId1ZsTURrc29pUTc1Q00xZk5MYXliZHc?oc=5",
+          "published_at": "2026-12-20T04:56:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkYyX01tcEJwajN6ZWNGb2lHNjIzUUFscE45TWF4YkJlTzdpY1g4MllaeUVsVjB2bDEtOVpVMlplOE1xZDJubDYwTWZiUWE1emo2QWIxWmh0cW9Cc2tXcTZBbWxLZUJDR2h0M0lsQkV0eUd0ZklyU2N3VDk3T1dSeU9xM0NnTEw0eW9ycjJrMnhGb1pMbVJHSkp2OU8zbmo0QnU5R2FSNmdRUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "900cb01c9ad93740b4d04e46",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:48:17+00:00",
+      "last_update": "2026-12-20T04:48:17+00:00",
+      "event": "Pakistani showbiz mourns loss of celebrated stars in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "celebrated",
+        "loss",
+        "mourns",
+        "pakistani",
+        "samaa",
+        "showbiz",
+        "stars"
+      ],
+      "source_excerpt": "Pakistani showbiz mourns loss of celebrated stars in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDhUbEY2OW1STEpCbnF4N3IyOF9vbDJTbjhzbDhDaFJIUGdITC1RRnZSOUZzNG9RbHdVMVBNY3JXM1JKSVFvSHVBZm5GQXNnS3dHZllSVEhudU8xS3daY0hadFZWdmFlLWYwWjduckh2R0kxNmVFU2I2Q0czMmZNVzFDZTdqeDBMLTVWUUZ4ci12RG8?oc=5",
+          "published_at": "2026-12-20T04:48:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDhUbEY2OW1STEpCbnF4N3IyOF9vbDJTbjhzbDhDaFJIUGdITC1RRnZSOUZzNG9RbHdVMVBNY3JXM1JKSVFvSHVBZm5GQXNnS3dHZllSVEhudU8xS3daY0hadFZWdmFlLWYwWjduckh2R0kxNmVFU2I2Q0czMmZNVzFDZTdqeDBMLTVWUUZ4ci12RG8?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a063162066ac48936d078f3",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:16:24+00:00",
+      "last_update": "2026-12-20T04:16:24+00:00",
+      "event": "Pakistani dramas that kept audiences hooked in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "audiences",
+        "dramas",
+        "hooked",
+        "kept",
+        "pakistani",
+        "samaa",
+        "that"
+      ],
+      "source_excerpt": "Pakistani dramas that kept audiences hooked in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjdocE92d1R4S1FDeXhLRmlvMFcwRE5xZzkxY2k3Z1MyaHVRbmtldlJORmVYbkJMc3UzLW5lSi1idV84ZlJPcl9iVVZMdFQxdDRJYUNrSDd2N2dqa2prdGtFa2lDUXFodmFfZDVaOGlNNTN3NHRsMjlVNkhxYzViTGJPMG5Nd2MwcHhj?oc=5",
+          "published_at": "2026-12-20T04:16:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjdocE92d1R4S1FDeXhLRmlvMFcwRE5xZzkxY2k3Z1MyaHVRbmtldlJORmVYbkJMc3UzLW5lSi1idV84ZlJPcl9iVVZMdFQxdDRJYUNrSDd2N2dqa2prdGtFa2lDUXFodmFfZDVaOGlNNTN3NHRsMjlVNkhxYzViTGJPMG5Nd2MwcHhj?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a0421ebdfbc75c44b962357",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:39:32+00:00",
+      "last_update": "2026-12-20T04:39:32+00:00",
+      "event": "Balochistan Assembly seeks federal climate aid",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adopted",
+        "aid",
+        "and",
+        "assembly",
+        "assistance",
+        "balochistan",
+        "challenges",
+        "climate",
+        "droughts",
+        "federal",
+        "financial",
+        "flash",
+        "floods",
+        "government",
+        "help",
+        "including",
+        "jui",
+        "mounting",
+        "moved",
+        "mpa",
+        "prolonged",
+        "provide",
+        "province",
+        "quetta",
+        "reki",
+        "resolution",
+        "saturday",
+        "scarcity",
+        "seeks",
+        "special",
+        "tackle",
+        "the",
+        "urging",
+        "water",
+        "zabit"
+      ],
+      "source_excerpt": "QUETTA: The Balochistan Assembly on Saturday adopted a resolution urging the federal government to provide special financial assistance to help the province tackle mounting climate challenges, including prolonged droughts, water scarcity and flash floods. JUI-F MPA Zabit Reki moved the resolution du",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052488/balochistan-assembly-seeks-federal-climate-aid",
+          "published_at": "2026-12-20T04:39:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052488/balochistan-assembly-seeks-federal-climate-aid",
+        "publisher_url": "https://www.dawn.com/news/2052488/balochistan-assembly-seeks-federal-climate-aid",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cba8e486f0adbb6681b88b19",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:26:39+00:00",
+      "last_update": "2026-12-20T04:26:39+00:00",
+      "event": "Suspect killed, another injured in two police ‘encounters’ in Gujar Khan, Islamabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "another",
+        "cases",
+        "custody",
+        "during",
+        "encounter",
+        "encounters",
+        "following",
+        "gujar",
+        "injured",
+        "involving",
+        "islamabad",
+        "khan",
+        "killed",
+        "pakistan",
+        "penal",
+        "police",
+        "registered",
+        "relevant",
+        "said",
+        "sections",
+        "shootout",
+        "sources",
+        "suspect",
+        "the",
+        "two",
+        "under",
+        "was",
+        "while",
+        "with"
+      ],
+      "source_excerpt": "ISLAMABAD: A suspect was killed during an encounter with the Gujar Khan police while another suspect in police custody was injured during a shootout involving the Islamabad police, police sources said. Following the encounters, police registered cases under relevant sections of the Pakistan Penal Co",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052424/suspect-killed-another-injured-in-two-police-encounters-in-gujar-khan-islamabad",
+          "published_at": "2026-12-20T04:26:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052424/suspect-killed-another-injured-in-two-police-encounters-in-gujar-khan-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2052424/suspect-killed-another-injured-in-two-police-encounters-in-gujar-khan-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66ab3a33b9f10a76169d0992",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:17:02+00:00",
+      "last_update": "2026-12-20T04:17:02+00:00",
+      "event": "The politics of resentment: Why Balochistan needs a political solution, not force",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "force",
+        "needs",
+        "not",
+        "political",
+        "politics",
+        "resentment",
+        "solution",
+        "the",
+        "why"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052529/the-politics-of-resentment-why-balochistan-needs-a-political-solution-not-force",
+          "published_at": "2026-12-20T04:17:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052529/the-politics-of-resentment-why-balochistan-needs-a-political-solution-not-force",
+        "publisher_url": "https://www.dawn.com/news/2052529/the-politics-of-resentment-why-balochistan-needs-a-political-solution-not-force",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2448cd8b2ef653fefb21bee7",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T05:24:27+00:00",
+      "last_update": "2026-12-20T05:24:27+00:00",
+      "event": "Qatar Labour Law: Pakistani workers entitled to end-of-service gratuity after one year of employment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "employment",
+        "end",
+        "entitled",
+        "gratuity",
+        "labour",
+        "law",
+        "one",
+        "pakistani",
+        "qatar",
+        "service",
+        "workers",
+        "year"
+      ],
+      "source_excerpt": "Qatar Labour Law: Pakistani workers entitled to end-of-service gratuity after one year of employment",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/qatar-labour-law-gratuity-rules-for-pakistani-workers",
+          "published_at": "2026-12-20T05:24:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/qatar-labour-law-gratuity-rules-for-pakistani-workers",
+        "publisher_url": "https://arynews.tv/qatar-labour-law-gratuity-rules-for-pakistani-workers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9df4839c8c001f840115909",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:19:57+00:00",
+      "last_update": "2026-12-20T04:19:57+00:00",
+      "event": "Qatar Labour Law: Who pays for Pakistani workers’ return tickets after job termination or death?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "death",
+        "for",
+        "job",
+        "labour",
+        "law",
+        "pakistani",
+        "pays",
+        "qatar",
+        "return",
+        "termination",
+        "tickets",
+        "who",
+        "workers"
+      ],
+      "source_excerpt": "Qatar Labour Law: Who pays for Pakistani workers’ return tickets after job termination or death?",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/qatar-labour-law-who-pays-return-tickets-for-pakistani-workers",
+          "published_at": "2026-12-20T04:19:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/qatar-labour-law-who-pays-return-tickets-for-pakistani-workers",
+        "publisher_url": "https://arynews.tv/qatar-labour-law-who-pays-return-tickets-for-pakistani-workers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4d1154b79d94118c75ce9ed1",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T04:03:12+00:00",
+      "last_update": "2026-12-20T04:03:12+00:00",
+      "event": "Two more Quetta blast victims die",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blast",
+        "die",
+        "express",
+        "more",
+        "quetta",
+        "the",
+        "tribune",
+        "two",
+        "victims"
+      ],
+      "source_excerpt": "Two more Quetta blast victims die The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80RjkyVF9JT3pjeFNTdHpGM2ZvdHZSQVBWWmQzaXFfWUd5bGQtT3hZWnhRd05EaUhPWEtMSlNZRThyVC1pemFwQkxUR3pCbVNNYkhuMVA5NlBuY0xIWVZpRWZNb2hjbDBBSlpSbHE4Znd6VlV0SXh6Z19R0gGCAUFVX3lxTFA1VUpuSDdFMDlCTG1lUmdESFdldGVPYmJMZXN0TmJPcjBDSlluaTZsTkhDRUxmRUdTREJsczhYVW9ZOUpnMmJmdUNoQ1owOGs2VVlOaUIwZThGcVBCeVYzMmRRY3VLUWRFYUtxZU5tWjFHRWtkUnhBekptbUh2dHlPM2c?oc=5",
+          "published_at": "2026-12-20T04:03:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80RjkyVF9JT3pjeFNTdHpGM2ZvdHZSQVBWWmQzaXFfWUd5bGQtT3hZWnhRd05EaUhPWEtMSlNZRThyVC1pemFwQkxUR3pCbVNNYkhuMVA5NlBuY0xIWVZpRWZNb2hjbDBBSlpSbHE4Znd6VlV0SXh6Z19R0gGCAUFVX3lxTFA1VUpuSDdFMDlCTG1lUmdESFdldGVPYmJMZXN0TmJPcjBDSlluaTZsTkhDRUxmRUdTREJsczhYVW9ZOUpnMmJmdUNoQ1owOGs2VVlOaUIwZThGcVBCeVYzMmRRY3VLUWRFYUtxZU5tWjFHRWtkUnhBekptbUh2dHlPM2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee6a620e6a383cfc90f127b2",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:59:40+00:00",
+      "last_update": "2026-12-20T03:59:40+00:00",
+      "event": "Why Pakistan's industrial sector is failing and how to fix it",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "failing",
+        "fix",
+        "how",
+        "industrial",
+        "pakistan",
+        "sector",
+        "why"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052528/why-pakistans-industrial-sector-is-failing-and-how-to-fix-it",
+          "published_at": "2026-12-20T03:59:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052528/why-pakistans-industrial-sector-is-failing-and-how-to-fix-it",
+        "publisher_url": "https://www.dawn.com/news/2052528/why-pakistans-industrial-sector-is-failing-and-how-to-fix-it",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ccbd80bbf035d5aa7479760",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:58:09+00:00",
+      "last_update": "2026-12-20T03:58:09+00:00",
+      "event": "Peshawar AQI hits hazardous 558",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "558",
+        "aqi",
+        "express",
+        "hazardous",
+        "hits",
+        "peshawar",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar AQI hits hazardous 558 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd3Mtc1NTemNuRVUzb3U0bnJieTBCaGFoVEhCdnpxeUhWTWV4LXNzcGpNVzkzaFJWNS1Ed2tKdzlUYzlFZmgxYVVDUlMxMWdLNUNlZVVOMlZ6cmZMbVY3WnNYd0ZRdEpMVDdTdEFmY29xWmRjR3NZ0gF_QVVfeXFMTlp5Q3lYNVNCZ1JjdnlYZGFma1otcVhlZHlIOV9Pblk5bjRaMjNha0twaGF5VnBXZ3dIamNMeElFd0stYjhRb2hfVkxwd3JKR2xNOFVyMDZZaWlHdFRoQkhTUmIwTmplc05iZkJTQlM3cnNvRjNBYnE2TDJmaHUyRQ?oc=5",
+          "published_at": "2026-12-20T03:58:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd3Mtc1NTemNuRVUzb3U0bnJieTBCaGFoVEhCdnpxeUhWTWV4LXNzcGpNVzkzaFJWNS1Ed2tKdzlUYzlFZmgxYVVDUlMxMWdLNUNlZVVOMlZ6cmZMbVY3WnNYd0ZRdEpMVDdTdEFmY29xWmRjR3NZ0gF_QVVfeXFMTlp5Q3lYNVNCZ1JjdnlYZGFma1otcVhlZHlIOV9Pblk5bjRaMjNha0twaGF5VnBXZ3dIamNMeElFd0stYjhRb2hfVkxwd3JKR2xNOFVyMDZZaWlHdFRoQkhTUmIwTmplc05iZkJTQlM3cnNvRjNBYnE2TDJmaHUyRQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "57fb9b1e717af39ce38be6e2",
+      "remembered_at": "2026-12-20T06:13:57.494647+00:00",
+      "event_date": "2026-12-20T03:52:18+00:00",
+      "last_update": "2026-12-20T03:52:18+00:00",
+      "event": "IMF stresses governance reforms to boost Pakistan's economic growth",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boost",
+        "dunya",
+        "economic",
+        "governance",
+        "growth",
+        "imf",
+        "news",
+        "pakistan",
+        "reforms",
+        "stresses"
+      ],
+      "source_excerpt": "IMF stresses governance reforms to boost Pakistan's economic growth Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzc0MC1aTVBDVjRSOC12YVFBblItQUx5TVgtb2NLeUJKR1A2cGNYb1d4SnJLTWg1eHNMcGcydGJHRWhCYmR2Zk5hcWNVeW9iQTZMVUh5akVDMWFObWxGdG9SekN4d1Bjak16TlRSdTF0eGYyM1FBWUJ1TWpxazlnX1FFNTJVUnp2QXFvZ3lPcDR2VEZwaUIxc21MZTBOV21fQ0hHSFVrZlZtd9IBVkFVX3lxTE1FcTMyNWFWY19sb3M5SENGNUwwZm9NdGlhR1BROHR1Z3NKTnFPM3Y1N2ZtRHpSNTNEcVhjeElXMFZQRDlOcml3RWRvZXdtOV94RzVsWllB?oc=5",
+          "published_at": "2026-12-20T03:52:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzc0MC1aTVBDVjRSOC12YVFBblItQUx5TVgtb2NLeUJKR1A2cGNYb1d4SnJLTWg1eHNMcGcydGJHRWhCYmR2Zk5hcWNVeW9iQTZMVUh5akVDMWFObWxGdG9SekN4d1Bjak16TlRSdTF0eGYyM1FBWUJ1TWpxazlnX1FFNTJVUnp2QXFvZ3lPcDR2VEZwaUIxc21MZTBOV21fQ0hHSFVrZlZtd9IBVkFVX3lxTE1FcTMyNWFWY19sb3M5SENGNUwwZm9NdGlhR1BROHR1Z3NKTnFPM3Y1N2ZtRHpSNTNEcVhjeElXMFZQRDlOcml3RWRvZXdtOV94RzVsWllB?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T01:10:00.676972+00:00"
+  "updated_at": "2026-12-20T06:13:57.494647+00:00"
 }

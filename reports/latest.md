@@ -1,14 +1,17 @@
-# News Hub report - Sun 20 Dec, 06:10 AM PKT
+# News Hub report - Sun 20 Dec, 11:13 AM PKT
 
 ## Collection
-- New items this run: 123 | items in rolling pool: 287
-- Unique story clusters: 260 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 11; unchanged since last analysis: 3
-- Items per outlet: Dawn 77, The Express Tribune 13, Al Jazeera 9, Engadget 6, Dawn Latest 5, The News International 2, Geo News 2, Jang Urdu 2, BBC 1, GSMArena 1, BBC Technology 1, BBC Science 1
+- New items this run: 130 | items in rolling pool: 253
+- Unique story clusters: 221 (duplicates merged: 32)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 4
+- Items per outlet: The Express Tribune 20, Dawn Pakistan 17, samaa tv 11, Dawn Latest 9, Geo News 9, ARY News 9, Al Jazeera 8, Dunya News 7, Dawn 6, Howl.link 6, The News International 4, Bol News 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,174 +27,21 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 104/120 | empty: 4 | failed: 12 | malformed/partial: 13
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: ARY News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: The Nation | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: 92 News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: PTI and Imran Khan Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: AP | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
-- ATTENTION: Prices | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: US election | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### State's writ matters more than political power, Tariq Fazal declares  [NORMAL]
-- Poster: ریاست کی رٹ سیاسی طاقت سے زیادہ اہم ہے: طارق فضل / State Writ Above Political Power, Says Minister | category politics
-- Alternative headline: Minister insists state writ takes clear priority over political power
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNOXNNeFVYd01HYUZReUlYVVhoVDctNm5xeU1XeE1oOXdsYUJHUERobXFqTzFZczZmMFpNTTBEOWNVd3QwMWN2ZGVmMjNRWWplVDQ3dllMVFFLdEkwNFFtMkZsaG1XekYwLUlfSGNTSDNxSnhSTWFSdHVDVU1uUEYtcjN1Sm5TUdIBjgFBVV95cUxPQmZZaURsZTNiVkJQeG9QTHFGU3g2ajctNENLX0FEQVZaMnU5dXZfM3BOZ1B2aEpyNUlVd3E5Q0lDQms3dVlNTFlBTUpNRjFxbTF3LWstaUctSjkzVGxBLUxKQktDNVo3RFVXc1FlUXlDa055QVNwVG9KV2E0R1ctMGVtMHUtOV9vY21ReW1B?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune, Dawn
-- Keywords: state writ, Tariq Fazal Chaudhry, KP politics, political power, Pakistan governance | hashtags: #PakistanPolitics #StateWrit #TariqFazal #KPNews
-- Scheduled: Sun 20 Dec, 06:10 AM PKT
-- Caption:
-```
-Federal minister Tariq Fazal Chaudhry asserts that maintaining the state's writ is far more important than political authority.
-
-Federal minister Tariq Fazal Chaudhry emphasized that maintaining the state's writ takes precedence over political power. Speaking regarding political tensions and administrative challenges, he reiterated that law and order cannot be compromised for political considerations.
-
-وفاقی وزیر طارق فضل چوہدری نے زور دے کر کہا ہے کہ ریاست کی رٹ برقرار رکھنا کسی بھی سیاسی طاقت سے زیادہ اہم ہے۔ ان کا کہنا تھا کہ امن و امان پر کوئی سمجھوتہ نہیں کیا جا سکتا۔
-
-First reported by The Express Tribune
-
-#PakistanPolitics #StateWrit #TariqFazal #KPNews
-```
-
-### Pakistan dispatches 100 tonnes of emergency relief to cyclone-hit Maldives  [NORMAL]
-- Poster: پاکستان نے سمندری طوفان سے متاثرہ مالدیپ کو 100 ٹن امداد بھیج دی / Pakistan Sends 100 Tonnes Relief to Cyclone-Hit Maldives | category disaster
-- Alternative headline: Maldives receives 100 tonnes of humanitarian relief aid from Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG5mN19SUDRULTVlcHdYQzluSkZkcjZYS2lQbmoyQVV6d2hNOGItRDVrelVpVnNaNXJHR1FSam5zTVkzV1VZSk9Ya29GemdKUnZDZHFvN29ENW5wcEFOYklZY2pLdEREazNFUjUzRzlyYXBuT2x3MzNVOEpXWkJ1RmFuU3dBR0owRXhzcWx5TWFpUF9vVjlTTmx0THNXYmNxQU9yb1lB0gGuAUFVX3lxTE5BeWI3ZUVUbHVVZ3o4Q2lpeDdyUktwLVlHdkI2cDVkc0RiRE9zRUJjbjlZUzNTemcyczBUcnpDdnlkQmFZcjMyQjlEVlU2NV9uSlg1ZnNrZ2lEREJybGdzVXlTTjRHVGxDVm5CUGxIOE5YYWxrQ1JSeHBNN21MdGxWZXBpMFowQ3VGa1hSTEhLaFk5S0U5Z09iQnlFbFNvbGpvT2FUSFpDT2owa3o1UQ?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune, Dawn
-- Keywords: Maldives relief, humanitarian aid, cyclone relief, Pakistan aid, emergency cargo | hashtags: #PakistanAid #Maldives #DisasterRelief #HumanitarianAssistance
-- Scheduled: Sun 20 Dec, 06:20 AM PKT
-- Caption:
-```
-Pakistan has dispatched 100 tonnes of critical humanitarian relief supplies to support the Maldives following severe cyclone damage.
-
-Pakistan has dispatched a consignment of 100 tonnes of humanitarian relief goods to the Maldives to assist the island nation in recovering from the destruction caused by a severe cyclone, providing vital supplies to affected communities.
-
-پاکستان نے شدید سمندری طوفان سے متاثر ہونے والے مالدیپ کے لیے 100 ٹن وزنی امدادی سامان روانہ کر دیا ہے۔ یہ سامان متاثرہ علاقوں کے عوام کی فوری ضروریات پوری کرنے کے لیے بھیجا گیا ہے۔
-
-First reported by The Express Tribune
-
-#PakistanAid #Maldives #DisasterRelief #HumanitarianAssistance
-```
-
-### Bilawal vows to fiercely resist alleged conspiracies aimed at dividing Sindh  [NORMAL]
-- Poster: سندھ کو تقسیم کرنے کی کسی بھی سازش کا بھرپور مقابلہ کریں گے: بلاول / Bilawal Vows to Resist Any Division of Sindh | category politics
-- Alternative headline: PPP Chairman Bilawal strongly rejects any move to divide Sindh province
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTJBYmNlUUlzN25qNTlvbDRIV3FfRnRoZW1LeDhZR1ZWbVBBWjhsU3NrY1FHQlZIanJ4V0RyZVdoM1pMOEhnLU1kVnJreTlneHFLSkMxZXVwM094MEVDOUdwVGxoVk1jMDJuV3EwX20tT2gyaWQ2c21XcEZjUS0yVdIBiAFBVV95cUxNRUpzT25yUlgydy16TzdlUEYtSU1FLU5LMW1vOHJHSjh2RjhjQ0FtRWQ3VmVldjRiSzd5WDhWQnNmWjBhRTJ1RklQOUN1WS1xZjJEZ1NXUjlmUXkyUkl1bHVTS3pZMEVkak9FazlyR1haV09ReGtJSzhiVnBSaEZOWkVUWkh6R1hY?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune
-- Keywords: Bilawal Bhutto, Sindh division, PPP, Sindh politics, provincial autonomy | hashtags: #BilawalBhutto #Sindh #PPP #PakistanPolitics
-- Scheduled: Sun 20 Dec, 06:30 AM PKT
-- Caption:
-```
-PPP Chairman Bilawal Bhutto-Zardari declared that any conspiracy or effort aimed at dividing Sindh will face unyielding resistance.
-
-PPP Chairman Bilawal Bhutto-Zardari firmly rejected any notion of dividing Sindh province, pledging full resistance against any alleged political moves aimed at territorial division. He insisted the people of Sindh remain united against divisive politics.
-
-پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے سندھ کی تقسیم سے متعلق تمام تر سازشوں کا ڈٹ کر مقابلہ کرنے کا عزم ظاہر کیا ہے اور کہا ہے کہ صوبے کی تقسیم کو کسی صورت قبول نہیں کیا جائے گا۔
-
-First reported by The Express Tribune
-
-#BilawalBhutto #Sindh #PPP #PakistanPolitics
-```
-
-### Pakistan and Saudi Arabia reaffirm strategic partnership and enduring historical bond  [NORMAL]
-- Poster: پاکستان اور سعودی عرب کا اپنے خصوصی اور اسٹریٹجک تعلقات کا اعادہ / Pakistan and Saudi Arabia Reaffirm Special Strategic Bond | category world
-- Alternative headline: Saudi Arabia and Pakistan hail special fraternal relationship and mutual ties
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcEZPWnBtUVBjLW13cDJjVWRzTXdmU2Q0VVg1N1R2SUtIM01sc05NbUMtcEN4RV9Uak5NSEIyWFpVVzU5QkM5ZWxCRkJWc3A1RkVPOGFCNkE2OHhra2FXNFVYSllBOWpMUkJpTzB2ME1vM2g3bzV2SmF2YWVldw?oc=5
-- Supporting coverage: News of Bahrain, Dawn
-- Keywords: Pak-Saudi relations, strategic bond, diplomacy, bilateral ties, Saudi Arabia | hashtags: #PakSaudiTies #Pakistan #SaudiArabia #Diplomacy
-- Scheduled: Sun 20 Dec, 06:40 AM PKT
-- Caption:
-```
-Pakistan and Saudi Arabia have reaffirmed their deep, historical bond, vowing to strengthen strategic cooperation across key diplomatic and economic areas.
-
-Officials from Pakistan and Saudi Arabia reiterated the strength of their enduring bilateral relationship, describing it as a special strategic bond. Both sides reaffirmed their mutual dedication to expanding cooperation across diplomatic, economic, and regional security initiatives.
-
-پاکستان اور سعودی عرب نے اپنے گہرے اور تاریخی تعلقات کا اعادہ کرتے ہوئے باہمی اسٹریٹجک شراکت داری کو مزید فروغ دینے کے عزم کا اظہار کیا ہے۔ دونوں ممالک نے ہر شعبے میں تعاون بڑھانے پر زور دیا ہے۔
-
-First reported by Dawn
-
-#PakSaudiTies #Pakistan #SaudiArabia #Diplomacy
-```
-
-### China halts Dune screening following controversy over Dalai Lama costume inspiration  [NORMAL]
-- Poster: دوبارہ تنازع: چین نے دلائی لاما کے حوالے پر فلم ڈِون کی نمائش روک دی / China Cancels Dune Screening Over Dalai Lama Costume Row | category world
-- Alternative headline: China cancels Dune screenings amid public uproar over Dalai Lama link
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPempPeWR6QkpxcGt5TG9ESW5DZzBTc2t2V2hLbjlqemRWRTJKS05uazRoOVB4d2QxYW1sRk8tX3hyNDBuOXJoNXZWUjFlYkctei02VU1PSE9sZ0dYTDljQ2ktMWIydlNfWE5YMnRSMzF4UUdKRzVlemVrZDBVREFOVW15RlBMbi1UcXlzeEI2a2p0N1E1Q1E?oc=5
-- Supporting coverage: Dawn
-- Keywords: China Dune screening, Dalai Lama controversy, Dune cinema, Hollywood in China, film censorship | hashtags: #China #Dune #DalaiLama #Hollywood
-- Scheduled: Sun 20 Dec, 06:50 AM PKT
-- Caption:
-```
-Screenings of the Dune franchise were abruptly cancelled in China following intense backlash over remarks linking costume inspiration to the Dalai Lama.
-
-Cinemas in China cancelled screenings related to the Dune franchise after public controversy erupted over a costume designer citing the Dalai Lama as inspiration. The decision followed intense online backlash concerning political sensitivities surrounding Tibetan leadership.
-
-چین میں ہالی ووڈ فلم فرنچائز ڈِون کی نمائش اس وقت منسوخ کر دی گئی جب فلم کے ملبوسات سے متعلق دلائی لاما کے حوالے پر عوام اور سوشل میڈیا میں شدید تنازع کھڑا ہو گیا۔
-
-First reported by Dawn
-
-#China #Dune #DalaiLama #Hollywood
-```
-
-### Juventus dominate Roma 3-0 while Milan stumble against Como in Serie A  [NORMAL]
-- Poster: سیری اے: یووینٹس نے روما کو 3-0 سے ہرا دیا، میلان اور کومو کا میچ برابر / Juventus Cruise Past Roma 3-0; Milan Held by Como | category sports
-- Alternative headline: Juventus cruise past Roma as Como hold AC Milan to draw
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2052512/juventus-increase-roma-misery-as-como-hold-milan-in-serie-a
-- Supporting coverage: Dawn Latest
-- Keywords: Juventus vs Roma, Serie A, AC Milan, Como, Luciano Spalletti | hashtags: #SerieA #Juventus #ASRoma #ACMilan
-- Scheduled: Sun 20 Dec, 07:00 AM PKT
-- Caption:
-```
-Juventus secured a commanding 3-0 victory over AS Roma at the Stadio Olimpico, while AC Milan dropped points in a 1-1 draw against Como.
-
-Juventus defeated AS Roma 3-0 courtesy of goals from Randal Kolo Muani, Nick Woltemade, and Francisco Conceicao, lifting coach Luciano Spalletti's team to sixth place in Serie A. Meanwhile, AC Milan were held to a 1-1 draw at home by Como.
-
-اطالوی لیگ سیری اے میں یووینٹس نے اے ایس روما کو 3-0 سے آؤٹ کلاس کر دیا۔ رینڈل کولو میوانی، نک وولٹماڈے اور فرانسسکو کونسیکاؤ نے گول اسکور کیے۔ دوسری جانب اے سی میلان اور کومو کا میچ 1-1 سے برابر رہا۔
-
-First reported by Dawn Latest
-
-#SerieA #Juventus #ASRoma #ACMilan
-```
-
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 15
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -334,16 +184,7 @@ First reported by Dawn Latest
 - [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
 - [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
-- [queued] normal | PMD Warns of Heavy Rain and Snowfall Across Northern Pakistan | Sun 20 Dec, 12:52 AM PKT
-- [queued] normal | Government Ends Petrol Relief Scheme After Providing Rs80 Billion Subs | Sun 20 Dec, 01:02 AM PKT
-- [queued] normal | Yemen's Houthis Say They Hit Three Power Stations in Saudi Jazan | Sun 20 Dec, 01:12 AM PKT
-- [queued] normal | French Police Arrest Hundreds as Protests Hit Christmas Shopping Rush | Sun 20 Dec, 03:21 AM PKT
-- [queued] normal | Federal Government Fixes Sugarcane Purchase Rate at Rs425 Per Maund | Sun 20 Dec, 03:31 AM PKT
-- [queued] normal | Geo News Airs Report Card Episode for December 19 | Sun 20 Dec, 03:41 AM PKT
-- [queued] normal | Pakistan Urged to Boost Trade and Tap US Consumer Market | Sun 20 Dec, 03:51 AM PKT
-- [queued] normal | Biggest Supermoon in Eight Years Arrives December 23 | Sun 20 Dec, 04:01 AM PKT
-- [queued] normal | Bilawal Claims 'Conspiracy' Underway to Divide Sindh After Shehbaz Tal | Sun 20 Dec, 04:11 AM PKT
-- [queued] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
+- [published] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
 - [queued] normal | Pakistan dispatches 100 tonnes of emergency relief to cyclone-hit Mald | Sun 20 Dec, 06:20 AM PKT
 - [queued] normal | Bilawal vows to fiercely resist alleged conspiracies aimed at dividing | Sun 20 Dec, 06:30 AM PKT
 - [queued] normal | Pakistan and Saudi Arabia reaffirm strategic partnership and enduring  | Sun 20 Dec, 06:40 AM PKT
@@ -351,12 +192,22 @@ First reported by Dawn Latest
 - [queued] normal | Juventus dominate Roma 3-0 while Milan stumble against Como in Serie A | Sun 20 Dec, 07:00 AM PKT
 
 ## Publishing this run
-- Published 'Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Putin'.
+- Published 'State's writ matters more than political power, Tariq Fazal declares'.
 
 ## Gemini usage
-- Calls: 2 | prompt tokens: 7667 | output tokens: 3201
-- Errors: 1
-  - Gemini gemini-3.8-flash: HTTP 503 {
+- Calls: 4 | prompt tokens: 0 | output tokens: 0
+- Errors: 5
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message"
