@@ -1,14 +1,15 @@
-# News Hub report - Sun 20 Dec, 10:25 PM PKT
+# News Hub report - Mon 21 Dec, 01:38 AM PKT
 
 ## Collection
-- New items this run: 122 | items in rolling pool: 227
-- Unique story clusters: 208 (duplicates merged: 19)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 2
-- Items per outlet: Al Jazeera 16, Engadget 15, Bol News 14, The Express Tribune 12, ARY News 9, Pakistan Today 8, samaa tv 6, Jang Urdu 6, Dawn 4, The News International 4, ARYnews.tv 3, BBC World 3
+- New items this run: 89 | items in rolling pool: 211
+- Unique story clusters: 182 (duplicates merged: 29)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 2
+- Items per outlet: Engadget 12, Al Jazeera 11, Pakistan Today 9, The Express Tribune 8, ARY News 8, ARYnews.tv 5, samaa tv 5, Dawn 5, Geo News 4, TechCrunch 2, Tehran Times 2, Anadolu Ajansı 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | NEW PROVINCES DEADLOCK | https://www.youtube.com/watch?v=te8qFsqDmaU
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -32,154 +33,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Mayor  [NORMAL]
-- Poster: عظمیٰ بخاری کی سندھ کے بلدیاتی نظام پر تنقید، کراچی کے میئر کو آڑے ہاتھوں لیا / Azma Bukhari Slams Sindh's LG System | category politics
-- Alternative headline: Punjab Minister Azma Bukhari Criticises Sindh LG System and PPP
+### Rubio Terms Cuba a Failed State, Demands Political and Economic Reforms  [NORMAL]
+- Poster: کیوبا ناکام ریاست بن چکا، سیاسی تبدیلی ناگزیر ہے: مارکو روبیو / Rubio Calls Cuba a Failed State, Demands Urgent Reforms | category world
+- Alternative headline: US Secretary Rubio Urges Political Overhaul, Declares Cuba a Failed State
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/azma-bukhari-criticises-sindhs-local-government-system-takes-swipe-at-karachi-mayor
-- Supporting coverage: ARY News
-- Keywords: Azma Bukhari, Sindh local government, Sharjeel Memon, Punjab government, PML-N, PPP | hashtags: #AzmaBukhari #SindhGovt #PunjabGovt #Karachi #LocalElections
-- Scheduled: Sun 20 Dec, 10:25 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Cuba, Marco Rubio, failed state, economic reforms, US Cuba relations | hashtags: #Cuba #MarcoRubio #USForeignPolicy #WorldNews
+- Scheduled: Mon 21 Dec, 01:38 AM PKT
 - Caption:
 ```
-Punjab Information Minister Azma Bukhari has lashed out at Sindh's local government system, questioning PPP's policies and targeting the Karachi mayor.
+US Secretary of State Marco Rubio has sharply criticised Cuba, labelling it a failed state and demanding sweeping reforms.
 
-Punjab Information Minister Azma Bukhari responded to Sindh Information Minister Sharjeel Inam Memon, stating that Punjab was fully prepared for local government polls. She pointed out that the Federal Constitutional Court suspended the election schedule and questioned whether the PPP in Sindh and Punjab operate under separate policies, claiming the party's vote bank in Punjab has drastically reduced.
+United States Secretary of State Marco Rubio has described Cuba as a failed state, calling for significant political and economic reforms. The comments underline continuing diplomatic tensions and economic scrutiny directed at Havana by Washington.
 
-پنجاب کی اطلاعات کی وزیر عظمیٰ بخاری نے سندھ کے وزیر اطلاعات شرجیل انعام میمن کے بیان پر جواب دیتے ہوئے کہا ہے کہ پنجاب حکومت بلدیاتی انتخابات کے لیے مکمل تیار تھی۔ انہوں نے کہا کہ وفاقی آئینی عدالت نے بلدیاتی انتخاب کا شیڈول معطل کیا، اور سوال کیا کہ کیا پیپلز پارٹی سندھ اور پنجاب میں الگ پالیسیاں رکھتی ہے؟ انہوں نے دعویٰ کیا کہ پنجاب میں پیپلز پارٹی کا ووٹ بینک چوتھے یا پانچویں نمبر پر آچکا ہے۔
+امریکی وزیر خارجہ مارکو روبیو نے کیوبا کو ایک ناکام ریاست قرار دیتے ہوئے وہاں فوری سیاسی اور معاشی اصلاحات کا مطالبہ کیا ہے۔ ان کے اس بیان نے دونوں ممالک کے درمیان طویل عرصے سے جاری کشیدگی کو مزید نمایاں کر دیا ہے۔
 
-First reported by ARY News.
+First reported by samaa tv
 
-#AzmaBukhari #SindhGovt #PunjabGovt #Karachi #LocalElections
+#Cuba #MarcoRubio #USForeignPolicy #WorldNews
 ```
 
-### Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four Nationals  [NORMAL]
-- Poster: ایران میں دہشتگردانہ حملہ، چار پاکستانی جاں بحق / Four Pakistanis Killed in Iran Attack | category security
-- Alternative headline: Four Pakistanis Killed in Sistan-Baluchistan Attack: Foreign Office
+### Fourth Baby Dies of Extreme Cold in Gaza Since November  [NORMAL]
+- Poster: غزہ میں شدید سردی سے چوتھا نوزائیدہ بچہ جاں بحق / Fourth Baby Dies From Severe Cold in Gaza | category disaster
+- Alternative headline: Fourth Baby Dies of Extreme Cold in Gaza Since November
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1hLRktnUHJRemlOTXJkT2RUTEdfRV9iemNPRnVXbzNFS0ZEdllDbzRHeWYxTklJVUp1VElqcXA3N0psZXpSaVJpMTBxaTU5c0x3YWdsdGZvSWFKekhKcWtEaWdkdHVka2FVbnRucklYV19OQmFBa3hnWUYxWmg4WUp4MGVfbllzazFwREd4NDNJZmo3S0p5aVdEdVBSVTNZN05GVmZQUVh2TWZCWlc2cDRqMzMzUEttcXlkaEljSlE0bFRvMkpqYdIB0AFBVV95cUxNUkF0RFhIc2RQaHpheEVMc3I0M3lPbDBhZlZua1dpVmJHeTNBUHRURjdoLWpuNmVaVkd1WGNUNEpIQkZqN0E4X2swbS1MUW1ta0NXdmRBQkNpc3F1amZCeWgxNmxaektCWFlFRVRTTERLODJyTGhDVzM0OEt1ZkRhTHRHSXZ1azhmNVliY3RHVGVNRnJManlhbzlGeUd1cThSa0hvUGI0ZmxyVEdtX0h5MmlHOFVGTHVZQ3VHSDhBSkdvR3NWTE5DZDdlQVlZeUZk?oc=5
-- Supporting coverage: Reuters, The Express Tribune, Dawn, Dawn Latest, samaa tv
-- Keywords: Foreign Office, Sistan-Baluchistan, Pakistanis killed in Iran, attack in Iran, FO condemnation | hashtags: #ForeignOffice #Pakistan #Iran #SistanBaluchistan
-- Scheduled: Sun 20 Dec, 10:35 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5
+- Supporting coverage: Al Jazeera, Dawn, Dawn Latest
+- Keywords: Gaza cold deaths, infant death, Gaza crisis, severe cold, displaced Palestinians | hashtags: #Gaza #WinterInGaza #HumanitarianCrisis #Palestine
+- Scheduled: Mon 21 Dec, 01:48 AM PKT
 - Caption:
 ```
-The Foreign Office has strongly condemned a cowardly attack in Iran's Sistan-Baluchistan province that resulted in the deaths of four Pakistani nationals.
+Severe winter cold in war-torn Gaza has claimed the life of another infant, marking the fourth such death since November.
 
-The Foreign Office has strongly condemned a deadly attack in Iran's Sistan-Baluchistan province which left four Pakistani nationals dead and two others injured. Authorities expressed deep grief over the incident and demanded swift accountability for the perpetrators behind the violence.
+Another infant has died from harsh winter conditions and hypothermia in Gaza, bringing the death toll of babies succumbing to freezing temperatures since November to four. Displaced families continue to endure devastating winter weather with minimal shelter and fuel.
 
-دفتر خارجہ نے ایران کے صوبے سیستان بلوچستان میں ایک بزدلانہ حملے کی شدید مذمت کی ہے جس کے نتیجے میں چار پاکستانی شہری جاں بحق اور دو زخمی ہو گئے۔ حکام نے اس واقعے پر گہرے دکھ کا اظہار کیا ہے۔
+غزہ میں شدید سردی اور ایندھن کی قلت کے باعث مزید ایک شیر خوار بچہ دم توڑ گیا، جس کے بعد نومبر سے اب تک شدید سردی سے جاں بحق بچوں کی تعداد چار ہو گئی ہے۔ بے گھر خاندان خیموں میں انتہائی کسمپرسی کی زندگی گزار رہے ہیں۔
 
-First reported by The Express Tribune; also reported by Dawn and Samaa TV.
+First reported by Dawn; also reported by Al Jazeera
 
-#ForeignOffice #Pakistan #Iran #SistanBaluchistan
+#Gaza #WinterInGaza #HumanitarianCrisis #Palestine
 ```
 
-### Prime Minister Shehbaz Sharif Begins Two-Day Official Visit to Oman  [NORMAL]
-- Poster: وزیراعظم شہباز شریف دو روزہ دورے پر عمان روانہ / PM Shehbaz Begins Oman Visit | category politics
-- Alternative headline: PM Shehbaz to Embark on Oman Visit to Strengthen Bilateral Ties
+### Ishaq Dar Reaffirms Strong Pakistan Support at Gaza Contact Group Meeting  [NORMAL]
+- Poster: غزہ کانٹیکٹ گروپ اجلاس: پاکستان کی فلسطین کی غیر متزلزل حمایت / Pakistan Reaffirms Firm Support for Palestine at Gaza Meeting | category world
+- Alternative headline: Pakistan Pledges Unwavering Solidarity with Palestine at Contact Group Session
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1o1bkpDOERndXpoMTNrU3ZtQ01TYlNiZkhuNkNaWTE2VFhaQ0hGcE5DdmN5TzBONHkyQ2h0LXlOMVQyaXFIc1MyOVNVMzVjWVVUbklZQ0s1S3FVSTJVZGRHUERvb1JxQ3FRc3BVZmNPXzE0aU9iMEZvS0tjUmdMWnJLcy1zRmRPenRoeEpsMFFMRUt4SFl6LURxeEIyUktLcnZCVzFvM0tfV3hB?oc=5
-- Supporting coverage: The Express Tribune, Bol News
-- Keywords: Shehbaz Sharif, Oman visit, Pakistan Oman relations, prime minister, bilateral ties | hashtags: #ShehbazSharif #Oman #PakistanOman #ForeignPolicy
-- Scheduled: Sun 20 Dec, 10:45 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5
+- Supporting coverage: The Express Tribune, Pakistan Today
+- Keywords: Gaza Contact Group, Ishaq Dar, Pakistan Palestine support, foreign policy, Berlin meeting | hashtags: #Pakistan #Palestine #IshaqDar #ForeignAffairs
+- Scheduled: Mon 21 Dec, 01:58 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has embarked on a two-day official visit to Oman aimed at strengthening bilateral relations and economic cooperation.
+Deputy Prime Minister Ishaq Dar has reiterated Pakistan's steadfast diplomatic and humanitarian support for Palestine during the Gaza Contact Group meeting.
 
-Prime Minister Shehbaz Sharif has started a two-day visit to Oman. The diplomatic trip is focused on enhancing bilateral cooperation, boosting trade ties, and exploring new avenues of partnership between Pakistan and Oman in key sectors.
+Foreign Minister Ishaq Dar attended the Gaza Contact Group meeting, reaffirming Pakistan's unwavering commitment to the Palestinian cause. Dar highlighted the urgent need for humanitarian assistance, immediate cessation of hostilities, and lasting diplomatic resolution for peace in the region.
 
-وزیراعظم شہباز شریف دو روزہ سرکاری دورے پر عمان روانہ ہو گئے ہیں۔ اس دورے کا مقصد دونوں ممالک کے درمیان دوطرفہ تعلقات کو مستحکم کرنا، تجارتی تعاون بڑھانا اور اہم شعبوں میں شراکت داری کے نئے مواقع تلاش کرنا ہے۔
+نائب وزیر اعظم و وزیر خارجہ اسحاق ڈار نے غزہ کانٹیکٹ گروپ کے اجلاس میں شرکت کرتے ہوئے فلسطینی عوام کے لیے پاکستان کی مکمل اور غیر متزلزل حمایت کا اعادہ کیا ہے اور انسانی بحران کے فوری خاتمے پر زور دیا ہے۔
 
-First reported by The Express Tribune; also reported by Bol News.
+First reported by The Express Tribune; also reported by Pakistan Today
 
-#ShehbazSharif #Oman #PakistanOman #ForeignPolicy
+#Pakistan #Palestine #IshaqDar #ForeignAffairs
 ```
 
-### England Crush South Africa by 218 Runs to Take 1-0 Series Lead  [NORMAL]
-- Poster: پہلا ٹیسٹ: انگلینڈ نے جنوبی افریقہ کو 218 رنز سے شکست دیدی / England Crush South Africa in First Test | category sports
-- Alternative headline: England Beat South Africa Comfortably in First Test Match
+### Quaid-i-Azam University Denies Media Portrayal, Blames Students for Campus Clash  [NORMAL]
+- Poster: قائد اعظم یونیورسٹی کا تصادم کی خبروں پر ردعمل، طلبہ کو ذمہ دار قرار دیا / QAU Administration Disputes Clash Reports, Blames Students | category other
+- Alternative headline: QAU Administration Rejects Clash Reports, Pins Responsibility on Student Groups
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxOb255WXpoeHV1OTkycjlZSUo0VXQyQ3B3MmhwV2dTMUVQcXpZeUx5SmVIbWtQVC15Z0JCMFlPeENuOUN2UDBGbHpVRWpMRFhzMHUxaGh0SEc1N1Y3dUR1eHNXSi1KeWhWcmFNWUdxLVBpU2xSOXVvXy1nNGYySEZETNIBkwFBVV95cUxNWDNGV0RoSkt0WWZIcG9MVUZxWUFoclNzUnRiMDJPdmJTX0Z6Y1hRd1hqN21RWkZoVWREMC02dlAzVlB3bVVzYURCSVNwNExRTlY2ZnhDSnN4X0s0YzlPZURGbHpCZEpPTWRuZFllak1MTHhTdW9BV2tXM3JEbXhKekdpUk9xcEtiRU8wV2RxbE1ycVk?oc=5
-- Supporting coverage: Al Jazeera, The Express Tribune
-- Keywords: England vs South Africa, first Test, cricket match, Test series, England win | hashtags: #ENGvSA #TestCricket #EnglandCricket #SouthAfrica
-- Scheduled: Sun 20 Dec, 10:55 PM PKT
-- Caption:
-```
-England dominated South Africa in the first Test, clinching a massive 218-run victory to take a 1-0 lead in the series.
-
-England secured a comprehensive 218-run victory against South Africa in the first Test match. The stellar performance allowed the visiting side to take a decisive 1-0 lead in the ongoing series, showcasing strong bowling and batting displays.
-
-انگلینڈ نے پہلے ٹیسٹ میچ میں جنوبی افریقہ کو 218 رنز کے بڑے مارجن سے شکست دے دی۔ اس شاندار فتح کے ساتھ ہی انگلینڈ نے سیریز میں 1-0 کی برتری حاصل کر لی ہے۔
-
-First reported by The Express Tribune; also reported by Al Jazeera.
-
-#ENGvSA #TestCricket #EnglandCricket #SouthAfrica
-```
-
-### 'Avengers: Doomsday' Smashes Box Office Records With $370 Million Debut  [NORMAL]
-- Poster: 'ایوینجرز: ڈومز ڈے' نے باکس آفس پر 370 ملین ڈالر کے ساتھ ریکارڈ قائم کر دیا / Avengers: Doomsday Sets Box Office Record | category other
-- Alternative headline: 'Avengers: Doomsday' Sets New Box Office Opening Record With $370 Million
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMisgFBVV95cUxNdERNT3p2TXhCcklpLS1MeWFvUk14amw3OTRVUFFJbjhWS3VGQUhQeTNOZE1zSng2QXdfUVo4Z29vVVBEYXdHTjhYdDdIdU1OeE4tdWd6MWRXRE9UbVA2R0dfa1RKZ2c2ODd2ekVSVUVMLUg4RUlUWkl2aUVuN1N0dWlrbUVjeTVRc0FHbEFYWTcwa2lEczMtQS1aLV92a3V3YmVoVjloUmtvbnkwajh1VU5n0gG6AUFVX3lxTE1QZHFZRTJFN1A1M1NnRzNYOFhyRXRCbm01Ymgtb0QtR1dfS240ZUFvVmR5T1JEd0hwemd1UnlTTjg4WmszcjJvaWJkWHdaSW1rZ1paMlJDSWNXUFNCVk1ydEM1S1hSQTdnZTlRdlJqQVZRanNFS1BOSXQ1NUxyLXM1cXRfUm4tYjF6Rjl5LVdEcXdsMlBqdW1FaENsb2JyRTROQXFVYlo4dXp2TkVpclFub3U0Q28tLUlpUQ?oc=5
-- Supporting coverage: The Express Tribune, Bol News
-- Keywords: Avengers Doomsday, box office opening, 370 million debut, movie record, Marvel film | hashtags: #AvengersDoomsday #BoxOffice #Marvel #Cinema
-- Scheduled: Sun 20 Dec, 11:05 PM PKT
-- Caption:
-```
-'Avengers: Doomsday' has shattered global box office records, raking in an unprecedented $370 million during its opening weekend debut.
-
-'Avengers: Doomsday' has set an all-time box office opening record, pulling in a massive $370 million debut worldwide. The highly anticipated film surpassed expectations, delivering one of the biggest opening weekends in cinematic history.
-
-'ایوینجرز: ڈومز ڈے' نے باکس آفس پر تاریخ رقم کرتے ہوئے اپنے پہلے ہفتے کے دوران 370 ملین ڈالر کی ریکارڈ کمائی کی ہے۔ اس فلم نے دنیا بھر میں شاندار بزنس کر کے نئے ریکارڈز قائم کیے ہیں۔
-
-First reported by The Express Tribune; also reported by Bol News.
-
-#AvengersDoomsday #BoxOffice #Marvel #Cinema
-```
-
-### Punjab Official Suspended Over Alleged Misuse of Pera Vehicle  [NORMAL]
-- Poster: پیرہ گاڑی کے مبینہ غلط استعمال پر پنجاب کا ایک اور افسر معطل / Punjab Official Suspended Over Vehicle Misuse | category crime
-- Alternative headline: Official Suspended Over Alleged Misuse of Pera Vehicle in Punjab
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1ZRUjNCa3B6X3U2YXF0ZGoyam9QbkhDQlprQlQ4ZWo1VTdjRHNPRWtoMlV6b096TXpuSVRRSVJINXZMNTBFUEtRZGI5Wk9QdW1oVWNLUlhLczZOZTJGMjBSNUlKVENydzlFRXc1cDVWOHE3TjlvbkkxS1NBb1VFQllCR3laMzhFUjF5SFAyVnJ6UQ?oc=5
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Punjab official suspended, misuse of vehicle, Pera vehicle, official suspended, punjab government | hashtags: #Punjab #Suspension #GoodGovernance #DawnNews
-- Scheduled: Sun 20 Dec, 11:15 PM PKT
+- Keywords: Quaid-i-Azam University, QAU clash, student dispute, Islamabad, university administration | hashtags: #QAU #Islamabad #Students #PakistanNews
+- Scheduled: Mon 21 Dec, 02:08 AM PKT
 - Caption:
 ```
-A Punjab government official has been suspended from service following allegations of misusing a Pera department vehicle.
+The administration of Quaid-i-Azam University has contested prevailing accounts regarding recent campus unrest, placing responsibility squarely on student factions.
 
-A government official in Punjab has faced suspension over the alleged misuse of a Pera vehicle. Authorities took strict notice of the unauthorized use of official transport, leading to the immediate disciplinary action.
+Quaid-i-Azam University (QAU) in Islamabad has disputed public accounts and media reports concerning a recent clash on its campus. The administration stated that student groups initiated the disturbance, rejecting accusations of institutional failure or biased management handling.
 
-پیرہ کے محکمے کی گاڑی کا مبینہ غلط استعمال کرنے پر پنجاب میں ایک سرکاری افسر کو معطل کر دیا گیا ہے۔ حکام نے سرکاری وسائل کے غلط استعمال پر سخت نوٹس لیتے ہوئے یہ کارروائی کی ہے۔
+قائد اعظم یونیورسٹی اسلام آباد کی انتظامیہ نے کیمپس میں ہونے والے حالیہ تصادم کی خبروں کو مسترد کرتے ہوئے واقعے کا ذمہ دار طلبہ کو ٹھہرایا ہے۔ انتظامیہ کا کہنا ہے کہ یونیورسٹی کے ماحول کو دانستہ خراب کرنے کی کوشش کی گئی۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#Punjab #Suspension #GoodGovernance #DawnNews
+#QAU #Islamabad #Students #PakistanNews
 ```
 
-- Indian outlets blocked this run: 12 items
+### Qatar Imposes Tough Traffic Law With QAR 50,000 Fines and Jail Sentences  [NORMAL]
+- Poster: قطر: نیا ٹریفک قانون نافذ، 50 ہزار ریال تک جرمانہ اور قید کی سزا / Qatar Introduces Stiff Traffic Penalties and Heavy Fines | category world
+- Alternative headline: Qatar Cracks Down on Traffic Violations With Heavy Fines and Prison
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Qatar traffic law, traffic fines, Qatar penalties, road safety, QAR 50000 | hashtags: #Qatar #TrafficLaw #Doha #GulfNews
+- Scheduled: Mon 21 Dec, 02:18 AM PKT
+- Caption:
+```
+Motorists in Qatar face major legal risks as a stringent traffic law enforcing jail terms and fines up to QAR 50,000 takes effect.
+
+Qatar has implemented a stringent new traffic regulation introducing severe penalties, including fines reaching up to 50,000 Qatari Riyals and potential imprisonment for serious road violations. Authorities aim to curb dangerous driving and enforce road safety across the country.
+
+قطر میں نیا اور سخت ٹریفک قانون نافذ العمل ہو گیا ہے جس کے تحت خلاف ورزیوں پر 50 ہزار قطری ریال تک کے بھاری جرمانے اور قید کی سزائیں دی جائیں گی۔ اس قانون کا مقصد سڑک حادثات کو روکنا ہے۔
+
+First reported by ARYnews.tv
+
+#Qatar #TrafficLaw #Doha #GulfNews
+```
+
+### Kuwait Introduces New Limits on Mobile SIM Cards for Citizens and Expats  [NORMAL]
+- Poster: کویت: شہریوں اور تارکین وطن کے لیے سم کارڈز رکھنے کی حد مقرر / Kuwait Enforces New SIM Card Ownership Limits | category world
+- Alternative headline: Kuwait Imposes Cap on Mobile SIM Cards for Residents and Visitors
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Kuwait SIM limits, Kuwait expats, SIM card regulations, telecom policy, Kuwait news | hashtags: #Kuwait #ExpatsInKuwait #Telecom #GulfNews
+- Scheduled: Mon 21 Dec, 02:28 AM PKT
+- Caption:
+```
+Kuwait has placed new regulatory caps restricting the maximum number of mobile SIM cards permitted per citizen, expatriate, and visitor.
+
+Kuwaiti authorities have enacted fresh regulations establishing limits on the number of SIM cards an individual can register, covering citizens, foreign expatriates, and visiting tourists. The initiative is intended to bolster telecom security and curb fraudulent digital operations.
+
+کویت کی حکومت نے مقامی شہریوں، تارکین وطن اور وزٹرز کے لیے موبائل سم کارڈز کی ملکیت کی زیادہ سے زیادہ حد مقرر کر دی ہے۔ اس اقدام کا مقصد ٹیلی کام سیکیورٹی کو بہتر بنانا اور جعل سازی کو روکنا ہے۔
+
+First reported by ARYnews.tv
+
+#Kuwait #ExpatsInKuwait #Telecom #GulfNews
+```
+
+- Indian outlets blocked this run: 6 items
 
 ## Today
-- News posts published today: 6 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -318,28 +319,31 @@ First reported by Dawn.
 - [published] normal | Government tables bill in Senate to establish Islamabad Capital Territ | Sat 19 Dec, 10:43 AM PKT
 - [published] normal | Dar meets Saudi, British, and French FMs in Berlin to boost ties | Sat 19 Dec, 04:00 PM PKT
 - [published] promo | [YouTube] IFFAT OMAR’S BOTOX DRAMA | MARYAM NAWAZ’S WEAK LOCAL GOVERNM | Sat 19 Dec, 08:44 PM PKT
-- [queued] promo | [YouTube] BILAWAL TRIES TO ENCOURAGE SHEHBAZ SHARIF — BUT THE FEAR OF  | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | US Senate to Investigate How Trump Took Country into War with Iran | Sun 20 Dec, 12:22 AM PKT
 - [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
 - [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [published] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
 - [published] normal | Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Ma | Sun 20 Dec, 10:25 PM PKT
-- [queued] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
+- [published] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
 - [queued] normal | Prime Minister Shehbaz Sharif Begins Two-Day Official Visit to Oman | Sun 20 Dec, 10:45 PM PKT
 - [queued] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
 - [queued] normal | 'Avengers: Doomsday' Smashes Box Office Records With $370 Million Debu | Sun 20 Dec, 11:05 PM PKT
 - [queued] normal | Punjab Official Suspended Over Alleged Misuse of Pera Vehicle | Sun 20 Dec, 11:15 PM PKT
+- [queued] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
+- [queued] normal | Rubio Terms Cuba a Failed State, Demands Political and Economic Reform | Mon 21 Dec, 01:38 AM PKT
+- [queued] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
+- [queued] normal | Ishaq Dar Reaffirms Strong Pakistan Support at Gaza Contact Group Meet | Mon 21 Dec, 01:58 AM PKT
+- [queued] normal | Quaid-i-Azam University Denies Media Portrayal, Blames Students for Ca | Mon 21 Dec, 02:08 AM PKT
+- [queued] normal | Qatar Imposes Tough Traffic Law With QAR 50,000 Fines and Jail Sentenc | Mon 21 Dec, 02:18 AM PKT
+- [queued] normal | Kuwait Introduces New Limits on Mobile SIM Cards for Citizens and Expa | Mon 21 Dec, 02:28 AM PKT
 
 ## Publishing this run
-- Published 'Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Mayor'.
+- Published 'Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four Nationals'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 17742 | output tokens: 6856
+- Calls: 5 | prompt tokens: 6792 | output tokens: 3255
 - Errors: 3
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 174 column 7 (char 7350)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

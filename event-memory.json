@@ -290678,7 +290678,1198 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b376700c0b4a5c00762c99e7",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T16:02:09+00:00",
+      "last_update": "2026-12-20T17:59:42+00:00",
+      "event": "Baby dies of cold in Gaza, fourth since November",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baby",
+        "cold",
+        "dawn",
+        "dies",
+        "fourth",
+        "gaza",
+        "november",
+        "since"
+      ],
+      "source_excerpt": "Baby dies of cold in Gaza, fourth since November Dawn",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+          "published_at": "2026-12-20T16:02:09+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5",
+          "published_at": "2026-12-20T17:29:36+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052596/baby-dies-of-cold-in-gaza-fourth-since-november",
+          "published_at": "2026-12-20T17:59:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHp6TzlKOGU1aHhpMnFHcnhvUmxBenhYek56c3RWWG9DQTFMcnU1a2R0aGV1MzREOVNTYy1sMlF3OFhvbUl5SG5zU2JPN05JdHBJcnpFNXpVT2JXY2pDaWpJam5hVk5oWDRnUnpEUjl4QUlZUHZ2TTNHbndaemJHX1BBNjVyUUxU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "952844860ab703b2404a1ea4",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:45:00+00:00",
+      "last_update": "2026-12-20T19:11:18+00:00",
+      "event": "Dar reaffirms Pakistan's support for Palestine at Gaza Contact Group meeting",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "contact",
+        "dar",
+        "express",
+        "for",
+        "gaza",
+        "group",
+        "meeting",
+        "pakistan",
+        "palestine",
+        "reaffirms",
+        "support",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Dar reaffirms Pakistan's support for Palestine at Gaza Contact Group meeting The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5",
+          "published_at": "2026-12-20T18:45:00+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkdpbFBFY3M2RFQyTG9CU3ZSVlRUdXhMLVVrVFBqbWR1ZlBDMWJCSnhQdzNBa0VLellyQWVDM0lrd3otX2xKcjNsMDJwRmdPTC1vRl94Nk5UNHdkaXhMYlZBQ2FPM19ScWU3TFo0akpEc3lZbzk4YXpCMmFOSXRyN09LWVVYRXBhOTZySXgwMy1Xc3h5TkE2TGxjUU1zaDBCZVppRHFKYzRWLTJ0WVRQRzBLWW1SZw?oc=5",
+          "published_at": "2026-12-20T19:11:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm54V2lTMmZTOFgzel9vYS14WnhWc0NwZllDQjMweHNLcERvVjJ4Mldmd0V5QnpxUHNpWGFBVkloY3FuR2N3UVYtM2lFRnk3REZuUXZRZm9aTWhsSWdZdVFMcGs4RVZSdWhZYmVXYXc3TXdvNUN3MWdfS0V6TVhRNnl4N0xvdkFwcG0tS0dva2lXRDZkVldQSmlzbWR2RndpMXBCdFVzM0F6NWtaRWw2ZW5R?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a574e642355d91cb47bc17cb",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:23:14+00:00",
+      "last_update": "2026-12-20T19:23:14+00:00",
+      "event": "Rubio calls Cuba a failed state, urges political and economic change",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "calls",
+        "change",
+        "cuba",
+        "economic",
+        "failed",
+        "political",
+        "rubio",
+        "samaa",
+        "state",
+        "urges"
+      ],
+      "source_excerpt": "Rubio calls Cuba a failed state, urges political and economic change samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5",
+          "published_at": "2026-12-20T19:23:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJKUmkyVFJYYWJ1bnVlYk5ReGhpank4V0xzTUZCX3N1WXlCdHVBcXZnU2hFRE9vSjczSDhEa2ZmbW5iUXJlRkpQSDdIaHZuSTJzaU5zb1Q0WmQweTZ6RUZfTENDaUZiSFZua1oxb3g3MUMtMlVza0tDejZQTk5FQ0hNV0lFM1o3UDhkOFQ0YzU1dFM1dEFXbmJUVXVnYmVY?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "be80b2b1f454261a0604fdf4",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:13:11+00:00",
+      "last_update": "2026-12-20T19:23:59+00:00",
+      "event": "Quaid-i-Azam University disputes reports on campus clash, blames students",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azam",
+        "blames",
+        "campus",
+        "clash",
+        "dawn",
+        "disputes",
+        "quaid",
+        "reports",
+        "students",
+        "university"
+      ],
+      "source_excerpt": "Quaid-i-Azam University disputes reports on campus clash, blames students Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5",
+          "published_at": "2026-12-20T19:13:11+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052600/quaid-i-azam-university-disputes-reports-on-campus-clash-blames-students",
+          "published_at": "2026-12-20T19:23:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0NWQ2p3ZWdIVmdqM3plNEQ0SVo1MVRORWdpSDBnNGZyRnRBaF9TNnJtellONzNTSjVmZS00dEp2SVBBU3I2Z3I3SXlXQkNLNlN6V0FWLWRZUjVVMkY1b1h0ZkJqUG1seklQaHNJb1l4NUVGQ3JjWlhNTlc4ZTlHck0tc3lkSnFxNkwtUDd1LU9YVkRPRTVXV20zdmVfZklkdkYwMnBnVXJtdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1a26c6e1fbd8440eeb5c45f5",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:37:22+00:00",
+      "last_update": "2026-12-20T18:37:22+00:00",
+      "event": "Qatar new traffic law takes effect with QAR 50,000 fines and jail",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "and",
+        "arynews",
+        "effect",
+        "fines",
+        "jail",
+        "law",
+        "new",
+        "qar",
+        "qatar",
+        "takes",
+        "traffic",
+        "with"
+      ],
+      "source_excerpt": "Qatar new traffic law takes effect with QAR 50,000 fines and jail ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5",
+          "published_at": "2026-12-20T18:37:22+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/qatar-new-traffic-law-takes-effect-with-qar-50000-fines-and-jail",
+          "published_at": "2026-12-20T18:37:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzJ3TDBBWFdUbzIzVU9kNHVNek5HSlNfM0FNci1TR1N2MTBPem5KN3VoX2pwNm9DdmIwbHlOMTNLWXgwVDFrX1haMjB1aTRXZW9PYlNWWFFrOE5vMXB4cjAtV0xhWnVjdVh0UEh0Z0o4eEkyZi1VaFkxTGRlQ0pHSVlYSkdhVXgwWXNj?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a323ce254d03f59b1bfd56a",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:32:27+00:00",
+      "last_update": "2026-12-20T18:32:27+00:00",
+      "event": "Kuwait sets new SIM card limits for citizens, expats, visitors",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "card",
+        "citizens",
+        "expats",
+        "for",
+        "kuwait",
+        "limits",
+        "new",
+        "sets",
+        "sim",
+        "visitors"
+      ],
+      "source_excerpt": "Kuwait sets new SIM card limits for citizens, expats, visitors ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5",
+          "published_at": "2026-12-20T18:32:27+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kuwait-sets-new-sim-card-limits-for-citizens-expats-visitors",
+          "published_at": "2026-12-20T18:32:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnZaTWtHclVWT1NUZjdQZ3NVV3BWUVcxODRkemZGUUp0amc5NUNEU090OWcyU3I2UEVPd2E2WHdWcm5BVlg0aWhSQXA0MkpXR0FEQmEtYzM0MG5QTUoxUXdHOVBXV1d4ckltX0JTNDRDUjYzQUZwanlMaWRlMTc0d3c3QmZqdw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8b67421693a811d0940f2df",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:52:39+00:00",
+      "last_update": "2026-12-20T19:52:39+00:00",
+      "event": "Pakistan-Russia freight train to begin operations in late January",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "begin",
+        "express",
+        "freight",
+        "january",
+        "late",
+        "operations",
+        "pakistan",
+        "russia",
+        "the",
+        "train",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan-Russia freight train to begin operations in late January The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXlaellidkUtaldoMFBEdkFHR2pUdE91T3N3aGpsd21jSElTckFVQXpDdmxrQTVhRWVSbUxKbjB4cUJLZXpBLW93TmozV2YxcnZOaTlkY1lsa2NLSERBM3BEbG90azljMkdrSTJHN0hYaURVaHV5OGZ5dEpIWExvbGdxbTFJUE9Ud3NERXVkV3BzZ01VNGxBR3dybmVGMk5hT3V5Tg?oc=5",
+          "published_at": "2026-12-20T19:52:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXlaellidkUtaldoMFBEdkFHR2pUdE91T3N3aGpsd21jSElTckFVQXpDdmxrQTVhRWVSbUxKbjB4cUJLZXpBLW93TmozV2YxcnZOaTlkY1lsa2NLSERBM3BEbG90azljMkdrSTJHN0hYaURVaHV5OGZ5dEpIWExvbGdxbTFJUE9Ud3NERXVkV3BzZ01VNGxBR3dybmVGMk5hT3V5Tg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7f38ddcd06bbb2ff98dc3bf2",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T20:31:16+00:00",
+      "last_update": "2026-12-20T20:31:16+00:00",
+      "event": "Pakistan and Eurasian connectivity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "connectivity",
+        "eurasian",
+        "express",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan and Eurasian connectivity The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQXRoa2E4Q1RrQklQd3NhVml5QVhGREhxRmIzTUJYU1lCMUZXMkhxR2RxLS15M3Vqd1JodnFabGFqSVB6SWtnYmhKTlhmTzI5WnFBenA4OW1kQjRyTFFZd1l0RThXdFMxWU8tY3NPNlZWZGRONEczcHFwWdIBgwFBVV95cUxPNHdZWTAzOXpvTGhxdWgwR1dYZ002SUk2Wm1tSWNFbFA1TTNYREZYeDlYT1p3MWt5Mm1TRWJjX1lQSFRGdE9fUGRGRE0zRHA1V0F0d1V0LVRpV1lnZk1uRjJzd1BKZTMyaW1iUHFsbmlSNnBlN0I2VUhMQlIwMVNTcFpPcw?oc=5",
+          "published_at": "2026-12-20T20:31:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQXRoa2E4Q1RrQklQd3NhVml5QVhGREhxRmIzTUJYU1lCMUZXMkhxR2RxLS15M3Vqd1JodnFabGFqSVB6SWtnYmhKTlhmTzI5WnFBenA4OW1kQjRyTFFZd1l0RThXdFMxWU8tY3NPNlZWZGRONEczcHFwWdIBgwFBVV95cUxPNHdZWTAzOXpvTGhxdWgwR1dYZ002SUk2Wm1tSWNFbFA1TTNYREZYeDlYT1p3MWt5Mm1TRWJjX1lQSFRGdE9fUGRGRE0zRHA1V0F0d1V0LVRpV1lnZk1uRjJzd1BKZTMyaW1iUHFsbmlSNnBlN0I2VUhMQlIwMVNTcFpPcw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "902c4be5a0ff1753730ea4f1",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:32:57+00:00",
+      "last_update": "2026-12-20T19:32:57+00:00",
+      "event": "Hafiz Naeem says Karachi’s rights cannot be ignored, calls for megacity status",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "cannot",
+        "for",
+        "hafiz",
+        "ignored",
+        "karachi",
+        "megacity",
+        "naeem",
+        "rights",
+        "says",
+        "status"
+      ],
+      "source_excerpt": "Hafiz Naeem says Karachi’s rights cannot be ignored, calls for megacity status",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hafiz-naeem-says-karachis-rights-cannot-be-ignored-calls-for-megacity-status",
+          "published_at": "2026-12-20T19:32:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/hafiz-naeem-says-karachis-rights-cannot-be-ignored-calls-for-megacity-status",
+        "publisher_url": "https://arynews.tv/hafiz-naeem-says-karachis-rights-cannot-be-ignored-calls-for-megacity-status",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "38f623ac23cd578b0fe7979a",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:00:39+00:00",
+      "last_update": "2026-12-20T19:00:39+00:00",
+      "event": "Mother reveals why she killed two children in Karachi’s Landhi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "children",
+        "karachi",
+        "killed",
+        "landhi",
+        "mother",
+        "reveals",
+        "she",
+        "two",
+        "why"
+      ],
+      "source_excerpt": "Mother reveals why she killed two children in Karachi’s Landhi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mother-reveals-why-she-killed-two-children-in-karachis-landhi",
+          "published_at": "2026-12-20T19:00:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mother-reveals-why-she-killed-two-children-in-karachis-landhi",
+        "publisher_url": "https://arynews.tv/mother-reveals-why-she-killed-two-children-in-karachis-landhi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d3c94ffeed188c105fb7444c",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:20:46+00:00",
+      "last_update": "2026-12-20T18:20:46+00:00",
+      "event": "Pakistan needs new provinces, reiterates MQM-P",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "mqm",
+        "needs",
+        "new",
+        "pakistan",
+        "provinces",
+        "reiterates",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan needs new provinces, reiterates MQM-P samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0pubVlnVWZ0eDFHV0pFbkw0Qy15U3hOQTVaOS1aSnktb3hsOWZERHBCSnhLTmVaM1BTMmJxZHNvTElGVGJSTjVCODZaWHhGYi14WmFwUVh1TlhVWUZoVzBrbVE4aXpiV3Y0ZVdmM1Vhc2RScUQxcE42MTVIeTZacThGeTQ1QWdzSVJnckdKUXk2YTJwZHc?oc=5",
+          "published_at": "2026-12-20T18:20:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0pubVlnVWZ0eDFHV0pFbkw0Qy15U3hOQTVaOS1aSnktb3hsOWZERHBCSnhLTmVaM1BTMmJxZHNvTElGVGJSTjVCODZaWHhGYi14WmFwUVh1TlhVWUZoVzBrbVE4aXpiV3Y0ZVdmM1Vhc2RScUQxcE42MTVIeTZacThGeTQ1QWdzSVJnckdKUXk2YTJwZHc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5859e824e554e88dbc664dc1",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:07:14+00:00",
+      "last_update": "2026-12-20T18:07:14+00:00",
+      "event": "Two arrested after cricket ball dispute turns violent in Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arrested",
+        "ball",
+        "cricket",
+        "dispute",
+        "lahore",
+        "samaa",
+        "turns",
+        "two",
+        "violent"
+      ],
+      "source_excerpt": "Two arrested after cricket ball dispute turns violent in Lahore samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFlnQktlTGJnN3hyR3pISHhxMVBNZHp5c2tabXhTYklWazEtUGhxeUZqWnR6UnVQaXpMRzRrdmNHVy1RYTlkRjRNNExtQm5YZzBaNXJaUTBYcmtWYkJnaUM0cy16ZUhWRmR4UzRfcWhSZDJjZzFYcHQwMDdFZWxhTDFEYndzN0RtdmJGci0tX3cxMVBjTVAyM0ZHQmZKdGNxWmRZV18tVlc2UFVza2c?oc=5",
+          "published_at": "2026-12-20T18:07:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFlnQktlTGJnN3hyR3pISHhxMVBNZHp5c2tabXhTYklWazEtUGhxeUZqWnR6UnVQaXpMRzRrdmNHVy1RYTlkRjRNNExtQm5YZzBaNXJaUTBYcmtWYkJnaUM0cy16ZUhWRmR4UzRfcWhSZDJjZzFYcHQwMDdFZWxhTDFEYndzN0RtdmJGci0tX3cxMVBjTVAyM0ZHQmZKdGNxWmRZV18tVlc2UFVza2c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a200600a17906acbf4ebdbfe",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T17:50:16+00:00",
+      "last_update": "2026-12-20T17:50:16+00:00",
+      "event": "Sindh Govt eases property registration through e-registration system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "eases",
+        "govt",
+        "property",
+        "registration",
+        "sindh",
+        "system",
+        "through"
+      ],
+      "source_excerpt": "Sindh Govt eases property registration through e-registration system",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindh-govt-eases-property-registration-through-e-registration-system",
+          "published_at": "2026-12-20T17:50:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindh-govt-eases-property-registration-through-e-registration-system",
+        "publisher_url": "https://arynews.tv/sindh-govt-eases-property-registration-through-e-registration-system",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7f0db313702d3e735a08d8a7",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:03:00+00:00",
+      "last_update": "2026-12-20T19:03:00+00:00",
+      "event": "John Lithgow declares 'genius is genius' as he defends 'Harry Potter' role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "declares",
+        "defends",
+        "genius",
+        "geo",
+        "harry",
+        "john",
+        "lithgow",
+        "news",
+        "potter",
+        "role"
+      ],
+      "source_excerpt": "John Lithgow declares 'genius is genius' as he defends 'Harry Potter' role Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1N2T1NqQkVhdkdJX1NXcUVSQ09OVHg2bHNodHVTNERXSFpHNXdxYmJoX3g2YVp4R2VPMU1zb1RPSVo1QWVQVk5KRkk5b1VoX2g5aGVrY21IQnQyUFdyaFVyZ1JfRkV4X2NtUk9TYkdnUHNJZElXcDZsb0pHSWtUZUJCNEZxc1BWQ0RWWDRJTDZkcXNRN1BLWHJEazNYa0Q2LW5MMnl3?oc=5",
+          "published_at": "2026-12-20T19:03:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695865-john-lithgow-declares-genius-is-genius-as-he-defends-harry-potter-role",
+          "published_at": "2026-12-20T19:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1N2T1NqQkVhdkdJX1NXcUVSQ09OVHg2bHNodHVTNERXSFpHNXdxYmJoX3g2YVp4R2VPMU1zb1RPSVo1QWVQVk5KRkk5b1VoX2g5aGVrY21IQnQyUFdyaFVyZ1JfRkV4X2NtUk9TYkdnUHNJZElXcDZsb0pHSWtUZUJCNEZxc1BWQ0RWWDRJTDZkcXNRN1BLWHJEazNYa0Q2LW5MMnl3?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7a7ff0934bb63fde708661d",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:42:02+00:00",
+      "last_update": "2026-12-20T19:42:02+00:00",
+      "event": "Who won Strictly 2026? Here's the winning couple",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "arynews",
+        "couple",
+        "here",
+        "strictly",
+        "the",
+        "who",
+        "winning",
+        "won"
+      ],
+      "source_excerpt": "Who won Strictly 2026? Here's the winning couple ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTVhlNjB6ODBlakxBaTFQTjh1Yk8xbTR1VUE0N19nYm13alBtdlotVzhqdDI0c1BqdVNVazVCbmRZTnZFMWotYWo3QTJGVmhnOVQ3dFNDbXhjSkRNd3JKazk5M3BHUFU0NzV4dTZ6dW51N1E?oc=5",
+          "published_at": "2026-12-20T19:42:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTVhlNjB6ODBlakxBaTFQTjh1Yk8xbTR1VUE0N19nYm13alBtdlotVzhqdDI0c1BqdVNVazVCbmRZTnZFMWotYWo3QTJGVmhnOVQ3dFNDbXhjSkRNd3JKazk5M3BHUFU0NzV4dTZ6dW51N1E?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4052974770e6cb364756524",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:58:00+00:00",
+      "last_update": "2026-12-20T18:58:00+00:00",
+      "event": "Milwaukee Bucks fined $15M and lose two picks over Gary Trent Jr. cap breach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "15m",
+        "and",
+        "breach",
+        "bucks",
+        "cap",
+        "fined",
+        "gary",
+        "international",
+        "lose",
+        "milwaukee",
+        "news",
+        "over",
+        "picks",
+        "the",
+        "trent",
+        "two"
+      ],
+      "source_excerpt": "Milwaukee Bucks fined $15M and lose two picks over Gary Trent Jr. cap breach The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2lCbS0xZF9RTjBJZVpvSUFTUGhjaUJIbHN5OF93emRRVWVnaFFhSGhwQ3FOMGJzQnNQSmR1LW11Tkt5TDNId0lHNlFUUjZkRF9VU24zZ0ZYWEF0LU5iVVFTVjRWbWVkMXZOamRmeWVNR05TdVpPTXNZUkRtOUZubXd3UnMwN1dBd1ZaNzZZMmI2ZVY5ZVcwcW9kcXdvSlNQMjYwMkQwZ1lhSTV6M0tvT3VxN3I2NUU?oc=5",
+          "published_at": "2026-12-20T18:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2lCbS0xZF9RTjBJZVpvSUFTUGhjaUJIbHN5OF93emRRVWVnaFFhSGhwQ3FOMGJzQnNQSmR1LW11Tkt5TDNId0lHNlFUUjZkRF9VU24zZ0ZYWEF0LU5iVVFTVjRWbWVkMXZOamRmeWVNR05TdVpPTXNZUkRtOUZubXd3UnMwN1dBd1ZaNzZZMmI2ZVY5ZVcwcW9kcXdvSlNQMjYwMkQwZ1lhSTV6M0tvT3VxN3I2NUU?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "87cf0de72049253f2ce695c5",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:53:11+00:00",
+      "last_update": "2026-12-20T19:53:11+00:00",
+      "event": "Ben Higgins and wife Jessica Clarke welcome second daughter and reveal her adorable name",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adorable",
+        "and",
+        "ben",
+        "clarke",
+        "daughter",
+        "express",
+        "her",
+        "higgins",
+        "jessica",
+        "name",
+        "reveal",
+        "second",
+        "the",
+        "tribune",
+        "welcome",
+        "wife"
+      ],
+      "source_excerpt": "Ben Higgins and wife Jessica Clarke welcome second daughter and reveal her adorable name The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRBMHlES1Q1QXVFd2d6a2hXOXZBVnJfNGFKaWthMkFocVpNZ0hMdlFtdDg4QjVZUlg4N0hGdmgwQXhnakFzUUxDZXZFUFFtQnR6SGl1c29IM1dfRVZwbERNcnlXUUxZcnFXOVB2VTh4Y1VuUXpFRUhtSXFodXBGc184ZFJ4UDZ4NmpFamlKeHVRRmZtcXJuWGszajJjRVJrVE9McTBfZGtJZUJFdGJfR215akRoTUs4T1dGSnlfYzRqOXfSAcsBQVVfeXFMUDVRUWVUSU40R2tIVFdWSDFlaHRjMlZJRDhaTVo0SnI0Rk1BYTkxN0hNVndRck96TlQ1NUxCTUJCWGFTU2hLQmUyeXNqVUpBUklRb0RlVXlCcEVaU2YyOVFCSVdUSktKVnJBdWZCUzdISFdUOVYzcnVuZ3RXZUhtaUQyRjF4REFMQ2FKbmZmTUwzUkhNemNFV3FJWXk0ZEF5NnZuVTgza0RISm1WWVROeTZZaDFZbDRFNnNBd0tEeE9xQmlEQ1N4Sng2d2s?oc=5",
+          "published_at": "2026-12-20T19:53:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRBMHlES1Q1QXVFd2d6a2hXOXZBVnJfNGFKaWthMkFocVpNZ0hMdlFtdDg4QjVZUlg4N0hGdmgwQXhnakFzUUxDZXZFUFFtQnR6SGl1c29IM1dfRVZwbERNcnlXUUxZcnFXOVB2VTh4Y1VuUXpFRUhtSXFodXBGc184ZFJ4UDZ4NmpFamlKeHVRRmZtcXJuWGszajJjRVJrVE9McTBfZGtJZUJFdGJfR215akRoTUs4T1dGSnlfYzRqOXfSAcsBQVVfeXFMUDVRUWVUSU40R2tIVFdWSDFlaHRjMlZJRDhaTVo0SnI0Rk1BYTkxN0hNVndRck96TlQ1NUxCTUJCWGFTU2hLQmUyeXNqVUpBUklRb0RlVXlCcEVaU2YyOVFCSVdUSktKVnJBdWZCUzdISFdUOVYzcnVuZ3RXZUhtaUQyRjF4REFMQ2FKbmZmTUwzUkhNemNFV3FJWXk0ZEF5NnZuVTgza0RISm1WWVROeTZZaDFZbDRFNnNBd0tEeE9xQmlEQ1N4Sng2d2s?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7015315e34f5e43be084db1d",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:12:46+00:00",
+      "last_update": "2026-12-20T19:12:46+00:00",
+      "event": "MQM-P renews demand for new provinces, administrative units",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "demand",
+        "express",
+        "for",
+        "mqm",
+        "new",
+        "provinces",
+        "renews",
+        "the",
+        "tribune",
+        "units"
+      ],
+      "source_excerpt": "MQM-P renews demand for new provinces, administrative units The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkRPYVVXQWRESkdQQ2kxT09IN2treGYyOGg4WlBwVEhNSnF6TTlzZUFfcTY5bUg2Q2RqTmlWTnUyZENjaVJhWUVqR0hLTVhZQ1VBUExoQmpYRW1IWndJT3loazhfOG1IZkVKYWRMeTZ1VXg1LUZacm52UWNxTVNZWUVFb3NIbnJXY0p3LWg1a0w5aVBxM2lOMjFTY9IBowFBVV95cUxOaVNUU2hSOGdPR3VkZHEzcV9NTGs1TTlKdk1ISnZuMHE3bHptVElWYVlzY0hlOFFLd3VuN2lOeDlkZFJZY19tQVBkd0xOWXRoMFpBaTZNbE54NmRGZl9CcC1qX0c3VHhEUm40TVc2aDJxSlNPVVZmaDlTWmtLb2RmLWYwMk1HYkFiYzktLW1fZ2MwdlRlUmxvMHhGVUJVMWVuWUpr?oc=5",
+          "published_at": "2026-12-20T19:12:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkRPYVVXQWRESkdQQ2kxT09IN2treGYyOGg4WlBwVEhNSnF6TTlzZUFfcTY5bUg2Q2RqTmlWTnUyZENjaVJhWUVqR0hLTVhZQ1VBUExoQmpYRW1IWndJT3loazhfOG1IZkVKYWRMeTZ1VXg1LUZacm52UWNxTVNZWUVFb3NIbnJXY0p3LWg1a0w5aVBxM2lOMjFTY9IBowFBVV95cUxOaVNUU2hSOGdPR3VkZHEzcV9NTGs1TTlKdk1ISnZuMHE3bHptVElWYVlzY0hlOFFLd3VuN2lOeDlkZFJZY19tQVBkd0xOWXRoMFpBaTZNbE54NmRGZl9CcC1qX0c3VHhEUm40TVc2aDJxSlNPVVZmaDlTWmtLb2RmLWYwMk1HYkFiYzktLW1fZ2MwdlRlUmxvMHhGVUJVMWVuWUpr?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2a7fb4f58f7601c2626a9136",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T20:27:21+00:00",
+      "last_update": "2026-12-20T20:27:21+00:00",
+      "event": "Pedagogical takeaways from a scientific genius",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "from",
+        "genius",
+        "pedagogical",
+        "scientific",
+        "takeaways",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pedagogical takeaways from a scientific genius The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUN4LUROejJpSVBUZEFpblNMeWkzUmhodkNYM2RpRWNRamRWaHVFc0kxMDMtbDhpdGd0RlRiZDF5ZWlMVHpqZzlERFQ2NkRGemE3SElCaHJ4VUpaWGo3S2lyVnpLMXgzX2lkU2JhYkhZTWxPMnM2VkZlQkx2ZlRFbFNDMURVaTlDZFBB0gGTAUFVX3lxTE5SQ3JUaE00WjhRNFA0X0pwRFFUSEZ4eU8xS191ZUVLdWxYdUJORnQ1dzJvdG9JSlVBRHdfSTVoSGVMd2hRSmxPYkZxaDJSeExvd1ktMG1feHlVbTc0XzdsT2VSVnFRd01Mc2pkcjdoU0Zhdm9BcVJfZHpHUzgtYnpRNjNrSmFqeXZTcFh1dzNILUp0cw?oc=5",
+          "published_at": "2026-12-20T20:27:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUN4LUROejJpSVBUZEFpblNMeWkzUmhodkNYM2RpRWNRamRWaHVFc0kxMDMtbDhpdGd0RlRiZDF5ZWlMVHpqZzlERFQ2NkRGemE3SElCaHJ4VUpaWGo3S2lyVnpLMXgzX2lkU2JhYkhZTWxPMnM2VkZlQkx2ZlRFbFNDMURVaTlDZFBB0gGTAUFVX3lxTE5SQ3JUaE00WjhRNFA0X0pwRFFUSEZ4eU8xS191ZUVLdWxYdUJORnQ1dzJvdG9JSlVBRHdfSTVoSGVMd2hRSmxPYkZxaDJSeExvd1ktMG1feHlVbTc0XzdsT2VSVnFRd01Mc2pkcjdoU0Zhdm9BcVJfZHpHUzgtYnpRNjNrSmFqeXZTcFh1dzNILUp0cw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5de705e31b534402f9217012",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:25:49+00:00",
+      "last_update": "2026-12-20T19:25:49+00:00",
+      "event": "K-P decides to change school uniforms for girls across province",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "change",
+        "decides",
+        "express",
+        "for",
+        "girls",
+        "province",
+        "school",
+        "the",
+        "tribune",
+        "uniforms"
+      ],
+      "source_excerpt": "K-P decides to change school uniforms for girls across province The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1E1MUtrNURzRHZnZGNjYUpJTU5LY1EydkJ6U1ZxMGF4T3lBM3loYkplSmhVakJ1aWNiQ0tBWFdUVVoyTE1lQ0NlNzFlOHlUaE0xVWFPSHdVQ1Z1N3hsWDRrekMwY05WTWw4d3ZtNmk5ak5haUhXcmY2SEMzNHVhZE85WUFZQl9nVFk1b0FkMXBTbk43by0wRDcyVU1qbmJRdHfSAaoBQVVfeXFMUHdjYTM3blRjVFp3UjZtV3UxelpvWkkzU2NzWnZRUk5DLXVxd0NJZDZtdlB4aS04N09Ga18wTUdvaF9yelN6alJuaHpxRGxqaW9KellJQXZJOFJqNGRIRndtOWJuTFJSZE1rNS1teWR5Z1UxSFdQY0cyeXpxX2dsYnNMWkxuWGcwLXg1VUNLQUN5ck9yTDZfZm10cnRpS0h0ZkJiMUtBRzRKemc?oc=5",
+          "published_at": "2026-12-20T19:25:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1E1MUtrNURzRHZnZGNjYUpJTU5LY1EydkJ6U1ZxMGF4T3lBM3loYkplSmhVakJ1aWNiQ0tBWFdUVVoyTE1lQ0NlNzFlOHlUaE0xVWFPSHdVQ1Z1N3hsWDRrekMwY05WTWw4d3ZtNmk5ak5haUhXcmY2SEMzNHVhZE85WUFZQl9nVFk1b0FkMXBTbk43by0wRDcyVU1qbmJRdHfSAaoBQVVfeXFMUHdjYTM3blRjVFp3UjZtV3UxelpvWkkzU2NzWnZRUk5DLXVxd0NJZDZtdlB4aS04N09Ga18wTUdvaF9yelN6alJuaHpxRGxqaW9KellJQXZJOFJqNGRIRndtOWJuTFJSZE1rNS1teWR5Z1UxSFdQY0cyeXpxX2dsYnNMWkxuWGcwLXg1VUNLQUN5ck9yTDZfZm10cnRpS0h0ZkJiMUtBRzRKemc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b688122b4e0aa0d2a95c3a8",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T19:32:00+00:00",
+      "last_update": "2026-12-20T19:32:00+00:00",
+      "event": "Know truth behind 'Dune: Part Three' 300-foot sandworm",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "300",
+        "abu",
+        "across",
+        "actors",
+        "and",
+        "behind",
+        "big",
+        "built",
+        "camera",
+        "climb",
+        "crew",
+        "crews",
+        "denis",
+        "desert",
+        "dhabi",
+        "dune",
+        "effect",
+        "enough",
+        "feet",
+        "foot",
+        "for",
+        "know",
+        "not",
+        "one",
+        "onto",
+        "part",
+        "production",
+        "sandworm",
+        "the",
+        "three",
+        "truth",
+        "villeneuve",
+        "visual",
+        "work"
+      ],
+      "source_excerpt": "Know truth behind 'Dune: Part Three' 300-foot sandworm The sandworm in Dune: Part Three is not a visual effect. Denis Villeneuve's crew built a 300-foot one in the Abu Dhabi desert, 65 feet across, big enough for actors and camera crews to climb onto and work on. Production...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695869-dune-part-three-sandworm",
+          "published_at": "2026-12-20T19:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695869-dune-part-three-sandworm",
+        "publisher_url": "https://www.geo.tv/latest/695869-dune-part-three-sandworm",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dbe8f48571ad3da987fc04e0",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T20:05:57+00:00",
+      "last_update": "2026-12-20T20:05:57+00:00",
+      "event": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bill",
+        "congress",
+        "controlled",
+        "defense",
+        "democratic",
+        "for",
+        "leaving",
+        "senate",
+        "spending",
+        "stalls"
+      ],
+      "source_excerpt": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress",
+          "published_at": "2026-12-20T20:05:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress",
+        "publisher_url": "https://arynews.tv/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89ba7ec5e8c6e3e1a3826349",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:30:24+00:00",
+      "last_update": "2026-12-20T18:30:24+00:00",
+      "event": "Alyssa Milano shares no-makeup selfie on 54th birthday",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "54th",
+        "alyssa",
+        "arynews",
+        "birthday",
+        "makeup",
+        "milano",
+        "selfie",
+        "shares"
+      ],
+      "source_excerpt": "Alyssa Milano shares no-makeup selfie on 54th birthday ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FRXp4U0F3M0VCak1OWUN3R0cxRC1TaU9KbzB2N1V4X3lFS2ZtdWhWY0VtNVdrMWVBUTNSZFdMNm8wem9sVUY4V3VBRWdLR0NOdmI2bk4yZFZpLWM1dk9RVEt1N3dnRDk0N1NlOGVaLUNaZXpQNWhKeV9TQkY1dw?oc=5",
+          "published_at": "2026-12-20T18:30:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FRXp4U0F3M0VCak1OWUN3R0cxRC1TaU9KbzB2N1V4X3lFS2ZtdWhWY0VtNVdrMWVBUTNSZFdMNm8wem9sVUY4V3VBRWdLR0NOdmI2bk4yZFZpLWM1dk9RVEt1N3dnRDk0N1NlOGVaLUNaZXpQNWhKeV9TQkY1dw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff3f6f8f0562749599eb3cd9",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:28:42+00:00",
+      "last_update": "2026-12-20T18:28:42+00:00",
+      "event": "Iranian schools to return to in-person teaching from Dec 26: education ministry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "dec",
+        "education",
+        "from",
+        "iranian",
+        "ministry",
+        "person",
+        "return",
+        "schools",
+        "teaching"
+      ],
+      "source_excerpt": "Iranian schools to return to in-person teaching from Dec 26: education ministry Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzdHMVRYSmJNY21rWGpXNlg2NVFwQS0xMjk1WUs3RXNlUXZBaHRBYTVxMXM4LXZPZXdLNk11R2txLTVxRVpDZmFjX2ZRbGZkdzd5ZlBjbG53S0V2MWw0OTlWdEp1OEN1czR5eER2d0FlejZOZmEyTHFrYTdEQUNUMGVCT2RUSzBhTXd0RE5lVFRuVVhmY0c5U0trU081SUFmQ2VZN09xd3o2TDB3TXJFVjZR?oc=5",
+          "published_at": "2026-12-20T18:28:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzdHMVRYSmJNY21rWGpXNlg2NVFwQS0xMjk1WUs3RXNlUXZBaHRBYTVxMXM4LXZPZXdLNk11R2txLTVxRVpDZmFjX2ZRbGZkdzd5ZlBjbG53S0V2MWw0OTlWdEp1OEN1czR5eER2d0FlejZOZmEyTHFrYTdEQUNUMGVCT2RUSzBhTXd0RE5lVFRuVVhmY0c5U0trU081SUFmQ2VZN09xd3o2TDB3TXJFVjZR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4bf41493297a4bb431335d6f",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:15:38+00:00",
+      "last_update": "2026-12-20T18:15:38+00:00",
+      "event": "GEO HEADLINES 09PM- 20 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "09pm",
+        "2026",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "GEO HEADLINES 09PM- 20 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG9BanFrUllnUEVkWjVnQ1d5ZC12VzdmUllEalFhVEptaXlRaGtqUm5DVE1MQlJzakdlMm5JbU9FRDFRUUIzUnRNc3V3NXJxNTlrMjJlUGJybzRuWUZfXzE2NHZXMUg0bXVMRktRQTJhMlczdHFnTm1yY1lyU0EtdS1zeE5tbXhx?oc=5",
+          "published_at": "2026-12-20T18:15:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG9BanFrUllnUEVkWjVnQ1d5ZC12VzdmUllEalFhVEptaXlRaGtqUm5DVE1MQlJzakdlMm5JbU9FRDFRUUIzUnRNc3V3NXJxNTlrMjJlUGJybzRuWUZfXzE2NHZXMUg0bXVMRktRQTJhMlczdHFnTm1yY1lyU0EtdS1zeE5tbXhx?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0cdc54b5e8938642722d261f",
+      "remembered_at": "2026-12-20T20:38:28.326163+00:00",
+      "event_date": "2026-12-20T18:12:46+00:00",
+      "last_update": "2026-12-20T18:12:46+00:00",
+      "event": "حافظ نعیم کا بااختیار بلدیاتی نظام، کراچی کو میگا میٹروپولیٹن سٹی کا درجہ دینے کا مطالبہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اسلامی",
+        "الرحمان",
+        "امیر",
+        "اور",
+        "بااختیار",
+        "بلدیاتی",
+        "جماعت",
+        "حافظ",
+        "درجہ",
+        "دینے",
+        "سٹی",
+        "مطالبہ",
+        "میٹرو",
+        "میٹروپولیٹن",
+        "میگا",
+        "نظام",
+        "نظام،",
+        "نعیم",
+        "پاکستان",
+        "پولیٹن",
+        "کراچی"
+      ],
+      "source_excerpt": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے کراچی کو بااختیار بلدیاتی نظام اور میگا میٹرو پولیٹن سٹی کا درجہ دینے کا مطالبہ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1643670",
+          "published_at": "2026-12-20T18:12:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1643670",
+        "publisher_url": "https://jang.com.pk/news/1643670",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T17:25:28.177156+00:00"
+  "updated_at": "2026-12-20T20:38:28.326163+00:00"
 }
