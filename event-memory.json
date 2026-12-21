@@ -293093,7 +293093,1055 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2560e90fc8825231139c497",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:44:32+00:00",
+      "last_update": "2026-12-21T01:53:53+00:00",
+      "event": "Six-year-old boy killed by kite string",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boy",
+        "dawn",
+        "killed",
+        "kite",
+        "old",
+        "six",
+        "string",
+        "year"
+      ],
+      "source_excerpt": "Six-year-old boy killed by kite string Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTGVEakZSamhVWExialg5d0RabjlidENmOU9ZVGVxOGtfbU9DdnB6VGptc0p1blluck1uU2ZRMk5GOHBhUENEMWQ4eDNHZzVYWkVqd2xOSHFCVnRKeUhTSUp2Rk5EY3J3VnNjemVVRmxMR2NlT0Z4YlgxTEM?oc=5",
+          "published_at": "2026-12-21T01:44:32+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2JQOGlvOTFPUEk2d05KVDJmOU5EcHdJRzRiT0xVZk5NdkViMHIzQzhlVlh4V1YyWHhlUFZzUnNmaFlOUUhNbUxEMDBGeThZbGRPNm5OVXVRSWdGM1Q2MnlxRTJrc0ZjMnRCekdYZHJfTXJPNktlbnlXRnhXY2xlUmUtaWNjNHliN1HSAZIBQVVfeXFMTVE3S3FhRUQySF9CSVJrYm9OZU9NRU5YTlctdW50NkJyTlBLa1RqTDdYV0pnTHlYV0xiS3ZtVDVfX05faWVaS042MS1Zcy1BUWlQWXZGVXZybUc5X2E0VGVvY1Q4azlhR0gzSzBXU0tJNUMyaGFtZmVyZEJvTE1MZEJqc0U4bmk2SDJQLWtrYzA4MUE?oc=5",
+          "published_at": "2026-12-21T01:53:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTGVEakZSamhVWExialg5d0RabjlidENmOU9ZVGVxOGtfbU9DdnB6VGptc0p1blluck1uU2ZRMk5GOHBhUENEMWQ4eDNHZzVYWkVqd2xOSHFCVnRKeUhTSUp2Rk5EY3J3VnNjemVVRmxMR2NlT0Z4YlgxTEM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d3272ccf95b4710e01a622f",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:41:00+00:00",
+      "last_update": "2026-12-21T02:21:02+00:00",
+      "event": "Shehbaz takes 170 firms to Oman for business forum",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "170",
+        "business",
+        "dawn",
+        "firms",
+        "for",
+        "forum",
+        "oman",
+        "shehbaz",
+        "takes"
+      ],
+      "source_excerpt": "Shehbaz takes 170 firms to Oman for business forum Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnh2SHQyeUNfTmdmdHVBbzFxVXNEUkpGcUxiWFdHMWxuMWtaUmg5Ym9VRGRib0pEM3RDUVRZZ3A2d295MnFkSHF2YU1CemJIUnoyMmxiRnYzLTlnc05ydzE3N2d0Mnh5SWdXOHQyM1VrcmdzOVJSMHI3T3IxVlRyeXJWeVpqUXhrUmdvUg?oc=5",
+          "published_at": "2026-12-21T01:41:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+          "published_at": "2026-12-21T02:21:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnh2SHQyeUNfTmdmdHVBbzFxVXNEUkpGcUxiWFdHMWxuMWtaUmg5Ym9VRGRib0pEM3RDUVRZZ3A2d295MnFkSHF2YU1CemJIUnoyMmxiRnYzLTlnc05ydzE3N2d0Mnh5SWdXOHQyM1VrcmdzOVJSMHI3T3IxVlRyeXJWeVpqUXhrUmdvUg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d8b8f2b15b0e4eb2b65291d",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:47:34+00:00",
+      "last_update": "2026-12-21T01:47:34+00:00",
+      "event": "How can Pakistan turn olive oil into an industry",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "backed",
+        "base",
+        "can",
+        "capable",
+        "challenge",
+        "commercially",
+        "competing",
+        "dependence",
+        "emerging",
+        "entering",
+        "expanding",
+        "government",
+        "growing",
+        "how",
+        "import",
+        "industry",
+        "int",
+        "into",
+        "investment",
+        "new",
+        "oil",
+        "olive",
+        "pakistan",
+        "phase",
+        "plantation",
+        "private",
+        "programmes",
+        "reducing",
+        "the",
+        "turn",
+        "viable",
+        "years"
+      ],
+      "source_excerpt": "Pakistan’s emerging olive oil industry is entering a new phase. After years of government-backed plantation programmes and growing private investment, the challenge is to turn the expanding plantation base into a commercially viable industry capable of reducing import dependence and competing in int",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWpHY3U0S1B6UTRaM29qcElucE1OOEpyLVdWMUlMUWxYSWtjSkZPeHBqeXg5RHdNbXpaYmRWS3RFRUItTk1TUFJqdHFMaDhNYkZVNVdrem40RUxYUHdsNnd2ZE1lckVHajRZeHpmTGNZUnB5bTR5dzVhZzFmRDdwbjVqal93ZDlPTXc?oc=5",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+        "publisher_url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e953b91282a7e78acfaf3dfa",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:45:17+00:00",
+      "last_update": "2026-12-21T01:45:17+00:00",
+      "event": "Rain, snowfall make weather chilly in upper parts of KP",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chilly",
+        "dawn",
+        "make",
+        "parts",
+        "rain",
+        "snowfall",
+        "upper",
+        "weather"
+      ],
+      "source_excerpt": "Rain, snowfall make weather chilly in upper parts of KP Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNndWTFljNE94QmxJRUFSdjNYeXc1ZDhSQ2F4cjZSeFlCdE0tRXhWRWdKMFQ2MmdINjhXOVVjemFJUWlKQmw4WVRlenpUWDdtRHlmTEM5UTV2N2pJLTRQRzNKTTZMYXZrQnBxYTBfMDdOUmhCSnJjWVFYRnlValZ4YXBRRUFMc2ZySVhDRG8zakRPQQ?oc=5",
+          "published_at": "2026-12-21T01:45:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNndWTFljNE94QmxJRUFSdjNYeXc1ZDhSQ2F4cjZSeFlCdE0tRXhWRWdKMFQ2MmdINjhXOVVjemFJUWlKQmw4WVRlenpUWDdtRHlmTEM5UTV2N2pJLTRQRzNKTTZMYXZrQnBxYTBfMDdOUmhCSnJjWVFYRnlValZ4YXBRRUFMc2ZySVhDRG8zakRPQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b5d8ede41ce6030dcc0f767a",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T02:09:44+00:00",
+      "last_update": "2026-12-21T02:09:44+00:00",
+      "event": "News Archives for Sp Supplements - 2026-12-21",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "archives",
+        "dawn",
+        "for",
+        "news",
+        "supplements"
+      ],
+      "source_excerpt": "News Archives for Sp Supplements - 2026-12-21 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQ1NXOUZIZy0zeGV1Q0tOZjRLcDZLcVROR3BWWEtkOXNPbXlWQ3J6a0E4c2dpUkR5bFNienFQM3NhcnhLS0hvdGNiZFBZaUdtNm1UZ3dpMUdrQzBnS0hRNjloX2oxMkJjV0E?oc=5",
+          "published_at": "2026-12-21T02:09:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQ1NXOUZIZy0zeGV1Q0tOZjRLcDZLcVROR3BWWEtkOXNPbXlWQ3J6a0E4c2dpUkR5bFNienFQM3NhcnhLS0hvdGNiZFBZaUdtNm1UZ3dpMUdrQzBnS0hRNjloX2oxMkJjV0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b5324cad35a468f67d6cb6dc",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:47:34+00:00",
+      "last_update": "2026-12-21T01:47:34+00:00",
+      "event": "Seed funding",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "funding",
+        "seed"
+      ],
+      "source_excerpt": "Seed funding Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lY3JtbEhpMmtsWjZFVDdoSl83aFdWSFpfeHhESjk3dktLZXM2T1pUdURnMUpxMldfQjRzdnlhQ1RWX3hGM1VkTjFBeVRIbTBiX1BIVTBkQkJDZw?oc=5",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052735/seed-funding",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lY3JtbEhpMmtsWjZFVDdoSl83aFdWSFpfeHhESjk3dktLZXM2T1pUdURnMUpxMldfQjRzdnlhQ1RWX3hGM1VkTjFBeVRIbTBiX1BIVTBkQkJDZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42620e7b97a2ef2223ce950f",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:47:34+00:00",
+      "last_update": "2026-12-21T01:47:34+00:00",
+      "event": "Crypto loss",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crypto",
+        "dawn",
+        "loss"
+      ],
+      "source_excerpt": "Crypto loss Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Td1JPanprUWY5WC1hMFNvSVNLWmI2TzYzYkpnaExCVWtGMThfQTJBV0h3dTdBSTY0S1QxY1JBRzdHWFgxU3hBUFNMZ19LeGlBQ2RaS0N4OEw?oc=5",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052733/crypto-loss",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Td1JPanprUWY5WC1hMFNvSVNLWmI2TzYzYkpnaExCVWtGMThfQTJBV0h3dTdBSTY0S1QxY1JBRzdHWFgxU3hBUFNMZ19LeGlBQ2RaS0N4OEw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7ace1fe6c086d7c70e5b0bef",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:47:34+00:00",
+      "last_update": "2026-12-21T01:47:34+00:00",
+      "event": "Trump Media plunge",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "media",
+        "plunge",
+        "trump"
+      ],
+      "source_excerpt": "Trump Media plunge Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNDB0NWRweWhtTnZsUkEzZk9leDlna2ljSUlTSWFLTDRaYXBUVDBpLUV5WGxvb1ZZbkdaNmVxMURieTNpdEdFYjR3TmM0S29DUUFudmZKdDBTYndHOFFuclZ3?oc=5",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052734/trump-media-plunge",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNDB0NWRweWhtTnZsUkEzZk9leDlna2ljSUlTSWFLTDRaYXBUVDBpLUV5WGxvb1ZZbkdaNmVxMURieTNpdEdFYjR3TmM0S29DUUFudmZKdDBTYndHOFFuclZ3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b93043cc16687085ed629918",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:47:34+00:00",
+      "last_update": "2026-12-21T01:47:34+00:00",
+      "event": "COMPANY NEWS",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "achievement",
+        "broadband",
+        "company",
+        "conti",
+        "country",
+        "crossed",
+        "fiber",
+        "fixed",
+        "flash",
+        "for",
+        "has",
+        "its",
+        "limited",
+        "mark",
+        "market",
+        "milestone",
+        "million",
+        "news",
+        "one",
+        "pakistan",
+        "position",
+        "ptcl",
+        "reflected",
+        "reinforcing",
+        "said",
+        "service",
+        "subscriber",
+        "subscribers",
+        "telecommunication",
+        "the",
+        "touch"
+      ],
+      "source_excerpt": "PTCL Flash Fiber subscribers touch million mark Pakistan Telecommunication Company Limited (PTCL) has crossed the one-million subscriber milestone for its Flash Fiber broadband service, reinforcing its position in the country’s fixed broadband market. The company said the achievement reflected conti",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052739/company-news",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2djFEY1dEdy10RTU4cUE0ZzhHblR1SzJhLWk5b3BfbFdSc3NYRjNpdTBuVVA0WjlMa21kZXhJa1YxNEJFRlRneExaTjVUaHRfSUs4QXZ0TXRLQQ?oc=5",
+          "published_at": "2026-12-21T01:47:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052739/company-news",
+        "publisher_url": "https://www.dawn.com/news/2052739/company-news",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a2f0e32ce3c8d43f3ae02803",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:45:17+00:00",
+      "last_update": "2026-12-21T01:45:17+00:00",
+      "event": "Khyber residents ‘willing’ to install meters for smooth power supply",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "install",
+        "khyber",
+        "meters",
+        "power",
+        "residents",
+        "smooth",
+        "supply",
+        "willing"
+      ],
+      "source_excerpt": "Khyber residents ‘willing’ to install meters for smooth power supply Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalp5bHhjVzZ1TmVMYzVqMVNzYU0xTFBPZnZEd2wtUlNDdmRqZUtiZ0VBVHhzNGxFWlpZZi1ZMlV6akF1SzJWR1YwT1UzMk4ybENyeHJNb2dMem96dFdGOEY1OWRKbElEenRPbE45S2J1LUoxb1h5QjNxUVJuQU1fQzgxTVQ1X2FLQlJYbk9IaEs5RWJGbGI1VkFDYzZfMkRuNlE?oc=5",
+          "published_at": "2026-12-21T01:45:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalp5bHhjVzZ1TmVMYzVqMVNzYU0xTFBPZnZEd2wtUlNDdmRqZUtiZ0VBVHhzNGxFWlpZZi1ZMlV6akF1SzJWR1YwT1UzMk4ybENyeHJNb2dMem96dFdGOEY1OWRKbElEenRPbE45S2J1LUoxb1h5QjNxUVJuQU1fQzgxTVQ1X2FLQlJYbk9IaEs5RWJGbGI1VkFDYzZfMkRuNlE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c46fefd4456fe40f22e363f4",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:44:32+00:00",
+      "last_update": "2026-12-21T01:44:32+00:00",
+      "event": "Overseas Pakistani looted by ‘men in police uniform’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "looted",
+        "men",
+        "overseas",
+        "pakistani",
+        "police",
+        "uniform"
+      ],
+      "source_excerpt": "Overseas Pakistani looted by ‘men in police uniform’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSC1qUE1laUF4c2stM2ZkRGRPdC1QaXR4VHAtdzhBdlVZaTFYV1BjQk5FMjhXaDBPRG8xRnhSNldNbmtYcmZtN29rUEZ4MEVTblp5c2RYVHlLY25OaEtRT0R2YzVHZFdiZmxNUzEySlJ2eDZWWnhPVzZkN1cwVjJRTmN1TFg2MnpxSzlsMA?oc=5",
+          "published_at": "2026-12-21T01:44:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSC1qUE1laUF4c2stM2ZkRGRPdC1QaXR4VHAtdzhBdlVZaTFYV1BjQk5FMjhXaDBPRG8xRnhSNldNbmtYcmZtN29rUEZ4MEVTblp5c2RYVHlLY25OaEtRT0R2YzVHZFdiZmxNUzEySlJ2eDZWWnhPVzZkN1cwVjJRTmN1TFg2MnpxSzlsMA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65bad1ac4eda63716d385178",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:42:16+00:00",
+      "last_update": "2026-12-21T01:42:16+00:00",
+      "event": "Severe cold disrupts life in GB, Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "cold",
+        "dawn",
+        "disrupts",
+        "life",
+        "severe"
+      ],
+      "source_excerpt": "Severe cold disrupts life in GB, Balochistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPREJZUEJaYlpHZ0VGVDFGazBrMkdiWk56NTVuMmV6OFcza1REWWY2SHpkUkFsOGhsMWlEVnFjUFh1cGhVS0dPRnRjVjdGM3ZkT0w4VERaX2pFTC1QWHFIMEl6bVR1VjNYOS1lV3dlYUlzZVRVU2pXVkF2VGdMTlRvaURTQQ?oc=5",
+          "published_at": "2026-12-21T01:42:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPREJZUEJaYlpHZ0VGVDFGazBrMkdiWk56NTVuMmV6OFcza1REWWY2SHpkUkFsOGhsMWlEVnFjUFh1cGhVS0dPRnRjVjdGM3ZkT0w4VERaX2pFTC1QWHFIMEl6bVR1VjNYOS1lV3dlYUlzZVRVU2pXVkF2VGdMTlRvaURTQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bf4de99e5cc0c2c7c8343add",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:44:32+00:00",
+      "last_update": "2026-12-21T01:44:32+00:00",
+      "event": "MQM-P renews demand for urban Sindh province",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "demand",
+        "for",
+        "mqm",
+        "province",
+        "renews",
+        "sindh",
+        "urban"
+      ],
+      "source_excerpt": "MQM-P renews demand for urban Sindh province Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFh2U0FOd3hKQnB1V2o1eWg0LVIyTWxIVlIwLUxmakNQZzR3cUFPVE9Ud2RIUkg1eTRpZHJfbVRhdFFoQWwwUzRNejVGWC1Kcy02Q1VJT2dnNGVPMjFsbWxhcFBlLS1YeU5RRkhEdDhxTW9fXy16SXlaS1lLVnlucmNjSWE?oc=5",
+          "published_at": "2026-12-21T01:44:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFh2U0FOd3hKQnB1V2o1eWg0LVIyTWxIVlIwLUxmakNQZzR3cUFPVE9Ud2RIUkg1eTRpZHJfbVRhdFFoQWwwUzRNejVGWC1Kcy02Q1VJT2dnNGVPMjFsbWxhcFBlLS1YeU5RRkhEdDhxTW9fXy16SXlaS1lLVnlucmNjSWE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61b7594dfe340e032d40fffc",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:48:26+00:00",
+      "last_update": "2026-12-21T01:48:26+00:00",
+      "event": "Where we stand is Pakistan: MQM-P",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "mqm",
+        "pakistan",
+        "stand",
+        "the",
+        "tribune",
+        "where"
+      ],
+      "source_excerpt": "Where we stand is Pakistan: MQM-P The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUFpSQjZLdkluQzVqLUFUUUpmZk0tOTZYbFBncVdlUmh1d09kMWFOVTNTMFpKQjNXZ3VlRmp2bkNnTGlSX3d4Uk10aGlUMzctMU5Lb0QzQlhxUG8tSGlVekhIUFd5MndUeHlDODFrYkdfbDFWTzZCNNIBgAFBVV95cUxQNUhQQUpmWHNmS29RS1A0T29BMWtfNU9rSWoxSU04UzJybTJBUmZKRGROMHRNWGRJYmtydGcydURTdDVrWHBscXJyOGxObDRiMUV1ZnRPVGVhS1UzaV9kZ0VFVFRWa1I5TXV4VFBuVGswTHZ6cnV6TW5FbXpVaUhXNA?oc=5",
+          "published_at": "2026-12-21T01:48:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUFpSQjZLdkluQzVqLUFUUUpmZk0tOTZYbFBncVdlUmh1d09kMWFOVTNTMFpKQjNXZ3VlRmp2bkNnTGlSX3d4Uk10aGlUMzctMU5Lb0QzQlhxUG8tSGlVekhIUFd5MndUeHlDODFrYkdfbDFWTzZCNNIBgAFBVV95cUxQNUhQQUpmWHNmS29RS1A0T29BMWtfNU9rSWoxSU04UzJybTJBUmZKRGROMHRNWGRJYmtydGcydURTdDVrWHBscXJyOGxObDRiMUV1ZnRPVGVhS1UzaV9kZ0VFVFRWa1I5TXV4VFBuVGswTHZ6cnV6TW5FbXpVaUhXNA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6790414313b588605d33e32a",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T02:30:00+00:00",
+      "last_update": "2026-12-21T02:30:00+00:00",
+      "event": "Flight rush brings Karachi airport to a standstill",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "brings",
+        "express",
+        "flight",
+        "karachi",
+        "rush",
+        "standstill",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Flight rush brings Karachi airport to a standstill The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG0xcktwckdqY2hDeUc5bWtZdG8zbnllUENnWFNxZS1KdlFZUExSdUNCd1pMUGxCZVZmSFhuVkJOUUdHT3FDeW9CS2ZoQVdLdGt0QVBzaGw2dy1yemRGLXhvYVFOajJGLWNuNTJyN3NvOW1PMnh4QUUtN3N1OFp1cnV5MlNjbkZ6VzlSTzk0MlnSAZgBQVVfeXFMUE5DeEpBV05MVjdCQktZRVZVUkUzR0NBNjF0c0p6SE83VTh3LVVsd1dwQU1IeDJPUzBfYUFrOExpV0VsRmxvVkdrNmtMMVNhTVZwRkVSRGZwY3hpWjVQUEhielpTTkVFd2VYTjgybW83VVUtc3RSOGdZb1g0SW9yUDRiZFd2VW44ZjdOLTY1d0dpSFd2di1JNE8?oc=5",
+          "published_at": "2026-12-21T02:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG0xcktwckdqY2hDeUc5bWtZdG8zbnllUENnWFNxZS1KdlFZUExSdUNCd1pMUGxCZVZmSFhuVkJOUUdHT3FDeW9CS2ZoQVdLdGt0QVBzaGw2dy1yemRGLXhvYVFOajJGLWNuNTJyN3NvOW1PMnh4QUUtN3N1OFp1cnV5MlNjbkZ6VzlSTzk0MlnSAZgBQVVfeXFMUE5DeEpBV05MVjdCQktZRVZVUkUzR0NBNjF0c0p6SE83VTh3LVVsd1dwQU1IeDJPUzBfYUFrOExpV0VsRmxvVkdrNmtMMVNhTVZwRkVSRGZwY3hpWjVQUEhielpTTkVFd2VYTjgybW83VVUtc3RSOGdZb1g0SW9yUDRiZFd2VW44ZjdOLTY1d0dpSFd2di1JNE8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "29897fc64b8b2100eae5fe25",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T02:35:01+00:00",
+      "last_update": "2026-12-21T02:35:01+00:00",
+      "event": "Punjab education sector's challenges persist",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "challenges",
+        "education",
+        "express",
+        "persist",
+        "punjab",
+        "sector",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Punjab education sector's challenges persist The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekk5aDd5dkY4ZXRQSGJYR3dsSlA4SlFhai1oYmh6SmpBZXN1STNTdWFIU1J4NERGbng2QlpXWTFGbTY3VTcyOVZwZ3FISnY4c1hIbVNkMUNmeDk0a1k4dHF1cERxM01pWXhJTlN4ZkdoOUJlel9NcHlhSjFBc1U5anlwQXhwRzjSAY8BQVVfeXFMTVZpQUFFOFBoZ0pKb2lQcllDQWIxZmt1STcxd2xpLXI3SHRLbmxjd3VxOHdjbEU4OWVvRnBhVmZqSXg3aFFQMGowMjRIaFRPdzNQenFMUG9CRl9RdDhoQ3hvS1lrQnhkSk83WWRnLUMzQTNyd0ZQUmdmZG9nWmFBdTgzX1M0dnBPZS10RUNoMjQ?oc=5",
+          "published_at": "2026-12-21T02:35:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekk5aDd5dkY4ZXRQSGJYR3dsSlA4SlFhai1oYmh6SmpBZXN1STNTdWFIU1J4NERGbng2QlpXWTFGbTY3VTcyOVZwZ3FISnY4c1hIbVNkMUNmeDk0a1k4dHF1cERxM01pWXhJTlN4ZkdoOUJlel9NcHlhSjFBc1U5anlwQXhwRzjSAY8BQVVfeXFMTVZpQUFFOFBoZ0pKb2lQcllDQWIxZmt1STcxd2xpLXI3SHRLbmxjd3VxOHdjbEU4OWVvRnBhVmZqSXg3aFFQMGowMjRIaFRPdzNQenFMUG9CRl9RdDhoQ3hvS1lrQnhkSk83WWRnLUMzQTNyd0ZQUmdmZG9nWmFBdTgzX1M0dnBPZS10RUNoMjQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "adb120f5804fadd980986edc",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:21:22+00:00",
+      "last_update": "2026-12-21T01:21:22+00:00",
+      "event": "Pakistan eyes global art platform",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "art",
+        "express",
+        "eyes",
+        "global",
+        "pakistan",
+        "platform",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan eyes global art platform The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqZUNxME9wb2xGRENCMHBZQ2twVlhqLWxGb0dJSTAtUDE3cEdzOXdqcWhfTjNZNllqMjB4cVNscGlHdzJyYkxQMmhOQVRZQzY1b05fR2lTTnR0aVhmVmpLYm1CXzQ0Mm1rcUo5cTJWNzlDSDVMVXdRaWJB0gGCAUFVX3lxTE9DWVNJRjJLdFNzMVVIOHhVOXVMMml6dUJrUG5ueXZJdWVaMWw1b2tCUzM5UjlPenlFZXJBMVVSRTRTQlpMVTNpY20xTml1Z0dfWGx0WTJVd2doTGQzRlNwVTI1OFVPT2VPdVJsd3ZIVkRaaEdJeGxrWkRZMF9QdXZpR2c?oc=5",
+          "published_at": "2026-12-21T01:21:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqZUNxME9wb2xGRENCMHBZQ2twVlhqLWxGb0dJSTAtUDE3cEdzOXdqcWhfTjNZNllqMjB4cVNscGlHdzJyYkxQMmhOQVRZQzY1b05fR2lTTnR0aVhmVmpLYm1CXzQ0Mm1rcUo5cTJWNzlDSDVMVXdRaWJB0gGCAUFVX3lxTE9DWVNJRjJLdFNzMVVIOHhVOXVMMml6dUJrUG5ueXZJdWVaMWw1b2tCUzM5UjlPenlFZXJBMVVSRTRTQlpMVTNpY20xTml1Z0dfWGx0WTJVd2doTGQzRlNwVTI1OFVPT2VPdVJsd3ZIVkRaaEdJeGxrWkRZMF9QdXZpR2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cbedb7804abc23ce5e4eadf3",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T02:15:00+00:00",
+      "last_update": "2026-12-21T02:15:00+00:00",
+      "event": "Empower Karachi or face province demand",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demand",
+        "empower",
+        "express",
+        "face",
+        "karachi",
+        "province",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Empower Karachi or face province demand The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnhPMU5TNjRSS2VXSUZlSHg4aFJ4MUY3elZyRFYxZWdQa3puU0trN1ZDUElKN2ZqYUlfNEpaZWZzdVBkcnhWM3lmRktmTnpoMGh1VXpaa0FaUF9JMlZCOTQzU3RKdExRUXVMQ0pEVjMyT2VrMFBIZWU5bEppVElmcjB30gGKAUFVX3lxTFBZVmZ1cml4T1hydTNncFhzM1pJQmo2bnFHdnktaFExeWpaN3Q4Mk9FRVdxdDVkZGFFdzl2S0VMN2FsZlJzYUNoemM0SHJEV3B3bVJoQVdieW1nN3lRSmtkdW9JOW9VZFktbzhVWG42emZJQmRlLTdORUthUWI4UUdubEQ3aG5RTE9jdw?oc=5",
+          "published_at": "2026-12-21T02:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnhPMU5TNjRSS2VXSUZlSHg4aFJ4MUY3elZyRFYxZWdQa3puU0trN1ZDUElKN2ZqYUlfNEpaZWZzdVBkcnhWM3lmRktmTnpoMGh1VXpaa0FaUF9JMlZCOTQzU3RKdExRUXVMQ0pEVjMyT2VrMFBIZWU5bEppVElmcjB30gGKAUFVX3lxTFBZVmZ1cml4T1hydTNncFhzM1pJQmo2bnFHdnktaFExeWpaN3Q4Mk9FRVdxdDVkZGFFdzl2S0VMN2FsZlJzYUNoemM0SHJEV3B3bVJoQVdieW1nN3lRSmtkdW9JOW9VZFktbzhVWG42emZJQmRlLTdORUthUWI4UUdubEQ3aG5RTE9jdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1799315f61ea6fb12e1909d1",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T00:21:52+00:00",
+      "last_update": "2026-12-21T00:21:52+00:00",
+      "event": "2 Pakistanis missing after tanker attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attack",
+        "express",
+        "missing",
+        "pakistanis",
+        "tanker",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "2 Pakistanis missing after tanker attack The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEk1YU9EUlpDOEtJUUpmaTRBOTFYcDV0TXg1X2kxZThyalNmcERpYV9rX2JtQ3p5Tjc1M2xsS083SkEtMDF6cU1GOVJqMVBtaEdiVU9Xd0ZVOGhaMG5rN2pFMnFYYWd4Q1Z1eTVFcnpEXzJWRkx6dGJSYS1BMm0tSmozZ9IBiwFBVV95cUxQTHg0bldBdzJXWGYtdEpyYW96WG44TFBTUDVCQlJDdzJZcm94WUx5YlpkTG9Wcl9SYjIybFMxbDlETzVENEdjb2JuTEhpNC1qa2ZlT3QwR0U1VjFXWjIzMnpiNGlFc004c1RmS3RPYnU4SjZGRjJPZlFtRmZHSkVjU0ZRVERCU3lHdUNF?oc=5",
+          "published_at": "2026-12-21T00:21:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEk1YU9EUlpDOEtJUUpmaTRBOTFYcDV0TXg1X2kxZThyalNmcERpYV9rX2JtQ3p5Tjc1M2xsS083SkEtMDF6cU1GOVJqMVBtaEdiVU9Xd0ZVOGhaMG5rN2pFMnFYYWd4Q1Z1eTVFcnpEXzJWRkx6dGJSYS1BMm0tSmozZ9IBiwFBVV95cUxQTHg0bldBdzJXWGYtdEpyYW96WG44TFBTUDVCQlJDdzJZcm94WUx5YlpkTG9Wcl9SYjIybFMxbDlETzVENEdjb2JuTEhpNC1qa2ZlT3QwR0U1VjFXWjIzMnpiNGlFc004c1RmS3RPYnU4SjZGRjJPZlFtRmZHSkVjU0ZRVERCU3lHdUNF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d344fc59ff14ad395508b4d0",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T00:04:30+00:00",
+      "last_update": "2026-12-21T00:04:30+00:00",
+      "event": "Saudi Arabia announces Ramadan food aid for 180,000 vulnerable people in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "180",
+        "500",
+        "aid",
+        "among",
+        "and",
+        "announces",
+        "arabia",
+        "assistance",
+        "bearing",
+        "beneficiaries",
+        "boxes",
+        "centre",
+        "deserving",
+        "distribution",
+        "families",
+        "filegaza",
+        "food",
+        "for",
+        "have",
+        "humanitarian",
+        "king",
+        "name",
+        "pakistan",
+        "people",
+        "prepared",
+        "ramadan",
+        "ration",
+        "receive",
+        "relief",
+        "sacks",
+        "safrica",
+        "salman",
+        "saudi",
+        "spa",
+        "syria",
+        "the",
+        "vulnerable"
+      ],
+      "source_excerpt": "Ration boxes and sacks bearing the name of the King Salman Humanitarian Aid and Relief Centre, prepared for distribution among deserving families in Pakistan. — SPA/FileGaza to receive food assistance for 90,000 vulnerable people.SAfrica, Syria to have 61,500 and 60,000 beneficiaries,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan",
+          "published_at": "2026-12-21T00:04:30+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVlLV3pkVi1iTnNEeXlZTTkwUFN2UUFPOU1uOGRZbEZ6VHJ4WkpPSzVfRUhYUDN4a2xVZFZyQ3J0YXdSNHVhZFQxN3M1NFBUT3FFOVhTVWxaUk4xTGNud2x1LWtJa1VVUGlGTmwwYWhERE5OYTUzQ1dyNFFaczg4S3RKSWZKc3FXd24wYm1lS0VJaFl3QUQ2NUh6WWNqbFFuRmxMN3lHN3NXcGpuMmQ3TTJhbw?oc=5",
+          "published_at": "2026-12-21T00:04:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan",
+        "publisher_url": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88f874d6a5f53c0882c4522b",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-20T23:48:45+00:00",
+      "last_update": "2026-12-20T23:48:45+00:00",
+      "event": "Sindh Craft Festival showcases province's heritage, skills",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "craft",
+        "express",
+        "festival",
+        "heritage",
+        "province",
+        "showcases",
+        "sindh",
+        "skills",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Sindh Craft Festival showcases province's heritage, skills The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV25kWVRNRmdLcWFwc2FEbDBfUGs1clloR2UyZ1I3MFN6ZWZZR2szZ29kYUpzQnd3SDAzVVNrbU8ybURFV2RZeUg1S3lsdTR0MU8yb0JSY2Eyb1NyX1phNkw0VXNxdzRSejg3LS16QXRtRk1NbWQ4RnZMUHBEVkNKdmQ5WFhHaG8xb2c0VzBnbnVoS3ZkZXFpMdIBoAFBVV95cUxQTUE4TkhVUU1LOEduMHRxUXVrejhEMmZ2YVJETUxVdERWN2pHTDZWMnlDZmpqUU9zM0pWVDF0ekI5R0lQOXQ1WTFhNWswbUd4bmh4aF9BU05zNzNVclhLV2ZnZW9EUERtY0xGdnVCRGdneU11TzRuMlBTN3NERlFMbUtjVlpZQ3lHU0ZTWWlYUEpfQU1FdUYtLXRNamlqVG9n?oc=5",
+          "published_at": "2026-12-20T23:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV25kWVRNRmdLcWFwc2FEbDBfUGs1clloR2UyZ1I3MFN6ZWZZR2szZ29kYUpzQnd3SDAzVVNrbU8ybURFV2RZeUg1S3lsdTR0MU8yb0JSY2Eyb1NyX1phNkw0VXNxdzRSejg3LS16QXRtRk1NbWQ4RnZMUHBEVkNKdmQ5WFhHaG8xb2c0VzBnbnVoS3ZkZXFpMdIBoAFBVV95cUxQTUE4TkhVUU1LOEduMHRxUXVrejhEMmZ2YVJETUxVdERWN2pHTDZWMnlDZmpqUU9zM0pWVDF0ekI5R0lQOXQ1WTFhNWswbUd4bmh4aF9BU05zNzNVclhLV2ZnZW9EUERtY0xGdnVCRGdneU11TzRuMlBTN3NERlFMbUtjVlpZQ3lHU0ZTWWlYUEpfQU1FdUYtLXRNamlqVG9n?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2541b2556618e968e1fca54",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:46:49+00:00",
+      "last_update": "2026-12-21T01:46:49+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Ballet in Pindi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "ballet",
+        "dawn",
+        "fifty",
+        "from",
+        "pages",
+        "past",
+        "pindi",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Ballet in Pindi Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMF9MaDdqX1BUZl9PeGtzSFpSMjl3aVkySGlvZkV5cGp4aHVqQ3cyWkF6UGtWWkxRUUR5aDQxZElZSlBxTXJUV2NpSmdrWWJpUXRfSkxPWDQxX3pIeDBWZmcwRXZEcVl5a3MtOTlFdjhKY1E5RkJPOUF1eTVsVER6V3BEMEZvZHFxaElHQncteXdvRUVVRFZoQW1BRU5NX1k?oc=5",
+          "published_at": "2026-12-21T01:46:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMF9MaDdqX1BUZl9PeGtzSFpSMjl3aVkySGlvZkV5cGp4aHVqQ3cyWkF6UGtWWkxRUUR5aDQxZElZSlBxTXJUV2NpSmdrWWJpUXRfSkxPWDQxX3pIeDBWZmcwRXZEcVl5a3MtOTlFdjhKY1E5RkJPOUF1eTVsVER6V3BEMEZvZHFxaElHQncteXdvRUVVRFZoQW1BRU5NX1k?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8599864adddd439871d97db",
+      "remembered_at": "2026-12-21T02:44:41.716966+00:00",
+      "event_date": "2026-12-21T01:44:32+00:00",
+      "last_update": "2026-12-21T01:44:32+00:00",
+      "event": "Fuuast researchers earn recognition",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "earn",
+        "fuuast",
+        "recognition",
+        "researchers"
+      ],
+      "source_excerpt": "Fuuast researchers earn recognition Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JRGF4QlNZX3RCZ1RzVFpfb2R4RWVlYzBDR3JJd1FjVlpmWkRvRVUtWXV3Qjc5WndUOXVZMXRWb3loYnVUZTVPLWpTc3N4RXNGNi1OcnlLNVFhLW95UnJzOVRGdm1Kd2t6aUtvM3FWNHBQUjZwY25Wbw?oc=5",
+          "published_at": "2026-12-21T01:44:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JRGF4QlNZX3RCZ1RzVFpfb2R4RWVlYzBDR3JJd1FjVlpmWkRvRVUtWXV3Qjc5WndUOXVZMXRWb3loYnVUZTVPLWpTc3N4RXNGNi1OcnlLNVFhLW95UnJzOVRGdm1Kd2t6aUtvM3FWNHBQUjZwY25Wbw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-20T23:50:04.408370+00:00"
+  "updated_at": "2026-12-21T02:44:41.716966+00:00"
 }
