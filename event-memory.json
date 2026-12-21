@@ -294141,7 +294141,1406 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5439ff5a9338a2cf976f318",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T06:56:18+00:00",
+      "last_update": "2026-12-21T07:58:16+00:00",
+      "event": "China tells WHO of first MERS cases since 2015, including death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2015",
+        "cases",
+        "china",
+        "death",
+        "express",
+        "first",
+        "including",
+        "mers",
+        "since",
+        "tells",
+        "the",
+        "tribune",
+        "who"
+      ],
+      "source_excerpt": "China tells WHO of first MERS cases since 2015, including death The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXM2TnRGYms5aUFGVjM4YjJGYVlOdUZ2M2hoZWFodERLV0ZER3dJdVdjeHBuTTJud1g0TGpsN21wWkg0ejVUUHQwRTB6RXNjQWVtLXpOdERVcU5qdElpOERsSktpSjJvM1BoVHRKS1BmRDFxZnFxSG9VQ2p3TUpPUFJuMU1QaWxEZkEtaFVwZlBTZ29RUFlGNTEyNXdkVk9o0gGoAUFVX3lxTE5ZQlpCWFAzdHBHbWVOd090WmphOGtjS2FWVkN2Sm9IeEpiVXZPeWNOWmNhUEx0QlM5ODBrdkdldU9tMExCQ1ZIaWE2dEVXYlNlVGw0RTg3VnpvQ0JHSXBRUjJ6dzNEckhkT1dHRWg2ajlKbU1tYm83TFo2ZHpGeHl0cHljTkRwZ09URE13d0lZUTlTWnRTUlJLOXZaY0RUZ0pwT3RNVlZqYg?oc=5",
+          "published_at": "2026-12-21T06:56:18+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/china-tells-who-first-mers-cases-since-2015-including-death",
+          "published_at": "2026-12-21T07:01:46+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+          "published_at": "2026-12-21T07:58:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXM2TnRGYms5aUFGVjM4YjJGYVlOdUZ2M2hoZWFodERLV0ZER3dJdVdjeHBuTTJud1g0TGpsN21wWkg0ejVUUHQwRTB6RXNjQWVtLXpOdERVcU5qdElpOERsSktpSjJvM1BoVHRKS1BmRDFxZnFxSG9VQ2p3TUpPUFJuMU1QaWxEZkEtaFVwZlBTZ29RUFlGNTEyNXdkVk9o0gGoAUFVX3lxTE5ZQlpCWFAzdHBHbWVOd090WmphOGtjS2FWVkN2Sm9IeEpiVXZPeWNOWmNhUEx0QlM5ODBrdkdldU9tMExCQ1ZIaWE2dEVXYlNlVGw0RTg3VnpvQ0JHSXBRUjJ6dzNEckhkT1dHRWg2ajlKbU1tYm83TFo2ZHpGeHl0cHljTkRwZ09URE13d0lZUTlTWnRTUlJLOXZaY0RUZ0pwT3RNVlZqYg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06f826d0b3311488ed7388a0",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:31:43+00:00",
+      "last_update": "2026-12-21T09:11:15+00:00",
+      "event": "IMF urges Pakistan to double health, education spending to boost income",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boost",
+        "double",
+        "education",
+        "health",
+        "imf",
+        "income",
+        "pakistan",
+        "samaa",
+        "spending",
+        "urges"
+      ],
+      "source_excerpt": "IMF urges Pakistan to double health, education spending to boost income samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hzRml0dnQxREVyRHVJNXZvTmFnbHJxdGUwMFVpR2NEdUdNREtQZ1FTSVJsa0hLTTVmcjBFTjVEc2F3TnhYV0FHTTVXOC1YUnV3X1puS3ZjLUVSZGlzX1dVM29lTmpJb0EzUVVQZ2JUVWFQUXRaVGplY1pSOWVzTzlsa1FHNWw2aXNQUUVwZHhMbmpHZlZRUEl4bk1OLWRDOC1jWQ?oc=5",
+          "published_at": "2026-12-21T07:31:43+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDZGVERvNnFRS3ZsNU5sQlo5NjBzbWs3OV9hQXFwcEUtSzRnaU5JMVpwNDJ3Y3BzZVFjRF9leGc2TzJ1Q3RyNzNHNE1qdGxJbm5HRDNPNkhWZmV2T25RZ2tEOVY1WlpUUWxFTzJIN051eHFSYTNzdkNXNjBuNFpwcC1DNTliTzd2c04tZC1qclVPSk4xQzBHWnNjLUFlbm55aHhZQ0dVY9IBVkFVX3lxTE9NTDBDS05XYTU3TUF3VGhsWDhCTFZqT19GTHpNZFpVMGFuRFhzRjJ4T2hZcjJzNnJwczV6a0s2bmN2Z1hselBpdUZSS2U4VEpZVWRhR2t3?oc=5",
+          "published_at": "2026-12-21T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hzRml0dnQxREVyRHVJNXZvTmFnbHJxdGUwMFVpR2NEdUdNREtQZ1FTSVJsa0hLTTVmcjBFTjVEc2F3TnhYV0FHTTVXOC1YUnV3X1puS3ZjLUVSZGlzX1dVM29lTmpJb0EzUVVQZ2JUVWFQUXRaVGplY1pSOWVzTzlsa1FHNWw2aXNQUUVwZHhMbmpHZlZRUEl4bk1OLWRDOC1jWQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c23b23771e401e65efb8289c",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:38:57+00:00",
+      "last_update": "2026-12-21T07:42:25+00:00",
+      "event": "Karachi traffic police say roads surrounding Mazar-i-Quaid to remain closed today",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "closed",
+        "dawn",
+        "karachi",
+        "mazar",
+        "police",
+        "quaid",
+        "remain",
+        "roads",
+        "say",
+        "surrounding",
+        "today",
+        "traffic"
+      ],
+      "source_excerpt": "Karachi traffic police say roads surrounding Mazar-i-Quaid to remain closed today Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVpZSmpWMnpyMzFocktMRmlwc0tvUDUxaWM3REp4TUJRZklFdi1rU0IzRDZJQ1hIS3FlZ3V5SXAyZ3ZPUzJPWG1KZDFlZDhlMmk4dVlpMU40anRFMGw4c1NJNmdJZjE4ZHhJNDluTS1zNE9OUTNILXVWR0MxOVMzdlpDOTc3dDhkUTlKMG9iamV4VGFycHN0SFBDc2ZaWmw3TVZUWFhwOHEycnlqX1VHdzBxRFZjZw?oc=5",
+          "published_at": "2026-12-21T07:38:57+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052779/karachi-traffic-police-say-roads-surrounding-mazar-i-quaid-to-remain-closed-today",
+          "published_at": "2026-12-21T07:42:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVpZSmpWMnpyMzFocktMRmlwc0tvUDUxaWM3REp4TUJRZklFdi1rU0IzRDZJQ1hIS3FlZ3V5SXAyZ3ZPUzJPWG1KZDFlZDhlMmk4dVlpMU40anRFMGw4c1NJNmdJZjE4ZHhJNDluTS1zNE9OUTNILXVWR0MxOVMzdlpDOTc3dDhkUTlKMG9iamV4VGFycHN0SFBDc2ZaWmw3TVZUWFhwOHEycnlqX1VHdzBxRFZjZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "48752b075d629ba5714bb352",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:27:41+00:00",
+      "last_update": "2026-12-21T09:27:41+00:00",
+      "event": "UAE road accident kills 12, wounds 31: police",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accident",
+        "dawn",
+        "kills",
+        "police",
+        "road",
+        "uae",
+        "wounds"
+      ],
+      "source_excerpt": "UAE road accident kills 12, wounds 31: police Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2FuaEktVE9BNVhlX1ZTRnpQMnNNaWxiYlBTbnVCYTJHRi16dlZaR3ZTLU5CanEwa0REWGl1bWlBUW5HbjlxOTJBTGlfaVRIalpWRGdHWXJMTFZHRWhlNWRpUDE4UWtuX1BvV18xbnlLV2hZZlloRXprb1VQTkRkdldFUQ?oc=5",
+          "published_at": "2026-12-21T09:27:41+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052791/uae-road-accident-kills-12-wounds-31-police",
+          "published_at": "2026-12-21T09:27:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2FuaEktVE9BNVhlX1ZTRnpQMnNNaWxiYlBTbnVCYTJHRi16dlZaR3ZTLU5CanEwa0REWGl1bWlBUW5HbjlxOTJBTGlfaVRIalpWRGdHWXJMTFZHRWhlNWRpUDE4UWtuX1BvV18xbnlLV2hZZlloRXprb1VQTkRkdldFUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eacb531b503dd1f437af1697",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:38:00+00:00",
+      "last_update": "2026-12-21T07:38:00+00:00",
+      "event": "Man Utd hit rock bottom as Arsenal maintain lead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arsenal",
+        "arynews",
+        "bottom",
+        "hit",
+        "lead",
+        "maintain",
+        "man",
+        "rock",
+        "utd"
+      ],
+      "source_excerpt": "Man Utd hit rock bottom as Arsenal maintain lead ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBacklzTjl5LTgtS19SdkpzQUJ0d3h5TVNYdzVvUmxFbnIwbDBva2k3QlJ4SDhicndUdFJuTEtYRUx0UnJhbDJEVFdXRVZBRDlvdkZkYjhVLU5la0lJRDZ4RmlQZEIzaDd2Rk5GcUh3SGZJYVV3bmc?oc=5",
+          "published_at": "2026-12-21T07:38:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/man-utd-hit-rock-bottom-as-arsenal-maintain-lead",
+          "published_at": "2026-12-21T07:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBacklzTjl5LTgtS19SdkpzQUJ0d3h5TVNYdzVvUmxFbnIwbDBva2k3QlJ4SDhicndUdFJuTEtYRUx0UnJhbDJEVFdXRVZBRDlvdkZkYjhVLU5la0lJRDZ4RmlQZEIzaDd2Rk5GcUh3SGZJYVV3bmc?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35b89fadb7075107bb62db02",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:12:26+00:00",
+      "last_update": "2026-12-21T08:12:26+00:00",
+      "event": "Pakistan women make history with first-ever ODI series win",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ever",
+        "first",
+        "history",
+        "make",
+        "odi",
+        "pakistan",
+        "samaa",
+        "series",
+        "win",
+        "with",
+        "women"
+      ],
+      "source_excerpt": "Pakistan women make history with first-ever ODI series win samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjJsdExIb2E4ZTNqLWhQRXBESnp2VjkzM3A1VVFwZmVCRkk0Z01WU1pNY1BhTlRFZWppZ2NqdERkNGNDb0JZUy1MWUVYeVUwbmIzNWx4NC1GeERQS0pqQ2tucFROY2lLOXFtT1JGWm1IakhtVmpiWFNzZjNyUmNqcmFPM09xNXNTUHZBMmc5TGJhZWYy?oc=5",
+          "published_at": "2026-12-21T08:12:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjJsdExIb2E4ZTNqLWhQRXBESnp2VjkzM3A1VVFwZmVCRkk0Z01WU1pNY1BhTlRFZWppZ2NqdERkNGNDb0JZUy1MWUVYeVUwbmIzNWx4NC1GeERQS0pqQ2tucFROY2lLOXFtT1JGWm1IakhtVmpiWFNzZjNyUmNqcmFPM09xNXNTUHZBMmc5TGJhZWYy?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8683d92e4850b4c6484e912a",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:33:58+00:00",
+      "last_update": "2026-12-21T08:33:58+00:00",
+      "event": "Pakistan Digital Authority develops National AI Supervisory Framework",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "authority",
+        "develops",
+        "digital",
+        "framework",
+        "national",
+        "pakistan",
+        "samaa",
+        "supervisory"
+      ],
+      "source_excerpt": "Pakistan Digital Authority develops National AI Supervisory Framework samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWVpUTNBRE1Ib3dLd2ZqWnhUNGlKY1AwbUM4LXl2cDJhTWZjTWhIUmNldEUzWEVESzhVclJhdVNQWUFHNXFsQ3hTZlItcUNKN3Q4NWJsSG4xT0JFcFBPeHJuY3V4WUJSTWIwTE5iNXZhcjF4a2dYZndVQlZZdE1aclVqbW8wRjNnazhnYU12UFN2SzBya2RrMVVVVXY4THhQd1Y4?oc=5",
+          "published_at": "2026-12-21T08:33:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWVpUTNBRE1Ib3dLd2ZqWnhUNGlKY1AwbUM4LXl2cDJhTWZjTWhIUmNldEUzWEVESzhVclJhdVNQWUFHNXFsQ3hTZlItcUNKN3Q4NWJsSG4xT0JFcFBPeHJuY3V4WUJSTWIwTE5iNXZhcjF4a2dYZndVQlZZdE1aclVqbW8wRjNnazhnYU12UFN2SzBya2RrMVVVVXY4THhQd1Y4?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3fca27e1184d3dfa483830ff",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:46:27+00:00",
+      "last_update": "2026-12-21T09:46:27+00:00",
+      "event": "Amir backs Shaheen to lead Pakistan till World Cup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amir",
+        "backs",
+        "cup",
+        "lead",
+        "pakistan",
+        "samaa",
+        "shaheen",
+        "till",
+        "world"
+      ],
+      "source_excerpt": "Amir backs Shaheen to lead Pakistan till World Cup samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVl5WlloVUNXYzZiZEs5TGVqd0Q0VXAwWVhzRkpEMWp2b0ZCTUxMeGI4aFNBVzhmanFFM0FDZ2ZmWFRpM3p3NnRVc2FFbUgyd1NQQXhOQmhUT0pxU2gwNnBURTI5VzJ2MFBTNDZPNC1JRHhPdXJjcTBhQVpqSDM3ZmJYdTlvTjBtZGc?oc=5",
+          "published_at": "2026-12-21T09:46:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVl5WlloVUNXYzZiZEs5TGVqd0Q0VXAwWVhzRkpEMWp2b0ZCTUxMeGI4aFNBVzhmanFFM0FDZ2ZmWFRpM3p3NnRVc2FFbUgyd1NQQXhOQmhUT0pxU2gwNnBURTI5VzJ2MFBTNDZPNC1JRHhPdXJjcTBhQVpqSDM3ZmJYdTlvTjBtZGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c70e82248d155a693f941df1",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:29:33+00:00",
+      "last_update": "2026-12-21T09:29:33+00:00",
+      "event": "Sugar mills shut across Punjab as farmers threaten protests",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "farmers",
+        "mills",
+        "protests",
+        "punjab",
+        "samaa",
+        "shut",
+        "sugar",
+        "threaten"
+      ],
+      "source_excerpt": "Sugar mills shut across Punjab as farmers threaten protests samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjNlYVdkT19QVFoxcmItaUdCQmtwbmgwU1BabTZqdWlJcmVwbXlsaENRczdlLUxDTnVxRmJ1aG5ycW5qbEhWM2VteXRCWi1sR1oySUpnNVRDZ2toWTJxbDZRUFlhZXBpRmE2NW4yQnZKNEFaSnE0ZkQwWlMzZjRXWGdqeDYyYmtCM0QwNXVzSmZ1SEE2Z3c?oc=5",
+          "published_at": "2026-12-21T09:29:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjNlYVdkT19QVFoxcmItaUdCQmtwbmgwU1BabTZqdWlJcmVwbXlsaENRczdlLUxDTnVxRmJ1aG5ycW5qbEhWM2VteXRCWi1sR1oySUpnNVRDZ2toWTJxbDZRUFlhZXBpRmE2NW4yQnZKNEFaSnE0ZkQwWlMzZjRXWGdqeDYyYmtCM0QwNXVzSmZ1SEE2Z3c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65b63cda8583b53090002d88",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:09:14+00:00",
+      "last_update": "2026-12-21T09:09:14+00:00",
+      "event": "Pakistan ends fuel subsidy; JI demands 3-month extension",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demands",
+        "ends",
+        "extension",
+        "fuel",
+        "month",
+        "pakistan",
+        "samaa",
+        "subsidy"
+      ],
+      "source_excerpt": "Pakistan ends fuel subsidy; JI demands 3-month extension samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0RBOEg2ZFJLVzVOTjNSSXZZWlUtQTZZcVVVcTB4R216akVwQ3pQeFVJQl9GY2EzVkdGOU5vcHpCNjdYVTFrQ1lYdEk0TE5BTThLRUs1cVBDMVozcmV1RFFFcTVDbnozWlR5Y2ZBWWpxYmpWaDZ1eGxEWUFiMWRmSHJoc1JNZFFkTUNPSTZIeWw?oc=5",
+          "published_at": "2026-12-21T09:09:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0RBOEg2ZFJLVzVOTjNSSXZZWlUtQTZZcVVVcTB4R216akVwQ3pQeFVJQl9GY2EzVkdGOU5vcHpCNjdYVTFrQ1lYdEk0TE5BTThLRUs1cVBDMVozcmV1RFFFcTVDbnozWlR5Y2ZBWWpxYmpWaDZ1eGxEWUFiMWRmSHJoc1JNZFFkTUNPSTZIeWw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4b7fa21f5acce8ec0c25a97d",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:11:15+00:00",
+      "last_update": "2026-12-21T09:11:15+00:00",
+      "event": "Saudi Arabia announces Ramazan aid for deserving people in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aid",
+        "announces",
+        "arabia",
+        "deserving",
+        "dunya",
+        "for",
+        "news",
+        "pakistan",
+        "people",
+        "ramazan",
+        "saudi"
+      ],
+      "source_excerpt": "Saudi Arabia announces Ramazan aid for deserving people in Pakistan Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjc5cWxHbU0wR05IeFllckl2azVNd2dmYmFJMTA5V2FkNU93Ylp6OGhaOEdUaWlIQUhGbWFSX2RiaFp0TFkwV2RfdFZYRFNZNzkxWTJxbjBranJ1ZlhPNzlybVl0dmE1R2JuTmxaYzdUUTl0M3dUVHdRNGpnTTJGQ21HNHlMMUtPaGNXYjVxLS1wVFp3Z1lsaFM2QU1qblY2bXFHVUpjWVBzV1XSAVZBVV95cUxPcFA4SmVnRU1HSkNoemVXY1E1X1dKd2hOazB5TnF5T3FES3ItMzh2WnFaemFYTkNNZ1BseWI5a0J2djh6bHVuckFLYmFwZDFpa1g2anhWQQ?oc=5",
+          "published_at": "2026-12-21T09:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjc5cWxHbU0wR05IeFllckl2azVNd2dmYmFJMTA5V2FkNU93Ylp6OGhaOEdUaWlIQUhGbWFSX2RiaFp0TFkwV2RfdFZYRFNZNzkxWTJxbjBranJ1ZlhPNzlybVl0dmE1R2JuTmxaYzdUUTl0M3dUVHdRNGpnTTJGQ21HNHlMMUtPaGNXYjVxLS1wVFp3Z1lsaFM2QU1qblY2bXFHVUpjWVBzV1XSAVZBVV95cUxPcFA4SmVnRU1HSkNoemVXY1E1X1dKd2hOazB5TnF5T3FES3ItMzh2WnFaemFYTkNNZ1BseWI5a0J2djh6bHVuckFLYmFwZDFpa1g2anhWQQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e6b3b8ac30826f43f5b2d3cc",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:37:06+00:00",
+      "last_update": "2026-12-21T09:37:06+00:00",
+      "event": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "ahmed",
+        "and",
+        "asim",
+        "attach",
+        "attack",
+        "brief",
+        "briefed",
+        "chaudhry",
+        "defence",
+        "diplomats",
+        "diq",
+        "director",
+        "foreign",
+        "general",
+        "iftikhar",
+        "inter",
+        "ispr",
+        "lieutenant",
+        "media",
+        "monday",
+        "officials",
+        "pakistan",
+        "public",
+        "reko",
+        "relations",
+        "reported",
+        "run",
+        "secretary",
+        "services",
+        "sharif",
+        "state",
+        "terrorist",
+        "the",
+        "two"
+      ],
+      "source_excerpt": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry and Foreign Secretary Asim Iftikhar briefed diplomats and defence attachés on the Reko Diq terrorist attack on Monday, state media reported. According to state-run Pakistan TV , the two officials briefed",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media",
+          "published_at": "2026-12-21T09:37:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media",
+        "publisher_url": "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c418f00f5a1f155235b68a86",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:33:52+00:00",
+      "last_update": "2026-12-21T09:33:52+00:00",
+      "event": "Punjab proposes mandatory biometric verification for litigants",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biometric",
+        "for",
+        "litigants",
+        "mandatory",
+        "proposes",
+        "punjab",
+        "verification"
+      ],
+      "source_excerpt": "Punjab proposes mandatory biometric verification for litigants",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-proposes-mandatory-biometric-verification-for-litigants",
+          "published_at": "2026-12-21T09:33:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-proposes-mandatory-biometric-verification-for-litigants",
+        "publisher_url": "https://arynews.tv/punjab-proposes-mandatory-biometric-verification-for-litigants",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e8314064ca6c6ae0d1a526eb",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:00:17+00:00",
+      "last_update": "2026-12-21T09:00:17+00:00",
+      "event": "Pakistan ‘introduces new guidelines’ for placing deportees on Passport Control List",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "control",
+        "deportees",
+        "for",
+        "guidelines",
+        "introduces",
+        "list",
+        "new",
+        "pakistan",
+        "passport",
+        "placing"
+      ],
+      "source_excerpt": "Pakistan ‘introduces new guidelines’ for placing deportees on Passport Control List",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-introduces-new-guidelines-for-placing-deportees-on-passport-control-list",
+          "published_at": "2026-12-21T09:00:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-introduces-new-guidelines-for-placing-deportees-on-passport-control-list",
+        "publisher_url": "https://arynews.tv/pakistan-introduces-new-guidelines-for-placing-deportees-on-passport-control-list",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e3d8331384a6cdcf73d95535",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:31:10+00:00",
+      "last_update": "2026-12-21T08:31:10+00:00",
+      "event": "Lahore Master Plan 2050: A Strategic Roadmap for a Modern, Green and Prosperous Lahore",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2050",
+        "and",
+        "for",
+        "green",
+        "lahore",
+        "master",
+        "modern",
+        "plan",
+        "prosperous",
+        "roadmap",
+        "strategic"
+      ],
+      "source_excerpt": "Lahore Master Plan 2050: A Strategic Roadmap for a Modern, Green and Prosperous Lahore",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/lahore-master-plan-2050-a-strategic-roadmap-for-a-modern-green-and-prosperous-lahore",
+          "published_at": "2026-12-21T08:31:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/lahore-master-plan-2050-a-strategic-roadmap-for-a-modern-green-and-prosperous-lahore",
+        "publisher_url": "https://arynews.tv/lahore-master-plan-2050-a-strategic-roadmap-for-a-modern-green-and-prosperous-lahore",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "68e939c819f3daebadc5a385",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:29:43+00:00",
+      "last_update": "2026-12-21T08:29:43+00:00",
+      "event": "Sugarcane price row: Kissan Ittehad calls farmers to block Punjab roads",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "block",
+        "calls",
+        "farmers",
+        "ittehad",
+        "kissan",
+        "price",
+        "punjab",
+        "roads",
+        "row",
+        "sugarcane"
+      ],
+      "source_excerpt": "Sugarcane price row: Kissan Ittehad calls farmers to block Punjab roads",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sugarcane-price-row-kissan-ittehad-call-farmers-block-punjab-roads",
+          "published_at": "2026-12-21T08:29:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sugarcane-price-row-kissan-ittehad-call-farmers-block-punjab-roads",
+        "publisher_url": "https://arynews.tv/sugarcane-price-row-kissan-ittehad-call-farmers-block-punjab-roads",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb1f3c8087f6ae078acea9ac",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:37:52+00:00",
+      "last_update": "2026-12-21T09:37:52+00:00",
+      "event": "Geo Pakistan - 21st December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "21st",
+        "december",
+        "geo",
+        "news",
+        "pakistan"
+      ],
+      "source_excerpt": "Geo Pakistan - 21st December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3VCRkdHYk9GSkZMMTdDQmRPQVRjZ2I5X0IzSUxTVDJkeVlqT2hiWmlRekg5VHktc2lXcXJQazFRa0FIM1FBMUd1WGhsSVlfVWlMem84Ukxod0FNdmd5U3RIRzNpb2NaRnphbF9VVU5rUXpETTdJLXVRRFFhTFlXc0Zn?oc=5",
+          "published_at": "2026-12-21T09:37:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3VCRkdHYk9GSkZMMTdDQmRPQVRjZ2I5X0IzSUxTVDJkeVlqT2hiWmlRekg5VHktc2lXcXJQazFRa0FIM1FBMUd1WGhsSVlfVWlMem84Ukxod0FNdmd5U3RIRzNpb2NaRnphbF9VVU5rUXpETTdJLXVRRFFhTFlXc0Zn?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "208ff1d1950d1c00ecac7960",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:47:11+00:00",
+      "last_update": "2026-12-21T07:47:11+00:00",
+      "event": "Road closures, diversions announced for Quaid's 150th birth anniversary ceremony in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "anniversary",
+        "announced",
+        "birth",
+        "ceremony",
+        "closures",
+        "diversions",
+        "express",
+        "for",
+        "karachi",
+        "quaid",
+        "road",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Road closures, diversions announced for Quaid's 150th birth anniversary ceremony in Karachi The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN01UaEJhWHpTX20ta0stUElyd3V4UXFlLUEzXzlZSjdGRTIxYzRmd1R5SGxOMHo1dy1ldE43dVBkeHRyWnNNUE8wMWNXME1QLV9EUFdUTUVjVGhHd1ZwbGpkaXVsTnN6WEhTR1ctNXJ6cTY3VXBDSkFTLWpMcXF3ekFTU3JTcmhhbTRjSXBrUzJzdVJxMm15WTJua3RCdmtwajNCV1hKRWUxZ2cyZ3BQM3R4TDdzNk1ZeGxiZnhFcURYMFZI?oc=5",
+          "published_at": "2026-12-21T07:47:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN01UaEJhWHpTX20ta0stUElyd3V4UXFlLUEzXzlZSjdGRTIxYzRmd1R5SGxOMHo1dy1ldE43dVBkeHRyWnNNUE8wMWNXME1QLV9EUFdUTUVjVGhHd1ZwbGpkaXVsTnN6WEhTR1ctNXJ6cTY3VXBDSkFTLWpMcXF3ekFTU3JTcmhhbTRjSXBrUzJzdVJxMm15WTJua3RCdmtwajNCV1hKRWUxZ2cyZ3BQM3R4TDdzNk1ZeGxiZnhFcURYMFZI?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "232f4681a5b19cd4ff8e1b41",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:43:22+00:00",
+      "last_update": "2026-12-21T07:43:22+00:00",
+      "event": "Pakistan Women down West Indies to seal series",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "down",
+        "express",
+        "indies",
+        "pakistan",
+        "seal",
+        "series",
+        "the",
+        "tribune",
+        "west",
+        "women"
+      ],
+      "source_excerpt": "Pakistan Women down West Indies to seal series The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVp6VnBjeThEa2p3cXpzd3FIN2l4UExvVzMyVFJBbmlRT3d3SnZvSko5YmNqdmNiTEF3elV0djF1U3d3akRPRWZtWmpKRTczNG5IVHF3Qm5sX1kxZE1Uc25ZakFGbVZ0UVN3aW9FcDdTSGxxdndja3g2WVJtc0o1LVZSa0JxZlJ2MDNB0gGTAUFVX3lxTE14ckJseVF3MFM1MHExN0xOZXRnaGlmN2ptaW5ocF9yOW4zZE1jVFRlTWlOdW9Rd3JzYXNQNkltQUR5ZFlsU085em1mN2RCY25mVUgtSGwzZDBFLWlaY095NnRVaGdVTXo5NmQ4aWdzUjZQOFo5N2hLb19GQTZRYU90UnJyaVI4ZGJ5ZmxiX2dvcUlHUQ?oc=5",
+          "published_at": "2026-12-21T07:43:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVp6VnBjeThEa2p3cXpzd3FIN2l4UExvVzMyVFJBbmlRT3d3SnZvSko5YmNqdmNiTEF3elV0djF1U3d3akRPRWZtWmpKRTczNG5IVHF3Qm5sX1kxZE1Uc25ZakFGbVZ0UVN3aW9FcDdTSGxxdndja3g2WVJtc0o1LVZSa0JxZlJ2MDNB0gGTAUFVX3lxTE14ckJseVF3MFM1MHExN0xOZXRnaGlmN2ptaW5ocF9yOW4zZE1jVFRlTWlOdW9Rd3JzYXNQNkltQUR5ZFlsU085em1mN2RCY25mVUgtSGwzZDBFLWlaY095NnRVaGdVTXo5NmQ4aWdzUjZQOFo5N2hLb19GQTZRYU90UnJyaVI4ZGJ5ZmxiX2dvcUlHUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7ce65447984817d479b11b24",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:20:00+00:00",
+      "last_update": "2026-12-21T07:20:00+00:00",
+      "event": "First Kashmir markhor trophy hunt in Lower Kohistan generates over Rs3 million",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aims",
+        "community",
+        "conservation",
+        "dept",
+        "first",
+        "generates",
+        "hunt",
+        "hunted",
+        "hunter",
+        "hunters",
+        "hunting",
+        "inch",
+        "kashmir",
+        "kohistan",
+        "link",
+        "local",
+        "lower",
+        "markhor",
+        "million",
+        "murtaza",
+        "over",
+        "population",
+        "pose",
+        "reporterpakistani",
+        "revenue",
+        "rs3",
+        "says",
+        "successful",
+        "team",
+        "the",
+        "trophy",
+        "welfare",
+        "wildlife",
+        "will",
+        "with",
+        "zaidi"
+      ],
+      "source_excerpt": "Team of the markhor hunters pose with the hunted trophy. — ReporterPakistani hunter Murtaza Zaidi hunted 42-inch markhor.Wildlife dept says 80% of revenue will go to local population.Trophy hunting aims to link conservation with community welfare. The first successful trophy...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695909-first-kashmir-markhor-trophy-hunt-in-lower-kohistan-generates-over-rs3-million",
+          "published_at": "2026-12-21T07:20:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHEzTUhNOHlXajJNenVSN0FoUkZSdEdNVUZqVjBSOUQ4bTVkY01SaktvRlNKM2NXNVUtRk9xOTNYVkJvV01NZVJDM29sVHlLVG5Nekt3M0JTZTBYSkpNMjRJbHpxaXRrVWxhUGt5U1E2TjAxT2xGNDJDZWo1ckQ4QmFGM19ZNmhLNFhfWDFEN0FoWEVKaWMzR1lkaVJqdmtMeWpUeUxWV0dTb3dhcU9zdw?oc=5",
+          "published_at": "2026-12-21T07:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/695909-first-kashmir-markhor-trophy-hunt-in-lower-kohistan-generates-over-rs3-million",
+        "publisher_url": "https://www.geo.tv/latest/695909-first-kashmir-markhor-trophy-hunt-in-lower-kohistan-generates-over-rs3-million",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66429a12147a86d5e799717b",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:07:09+00:00",
+      "last_update": "2026-12-21T07:07:09+00:00",
+      "event": "Pakistan plans major reforms to address gas sector circular debt",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "address",
+        "arynews",
+        "circular",
+        "debt",
+        "gas",
+        "major",
+        "pakistan",
+        "plans",
+        "reforms",
+        "sector"
+      ],
+      "source_excerpt": "Pakistan plans major reforms to address gas sector circular debt ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeDYyYUlWd1NMTC0wNnVTbnEyNTRaVmJhWlF1aE9XdVZYWGlDZWJrZmVzZmJRWUV0SDhpYVUwbWpveE11aWVPaGdpNEpHTXpQRE1MN0lzSWlQZlVSOFpHWWtPdEdIY1FsM21EdTIxOGVFNUstT1Y5UUlmY3FvVHM2X2lEOFNidlIxUUZj?oc=5",
+          "published_at": "2026-12-21T07:07:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeDYyYUlWd1NMTC0wNnVTbnEyNTRaVmJhWlF1aE9XdVZYWGlDZWJrZmVzZmJRWUV0SDhpYVUwbWpveE11aWVPaGdpNEpHTXpQRE1MN0lzSWlQZlVSOFpHWWtPdEdIY1FsM21EdTIxOGVFNUstT1Y5UUlmY3FvVHM2X2lEOFNidlIxUUZj?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "17f3c106231173aab89165a2",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:07:09+00:00",
+      "last_update": "2026-12-21T07:07:09+00:00",
+      "event": "Pakistan to revise gas tariffs every six months under new IMF-backed strategy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backed",
+        "every",
+        "gas",
+        "imf",
+        "months",
+        "new",
+        "pakistan",
+        "revise",
+        "six",
+        "strategy",
+        "tariffs",
+        "under"
+      ],
+      "source_excerpt": "Pakistan to revise gas tariffs every six months under new IMF-backed strategy",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-plans-major-reforms-to-address-gas-sector-circular-debt",
+          "published_at": "2026-12-21T07:07:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-plans-major-reforms-to-address-gas-sector-circular-debt",
+        "publisher_url": "https://arynews.tv/pakistan-plans-major-reforms-to-address-gas-sector-circular-debt",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "14d8602b43c7b5df47a3c1ec",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:04:26+00:00",
+      "last_update": "2026-12-21T07:04:26+00:00",
+      "event": "Severe cold grips Pakistan as temperature drops to -13°C",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cold",
+        "drops",
+        "grips",
+        "pakistan",
+        "samaa",
+        "severe",
+        "temperature"
+      ],
+      "source_excerpt": "Severe cold grips Pakistan as temperature drops to -13°C samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGl6T2FCMV8yLTRGbkcxZDJkNW1zNlJKVTR5LU5WdmNZMGVCMjc1Wkxuei15ZkktM3d1elk4M05veFh4R2hpN18yU2JlLXB1S2FCUGg5eVF5TjJjeGhsdjZtdi1TeDNOZGU5WjBTenJibjZVMTQybGtzWlhzTjkyY2Voc01pa3BrZXYzRDlQTlQ?oc=5",
+          "published_at": "2026-12-21T07:04:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGl6T2FCMV8yLTRGbkcxZDJkNW1zNlJKVTR5LU5WdmNZMGVCMjc1Wkxuei15ZkktM3d1elk4M05veFh4R2hpN18yU2JlLXB1S2FCUGg5eVF5TjJjeGhsdjZtdi1TeDNOZGU5WjBTenJibjZVMTQybGtzWlhzTjkyY2Voc01pa3BrZXYzRDlQTlQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a13023e67be5f64621178397",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T06:36:57+00:00",
+      "last_update": "2026-12-21T06:36:57+00:00",
+      "event": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "amid",
+        "among",
+        "and",
+        "capping",
+        "changing",
+        "council",
+        "crises",
+        "dec",
+        "diplomacy",
+        "diplomatic",
+        "divisions",
+        "during",
+        "eighth",
+        "elected",
+        "ends",
+        "faced",
+        "growing",
+        "its",
+        "jan",
+        "joined",
+        "major",
+        "marked",
+        "member",
+        "nations",
+        "order",
+        "pakistan",
+        "powers",
+        "security",
+        "tenure",
+        "term",
+        "the",
+        "two",
+        "united",
+        "unsc",
+        "wars",
+        "world",
+        "year",
+        "years"
+      ],
+      "source_excerpt": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growing divisions among world powers. Pakistan joined the UNSC on Jan 1, 2025. During its term, it faced c",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+          "published_at": "2026-12-21T06:36:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+        "publisher_url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c78209e9c1dfaeca1c0c0b3",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:15:17+00:00",
+      "last_update": "2026-12-21T09:16:00+00:00",
+      "event": "Prince Harry palace appeal 'drives wedge' between William, Charles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appeal",
+        "between",
+        "charles",
+        "drives",
+        "geo",
+        "harry",
+        "news",
+        "palace",
+        "prince",
+        "wedge",
+        "william"
+      ],
+      "source_excerpt": "Prince Harry palace appeal 'drives wedge' between William, Charles Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlljUXNNUnNSbGp2S3lkaUVBN2xKVVY5MzRjeHdaM3FRQ1o3WUZMaVNxdDI5OXNtZ0dEdDhIZl9LNHV4b3dhVU9xbDZnTWRsZ3NXM0N6R0VVUGg1dk9QSkYwZFdqdkY4aTJDbzNxMm0wczlJU194elA5UmJZQzFVNWNwQTlhTy1yRmFmWXpuYnVwUlZnWVE3ZlU1TkRDQQ?oc=5",
+          "published_at": "2026-12-21T09:15:17+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695918-prince-harrys-palace-appeal-drives-wedge-between-william-charles",
+          "published_at": "2026-12-21T09:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlljUXNNUnNSbGp2S3lkaUVBN2xKVVY5MzRjeHdaM3FRQ1o3WUZMaVNxdDI5OXNtZ0dEdDhIZl9LNHV4b3dhVU9xbDZnTWRsZ3NXM0N6R0VVUGg1dk9QSkYwZFdqdkY4aTJDbzNxMm0wczlJU194elA5UmJZQzFVNWNwQTlhTy1yRmFmWXpuYnVwUlZnWVE3ZlU1TkRDQQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a74914cb79c1c736c6ed0b63",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T09:22:41+00:00",
+      "last_update": "2026-12-21T09:22:41+00:00",
+      "event": "Dar-e-Nijaat leaves viewers emotional, but not everyone is impressed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "but",
+        "dar",
+        "emotional",
+        "everyone",
+        "impressed",
+        "leaves",
+        "nijaat",
+        "not",
+        "samaa",
+        "viewers"
+      ],
+      "source_excerpt": "Dar-e-Nijaat leaves viewers emotional, but not everyone is impressed samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlIyMXVLVFZ0aFVBdzRXLWEyc3JCRDB6UHNkTm9nX2xVT2NpNFZFVDVyeUwtdmdLOGhEbnp3VXUxT0ZzUDNMZnBGb2dMV2x0UG5BUkpVYW1za3Examw0TWp4S1czWlhyUEZXbXdfSmpWTENkSjlMOFA1NGZoWGJoYVMxbXhERzlKV0Z1VXFTLXhuSy05SFZLT21pb1RDelV3?oc=5",
+          "published_at": "2026-12-21T09:22:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlIyMXVLVFZ0aFVBdzRXLWEyc3JCRDB6UHNkTm9nX2xVT2NpNFZFVDVyeUwtdmdLOGhEbnp3VXUxT0ZzUDNMZnBGb2dMV2x0UG5BUkpVYW1za3Examw0TWp4S1czWlhyUEZXbXdfSmpWTENkSjlMOFA1NGZoWGJoYVMxbXhERzlKV0Z1VXFTLXhuSy05SFZLT21pb1RDelV3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61b8d1999f67dc4c0638e55d",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:44:09+00:00",
+      "last_update": "2026-12-21T08:44:09+00:00",
+      "event": "Houthis claim attacks on Saudi ports and energy facilities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "attacks",
+        "claim",
+        "energy",
+        "facilities",
+        "houthis",
+        "ports",
+        "samaa",
+        "saudi"
+      ],
+      "source_excerpt": "Houthis claim attacks on Saudi ports and energy facilities samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNYTmQ0Z1E0SmV4VVpjZ1h2eTZaQkxxT3FIZDB6ODMxVTRoS0VIY1NXTWwxVTQ3UzFmWXplejY1aUdWYzMzZHZZUVJRRThoeWhybWRPd1VHZ0ViSkd0c19uelhEMjhJeGlWZmJnNEo5U1BGTU1hOTNxQW9zdm5oUHlSZnVtbjB6RUdWZEtadjQydV9E?oc=5",
+          "published_at": "2026-12-21T08:44:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNYTmQ0Z1E0SmV4VVpjZ1h2eTZaQkxxT3FIZDB6ODMxVTRoS0VIY1NXTWwxVTQ3UzFmWXplejY1aUdWYzMzZHZZUVJRRThoeWhybWRPd1VHZ0ViSkd0c19uelhEMjhJeGlWZmJnNEo5U1BGTU1hOTNxQW9zdm5oUHlSZnVtbjB6RUdWZEtadjQydV9E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "28667be19f36e8c038760fbc",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:56:40+00:00",
+      "last_update": "2026-12-21T08:56:40+00:00",
+      "event": "Powerful Christmas week storm threatens holiday travel across US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "christmas",
+        "holiday",
+        "powerful",
+        "samaa",
+        "storm",
+        "threatens",
+        "travel",
+        "week"
+      ],
+      "source_excerpt": "Powerful Christmas week storm threatens holiday travel across US samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0JISWFoR0Z4OThhN2IwQnhyLWVOTF9iUnBUTGlybWNycUJCb2hxU2VwLVlCSnQ1YnNhS3MtcGI0Y0pBNEtqeWFVWlVZdU51aHNuX3FLUWZzMTh6Q21WblBIaHVLcWhXbkV4ZGFIbExXYXl5TjlrX25NNlVtT0dycUxYeGpCeXNZcTZTVmZ5SE1IcUpCVXE3UFlqN2w?oc=5",
+          "published_at": "2026-12-21T08:56:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0JISWFoR0Z4OThhN2IwQnhyLWVOTF9iUnBUTGlybWNycUJCb2hxU2VwLVlCSnQ1YnNhS3MtcGI0Y0pBNEtqeWFVWlVZdU51aHNuX3FLUWZzMTh6Q21WblBIaHVLcWhXbkV4ZGFIbExXYXl5TjlrX25NNlVtT0dycUxYeGpCeXNZcTZTVmZ5SE1IcUpCVXE3UFlqN2w?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c04c77c8b4e721f395e843b",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T07:51:48+00:00",
+      "last_update": "2026-12-21T07:51:48+00:00",
+      "event": "Iran announces nationwide shutdown as energy crisis worsens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "crisis",
+        "energy",
+        "iran",
+        "nationwide",
+        "samaa",
+        "shutdown",
+        "worsens"
+      ],
+      "source_excerpt": "Iran announces nationwide shutdown as energy crisis worsens samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjZjSGY5RUdVbEV5R1NQRDZSQlBIQ0luTE9reDhUWVNMa2p2WUR1NFg1UlZoa0NWOEQxSVlTb1VPRHROTzhfNU1zZHFZVWVDcXVaWTBpUzBvcWgwcUZxNHJEZElOeXRtdE5FZXpkeGI4WUNVVWdDVXBUZ0RoMnROQU5aWC1HYXVmSjdYSlIzUzRhRHVvemc?oc=5",
+          "published_at": "2026-12-21T07:51:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjZjSGY5RUdVbEV5R1NQRDZSQlBIQ0luTE9reDhUWVNMa2p2WUR1NFg1UlZoa0NWOEQxSVlTb1VPRHROTzhfNU1zZHFZVWVDcXVaWTBpUzBvcWgwcUZxNHJEZElOeXRtdE5FZXpkeGI4WUNVVWdDVXBUZ0RoMnROQU5aWC1HYXVmSjdYSlIzUzRhRHVvemc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "724b20d665dcfe9ef863b373",
+      "remembered_at": "2026-12-21T09:47:17.575692+00:00",
+      "event_date": "2026-12-21T08:58:53+00:00",
+      "last_update": "2026-12-21T08:58:53+00:00",
+      "event": "Lower Kohistan car accident: Death toll rises to 5",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accident",
+        "car",
+        "death",
+        "kohistan",
+        "lower",
+        "rises",
+        "samaa",
+        "toll"
+      ],
+      "source_excerpt": "Lower Kohistan car accident: Death toll rises to 5 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTlnR3VDODE0ekJBY2tjOHE4SkJZU0ZSTDl4cHdmalhQWjgyajVqb1MwUWhubTBfRHZpZnRaLUhVV1dQUnNSQWVERnU1a3RzeUVQR21sMWJ5MXpqVFBMTkkzVFM0SEJidUhOa2syUEttM1NIVkhXa0E4MDUxQ2hudkxWSzlEOFct?oc=5",
+          "published_at": "2026-12-21T08:58:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTlnR3VDODE0ekJBY2tjOHE4SkJZU0ZSTDl4cHdmalhQWjgyajVqb1MwUWhubTBfRHZpZnRaLUhVV1dQUnNSQWVERnU1a3RzeUVQR21sMWJ5MXpqVFBMTkkzVFM0SEJidUhOa2syUEttM1NIVkhXa0E4MDUxQ2hudkxWSzlEOFct?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-21T02:44:41.716966+00:00"
+  "updated_at": "2026-12-21T09:47:17.575692+00:00"
 }

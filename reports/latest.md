@@ -1,14 +1,15 @@
-# News Hub report - Mon 21 Dec, 07:44 AM PKT
+# News Hub report - Mon 21 Dec, 02:47 PM PKT
 
 ## Collection
-- New items this run: 160 | items in rolling pool: 268
-- Unique story clusters: 241 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 2
-- Items per outlet: Dawn 76, The Express Tribune 35, Dawn Latest 11, Al Jazeera 8, Geo News 5, Engadget 5, The News International 3, Jang Urdu 2, Profit by Pakistan Today 2, Dawn Pakistan 1, BBC 1, The Verge 1
+- New items this run: 180 | items in rolling pool: 226
+- Unique story clusters: 203 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 7
+- Items per outlet: Geo News 19, samaa tv 16, ARY News 15, The Express Tribune 13, Al Jazeera 10, ProPakistani 10, TechJuice 10, Dawn 9, The Current 7, Dawn Latest 6, Dunya News 5, Jang Urdu 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SHAUKAT KHANUM & THE INJUSTICE SYSTEM | https://www.youtube.com/watch?v=m5EcBjLWC3Y
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,163 +25,19 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: NY Times | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US Senate Passes New AI Chip Export Controls Amid Nvidia Scrutiny  [NORMAL]
-- Poster: امریکی سینیٹ نے مصنوعی ذہانت کے چپس کی برآمد پر نئی پابندیاں منظور کر لیں / US Senate Passes AI Chip Export Controls | category us_politics
-- Alternative headline: US Senate Advances Chip Export Controls to House Amid Nvidia Probe
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5
-- Supporting coverage: The News International, TechCrunch, Al Jazeera
-- Keywords: AI chip export controls, US Senate, Nvidia, export controls, House, technology | hashtags: #USSenate #AIChips #Nvidia #ExportControls #Technology
-- Scheduled: Mon 21 Dec, 07:44 AM PKT
-- Caption:
-```
-The US Senate has passed new AI chip export controls heading to the House amid intense scrutiny surrounding Nvidia.
-
-The US Senate has passed legislation to implement new AI chip export controls, moving the measure to the House. The legislative action comes amid growing scrutiny surrounding Nvidia and its technology exports.
-
-امریکی سینیٹ نے مصنوعی ذہانت کے چپس کی برآمدات پر نئی پابندیوں کا بل منظور کر لیا ہے، جو اب ایوان نمائندگان میں جائے گا۔ یہ اقدام اینویڈیا کے گرد بڑھتی ہوئی جانچ پڑتال کے دوران سامنے آیا ہے۔
-
-First reported by The News International.
-
-#USSenate #AIChips #Nvidia #ExportControls #Technology
-```
-
-### Daily Cartoon Highlights Islamabad News for December 21, 2026  [NORMAL]
-- Poster: ڈان اخبار میں 21 دسمبر 2026 کا کارٹون شائع / Daily Cartoon for December 21, 2026 | category other
-- Alternative headline: Dawn Publishes Daily Cartoon for December 21, 2026
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGY2TThNUjVYQnFtb0wzQl9BYjB1MGFVQTRjZFhnS3QtVG5qN044VmJYVTVMamRKc2ZmY1RZQngxeE1tVV8wOFlLX3dxVjJnZHB6WTBrRGlIbzRMTEhFNG1PMGVpVkVvQkE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGY2TThNUjVYQnFtb0wzQl9BYjB1MGFVQTRjZFhnS3QtVG5qN044VmJYVTVMamRKc2ZmY1RZQngxeE1tVV8wOFlLX3dxVjJnZHB6WTBrRGlIbzRMTEhFNG1PMGVpVkVvQkE?oc=5
-- Supporting coverage: Pakistan Today, Dawn, The Express Tribune, The Express Tribune
-- Keywords: daily cartoon, Dawn, editorial cartoon, Islamabad news, December 2026 | hashtags: #Dawn #Cartoon #Islamabad #DailyPaper #Editorial
-- Scheduled: Mon 21 Dec, 07:54 AM PKT
-- Caption:
-```
-Dawn has published its daily featured cartoon for December 21, 2026.
-
-Dawn has featured its daily editorial cartoon for December 21, 2026, offering satirical commentary on current news and highlights from Islamabad.
-
-اخبار ڈان نے 21 دسمبر 2026 کے لیے اپنا روزانہ کا کارٹون شائع کیا ہے، جو اسلام آباد کی خبروں اور حالات پر طنزیہ تبصرہ پیش کرتا ہے۔
-
-First reported by Dawn.
-
-#Dawn #Cartoon #Islamabad #DailyPaper #Editorial
-```
-
-### Analyzing Pakistan's Economic Landscape and Benchmarks After the IMF Program  [NORMAL]
-- Poster: آئی ایم ایف کے بعد پاکستان کا معاشی منظر نامہ اور اہداف / Pakistan's Economy After the IMF | category economy
-- Alternative headline: The Express Tribune Explores Pakistan's Economic Future After IMF
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMia0FVX3lxTE5NaWlkU0JBVjFmYXVQRWdkSDQ5T1pVM2VNb1NibzdwNkNhVEpsaEJqWU9rZnB2bFdROWxtVUJnQ05PUUZYRHZUbDFyT2NmTFNfSjkxbHNrWW4xLUJrYkRrR2Z4XzZvZVB6Zms00gFzQVVfeXFMUGozSnV2NXg2bkF0VE1Ua1ctUUdqSHRBMlZvLVhudkhvYk1NekRhcGRDTXE5UmJkaUJNUVNxZ3FWWmdORTNFZkMyZTR6Wjcyb0ZUdFpsTlBaNzROMThhYl9UY2pVVWZ2UXl4dms0akF5Q2cxUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMia0FVX3lxTE5NaWlkU0JBVjFmYXVQRWdkSDQ5T1pVM2VNb1NibzdwNkNhVEpsaEJqWU9rZnB2bFdROWxtVUJnQ05PUUZYRHZUbDFyT2NmTFNfSjkxbHNrWW4xLUJrYkRrR2Z4XzZvZVB6Zms00gFzQVVfeXFMUGozSnV2NXg2bkF0VE1Ua1ctUUdqSHRBMlZvLVhudkhvYk1NekRhcGRDTXE5UmJkaUJNUVNxZ3FWWmdORTNFZkMyZTR6Wjcyb0ZUdFpsTlBaNzROMThhYl9UY2pVVWZ2UXl4dms0akF5Q2cxUQ?oc=5
-- Supporting coverage: The Express Tribune, Dawn
-- Keywords: Pakistan economy IMF, IMF benchmarks, The Express Tribune, economic reforms, Pakistan | hashtags: #PakistanEconomy #IMF #ExpressTribune #EconomicPolicy #FinancialReforms
-- Scheduled: Mon 21 Dec, 08:04 AM PKT
-- Caption:
-```
-The Express Tribune examines Pakistan's economic outlook and structural benchmarks following the IMF program.
-
-An analysis by The Express Tribune explores Pakistan's economic trajectory and policy benchmarks as the country navigates its path and reforms following the conclusion of the International Monetary Fund program.
-
-ایکسپریس ٹریبیون کے ایک تجزیے میں بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) کے پروگرام کے بعد پاکستان کی معاشی سمت اور ساختی اہداف کا جائزہ لیا گیا ہے۔
-
-First reported by The Express Tribune.
-
-#PakistanEconomy #IMF #ExpressTribune #EconomicPolicy #FinancialReforms
-```
-
-### Six-Year-Old Boy Tragically Killed by Hazardous Kite String  [NORMAL]
-- Poster: پتنگ کی ڈور پھرنے سے چھ سالہ بچہ جاں بحق / Six-Year-Old Boy Killed by Kite String | category crime
-- Alternative headline: Fatal Kite String Incident Claims Life of Six-Year-Old Boy
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTGVEakZSamhVWExialg5d0RabjlidENmOU9ZVGVxOGtfbU9DdnB6VGptc0p1blluck1uU2ZRMk5GOHBhUENEMWQ4eDNHZzVYWkVqd2xOSHFCVnRKeUhTSUp2Rk5EY3J3VnNjemVVRmxMR2NlT0Z4YlgxTEM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTGVEakZSamhVWExialg5d0RabjlidENmOU9ZVGVxOGtfbU9DdnB6VGptc0p1blluck1uU2ZRMk5GOHBhUENEMWQ4eDNHZzVYWkVqd2xOSHFCVnRKeUhTSUp2Rk5EY3J3VnNjemVVRmxMR2NlT0Z4YlgxTEM?oc=5
-- Supporting coverage: Dawn, The Express Tribune
-- Keywords: kite string death, child killed, kite flying, tragedy, Dawn, safety | hashtags: #KiteFlying #Tragedy #ChildSafety #DawnNews #Karachi
-- Scheduled: Mon 21 Dec, 08:14 AM PKT
-- Caption:
-```
-A six-year-old boy has tragically lost his life after being struck by a hazardous kite string.
-
-A six-year-old boy was fatally injured and killed by a hazardous kite string, highlighting the ongoing dangers and tragic consequences associated with illegal kite flying activities.
-
-پتنگ کی خطرناک ڈور گلے پر پھرنے سے چھ سالہ بچہ جاں بحق ہو گیا، جو غیر قانونی پتنگ بازی کے خونی کھیلوں کے المناک نتائج کو ظاہر کرتا ہے۔
-
-First reported by Dawn.
-
-#KiteFlying #Tragedy #ChildSafety #DawnNews #Karachi
-```
-
-### PM Shehbaz Sharif Leads Delegation of 170 Firms to Oman Business Forum  [NORMAL]
-- Poster: وزیراعظم شہباز شریف 170 کمپنیوں کے ساتھ کاروباری فورم میں شرکت کیلئے عمان پہنچ گئے / Shehbaz Takes 170 Firms to Oman | category politics
-- Alternative headline: Shehbaz Takes 170 Companies to Oman for Bilateral Business Forum
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnh2SHQyeUNfTmdmdHVBbzFxVXNEUkpGcUxiWFdHMWxuMWtaUmg5Ym9VRGRib0pEM3RDUVRZZ3A2d295MnFkSHF2YU1CemJIUnoyMmxiRnYzLTlnc05ydzE3N2d0Mnh5SWdXOHQyM1VrcmdzOVJSMHI3T3IxVlRyeXJWeVpqUXhrUmdvUg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnh2SHQyeUNfTmdmdHVBbzFxVXNEUkpGcUxiWFdHMWxuMWtaUmg5Ym9VRGRib0pEM3RDUVRZZ3A2d295MnFkSHF2YU1CemJIUnoyMmxiRnYzLTlnc05ydzE3N2d0Mnh5SWdXOHQyM1VrcmdzOVJSMHI3T3IxVlRyeXJWeVpqUXhrUmdvUg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Shehbaz Sharif Oman, business forum, Pakistan Oman relations, trade delegation, 170 firms | hashtags: #ShehbazSharif #Oman #PakistanOman #BusinessForum #Trade
-- Scheduled: Mon 21 Dec, 08:24 AM PKT
-- Caption:
-```
-Prime Minister Shehbaz Sharif has traveled to Oman accompanied by representatives from 170 firms for a bilateral business forum.
-
-Prime Minister Shehbaz Sharif has arrived in Oman leading a delegation of 170 firms to participate in a business forum aimed at strengthening bilateral trade, economic cooperation, and commercial ties between Pakistan and Oman.
-
-وزیراعظم شہباز شریف پاک عمان تجارتی تعلقات کو مضبوط بنانے کے لیے 170 کمپنیوں کے وفد کے ساتھ کاروباری فورم میں شرکت کے لیے عمان گئے ہیں۔
-
-First reported by Dawn.
-
-#ShehbazSharif #Oman #PakistanOman #BusinessForum #Trade
-```
-
-### How Pakistan Can Transform Its Emerging Olive Oil Sector Into an Industry  [NORMAL]
-- Poster: پاکستان زیتون کے تیل کی صنعت کو کیسے فروغ دے سکتا ہے؟ / Turning Olive Oil Into an Industry | category politics
-- Alternative headline: Turning Pakistan's Olive Plantations Into a Commercially Viable Industry
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry
-- Supporting coverage: Dawn Latest, Dawn
-- Keywords: olive oil industry Pakistan, National Olive Value Chain Policy, International Olive Council, agriculture, Meshak Farms | hashtags: #OliveOil #PakistanAgriculture #Economy #ImportSubstitution #DawnNews
-- Scheduled: Mon 21 Dec, 08:34 AM PKT
-- Caption:
-```
-Pakistan's emerging olive oil sector faces the challenge of turning growing plantations into a commercially viable industry.
-
-Pakistan's emerging olive oil sector is entering a new phase, moving from government-backed plantation programs toward becoming a commercially viable industry capable of reducing import dependence, backed by institutional advances like the National Olive Value Chain Policy and International Olive Council membership.
-
-پاکستان کا ابھرتا ہوا زیتون کے تیل کا شعبہ ایک نئے مرحلے میں داخل ہو رہا ہے، جہاں حکومتی سطح پر لگائے گئے باغات کو تجارتی صنعت میں بدلنے کی کوشش کی جا رہی ہے تاکہ درآمدات پر انحصار کم کیا جا سکے۔
-
-First reported by Dawn Latest.
-
-#OliveOil #PakistanAgriculture #Economy #ImportSubstitution #DawnNews
-```
-
-- Indian outlets blocked this run: 13 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -323,28 +180,35 @@ First reported by Dawn Latest.
 - [published] normal | Prime Minister's Fuel Relief Subsidy Scheme Ends on December 20 | Sun 20 Dec, 12:32 AM PKT
 - [published] normal | Russian Blockbuster 'Birth of an Empire' Glorifies Tsar Praised by Put | Sun 20 Dec, 12:42 AM PKT
 - [published] normal | State's writ matters more than political power, Tariq Fazal declares | Sun 20 Dec, 06:10 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
+- [published] promo | [YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLI | Sun 20 Dec, 05:15 PM PKT
 - [published] normal | Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Ma | Sun 20 Dec, 10:25 PM PKT
 - [published] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
 - [published] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
 - [queued] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
-- [queued] normal | Ishaq Dar Reaffirms Strong Pakistan Support at Gaza Contact Group Meet | Mon 21 Dec, 01:58 AM PKT
-- [queued] normal | Quaid-i-Azam University Denies Media Portrayal, Blames Students for Ca | Mon 21 Dec, 02:08 AM PKT
-- [queued] normal | Qatar Imposes Tough Traffic Law With QAR 50,000 Fines and Jail Sentenc | Mon 21 Dec, 02:18 AM PKT
-- [queued] normal | Kuwait Introduces New Limits on Mobile SIM Cards for Citizens and Expa | Mon 21 Dec, 02:28 AM PKT
-- [queued] normal | US Senate Passes New AI Chip Export Controls Amid Nvidia Scrutiny | Mon 21 Dec, 07:44 AM PKT
-- [queued] normal | Daily Cartoon Highlights Islamabad News for December 21, 2026 | Mon 21 Dec, 07:54 AM PKT
-- [queued] normal | Analyzing Pakistan's Economic Landscape and Benchmarks After the IMF P | Mon 21 Dec, 08:04 AM PKT
-- [queued] normal | Six-Year-Old Boy Tragically Killed by Hazardous Kite String | Mon 21 Dec, 08:14 AM PKT
-- [queued] normal | PM Shehbaz Sharif Leads Delegation of 170 Firms to Oman Business Forum | Mon 21 Dec, 08:24 AM PKT
-- [queued] normal | How Pakistan Can Transform Its Emerging Olive Oil Sector Into an Indus | Mon 21 Dec, 08:34 AM PKT
+- [queued] promo | [YouTube] SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SH | Mon 21 Dec, 02:47 PM PKT
 
 ## Publishing this run
-- Published 'Fourth Baby Dies of Extreme Cold in Gaza Since November'.
+- Published '[YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLISHMENT FACES ANOTHER DEFEAT?'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 9270 | output tokens: 3214
-- Errors: 2
+- Calls: 7 | prompt tokens: 239 | output tokens: 88
+- Errors: 7
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
