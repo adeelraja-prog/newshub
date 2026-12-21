@@ -1771,11 +1771,36 @@ def pick_due(queue, t0):
     if not due:
         return None, "nothing due yet"
     order = {"P1": 0, "P2": 1, "P3": 2, "P4": 3, "P5": 4}
-    # News posters must never be starved by queued YouTube/social promotions.
-    # Order: breaking/high news, then normal editorial news (P1-P3), then social links.
+    # Preserve breaking-news precedence, but prevent a continuous normal-news queue
+    # from starving the owner's own YouTube uploads. Offer a YouTube slot after
+    # every three successfully published news items since the previous YouTube post.
+    published_rows = [
+        row for row in queue["items"]
+        if row.get("status") == "published"
+        and valid_timestamp((row.get("published") or {}).get("time"))
+    ]
+    last_youtube = max(
+        (parse(row["published"]["time"]) for row in published_rows
+         if row.get("type") == "youtube"),
+        default=None
+    )
+    news_since_youtube = sum(
+        1 for row in published_rows
+        if row.get("type") not in ("youtube", "social_link")
+        and (last_youtube is None or parse(row["published"]["time"]) > last_youtube)
+    )
+    youtube_slot_due = news_since_youtube >= 3
+    def due_rank(item):
+        if item.get("priority") in ("breaking", "high"):
+            return 0
+        if item.get("type") == "youtube" and youtube_slot_due:
+            return 1
+        if item.get("type") not in ("youtube", "social_link"):
+            return 1
+        return 2
     due.sort(key=lambda i: (
-        0 if i.get("priority") in ("breaking", "high") else
-        2 if i.get("type") in ("youtube", "social_link") else 1,
+        due_rank(i),
+        0 if i.get("type") == "youtube" and youtube_slot_due else
         order.get((i.get("meta") or {}).get("editorial_priority_band", "P3"), 2),
         0 if (i.get("meta") or {}).get("direct_source") else 1,
         -((i.get("meta") or {}).get("scores") or {}).get("composite", 0)
@@ -1786,7 +1811,7 @@ def pick_due(queue, t0):
     gap = current_gap(queue)
     for it in due:
         platform = it.get("source_platform") or ("youtube" if it.get("type") == "youtube" else "")
-        cooldown_hours = {"x": 2, "youtube": 4, "instagram": 8, "tiktok": 8}.get(platform, 0)
+        cooldown_hours = {"x": 2, "youtube": 2, "instagram": 8, "tiktok": 8}.get(platform, 0)
         if platform and cooldown_hours:
             last_platform_promo = max((parse(row["published"]["time"]) for row in queue["items"]
                 if row.get("status") == "published"
