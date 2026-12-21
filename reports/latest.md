@@ -1,15 +1,15 @@
-# News Hub report - Mon 21 Dec, 02:47 PM PKT
+# News Hub report - Tue 22 Dec, 12:31 AM PKT
 
 ## Collection
-- New items this run: 180 | items in rolling pool: 226
-- Unique story clusters: 203 (duplicates merged: 23)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 7
-- Items per outlet: Geo News 19, samaa tv 16, ARY News 15, The Express Tribune 13, Al Jazeera 10, ProPakistani 10, TechJuice 10, Dawn 9, The Current 7, Dawn Latest 6, Dunya News 5, Jang Urdu 5
+- New items this run: 148 | items in rolling pool: 148
+- Unique story clusters: 125 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
+- Items per outlet: Geo News 26, The Express Tribune 13, Al Jazeera 9, ProPakistani 9, TechJuice 8, Pakistan Today 8, samaa tv 7, Dawn Latest 7, Engadget 7, Profit by Pakistan Today 7, TechCrunch 6, Dawn 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SHAUKAT KHANUM & THE INJUSTICE SYSTEM | https://www.youtube.com/watch?v=m5EcBjLWC3Y
+- Adeel Raja Shorts: WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM, PROVINCES & JOURNALISM CRISIS | https://www.youtube.com/watch?v=eqI2OQvE8Xs
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,19 +25,30 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
-- Trusted publisher desks with at least one healthy source: 9/10
+- Overall feeds with entries: 103/120 | empty: 3 | failed: 14 | malformed/partial: 14
+- Trusted publisher desks with at least one healthy source: 8/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: ARY News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News
+- ATTENTION: Rights and Accountability Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Balochistan Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Express News, Dunya News TV
 
 ## Selected for the queue
-- Indian outlets blocked this run: 7 items
+- Indian outlets blocked this run: 15 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -184,15 +195,16 @@
 - [published] normal | Azma Bukhari Slams Sindh's Local Government System, Targets Karachi Ma | Sun 20 Dec, 10:25 PM PKT
 - [published] normal | Pakistan Condemns Attack in Iran's Sistan-Baluchistan That Killed Four | Sun 20 Dec, 10:35 PM PKT
 - [published] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
-- [queued] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
+- [published] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
 - [queued] promo | [YouTube] SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SH | Mon 21 Dec, 02:47 PM PKT
+- [queued] promo | [YouTube] WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM,  | Tue 22 Dec, 12:31 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] IMRAN KHAN BETRAYED? LATIF KHOSA’S SHOCKING ADVICE | ESTABLISHMENT FACES ANOTHER DEFEAT?'.
+- Published '[YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | NEW PROVINCES DEADLOCK'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 239 | output tokens: 88
+- Calls: 7 | prompt tokens: 231 | output tokens: 77
 - Errors: 7
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
@@ -200,15 +212,9 @@
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.5-flash-lite: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=6.11067
