@@ -1,15 +1,14 @@
-# News Hub report - Tue 22 Dec, 12:31 AM PKT
+# News Hub report - Tue 22 Dec, 06:47 AM PKT
 
 ## Collection
-- New items this run: 148 | items in rolling pool: 148
-- Unique story clusters: 125 (duplicates merged: 23)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
-- Items per outlet: Geo News 26, The Express Tribune 13, Al Jazeera 9, ProPakistani 9, TechJuice 8, Pakistan Today 8, samaa tv 7, Dawn Latest 7, Engadget 7, Profit by Pakistan Today 7, TechCrunch 6, Dawn 4
+- New items this run: 145 | items in rolling pool: 214
+- Unique story clusters: 195 (duplicates merged: 19)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
+- Items per outlet: Dawn 61, The Express Tribune 22, Al Jazeera 10, Geo News 7, Engadget 6, The News International 3, BBC Health 3, Jang Urdu 2, The Verge 2, GSMArena 2, BBC Business 2, BBC World 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja Shorts: WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM, PROVINCES & JOURNALISM CRISIS | https://www.youtube.com/watch?v=eqI2OQvE8Xs
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,30 +24,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 103/120 | empty: 3 | failed: 14 | malformed/partial: 14
-- Trusted publisher desks with at least one healthy source: 8/10
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Jang Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: The News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: ARY News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express News Urdu | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Rights and Accountability Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Provincial Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Europe Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: South Asia Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Balochistan Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News, Dunya News TV
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 15 items
+### Bilawal, Achakzai call for renewed political dialogue to address national crises  [NORMAL]
+- Poster: ملکی بحرانوں سے نکلنے کے لیے سیاسی مذاکرات ناگزیر ہیں، بلاول اور اچکزئی / Political dialogue essential to steer country out of crises: Bilawal, Achakzai | category politics
+- Alternative headline: Bilawal and Achakzai stress political consultation to steer country out of crises
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises
+- Supporting coverage: Dawn Pakistan, Pakistan Today, Dawn
+- Keywords: political dialogue, Bilawal Bhutto, Mahmood Khan Achakzai, Parliament House, electoral reforms, TTAP | hashtags: #BilawalBhutto #MahmoodKhanAchakzai #PoliticalDialogue #PakistanPolitics #Dawn
+- Scheduled: Tue 22 Dec, 06:47 AM PKT
+- Caption:
+```
+PPP Chairman Bilawal Bhutto-Zardari and opposition leader Mahmood Khan Achakzai have stressed the urgent need for renewed political dialogue.
+
+PPP Chairman Bilawal Bhutto-Zardari and National Assembly Opposition Leader Mahmood Khan Achakzai met at Parliament House to call for renewed political dialogue. They discussed parliamentary affairs, terrorism, electoral reforms, and proposed seeking input from PTI founder Imran Khan.
+
+چیئرمین پیپلز پارٹی بلاول بھutto زرداری اور قومی اسمبلی میں اپوزیشن لیڈر محمود خان اچکزئی نے پارلیمنٹ ہاؤس میں ملاقات کے دوران ملک کو بحرانوں سے نکالنے کے لیے سیاسی مذاکرات کی ضرورت پر زور دیا۔ انہوں نے انتخابی اصلاحات اور دیگر امور پر تبادلہ خیال کیا۔
+
+First reported by Dawn Pakistan
+
+#BilawalBhutto #MahmoodKhanAchakzai #PoliticalDialogue #PakistanPolitics #Dawn
+```
+
+### Pakistan and Oman seek to expand economic ties and cooperation  [NORMAL]
+- Poster: پاکستان اور عمان کے درمیان معاشی تعلقات بڑھانے پر اتفاق / Pakistan and Oman agree to expand economic ties | category other
+- Alternative headline: Pakistan and Oman agree to deepen strategic and economic collaboration
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5
+- Supporting coverage: Profit by Pakistan Today, Dawn
+- Keywords: economic ties, Pakistan, Oman, bilateral cooperation, trade | hashtags: #Pakistan #Oman #EconomicTies #BilateralRelations #Dawn
+- Scheduled: Tue 22 Dec, 06:57 AM PKT
+- Caption:
+```
+Pakistan and Oman have expressed a mutual commitment to expand economic ties and enhance bilateral cooperation.
+
+Pakistan and Oman are actively seeking to expand their economic ties and strengthen bilateral cooperation across various sectors to foster mutual growth and development, according to recent reports.
+
+پاکستان اور عمان نے باہمی ترقی اور تعاون کو فروغ دینے کے لیے مختلف شعبوں میں اپنے معاشی تعلقات کو وسعت دینے اور دوطرفہ تعاون کو مضبوط بنانے پر اتفاق کیا ہے۔
+
+First reported by Dawn
+
+#Pakistan #Oman #EconomicTies #BilateralRelations #Dawn
+```
+
+### Israeli shells hit UN warehouse in Gaza, killing three people  [NORMAL]
+- Poster: غزہ میں یو این گودام پر اسرائیلی گولہ باری، تین افراد جاں بحق / Three killed as Israeli shells hit UN warehouse in Gaza | category us_politics
+- Alternative headline: Gaza civil defence reports three killed as Israeli shells strike UN aid centre
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052840/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2052840/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says
+- Supporting coverage: Dawn Latest, The Express Tribune, The Express Tribune
+- Keywords: Gaza UN warehouse strike, Israeli shells, UNRWA, Gaza civil defence, Donald Trump, casualties | hashtags: #Gaza #UNRWA #Israel #Palestine #Dawn
+- Scheduled: Tue 22 Dec, 07:07 AM PKT
+- Caption:
+```
+Three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza.
+
+Gaza authorities reported that three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people. UNRWA confirmed two shells struck a distribution centre in eastern Gaza City. The strikes occurred ahead of a meeting between Israel's new leader and US President Donald Trump.
+
+غزہ کے حکام کے مطابق اسرائیلی گولہ باری سے بے گھر افراد کو پناہ دینے والے یو این کے امدادی مرکز پر حملے میں ایک بچے سمیت تین افراد جاں بحق ہو گئے۔ اقوام متحدہ کی ایجنسی اونروا نے تصدیق کی ہے کہ مشرقی غزہ شہر میں اس کے مرکز پر گولے گرے۔
+
+First reported by Dawn Latest
+
+#Gaza #UNRWA #Israel #Palestine #Dawn
+```
+
+### Karachi World Book Fair 2026 concludes successfully  [NORMAL]
+- Poster: کراچی ورلڈ بک فیئر 2026 اختتام پذیر ہو گیا / Karachi World Book Fair 2026 concludes | category other
+- Alternative headline: Annual Karachi World Book Fair wraps up its latest edition
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5
+- Supporting coverage: Dawn
+- Keywords: Karachi World Book Fair, book fair, Karachi, literature, reading culture | hashtags: #KarachiBookFair #BookFair2026 #Karachi #ReadingCulture #Dawn
+- Scheduled: Tue 22 Dec, 07:17 AM PKT
+- Caption:
+```
+The Karachi World Book Fair 2026 has officially concluded following days of literary activities and public participation.
+
+The Karachi World Book Fair 2026 has concluded, marking the end of another successful event celebrating books, literature, and reading culture with participation from publishers, authors, and book lovers in the city.
+
+کراچی ورلڈ بک فیئر 2026 اختتام پذیر ہو گیا ہے، جس نے شہر میں کتابوں، ادب اور قارئین کے فروغ کے لیے منعقدہ اس کامیاب میلے کا اختتام کیا جس میں ناشرین، مصنفین اور شائقین نے بڑی تعداد میں شرکت کی۔
+
+First reported by Dawn
+
+#KarachiBookFair #BookFair2026 #Karachi #ReadingCulture #Dawn
+```
+
+### Bilawal directs Sindh government to establish finance commission  [NORMAL]
+- Poster: بلاول بھutto کی سندھ حکومت کو مالیاتی کمیشن تشکیل دینے کی ہدایت / Bilawal directs Sindh govt to form finance commission | category politics
+- Alternative headline: Sindh government instructed by Bilawal to form finance commission
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5
+- Supporting coverage: Dawn
+- Keywords: finance commission, Bilawal Bhutto, Sindh government, financial distribution | hashtags: #BilawalBhutto #SindhGovt #FinanceCommission #PakistanPolitics #Dawn
+- Scheduled: Tue 22 Dec, 07:27 AM PKT
+- Caption:
+```
+PPP Chairman Bilawal Bhutto-Zardari has directed the Sindh government to constitute a finance commission.
+
+PPP Chairman Bilawal Bhutto-Zardari has instructed the Sindh provincial government to move forward with the formation of a finance commission to streamline financial resource distribution and administrative matters in the province.
+
+چیئرمین پیپلز پارٹی بلاول بھutto زرداری نے سندھ حکومت کو صوبے میں مالیاتی وسائل کی تقسیم اور انتظامی امور کو بہتر بنانے کے لیے مالیاتی کمیشن تشکیل دینے کی ہدایت کی ہے۔
+
+First reported by Dawn
+
+#BilawalBhutto #SindhGovt #FinanceCommission #PakistanPolitics #Dawn
+```
+
+### Lahore police finalise comprehensive security plan for Christmas  [NORMAL]
+- Poster: لاہور پولیس نے کرسمس کے لیے سیکیورٹی پلان حتمی شکل دے دی / Lahore police finalise Christmas security plan | category other
+- Alternative headline: Christmas security arrangements finalized by Lahore police
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5
+- Supporting coverage: Dawn
+- Keywords: Christmas security plan, Lahore police, security arrangements, Christmas | hashtags: #LahorePolice #Christmas2026 #SecurityPlan #Lahore #Dawn
+- Scheduled: Tue 22 Dec, 07:37 AM PKT
+- Caption:
+```
+Lahore police have finalized a comprehensive security plan to ensure safety during Christmas celebrations.
+
+Lahore police have finalized security arrangements for Christmas, outlining deployment strategies and safety protocols to protect churches, public gatherings, and minority communities throughout the city during the festive season.
+
+لاہور پولیس نے کرسمس کے تہوار کے دوران گرجا گھروں، عوامی اجتماعات اور اقلیتی برادری کی سیکیورٹی کو یقینی بنانے کے لیے ایک جامع سیکیورٹی پلان کو حتمی شکل دے دی ہے۔
+
+First reported by Dawn
+
+#LahorePolice #Christmas2026 #SecurityPlan #Lahore #Dawn
+```
+
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -199,22 +330,24 @@
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
 - [queued] promo | [YouTube] SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SH | Mon 21 Dec, 02:47 PM PKT
 - [queued] promo | [YouTube] WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM,  | Tue 22 Dec, 12:31 AM PKT
+- [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
+- [queued] normal | Pakistan and Oman seek to expand economic ties and cooperation | Tue 22 Dec, 06:57 AM PKT
+- [queued] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
+- [queued] normal | Karachi World Book Fair 2026 concludes successfully | Tue 22 Dec, 07:17 AM PKT
+- [queued] normal | Bilawal directs Sindh government to establish finance commission | Tue 22 Dec, 07:27 AM PKT
+- [queued] normal | Lahore police finalise comprehensive security plan for Christmas | Tue 22 Dec, 07:37 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | NEW PROVINCES DEADLOCK'.
+- Published 'Bilawal, Achakzai call for renewed political dialogue to address national crises'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 231 | output tokens: 77
-- Errors: 7
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 3 | prompt tokens: 7479 | output tokens: 3444
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=6.11067
+    "message": "This model is currently experiencing high demand. Spikes i

@@ -297231,7 +297231,1147 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a15d9c28004784f0b23422c3",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-21T18:22:14+00:00",
+      "last_update": "2026-12-22T01:05:32+00:00",
+      "event": "Pakistan, Oman seek to expand economic ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "economic",
+        "expand",
+        "oman",
+        "pakistan",
+        "seek",
+        "ties"
+      ],
+      "source_excerpt": "Pakistan, Oman seek to expand economic ties Dawn",
+      "sources": [
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZYbmlhS09hRzlSVFN6M1lKTDFEVkNCLVFhWmhRSTBjVHB5NzJ4d3F5bFlIVXplbEZVOGZQYlpOLW82akc3aF8yRUdXY0ZCZk9hdlM2WFNRNE9EMk52aU1YNVl5Y3hKT2JaN3dNemdjQzFDcWlaNzFrZ09YVHJjUFdPNWJqOXFEMlVFblFidkN6TW1UTHNFNjRGRDl4V2ZRYlVERlU5MEZiZi1tRVpDVFlNMV9JWTFJakc2VHJxTzF0ejE1WDNQeg?oc=5",
+          "published_at": "2026-12-21T18:22:14+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5",
+          "published_at": "2026-12-22T01:05:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "57c7ffd8e71a6df230cde46f",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-21T18:15:17+00:00",
+      "last_update": "2026-12-22T00:42:29+00:00",
+      "event": "Bilawal, Achakzai call for political dialogue, stress greater engagement essential to steer country out of crises",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "achakzai",
+        "among",
+        "and",
+        "assembly",
+        "bhutto",
+        "bilawal",
+        "call",
+        "called",
+        "chairman",
+        "consultation",
+        "country",
+        "crises",
+        "dialogue",
+        "engagement",
+        "essential",
+        "for",
+        "greater",
+        "islamabad",
+        "its",
+        "khan",
+        "leader",
+        "mahmood",
+        "monday",
+        "national",
+        "opposition",
+        "out",
+        "parliamentary",
+        "parties",
+        "political",
+        "ppp",
+        "renewed",
+        "steer",
+        "stress",
+        "stressing",
+        "that",
+        "the",
+        "were",
+        "zardari"
+      ],
+      "source_excerpt": "ISLAMABAD: PPP Chairman Bilawal Bhutto-Zardari and Opposition Leader in the National Assembly Mahmood Khan Achakzai on Monday called for renewed political dialogue among parliamentary parties, stressing that greater engagement and consultation were essential to steer the country out of its crises. A",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises",
+          "published_at": "2026-12-21T18:15:17+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUU2a0JTVktRVUZRNHFBbURRdVhycjVmRVJHLUZiV3RJRE1HU2ZjcTM5aTlYcV9oVWpHLXh5WDU4dmJuaWg3U3Jqdl95ejdOTEotWEJMbWp2am92YTJhb1Vya0dsWHMwWDdYU2NuY3lQNDM2U2RqVW1aQS13NVllcXVjelZCMHlmeWMzQUFyeERaWkZLWEJZbDJmNkN2eVRCVlFlS0ZTUDYzWUp2OENXTzFoUmdqYnlGTUVoYzNtbEYycm0wanBN?oc=5",
+          "published_at": "2026-12-21T18:23:12+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFBGdkRTWEZsclI1VFNWQk13OEpheG9JREp5cTZHcnRRemdvSXZ2YmR6bUt2N3Q2d3hxY0c2S3plNW5ER25wbnh5SF9ibDljSTd5NmdGX3pnc2k2Nzg2UUU1eUNpOXU0Qm54MHM3Y3FjYmtQcS1pWkFrb3NwejNHQk12LU1yZWhsWGVoNjh0dw?oc=5",
+          "published_at": "2026-12-22T00:42:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises",
+        "publisher_url": "https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff55e0f815d11cbb36252a28",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:36+00:00",
+      "last_update": "2026-12-22T00:49:36+00:00",
+      "event": "Karachi World Book Fair 2026 concludes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "book",
+        "concludes",
+        "dawn",
+        "fair",
+        "karachi",
+        "world"
+      ],
+      "source_excerpt": "Karachi World Book Fair 2026 concludes Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5",
+          "published_at": "2026-12-22T00:49:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee9e01ea35408cc0203062f1",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:42+00:00",
+      "last_update": "2026-12-22T00:42:42+00:00",
+      "event": "Bilawal directs Sindh govt to form finance commission",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "commission",
+        "dawn",
+        "directs",
+        "finance",
+        "form",
+        "govt",
+        "sindh"
+      ],
+      "source_excerpt": "Bilawal directs Sindh govt to form finance commission Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5",
+          "published_at": "2026-12-22T00:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c5c6d4665b2d16b74644fcf",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:46+00:00",
+      "last_update": "2026-12-22T00:49:46+00:00",
+      "event": "Lahore police finalise Christmas security plan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "dawn",
+        "finalise",
+        "lahore",
+        "plan",
+        "police",
+        "security"
+      ],
+      "source_excerpt": "Lahore police finalise Christmas security plan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5",
+          "published_at": "2026-12-22T00:49:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05781d33b5a4e8eb0ef97e4c",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:43:17+00:00",
+      "last_update": "2026-12-22T00:43:17+00:00",
+      "event": "Mixed fortunes for Pakistan cueists as Asian 6-red begins",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asian",
+        "begins",
+        "cueists",
+        "dawn",
+        "for",
+        "fortunes",
+        "mixed",
+        "pakistan",
+        "red"
+      ],
+      "source_excerpt": "Mixed fortunes for Pakistan cueists as Asian 6-red begins Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYVFKajc0NENVcF80OHF0dmpXX3lHTkk4cW5BbFNleE84aUxkdGw4ZUFhN2daYWdFT3ZGY01MUzlkUlViRTV1X1pvWGh1bkY3elphMHlub3RldldhMnhFNGJOQV9GbUcxck5GOWZRSHowdGV1M3JfT3VyU1RTcHNoVXVnUzg3eEhEWFVEM1BkaWRtUi1MU0E?oc=5",
+          "published_at": "2026-12-22T00:43:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYVFKajc0NENVcF80OHF0dmpXX3lHTkk4cW5BbFNleE84aUxkdGw4ZUFhN2daYWdFT3ZGY01MUzlkUlViRTV1X1pvWGh1bkY3elphMHlub3RldldhMnhFNGJOQV9GbUcxck5GOWZRSHowdGV1M3JfT3VyU1RTcHNoVXVnUzg3eEhEWFVEM1BkaWRtUi1MU0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9e405acce151762c6e2f562",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:55+00:00",
+      "last_update": "2026-12-22T00:42:55+00:00",
+      "event": "Karachi-Malé direct shipping proposed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "direct",
+        "karachi",
+        "mal",
+        "proposed",
+        "shipping"
+      ],
+      "source_excerpt": "Karachi-Malé direct shipping proposed Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5",
+          "published_at": "2026-12-22T00:42:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6fe38b20ccc69ae7d06421b",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-21T23:48:45+00:00",
+      "last_update": "2026-12-21T23:48:45+00:00",
+      "event": "Pakistan slams Houthi attacks on Jazan port",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "express",
+        "houthi",
+        "jazan",
+        "pakistan",
+        "port",
+        "slams",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan slams Houthi attacks on Jazan port The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVVxWV9uMW5rT21qYV91YUUyWm1BVGdfQU0tUW5UcUxKeVRpRVF4R3NDZkpDR1RMckxjbDd1VWdXSTNYUTMxLS1hTVIzc1BwMm4tZk9XSm95NW9IcloyZUFiZjdpdnRqY0E3RFdQclRNal9jaGE5eGkxb3FPcTlzcl9lWWttV2_SAY8BQVVfeXFMT3NNQU14cDlMZjI1N3JhWnJPU08zWGZ1OFhkbndBQjktT2h1QTBWd0d0aXpNRGJXYkFwRllsV29CVmZWck9Ia1pBbm5BLVlseV95VUJqN1lsS1E5amxhZWgzSVlUWUE2MElOUzFmNmJYVk5oby1VNUxWX2dueU9EVXBmaWN6Q2FBcXJIalhJVkU?oc=5",
+          "published_at": "2026-12-21T23:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVVxWV9uMW5rT21qYV91YUUyWm1BVGdfQU0tUW5UcUxKeVRpRVF4R3NDZkpDR1RMckxjbDd1VWdXSTNYUTMxLS1hTVIzc1BwMm4tZk9XSm95NW9IcloyZUFiZjdpdnRqY0E3RFdQclRNal9jaGE5eGkxb3FPcTlzcl9lWWttV2_SAY8BQVVfeXFMT3NNQU14cDlMZjI1N3JhWnJPU08zWGZ1OFhkbndBQjktT2h1QTBWd0d0aXpNRGJXYkFwRllsV29CVmZWck9Ia1pBbm5BLVlseV95VUJqN1lsS1E5amxhZWgzSVlUWUE2MElOUzFmNmJYVk5oby1VNUxWX2dueU9EVXBmaWN6Q2FBcXJIalhJVkU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc8c294a0d12f50a88704ecc",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:33:45+00:00",
+      "last_update": "2026-12-22T00:33:45+00:00",
+      "event": "Pakistan and Oman vow deeper ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "deeper",
+        "express",
+        "oman",
+        "pakistan",
+        "the",
+        "ties",
+        "tribune",
+        "vow"
+      ],
+      "source_excerpt": "Pakistan and Oman vow deeper ties The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VdWtIZDJBTjJUYWtQVTNfVDFmR2F2TWZ6OHFCOUdYVTdGMFJITHJobWhRMG1hZXViQTEybGZhNlBjaGNIR0xUMG4yc2dmcERpOEE1QWhnNEktcjkzRzNZckRwWHNUcFJ4dzVObGM5d19oYWx2Z04zbjVB0gGCAUFVX3lxTE9QRHNqQXppNnpyblN1ZlhKQm8td2ZoSmZ1THdNUExFZG8wUnFzdmJ0MDhtME1IenVoQmxUX091bGV5TDJ4TTBlOHRKaW5GTDFZeFRVQnNIQkVnekdXMEVTWTdLZmJGZHhOUGtGRE8zZVFuYjJPbll5NmM4ekRMLWRPN1E?oc=5",
+          "published_at": "2026-12-22T00:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VdWtIZDJBTjJUYWtQVTNfVDFmR2F2TWZ6OHFCOUdYVTdGMFJITHJobWhRMG1hZXViQTEybGZhNlBjaGNIR0xUMG4yc2dmcERpOEE1QWhnNEktcjkzRzNZckRwWHNUcFJ4dzVObGM5d19oYWx2Z04zbjVB0gGCAUFVX3lxTE9QRHNqQXppNnpyblN1ZlhKQm8td2ZoSmZ1THdNUExFZG8wUnFzdmJ0MDhtME1IenVoQmxUX091bGV5TDJ4TTBlOHRKaW5GTDFZeFRVQnNIQkVnekdXMEVTWTdLZmJGZHhOUGtGRE8zZVFuYjJPbll5NmM4ekRMLWRPN1E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1d88089cf1704d26d875849f",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:43:17+00:00",
+      "last_update": "2026-12-22T00:43:17+00:00",
+      "event": "Hani, Tuba spin Pakistan women to maiden ODI series victory in West Indies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "hani",
+        "indies",
+        "maiden",
+        "odi",
+        "pakistan",
+        "series",
+        "spin",
+        "tuba",
+        "victory",
+        "west",
+        "women"
+      ],
+      "source_excerpt": "Hani, Tuba spin Pakistan women to maiden ODI series victory in West Indies Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUZHSjJVaWVHamwwVzRLTlFUdm9hN3hMeW5JNUpkSW5LT0dTN1h0OEg1OVlZbm5OaXdXUXc4Wjkza09MRkRZX05yT3IzQW13WVpVX1A5bXd1ZzhzTGRQUi1SaFV6bFJuU2l4Wllxci1HWWxrcG5XNFRmSmxDRnZia3o1cE9meVR1UXNaTXJUamttejh1WHkzQzhmZXdWUFJjdlJXM2ZCZjF2ZHc?oc=5",
+          "published_at": "2026-12-22T00:43:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUZHSjJVaWVHamwwVzRLTlFUdm9hN3hMeW5JNUpkSW5LT0dTN1h0OEg1OVlZbm5OaXdXUXc4Wjkza09MRkRZX05yT3IzQW13WVpVX1A5bXd1ZzhzTGRQUi1SaFV6bFJuU2l4Wllxci1HWWxrcG5XNFRmSmxDRnZia3o1cE9meVR1UXNaTXJUamttejh1WHkzQzhmZXdWUFJjdlJXM2ZCZjF2ZHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64ef525659af75a4d4afae5c",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T01:05:32+00:00",
+      "last_update": "2026-12-22T01:05:32+00:00",
+      "event": "Islamabad seeks preferential access to Chinese market",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "chinese",
+        "dawn",
+        "islamabad",
+        "market",
+        "preferential",
+        "seeks"
+      ],
+      "source_excerpt": "Islamabad seeks preferential access to Chinese market Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXZvNFBoQlJ4aFJtYjByUmc4SS1ZTjNRbzlTVjFPdVBRQlYteFRCcDRKUGFTeWNkWGJYVktuc0hmNVhZWHhlTzFHNFc2RG9nV3hHa2k5SkNSeXlsbDBaZnJ3TVNjOWFMVmxFZVBNY201Z0xjUkdEcVAzUjcxV09rcElSUkRYd1Q0ZGU0ZkhqUzc?oc=5",
+          "published_at": "2026-12-22T01:05:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXZvNFBoQlJ4aFJtYjByUmc4SS1ZTjNRbzlTVjFPdVBRQlYteFRCcDRKUGFTeWNkWGJYVktuc0hmNVhZWHhlTzFHNFc2RG9nV3hHa2k5SkNSeXlsbDBaZnJ3TVNjOWFMVmxFZVBNY201Z0xjUkdEcVAzUjcxV09rcElSUkRYd1Q0ZGU0ZkhqUzc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dd72b74c390eac49d373e45a",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:38:06+00:00",
+      "last_update": "2026-12-22T00:38:06+00:00",
+      "event": "'Exodus' of skilled Pakistanis alarms Senate",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alarms",
+        "exodus",
+        "express",
+        "pakistanis",
+        "senate",
+        "skilled",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "'Exodus' of skilled Pakistanis alarms Senate The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5",
+          "published_at": "2026-12-22T00:38:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e239ac3b3f565e08fd737fc",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-21T23:04:41+00:00",
+      "last_update": "2026-12-21T23:04:41+00:00",
+      "event": "PTI protests farmer exploitation in Punjab",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exploitation",
+        "express",
+        "farmer",
+        "protests",
+        "pti",
+        "punjab",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PTI protests farmer exploitation in Punjab The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlRMaGJEWENjQjBoNmNRbTEwX0Nra3hsLVl1MTlrUjc3dkJQeXhKQlYxTi1QY0E2NlljZFZOR1BHX19OdTRpVEdMZUVoaHZRaVZwak5HbXVxd1ktY1FEaXBQWWlIRXk2eFZyeU43OFk1ZTFjdG5EWEI2Snl6YWx1Y0VSLWxUUdIBjgFBVV95cUxOQmpaRnJRUDVMYlJjcjdKQkFYVl9lZ0tINHJXMEE2YjBWR2wxMkw1ZTYxYnRyY0t3THRBV0VUYW1oN3FYWU94UzVmOVNnZE1Obm5DOFZwQUFYMVBPUENJeS00RmVWa1dzZW1Wb3RTRmF0UWIySGU1X2RwMHJhT2xPdmdRVkZvYXN0MmFRUVhn?oc=5",
+          "published_at": "2026-12-21T23:04:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlRMaGJEWENjQjBoNmNRbTEwX0Nra3hsLVl1MTlrUjc3dkJQeXhKQlYxTi1QY0E2NlljZFZOR1BHX19OdTRpVEdMZUVoaHZRaVZwak5HbXVxd1ktY1FEaXBQWWlIRXk2eFZyeU43OFk1ZTFjdG5EWEI2Snl6YWx1Y0VSLWxUUdIBjgFBVV95cUxOQmpaRnJRUDVMYlJjcjdKQkFYVl9lZ0tINHJXMEE2YjBWR2wxMkw1ZTYxYnRyY0t3THRBV0VUYW1oN3FYWU94UzVmOVNnZE1Obm5DOFZwQUFYMVBPUENJeS00RmVWa1dzZW1Wb3RTRmF0UWIySGU1X2RwMHJhT2xPdmdRVkZvYXN0MmFRUVhn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d5861387a4cb3bd932d8b19",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T01:31:50+00:00",
+      "last_update": "2026-12-22T01:31:50+00:00",
+      "event": "2026's deadliest climate disasters: What happened across the world?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "across",
+        "climate",
+        "deadliest",
+        "disasters",
+        "happened",
+        "samaa",
+        "the",
+        "what",
+        "world"
+      ],
+      "source_excerpt": "2026's deadliest climate disasters: What happened across the world? samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSnNWbnF5QS00d1BoeXlBQkpidmFjZmZKRF9ndy0wd0swVC1zVjFlOXY4aUNtU3Jfb0dBSnFFaWZkOF9MbjNSN0FpU1pya0UyYXoyall4UHVvVXlZUjRfcUR4NmxISVhPMjRQOXdVWTNtVkkyWW1Tejd5Y3g2bWd3YlBKdGcwSy1CN3E4THc2ZWIwYnJydVp0dWVQcFJzdw?oc=5",
+          "published_at": "2026-12-22T01:31:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSnNWbnF5QS00d1BoeXlBQkpidmFjZmZKRF9ndy0wd0swVC1zVjFlOXY4aUNtU3Jfb0dBSnFFaWZkOF9MbjNSN0FpU1pya0UyYXoyall4UHVvVXlZUjRfcUR4NmxISVhPMjRQOXdVWTNtVkkyWW1Tejd5Y3g2bWd3YlBKdGcwSy1CN3E4THc2ZWIwYnJydVp0dWVQcFJzdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44649bc223544773ca657552",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:14+00:00",
+      "last_update": "2026-12-22T00:42:14+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Egypt, Syria unite",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "dawn",
+        "egypt",
+        "fifty",
+        "from",
+        "pages",
+        "past",
+        "syria",
+        "the",
+        "unite",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Egypt, Syria unite Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEJmeEhWbk1SanpPbmZrQV92MENiYU1vdWV4UmpjVU1FeXZNOFBYRy1tMWdJX3dnUFVsbVdyYVpuaUhZM0FXbXpjMmxENXNLUkVyS0FjblFZdTRSVDZUQWVvOEVZRElkZzJjT1BFTTIzbms3aVhoOXJIM2U2bU1NYWF0N2RBQVFGNldDc0pxbmEyczlpMkJQc0YxaE1VQzJYZlE?oc=5",
+          "published_at": "2026-12-22T00:42:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEJmeEhWbk1SanpPbmZrQV92MENiYU1vdWV4UmpjVU1FeXZNOFBYRy1tMWdJX3dnUFVsbVdyYVpuaUhZM0FXbXpjMmxENXNLUkVyS0FjblFZdTRSVDZUQWVvOEVZRElkZzJjT1BFTTIzbms3aVhoOXJIM2U2bU1NYWF0N2RBQVFGNldDc0pxbmEyczlpMkJQc0YxaE1VQzJYZlE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c21ed6f71f9d52f55c57b3d7",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:14+00:00",
+      "last_update": "2026-12-22T00:42:14+00:00",
+      "event": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: World Bank loan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1951",
+        "ago",
+        "bank",
+        "dawn",
+        "five",
+        "from",
+        "loan",
+        "pages",
+        "past",
+        "seventy",
+        "the",
+        "world",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: World Bank loan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXBycHRERXJ4cnl5aDhrS0FfNS1TNEg3akg4c2YySGV3d204UHJ1NDVSSm02bFRydkpfQU9Fc0FQRjFNdEVOd0JoUGVWU3ZJbXdQYXRHd1JSeDFLOE1PWGV0SGQ2Y0FfOXZtM0U2eXIybWowUDdxbm1FeWlsVk1uaDY4Q3RpcDlaYnVOSzlmdVZWT1dBTTRneF9obVZ3V3R3dUJqWFoyQ2w?oc=5",
+          "published_at": "2026-12-22T00:42:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXBycHRERXJ4cnl5aDhrS0FfNS1TNEg3akg4c2YySGV3d204UHJ1NDVSSm02bFRydkpfQU9Fc0FQRjFNdEVOd0JoUGVWU3ZJbXdQYXRHd1JSeDFLOE1PWGV0SGQ2Y0FfOXZtM0U2eXIybWowUDdxbm1FeWlsVk1uaDY4Q3RpcDlaYnVOSzlmdVZWT1dBTTRneF9obVZ3V3R3dUJqWFoyQ2w?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "660b823402a347a08edd5d82",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:46+00:00",
+      "last_update": "2026-12-22T00:49:46+00:00",
+      "event": "CM launches initiative for rural women",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "initiative",
+        "launches",
+        "rural",
+        "women"
+      ],
+      "source_excerpt": "CM launches initiative for rural women Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRVGEyMEFVX2FrY28zZmk1VjRlQ0FQQ1hqY1JxODVnanZCZldsajU1SENwTzg5ZDc0NFBmYjBPUzg2NXFpTFREdTNGd1JOVkZ1NHhKNDNRMHRnenpaRV9fY3NocDFLV2xITm1zWWRvN0NFUWlnd0ItdkJfTGo?oc=5",
+          "published_at": "2026-12-22T00:49:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRVGEyMEFVX2FrY28zZmk1VjRlQ0FQQ1hqY1JxODVnanZCZldsajU1SENwTzg5ZDc0NFBmYjBPUzg2NXFpTFREdTNGd1JOVkZ1NHhKNDNRMHRnenpaRV9fY3NocDFLV2xITm1zWWRvN0NFUWlnd0ItdkJfTGo?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "50b4cf692559150855ca3c5d",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:17+00:00",
+      "last_update": "2026-12-22T00:49:17+00:00",
+      "event": "RTA reduces transport fares",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fares",
+        "reduces",
+        "rta",
+        "transport"
+      ],
+      "source_excerpt": "RTA reduces transport fares Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80TlNESEVHdTlMQzFlTTJGQ3pwc2xOVDUwa19yS1FmdXduRGdvRWE4aE8yRHFzZ0J5TU56UlRESTBvSk5kWExJWlMwZEF5bE9XN0NFaWdYV3Byd1VlRnYya05vYVlRQmprTkpsS1Bn?oc=5",
+          "published_at": "2026-12-22T00:49:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80TlNESEVHdTlMQzFlTTJGQ3pwc2xOVDUwa19yS1FmdXduRGdvRWE4aE8yRHFzZ0J5TU56UlRESTBvSk5kWExJWlMwZEF5bE9XN0NFaWdYV3Byd1VlRnYya05vYVlRQmprTkpsS1Bn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4bdd21209da5d67df678dc05",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:55+00:00",
+      "last_update": "2026-12-22T00:42:55+00:00",
+      "event": "Perishables, LPG stuck at border",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "border",
+        "dawn",
+        "lpg",
+        "perishables",
+        "stuck"
+      ],
+      "source_excerpt": "Perishables, LPG stuck at border Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QaTdSZGxzTGVOZVFuQnhfNm5kUDBIdWJ0SlM1VGdaTU9GUXNvY2V6czg3ZUR1dS1QNFdmcmpOWTh1d0EzTkoyWC1lTFQzZzV4WUlKR1NKb2N5R0RJNXVFRDVmMGM3eTFLaTJRRXQwemdMcnM?oc=5",
+          "published_at": "2026-12-22T00:42:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QaTdSZGxzTGVOZVFuQnhfNm5kUDBIdWJ0SlM1VGdaTU9GUXNvY2V6czg3ZUR1dS1QNFdmcmpOWTh1d0EzTkoyWC1lTFQzZzV4WUlKR1NKb2N5R0RJNXVFRDVmMGM3eTFLaTJRRXQwemdMcnM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a11710160bf0baed7276ab2",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:56+00:00",
+      "last_update": "2026-12-22T00:49:56+00:00",
+      "event": "Two terrorists killed in Lakki operation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "killed",
+        "lakki",
+        "operation",
+        "terrorists",
+        "two"
+      ],
+      "source_excerpt": "Two terrorists killed in Lakki operation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nelp2STZEWUI3eEcyZUR1WDl6UFIzVGdqWXFsckpaaUpTTGFRenp4ZU1LbVhtUUVOWHFQVjdTUExKUjQyaDlRNmo1S3RjaEFNQU1JdENCY3g1dXhMMGxodnNNbzN6RHZQNkxWU2VQSW11bGFYYUpzTHRxQUc2aGc?oc=5",
+          "published_at": "2026-12-22T00:49:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nelp2STZEWUI3eEcyZUR1WDl6UFIzVGdqWXFsckpaaUpTTGFRenp4ZU1LbVhtUUVOWHFQVjdTUExKUjQyaDlRNmo1S3RjaEFNQU1JdENCY3g1dXhMMGxodnNNbzN6RHZQNkxWU2VQSW11bGFYYUpzTHRxQUc2aGc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca6b49dd85eda16f5be3696f",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:36+00:00",
+      "last_update": "2026-12-22T00:49:36+00:00",
+      "event": "Ex-policeman kills daughter over free-will marriage, divorce",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "daughter",
+        "dawn",
+        "divorce",
+        "free",
+        "kills",
+        "marriage",
+        "over",
+        "policeman",
+        "will"
+      ],
+      "source_excerpt": "Ex-policeman kills daughter over free-will marriage, divorce Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGoyT3U1Ukh4VklaSjJQUlZiNEhMNVJKOTZRblFuR1JBc010MHVzSER5dHFxRml6R2x2UG1YMUZtVVB2Z0tzWll1blBOYVZDVUNMTUFLU0Y1RU5LTEMzaEdOeURDUDkwQVVEVDUtS1ctUVBXYU9pbmV5RnZnQVBBWVMtWjA3Qkl1ZEFKbmJJRnN2RnRPODZ3RQ?oc=5",
+          "published_at": "2026-12-22T00:49:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGoyT3U1Ukh4VklaSjJQUlZiNEhMNVJKOTZRblFuR1JBc010MHVzSER5dHFxRml6R2x2UG1YMUZtVVB2Z0tzWll1blBOYVZDVUNMTUFLU0Y1RU5LTEMzaEdOeURDUDkwQVVEVDUtS1ctUVBXYU9pbmV5RnZnQVBBWVMtWjA3Qkl1ZEFKbmJJRnN2RnRPODZ3RQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f8083c6a989b34b455737d7",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:49:36+00:00",
+      "last_update": "2026-12-22T00:49:36+00:00",
+      "event": "Quaid’s 150th birth anniversary concert draws thousands",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "anniversary",
+        "birth",
+        "concert",
+        "dawn",
+        "draws",
+        "quaid",
+        "thousands"
+      ],
+      "source_excerpt": "Quaid’s 150th birth anniversary concert draws thousands Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5",
+          "published_at": "2026-12-22T00:49:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "393b916c7b9ca97b9ac1a69f",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:55+00:00",
+      "last_update": "2026-12-22T00:42:55+00:00",
+      "event": "Used small cars defy market uncertainty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cars",
+        "dawn",
+        "defy",
+        "market",
+        "small",
+        "uncertainty",
+        "used"
+      ],
+      "source_excerpt": "Used small cars defy market uncertainty Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LcXhpY0x6bjQzS1RYWW5kWkFCOEVva2FOQTRiYmxqZEJTMEdsNDNaMkpfNUxZTUZ3cHQweG9EbEFTM1NuRGFCM2lOc0FWM2VUZGJSVy03WVJ5UjVSeFpVdXRqSlpEOU1sS1BqcERHZW1YS0F4d19qZktLWXFpQQ?oc=5",
+          "published_at": "2026-12-22T00:42:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LcXhpY0x6bjQzS1RYWW5kWkFCOEVva2FOQTRiYmxqZEJTMEdsNDNaMkpfNUxZTUZ3cHQweG9EbEFTM1NuRGFCM2lOc0FWM2VUZGJSVy03WVJ5UjVSeFpVdXRqSlpEOU1sS1BqcERHZW1YS0F4d19qZktLWXFpQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "191a2a30c1e98f41263a719d",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:42+00:00",
+      "last_update": "2026-12-22T00:42:42+00:00",
+      "event": "Austerity measures extended till mid-March",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "austerity",
+        "dawn",
+        "extended",
+        "march",
+        "measures",
+        "mid",
+        "till"
+      ],
+      "source_excerpt": "Austerity measures extended till mid-March Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2E0eC1ja1lSb2ZEMV9IMXlmMW5GVTV0UURyNTlCUUpycHhmM2FVZENoQVRRM3lzTTBtMmY5bGpKZmhad2k5QzYwN0lNYUV5OWVTV2RDX1hjMVEycm1pb1MtTkhjYXJGQmROMVRaS0djdzdtaWpsV0NNTnQ1M2Y2eHVB?oc=5",
+          "published_at": "2026-12-22T00:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2E0eC1ja1lSb2ZEMV9IMXlmMW5GVTV0UURyNTlCUUpycHhmM2FVZENoQVRRM3lzTTBtMmY5bGpKZmhad2k5QzYwN0lNYUV5OWVTV2RDX1hjMVEycm1pb1MtTkhjYXJGQmROMVRaS0djdzdtaWpsV0NNTnQ1M2Y2eHVB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5e06ba9f611f0fd2623ad69",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:55+00:00",
+      "last_update": "2026-12-22T00:42:55+00:00",
+      "event": "JazzSure debuts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "debuts",
+        "jazzsure"
+      ],
+      "source_excerpt": "JazzSure debuts Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzeDBvelZQT0FuMzgyVnlGVlJnRjYyMXd4MEJ3S1o4ZjJBZHdGMTJZOXEyX1NWUXZxWnV0dHBoQW1VR3c1NkJOWElPWTRxbm52eGhkXy1sbXg5RG80Q2c?oc=5",
+          "published_at": "2026-12-22T00:42:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzeDBvelZQT0FuMzgyVnlGVlJnRjYyMXd4MEJ3S1o4ZjJBZHdGMTJZOXEyX1NWUXZxWnV0dHBoQW1VR3c1NkJOWElPWTRxbm52eGhkXy1sbXg5RG80Q2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "125dbf451f3cbf54ebf4581b",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:14+00:00",
+      "last_update": "2026-12-22T00:42:14+00:00",
+      "event": "Preserving legacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "legacy",
+        "preserving"
+      ],
+      "source_excerpt": "Preserving legacy Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nREpFeWNVaDhib2IxTDFvTXhPTzE5U213M3RWemFwUjIxSENzWWRudy1tYWpRYjhsSXFMbzhHNzJfU1lVdjFvZTJlNFFNbjh3WTdXSnJJTFVleGlMX3R1QQ?oc=5",
+          "published_at": "2026-12-22T00:42:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nREpFeWNVaDhib2IxTDFvTXhPTzE5U213M3RWemFwUjIxSENzWWRudy1tYWpRYjhsSXFMbzhHNzJfU1lVdjFvZTJlNFFNbjh3WTdXSnJJTFVleGlMX3R1QQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e02a10c8b93a007f806106b3",
+      "remembered_at": "2026-12-22T01:47:29.713911+00:00",
+      "event_date": "2026-12-22T00:42:42+00:00",
+      "last_update": "2026-12-22T00:42:42+00:00",
+      "event": "AJK to provide assistance to farmers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "assistance",
+        "dawn",
+        "farmers",
+        "provide"
+      ],
+      "source_excerpt": "AJK to provide assistance to farmers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95TzhVU1FFQmJHVlVlWHZMVkJRMmpuU1hoSEhaZ1dFQWZnQ2dZUXFnZ3FWcEpHaGFaRGpxQ2QxWW0ycEM2OUlONzdHMjhzb3NNNGxUVDRqQTZmQ3dSQjJ4dFFwYjRUWWpKVXg1eUJLamtubGNjajFUOVdn?oc=5",
+          "published_at": "2026-12-22T00:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95TzhVU1FFQmJHVlVlWHZMVkJRMmpuU1hoSEhaZ1dFQWZnQ2dZUXFnZ3FWcEpHaGFaRGpxQ2QxWW0ycEM2OUlONzdHMjhzb3NNNGxUVDRqQTZmQ3dSQjJ4dFFwYjRUWWpKVXg1eUJLamtubGNjajFUOVdn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-21T19:31:46.799871+00:00"
+  "updated_at": "2026-12-22T01:47:29.713911+00:00"
 }
