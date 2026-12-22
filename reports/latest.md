@@ -1,15 +1,16 @@
-# News Hub report - Tue 22 Dec, 01:00 PM PKT
+# News Hub report - Tue 22 Dec, 08:41 PM PKT
 
 ## Collection
-- New items this run: 175 | items in rolling pool: 265
-- Unique story clusters: 229 (duplicates merged: 36)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 3
-- Items per outlet: ARY News 22, Geo News 15, TechJuice 15, Profit by Pakistan Today 13, Dawn Pakistan 12, samaa tv 10, Investify 10, ProPakistani 8, Al Jazeera 7, Dawn 7, Dawn Latest 6, The Current 6
+- New items this run: 197 | items in rolling pool: 208
+- Unique story clusters: 177 (duplicates merged: 31)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 3
+- Items per outlet: Geo News 28, The Express Tribune 17, Al Jazeera 15, Dawn 11, TechJuice 11, ProPakistani 10, samaa tv 9, Dawn Latest 8, Dawn Pakistan 7, Jang Urdu 7, The Verge 7, Engadget 7
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM, DG ISPR UNDER PRESSURE & SUGAR MILL?? | https://www.youtube.com/watch?v=hEp13yVraNw
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO LAL & NAWAZ SHARIF’S SILENCE | https://www.youtube.com/watch?v=I955K3sfAYg
+- Adeel Raja Shorts: SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPEECH EXPOSED | https://www.youtube.com/watch?v=nZMpQxDlI0k
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,163 +26,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 96/120 | empty: 3 | failed: 21 | malformed/partial: 21
 - Trusted publisher desks with at least one healthy source: 9/10
+- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: BOL News | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Political Crisis Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Security Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Government Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Elections Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Nadra launches dedicated UAN helpline to assist overseas Pakistanis  [NORMAL]
-- Poster: اوورسیز پاکستانیوں کے لیے نادرا کا نیا یو اے این ہیلپ لائن کا اجرا / Nadra launches dedicated UAN helpline for overseas Pakistanis | category politics
-- Alternative headline: Overseas Pakistanis get new helpline with quadrupled support agents
+### Pakistan and Oman reaffirm commitment to regional peace and mediation efforts  [NORMAL]
+- Poster: پاکستان اور عمان کا علاقائی کشیدگی کے خاتمے اور ثالثی کی کوششیں جاری رکھنے پر اتفاق / Pakistan and Oman vow to continue regional mediation | category politics
+- Alternative headline: PM Shehbaz and Sultan Haitham vow to continue peaceful dispute resolution
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis
-- Supporting coverage: Dawn Pakistan, Dawn, TechJuice
-- Keywords: Nadra helpline, overseas Pakistanis, Mohsin Naqvi, UAN helpline, PakID app, Nadra | hashtags: #Nadra #OverseasPakistanis #MohsinNaqvi #Pakistan #Helpline
-- Scheduled: Tue 22 Dec, 01:00 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict
+- Supporting coverage: Investify, Dawn Pakistan
+- Keywords: Pakistan Oman relations, Shehbaz Sharif, Sultan Haitham, mediation, Strait of Hormuz, foreign policy | hashtags: #Pakistan #Oman #ForeignPolicy #Diplomacy #ShehbazSharif
+- Scheduled: Tue 22 Dec, 08:41 PM PKT
 - Caption:
 ```
-Interior Minister Mohsin Naqvi announced that Nadra has introduced a dedicated UAN helpline and quadrupled service agents to facilitate overseas Pakistanis.
+Concluding his official visit to Oman, Prime Minister Shehbaz Sharif and Sultan Haitham bin Tariq reaffirmed joint commitments to regional peace.
 
-Interior Minister Mohsin Naqvi announced that Nadra has launched a dedicated UAN helpline (111-092-786) and quadrupled its service agents to assist overseas Pakistanis. Complaints can also be lodged via email, the online portal, and the PakID app.
+Pakistan and Oman have expressed deep concern over ongoing regional conflicts during Prime Minister Shehbaz Sharif's official visit. In a joint statement with Sultan Haitham bin Tariq, both nations reaffirmed their commitment to peaceful dispute resolution and acknowledged their mediation roles in maintaining maritime security through the Strait of Hormuz.
 
-وفاقی وزیر داخلہ محسن نقوی نے اعلان کیا ہے کہ نادرا نے اوورسیز پاکستانیوں کی سہولت کے لیے ایک مخصوص یو اے این ہیلپ لائن اور عملے میں چار گنا اضافہ کر دیا ہے۔ شکایات ای میل اور پاک آئی ڈی ایپ کے ذریعے بھی درج کی جا سکتی ہیں۔
-
-First reported by Dawn Pakistan; also reported by TechJuice.
-
-#Nadra #OverseasPakistanis #MohsinNaqvi #Pakistan #Helpline
-```
-
-### Foreign exchange rates and commodity price updates in Pakistan  [NORMAL]
-- Poster: پاکستان میں غیر ملکی کرنسی اور اشیائے ضروریہ کی آج کی قیمتیں / Foreign exchange and commodity price updates in Pakistan | category economy
-- Alternative headline: Today's paper: Foreign exchange, gold, silver, and fuel prices
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5
-- Supporting coverage: The Express Tribune, Profit by Pakistan Today, Profit by Pakistan Today, TechJuice, Profit by Pakistan Today, TechJuice
-- Keywords: exchange rates Pakistan, gold price Pakistan, petrol price, Express Tribune, currency rates | hashtags: #ExchangeRate #GoldPrice #PetrolPrice #Pakistan #Business
-- Scheduled: Tue 22 Dec, 01:10 PM PKT
-- Caption:
-```
-Check the latest updates on foreign exchange rates, gold, silver, and petroleum prices in Pakistan for today.
-
-Daily newspaper updates provide the latest foreign exchange rates, gold and silver prices, and petroleum product price updates across Pakistan.
-
-روزنامہ اخبارات کے مطابق پاکستان میں غیر ملکی کرنسی کے نرخ، سونا، چاندی اور پیٹرولیم مصنوعات کی قیمتوں کے تازہ ترین اعداد و شمار جاری کر دیے گئے ہیں۔
-
-First reported by The Express Tribune; also reported by Profit by Pakistan Today and TechJuice.
-
-#ExchangeRate #GoldPrice #PetrolPrice #Pakistan #Business
-```
-
-### Pakistan proposes direct shipping service to Maldives, targeting trade  [NORMAL]
-- Poster: پاکستان نے مالدیپ کے لیے براہ راست بحری جہاز سروس کی تجویز دے دی / Pakistan proposes direct shipping service to Maldives | category economy
-- Alternative headline: Karachi-Malé direct shipping proposed to boost bilateral trade
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5
-- Supporting coverage: Dawn, ProPakistani, Investify
-- Keywords: Karachi-Malé shipping, Pakistan Maldives trade, direct shipping, Karachi port, Maldives | hashtags: #Pakistan #Maldives #Shipping #Karachi #Trade
-- Scheduled: Tue 22 Dec, 01:20 PM PKT
-- Caption:
-```
-Pakistan has proposed a direct shipping service between Karachi and Malé with an eye on expanding bilateral trade.
-
-Pakistan has proposed a direct shipping service connecting Karachi and Malé, aiming to boost economic ties and achieve a bilateral trade target of $200 million with the Maldives.
-
-پاکستان نے کراچی اور مالے کے درمیان براہ راست بحری جہاز سروس شروع کرنے کی تجویز دی ہے جس کا مقصد دوطرفہ تجارت کو فروغ دینا اور 200 ملین ڈالر کا ہدف حاصل کرنا ہے۔
-
-First reported by Dawn; also reported by ProPakistani.
-
-#Pakistan #Maldives #Shipping #Karachi #Trade
-```
-
-### Lahore police arrest officer after Naseebo Lal sings in station  [NORMAL]
-- Poster: نصیبو لعل کی تھانے میں گیت گانے کی ویڈیو وائرل، پولیس اہلکار گرفتار / Police officer arrested after Naseebo Lal sings in police station | category crime
-- Alternative headline: Police officer arrested over viral video of Naseebo Lal singing
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5
-- Supporting coverage: samaa tv, The Current, ARY News
-- Keywords: Naseebo Lal viral video, Lahore police, police officer arrested, Samaa TV, police station | hashtags: #NaseeboLal #LahorePolice #ViralVideo #Lahore #Pakistan
-- Scheduled: Tue 22 Dec, 01:30 PM PKT
-- Caption:
-```
-Lahore police have arrested an officer following the viral circulation of a video showing singer Naseebo Lal performing inside a police station.
-
-Lahore police arrested an officer after a video of singer Naseebo Lal singing inside a local police station went viral on social media, prompting disciplinary action.
-
-لاہور پولیس نے ایک اہلکار کو حراست میں لے لیا ہے جب گلوکارہ نصیبو لعل کی تھانے کے اندر گانا گانے کی ویڈیو سوشل میڈیا پر وائرل ہو گئی تھی۔
-
-First reported by Samaa TV; also reported by The Current and ARY News.
-
-#NaseeboLal #LahorePolice #ViralVideo #Lahore #Pakistan
-```
-
-### Quaid’s 150th birth anniversary concert draws thousands in Karachi  [NORMAL]
-- Poster: قائد اعظم کے 150 ویں یوم پیدائش کی مناسبت سے کراچی میں شاندار کانسرٹ / Concert in Karachi draws thousands for Quaid's 150th birth anniversary | category other
-- Alternative headline: Thousands attend Karachi concert marking Quaid's 150th birth anniversary
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Quaid birth anniversary concert, Karachi concert, Quaid-e-Azam, 150th birth anniversary, Dawn | hashtags: #QuaidAzam #Karachi #BirthAnniversary #Pakistan #Concert
-- Scheduled: Tue 22 Dec, 01:40 PM PKT
-- Caption:
-```
-A grand concert held in Karachi to mark Quaid-e-Azam’s 150th birth anniversary drew thousands of citizens.
-
-Thousands of citizens gathered in Karachi to attend a special concert organized to celebrate the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah.
-
-قائد اعظم محمد علی جناح کے 150 ویں یوم پیدائش کی خوشی میں کراچی میں منعقدہ ایک خصوصی کانسرٹ میں ہزاروں شہریوں نے شرکت کی۔
+وزیر اعظم شہباز شریف کے دورہ عمان کے دوران پاکستان اور عمان نے علاقائی تنازعات پر گہری تشویش کا اظہار کیا ہے۔ دونوں رہنماؤں نے پرامن مذاکرات اور آبنائے ہرمز میں بحری سلامتی کے لیے ثالثی کی کوششیں جاری رکھنے کے عزم کا اعادہ کیا۔
 
 First reported by Dawn.
 
-#QuaidAzam #Karachi #BirthAnniversary #Pakistan #Concert
+#Pakistan #Oman #ForeignPolicy #Diplomacy #ShehbazSharif
 ```
 
-### Pakistan condemns Houthi drone and missile attack on Saudi Jazan Port  [NORMAL]
-- Poster: پاکستان کی سعودی عرب کی جازان بندرگاہ پر حوثی حملے کی شدید مذمت / Pakistan condemns Houthi attack on Saudi Arabia's Jazan Port | category world
-- Alternative headline: Islamabad strongly condemns Houthi attack on Saudi Arabia's Jazan port
+### Pentagon chief Hegseth summoned to testify on Iran war in January  [NORMAL]
+- Poster: پینٹاگون کے سربراہ ہیگسیٹھ کو جنوری میں ایران کے معاملے پر طلب کر لیا گیا / Pentagon chief Hegseth called to testify on Iran in January | category world
+- Alternative headline: US defense chief Hegseth called to testify before Senate over Iran
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5
-- Supporting coverage: 92newshd.tv, samaa tv
-- Keywords: Pakistan condemns Houthi attack, Jazan port, Saudi Arabia, Foreign Office, Houthi attack | hashtags: #Pakistan #SaudiArabia #HouthiAttack #JazanPort #ForeignOffice
-- Scheduled: Tue 22 Dec, 01:50 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5
+- Supporting coverage: Dawn, Daily Sabah, MS NOW, The Guardian, ClashReport
+- Keywords: Pete Hegseth, Pentagon, Iran war, US Senate, testimony, defense chief | hashtags: #Pentagon #PeteHegseth #Iran #USPolitics #Senate
+- Scheduled: Tue 22 Dec, 08:51 PM PKT
 - Caption:
 ```
-Pakistan has strongly condemned the Houthi attack targeting Saudi Arabia's Jazan port, reaffirming solidarity with the Kingdom.
+US lawmakers have summoned Pentagon chief Pete Hegseth to testify before the Senate regarding the handling of the Iran conflict.
 
-The Foreign Office of Pakistan issued a strong condemnation of the Houthi attack on Saudi Arabia's Jazan port, reiterating full support for Saudi security and territorial integrity.
+Pentagon chief Pete Hegseth has been called to testify before the Senate in January regarding the handling of the Iran war. Lawmakers are pressing for congressional oversight and accountability concerning military decisions and ongoing tensions in the region.
 
-ترجمان دفتر خارجہ کے مطابق پاکستان نے سعودی عرب کی جازان بندرگاہ پر حوثی حملے کی شدید مذمت کرتے ہوئے مملکت کی سلامتی اور خودمختاری کے ساتھ غیر متزلزل عزم کا اعادہ کیا ہے۔
+پینٹاگون کے سربراہ پیٹ ہیگسیٹھ کو جنوری میں سینیٹ کے سامنے پیش ہو کر ایران کے تنازع سے نمٹنے کے امور پر گواہی دینے کے لیے طلب کر لیا گیا ہے۔
 
-First reported by Samaa TV; also reported by 92 News HD and Dawn.
+First reported by Dawn.
 
-#Pakistan #SaudiArabia #HouthiAttack #JazanPort #ForeignOffice
+#Pentagon #PeteHegseth #Iran #USPolitics #Senate
 ```
 
-- Indian outlets blocked this run: 6 items
+### Iran warns attack that killed nationals in Iraq will not go unanswered  [NORMAL]
+- Poster: عراق میں ایرانی شہریوں کی ہلاکت کا بھرپور جواب دیا جائے گا: ایران / Attack in Iraq will not go unanswered: Iran | category security
+- Alternative headline: Tehran vows strong response following fatal strike on Iranians in Iraq
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered
+- Supporting coverage: Reuters, ARY News
+- Keywords: Iran Iraq attack, Mohammad Mokhber, Kataib Hezbollah, Quds Force, US strike, retaliation | hashtags: #Iran #Iraq #MiddleEast #Security #US
+- Scheduled: Tue 22 Dec, 09:01 PM PKT
+- Caption:
+```
+An adviser to Iran's Supreme Leader stated that a lethal drone strike in Iraq targeting Iranian nationals will face retaliation.
+
+An adviser to Iran's Supreme Leader, Mohammad Mokhber, stated that a recent attack killing Iranian nationals and regional militia commanders in Iraq will not go unanswered. Iran has blamed the United States for the strike, which regional officials identified as targeting members of the Revolutionary Guards and Kataib Hezbollah.
+
+ایران کے سپریم لیڈر کے مشیر محمد مخبر نے کہا ہے کہ عراق میں ایرانی شہریوں اور ملیشیا کمانڈروں کو نشانہ بنانے والے حملے کا جواب دیا جائے گا۔ ایران نے اس حملے کا الزام امریکہ پر عائد کیا ہے۔
+
+First reported by ARY News.
+
+#Iran #Iraq #MiddleEast #Security #US
+```
+
+### El Nino weather phenomenon expected to peak in January, UN warns  [NORMAL]
+- Poster: النینو کا اثر جنوری میں اپنے عروج پر پہنچے گا: اقوام متحدہ / El Nino to peak in January: UN | category weather
+- Alternative headline: UN reports El Nino will reach its peak intensity in January
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5
+- Supporting coverage: Dawn, Dawn Latest, The Express Tribune
+- Keywords: El Nino, UN, weather, climate, January peak, global weather | hashtags: #ElNino #Weather #ClimateChange #UN #Environment
+- Scheduled: Tue 22 Dec, 09:11 PM PKT
+- Caption:
+```
+The United Nations has issued an update stating that the El Nino weather pattern is set to peak in January before remaining strong.
+
+The United Nations has announced that the El Nino weather phenomenon is expected to reach its peak intensity in January and maintain its strength thereafter. Weather experts continue to monitor its global implications on climate patterns and temperatures.
+
+اقوام متحدہ نے اعلان کیا ہے کہ النینو کا موسمیاتی رجحان جنوری میں اپنی بلند ترین سطح پر پہنچ جائے گا اور اس کے بعد بھی طاقتور رہے گا۔
+
+First reported by Dawn.
+
+#ElNino #Weather #ClimateChange #UN #Environment
+```
+
+### Steve Smith signs lucrative three-year deal with Multan Sultans  [NORMAL]
+- Poster: سٹیو اسمتھ نے ملتان سلطانز کے ساتھ تین سالہ معاہدہ کر لیا / Steve Smith signs three-year deal with Multan Sultans | category sports
+- Alternative headline: Australian star Steve Smith joins Multan Sultans on multi-year agreement
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5
+- Supporting coverage: Dawn, Geo News, Geo News, Dawn Latest
+- Keywords: Steve Smith, Multan Sultans, PSL, cricket, signing, Australia | hashtags: #SteveSmith #MultanSultans #PSL #Cricket #PakistanCricket
+- Scheduled: Tue 22 Dec, 09:21 PM PKT
+- Caption:
+```
+Australian cricket star Steve Smith has committed to a three-year deal with the Multan Sultans franchise.
+
+Australian batsman Steve Smith has signed a three-year agreement with the Multan Sultans. The major signing marks a significant addition to the franchise squad for upcoming seasons of the tournament.
+
+آسٹریلوی کرکٹ اسٹار سٹیو اسمتھ نے ملتان سلطانز کے ساتھ تین سالہ معاہدے پر دستخط کر دیے ہیں۔
+
+First reported by Dawn.
+
+#SteveSmith #MultanSultans #PSL #Cricket #PakistanCricket
+```
+
+### Pakistan and Brunei agree to enhance cooperation against drug trafficking  [NORMAL]
+- Poster: پاکستان اور برونائی کا منشیات کی اسمگلنگ کے خلاف تعاون بڑھانے پر اتفاق / Pakistan and Brunei agree to cooperate against drug trafficking | category security
+- Alternative headline: Pakistan, Brunei step up joint efforts to combat illicit drug trade
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Pakistan Brunei relations, drug trafficking, security cooperation, transnational crime, bilateral ties | hashtags: #Pakistan #Brunei #LawEnforcement #Security #BilateralTies
+- Scheduled: Tue 22 Dec, 09:31 PM PKT
+- Caption:
+```
+Pakistan and Brunei have reached a mutual agreement to deepen bilateral cooperation in combating transnational drug trafficking.
+
+Pakistan and Brunei have agreed to strengthen bilateral cooperation in the fight against drug trafficking. Both nations emphasized joint mechanisms and intelligence sharing to counter transnational crime and enhance regional security.
+
+پاکستان اور برونائی نے منشیات کی اسمگلنگ کے خلاف جنگ میں دوطرفہ تعاون کو مزید گہرا کرنے پر اتفاق کیا ہے۔ دونوں ممالک نے مشترکہ کوششوں پر زور دیا۔
+
+First reported by Dawn.
+
+#Pakistan #Brunei #LawEnforcement #Security #BilateralTies
+```
+
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -330,39 +342,31 @@ First reported by Samaa TV; also reported by 92 News HD and Dawn.
 - [published] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
 - [published] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
-- [queued] promo | [YouTube] SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SH | Mon 21 Dec, 02:47 PM PKT
 - [queued] promo | [YouTube] WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM,  | Tue 22 Dec, 12:31 AM PKT
 - [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
 - [published] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
-- [queued] normal | Karachi World Book Fair 2026 concludes successfully | Tue 22 Dec, 07:17 AM PKT
-- [queued] normal | Bilawal directs Sindh government to establish finance commission | Tue 22 Dec, 07:27 AM PKT
-- [queued] normal | Lahore police finalise comprehensive security plan for Christmas | Tue 22 Dec, 07:37 AM PKT
 - [queued] promo | [YouTube] BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM | Tue 22 Dec, 01:00 PM PKT
-- [queued] normal | Nadra launches dedicated UAN helpline to assist overseas Pakistanis | Tue 22 Dec, 01:00 PM PKT
-- [queued] normal | Foreign exchange rates and commodity price updates in Pakistan | Tue 22 Dec, 01:10 PM PKT
-- [queued] normal | Pakistan proposes direct shipping service to Maldives, targeting trade | Tue 22 Dec, 01:20 PM PKT
-- [queued] normal | Lahore police arrest officer after Naseebo Lal sings in station | Tue 22 Dec, 01:30 PM PKT
-- [queued] normal | Quaid’s 150th birth anniversary concert draws thousands in Karachi | Tue 22 Dec, 01:40 PM PKT
-- [queued] normal | Pakistan condemns Houthi drone and missile attack on Saudi Jazan Port | Tue 22 Dec, 01:50 PM PKT
+- [queued] promo | [YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO L | Tue 22 Dec, 08:41 PM PKT
+- [queued] promo | [YouTube] SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPE | Tue 22 Dec, 08:41 PM PKT
+- [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
+- [queued] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
+- [queued] normal | Iran warns attack that killed nationals in Iraq will not go unanswered | Tue 22 Dec, 09:01 PM PKT
+- [queued] normal | El Nino weather phenomenon expected to peak in January, UN warns | Tue 22 Dec, 09:11 PM PKT
+- [queued] normal | Steve Smith signs lucrative three-year deal with Multan Sultans | Tue 22 Dec, 09:21 PM PKT
+- [queued] normal | Pakistan and Brunei agree to enhance cooperation against drug traffick | Tue 22 Dec, 09:31 PM PKT
 
 ## Publishing this run
-- Published 'Israeli shells hit UN warehouse in Gaza, killing three people'.
+- Published 'Pakistan and Oman reaffirm commitment to regional peace and mediation efforts'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 8341 | output tokens: 4643
+- Calls: 7 | prompt tokens: 8912 | output tokens: 3508
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,

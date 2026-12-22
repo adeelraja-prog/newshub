@@ -299780,7 +299780,1593 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e186ec1101685262438671d",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:23:11+00:00",
+      "last_update": "2026-12-22T15:18:00+00:00",
+      "event": "Pentagon chief Hegseth called to testify on Iran in January",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "called",
+        "chief",
+        "dawn",
+        "hegseth",
+        "iran",
+        "january",
+        "pentagon",
+        "testify"
+      ],
+      "source_excerpt": "Pentagon chief Hegseth called to testify on Iran in January Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5",
+          "published_at": "2026-12-22T14:23:11+00:00"
+        },
+        {
+          "name": "Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWlESVpkdFpTLTVRR3lqX2lITjhQWXYwa21WTkhLRk1QX1Ffbmd1T1RwTGRXRzZxeEU5aEV3MzM4SXZmcWtTUVhxS2Y1WFhRS2ZodTFERlNZbFdxN1Y4NWM3SlNnaXdFbmNERVhmdmI5SktwWjM2X2hwRDhqOU4taXpvSmZoUUNFck93LVB6cWIzSXBNYTFKM0diV0k0N181NnZESnNxZlR4VDRoYlHSAbMBQVVfeXFMUG0xbTNvbV9KVTQzbFFlVmJDZU1pZUlMN21ESi12LUJhbjBUUXVDSTBBNkc1X1VLMGxGV2psQkpnOWs2RFNxd1NhZEsyeGJCOU1JMV9aMUhiMlRTWHp4WHQ3QlliV21IV3NuT2FwWkc1YnBKVWJ0Z1ZmZ1luTGw5NHZRZE1rcUtRM19wRzBCdEJBVnlFRVp1REdIMnBNMlZCbUNUQ0E0a0g3cThWMS1laVhCQWs?oc=5",
+          "published_at": "2026-12-22T14:28:00+00:00"
+        },
+        {
+          "name": "MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2tUa0VGMzlVUmlEZUltZVFoeE5rbHBOMEQweFBXSUhqT09IeFJYazh5eGJLMmJxcjcxemJOZnJpdDJ1NUZKazJ1NFBzUEZtM2NTTEczRmJVTm81VlRhMmU0QlhEQ0U3QVR4NlQxaTR0WGZQZ2tXYkxvSDFKQnRkazJOcHRiWDFneXpTS0JEX3YwbnVCWkhWaTF2SWF0WmdLQ3c2eUJDZmxnXzdyWWJENHp0Vk1ZcHFkbXRDS2NEWWprLU80UzdHUlFjdw?oc=5",
+          "published_at": "2026-12-22T14:46:30+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2RiUFhPMXRyMXFFVHFlVHRKdC1TcHdYNS0xeVByMGlsTWgyQzdJVko2ckNPaVJTWko2V3g0LXU0QUQyQzkyMTQtT2xRY2l3UlBURlFYMWhyNlZtUkotNHNXazBUZkgyX01KZFhyYjR6dzlMU1JrUmxfNXk5YWFXeDhRcWY1UzA?oc=5",
+          "published_at": "2026-12-22T14:51:00+00:00"
+        },
+        {
+          "name": "ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWJzbjRRcEYtc01YNlBKdU1UMWx4SXpXNnJmUDU5Nm45XzF2UUFPRnVhMjY4QURTV1FvMzFHck9ldGtuX0laZ3ZUel9Mb3VPS2VWem1iMV83NDNUMURseVd2VGt5WnBNNE1IazRyQ3BwcW56SUVCUDZUY29lUXVXQlJxUUdkYWk4YXdmQVBTY2JfaDlRMVNjbzlVYl9KUUJLTkxQUjktZ05NbDZVTnNFaTgtdmlSMjFKSGVGblVHVHJwbXNWQTV0Zg?oc=5",
+          "published_at": "2026-12-22T15:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb991fa8d43f7d3dc3621b2f",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:38:51+00:00",
+      "last_update": "2026-12-22T15:36:03+00:00",
+      "event": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "iran",
+        "iranians",
+        "iraq",
+        "killed",
+        "not",
+        "says",
+        "that",
+        "unanswered",
+        "will"
+      ],
+      "source_excerpt": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+          "published_at": "2026-12-22T14:38:51+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered",
+          "published_at": "2026-12-22T15:36:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered",
+        "publisher_url": "https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8065c07dc573e5a7f4934271",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T12:32:08+00:00",
+      "last_update": "2026-12-22T15:06:40+00:00",
+      "event": "El Nino to peak in January, then stay strong: UN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "january",
+        "nino",
+        "peak",
+        "stay",
+        "strong",
+        "then"
+      ],
+      "source_excerpt": "El Nino to peak in January, then stay strong: UN Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5",
+          "published_at": "2026-12-22T12:32:08+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053032/el-nino-to-peak-in-january-then-stay-strong-un",
+          "published_at": "2026-12-22T12:32:08+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPay04Sk9MekMwckRZb1lTVl8tZHRyX1RJLTJFcEwzdHFlb2gyei1mVEhqQ3RndzZ2NUZMalVZdVh1SjNwZDlPbmQyRDYxd2lXSXNZY2V3WHp5X3ZFaUI1elh6WE52S3VZS0E3QkNuLVFZaE93T3J4YmRsYzdlOHV3MWw4ZUpvMjkwUEc40gGTAUFVX3lxTE1oSGVXMmNuV0VsbXZWR1ZfSmFYb29fcjZCVjhUMjJwRXBNSTlJU0QzLU5CanJINDRSVzVLS01tQmlDSnc2NXdGYmRxQlp3cGFManhKLTdyMWxlckpCMkN0QkFCc2tjQWpLVXY4VWs2VzAzSnRxdWdJaFZCWG9oSGZOOU41alA1MnhwWWxJR0xmNXhRYw?oc=5",
+          "published_at": "2026-12-22T15:06:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8b4c748606ed179d2e115551",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T12:50:40+00:00",
+      "last_update": "2026-12-22T13:17:13+00:00",
+      "event": "Steve Smith signs three-year deal with Multan Sultans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "deal",
+        "multan",
+        "signs",
+        "smith",
+        "steve",
+        "sultans",
+        "three",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "Steve Smith signs three-year deal with Multan Sultans Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5",
+          "published_at": "2026-12-22T12:50:40+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696106-steve-smith-agrees-to-deal-with-multan-sultans-for-consecutive-three-years",
+          "published_at": "2026-12-22T12:51:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblJ3azdiZGxVYnhPbVFIWkx0RjJ2a0c3Ykk5cU9PQjhCU0ZRV0swZkNsTkVFNEctcml1RlltaG1wUnN3aTg3TzhjQnpkbDdyVndNam5CcjY4c1ljX0hNcjk4a2FMVzlWbnJFdDNEaUYyRWtSSnp1WEMzMndGYmdWYXROb3RNSGI2UWR1Vk45aU92LXozaTY4V1dQOEJXQzdQcXdVWFhwMUszZFU?oc=5",
+          "published_at": "2026-12-22T12:51:00+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053035/psl-2027-steve-smith-signs-three-year-deal-with-multan-sultans",
+          "published_at": "2026-12-22T13:17:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb9ae81c3cdb893dc6aa3087",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:45:16+00:00",
+      "last_update": "2026-12-22T13:45:16+00:00",
+      "event": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "agree",
+        "brunei",
+        "cooperation",
+        "dawn",
+        "deepen",
+        "drug",
+        "fight",
+        "pakistan",
+        "trafficking"
+      ],
+      "source_excerpt": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5",
+          "published_at": "2026-12-22T13:45:16+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+          "published_at": "2026-12-22T13:45:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0091b25b1855fb3b1521f0b9",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:12:01+00:00",
+      "last_update": "2026-12-22T15:26:44+00:00",
+      "event": "Historic Pakistan Oman Partnership! Massive Trade Developments | Shehbaz Sharif Major Announcements",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announcements",
+        "developments",
+        "dunya",
+        "historic",
+        "major",
+        "massive",
+        "news",
+        "oman",
+        "pakistan",
+        "partnership",
+        "sharif",
+        "shehbaz",
+        "trade"
+      ],
+      "source_excerpt": "Historic Pakistan Oman Partnership! Massive Trade Developments | Shehbaz Sharif Major Announcements Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSjhVQW9zYzdXd2ZmT0NYczhGUUl6MzBHT2VzdEo5OHJ4UERTZEt4dUFoWlFtX21ZMmxadkFXVXRLcFpVRFlyTC1HRWxIN1lNekh0Sk9XcUhBUk1QMzI0WjRfcXFGZnpqb2V1endGMXpGRVoyMDZKZ2ljdDJDR3dxWEo1c3ptbGFkOTZQczZGdVRhbWJtWml0Uk81VDhpQnBmaFdvbzBIV20yekRWcC10RTkyczVhOV92OGNDQmFNY2s4Z3VWYWNMTkRLMnk0Z1dEMWptMTI1ODlwQ1VGT1B2YmhrdjFTYXA4TW4w?oc=5",
+          "published_at": "2026-12-22T13:12:01+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWE1DQy1sbmxFR2tHZU9CS1BGMEh4TzJNNHpKMVR3WFdEeGN1T0RnVlB0QlJ4cVVGOVlDWGtKZFBHaHFaVjItUnhPTWRiaTFpdy13SmNfUkRVQTllcWgza3l1Rk5NdmFKbGdETXpRUTRKSVV5dWFULTFTeVdSUmJTVHZFNFZ0QQ?oc=5",
+          "published_at": "2026-12-22T15:26:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSjhVQW9zYzdXd2ZmT0NYczhGUUl6MzBHT2VzdEo5OHJ4UERTZEt4dUFoWlFtX21ZMmxadkFXVXRLcFpVRFlyTC1HRWxIN1lNekh0Sk9XcUhBUk1QMzI0WjRfcXFGZnpqb2V1endGMXpGRVoyMDZKZ2ljdDJDR3dxWEo1c3ptbGFkOTZQczZGdVRhbWJtWml0Uk81VDhpQnBmaFdvbzBIV20yekRWcC10RTkyczVhOV92OGNDQmFNY2s4Z3VWYWNMTkRLMnk0Z1dEMWptMTI1ODlwQ1VGT1B2YmhrdjFTYXA4TW4w?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ce297bb89d4dd6e045129461",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:55:17+00:00",
+      "last_update": "2026-12-22T15:33:34+00:00",
+      "event": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "and",
+        "commitment",
+        "concern",
+        "concluded",
+        "conflict",
+        "conflicts",
+        "continuing",
+        "countries",
+        "day",
+        "deep",
+        "disputes",
+        "efforts",
+        "expressed",
+        "his",
+        "issued",
+        "joint",
+        "mediation",
+        "minister",
+        "official",
+        "oman",
+        "ongoing",
+        "over",
+        "pakistan",
+        "peaceful",
+        "prime",
+        "reaffirm",
+        "reaffirmed",
+        "region",
+        "regional",
+        "settlement",
+        "sharif",
+        "shehbaz",
+        "statement",
+        "the",
+        "their",
+        "towards",
+        "tuesday",
+        "two"
+      ],
+      "source_excerpt": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a joint statement as Prime Minister Shehbaz Sharif concluded his two-day official v",
+      "sources": [
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTlhT0EzSkhLVW15cUlLNWstN1J6T0lUZWI4ZkJmOUhjNFpRUk9iRmpWbHJXX1dUUFJaRWY0UXpmbkRVR1BSaVhvVjctQmg3WHpDRk9ITHhPZUdYMDhmMzliUGlYeGE2RkNXSVJLYV9lQnBCNHdVUFdPbE1rMFRZd3pnd0RtdkxlLUdjZUUtdFBMRWFEMlhVQzNtYmVjQnkyWkRZcjdTYndfd2poN0pjV3hQU1FhWFBCME1LTzhCaFpqUTN6WnRUV0Z2bw?oc=5",
+          "published_at": "2026-12-22T14:55:17+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+          "published_at": "2026-12-22T15:33:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+        "publisher_url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f7426c8f93b0be15ffb0646",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:53:49+00:00",
+      "last_update": "2026-12-22T14:53:49+00:00",
+      "event": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "befriend",
+        "dawn",
+        "dwindling",
+        "eisenkot",
+        "israel",
+        "new",
+        "reverse",
+        "support",
+        "trump"
+      ],
+      "source_excerpt": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzV285dUdBMWhocE5SbFNrLXNMRnBOaW9fQWg1QlNQLU44Z3huX3JHQURiRmFQME9NYnR6cEZPQjJZNFFtd1dqVg?oc=5",
+          "published_at": "2026-12-22T14:53:49+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+          "published_at": "2026-12-22T14:53:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzV285dUdBMWhocE5SbFNrLXNMRnBOaW9fQWg1QlNQLU44Z3huX3JHQURiRmFQME9NYnR6cEZPQjJZNFFtd1dqVg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ae7650155eeaca1b1d0644e",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:54:00+00:00",
+      "last_update": "2026-12-22T14:35:00+00:00",
+      "event": "Taylor Swift gets major Oscar boost ahead of Travis Kelce game",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "ambitions",
+        "another",
+        "arrowhead",
+        "awards",
+        "before",
+        "boost",
+        "campaign",
+        "celebrate",
+        "cheering",
+        "game",
+        "gets",
+        "giving",
+        "has",
+        "have",
+        "her",
+        "kelce",
+        "major",
+        "may",
+        "oscar",
+        "picked",
+        "pop",
+        "reason",
+        "season",
+        "stadium",
+        "superstar",
+        "swift",
+        "taylor",
+        "the",
+        "travis",
+        "win"
+      ],
+      "source_excerpt": "Taylor Swift gets major Oscar boost ahead of Travis Kelce game Taylor Swift may have another reason to celebrate before cheering on Travis Kelce at Arrowhead Stadium. The pop superstar has picked up another major win in her Oscar campaign, giving her awards-season ambitions a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696122-taylor-swift-gets-major-oscar-boost-ahead-of-travis-kelce-game",
+          "published_at": "2026-12-22T13:54:00+00:00"
+        },
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaG1yQ1JiQ09fUy1Gajg2dlVveHIwUVRiNGFaUHlMUVdsMkh2TDJDYkpuWjBpSFdpX3ZIT2ZMcWRJYUNQUFBkVUs0LVlteE1pOUZrcUtrZ0RRMnB2WW16d1h4d1RoVDh0YUN1ai1BZmFaa25VeUY3ZzgzbHZpNGxLbGFsU0MxXzM2Y1NCR1hITGR3N09wTTFxMldraS3SAZwBQVVfeXFMTWhtckNSYkNPX1MtRmo4NnZVb3hyMFFUYjRhWlB5TFFXbDJIdkwyQ2JKblowaUhXaV92SE9mTHFkSWFDUFBQZFVLNC1ZbXhNaTlGa3FLa2dEUTJwdlltendYeHdUaFQ4dGFDdWotQWZhWmtuVXlGN2c4M2x2aTRsS2xhbFNDMV8zNmNTQkdYSExkdzdPcE0xcTJXa2kt?oc=5",
+          "published_at": "2026-12-22T14:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696122-taylor-swift-gets-major-oscar-boost-ahead-of-travis-kelce-game",
+        "publisher_url": "https://www.geo.tv/latest/696122-taylor-swift-gets-major-oscar-boost-ahead-of-travis-kelce-game",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7489b88f868e1637316e90e0",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T12:34:25+00:00",
+      "last_update": "2026-12-22T15:34:33+00:00",
+      "event": "Top military brass says 'immediate retribution' for Reko Diq attack carried out, vows all perpetrators will be 'accounted for'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accounted",
+        "all",
+        "attack",
+        "brass",
+        "carried",
+        "diq",
+        "express",
+        "for",
+        "immediate",
+        "military",
+        "out",
+        "perpetrators",
+        "reko",
+        "retribution",
+        "says",
+        "the",
+        "top",
+        "tribune",
+        "vows",
+        "will"
+      ],
+      "source_excerpt": "Top military brass says 'immediate retribution' for Reko Diq attack carried out, vows all perpetrators will be 'accounted for' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1RSUWJZZVQ1NkJJN3cyejFlcXlld0wzNnIzdVlKRmUtOHFBelBQUzVOZGdCa1N2ZHhjemJRMjF4My16aExaNnVDb2hOajk5SUE1bjFXdDMtamNBUlQ2NlpfaTIwWk1zNWVpV0hmcU9HMUZGakxuRl9FT2k0cjYyVmh6WXhaYXJEeFNtUDZ1YmlETkdONzg1elowemRKYkp3NFROR1NhaWx4RU5DVExGeGpB0gG6AUFVX3lxTE5wUmZUYmdYellLLTR4UVYxTnM4dUMyNkNOMWo0bmJSTXBRSWpaazRWMmFkS0RMUEFaaXZUNW41UDdTR1VKenpPMURWODc5YzZ6STM3X1lRS0EyWklmRnVqeVdULWstMFNyU0ZqRGRfNUpGLVVCOXdyQjRqcnE0Q1JVbXItZmRqNkZtVVNVdC1MWDJxODBjUG5zQ3ZxeThrazduM3NkZVI5bVZ0QkdsN2FzZldUangxWkVzQQ?oc=5",
+          "published_at": "2026-12-22T12:34:25+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass",
+          "published_at": "2026-12-22T15:34:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1RSUWJZZVQ1NkJJN3cyejFlcXlld0wzNnIzdVlKRmUtOHFBelBQUzVOZGdCa1N2ZHhjemJRMjF4My16aExaNnVDb2hOajk5SUE1bjFXdDMtamNBUlQ2NlpfaTIwWk1zNWVpV0hmcU9HMUZGakxuRl9FT2k0cjYyVmh6WXhaYXJEeFNtUDZ1YmlETkdONzg1elowemRKYkp3NFROR1NhaWx4RU5DVExGeGpB0gG6AUFVX3lxTE5wUmZUYmdYellLLTR4UVYxTnM4dUMyNkNOMWo0bmJSTXBRSWpaazRWMmFkS0RMUEFaaXZUNW41UDdTR1VKenpPMURWODc5YzZ6STM3X1lRS0EyWklmRnVqeVdULWstMFNyU0ZqRGRfNUpGLVVCOXdyQjRqcnE0Q1JVbXItZmRqNkZtVVNVdC1MWDJxODBjUG5zQ3ZxeThrazduM3NkZVI5bVZ0QkdsN2FzZldUangxWkVzQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3c6b2ff9376c2faee3710ece",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:16:38+00:00",
+      "last_update": "2026-12-22T14:45:00+00:00",
+      "event": "Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "beaten",
+        "beijing",
+        "breakthrough",
+        "burned",
+        "chinese",
+        "earth",
+        "exposed",
+        "fired",
+        "for",
+        "from",
+        "had",
+        "marked",
+        "marks",
+        "missile",
+        "moment",
+        "new",
+        "october",
+        "orbit",
+        "pentagon",
+        "race",
+        "reality",
+        "satellite",
+        "secretive",
+        "shiyan",
+        "space",
+        "sputnik",
+        "startling",
+        "test",
+        "the",
+        "though",
+        "troubling",
+        "unleashed",
+        "weapon",
+        "weaponise",
+        "when"
+      ],
+      "source_excerpt": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponise space and exposed a troubling reality for the Pentagon: Beijing had beaten the US to it. Though the missile, fired by the Shiyan-33 satellite, burned up in Earth’",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053040/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
+          "published_at": "2026-12-22T14:16:38+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696127-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
+          "published_at": "2026-12-22T14:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053040/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
+        "publisher_url": "https://www.dawn.com/news/2053040/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c4b687c1b6716ae3cf31b8d0",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:00:00+00:00",
+      "last_update": "2026-12-22T15:00:00+00:00",
+      "event": "Quetta win Super Over thriller",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "over",
+        "quetta",
+        "super",
+        "the",
+        "thriller",
+        "tribune",
+        "win"
+      ],
+      "source_excerpt": "Quetta win Super Over thriller The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWmZqWGVJRjVxWnQ3VERHZXVzeWptUHlGMUFkMjZsWEVNYUpERTRUTjFyZlp4ZGRUNEx6WHBIOFRpaWQ5Z2lScFhkSkYwQTByNjM1eWxyMzdvT01KWk5LNm9TMWkycTQ0TDNPc3VoaTQxYWtEV3fSAX5BVV95cUxQTWR4U2ExdWNOT28tNjhGWXpOcWVKekFweHlMTy0xUlZBVDduVUR0N1hsR1B5ZWlaeUJhRU8xdHVNVGdrUGF3Z09IQThwYy1nQzQtRmQyb2FBNl9jWENiSWRTTzZxU2UyRjV0OEFLVnNjYTUyRkVwazdqalE4Q2c?oc=5",
+          "published_at": "2026-12-22T15:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWmZqWGVJRjVxWnQ3VERHZXVzeWptUHlGMUFkMjZsWEVNYUpERTRUTjFyZlp4ZGRUNEx6WHBIOFRpaWQ5Z2lScFhkSkYwQTByNjM1eWxyMzdvT01KWk5LNm9TMWkycTQ0TDNPc3VoaTQxYWtEV3fSAX5BVV95cUxQTWR4U2ExdWNOT28tNjhGWXpOcWVKekFweHlMTy0xUlZBVDduVUR0N1hsR1B5ZWlaeUJhRU8xdHVNVGdrUGF3Z09IQThwYy1nQzQtRmQyb2FBNl9jWENiSWRTTzZxU2UyRjV0OEFLVnNjYTUyRkVwazdqalE4Q2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8dcfdf7b561270876af2aff1",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:28:40+00:00",
+      "last_update": "2026-12-22T15:28:40+00:00",
+      "event": "Senate panel orders end to wheat blockades, warns Punjab-KP dispute threatens Ramazan supplies",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agreed",
+        "and",
+        "being",
+        "between",
+        "blockades",
+        "committee",
+        "consignments",
+        "crisis",
+        "dispute",
+        "during",
+        "end",
+        "ensure",
+        "flour",
+        "food",
+        "free",
+        "inter",
+        "intercepted",
+        "islamabad",
+        "mills",
+        "movement",
+        "orders",
+        "panel",
+        "pro",
+        "provinces",
+        "punjab",
+        "raising",
+        "ramazan",
+        "risk",
+        "sealed",
+        "seized",
+        "senate",
+        "standing",
+        "supplies",
+        "that",
+        "the",
+        "threatens",
+        "trucks",
+        "tuesday",
+        "unanimously",
+        "warning",
+        "warns",
+        "were",
+        "wheat"
+      ],
+      "source_excerpt": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the risk of a food crisis during Ramazan. The Senate Standing Committee on Inter-Pro",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
+          "published_at": "2026-12-22T15:28:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
+        "publisher_url": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "052a2f8b6eb2d4c011ab7ed2",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:05:45+00:00",
+      "last_update": "2026-12-22T14:05:45+00:00",
+      "event": "Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "adding",
+        "and",
+        "asif",
+        "asserting",
+        "attack",
+        "available",
+        "both",
+        "country",
+        "defence",
+        "diplomatic",
+        "diq",
+        "either",
+        "expo",
+        "had",
+        "khawaja",
+        "military",
+        "minister",
+        "option",
+        "options",
+        "pakistan",
+        "position",
+        "reko",
+        "reserved",
+        "reserves",
+        "respond",
+        "right",
+        "said",
+        "says",
+        "strong",
+        "taking",
+        "terrorist",
+        "that",
+        "the",
+        "tuesday",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "Defence Minister Khawaja Asif on Tuesday said Pakistan reserved the right to respond to the terrorist attack on Reko Diq, adding that it had the option of taking either military or diplomatic action. Asserting that the country was in a “strong position”, the defence minister said the attack had expo",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+          "published_at": "2026-12-22T14:05:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+        "publisher_url": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fdc8b450f9c73d4dbc46a195",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:04:03+00:00",
+      "last_update": "2026-12-22T15:04:03+00:00",
+      "event": "Pakistan urges global community's role in Indus Waters Treaty's full implementation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "community",
+        "express",
+        "full",
+        "global",
+        "implementation",
+        "indus",
+        "pakistan",
+        "role",
+        "the",
+        "treaty",
+        "tribune",
+        "urges",
+        "waters"
+      ],
+      "source_excerpt": "Pakistan urges global community's role in Indus Waters Treaty's full implementation The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3hHVkQyMHg2RGo4OXlCcWhWYjJZeFAwZWJaUEgzYjFCTVAtQ2p1VFZMd280dEN6VVJkTmk3U0lQMjRVeTd3OUJiaGRkTTNFMEM4eFhlZW55TDJsWGhlRzhyRmhpNlhDcVM5YUJ6QjJldFVBV0h1YWNiSE04MFJZMk1JdHpJcXRwODEtbHlRSDNfeTdESkJlNjV2NUNEWUQwN3NjRTJ1clpTdzg0S2xzTVJUVnNTRG5RdXc?oc=5",
+          "published_at": "2026-12-22T15:04:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3hHVkQyMHg2RGo4OXlCcWhWYjJZeFAwZWJaUEgzYjFCTVAtQ2p1VFZMd280dEN6VVJkTmk3U0lQMjRVeTd3OUJiaGRkTTNFMEM4eFhlZW55TDJsWGhlRzhyRmhpNlhDcVM5YUJ6QjJldFVBV0h1YWNiSE04MFJZMk1JdHpJcXRwODEtbHlRSDNfeTdESkJlNjV2NUNEWUQwN3NjRTJ1clpTdzg0S2xzTVJUVnNTRG5RdXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f51a32d62a4a4958f2863eea",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:02:41+00:00",
+      "last_update": "2026-12-22T14:02:41+00:00",
+      "event": "Russia, Pakistan lay groundwork for breakthrough in ties, says envoy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breakthrough",
+        "envoy",
+        "express",
+        "for",
+        "groundwork",
+        "lay",
+        "pakistan",
+        "russia",
+        "says",
+        "the",
+        "ties",
+        "tribune"
+      ],
+      "source_excerpt": "Russia, Pakistan lay groundwork for breakthrough in ties, says envoy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0tCWll1ZVlsR3lhOUllY1A3QjRpZk83LWM5NUQxSW51SnBKb09fVTFscF82SWNiaDNncHBqQVI3dG9VTnlweHBNRF8tVkkyaXpGYkpvYkxlTk4xTW9MVGpicFdRNF9BblM0WUVhb29XaVBITFl4RVFSWW04SWFSWTcxN2ppYmpieUJQbk94Uld6ZVA4eTFST3pDcWFxZExXY0dmbkFB0gGuAUFVX3lxTE1lYXhmUGtobnU2eDQzcWpkYVZhOVIta1k2N1Z6RTNuSDNnMjNLZEUwVTd2WHh1eGRjZUhQTEFjZ1FaTEFObnlnYUhNUU9oejltaWJod2xqTzRVa1IwNkxHYm9KZ2p1V1dFMDJoNlZHSEVVRTRCc1Z6Z1Z2d3A4QkdPTG9tRlY0eXdBNmpjSUlMZzNxUjNseDVVbFp1eVR3QU9hc3F3bVJUNkNfVmNUZw?oc=5",
+          "published_at": "2026-12-22T14:02:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0tCWll1ZVlsR3lhOUllY1A3QjRpZk83LWM5NUQxSW51SnBKb09fVTFscF82SWNiaDNncHBqQVI3dG9VTnlweHBNRF8tVkkyaXpGYkpvYkxlTk4xTW9MVGpicFdRNF9BblM0WUVhb29XaVBITFl4RVFSWW04SWFSWTcxN2ppYmpieUJQbk94Uld6ZVA4eTFST3pDcWFxZExXY0dmbkFB0gGuAUFVX3lxTE1lYXhmUGtobnU2eDQzcWpkYVZhOVIta1k2N1Z6RTNuSDNnMjNLZEUwVTd2WHh1eGRjZUhQTEFjZ1FaTEFObnlnYUhNUU9oejltaWJod2xqTzRVa1IwNkxHYm9KZ2p1V1dFMDJoNlZHSEVVRTRCc1Z6Z1Z2d3A4QkdPTG9tRlY0eXdBNmpjSUlMZzNxUjNseDVVbFp1eVR3QU9hc3F3bVJUNkNfVmNUZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ecd474d5ca23db34fae73bb",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:23:39+00:00",
+      "last_update": "2026-12-22T15:23:39+00:00",
+      "event": "Pakistan pledges $10mln to UN rural development fund",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "10mln",
+        "development",
+        "fund",
+        "pakistan",
+        "pledges",
+        "rural",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan pledges $10mln to UN rural development fund samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1pOQmU2UlpLSERhUHQ2ZkZoM2dUSTRtOGlHb1B0eXpaaGhOLVc4QUoxc0JpdEpOUnUzeGM5cm1IN0NRRldlV2JCZGFCbVJaT2VRcW9lUFh4ZTNLaDg4VnlVZWgxVTZBXy1HcUJIdWpmaER6SFBLTThtX2hTWkdCXzJRUG93ODA2NHpr?oc=5",
+          "published_at": "2026-12-22T15:23:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1pOQmU2UlpLSERhUHQ2ZkZoM2dUSTRtOGlHb1B0eXpaaGhOLVc4QUoxc0JpdEpOUnUzeGM5cm1IN0NRRldlV2JCZGFCbVJaT2VRcW9lUFh4ZTNLaDg4VnlVZWgxVTZBXy1HcUJIdWpmaER6SFBLTThtX2hTWkdCXzJRUG93ODA2NHpr?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6cc7d1e0902a257ddf70fe9a",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:23:44+00:00",
+      "last_update": "2026-12-22T15:23:44+00:00",
+      "event": "Pakistan shine in white-ball format in 2026 despite T20 World Cup debacle",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "ball",
+        "cup",
+        "debacle",
+        "despite",
+        "format",
+        "pakistan",
+        "samaa",
+        "shine",
+        "t20",
+        "white",
+        "world"
+      ],
+      "source_excerpt": "Pakistan shine in white-ball format in 2026 despite T20 World Cup debacle samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXVVdzhoaE9sdERhc0w0UmpTTkxlMmQ5YTd2a0ZncWRuU0xUd0s3bFV2Rm1VREY4X0ZsQVFPNWpMbWlMU1ZPblFOQW9VQlBIS0tUSkhsRVdNZzBQeS1BaGZ5TUJ5MFh6bl9IUDVtajRFREpBVXVhNkVCR1dVMGUzaEY5aE1tamE2WXFLT2s5Z3E5c0FoU0U5a2ppSFpyS1RvVEVHSWtCN2w2RFN5LXpFcXNzOXJwNXFRc3pv?oc=5",
+          "published_at": "2026-12-22T15:23:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXVVdzhoaE9sdERhc0w0UmpTTkxlMmQ5YTd2a0ZncWRuU0xUd0s3bFV2Rm1VREY4X0ZsQVFPNWpMbWlMU1ZPblFOQW9VQlBIS0tUSkhsRVdNZzBQeS1BaGZ5TUJ5MFh6bl9IUDVtajRFREpBVXVhNkVCR1dVMGUzaEY5aE1tamE2WXFLT2s5Z3E5c0FoU0U5a2ppSFpyS1RvVEVHSWtCN2w2RFN5LXpFcXNzOXJwNXFRc3pv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0699eac73262dc12033a022c",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:23:41+00:00",
+      "last_update": "2026-12-22T15:23:41+00:00",
+      "event": "Is former heavyweight world champion Mike Tyson visiting Pakistan?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "champion",
+        "former",
+        "heavyweight",
+        "mike",
+        "pakistan",
+        "samaa",
+        "tyson",
+        "visiting",
+        "world"
+      ],
+      "source_excerpt": "Is former heavyweight world champion Mike Tyson visiting Pakistan? samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnh5YUp3T0hibHM4S0syckR1MC1FWEl0OG9BVWdyNFBPNmZGMGFSY2xEMnBwaGlSekFNTlNrdUN6eWstRVNzOFpVRlViWFR0Q3dYUFBRWDZyREJUWnFNMEdtXzc0VXFlUG5pT2h3MmZ3R1U5SU9ldm1udUFOdHZxdk1jNG5BazNhN3ZLVkxBeEJTNFBsZXF1cS1pZUgydw?oc=5",
+          "published_at": "2026-12-22T15:23:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnh5YUp3T0hibHM4S0syckR1MC1FWEl0OG9BVWdyNFBPNmZGMGFSY2xEMnBwaGlSekFNTlNrdUN6eWstRVNzOFpVRlViWFR0Q3dYUFBRWDZyREJUWnFNMEdtXzc0VXFlUG5pT2h3MmZ3R1U5SU9ldm1udUFOdHZxdk1jNG5BazNhN3ZLVkxBeEJTNFBsZXF1cS1pZUgydw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a5f83fb3c6527aff4b326f6",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:23:40+00:00",
+      "last_update": "2026-12-22T15:23:40+00:00",
+      "event": "After Babar, Sahibzada Farhan becomes 2nd Pakistani to bag 10 T20 centuries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2nd",
+        "after",
+        "babar",
+        "bag",
+        "becomes",
+        "centuries",
+        "farhan",
+        "pakistani",
+        "sahibzada",
+        "samaa",
+        "t20"
+      ],
+      "source_excerpt": "After Babar, Sahibzada Farhan becomes 2nd Pakistani to bag 10 T20 centuries samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWg4TktBUmZPNGJGQzRIOHR3Q3VGdGNuXzJCOTZkZUxzZ003VjlzUndkaWhFeE1yalRoM2JzX1k5OXE4MXJpRUpxQ0k1N19QRU1yMUlRX2lTWjVheG5zVHB5R1RKWFN1aWJsUGdJb25nMTJCV3hxZncyQTQ2eDY1WVpWV3o4S2YyWGVWSHhPUHpjZlpoR2R1RV9NZUphaEVqTXVIR09yNnpwQQ?oc=5",
+          "published_at": "2026-12-22T15:23:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWg4TktBUmZPNGJGQzRIOHR3Q3VGdGNuXzJCOTZkZUxzZ003VjlzUndkaWhFeE1yalRoM2JzX1k5OXE4MXJpRUpxQ0k1N19QRU1yMUlRX2lTWjVheG5zVHB5R1RKWFN1aWJsUGdJb25nMTJCV3hxZncyQTQ2eDY1WVpWV3o4S2YyWGVWSHhPUHpjZlpoR2R1RV9NZUphaEVqTXVIR09yNnpwQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "68dd86b8c4b6cb2651b6ab71",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:32:04+00:00",
+      "last_update": "2026-12-22T13:32:04+00:00",
+      "event": "Quaid e Azam Continued His Struggle to Stabilize Pakistan After Independence | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "azam",
+        "continued",
+        "dunya",
+        "his",
+        "independence",
+        "news",
+        "pakistan",
+        "quaid",
+        "stabilize",
+        "struggle"
+      ],
+      "source_excerpt": "Quaid e Azam Continued His Struggle to Stabilize Pakistan After Independence | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzZ4elVzX3FxWjRaNF9ZSTVZNzAxOFpjd3JzSDhQeXNCZVpLazlNdWJNcXBpNVVfamVHR0ptcG1TR29NMVlWWTdyVG5GbW0xWGRILU4wNzlaT2UzVTQwY08wbWx4LUo2OUU5QkFPZ2pscHhFRHlrUDRHWG5GSGE3eEZZT1h4RWVnZWdmVjl2NjhQOTlvZVNSdlN0LU5CeGpONlB4TWIySHA4aWJ0TlBpX0NjX3BISXd5dUFtZUV4QVR0ZHhzbFVtLW1PRUFnVVhnd2V5X2E5S3BySGF1REE?oc=5",
+          "published_at": "2026-12-22T13:32:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzZ4elVzX3FxWjRaNF9ZSTVZNzAxOFpjd3JzSDhQeXNCZVpLazlNdWJNcXBpNVVfamVHR0ptcG1TR29NMVlWWTdyVG5GbW0xWGRILU4wNzlaT2UzVTQwY08wbWx4LUo2OUU5QkFPZ2pscHhFRHlrUDRHWG5GSGE3eEZZT1h4RWVnZWdmVjl2NjhQOTlvZVNSdlN0LU5CeGpONlB4TWIySHA4aWJ0TlBpX0NjX3BISXd5dUFtZUV4QVR0ZHhzbFVtLW1PRUFnVVhnd2V5X2E5S3BySGF1REE?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36581f62722b64bebb17ef4f",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:18:00+00:00",
+      "last_update": "2026-12-22T13:25:27+00:00",
+      "event": "Beyond the summit: Putting Pakistani climbers on the mountaineering map",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "above",
+        "alpinist",
+        "already",
+        "and",
+        "away",
+        "beyond",
+        "broken",
+        "chunk",
+        "climbers",
+        "din",
+        "eight",
+        "french",
+        "fresh",
+        "from",
+        "had",
+        "him",
+        "ice",
+        "just",
+        "lay",
+        "long",
+        "map",
+        "mathieu",
+        "maynadier",
+        "metre",
+        "metres",
+        "mountaineering",
+        "mueez",
+        "onto",
+        "pakistani",
+        "piling",
+        "putting",
+        "slab",
+        "snow",
+        "spantik",
+        "steadily",
+        "stepping",
+        "stood",
+        "stopped",
+        "summit",
+        "the",
+        "them",
+        "twenty",
+        "walking",
+        "was",
+        "when",
+        "which",
+        "with"
+      ],
+      "source_excerpt": "Mueez Ud Din stood just twenty-eight metres from the summit of Spantik when he stopped walking. With him was French alpinist Mathieu Maynadier, and above them lay a slab of ice from which a metre-long chunk had already broken away. Fresh snow was steadily piling up on it. Stepping onto...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696083-beyond-the-summit-putting-pakistani-climbers-on-the-mountaineering-map",
+          "published_at": "2026-12-22T13:18:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVFOb2x1aHBQanp1S2U3SXlSdFZBY0NLdUdCRzhZSDFKOGN6cEhtdGZUa0UtU25nM1RHOWdSMmhJTzVSdU9fWjdjN2pTUF9IbTdqM2VfYUd5cmtwN1U1T1FBQnVXTjk3MXdsNFRYMFBlX3lnNFJSMFRMT3AzYWcwSTc4a0dtSmhpNmhiZ2ZkbUxXa1JHd3M1U21lTVhOZE80REJiUmp3?oc=5",
+          "published_at": "2026-12-22T13:25:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696083-beyond-the-summit-putting-pakistani-climbers-on-the-mountaineering-map",
+        "publisher_url": "https://www.geo.tv/latest/696083-beyond-the-summit-putting-pakistani-climbers-on-the-mountaineering-map",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9cc6e2ad0b5ee5404e3581ae",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:05:34+00:00",
+      "last_update": "2026-12-22T13:05:34+00:00",
+      "event": "Gohar demands Imran's release ahead of Shaukat Khanum hospital opening in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "demands",
+        "express",
+        "gohar",
+        "hospital",
+        "imran",
+        "karachi",
+        "khanum",
+        "opening",
+        "release",
+        "shaukat",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Gohar demands Imran's release ahead of Shaukat Khanum hospital opening in Karachi The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWw2ZjNPZkxZTFk0V25oZi1NbFFqbTNqQ1VLakg0YTYzNGZ5eWdveUhOU2N2bk1oM3FIbHFUWUdRRWg0WGVONkNMWGdEdDZDdHFGbE9oTDh1R01rX3dqRXBFUjhwdUJCQVlEMUFWMFF4azJrLU8zWGk4RkNMS3lsVUNfUzhCaHMxck8yM21xbjhGcXNzajYzeWV1NmZRM2dZUkpfRUNpN2l4WjgzQzNkSXFyTllfcno5?oc=5",
+          "published_at": "2026-12-22T13:05:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWw2ZjNPZkxZTFk0V25oZi1NbFFqbTNqQ1VLakg0YTYzNGZ5eWdveUhOU2N2bk1oM3FIbHFUWUdRRWg0WGVONkNMWGdEdDZDdHFGbE9oTDh1R01rX3dqRXBFUjhwdUJCQVlEMUFWMFF4azJrLU8zWGk4RkNMS3lsVUNfUzhCaHMxck8yM21xbjhGcXNzajYzeWV1NmZRM2dZUkpfRUNpN2l4WjgzQzNkSXFyTllfcno5?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e386eb00c796082ede0eeac",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:29:25+00:00",
+      "last_update": "2026-12-22T14:29:25+00:00",
+      "event": "SEE: Araghchi meets UN under-secretary general in Tehran",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "araghchi",
+        "dawn",
+        "general",
+        "meets",
+        "secretary",
+        "see",
+        "tehran",
+        "under"
+      ],
+      "source_excerpt": "SEE: Araghchi meets UN under-secretary general in Tehran Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2tiWGJxRV9lcWNmUGdmVHJKY0pRcHA0TzBSN0UzX1FkUDFycUp2VDJDNmdMaFJjWXBJX1YwblRsRWdWQmFTUV85YUFoZWNJTHd3WlVNSXZHUUw0TXJ5NlZxS3dGMHoycDkwbDhnZmFLRmpkU3B5SDh2RkxjWlIzMFh0SHY5REtpWjVwQjZZLWJDams?oc=5",
+          "published_at": "2026-12-22T14:29:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2tiWGJxRV9lcWNmUGdmVHJKY0pRcHA0TzBSN0UzX1FkUDFycUp2VDJDNmdMaFJjWXBJX1YwblRsRWdWQmFTUV85YUFoZWNJTHd3WlVNSXZHUUw0TXJ5NlZxS3dGMHoycDkwbDhnZmFLRmpkU3B5SDh2RkxjWlIzMFh0SHY5REtpWjVwQjZZLWJDams?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "efe89866f3d1480acc4a89a8",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:43:18+00:00",
+      "last_update": "2026-12-22T13:43:18+00:00",
+      "event": "Oil prices jump more than 3pc on escalating Middle East attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "3pc",
+        "attacks",
+        "dawn",
+        "east",
+        "escalating",
+        "jump",
+        "middle",
+        "more",
+        "oil",
+        "prices",
+        "than"
+      ],
+      "source_excerpt": "Oil prices jump more than 3pc on escalating Middle East attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbjZ5cklYTlgwOG1zUFhMUGZnV0hsdGdfWmRXS0ZqN3F5djd3QVJXMFVQcExKYTdRcjlWLTdoa0docDRDeklSZkNfQ1RjMjVXaHhDLVdPVzE2bmdMQ1oxMmVfaUpRZGN2eF8wVmhBSzlOVUw3MDEyMElabkppZUVGWkktYTFOcDNGLTZGUW9pRG1TVVJJNkg5Q2MtV1Iwdw?oc=5",
+          "published_at": "2026-12-22T13:43:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbjZ5cklYTlgwOG1zUFhMUGZnV0hsdGdfWmRXS0ZqN3F5djd3QVJXMFVQcExKYTdRcjlWLTdoa0docDRDeklSZkNfQ1RjMjVXaHhDLVdPVzE2bmdMQ1oxMmVfaUpRZGN2eF8wVmhBSzlOVUw3MDEyMElabkppZUVGWkktYTFOcDNGLTZGUW9pRG1TVVJJNkg5Q2MtV1Iwdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43bc04c5bc880bc9a61df8ac",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:51:00+00:00",
+      "last_update": "2026-12-22T14:51:00+00:00",
+      "event": "Disney bows to fans' demand over 'Avengers: Doomsday' post-credits scene",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avengers",
+        "bows",
+        "credits",
+        "demand",
+        "disney",
+        "doomsday",
+        "fans",
+        "international",
+        "news",
+        "over",
+        "post",
+        "scene",
+        "the"
+      ],
+      "source_excerpt": "Disney bows to fans' demand over 'Avengers: Doomsday' post-credits scene The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0pXZDkzSHNoT3BBRXEtVVRJQVJ5ejRqeGgzejBkQ2ZIMjJ1Sm9NZU9Wc2VjczE3eVJQYXZ2TlhpMUdEWElQR3VYVDkxU0lCM3pXUzAxQWNrcGllX3d1S1dieHB0ZHR2Nk5qSFN4SGo3aE5oWm9ZMjhTZTVQRFN1V2FGazVKOHVubWVNcEx1Y0FOQ1RFQ0pZU0U2QWVSRnBOZGJHTVNjWFpNN03SAasBQVVfeXFMTmtKV2Q5M0hzaE9wQUVxLVVUSUFSeXo0anhoM3owZENmSDIydUpvTWVPVnNlY3MxN3lSUGF2dk5YaTFHRFhJUEd1WFQ5MVNJQjN6V1MwMUFja3BpZV93dUtXYnhwdGR0djZOakhTeEhqN2hOaFpvWTI4U2U1UERTdVdhRms1Sjh1bm1lTXBMdWNBTkNURUNKWVNFNkFlUkZwTmRiR01TY1haTTdN?oc=5",
+          "published_at": "2026-12-22T14:51:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0pXZDkzSHNoT3BBRXEtVVRJQVJ5ejRqeGgzejBkQ2ZIMjJ1Sm9NZU9Wc2VjczE3eVJQYXZ2TlhpMUdEWElQR3VYVDkxU0lCM3pXUzAxQWNrcGllX3d1S1dieHB0ZHR2Nk5qSFN4SGo3aE5oWm9ZMjhTZTVQRFN1V2FGazVKOHVubWVNcEx1Y0FOQ1RFQ0pZU0U2QWVSRnBOZGJHTVNjWFpNN03SAasBQVVfeXFMTmtKV2Q5M0hzaE9wQUVxLVVUSUFSeXo0anhoM3owZENmSDIydUpvTWVPVnNlY3MxN3lSUGF2dk5YaTFHRFhJUEd1WFQ5MVNJQjN6V1MwMUFja3BpZV93dUtXYnhwdGR0djZOakhTeEhqN2hOaFpvWTI4U2U1UERTdVdhRms1Sjh1bm1lTXBMdWNBTkNURUNKWVNFNkFlUkZwTmRiR01TY1haTTdN?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "08992f7e9c83e88946ba211b",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T13:50:55+00:00",
+      "last_update": "2026-12-22T13:50:55+00:00",
+      "event": "Bilawal calls for stronger inter-party engagement, political consensus in talks with JUI-F",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "calls",
+        "consensus",
+        "engagement",
+        "express",
+        "for",
+        "inter",
+        "jui",
+        "party",
+        "political",
+        "stronger",
+        "talks",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "Bilawal calls for stronger inter-party engagement, political consensus in talks with JUI-F The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWXg1VmpTV0hOWG5tMHVLbHhINUZpTmV2alRKOHBYQi04RkZXcDVyZ2RQRXJNTDBTQkhUSERMWnNDQ2VVZ3RIcEtDVVN4bkp0aWtpMU5GU3pIcEZ4TDdkQUpIenJOV3hKQTJRdnZ0Mk1qZkY4bkk2ckZqaXRXVUVkanZvRk1MMTNpekg5S3pYeWY1TWlBQi1IODFjVkxiYk1Id3lDRmpLS2c0V3dBc2IyckJhOElLVHJ5Z0dkUWxnMDJZZ2Z6?oc=5",
+          "published_at": "2026-12-22T13:50:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWXg1VmpTV0hOWG5tMHVLbHhINUZpTmV2alRKOHBYQi04RkZXcDVyZ2RQRXJNTDBTQkhUSERMWnNDQ2VVZ3RIcEtDVVN4bkp0aWtpMU5GU3pIcEZ4TDdkQUpIenJOV3hKQTJRdnZ0Mk1qZkY4bkk2ckZqaXRXVUVkanZvRk1MMTNpekg5S3pYeWY1TWlBQi1IODFjVkxiYk1Id3lDRmpLS2c0V3dBc2IyckJhOElLVHJ5Z0dkUWxnMDJZZ2Z6?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b82699ca3e8689f95fb3e41",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:03:45+00:00",
+      "last_update": "2026-12-22T14:03:45+00:00",
+      "event": "Frankie Valli’s cause of death confirmed at 92",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cause",
+        "confirmed",
+        "death",
+        "express",
+        "frankie",
+        "the",
+        "tribune",
+        "valli"
+      ],
+      "source_excerpt": "Frankie Valli’s cause of death confirmed at 92 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzBrWG9ycUlmWlBzT3lEY2RBSE53dGpFMXUtY2dVbVNIaUNMNFh2N1NuTm9mMDRIQ0QyNFNuelMwVTZIR3lzSVlNc1pELUVKV01ONVNJV245dEtRVXA5ZGZ4NEtlb2dHU1IzRnN3bmJKMHl4RWQ5c1o5c1dsNDZubXFkajZpS3hJcnfSAZIBQVVfeXFMT2NlZ0NaY3JKVWJ6RkVFYmplU1JtdWd4bWFlb2hJS2xzUkF1OFlvMnladUFFdFgxZXpBai0tY0IyUzk5b3NPcEQxdGhUcVdoYXNuSHhGNDBYZl9DV1dzdjVvWUlSbS1WTmcwVUZHdEJTRUdUM1FOdnRyWHNpeVctc1pQSzI2WEQ4N1NDTXZjSkR4Smc?oc=5",
+          "published_at": "2026-12-22T14:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzBrWG9ycUlmWlBzT3lEY2RBSE53dGpFMXUtY2dVbVNIaUNMNFh2N1NuTm9mMDRIQ0QyNFNuelMwVTZIR3lzSVlNc1pELUVKV01ONVNJV245dEtRVXA5ZGZ4NEtlb2dHU1IzRnN3bmJKMHl4RWQ5c1o5c1dsNDZubXFkajZpS3hJcnfSAZIBQVVfeXFMT2NlZ0NaY3JKVWJ6RkVFYmplU1JtdWd4bWFlb2hJS2xzUkF1OFlvMnladUFFdFgxZXpBai0tY0IyUzk5b3NPcEQxdGhUcVdoYXNuSHhGNDBYZl9DV1dzdjVvWUlSbS1WTmcwVUZHdEJTRUdUM1FOdnRyWHNpeVctc1pQSzI2WEQ4N1NDTXZjSkR4Smc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3e94f329152012129be2d1b",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T15:05:01+00:00",
+      "last_update": "2026-12-22T15:05:01+00:00",
+      "event": "When can fans watch Robert Pattinson's 'Primetime' after its cinema release? HBO Max sets premiere date",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "can",
+        "cinema",
+        "date",
+        "express",
+        "fans",
+        "hbo",
+        "its",
+        "max",
+        "pattinson",
+        "premiere",
+        "primetime",
+        "release",
+        "robert",
+        "sets",
+        "the",
+        "tribune",
+        "watch",
+        "when"
+      ],
+      "source_excerpt": "When can fans watch Robert Pattinson's 'Primetime' after its cinema release? HBO Max sets premiere date The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWZRZENheWFpME1aWVlfNFJvZFExT2FlX0ExSVhVcnpSNG5Id1dSWjVsbDFEU3RiWDRtR0ZVdTQ2V2JaSEppZlFTTjZSZlA3RkxKYW1adEp1NUx1QzlaWWUxR1V3NHA3aFVXcmU3ekltb1RfSk14MlFTYkJoem44VW1kcmV6blNlSGQyVWpOVHFHSmlTb25tbncwajMySWVremoyeThZdmJ2aS1lcFF1MFkxT3AzOHh6aklWLUtoU1hycDlpN2fSAc4BQVVfeXFMTmxabHBOdDFyOFRZVWNwMkRDS25VcVJ5bVpwYXNZSjJkSmxlaWhWSVI1SUltWmlwVFRxYjZpeDIxX2NpdHhubDd2QXA0VFl6U2hBQlVOZ2VVUTl4cUZTLThGWTlSdW9WemxQay1NcEdvcVZwRE1qMUJfdVpTblhCd1U2OFhvYnNaVHI4S0dIUkdHVF9KQmtSWWE4NTJFY2ZrQU54dG1VcVlzUGtrZGFWU01laUZVRmpVdlB2RTVtYmtILWNibEZuTEpzM0NaVUE?oc=5",
+          "published_at": "2026-12-22T15:05:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWZRZENheWFpME1aWVlfNFJvZFExT2FlX0ExSVhVcnpSNG5Id1dSWjVsbDFEU3RiWDRtR0ZVdTQ2V2JaSEppZlFTTjZSZlA3RkxKYW1adEp1NUx1QzlaWWUxR1V3NHA3aFVXcmU3ekltb1RfSk14MlFTYkJoem44VW1kcmV6blNlSGQyVWpOVHFHSmlTb25tbncwajMySWVremoyeThZdmJ2aS1lcFF1MFkxT3AzOHh6aklWLUtoU1hycDlpN2fSAc4BQVVfeXFMTmxabHBOdDFyOFRZVWNwMkRDS25VcVJ5bVpwYXNZSjJkSmxlaWhWSVI1SUltWmlwVFRxYjZpeDIxX2NpdHhubDd2QXA0VFl6U2hBQlVOZ2VVUTl4cUZTLThGWTlSdW9WemxQay1NcEdvcVZwRE1qMUJfdVpTblhCd1U2OFhvYnNaVHI4S0dIUkdHVF9KQmtSWWE4NTJFY2ZrQU54dG1VcVlzUGtrZGFWU01laUZVRmpVdlB2RTVtYmtILWNibEZuTEpzM0NaVUE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a1c6d9fcdead216a7cf5ac9",
+      "remembered_at": "2026-12-22T15:41:04.122475+00:00",
+      "event_date": "2026-12-22T14:12:27+00:00",
+      "last_update": "2026-12-22T14:12:27+00:00",
+      "event": "Mariah Carey makes history as ‘All I Want for Christmas Is You’ reaches 2x Diamond status",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "carey",
+        "christmas",
+        "diamond",
+        "express",
+        "for",
+        "history",
+        "makes",
+        "mariah",
+        "reaches",
+        "status",
+        "the",
+        "tribune",
+        "want",
+        "you"
+      ],
+      "source_excerpt": "Mariah Carey makes history as ‘All I Want for Christmas Is You’ reaches 2x Diamond status The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelFVMXlacmNQSEJ3UUNnX0ZZOXlwbmt2NWNWd3RRbGFoTnUxbXVQdDNoWFdfOGNROXRFWWRKUk1xUTFQWHQzMmV1WENvRThiSkp6eDhaYU82MTU1bElhMk1BVlRvY0dBZFZYelBhNlk3eWFjRTdZTnF1Vl9fejUxQmt4Sk1xUmJLU0RUSjMxQngwNERfaDJjWXE5SWt6clBFTVl2VklGSlJWZ3ZhOG01QnRhZG5zRi1QcnFVa2pDUDFydw?oc=5",
+          "published_at": "2026-12-22T14:12:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelFVMXlacmNQSEJ3UUNnX0ZZOXlwbmt2NWNWd3RRbGFoTnUxbXVQdDNoWFdfOGNROXRFWWRKUk1xUTFQWHQzMmV1WENvRThiSkp6eDhaYU82MTU1bElhMk1BVlRvY0dBZFZYelBhNlk3eWFjRTdZTnF1Vl9fejUxQmt4Sk1xUmJLU0RUSjMxQngwNERfaDJjWXE5SWt6clBFTVl2VklGSlJWZ3ZhOG01QnRhZG5zRi1QcnFVa2pDUDFydw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-22T08:00:49.315837+00:00"
+  "updated_at": "2026-12-22T15:41:04.122475+00:00"
 }
