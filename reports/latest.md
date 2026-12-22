@@ -1,14 +1,15 @@
-# News Hub report - Tue 22 Dec, 06:47 AM PKT
+# News Hub report - Tue 22 Dec, 01:00 PM PKT
 
 ## Collection
-- New items this run: 145 | items in rolling pool: 214
-- Unique story clusters: 195 (duplicates merged: 19)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
-- Items per outlet: Dawn 61, The Express Tribune 22, Al Jazeera 10, Geo News 7, Engadget 6, The News International 3, BBC Health 3, Jang Urdu 2, The Verge 2, GSMArena 2, BBC Business 2, BBC World 2
+- New items this run: 175 | items in rolling pool: 265
+- Unique story clusters: 229 (duplicates merged: 36)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 3
+- Items per outlet: ARY News 22, Geo News 15, TechJuice 15, Profit by Pakistan Today 13, Dawn Pakistan 12, samaa tv 10, Investify 10, ProPakistani 8, Al Jazeera 7, Dawn 7, Dawn Latest 6, The Current 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM, DG ISPR UNDER PRESSURE & SUGAR MILL?? | https://www.youtube.com/watch?v=hEp13yVraNw
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,162 +25,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dawn Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Bilawal, Achakzai call for renewed political dialogue to address national crises  [NORMAL]
-- Poster: ملکی بحرانوں سے نکلنے کے لیے سیاسی مذاکرات ناگزیر ہیں، بلاول اور اچکزئی / Political dialogue essential to steer country out of crises: Bilawal, Achakzai | category politics
-- Alternative headline: Bilawal and Achakzai stress political consultation to steer country out of crises
+### Nadra launches dedicated UAN helpline to assist overseas Pakistanis  [NORMAL]
+- Poster: اوورسیز پاکستانیوں کے لیے نادرا کا نیا یو اے این ہیلپ لائن کا اجرا / Nadra launches dedicated UAN helpline for overseas Pakistanis | category politics
+- Alternative headline: Overseas Pakistanis get new helpline with quadrupled support agents
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises
-- Supporting coverage: Dawn Pakistan, Pakistan Today, Dawn
-- Keywords: political dialogue, Bilawal Bhutto, Mahmood Khan Achakzai, Parliament House, electoral reforms, TTAP | hashtags: #BilawalBhutto #MahmoodKhanAchakzai #PoliticalDialogue #PakistanPolitics #Dawn
-- Scheduled: Tue 22 Dec, 06:47 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis
+- Supporting coverage: Dawn Pakistan, Dawn, TechJuice
+- Keywords: Nadra helpline, overseas Pakistanis, Mohsin Naqvi, UAN helpline, PakID app, Nadra | hashtags: #Nadra #OverseasPakistanis #MohsinNaqvi #Pakistan #Helpline
+- Scheduled: Tue 22 Dec, 01:00 PM PKT
 - Caption:
 ```
-PPP Chairman Bilawal Bhutto-Zardari and opposition leader Mahmood Khan Achakzai have stressed the urgent need for renewed political dialogue.
+Interior Minister Mohsin Naqvi announced that Nadra has introduced a dedicated UAN helpline and quadrupled service agents to facilitate overseas Pakistanis.
 
-PPP Chairman Bilawal Bhutto-Zardari and National Assembly Opposition Leader Mahmood Khan Achakzai met at Parliament House to call for renewed political dialogue. They discussed parliamentary affairs, terrorism, electoral reforms, and proposed seeking input from PTI founder Imran Khan.
+Interior Minister Mohsin Naqvi announced that Nadra has launched a dedicated UAN helpline (111-092-786) and quadrupled its service agents to assist overseas Pakistanis. Complaints can also be lodged via email, the online portal, and the PakID app.
 
-چیئرمین پیپلز پارٹی بلاول بھutto زرداری اور قومی اسمبلی میں اپوزیشن لیڈر محمود خان اچکزئی نے پارلیمنٹ ہاؤس میں ملاقات کے دوران ملک کو بحرانوں سے نکالنے کے لیے سیاسی مذاکرات کی ضرورت پر زور دیا۔ انہوں نے انتخابی اصلاحات اور دیگر امور پر تبادلہ خیال کیا۔
+وفاقی وزیر داخلہ محسن نقوی نے اعلان کیا ہے کہ نادرا نے اوورسیز پاکستانیوں کی سہولت کے لیے ایک مخصوص یو اے این ہیلپ لائن اور عملے میں چار گنا اضافہ کر دیا ہے۔ شکایات ای میل اور پاک آئی ڈی ایپ کے ذریعے بھی درج کی جا سکتی ہیں۔
 
-First reported by Dawn Pakistan
+First reported by Dawn Pakistan; also reported by TechJuice.
 
-#BilawalBhutto #MahmoodKhanAchakzai #PoliticalDialogue #PakistanPolitics #Dawn
+#Nadra #OverseasPakistanis #MohsinNaqvi #Pakistan #Helpline
 ```
 
-### Pakistan and Oman seek to expand economic ties and cooperation  [NORMAL]
-- Poster: پاکستان اور عمان کے درمیان معاشی تعلقات بڑھانے پر اتفاق / Pakistan and Oman agree to expand economic ties | category other
-- Alternative headline: Pakistan and Oman agree to deepen strategic and economic collaboration
+### Foreign exchange rates and commodity price updates in Pakistan  [NORMAL]
+- Poster: پاکستان میں غیر ملکی کرنسی اور اشیائے ضروریہ کی آج کی قیمتیں / Foreign exchange and commodity price updates in Pakistan | category economy
+- Alternative headline: Today's paper: Foreign exchange, gold, silver, and fuel prices
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0ZRTTY3YWdUNm1qTXRaSEkyc2t3Nk1ndHdDSHk3em5WOEc3VTNYa1VxYi1fQzBJX21zcjNYQThlbE9pTUdrVjRaWi1TcWtTMkVBZFVLOTJVdFpuTTFGYVN4TjVNcWRMUXdvdkJXRlAxZjI3S3hNWUJWZG8yQW1lOWN3?oc=5
-- Supporting coverage: Profit by Pakistan Today, Dawn
-- Keywords: economic ties, Pakistan, Oman, bilateral cooperation, trade | hashtags: #Pakistan #Oman #EconomicTies #BilateralRelations #Dawn
-- Scheduled: Tue 22 Dec, 06:57 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5
+- Supporting coverage: The Express Tribune, Profit by Pakistan Today, Profit by Pakistan Today, TechJuice, Profit by Pakistan Today, TechJuice
+- Keywords: exchange rates Pakistan, gold price Pakistan, petrol price, Express Tribune, currency rates | hashtags: #ExchangeRate #GoldPrice #PetrolPrice #Pakistan #Business
+- Scheduled: Tue 22 Dec, 01:10 PM PKT
 - Caption:
 ```
-Pakistan and Oman have expressed a mutual commitment to expand economic ties and enhance bilateral cooperation.
+Check the latest updates on foreign exchange rates, gold, silver, and petroleum prices in Pakistan for today.
 
-Pakistan and Oman are actively seeking to expand their economic ties and strengthen bilateral cooperation across various sectors to foster mutual growth and development, according to recent reports.
+Daily newspaper updates provide the latest foreign exchange rates, gold and silver prices, and petroleum product price updates across Pakistan.
 
-پاکستان اور عمان نے باہمی ترقی اور تعاون کو فروغ دینے کے لیے مختلف شعبوں میں اپنے معاشی تعلقات کو وسعت دینے اور دوطرفہ تعاون کو مضبوط بنانے پر اتفاق کیا ہے۔
+روزنامہ اخبارات کے مطابق پاکستان میں غیر ملکی کرنسی کے نرخ، سونا، چاندی اور پیٹرولیم مصنوعات کی قیمتوں کے تازہ ترین اعداد و شمار جاری کر دیے گئے ہیں۔
 
-First reported by Dawn
+First reported by The Express Tribune; also reported by Profit by Pakistan Today and TechJuice.
 
-#Pakistan #Oman #EconomicTies #BilateralRelations #Dawn
+#ExchangeRate #GoldPrice #PetrolPrice #Pakistan #Business
 ```
 
-### Israeli shells hit UN warehouse in Gaza, killing three people  [NORMAL]
-- Poster: غزہ میں یو این گودام پر اسرائیلی گولہ باری، تین افراد جاں بحق / Three killed as Israeli shells hit UN warehouse in Gaza | category us_politics
-- Alternative headline: Gaza civil defence reports three killed as Israeli shells strike UN aid centre
+### Pakistan proposes direct shipping service to Maldives, targeting trade  [NORMAL]
+- Poster: پاکستان نے مالدیپ کے لیے براہ راست بحری جہاز سروس کی تجویز دے دی / Pakistan proposes direct shipping service to Maldives | category economy
+- Alternative headline: Karachi-Malé direct shipping proposed to boost bilateral trade
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2052840/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2052840/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says
-- Supporting coverage: Dawn Latest, The Express Tribune, The Express Tribune
-- Keywords: Gaza UN warehouse strike, Israeli shells, UNRWA, Gaza civil defence, Donald Trump, casualties | hashtags: #Gaza #UNRWA #Israel #Palestine #Dawn
-- Scheduled: Tue 22 Dec, 07:07 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMie0FVX3lxTE5FaXVTSjBaeGVTUDhRNWdDZTNwMFZlWk9HdmtaXzRmMnpIb2FpaDJSWGVsY2RORlJxWmQ0dzdTdWVZVVhXVS1ScjBSY2l1UnZyQXdKR2VueEpUQktSWHViTHlrM0Zham81SXZVdTFBSmxRTTdKNFYwNTFuSQ?oc=5
+- Supporting coverage: Dawn, ProPakistani, Investify
+- Keywords: Karachi-Malé shipping, Pakistan Maldives trade, direct shipping, Karachi port, Maldives | hashtags: #Pakistan #Maldives #Shipping #Karachi #Trade
+- Scheduled: Tue 22 Dec, 01:20 PM PKT
 - Caption:
 ```
-Three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza.
+Pakistan has proposed a direct shipping service between Karachi and Malé with an eye on expanding bilateral trade.
 
-Gaza authorities reported that three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people. UNRWA confirmed two shells struck a distribution centre in eastern Gaza City. The strikes occurred ahead of a meeting between Israel's new leader and US President Donald Trump.
+Pakistan has proposed a direct shipping service connecting Karachi and Malé, aiming to boost economic ties and achieve a bilateral trade target of $200 million with the Maldives.
 
-غزہ کے حکام کے مطابق اسرائیلی گولہ باری سے بے گھر افراد کو پناہ دینے والے یو این کے امدادی مرکز پر حملے میں ایک بچے سمیت تین افراد جاں بحق ہو گئے۔ اقوام متحدہ کی ایجنسی اونروا نے تصدیق کی ہے کہ مشرقی غزہ شہر میں اس کے مرکز پر گولے گرے۔
+پاکستان نے کراچی اور مالے کے درمیان براہ راست بحری جہاز سروس شروع کرنے کی تجویز دی ہے جس کا مقصد دوطرفہ تجارت کو فروغ دینا اور 200 ملین ڈالر کا ہدف حاصل کرنا ہے۔
 
-First reported by Dawn Latest
+First reported by Dawn; also reported by ProPakistani.
 
-#Gaza #UNRWA #Israel #Palestine #Dawn
+#Pakistan #Maldives #Shipping #Karachi #Trade
 ```
 
-### Karachi World Book Fair 2026 concludes successfully  [NORMAL]
-- Poster: کراچی ورلڈ بک فیئر 2026 اختتام پذیر ہو گیا / Karachi World Book Fair 2026 concludes | category other
-- Alternative headline: Annual Karachi World Book Fair wraps up its latest edition
+### Lahore police arrest officer after Naseebo Lal sings in station  [NORMAL]
+- Poster: نصیبو لعل کی تھانے میں گیت گانے کی ویڈیو وائرل، پولیس اہلکار گرفتار / Police officer arrested after Naseebo Lal sings in police station | category crime
+- Alternative headline: Police officer arrested over viral video of Naseebo Lal singing
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifEFVX3lxTE5CS256dzhLN09WSnpxaWJlWmVadW9xbDRXRE9jREtsMkpReFlQUUFWWUxIaGd5WFZORUxtcGdleGJKN1JxNTJZY1BsNWwzOUd2a3dtdGhzYVptbk4tT1ZjanVDdHBXTkVoOVl2cG9fd2NDdExJMDhEYlBhTzU?oc=5
-- Supporting coverage: Dawn
-- Keywords: Karachi World Book Fair, book fair, Karachi, literature, reading culture | hashtags: #KarachiBookFair #BookFair2026 #Karachi #ReadingCulture #Dawn
-- Scheduled: Tue 22 Dec, 07:17 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5
+- Supporting coverage: samaa tv, The Current, ARY News
+- Keywords: Naseebo Lal viral video, Lahore police, police officer arrested, Samaa TV, police station | hashtags: #NaseeboLal #LahorePolice #ViralVideo #Lahore #Pakistan
+- Scheduled: Tue 22 Dec, 01:30 PM PKT
 - Caption:
 ```
-The Karachi World Book Fair 2026 has officially concluded following days of literary activities and public participation.
+Lahore police have arrested an officer following the viral circulation of a video showing singer Naseebo Lal performing inside a police station.
 
-The Karachi World Book Fair 2026 has concluded, marking the end of another successful event celebrating books, literature, and reading culture with participation from publishers, authors, and book lovers in the city.
+Lahore police arrested an officer after a video of singer Naseebo Lal singing inside a local police station went viral on social media, prompting disciplinary action.
 
-کراچی ورلڈ بک فیئر 2026 اختتام پذیر ہو گیا ہے، جس نے شہر میں کتابوں، ادب اور قارئین کے فروغ کے لیے منعقدہ اس کامیاب میلے کا اختتام کیا جس میں ناشرین، مصنفین اور شائقین نے بڑی تعداد میں شرکت کی۔
+لاہور پولیس نے ایک اہلکار کو حراست میں لے لیا ہے جب گلوکارہ نصیبو لعل کی تھانے کے اندر گانا گانے کی ویڈیو سوشل میڈیا پر وائرل ہو گئی تھی۔
 
-First reported by Dawn
+First reported by Samaa TV; also reported by The Current and ARY News.
 
-#KarachiBookFair #BookFair2026 #Karachi #ReadingCulture #Dawn
+#NaseeboLal #LahorePolice #ViralVideo #Lahore #Pakistan
 ```
 
-### Bilawal directs Sindh government to establish finance commission  [NORMAL]
-- Poster: بلاول بھutto کی سندھ حکومت کو مالیاتی کمیشن تشکیل دینے کی ہدایت / Bilawal directs Sindh govt to form finance commission | category politics
-- Alternative headline: Sindh government instructed by Bilawal to form finance commission
+### Quaid’s 150th birth anniversary concert draws thousands in Karachi  [NORMAL]
+- Poster: قائد اعظم کے 150 ویں یوم پیدائش کی مناسبت سے کراچی میں شاندار کانسرٹ / Concert in Karachi draws thousands for Quaid's 150th birth anniversary | category other
+- Alternative headline: Thousands attend Karachi concert marking Quaid's 150th birth anniversary
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlVQbS13SEZwR3M2TXlHVEtkV1IwLUR4S01ocjFYSmxTZURMdGtsQmlzWkkxZ2JoVjZuX3V5aTVhX2x6ZEw5em5tT2pPVmpjSlN4T3BLdURDT3Z3TTdabC1EVEJqOG9nTVRGR0FyZ1E5U3p3bldaZThXTHFtYk5qWG9nMmhXMFpud2pDQWhfOS0?oc=5
-- Supporting coverage: Dawn
-- Keywords: finance commission, Bilawal Bhutto, Sindh government, financial distribution | hashtags: #BilawalBhutto #SindhGovt #FinanceCommission #PakistanPolitics #Dawn
-- Scheduled: Tue 22 Dec, 07:27 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEpSOWwwVUdSOW05NTVPQXVSenBoUUc0bk1JWkVCODFfSFpCdjRVSllmalc2MDY3VzAxTnZFQ3V1MEZlbUlvWlZma0NUbWRWTS10eEFObmMyQmlTQVdnUU9IXzFScE9KM2paQktWZUNpdncyMlRFRWxsWUZiVlpMVzFjYXBvUFFyMGZ5ckllNllCQQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Quaid birth anniversary concert, Karachi concert, Quaid-e-Azam, 150th birth anniversary, Dawn | hashtags: #QuaidAzam #Karachi #BirthAnniversary #Pakistan #Concert
+- Scheduled: Tue 22 Dec, 01:40 PM PKT
 - Caption:
 ```
-PPP Chairman Bilawal Bhutto-Zardari has directed the Sindh government to constitute a finance commission.
+A grand concert held in Karachi to mark Quaid-e-Azam’s 150th birth anniversary drew thousands of citizens.
 
-PPP Chairman Bilawal Bhutto-Zardari has instructed the Sindh provincial government to move forward with the formation of a finance commission to streamline financial resource distribution and administrative matters in the province.
+Thousands of citizens gathered in Karachi to attend a special concert organized to celebrate the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah.
 
-چیئرمین پیپلز پارٹی بلاول بھutto زرداری نے سندھ حکومت کو صوبے میں مالیاتی وسائل کی تقسیم اور انتظامی امور کو بہتر بنانے کے لیے مالیاتی کمیشن تشکیل دینے کی ہدایت کی ہے۔
+قائد اعظم محمد علی جناح کے 150 ویں یوم پیدائش کی خوشی میں کراچی میں منعقدہ ایک خصوصی کانسرٹ میں ہزاروں شہریوں نے شرکت کی۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#BilawalBhutto #SindhGovt #FinanceCommission #PakistanPolitics #Dawn
+#QuaidAzam #Karachi #BirthAnniversary #Pakistan #Concert
 ```
 
-### Lahore police finalise comprehensive security plan for Christmas  [NORMAL]
-- Poster: لاہور پولیس نے کرسمس کے لیے سیکیورٹی پلان حتمی شکل دے دی / Lahore police finalise Christmas security plan | category other
-- Alternative headline: Christmas security arrangements finalized by Lahore police
+### Pakistan condemns Houthi drone and missile attack on Saudi Jazan Port  [NORMAL]
+- Poster: پاکستان کی سعودی عرب کی جازان بندرگاہ پر حوثی حملے کی شدید مذمت / Pakistan condemns Houthi attack on Saudi Arabia's Jazan Port | category world
+- Alternative headline: Islamabad strongly condemns Houthi attack on Saudi Arabia's Jazan port
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxQRi1qbmtCNWNkdUhCVGMzZloxOWRKczh5bHdGdDA1YjVOSDhXdk9SSHdUdUM2c3dqcjBPMW4yblhUX2pHQ25mdkNJcEo0TGprSVQxaXRocFNrWVFLMGhKY2RIUEdUQ1pIczNPa3l6WVBqWkRGZ0NJZUpRS3ZKb29WeWlOTGZMdmM?oc=5
-- Supporting coverage: Dawn
-- Keywords: Christmas security plan, Lahore police, security arrangements, Christmas | hashtags: #LahorePolice #Christmas2026 #SecurityPlan #Lahore #Dawn
-- Scheduled: Tue 22 Dec, 07:37 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5
+- Supporting coverage: 92newshd.tv, samaa tv
+- Keywords: Pakistan condemns Houthi attack, Jazan port, Saudi Arabia, Foreign Office, Houthi attack | hashtags: #Pakistan #SaudiArabia #HouthiAttack #JazanPort #ForeignOffice
+- Scheduled: Tue 22 Dec, 01:50 PM PKT
 - Caption:
 ```
-Lahore police have finalized a comprehensive security plan to ensure safety during Christmas celebrations.
+Pakistan has strongly condemned the Houthi attack targeting Saudi Arabia's Jazan port, reaffirming solidarity with the Kingdom.
 
-Lahore police have finalized security arrangements for Christmas, outlining deployment strategies and safety protocols to protect churches, public gatherings, and minority communities throughout the city during the festive season.
+The Foreign Office of Pakistan issued a strong condemnation of the Houthi attack on Saudi Arabia's Jazan port, reiterating full support for Saudi security and territorial integrity.
 
-لاہور پولیس نے کرسمس کے تہوار کے دوران گرجا گھروں، عوامی اجتماعات اور اقلیتی برادری کی سیکیورٹی کو یقینی بنانے کے لیے ایک جامع سیکیورٹی پلان کو حتمی شکل دے دی ہے۔
+ترجمان دفتر خارجہ کے مطابق پاکستان نے سعودی عرب کی جازان بندرگاہ پر حوثی حملے کی شدید مذمت کرتے ہوئے مملکت کی سلامتی اور خودمختاری کے ساتھ غیر متزلزل عزم کا اعادہ کیا ہے۔
 
-First reported by Dawn
+First reported by Samaa TV; also reported by 92 News HD and Dawn.
 
-#LahorePolice #Christmas2026 #SecurityPlan #Lahore #Dawn
+#Pakistan #SaudiArabia #HouthiAttack #JazanPort #ForeignOffice
 ```
 
-- Indian outlets blocked this run: 8 items
+- Indian outlets blocked this run: 6 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -331,18 +333,24 @@ First reported by Dawn
 - [queued] promo | [YouTube] SUGAR MAFIA EXPOSED! RS425 PER MAN TOO CHEAP? IMRAN KHAN, SH | Mon 21 Dec, 02:47 PM PKT
 - [queued] promo | [YouTube] WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM,  | Tue 22 Dec, 12:31 AM PKT
 - [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
-- [queued] normal | Pakistan and Oman seek to expand economic ties and cooperation | Tue 22 Dec, 06:57 AM PKT
-- [queued] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
+- [published] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
 - [queued] normal | Karachi World Book Fair 2026 concludes successfully | Tue 22 Dec, 07:17 AM PKT
 - [queued] normal | Bilawal directs Sindh government to establish finance commission | Tue 22 Dec, 07:27 AM PKT
 - [queued] normal | Lahore police finalise comprehensive security plan for Christmas | Tue 22 Dec, 07:37 AM PKT
+- [queued] promo | [YouTube] BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM | Tue 22 Dec, 01:00 PM PKT
+- [queued] normal | Nadra launches dedicated UAN helpline to assist overseas Pakistanis | Tue 22 Dec, 01:00 PM PKT
+- [queued] normal | Foreign exchange rates and commodity price updates in Pakistan | Tue 22 Dec, 01:10 PM PKT
+- [queued] normal | Pakistan proposes direct shipping service to Maldives, targeting trade | Tue 22 Dec, 01:20 PM PKT
+- [queued] normal | Lahore police arrest officer after Naseebo Lal sings in station | Tue 22 Dec, 01:30 PM PKT
+- [queued] normal | Quaid’s 150th birth anniversary concert draws thousands in Karachi | Tue 22 Dec, 01:40 PM PKT
+- [queued] normal | Pakistan condemns Houthi drone and missile attack on Saudi Jazan Port | Tue 22 Dec, 01:50 PM PKT
 
 ## Publishing this run
-- Published 'Bilawal, Achakzai call for renewed political dialogue to address national crises'.
+- Published 'Israeli shells hit UN warehouse in Gaza, killing three people'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7479 | output tokens: 3444
-- Errors: 2
+- Calls: 7 | prompt tokens: 8341 | output tokens: 4643
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -351,3 +359,15 @@ First reported by Dawn
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

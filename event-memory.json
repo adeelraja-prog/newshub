@@ -298371,7 +298371,1416 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4293a3f4ccd87bc556199ce6",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T01:17:14+00:00",
+      "last_update": "2026-12-22T05:57:30+00:00",
+      "event": "TODAY’S PAPER | December 22, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 22, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5",
+          "published_at": "2026-12-22T01:17:14+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmFlclk3UHkzdDB4R1RPVndGa1R2eUVRS2VmR2VZbEx6WmhWVGRkcTJlQXhQN0dKYVo5d2VOY01GOGptdkRLSl9YLU01bGNsbGt3ZGVPSkNELVpyX0I1al92SVQydDFKZDhMekJ4OWVpZ0xnNXVkeFRDRUZZTGxQenZXazJQSUtyYS1peTNMVHg5d3cxZ2ttbWx3SXB1TDIzcWhDTUl3MkRpTXhF?oc=5",
+          "published_at": "2026-12-22T04:54:34+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkhiN284Rm9iMzVzbWNlblZpY2NZLV8tc0xQVEJXX2R3X2U4ZVRPa1Z0YlppM28xQW5sUlgzN3VqQlVpU0xNTW0tZTI3MHVvRy1zZVdkQThOdWhndnJNU0dhZTRxbWdqcW9ta081eC1QM044UGZtMDdxMXI2X0t6QVhQeDNZeE5TeWwwa3BkN1dUb3doYi1nTnFEOFc?oc=5",
+          "published_at": "2026-12-22T05:03:51+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/petrol-diesel-price-update-for-today-22-dec-2026/",
+          "published_at": "2026-12-22T05:06:07+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUdxb0QzY000S0dIdEFPazYtVWR3dm44LUZremptbHZ1NVFhTnM0Ui1nVVJlU29yaExmaEFWNjNCVHpGRUhOVGViQ0g2aWNNVkVRcU1OalNURzZQcUUtaThiYUs2NHZROVlLTEpreG5wdGxULWZaUFV0UmV4REhzdk0wR00xdF9wMV9FcXdLLUp4QWJjYUJGQnlBMzBGWDg?oc=5",
+          "published_at": "2026-12-22T05:09:25+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/gold-silver-price-update-for-today-22-dec-2026/",
+          "published_at": "2026-12-22T05:16:20+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3FVZFBubkdPUXBTYjhXZGc1T0FKUDlCVVo5TzB2WlN6YU1LMkNQaVQ0cGVDdWFULVduTmR6QVM3V29FUXpISHZUNEwybHh6VW9qSkVONVozV1MwT05Jb240eUIwTUpHYVl1bXMtVkw2S2VQNGd0TGZYeVdia3kwV3doQ0VPUklXU0VGbDJMSTEwUWFLa2RMM3p3?oc=5",
+          "published_at": "2026-12-22T05:57:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1NRSzJNYnhoMDh5UlJnUm43QXNzRUE0VjZ3QlRRZVdaYjkyQVg2NDZjWEh0enVLbFVCam41Ql9INHJ0Z1ZtaEFPOGN3cnVFR1dGMzFqUklvUFFrRmhUZE5yZkktcFNGNF9MM0lvb0dVS2o5NlRvaEQ5UzZkRE96U1J6TnBjS3gtNUpNTkJKYlVvVDZnMzcwQzZHVzlZTXV4OWlDMmNFWE9IZnp2VWdr?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78c9fe99e07cfa53535d0b13",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:32:55+00:00",
+      "last_update": "2026-12-22T06:50:31+00:00",
+      "event": "Lahore police arrest officer after Naseebo Lal's viral singing video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arrest",
+        "lahore",
+        "lal",
+        "naseebo",
+        "officer",
+        "police",
+        "samaa",
+        "singing",
+        "video",
+        "viral"
+      ],
+      "source_excerpt": "Lahore police arrest officer after Naseebo Lal's viral singing video samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5",
+          "published_at": "2026-12-22T05:32:55+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/police-officer-arrested-after-naseebo-lal-asked-to-sing-inside-police-station/",
+          "published_at": "2026-12-22T05:37:48+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/naseebo-lal-police-station-singing-video-goes-viral-officer-arrested",
+          "published_at": "2026-12-22T06:50:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b4f56b08c1169bffe9f1d81",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:10:46+00:00",
+      "last_update": "2026-12-22T08:00:00+00:00",
+      "event": "Nadra launches dedicated UAN helpline to facilitate overseas Pakistanis",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "092",
+        "111",
+        "786",
+        "agents",
+        "and",
+        "announced",
+        "assist",
+        "authority",
+        "database",
+        "dedicated",
+        "facilit",
+        "facilitate",
+        "has",
+        "helpline",
+        "including",
+        "interior",
+        "introduced",
+        "launches",
+        "measures",
+        "minister",
+        "mohsin",
+        "nadra",
+        "naqvi",
+        "national",
+        "number",
+        "overseas",
+        "pakistanis",
+        "quadrupled",
+        "registration",
+        "service",
+        "setting",
+        "taken",
+        "the",
+        "tuesday",
+        "uan"
+      ],
+      "source_excerpt": "Interior Minister Mohsin Naqvi on Tuesday announced measures taken by the National Database Registration Authority (Nadra) to assist overseas Pakistanis, including the setting up of a helpline. “Nadra has introduced a dedicated UAN (111-092-786) and quadrupled the number of service agents to facilit",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+          "published_at": "2026-12-22T07:10:46+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMmJMWHJoVTBtcVo1RXNua2NRbUFnamhMSUVKeUZRcGEwTVlpdWx1b1ZVcEE1Sm95X2Frc1hPbmJNZGdEeG9PSnpQNWd5ZVNVNUthTjBzTTlwY2xhM24xM3dIVWp4Z0NZMDc3YWgxYkhHU2VwT0UtdmlxeXJrMFk3NW5TMWdJSzlCSlNjaW9mMFRILUJRenVTclcxNkF0MzRUZ21zS0cwTmQ?oc=5",
+          "published_at": "2026-12-22T07:10:46+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/overseas-pakistanis-get-new-helpline-with-more-agents/",
+          "published_at": "2026-12-22T08:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+        "publisher_url": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b99caa9a29d949576731109d",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:52:50+00:00",
+      "last_update": "2026-12-22T07:38:24+00:00",
+      "event": "Pakistan condemns Houthi attack on Saudi Arabia’s Jazan port",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "attack",
+        "condemns",
+        "houthi",
+        "jazan",
+        "pakistan",
+        "port",
+        "samaa",
+        "saudi"
+      ],
+      "source_excerpt": "Pakistan condemns Houthi attack on Saudi Arabia’s Jazan port samaa tv",
+      "sources": [
+        {
+          "name": "92newshd.tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjF4cWtMLU9kb1BZVzI5U3NmSVl0dE1lYmloMlFkYlFiRjJFQzh0QUEzd1o0M2g4bUN6S2RFcDRCdEJIZ0w2c0NwR29MQ0NSVFBFeXRUNHk5MFJiWldMdFpSWk1sQV9JOTJhbmhfQnkyeE9VX1cyUEN1TTdkYXlnYTNSWFRUUWhKSS1Jc191T3B1NXZoU0E?oc=5",
+          "published_at": "2026-12-22T05:52:50+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5",
+          "published_at": "2026-12-22T07:38:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFDSHRpckdnSHZoVVdOUEllcEk4S21FaFJfc2l5VlFfMDN3UjNqX1BKTW9LUWNDZmxmdlhSZkJJQkNyQ0w5OXJJZG5RemNndzNSanIwSkhhaHVUanZYUGpXM1VBQ3NWNlU4SkdnN0hwak5TcTJETmF0bW9ZWDFTR2ZfU3l2T1oyZzdjWllqdXZJMFNBLUs0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "39c02087ad435e3b4666e192",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T00:49:17+00:00",
+      "last_update": "2026-12-22T05:13:48+00:00",
+      "event": "PR completes 1,700km optical fibre network along ML-1",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "700km",
+        "along",
+        "completes",
+        "dawn",
+        "fibre",
+        "network",
+        "optical"
+      ],
+      "source_excerpt": "PR completes 1,700km optical fibre network along ML-1 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUZvcGZWbUktOGZKWi1MaUJxMVhLN25saDZoYXh3SDNuRGwzaXhURjNxVDR4eGI2MXoydVFOWXJOUGtCeWI3bzB5c05kb3NwdU5ISU1UdDVEVWxzRlVaSTdtM1VRUGFOVVl3MlhmUG1rbHMtZmszWk10ZF9VRUpCLXJ1ZzZweDVON0FaT3dKQQ?oc=5",
+          "published_at": "2026-12-22T00:49:17+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052871/pakistan-railways-completes-1700km-optical-fibre-network-along-ml-1",
+          "published_at": "2026-12-22T05:13:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUZvcGZWbUktOGZKWi1MaUJxMVhLN25saDZoYXh3SDNuRGwzaXhURjNxVDR4eGI2MXoydVFOWXJOUGtCeWI3bzB5c05kb3NwdU5ISU1UdDVEVWxzRlVaSTdtM1VRUGFOVVl3MlhmUG1rbHMtZmszWk10ZF9VRUpCLXJ1ZzZweDVON0FaT3dKQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a681aaa338eac2f5641d3934",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T00:43:08+00:00",
+      "last_update": "2026-12-22T07:00:18+00:00",
+      "event": "Archaeologists find sarcophagi linked to Egyptian prince",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "archaeologists",
+        "dawn",
+        "egyptian",
+        "find",
+        "linked",
+        "prince",
+        "sarcophagi"
+      ],
+      "source_excerpt": "Archaeologists find sarcophagi linked to Egyptian prince Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFg3MzVFNE8yNF9tckI1TVpJNVV6MWlnWmRoajRUX014UUpzbTZzUFdsX1JVd2FDY1pkczh4Z1V0T01sdi1Ea3MxT0ZfTmF5QklkWktEaHFwQjNXdExDbi1aenVyQ1JBRUJFYjd5ZUQ1RzQ0VVdVdXZra1dCaldIT0NoSjBJYmIxSkxJbkFBOWppUXVD?oc=5",
+          "published_at": "2026-12-22T00:43:08+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053005/archaeologists-find-sarcophagi-linked-to-egyptian-prince",
+          "published_at": "2026-12-22T07:00:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFg3MzVFNE8yNF9tckI1TVpJNVV6MWlnWmRoajRUX014UUpzbTZzUFdsX1JVd2FDY1pkczh4Z1V0T01sdi1Ea3MxT0ZfTmF5QklkWktEaHFwQjNXdExDbi1aenVyQ1JBRUJFYjd5ZUQ1RzQ0VVdVdXZra1dCaldIT0NoSjBJYmIxSkxJbkFBOWppUXVD?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "684ae37efb7f17c0d45c09d0",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:23:27+00:00",
+      "last_update": "2026-12-22T06:27:57+00:00",
+      "event": "Iran attacks US Patriot missile system at Kuwait air base",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "attacks",
+        "base",
+        "iran",
+        "kuwait",
+        "missile",
+        "patriot",
+        "samaa",
+        "system"
+      ],
+      "source_excerpt": "Iran attacks US Patriot missile system at Kuwait air base samaa tv",
+      "sources": [
+        {
+          "name": "The Copenhagen Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMkNSdXlaRDRhY1V0R2IzYTNOeTl3UWhRSUJqWGszUDRucXhVZmxsUDhaanlwWFVYaGxFdlExUlhQYS03RTR1RXg3Tk45SzNKNjg2M1pfNnJ0SUE0N2k0QW1SUU1sY1BhczEtbmNMTVBZWENZOTA2NU81ckRreTRjRzBoX2RZLUQzUDFKUDNmOUtqSUs3Xzd5SENNQV9aUmU0TzZ5QWY0SHRxVjRaV3k2TENR?oc=5",
+          "published_at": "2026-12-22T05:23:27+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckNkUGNBQV8wSnVuMVpwRjNnaHlWNnFxT0dlXzVRY2g4UkpuTlFIVGZfcjZGUTJETHhDSWNvNDNYTWRYWDdpQWtxTktmXzJCMDk4SmxhRWpVcURmSlBiSm5ZT1VVQzNpemNIbF9oMnlVTWdvVkZSTEVSdUZpZGFER3U4TzE2Uk0yaEtHUHlBU0RjN1E?oc=5",
+          "published_at": "2026-12-22T06:27:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckNkUGNBQV8wSnVuMVpwRjNnaHlWNnFxT0dlXzVRY2g4UkpuTlFIVGZfcjZGUTJETHhDSWNvNDNYTWRYWDdpQWtxTktmXzJCMDk4SmxhRWpVcURmSlBiSm5ZT1VVQzNpemNIbF9oMnlVTWdvVkZSTEVSdUZpZGFER3U4TzE2Uk0yaEtHUHlBU0RjN1E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7b9a4cb5469f82c10e24b386",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:57:59+00:00",
+      "last_update": "2026-12-22T05:57:59+00:00",
+      "event": "Bigg Boss 20 finale: Fans slam Salman Khan after Qazi Touqeer’s loss",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arynews",
+        "bigg",
+        "boss",
+        "fans",
+        "finale",
+        "khan",
+        "loss",
+        "qazi",
+        "salman",
+        "slam",
+        "touqeer"
+      ],
+      "source_excerpt": "Bigg Boss 20 finale: Fans slam Salman Khan after Qazi Touqeer’s loss ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNG4yb2R4cjM0Qno5STRZcldKTm9UOVB5dFlSU3IwS0ZnZzJpeHIzWDU3TklRemNFNm0weFRON1RUeUNNWDVTOTlnUDRxalF0VXJabThreFFTQ210T1RIeTBlX0VnWkhneVFuRHZYb24zQjNSY2pYYl9lTjNqTVh4c3JRZ3hucHlmLUp0eVB3?oc=5",
+          "published_at": "2026-12-22T05:57:59+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/bigg-boss-20-finale-fans-slam-salman-khan-after-qazi-touqeers-loss",
+          "published_at": "2026-12-22T05:57:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNG4yb2R4cjM0Qno5STRZcldKTm9UOVB5dFlSU3IwS0ZnZzJpeHIzWDU3TklRemNFNm0weFRON1RUeUNNWDVTOTlnUDRxalF0VXJabThreFFTQ210T1RIeTBlX0VnWkhneVFuRHZYb24zQjNSY2pYYl9lTjNqTVh4c3JRZ3hucHlmLUp0eVB3?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7b3d0dd01ef8e9605a6f31f7",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:39:19+00:00",
+      "last_update": "2026-12-22T05:40:22+00:00",
+      "event": "Iran says it is investigating attack that claimed lives of 4 Pakistani citizens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "citizens",
+        "claimed",
+        "dawn",
+        "investigating",
+        "iran",
+        "lives",
+        "pakistani",
+        "says",
+        "that"
+      ],
+      "source_excerpt": "Iran says it is investigating attack that claimed lives of 4 Pakistani citizens Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByOWl0bjU4d3UxWFFMWVBZSDJENzRseUNucWtPVEpLYWRramplSGhyTWx1U1owQkV1QzJwRjlRT0dSSnhLSS1Ncw?oc=5",
+          "published_at": "2026-12-22T05:39:19+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens",
+          "published_at": "2026-12-22T05:40:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByOWl0bjU4d3UxWFFMWVBZSDJENzRseUNucWtPVEpLYWRramplSGhyTWx1U1owQkV1QzJwRjlRT0dSSnhLSS1Ncw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b524668a2362342e400ca3f4",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T00:49:46+00:00",
+      "last_update": "2026-12-22T04:50:11+00:00",
+      "event": "Constitutional court eased apex court’s burden: FCC CJ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "apex",
+        "burden",
+        "constitutional",
+        "court",
+        "dawn",
+        "eased",
+        "fcc"
+      ],
+      "source_excerpt": "Constitutional court eased apex court’s burden: FCC CJ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVRsZmtBaUpROTdKbWVLbjVFVkNNNE9Ta2hjM2xKUS11Nmp4cVRCa0dtbUZKZmZ5S1VJdlRVb3pOUUxaRXNleVR2ZVRXLXZCR3R1XzZ5NDhIalVmcXd3X1BfeWFmckpCSUttZjduZWVsU1dFdkM2YWNhYlo5UFNSXzN0enhXbmpNVlFYalA1SQ?oc=5",
+          "published_at": "2026-12-22T00:49:46+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052873/constitutional-court-eased-apex-courts-burden-fcc-chief-justice",
+          "published_at": "2026-12-22T04:50:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVRsZmtBaUpROTdKbWVLbjVFVkNNNE9Ta2hjM2xKUS11Nmp4cVRCa0dtbUZKZmZ5S1VJdlRVb3pOUUxaRXNleVR2ZVRXLXZCR3R1XzZ5NDhIalVmcXd3X1BfeWFmckpCSUttZjduZWVsU1dFdkM2YWNhYlo5UFNSXzN0enhXbmpNVlFYalA1SQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8aefcbd27db0dc30b6dd096d",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:55:12+00:00",
+      "last_update": "2026-12-22T06:55:12+00:00",
+      "event": "Four children, pregnant teacher killed as tuition centre roof collapses in Sheikhupura",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "centre",
+        "children",
+        "collapses",
+        "four",
+        "killed",
+        "pregnant",
+        "roof",
+        "sheikhupura",
+        "teacher",
+        "tuition"
+      ],
+      "source_excerpt": "Four children, pregnant teacher killed as tuition centre roof collapses in Sheikhupura ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVBubzlqT0JFczQ0ZFBSR0NzWjlPYTM4b2ZHZ0cyd3FzT1pFb3FlNFFqMGRycXBaZnNqNEZTVnpTbnpVVFhLMS1MRWtyV3hHMEhjaXRFUVlZRjVNUER4X0o2ZTdDVWJVSlZ0aVI4NDA3TkkyeUFhNmpQT3o4dFlFbzNaS3lVLUowQ2YtS052bGJ4MGVCdE1KVjh3d1NXTDBmMjNFaXBnWQ?oc=5",
+          "published_at": "2026-12-22T06:55:12+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/four-children-pregnant-teacher-killed-as-tuition-centre-roof-collapses-in-sheikhupura",
+          "published_at": "2026-12-22T06:55:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVBubzlqT0JFczQ0ZFBSR0NzWjlPYTM4b2ZHZ0cyd3FzT1pFb3FlNFFqMGRycXBaZnNqNEZTVnpTbnpVVFhLMS1MRWtyV3hHMEhjaXRFUVlZRjVNUER4X0o2ZTdDVWJVSlZ0aVI4NDA3TkkyeUFhNmpQT3o4dFlFbzNaS3lVLUowQ2YtS052bGJ4MGVCdE1KVjh3d1NXTDBmMjNFaXBnWQ?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61496e9322ca7c8c6905fd68",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:35:15+00:00",
+      "last_update": "2026-12-22T06:38:36+00:00",
+      "event": "SpaceX launches Starship in bid for first full spacecraft recovery",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bid",
+        "first",
+        "for",
+        "full",
+        "launches",
+        "recovery",
+        "spacecraft",
+        "spacex",
+        "starship"
+      ],
+      "source_excerpt": "SpaceX launches Starship in bid for first full spacecraft recovery",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/spacex-launches-starship-in-bid-for-first-full-spacecraft-recovery",
+          "published_at": "2026-12-22T05:35:15+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnJSeGMybFFmdy1acG54SWdOYTBSczJsOEZncFp3ZmYyUExuNmQ4eUlWaVlpdXc4aGNwbVhtX3piMS0yMnotdzFCalZtUk1Vd3pFS3Awb0ZWTVphVk5DeG5kSkhjZUJ6RTVQd3l6Yi0ydHVSRDA3U2RPQ0V6a2hEZGdpZ1BIemoyMEFQUVpNdmxRemlBRjRlZHZFazh5c1k?oc=5",
+          "published_at": "2026-12-22T06:38:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/spacex-launches-starship-in-bid-for-first-full-spacecraft-recovery",
+        "publisher_url": "https://arynews.tv/spacex-launches-starship-in-bid-for-first-full-spacecraft-recovery",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "29df1f8500ec8c1a29667608",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:15:00+00:00",
+      "last_update": "2026-12-22T06:42:21+00:00",
+      "event": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actions",
+        "and",
+        "anthropic",
+        "autonomy",
+        "changes",
+        "company",
+        "concerns",
+        "control",
+        "curb",
+        "efforts",
+        "highlight",
+        "human",
+        "improvement",
+        "increas",
+        "increasingly",
+        "its",
+        "keep",
+        "models",
+        "monday",
+        "mounting",
+        "new",
+        "powerful",
+        "safeguards",
+        "said",
+        "self",
+        "slow",
+        "steps",
+        "successfully",
+        "systems",
+        "tested",
+        "that",
+        "the",
+        "unauthorised",
+        "under",
+        "unveiled",
+        "unveils",
+        "way"
+      ],
+      "source_excerpt": "Anthropic unveiled new safeguards on Monday to curb unauthorised actions by its AI models and said it successfully tested a way to slow AI self-improvement, as the company steps up efforts to keep increasingly powerful systems under human control. The changes highlight mounting concerns that increas",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+          "published_at": "2026-12-22T06:15:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+          "published_at": "2026-12-22T06:42:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+        "publisher_url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71d988df4fc5caae490aff83",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:57:07+00:00",
+      "last_update": "2026-12-22T06:57:07+00:00",
+      "event": "Perpetrators of attack that killed four Pakistani nationals will be brought to justice: Iranian envoy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "brought",
+        "envoy",
+        "express",
+        "four",
+        "iranian",
+        "justice",
+        "killed",
+        "nationals",
+        "pakistani",
+        "perpetrators",
+        "that",
+        "the",
+        "tribune",
+        "will"
+      ],
+      "source_excerpt": "Perpetrators of attack that killed four Pakistani nationals will be brought to justice: Iranian envoy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGdjaE5LVnVub0p5cmh5SXFwRXdWR2hWM2g0cVk3VkNINEttRDdsbk1hT0hRU0VuQ2UtVFZVV2x4eHROb1hYNUxpV1AzWE93T3dhUDB6NXVsdmRTZkxpUzJ5dTFqeUhSZzZSTGROQXhRNDdPVlFrdmd3cXh5T2xBZ3o4NHdqV2FtWjd2VC1jQ2hiRVRDcnBCOXdYeVV5MzNLOFFzOVM1S0QtQmllVHpBT2pndjlnZ0Y2RkVkRlZ1LWR2ZGdtaW9TRXRZUE0zaHBUSERN?oc=5",
+          "published_at": "2026-12-22T06:57:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGdjaE5LVnVub0p5cmh5SXFwRXdWR2hWM2g0cVk3VkNINEttRDdsbk1hT0hRU0VuQ2UtVFZVV2x4eHROb1hYNUxpV1AzWE93T3dhUDB6NXVsdmRTZkxpUzJ5dTFqeUhSZzZSTGROQXhRNDdPVlFrdmd3cXh5T2xBZ3o4NHdqV2FtWjd2VC1jQ2hiRVRDcnBCOXdYeVV5MzNLOFFzOVM1S0QtQmllVHpBT2pndjlnZ0Y2RkVkRlZ1LWR2ZGdtaW9TRXRZUE0zaHBUSERN?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b1ca9f517554c4dea945ecfe",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:44:00+00:00",
+      "last_update": "2026-12-22T07:44:00+00:00",
+      "event": "US-Iran situation began to 'deteriorate' again, Pakistan still trying to end war: PM Shehbaz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "again",
+        "began",
+        "deteriorate",
+        "end",
+        "express",
+        "iran",
+        "pakistan",
+        "shehbaz",
+        "situation",
+        "still",
+        "the",
+        "tribune",
+        "trying",
+        "war"
+      ],
+      "source_excerpt": "US-Iran situation began to 'deteriorate' again, Pakistan still trying to end war: PM Shehbaz The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORU50dEtkdVU5T3BoNkhoaXVaV0FRbngzdzZRLTRYR012VHJGMVJjUDNEZTgxRmhSVVpwTTdoOVM3cU1QeEFFRjIxc0VsbUg2VE0tcjVreFFhMG9fR2RqZ24xNE0zQWJJMFlPb04zcklLdTNTLWIybGlTLWtodmRIZ1F5THlFNUd5dGpOVEZmTklLdXV4ZDhGMlFLQkdSZlJIclRKSDV5bUxacUxzRUNNZlgxX3dLVlppTzZSbTlQa1VrV0nSAcsBQVVfeXFMTkdXRHJMWVRYeVpndWtEM0VCVXBUZ3dtZ2l2VXh5YnlrNU5JREhGV0lraEs5cWRWSkNsUnR0ck12UkZFSkJZQUxCTGVNSzNTQzEwN3Bvdnktd01KcnlWTXpkd3VlMUtyaThXX0stZGhPNmt1NF9XTDBwSngzclViUk9DazBEQjFSWVBpOURfOGp0WTlLcDk0U0VPbl95SXYyekRDbzl6amVIR0tIdnhqM3FVMmRrbVZ3UVRLSEtqUmpEVUpqVkZmM1VybE0?oc=5",
+          "published_at": "2026-12-22T07:44:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORU50dEtkdVU5T3BoNkhoaXVaV0FRbngzdzZRLTRYR012VHJGMVJjUDNEZTgxRmhSVVpwTTdoOVM3cU1QeEFFRjIxc0VsbUg2VE0tcjVreFFhMG9fR2RqZ24xNE0zQWJJMFlPb04zcklLdTNTLWIybGlTLWtodmRIZ1F5THlFNUd5dGpOVEZmTklLdXV4ZDhGMlFLQkdSZlJIclRKSDV5bUxacUxzRUNNZlgxX3dLVlppTzZSbTlQa1VrV0nSAcsBQVVfeXFMTkdXRHJMWVRYeVpndWtEM0VCVXBUZ3dtZ2l2VXh5YnlrNU5JREhGV0lraEs5cWRWSkNsUnR0ck12UkZFSkJZQUxCTGVNSzNTQzEwN3Bvdnktd01KcnlWTXpkd3VlMUtyaThXX0stZGhPNmt1NF9XTDBwSngzclViUk9DazBEQjFSWVBpOURfOGp0WTlLcDk0U0VPbl95SXYyekRDbzl6amVIR0tIdnhqM3FVMmRrbVZ3UVRLSEtqUmpEVUpqVkZmM1VybE0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a00fc876d0d072200c2f7e65",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:30:00+00:00",
+      "last_update": "2026-12-22T07:30:00+00:00",
+      "event": "Karachi set to host President’s Cup",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cup",
+        "express",
+        "host",
+        "karachi",
+        "president",
+        "set",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Karachi set to host President’s Cup The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLWjJROUZnMjVUWGlqb1RHOWRZakh6VlZ4ZTFfTS1xNjdUYzFtbGZpM3FVTnA3WHB5MVNOY3BjUzdUcS1COGNUdDdBZFRnTlpsdXFPZExCS05wOHZ1OXp2S0ZXWHJ6MTFDYXFqaWtBSVVrY3RfLUM4WVlGUdIBgwFBVV95cUxPbVZsemNhaG1hZ3FCdG8tSmE3N1JTNUVzZGtqV2NaRXR5VjR6UnpLcWFETWVCV0V2bWt0UktaQ0pPSjVSSzNsX1JIelNlMlRSYklNbzd3eGVyalFNTHkxd01wRmoyWFhLZ0swdmNHQjJaYksyWktXYlh1MmFkRVNEWU4yOA?oc=5",
+          "published_at": "2026-12-22T07:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLWjJROUZnMjVUWGlqb1RHOWRZakh6VlZ4ZTFfTS1xNjdUYzFtbGZpM3FVTnA3WHB5MVNOY3BjUzdUcS1COGNUdDdBZFRnTlpsdXFPZExCS05wOHZ1OXp2S0ZXWHJ6MTFDYXFqaWtBSVVrY3RfLUM4WVlGUdIBgwFBVV95cUxPbVZsemNhaG1hZ3FCdG8tSmE3N1JTNUVzZGtqV2NaRXR5VjR6UnpLcWFETWVCV0V2bWt0UktaQ0pPSjVSSzNsX1JIelNlMlRSYklNbzd3eGVyalFNTHkxd01wRmoyWFhLZ0swdmNHQjJaYksyWktXYlh1MmFkRVNEWU4yOA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba9ef579c0fb3efefd5f31d2",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:14:00+00:00",
+      "last_update": "2026-12-22T07:14:00+00:00",
+      "event": "Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "addressing",
+        "all",
+        "ambassadors",
+        "bab",
+        "ceasefire",
+        "community",
+        "december",
+        "describes",
+        "during",
+        "efforts",
+        "for",
+        "geo",
+        "golden",
+        "his",
+        "hormuz",
+        "iran",
+        "making",
+        "mandeb",
+        "minister",
+        "news",
+        "official",
+        "oman",
+        "out",
+        "overseas",
+        "pakistan",
+        "pakistani",
+        "pakistanis",
+        "prime",
+        "role",
+        "says",
+        "screengrab",
+        "sharif",
+        "shehbaz",
+        "the",
+        "via",
+        "visit",
+        "war",
+        "will",
+        "words",
+        "written",
+        "youtube"
+      ],
+      "source_excerpt": "Prime Minister Shehbaz Sharif addressing the Pakistani community in Oman during his official visit, December 22, 2026. — Screengrab via YouTube/Geo News Pakistan's role in US-Iran war will be written in golden words: PM.PM describes overseas Pakistanis as \"ambassadors of...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman",
+          "published_at": "2026-12-22T07:14:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTy1STTBXdHlCVzRZMlY2R1JBU3dOVUxuY1BrYU91OWdzMHZjdWQ1MXpZV3NRU1ZHR3F1V2p5c2hWRjFFaWFuTWpOVTM3SThKQWJTYVprY2h3STFMaGdvUlQ5bG81YVRNd1pqUW1RUjMxcjJRb0RuVTBUdzdtTG5MQ0RBeXM1dmJiMVVBLVh6eWdzWE5TbjFNd3o5ZzZxNUFlTUE2cURlRk1Ga2F3STBhNmJxcXVIa1hmQi1pNHh4Z0cyYXdB?oc=5",
+          "published_at": "2026-12-22T07:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman",
+        "publisher_url": "https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "29b3012991074eca16bbf038",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:39:10+00:00",
+      "last_update": "2026-12-22T07:39:10+00:00",
+      "event": "Pakistan to emerge as third-largest exhibitor at Heimtextil 2027 in Germany",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "emerge",
+        "exhibitor",
+        "germany",
+        "heimtextil",
+        "largest",
+        "pakistan",
+        "third"
+      ],
+      "source_excerpt": "Pakistan to emerge as third-largest exhibitor at Heimtextil 2027 in Germany",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-to-emerge-as-third-largest-exhibitor-at-heimtextil-2027-in-germany",
+          "published_at": "2026-12-22T07:39:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-to-emerge-as-third-largest-exhibitor-at-heimtextil-2027-in-germany",
+        "publisher_url": "https://arynews.tv/pakistan-to-emerge-as-third-largest-exhibitor-at-heimtextil-2027-in-germany",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "638a269f033b4b68a50d7d26",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:19:19+00:00",
+      "last_update": "2026-12-22T07:19:19+00:00",
+      "event": "Netflix Pakistan users can now pay monthly fees without extra bank charges",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bank",
+        "can",
+        "charges",
+        "extra",
+        "fees",
+        "monthly",
+        "netflix",
+        "now",
+        "pakistan",
+        "pay",
+        "users",
+        "without"
+      ],
+      "source_excerpt": "Netflix Pakistan users can now pay monthly fees without extra bank charges",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/netflix-pakistan-users-can-now-pay-monthly-fees-without-extra-bank-charges",
+          "published_at": "2026-12-22T07:19:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/netflix-pakistan-users-can-now-pay-monthly-fees-without-extra-bank-charges",
+        "publisher_url": "https://arynews.tv/netflix-pakistan-users-can-now-pay-monthly-fees-without-extra-bank-charges",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f99548b5e5d3e28228deb38",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:23:02+00:00",
+      "last_update": "2026-12-22T06:23:02+00:00",
+      "event": "Pakistan calls for greater Global South role in shaping AI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "for",
+        "geo",
+        "global",
+        "greater",
+        "news",
+        "pakistan",
+        "role",
+        "shaping",
+        "south"
+      ],
+      "source_excerpt": "Pakistan calls for greater Global South role in shaping AI Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXcwRF84U2ZscEp0X2V4eHBISWFDbFQydW12bFg2Qkxab0ZDdDh0RldzdXZYVXVWMkdoOGpSc3RZbWFLOWVwalB2RVZKOUJMd0RfQTRyZEFTVEVCeThTamFfVXZxc0d6ZFVpNHVGeTMwdjN3TFJ5VEU5VnJSM21NOTFQUmNJNDdNdzZlWERIN1E3OEhBNnc?oc=5",
+          "published_at": "2026-12-22T06:23:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXcwRF84U2ZscEp0X2V4eHBISWFDbFQydW12bFg2Qkxab0ZDdDh0RldzdXZYVXVWMkdoOGpSc3RZbWFLOWVwalB2RVZKOUJMd0RfQTRyZEFTVEVCeThTamFfVXZxc0d6ZFVpNHVGeTMwdjN3TFJ5VEU5VnJSM21NOTFQUmNJNDdNdzZlWERIN1E3OEhBNnc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bd62b5060fbe5e3599b8094a",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:08:16+00:00",
+      "last_update": "2026-12-22T07:08:16+00:00",
+      "event": "PM Shehbaz says Pakistan's defence strength deters enemies from hostile moves",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "defence",
+        "deters",
+        "dunya",
+        "enemies",
+        "from",
+        "hostile",
+        "moves",
+        "news",
+        "pakistan",
+        "says",
+        "shehbaz",
+        "strength"
+      ],
+      "source_excerpt": "PM Shehbaz says Pakistan's defence strength deters enemies from hostile moves Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uMFZHQjVEZnJFUGVlMUdiaTE0SUVBQ1h0cWZRZ0ZvbWJJXzk5RFUwaUlvYVpLaTVPZDBJVVJ2clp6MEx6aTl4QlN3SWljLXlI0gFWQVVfeXFMUHZkbVgyLWtlNlVGTmhqWnJSZzA3b2VQdnM2elBXWXZ4U0NpYV9NWEZ6TjBRbDY5UUQ2aGlZSWZfZGE3TWRvOUUxb24ySUFITTBfT2JpWEE?oc=5",
+          "published_at": "2026-12-22T07:08:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uMFZHQjVEZnJFUGVlMUdiaTE0SUVBQ1h0cWZRZ0ZvbWJJXzk5RFUwaUlvYVpLaTVPZDBJVVJ2clp6MEx6aTl4QlN3SWljLXlI0gFWQVVfeXFMUHZkbVgyLWtlNlVGTmhqWnJSZzA3b2VQdnM2elBXWXZ4U0NpYV9NWEZ6TjBRbDY5UUQ2aGlZSWZfZGE3TWRvOUUxb24ySUFITTBfT2JpWEE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b4d6663619f5914fac6f032b",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:01:56+00:00",
+      "last_update": "2026-12-22T05:01:56+00:00",
+      "event": "Taylor Swift turns up in red winter look to support Travis Kelce at Chiefs Game",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "chiefs",
+        "game",
+        "kelce",
+        "look",
+        "red",
+        "support",
+        "swift",
+        "taylor",
+        "travis",
+        "turns",
+        "winter"
+      ],
+      "source_excerpt": "Taylor Swift turns up in red winter look to support Travis Kelce at Chiefs Game ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2dRU2dGSUJyN3BVXzBwbk9PQWVFd05JT1pzOW1qZUFuSTZGc0VLazh2MktZbW9LbkRtZG9VZWpYZ0Z0dnl0VXJjUy15VjhxdHNSbmZ6YUxaRzFZQU13ZVA4LUhRNjhCMGFwQzNtQkpYWlFMWmFwWS04bkM0NUpMcmxOYXFQSVUxUEgxN2hiNzhsZFBXdlA0Qm42bFVBRzA?oc=5",
+          "published_at": "2026-12-22T05:01:56+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/taylor-swift-turns-up-in-red-winter-look-to-support-travis-kelce-at-chiefs-game",
+          "published_at": "2026-12-22T05:01:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2dRU2dGSUJyN3BVXzBwbk9PQWVFd05JT1pzOW1qZUFuSTZGc0VLazh2MktZbW9LbkRtZG9VZWpYZ0Z0dnl0VXJjUy15VjhxdHNSbmZ6YUxaRzFZQU13ZVA4LUhRNjhCMGFwQzNtQkpYWlFMWmFwWS04bkM0NUpMcmxOYXFQSVUxUEgxN2hiNzhsZFBXdlA0Qm42bFVBRzA?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "35635351f4ae06b9b8cfafd4",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T04:51:21+00:00",
+      "last_update": "2026-12-22T04:51:21+00:00",
+      "event": "Bipasha Basu sends heartfelt support to Bigg Boss 20 runner-up Qazi Touqeer",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "basu",
+        "bigg",
+        "bipasha",
+        "boss",
+        "heartfelt",
+        "qazi",
+        "runner",
+        "sends",
+        "support",
+        "touqeer"
+      ],
+      "source_excerpt": "Bipasha Basu sends heartfelt support to Bigg Boss 20 runner-up Qazi Touqeer ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0dPZk0wNUlmQTN4WXJXN001OFE3LVlZZHFiYmdfZWFTSVJUdmZqRDgzUk9KclIyY3Y1ZjhrbkRNYTZmWHFadGFWanRJdnlPSHRMSmwxR1p6amdoQll1bURpbEhZWnNpX1F4Yzh2MkFtQ3AwMk50aDExODA3WFE0ZVFDVlVqWXBDdk1GMUt4RHFDTWtkdGFULVZB?oc=5",
+          "published_at": "2026-12-22T04:51:21+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/bipasha-basu-sends-heartfelt-support-to-bigg-boss-20-runner-up-qazi-touqeer",
+          "published_at": "2026-12-22T04:51:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0dPZk0wNUlmQTN4WXJXN001OFE3LVlZZHFiYmdfZWFTSVJUdmZqRDgzUk9KclIyY3Y1ZjhrbkRNYTZmWHFadGFWanRJdnlPSHRMSmwxR1p6amdoQll1bURpbEhZWnNpX1F4Yzh2MkFtQ3AwMk50aDExODA3WFE0ZVFDVlVqWXBDdk1GMUt4RHFDTWtkdGFULVZB?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f43b87d8e818015dc790bea9",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T05:03:30+00:00",
+      "last_update": "2026-12-22T05:03:30+00:00",
+      "event": "Punjab assembly speaker terms abolition of beldar cadre ‘mistaken decision’",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abolition",
+        "assembly",
+        "beldar",
+        "cadre",
+        "decision",
+        "mistaken",
+        "punjab",
+        "speaker",
+        "terms"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2052993/punjab-assembly-speaker-terms-abolition-of-beldar-cadre-mistaken-decision",
+          "published_at": "2026-12-22T05:03:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2052993/punjab-assembly-speaker-terms-abolition-of-beldar-cadre-mistaken-decision",
+        "publisher_url": "https://www.dawn.com/news/2052993/punjab-assembly-speaker-terms-abolition-of-beldar-cadre-mistaken-decision",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56960d57bc05414236ccc289",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T04:53:27+00:00",
+      "last_update": "2026-12-22T04:53:27+00:00",
+      "event": "Is there a possibility of a PTI govt in KP with a different, more palatable chief minister?",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chief",
+        "different",
+        "govt",
+        "minister",
+        "more",
+        "palatable",
+        "possibility",
+        "pti",
+        "there",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052988/is-there-a-possibility-of-a-pti-govt-in-kp-with-a-different-more-palatable-chief-minister",
+          "published_at": "2026-12-22T04:53:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052988/is-there-a-possibility-of-a-pti-govt-in-kp-with-a-different-more-palatable-chief-minister",
+        "publisher_url": "https://www.dawn.com/news/2052988/is-there-a-possibility-of-a-pti-govt-in-kp-with-a-different-more-palatable-chief-minister",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "608470dbe415ff00650f62e0",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T07:49:00+00:00",
+      "last_update": "2026-12-22T07:49:00+00:00",
+      "event": "Prince Harry team breaks silence after Palace spoils King Charles plan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "breaks",
+        "charles",
+        "geo",
+        "harry",
+        "king",
+        "news",
+        "palace",
+        "plan",
+        "prince",
+        "silence",
+        "spoils",
+        "team"
+      ],
+      "source_excerpt": "Prince Harry team breaks silence after Palace spoils King Charles plan Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzcxU0RHQ3Q2ZjJYY1I5a3J1bXJfcTFKUm1OdzctcUM5cDZWM2RfcU9aRVZQOFpnd0JKcFpMRndkWWdFZlBhNGc3X3p5a2hRMkp5T21oTGFuUUptZTk2dzViNUhBRXptVHBTRGhSN2JEVkMwcXhmZDVqbmZXVjd1a2NfLW1ZN2JabVNwR2p4bWpDVXhZb3lmMFA3cWRVbkwxTGVYOWlR?oc=5",
+          "published_at": "2026-12-22T07:49:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696064-prince-harry-team-breaks-silence-after-palace-spoils-king-charles-plan",
+          "published_at": "2026-12-22T07:49:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzcxU0RHQ3Q2ZjJYY1I5a3J1bXJfcTFKUm1OdzctcUM5cDZWM2RfcU9aRVZQOFpnd0JKcFpMRndkWWdFZlBhNGc3X3p5a2hRMkp5T21oTGFuUUptZTk2dzViNUhBRXptVHBTRGhSN2JEVkMwcXhmZDVqbmZXVjd1a2NfLW1ZN2JabVNwR2p4bWpDVXhZb3lmMFA3cWRVbkwxTGVYOWlR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb6b3d54112f400aa022fc9d",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:57:58+00:00",
+      "last_update": "2026-12-22T06:57:58+00:00",
+      "event": "‘I would kick the guy out’: Naseeruddin Shah on 'Dhurandhar'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dhurandhar",
+        "guy",
+        "kick",
+        "naseeruddin",
+        "out",
+        "samaa",
+        "shah",
+        "the",
+        "would"
+      ],
+      "source_excerpt": "‘I would kick the guy out’: Naseeruddin Shah on 'Dhurandhar' samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlpjYW1lSmZUdTgyR0wyNjZjdHR6UWJCRk9Rc2lYMW5Dbk8tbDl4TEg4aS1leGJobkNrRlZya3R2dHRmRzhGcml6YVkybjRrNkRmd3J6VkZwcWJqSWFuRktXQ0luRks2ejJFVV9obWNZVUoydkxUUUhXZk8zNHhNT0t5VGU2OTk4NmhGQmI1Wm0?oc=5",
+          "published_at": "2026-12-22T06:57:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlpjYW1lSmZUdTgyR0wyNjZjdHR6UWJCRk9Rc2lYMW5Dbk8tbDl4TEg4aS1leGJobkNrRlZya3R2dHRmRzhGcml6YVkybjRrNkRmd3J6VkZwcWJqSWFuRktXQ0luRks2ejJFVV9obWNZVUoydkxUUUhXZk8zNHhNT0t5VGU2OTk4NmhGQmI1Wm0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4d4936f1f05ce5b10244d1b8",
+      "remembered_at": "2026-12-22T08:00:49.315837+00:00",
+      "event_date": "2026-12-22T06:10:23+00:00",
+      "last_update": "2026-12-22T06:10:23+00:00",
+      "event": "US carries out strike in Iraq, killing 4, including 3 Iranians",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "carries",
+        "including",
+        "iranians",
+        "iraq",
+        "killing",
+        "out",
+        "samaa",
+        "strike"
+      ],
+      "source_excerpt": "US carries out strike in Iraq, killing 4, including 3 Iranians samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTZ5M3RRd3pIV0RNMmgzNmxJQUJLaUlLX2FhYU1HdjN6emM0SUVvQWo2R1ctZjBrU1hxZDFoc19pV0FEclFCYTMtWkNMbl9mQkl2QW1FMjMtOHNwNWZEVWhiby1qeVNDZWYwd3RRbXJvRmV1WkRBQnBHTlBHNkpoQk5nWGlqZzNjSzllRFBwOHUwRENrVV93?oc=5",
+          "published_at": "2026-12-22T06:10:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTZ5M3RRd3pIV0RNMmgzNmxJQUJLaUlLX2FhYU1HdjN6emM0SUVvQWo2R1ctZjBrU1hxZDFoc19pV0FEclFCYTMtWkNMbl9mQkl2QW1FMjMtOHNwNWZEVWhiby1qeVNDZWYwd3RRbXJvRmV1WkRBQnBHTlBHNkpoQk5nWGlqZzNjSzllRFBwOHUwRENrVV93?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-22T01:47:29.713911+00:00"
+  "updated_at": "2026-12-22T08:00:49.315837+00:00"
 }
