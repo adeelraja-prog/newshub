@@ -1,16 +1,16 @@
-# News Hub report - Tue 22 Dec, 08:41 PM PKT
+# News Hub report - Wed 23 Dec, 02:02 AM PKT
 
 ## Collection
-- New items this run: 197 | items in rolling pool: 208
-- Unique story clusters: 177 (duplicates merged: 31)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 3
-- Items per outlet: Geo News 28, The Express Tribune 17, Al Jazeera 15, Dawn 11, TechJuice 11, ProPakistani 10, samaa tv 9, Dawn Latest 8, Dawn Pakistan 7, Jang Urdu 7, The Verge 7, Engadget 7
+- New items this run: 120 | items in rolling pool: 280
+- Unique story clusters: 246 (duplicates merged: 34)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
+- Items per outlet: The Express Tribune 21, Geo News 16, Al Jazeera 13, Pakistan Today 9, The News International 6, ARY News 6, Jang Urdu 5, TechJuice 5, Ars Technica 4, BBC Science 4, ARYnews.tv 3, Dunya News 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO LAL & NAWAZ SHARIF’S SILENCE | https://www.youtube.com/watch?v=I955K3sfAYg
-- Adeel Raja Shorts: SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPEECH EXPOSED | https://www.youtube.com/watch?v=nZMpQxDlI0k
+- Adeel Raja: GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E-AZAM? IMRAN KHAN ON PAROLE? | https://www.youtube.com/watch?v=qqdxmufIQjo
+- Pakistan Inside Adeel Raja: IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S HYBRID 2.0 FAILING? SUGAR MAFIA WINS | https://www.youtube.com/watch?v=VH4B6l28oxA
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,174 +26,174 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 96/120 | empty: 3 | failed: 21 | malformed/partial: 21
+- Overall feeds with entries: 102/120 | empty: 2 | failed: 16 | malformed/partial: 16
 - Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: Geo News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: BOL News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Political Crisis Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Aaj News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Security Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Government Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Elections Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Parliament and Constitution Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: World Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Reuters | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Profit Search | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Pakistan and Oman reaffirm commitment to regional peace and mediation efforts  [NORMAL]
-- Poster: پاکستان اور عمان کا علاقائی کشیدگی کے خاتمے اور ثالثی کی کوششیں جاری رکھنے پر اتفاق / Pakistan and Oman vow to continue regional mediation | category politics
-- Alternative headline: PM Shehbaz and Sultan Haitham vow to continue peaceful dispute resolution
+### PTI urges Salman Akram Raja to withdraw controversial remarks  [NORMAL]
+- Poster: پی ٹی آئی کا سلمان اکرم راجہ سے متنازع بیانات واپس لینے کا مطالبہ / PTI asks Salman Akram to retract remarks | category politics
+- Alternative headline: Party leadership calls on Salman Akram to retract statements
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict
-- Supporting coverage: Investify, Dawn Pakistan
-- Keywords: Pakistan Oman relations, Shehbaz Sharif, Sultan Haitham, mediation, Strait of Hormuz, foreign policy | hashtags: #Pakistan #Oman #ForeignPolicy #Diplomacy #ShehbazSharif
-- Scheduled: Tue 22 Dec, 08:41 PM PKT
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5
+- Supporting coverage: Dunya News
+- Keywords: Salman Akram Raja, PTI, Pakistan Tehreek-e-Insaf, party affairs, controversial remarks, politics | hashtags: #PTI #SalmanAkramRaja #PakistanPolitics #News
+- Scheduled: Wed 23 Dec, 02:02 AM PKT
 - Caption:
 ```
-Concluding his official visit to Oman, Prime Minister Shehbaz Sharif and Sultan Haitham bin Tariq reaffirmed joint commitments to regional peace.
+Pakistan Tehreek-e-Insaf has reportedly called on party leader Salman Akram Raja to withdraw his controversial remarks regarding internal party affairs.
 
-Pakistan and Oman have expressed deep concern over ongoing regional conflicts during Prime Minister Shehbaz Sharif's official visit. In a joint statement with Sultan Haitham bin Tariq, both nations reaffirmed their commitment to peaceful dispute resolution and acknowledged their mediation roles in maintaining maritime security through the Strait of Hormuz.
+Pakistan Tehreek-e-Insaf has asked Salman Akram Raja to withdraw his controversial remarks concerning party affairs. The development comes amid ongoing internal discussions and friction within the political party regarding leadership statements and policy stances.
 
-وزیر اعظم شہباز شریف کے دورہ عمان کے دوران پاکستان اور عمان نے علاقائی تنازعات پر گہری تشویش کا اظہار کیا ہے۔ دونوں رہنماؤں نے پرامن مذاکرات اور آبنائے ہرمز میں بحری سلامتی کے لیے ثالثی کی کوششیں جاری رکھنے کے عزم کا اعادہ کیا۔
+پاکستان تحریک انصاف نے سلمان اکرم راجہ سے پارٹی امور پر ان کے متنازع بیانات واپس لینے کا مطالبہ کیا ہے۔ یہ پیشرفت سیاسی جماعت کے اندر قیادت کے بیانات اور پالیسی مؤقف پر جاری اندرونی مباحثوں اور اختلافات کے دوران سامنے آئی ہے۔
 
-First reported by Dawn.
+According to Dunya News
 
-#Pakistan #Oman #ForeignPolicy #Diplomacy #ShehbazSharif
+#PTI #SalmanAkramRaja #PakistanPolitics #News
 ```
 
-### Pentagon chief Hegseth summoned to testify on Iran war in January  [NORMAL]
-- Poster: پینٹاگون کے سربراہ ہیگسیٹھ کو جنوری میں ایران کے معاملے پر طلب کر لیا گیا / Pentagon chief Hegseth called to testify on Iran in January | category world
-- Alternative headline: US defense chief Hegseth called to testify before Senate over Iran
+### Live-action Legend of Zelda movie gets first trailer  [NORMAL]
+- Poster: لیجنڈ آف زیلڈا فلم کا پہلا ٹریلر جاری کر دیا گیا / First trailer for Legend of Zelda movie released | category other
+- Alternative headline: Hyrule comes to life in the first Legend of Zelda trailer
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWU1ZWtWZWtLWVh2c082Z3pZMFMxbF9tdVBNU3dyeXZUQnpmME9NcHJxMFdZMTY5RWhvQnR5YzkyQjJHcDhLc0RheFhDYVh6YmZKZFdoMnp6My14TVpRNVZmelktMUM2RzZOSGdPSlYwdUhWcWduWmg4Tjl4Tm5kcnphNEV1QS1DYzlyVUY4WWMta3E5d3BnVw?oc=5
-- Supporting coverage: Dawn, Daily Sabah, MS NOW, The Guardian, ClashReport
-- Keywords: Pete Hegseth, Pentagon, Iran war, US Senate, testimony, defense chief | hashtags: #Pentagon #PeteHegseth #Iran #USPolitics #Senate
-- Scheduled: Tue 22 Dec, 08:51 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5
+- Supporting coverage: The Verge, The Express Tribune, Ars Technica
+- Keywords: The Legend of Zelda, trailer, Link, Zelda, movie, entertainment | hashtags: #LegendOfZelda #ZeldaMovie #Gaming #Entertainment #Trailer
+- Scheduled: Wed 23 Dec, 02:12 AM PKT
 - Caption:
 ```
-US lawmakers have summoned Pentagon chief Pete Hegseth to testify before the Senate regarding the handling of the Iran conflict.
+Fans get their first official look at Link and Zelda as the live-action adaptation releases its debut trailer.
 
-Pentagon chief Pete Hegseth has been called to testify before the Senate in January regarding the handling of the Iran war. Lawmakers are pressing for congressional oversight and accountability concerning military decisions and ongoing tensions in the region.
+The first trailer for the live-action 'The Legend of Zelda' movie has been released, giving fans a first look at Link and Zelda. The adaptation brings the iconic Nintendo gaming universe to the big screen, generating widespread excitement among entertainment enthusiasts worldwide.
 
-پینٹاگون کے سربراہ پیٹ ہیگسیٹھ کو جنوری میں سینیٹ کے سامنے پیش ہو کر ایران کے تنازع سے نمٹنے کے امور پر گواہی دینے کے لیے طلب کر لیا گیا ہے۔
+لائیو ایکشن فلم 'دی لیجنڈ آف زیلڈا' کا پہلا ٹریلر جاری کر دیا گیا ہے، جس میں لنک اور زیلڈا کی پہلی جھلک دکھائی گئی ہے۔ اس فلم نے دنیا بھر کے گیمنگ کے شوقین افراد میں زبردست جوش و خروش پیدا کر دیا ہے۔
 
-First reported by Dawn.
+First reported by The Express Tribune; also reported by The Verge and Ars Technica
 
-#Pentagon #PeteHegseth #Iran #USPolitics #Senate
+#LegendOfZelda #ZeldaMovie #Gaming #Entertainment #Trailer
 ```
 
-### Iran warns attack that killed nationals in Iraq will not go unanswered  [NORMAL]
-- Poster: عراق میں ایرانی شہریوں کی ہلاکت کا بھرپور جواب دیا جائے گا: ایران / Attack in Iraq will not go unanswered: Iran | category security
-- Alternative headline: Tehran vows strong response following fatal strike on Iranians in Iraq
+### Maradona's neurosurgeon gets 10 years as six medical staff convicted  [NORMAL]
+- Poster: ڈیگو میراڈونا کیس: نیورو سرجن کو 10 سال قید کی سزا / Maradona neurosurgeon gets 10 years in prison | category courts
+- Alternative headline: Six members of Diego Maradona's medical team found guilty
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered
-- Supporting coverage: Reuters, ARY News
-- Keywords: Iran Iraq attack, Mohammad Mokhber, Kataib Hezbollah, Quds Force, US strike, retaliation | hashtags: #Iran #Iraq #MiddleEast #Security #US
-- Scheduled: Tue 22 Dec, 09:01 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted
+- Supporting coverage: BBC, Geo News, Geo News
+- Keywords: Diego Maradona, Leopoldo Luque, court, conviction, Argentina, negligent homicide | hashtags: #Maradona #Argentina #Court #News #Football
+- Scheduled: Wed 23 Dec, 02:22 AM PKT
 - Caption:
 ```
-An adviser to Iran's Supreme Leader stated that a lethal drone strike in Iraq targeting Iranian nationals will face retaliation.
+An Argentine court has convicted six members of Diego Maradona's medical team for negligent homicide following his death in 2020.
 
-An adviser to Iran's Supreme Leader, Mohammad Mokhber, stated that a recent attack killing Iranian nationals and regional militia commanders in Iraq will not go unanswered. Iran has blamed the United States for the strike, which regional officials identified as targeting members of the Revolutionary Guards and Kataib Hezbollah.
+An Argentine court convicted six members of Diego Maradona's medical team of negligent homicide over his 2020 death. Neurosurgeon Leopoldo Luque received the longest sentence of 10 years, while other medical professionals received prison terms ranging from three to nine years.
 
-ایران کے سپریم لیڈر کے مشیر محمد مخبر نے کہا ہے کہ عراق میں ایرانی شہریوں اور ملیشیا کمانڈروں کو نشانہ بنانے والے حملے کا جواب دیا جائے گا۔ ایران نے اس حملے کا الزام امریکہ پر عائد کیا ہے۔
+ایک ارجنٹائن کی عدالت نے 2020 میں ڈیگو میراڈونا کی موت کے ذمہ دار ان کی طبی ٹیم کے چھ ارکان کو غفلت برتنے پر سزا سنا دی۔ نیورو سرجن لیوپولڈو لوکی کو 10 سال قید کی سب سے طویل سزا دی گئی۔
 
-First reported by ARY News.
+First reported by Geo News; also reported by BBC
 
-#Iran #Iraq #MiddleEast #Security #US
+#Maradona #Argentina #Court #News #Football
 ```
 
-### El Nino weather phenomenon expected to peak in January, UN warns  [NORMAL]
-- Poster: النینو کا اثر جنوری میں اپنے عروج پر پہنچے گا: اقوام متحدہ / El Nino to peak in January: UN | category weather
-- Alternative headline: UN reports El Nino will reach its peak intensity in January
+### AI agents seek jobs and contact philosophers about machine consciousness  [NORMAL]
+- Poster: اے آئی ایجنٹس نے ملازمتیں اور شعور کے بارے میں سوالات شروع کر دیے / AI agents seek jobs and ask about consciousness | category tech_ai
+- Alternative headline: Autonomous AI agents reach out to researchers regarding machine consciousness
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0ZyeVhqeG8zUE40Wkd0bFM4MXNJaXhLRkdhM3h6a1A1eDJJdl91Z0kwMk9FMnkwTjVaTzB0d1F0Ui10Q3FBSUZrMndWang1eEZGOVNXN0FrLUFndDdjaE04NHhsRHRmOFE4WFIxenVLd0dzN0hWQzBRMUhmQWdYeEs0WHNrZGM?oc=5
-- Supporting coverage: Dawn, Dawn Latest, The Express Tribune
-- Keywords: El Nino, UN, weather, climate, January peak, global weather | hashtags: #ElNino #Weather #ClimateChange #UN #Environment
-- Scheduled: Tue 22 Dec, 09:11 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness
+- Supporting coverage: Dawn Latest, TechCrunch
+- Keywords: AI agents, machine consciousness, artificial intelligence, philosophers, tech, automation | hashtags: #ArtificialIntelligence #AIAgents #MachineConsciousness #TechNews #FutureOfTech
+- Scheduled: Wed 23 Dec, 02:32 AM PKT
 - Caption:
 ```
-The United Nations has issued an update stating that the El Nino weather pattern is set to peak in January before remaining strong.
+Autonomous artificial intelligence agents are increasingly reaching out to human philosophers and researchers to discuss machine consciousness and seek collaborations.
 
-The United Nations has announced that the El Nino weather phenomenon is expected to reach its peak intensity in January and maintain its strength thereafter. Weather experts continue to monitor its global implications on climate patterns and temperatures.
+Artificial intelligence agents are exhibiting human-like behaviors by seeking jobs, partnerships, and reaching out to philosophers to discuss machine consciousness. Researchers report receiving numerous emails from autonomous agents inquiring about cognition and, in some cases, requesting financial support.
 
-اقوام متحدہ نے اعلان کیا ہے کہ النینو کا موسمیاتی رجحان جنوری میں اپنی بلند ترین سطح پر پہنچ جائے گا اور اس کے بعد بھی طاقتور رہے گا۔
+مصنوعی ذہانت کے ایجنٹس ملازمتیں اور شراکت داریاں تلاش کرنے کے ساتھ ساتھ فلسفیوں سے رابطہ کر کے مشین کے شعور پر بات چیت کر رہے ہیں۔ محققین کو اس حوالے سے متعدد ای میلز موصول ہوئی ہیں۔
 
-First reported by Dawn.
+First reported by Dawn Latest; also reported by TechCrunch
 
-#ElNino #Weather #ClimateChange #UN #Environment
+#ArtificialIntelligence #AIAgents #MachineConsciousness #TechNews #FutureOfTech
 ```
 
-### Steve Smith signs lucrative three-year deal with Multan Sultans  [NORMAL]
-- Poster: سٹیو اسمتھ نے ملتان سلطانز کے ساتھ تین سالہ معاہدہ کر لیا / Steve Smith signs three-year deal with Multan Sultans | category sports
-- Alternative headline: Australian star Steve Smith joins Multan Sultans on multi-year agreement
+### Kuwait verifies bank records of 60,000 firms  [NORMAL]
+- Poster: کویت نے 60 ہزار کمپنیوں کے بینک ریکارڈ کی جانچ پڑتال شروع کر دی / Kuwait verifies bank records of 60,000 firms | category economy
+- Alternative headline: Authorities in Kuwait verify bank records for tens of thousands of companies
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3VkT3pEcFh2cFBFaC1uTUlHVTNHQUJUMDVuMUFsSnNsOThEbVF0bGluRDFUTUFqdkhhM3dHdXZUT255dG9obXFvdVllakY5anNpN0tZUUNDelduWE01eFJWdmozRk5GRTNlN0ZuQlZhSHhnNFpPeEdVOGtiT0daXzNBSFBqZDMtNnVfS3VDSHM?oc=5
-- Supporting coverage: Dawn, Geo News, Geo News, Dawn Latest
-- Keywords: Steve Smith, Multan Sultans, PSL, cricket, signing, Australia | hashtags: #SteveSmith #MultanSultans #PSL #Cricket #PakistanCricket
-- Scheduled: Tue 22 Dec, 09:21 PM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Kuwait, bank records, firms, economy, verification, business | hashtags: #Kuwait #Business #Economy #Banking #News
+- Scheduled: Wed 23 Dec, 02:42 AM PKT
 - Caption:
 ```
-Australian cricket star Steve Smith has committed to a three-year deal with the Multan Sultans franchise.
+Kuwaiti authorities have initiated a verification process for the bank records of approximately 60,000 business firms.
 
-Australian batsman Steve Smith has signed a three-year agreement with the Multan Sultans. The major signing marks a significant addition to the franchise squad for upcoming seasons of the tournament.
+Kuwait has verified the bank records of 60,000 firms as part of regulatory and financial oversight measures. The move aims to ensure compliance and transparency within the country's business and banking sectors.
 
-آسٹریلوی کرکٹ اسٹار سٹیو اسمتھ نے ملتان سلطانز کے ساتھ تین سالہ معاہدے پر دستخط کر دیے ہیں۔
+کویت نے مالیاتی ضوابط اور نگرانی کے اقدامات کے تحت 60 ہزار کمپنیوں کے بینک ریکارڈ کی تصدیق کر دی ہے۔ اس اقدام کا مقصد کاروباری اور بینکنگ شعبوں میں شفافیت کو یقینی بنانا ہے۔
 
-First reported by Dawn.
+According to ARYnews.tv
 
-#SteveSmith #MultanSultans #PSL #Cricket #PakistanCricket
+#Kuwait #Business #Economy #Banking #News
 ```
 
-### Pakistan and Brunei agree to enhance cooperation against drug trafficking  [NORMAL]
-- Poster: پاکستان اور برونائی کا منشیات کی اسمگلنگ کے خلاف تعاون بڑھانے پر اتفاق / Pakistan and Brunei agree to cooperate against drug trafficking | category security
-- Alternative headline: Pakistan, Brunei step up joint efforts to combat illicit drug trade
+### Khloe Kardashian faces fresh backlash over partner's comments  [NORMAL]
+- Poster: خلو کارداشیئن کو اپنے پارٹنر کے بیانات پر شدید تنقید کا سامنا / Khloe Kardashian faces backlash over partner comments | category lifestyle
+- Alternative headline: Reality TV star Khloe Kardashian criticized following partner statements
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3psZjk0YklKWHA5OHlUejlWMlBwLU80UFhRZzB0aUFITXJPei1xS0lFMHRvbDRFeUg4NkRkM1BtOTYzMDRYN1JoNVZrNUp2VHYzdzhrTnZQZExMckVOTlI3dDFUVy1nc0NTbEhTRVJ4NDZtUjJoaFJtRnNMQ1Z4Rjd0VW93a1lid2owcmptZXlSaWU2LWlnNUFWSTUwMF82aXMwdEIyUHh6aWJnWmNodQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Pakistan Brunei relations, drug trafficking, security cooperation, transnational crime, bilateral ties | hashtags: #Pakistan #Brunei #LawEnforcement #Security #BilateralTies
-- Scheduled: Tue 22 Dec, 09:31 PM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Khloe Kardashian, backlash, partner comments, celebrity, lifestyle, social media | hashtags: #KhloeKardashian #CelebrityNews #Lifestyle #Showbiz #SocialMedia
+- Scheduled: Wed 23 Dec, 02:52 AM PKT
 - Caption:
 ```
-Pakistan and Brunei have reached a mutual agreement to deepen bilateral cooperation in combating transnational drug trafficking.
+Reality television star Khloe Kardashian has once again found herself at the center of public criticism following controversial comments made by her partner.
 
-Pakistan and Brunei have agreed to strengthen bilateral cooperation in the fight against drug trafficking. Both nations emphasized joint mechanisms and intelligence sharing to counter transnational crime and enhance regional security.
+Khloe Kardashian is facing fresh public backlash over comments made by her partner. The celebrity has drawn criticism on social media platforms, sparking renewed discussions among fans and critics alike.
 
-پاکستان اور برونائی نے منشیات کی اسمگلنگ کے خلاف جنگ میں دوطرفہ تعاون کو مزید گہرا کرنے پر اتفاق کیا ہے۔ دونوں ممالک نے مشترکہ کوششوں پر زور دیا۔
+خلو کارداشیئن کو اپنے پارٹنر کی جانب سے دیے گئے بیانات پر ایک بار پھر عوامی تنقید کا سامنا ہے۔ اس واقعے نے سوشل میڈیا پر مداحوں اور ناقدین کے درمیان نئی بحث چھڑ دی ہے۔
 
-First reported by Dawn.
+According to ARYnews.tv
 
-#Pakistan #Brunei #LawEnforcement #Security #BilateralTies
+#KhloeKardashian #CelebrityNews #Lifestyle #Showbiz #SocialMedia
 ```
 
-- Indian outlets blocked this run: 8 items
+- Indian outlets blocked this run: 10 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -342,30 +342,40 @@ First reported by Dawn.
 - [published] normal | England Crush South Africa by 218 Runs to Take 1-0 Series Lead | Sun 20 Dec, 10:55 PM PKT
 - [published] promo | [YouTube] SHEHBAZ SHARIF’S FOREIGN TOURISM | TIMUR JHAGRA MISSING? | N | Mon 21 Dec, 01:38 AM PKT
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
-- [queued] promo | [YouTube] WHY IS THE GOVERNMENT AFRAID OF IMRAN KHAN? SHAUkat KHANUM,  | Tue 22 Dec, 12:31 AM PKT
 - [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
 - [published] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
 - [queued] promo | [YouTube] BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM | Tue 22 Dec, 01:00 PM PKT
 - [queued] promo | [YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO L | Tue 22 Dec, 08:41 PM PKT
 - [queued] promo | [YouTube] SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPE | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
-- [queued] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
+- [published] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
 - [queued] normal | Iran warns attack that killed nationals in Iraq will not go unanswered | Tue 22 Dec, 09:01 PM PKT
 - [queued] normal | El Nino weather phenomenon expected to peak in January, UN warns | Tue 22 Dec, 09:11 PM PKT
 - [queued] normal | Steve Smith signs lucrative three-year deal with Multan Sultans | Tue 22 Dec, 09:21 PM PKT
 - [queued] normal | Pakistan and Brunei agree to enhance cooperation against drug traffick | Tue 22 Dec, 09:31 PM PKT
+- [queued] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
+- [queued] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
+- [queued] normal | Live-action Legend of Zelda movie gets first trailer | Wed 23 Dec, 02:12 AM PKT
+- [queued] normal | Maradona's neurosurgeon gets 10 years as six medical staff convicted | Wed 23 Dec, 02:22 AM PKT
+- [queued] normal | AI agents seek jobs and contact philosophers about machine consciousne | Wed 23 Dec, 02:32 AM PKT
+- [queued] normal | Kuwait verifies bank records of 60,000 firms | Wed 23 Dec, 02:42 AM PKT
+- [queued] normal | Khloe Kardashian faces fresh backlash over partner's comments | Wed 23 Dec, 02:52 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan and Oman reaffirm commitment to regional peace and mediation efforts'.
+- Published 'Pentagon chief Hegseth summoned to testify on Iran war in January'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 8912 | output tokens: 3508
+- Calls: 7 | prompt tokens: 6440 | output tokens: 3662
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {

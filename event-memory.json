@@ -301366,7 +301366,1345 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e406f85498f6d4e4932677a7",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T14:09:36+00:00",
+      "last_update": "2026-12-22T19:30:18+00:00",
+      "event": "‘The Legend of Zelda’ trailer reveals first look at Link and Zelda",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "express",
+        "first",
+        "legend",
+        "link",
+        "look",
+        "reveals",
+        "the",
+        "trailer",
+        "tribune",
+        "zelda"
+      ],
+      "source_excerpt": "‘The Legend of Zelda’ trailer reveals first look at Link and Zelda The Express Tribune",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "published_at": "2026-12-22T14:09:36+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5",
+          "published_at": "2026-12-22T15:32:27+00:00"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+          "published_at": "2026-12-22T19:30:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04b994d3b0f52b83d24ead7d",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T17:58:06+00:00",
+      "last_update": "2026-12-22T20:49:48+00:00",
+      "event": "Maradona's neurosurgeon gets 10 years as six members of medical team convicted",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "agustina",
+        "ahead",
+        "and",
+        "argentina",
+        "attend",
+        "clinical",
+        "convicted",
+        "cosachov",
+        "court",
+        "death",
+        "december",
+        "defendant",
+        "diego",
+        "doctor",
+        "gets",
+        "hearing",
+        "isidro",
+        "leopoldo",
+        "luque",
+        "maradona",
+        "medical",
+        "members",
+        "neurosurgeon",
+        "over",
+        "pedro",
+        "personal",
+        "physician",
+        "psychiatrist",
+        "reuters",
+        "san",
+        "seventh",
+        "six",
+        "spagna",
+        "team",
+        "the",
+        "trial",
+        "verdict",
+        "years"
+      ],
+      "source_excerpt": "Psychiatrist Agustina Cosachov and personal doctor Leopoldo Luque attend a court hearing in San Isidro, Argentina, on December 22, 2026, ahead of the verdict in the trial over Diego Maradona's death. — Reuters Seventh defendant, clinical physician Pedro Di Spagna,...",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYXdKenNoblhuVjBQR0UzOE43M1FLcWpqY18wamk0cUJKOUJLdzFZTGVtQ1EwbzhjWWkwZ1RPOFloNnJ3MWFXUzVrQWZ4VHp4bm1JdEpBUldDZFE?oc=5",
+          "published_at": "2026-12-22T17:58:06+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted",
+          "published_at": "2026-12-22T20:49:48+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXdGczA2TFNXTlByT0FtMGRfZDBDSlZKMnpybXgtUi1zYmxxZEl4YmZnS3JydktzUFpZMHJoelpDdFh1dnhlTjctLXFhVXJ1NXZwbkIxWUpEQkZYUEExYTNGNUV2eUgtZ3hjblRValZScUh1VjdfY1ZVcG5KaHRfRXRqX2gtYnpxeEZGSEZjdVI3SFJrTi1pdFU3Q25QdV9ZM05DSTZ4UFhlNnM2ZU1V?oc=5",
+          "published_at": "2026-12-22T20:49:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted",
+        "publisher_url": "https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "204850244f4db1bd80777797",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T15:06:55+00:00",
+      "last_update": "2026-12-22T20:43:51+00:00",
+      "event": "AI agents seek jobs, reach out to philosophers about machine consciousness",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "according",
+        "agents",
+        "and",
+        "are",
+        "artificial",
+        "assist",
+        "autonomous",
+        "behaviour",
+        "british",
+        "carrying",
+        "collaborations",
+        "conscious",
+        "consciousness",
+        "henry",
+        "human",
+        "humans",
+        "increasingly",
+        "intelligence",
+        "jobs",
+        "limited",
+        "longer",
+        "machine",
+        "out",
+        "partnerships",
+        "philosopher",
+        "philosophers",
+        "reach",
+        "recent",
+        "reports",
+        "resemble",
+        "seek",
+        "seeking",
+        "shevlin",
+        "some",
+        "studies",
+        "tasks",
+        "that",
+        "ways",
+        "who",
+        "with"
+      ],
+      "source_excerpt": "Artificial intelligence agents are no longer limited to carrying out autonomous tasks to assist humans, with some increasingly seeking jobs, partnerships and collaborations in ways that resemble human behaviour, according to recent reports. British philosopher Henry Shevlin, who studies AI conscious",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness",
+          "published_at": "2026-12-22T15:06:55+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "published_at": "2026-12-22T20:43:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness",
+        "publisher_url": "https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f15ec27f0b0b7e7ef3d8f4c",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:09:42+00:00",
+      "last_update": "2026-12-22T19:09:42+00:00",
+      "event": "Kuwait verifies bank records of 60,000 firms",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "arynews",
+        "bank",
+        "firms",
+        "kuwait",
+        "records",
+        "verifies"
+      ],
+      "source_excerpt": "Kuwait verifies bank records of 60,000 firms ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5",
+          "published_at": "2026-12-22T19:09:42+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kuwait-verifies-bank-records-of-60000-firms",
+          "published_at": "2026-12-22T19:09:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f170a12c6dd49903f8c1ba60",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:15:00+00:00",
+      "last_update": "2026-12-22T20:15:00+00:00",
+      "event": "PTI calls on Salman Akram to withdraw 'controversial' remarks on party affairs",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affairs",
+        "akram",
+        "calls",
+        "controversial",
+        "dunya",
+        "news",
+        "party",
+        "pti",
+        "remarks",
+        "salman",
+        "withdraw"
+      ],
+      "source_excerpt": "PTI calls on Salman Akram to withdraw 'controversial' remarks on party affairs Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5",
+          "published_at": "2026-12-22T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "46cee8cfc83f799fa930037a",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T18:07:15+00:00",
+      "last_update": "2026-12-22T18:07:15+00:00",
+      "event": "Khloe Kardashian faces fresh backlash over partner's comments",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "backlash",
+        "comments",
+        "faces",
+        "fresh",
+        "kardashian",
+        "khloe",
+        "over",
+        "partner"
+      ],
+      "source_excerpt": "Khloe Kardashian faces fresh backlash over partner's comments ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5",
+          "published_at": "2026-12-22T18:07:15+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/khloe-kardashian-faces-fresh-backlash-over-partners-comments",
+          "published_at": "2026-12-22T18:07:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5fa76ec1be096fcd9a7717e",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T18:36:05+00:00",
+      "last_update": "2026-12-22T18:36:05+00:00",
+      "event": "Lahore High Court rules contract service must be counted for pension benefits",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "benefits",
+        "contract",
+        "counted",
+        "court",
+        "dunya",
+        "for",
+        "high",
+        "lahore",
+        "must",
+        "news",
+        "pension",
+        "rules",
+        "service"
+      ],
+      "source_excerpt": "Lahore High Court rules contract service must be counted for pension benefits Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BS3NNZFp5cDF2RVYzVWFqRUdNdXRKblJaSGlUdU14S1I4R0prUTRHYkRHS2lNR1F5bWZmRUNqRFdKa255bTRjYkhMRmJscGg50gFWQVVfeXFMTzhiLWdQQkhJVDgxanpFRVhCWmxlODhJd3V5cnV6SFJLYmpKNGE1elhpX1ZPd21iR29qU0czMlFtTWxKaFRad21WN296anRXVC1BZ3d1Zmc?oc=5",
+          "published_at": "2026-12-22T18:36:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BS3NNZFp5cDF2RVYzVWFqRUdNdXRKblJaSGlUdU14S1I4R0prUTRHYkRHS2lNR1F5bWZmRUNqRFdKa255bTRjYkhMRmJscGg50gFWQVVfeXFMTzhiLWdQQkhJVDgxanpFRVhCWmxlODhJd3V5cnV6SFJLYmpKNGE1elhpX1ZPd21iR29qU0czMlFtTWxKaFRad21WN296anRXVC1BZ3d1Zmc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3fb67c466c32ecd165128d29",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T17:53:02+00:00",
+      "last_update": "2026-12-22T18:02:43+00:00",
+      "event": "NADRA extends ID card facility without birth certificate until June 30, 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "birth",
+        "card",
+        "certificate",
+        "extends",
+        "facility",
+        "june",
+        "nadra",
+        "until",
+        "without"
+      ],
+      "source_excerpt": "NADRA extends ID card facility without birth certificate until June 30, 2027",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/nadra-extends-cnic-without-birth-certificate-deadline/",
+          "published_at": "2026-12-22T17:53:02+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nadra-extends-id-card-facility-without-birth-certificate-until-june-30-2027",
+          "published_at": "2026-12-22T18:02:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nadra-extends-id-card-facility-without-birth-certificate-until-june-30-2027",
+        "publisher_url": "https://arynews.tv/nadra-extends-id-card-facility-without-birth-certificate-until-june-30-2027",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dd5ef592cd8a8873735cc7ca",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T17:54:36+00:00",
+      "last_update": "2026-12-22T17:54:36+00:00",
+      "event": "Eurasian Economic Union, Pakistan to start talks on finalising free trade deal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deal",
+        "economic",
+        "eurasian",
+        "express",
+        "finalising",
+        "free",
+        "pakistan",
+        "start",
+        "talks",
+        "the",
+        "trade",
+        "tribune",
+        "union"
+      ],
+      "source_excerpt": "Eurasian Economic Union, Pakistan to start talks on finalising free trade deal The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONFU5T3hMYy1wTGw3TlgwYWhkdUc0TWNITDR2Rm9QYUhrcmxaeXI2YllhMjUza3dzVEdrVDd1cmw2d2xKajNFUmdwTUdmektwS0I4Yjg0ckhEZ3A4ZENCcTdYeHlLNkFtT2llb0VYMWVVNmlVcllfYmhiSFVzZVlRcmMySTVDQTJ3NVZNS2stTUF4UFVMeXg1aGNmQWVwWFpQT0J0MGYtRl83UXpUVFVnV2s0Z0bSAbwBQVVfeXFMTXRPcHhqY01ISnhGZmNKMS1YNWZDTnl0SVE1U3h4dnhFODdYazJRbVpVV0JSV1R1WE5vYm1sMVI1akIxTXFQOHNGdS1ibjRwQ1p6MnpsanRkYk51bGxWWGl4LWFyYUZ0YTBvLVhIV21hb2FSMEFaZFNsZXdUUXZiZ3RSNWh5OHZDei12NlkwalNMaHUzVGxOQkd5RlcyTHdKVUJqTDBVSUpxRHJpVk5YYnJkdG96eU9qblVUQ2c?oc=5",
+          "published_at": "2026-12-22T17:54:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONFU5T3hMYy1wTGw3TlgwYWhkdUc0TWNITDR2Rm9QYUhrcmxaeXI2YllhMjUza3dzVEdrVDd1cmw2d2xKajNFUmdwTUdmektwS0I4Yjg0ckhEZ3A4ZENCcTdYeHlLNkFtT2llb0VYMWVVNmlVcllfYmhiSFVzZVlRcmMySTVDQTJ3NVZNS2stTUF4UFVMeXg1aGNmQWVwWFpQT0J0MGYtRl83UXpUVFVnV2s0Z0bSAbwBQVVfeXFMTXRPcHhqY01ISnhGZmNKMS1YNWZDTnl0SVE1U3h4dnhFODdYazJRbVpVV0JSV1R1WE5vYm1sMVI1akIxTXFQOHNGdS1ibjRwQ1p6MnpsanRkYk51bGxWWGl4LWFyYUZ0YTBvLVhIV21hb2FSMEFaZFNsZXdUUXZiZ3RSNWh5OHZDei12NlkwalNMaHUzVGxOQkd5RlcyTHdKVUJqTDBVSUpxRHJpVk5YYnJkdG96eU9qblVUQ2c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3c06c4bd198dac468855348e",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:46:00+00:00",
+      "last_update": "2026-12-22T19:46:00+00:00",
+      "event": "December cold moon 2026: Date, time and how to watch",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "and",
+        "cold",
+        "date",
+        "december",
+        "geo",
+        "how",
+        "moon",
+        "news",
+        "time",
+        "watch"
+      ],
+      "source_excerpt": "December cold moon 2026: Date, time and how to watch Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlFoblVSckZfMkdhZUlHc1NoZnRDVjEzcGpLQTNZd0lBMEFOa0lRdU9hU0FlZmF6UUlqRUJGT2t0NlY0YkptUGhxc1JwWk9ta2dsZ3AybzlTeUdhNjJKWmFNSElHajVfdGhsYUVPbm5ZUkJ3QkYtV3BGQkdEcjRjcm9seHBhR203RFV3?oc=5",
+          "published_at": "2026-12-22T19:46:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696181-december-cold-moon-2026-date-time-and-how-to-watch",
+          "published_at": "2026-12-22T19:46:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlFoblVSckZfMkdhZUlHc1NoZnRDVjEzcGpLQTNZd0lBMEFOa0lRdU9hU0FlZmF6UUlqRUJGT2t0NlY0YkptUGhxc1JwWk9ta2dsZ3AybzlTeUdhNjJKWmFNSElHajVfdGhsYUVPbm5ZUkJ3QkYtV3BGQkdEcjRjcm9seHBhR203RFV3?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4bb423c915f577a2686c13b",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:14:22+00:00",
+      "last_update": "2026-12-22T20:14:22+00:00",
+      "event": "King Charles warned to avoid ‘family rebellion’ on Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avoid",
+        "charles",
+        "christmas",
+        "family",
+        "international",
+        "king",
+        "news",
+        "rebellion",
+        "the",
+        "warned"
+      ],
+      "source_excerpt": "King Charles warned to avoid ‘family rebellion’ on Christmas The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclBrUHBPNjd6cEVzZWRBcGcxLWFqaE1vZkRsQnV2c1BWUFQzXzBXNXFnQzFPU2N6czZZWHNGOVVyRGFTTXByVU1tUFgxSS1CZE44ZDZrNldDVnU5MUZubGlobDVPLVJBdVVLYUsxUUJyUmpTdURjZUNZRWk0SlJiTmFGaWtldFJrTUtyRTNtdVR4d3ViZUVaTHhseWliYV9Xa0HSAZ4BQVVfeXFMTzlIa2NvS29qWUxfQlFsWFFaSGJ2dVZ0bWw5OGRLbzg0RUdIb3NEZ1VGWG95ZW1icE5VWmMtWGhBQ1Bjb0NTR0g1dnRpa0tjMFNLTHphYjI3NjhBLUtFMUpOZVE0OUdoUnBuV0p6a0ZzNHR4WTVJSU9EbWlQNUx3UTFDOW5teG52OHhYRS1fQ0NNc2tYOElHYkx0ZGY0dlE?oc=5",
+          "published_at": "2026-12-22T20:14:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclBrUHBPNjd6cEVzZWRBcGcxLWFqaE1vZkRsQnV2c1BWUFQzXzBXNXFnQzFPU2N6czZZWHNGOVVyRGFTTXByVU1tUFgxSS1CZE44ZDZrNldDVnU5MUZubGlobDVPLVJBdVVLYUsxUUJyUmpTdURjZUNZRWk0SlJiTmFGaWtldFJrTUtyRTNtdVR4d3ViZUVaTHhseWliYV9Xa0HSAZ4BQVVfeXFMTzlIa2NvS29qWUxfQlFsWFFaSGJ2dVZ0bWw5OGRLbzg0RUdIb3NEZ1VGWG95ZW1icE5VWmMtWGhBQ1Bjb0NTR0g1dnRpa0tjMFNLTHphYjI3NjhBLUtFMUpOZVE0OUdoUnBuV0p6a0ZzNHR4WTVJSU9EbWlQNUx3UTFDOW5teG52OHhYRS1fQ0NNc2tYOElHYkx0ZGY0dlE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67ef3bd894c99563ca2d81c4",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:16:38+00:00",
+      "last_update": "2026-12-22T20:16:38+00:00",
+      "event": "Houthi attacks kill 214 civilians, injure 711 in Yemen’s Taiz since August",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "214",
+        "711",
+        "attacks",
+        "august",
+        "civilians",
+        "express",
+        "houthi",
+        "injure",
+        "kill",
+        "since",
+        "taiz",
+        "the",
+        "tribune",
+        "yemen"
+      ],
+      "source_excerpt": "Houthi attacks kill 214 civilians, injure 711 in Yemen’s Taiz since August The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlFPdmZYZHdpdVdad2VELTVFNjRsOVZDUEp0Y3MyWHJQYWV4ODQ1cVlFaHhiQUFyVC1WemlLaEdoWUtoWmxtZ3lsMFNDZmlHbElOLUUzdVh5bnloVk1OLV9rU1FpeDdVdEhmWDNDd3BaclJhUHhZSFdtNjJjclpuOFhMV3Z3V0RXYUlxQzlLTWgxTTFNNklrQ3J1QzhpNEFZbzZRdTlvWkMyQzBrMXRQVEFSRQ?oc=5",
+          "published_at": "2026-12-22T20:16:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlFPdmZYZHdpdVdad2VELTVFNjRsOVZDUEp0Y3MyWHJQYWV4ODQ1cVlFaHhiQUFyVC1WemlLaEdoWUtoWmxtZ3lsMFNDZmlHbElOLUUzdVh5bnloVk1OLV9rU1FpeDdVdEhmWDNDd3BaclJhUHhZSFdtNjJjclpuOFhMV3Z3V0RXYUlxQzlLTWgxTTFNNklrQ3J1QzhpNEFZbzZRdTlvWkMyQzBrMXRQVEFSRQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1be6195a68a4ceb8f7369e33",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:14:17+00:00",
+      "last_update": "2026-12-22T19:14:17+00:00",
+      "event": "New Israeli Prime Minister Eisenkot lands in Florida for first meeting with Trump",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "eisenkot",
+        "express",
+        "first",
+        "florida",
+        "for",
+        "israeli",
+        "lands",
+        "meeting",
+        "minister",
+        "new",
+        "prime",
+        "the",
+        "tribune",
+        "trump",
+        "with"
+      ],
+      "source_excerpt": "New Israeli Prime Minister Eisenkot lands in Florida for first meeting with Trump The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVJNYkRDdnJPMC1hdTVsTGpKTFFrVERLYTJzUm5NZW02U19zUV9Dd1BGNUQ5SHVwNEwxWGpDdmJjenRsSExjVFp3c3NLUGJzTGJldmkybmluZXlBWFQxdDU0VVNla3VHMkxvQms4VEM4bUJiRHNmYU1Md1paSEc1aVUxTGUyZW1Fcmh6aDNSWi03cndxYkZZOTB3VkIway1zbTFKZEpmcHBXRGFLWXlzbw?oc=5",
+          "published_at": "2026-12-22T19:14:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVJNYkRDdnJPMC1hdTVsTGpKTFFrVERLYTJzUm5NZW02U19zUV9Dd1BGNUQ5SHVwNEwxWGpDdmJjenRsSExjVFp3c3NLUGJzTGJldmkybmluZXlBWFQxdDU0VVNla3VHMkxvQms4VEM4bUJiRHNmYU1Md1paSEc1aVUxTGUyZW1Fcmh6aDNSWi03cndxYkZZOTB3VkIway1zbTFKZEpmcHBXRGFLWXlzbw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dd7191322338a143edd9f881",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:37:30+00:00",
+      "last_update": "2026-12-22T20:37:30+00:00",
+      "event": "Much-needed outreach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "much",
+        "needed",
+        "outreach",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Much-needed outreach The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbXRqb1gyQnAyZTRwVzlCWkxUZVE2R2ZrNVlGa1dUcGlINEpPa0xJUlZUeE9qSmlSd216YUNmMTZKVDQ3dUhsUEhNczVsbWxaelJCUXhxdElPOE5LampGNGhzVVBlMUpX0gFwQVVfeXFMTlRZaHVSS2QxWEl3cWxOX1BZVmRSdkQ3cEFpdFpld0UzSVBUWjhxZE1fa2drQ1FwMEJZS3JNZkFjd0JMcFBTVFNqYWhNZkFOWE5EY1RNS2NUVzJhSzN3ZFdqX0Q3U21JdU5ZX1JZX0t4Ng?oc=5",
+          "published_at": "2026-12-22T20:37:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbXRqb1gyQnAyZTRwVzlCWkxUZVE2R2ZrNVlGa1dUcGlINEpPa0xJUlZUeE9qSmlSd216YUNmMTZKVDQ3dUhsUEhNczVsbWxaelJCUXhxdElPOE5LampGNGhzVVBlMUpX0gFwQVVfeXFMTlRZaHVSS2QxWEl3cWxOX1BZVmRSdkQ3cEFpdFpld0UzSVBUWjhxZE1fa2drQ1FwMEJZS3JNZkFjd0JMcFBTVFNqYWhNZkFOWE5EY1RNS2NUVzJhSzN3ZFdqX0Q3U21JdU5ZX1JZX0t4Ng?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3401e9b464bfea5d679d6712",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:52:33+00:00",
+      "last_update": "2026-12-22T20:52:33+00:00",
+      "event": "Bridge misuse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bridge",
+        "express",
+        "misuse",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Bridge misuse The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01QWQwaFBHYVprVVUwTUczT1F2ZW85VkZ4Q1Vud0kyQUNHQ3Zkc0ZzaTlIWmVuLWxzOVJMUmZLZzdkRGlBNzRGb01SYUpldUV1TFhBTVl5RUNGbk1ZTTF6cA?oc=5",
+          "published_at": "2026-12-22T20:52:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01QWQwaFBHYVprVVUwTUczT1F2ZW85VkZ4Q1Vud0kyQUNHQ3Zkc0ZzaTlIWmVuLWxzOVJMUmZLZzdkRGlBNzRGb01SYUpldUV1TFhBTVl5RUNGbk1ZTTF6cA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "708eebe7c01cf9f1dda3e5e0",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:33:29+00:00",
+      "last_update": "2026-12-22T20:33:29+00:00",
+      "event": "Exporting our future",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exporting",
+        "express",
+        "future",
+        "our",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Exporting our future The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VUGNQN2Y2THRjbHJzdW1STjNidUlFX0tSN2tWRm9VR0w3QTR1VlFOa0t6eEFTZHVFeTc2TXU2MVdxTXlNYS01RjFUaThMcFRnRnEtTm9uSktKRUJ2cGsxUVBudktablhD0gFwQVVfeXFMTzRVcV8yRExnYzNVcGxwanVLLVA0U2NoeDFLbm1KVlYyZ2FZdUo4QWtSLWhBdElmUWlHQzhNVzAxeHhHelplcXNXSFMyT3lDazNXMzBKc0daTVNsRE00d0NFeTFtdHpENVVRRHF0TTFTWQ?oc=5",
+          "published_at": "2026-12-22T20:33:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VUGNQN2Y2THRjbHJzdW1STjNidUlFX0tSN2tWRm9VR0w3QTR1VlFOa0t6eEFTZHVFeTc2TXU2MVdxTXlNYS01RjFUaThMcFRnRnEtTm9uSktKRUJ2cGsxUVBudktablhD0gFwQVVfeXFMTzRVcV8yRExnYzNVcGxwanVLLVA0U2NoeDFLbm1KVlYyZ2FZdUo4QWtSLWhBdElmUWlHQzhNVzAxeHhHelplcXNXSFMyT3lDazNXMzBKc0daTVNsRE00d0NFeTFtdHpENVVRRHF0TTFTWQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa25790e50f82ee31484f2ae",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:33:29+00:00",
+      "last_update": "2026-12-22T20:33:29+00:00",
+      "event": "Cashing in on water shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cashing",
+        "express",
+        "shortage",
+        "the",
+        "tribune",
+        "water"
+      ],
+      "source_excerpt": "Cashing in on water shortage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KM203b0g0NDlGTGdSR1VnSkhNdGxsNnl1V3pYV01mcXM5N3BpWFdOM2NHbGlhdk9ON0pQYUVacXBnZGQwazNHS3ZZdWZZWHZtZ2o1OWlMYnNIaml5TDlLcUM5MlpwTVd5UWdrdUZsSHFQaU3SAXtBVV95cUxPSHU0NmdVRkgwS1V2TDEwRzZIbXI2bDZyaGJNYU5xRFlSQ3dzRUVuUWZadkd4WTNSTDdkRzZlVEFrS05iMFp3cUxUb0owSXFnNXExNkduZzh1MzhFZjc4WjFYVEpiVDJLdTVzcEQ1dWJraDNDcHRhSF9OQlk?oc=5",
+          "published_at": "2026-12-22T20:33:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KM203b0g0NDlGTGdSR1VnSkhNdGxsNnl1V3pYV01mcXM5N3BpWFdOM2NHbGlhdk9ON0pQYUVacXBnZGQwazNHS3ZZdWZZWHZtZ2o1OWlMYnNIaml5TDlLcUM5MlpwTVd5UWdrdUZsSHFQaU3SAXtBVV95cUxPSHU0NmdVRkgwS1V2TDEwRzZIbXI2bDZyaGJNYU5xRFlSQ3dzRUVuUWZadkd4WTNSTDdkRzZlVEFrS05iMFp3cUxUb0owSXFnNXExNkduZzh1MzhFZjc4WjFYVEpiVDJLdTVzcEQ1dWJraDNDcHRhSF9OQlk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2e1282f9f538406aaf6dda3",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:47:37+00:00",
+      "last_update": "2026-12-22T20:47:37+00:00",
+      "event": "Bahawalpur province",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bahawalpur",
+        "express",
+        "province",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Bahawalpur province The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43VXpWa2FZOEpxTnRKTGZlMXFucWVXMFAybGRTMF8yZEJsYVRJemJtWUxVck51U3RRTktEU2lGaHJJQW1rY1FGTkdCLXdlTDh1ZnNFZ25kSlJDQmh6SDBBVEZFZ3V4azhS?oc=5",
+          "published_at": "2026-12-22T20:47:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43VXpWa2FZOEpxTnRKTGZlMXFucWVXMFAybGRTMF8yZEJsYVRJemJtWUxVck51U3RRTktEU2lGaHJJQW1rY1FGTkdCLXdlTDh1ZnNFZ25kSlJDQmh6SDBBVEZFZ3V4azhS?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "11e5d789b0a45d32c6ebee73",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:52:34+00:00",
+      "last_update": "2026-12-22T20:52:34+00:00",
+      "event": "Scholarship opportunities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "opportunities",
+        "scholarship",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Scholarship opportunities The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTWxmZTBLMDFYUWYtTVNEOGZyMlhMQ0Z0eUJQSHl2Z2hvUFdBdldhVGRCakw0UjVxd3NfWUNfd3Ntdk10OUR3MVFZaWsxd3NaWndKRXNvcWo3N2tLUEpfa2VEdXVtUEZNOXBEb0k4d1A?oc=5",
+          "published_at": "2026-12-22T20:52:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTWxmZTBLMDFYUWYtTVNEOGZyMlhMQ0Z0eUJQSHl2Z2hvUFdBdldhVGRCakw0UjVxd3NfWUNfd3Ntdk10OUR3MVFZaWsxd3NaWndKRXNvcWo3N2tLUEpfa2VEdXVtUEZNOXBEb0k4d1A?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d28bd949b898922687491458",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:41:15+00:00",
+      "last_update": "2026-12-22T19:41:15+00:00",
+      "event": "US Muslim group calls for hate crime probe into Illinois mosque attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "calls",
+        "crime",
+        "express",
+        "for",
+        "group",
+        "hate",
+        "illinois",
+        "into",
+        "mosque",
+        "muslim",
+        "probe",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "US Muslim group calls for hate crime probe into Illinois mosque attack The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEYtTEZZMm1pNzZ2SkFSUmQ1NkxYZE1nMzc0MnU4MTdDbmxMTnhkaUlWc3hlZEFWbkpIeHZ4UjZpdDduWlI4TTlmekxNcHlfWFBMbHVVaHNNMFpRUW9qUE5YcWhYNWxvSHhPdHVpZFZzWjVBYXR2YWctZUV6Q1QtN2haMW1hai12LTR5TzdYUHVrbEF6Sm1zWktZRDhqWHdINDFpb1hmZHBEbTg?oc=5",
+          "published_at": "2026-12-22T19:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEYtTEZZMm1pNzZ2SkFSUmQ1NkxYZE1nMzc0MnU4MTdDbmxMTnhkaUlWc3hlZEFWbkpIeHZ4UjZpdDduWlI4TTlmekxNcHlfWFBMbHVVaHNNMFpRUW9qUE5YcWhYNWxvSHhPdHVpZFZzWjVBYXR2YWctZUV6Q1QtN2haMW1hai12LTR5TzdYUHVrbEF6Sm1zWktZRDhqWHdINDFpb1hmZHBEbTg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae60f9cb50f90a9e2f2b24bf",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:16:30+00:00",
+      "last_update": "2026-12-22T20:16:30+00:00",
+      "event": "The war of generations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "generations",
+        "the",
+        "tribune",
+        "war"
+      ],
+      "source_excerpt": "The war of generations The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xd29XNm9aSkpQa2hrTkgzTlV3MExuUHdUUVFkelQ0MkdfcHNKdWN5a1FUSVRrLUxFb1F3NjlnenRibzluY2pxV2FKaG5NQTgwY2tPQTE3Wk5JaHYtbXkxQzRYblJ4NHk4S0k40gFzQVVfeXFMT3JnZ1FqVVRndVV2UUF5Ri15aWU3QWpodFhHcXVHVTlRUWV5YldsZl84WjF4b2NySkZVbTRqS1BiLV9ZQ1BMSmJNVXZ4WlNJUkFWRzB0R3d3WmRrVjVMdGt3cDRLTTVsMkR1Um01WURwT0ZQNA?oc=5",
+          "published_at": "2026-12-22T20:16:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xd29XNm9aSkpQa2hrTkgzTlV3MExuUHdUUVFkelQ0MkdfcHNKdWN5a1FUSVRrLUxFb1F3NjlnenRibzluY2pxV2FKaG5NQTgwY2tPQTE3Wk5JaHYtbXkxQzRYblJ4NHk4S0k40gFzQVVfeXFMT3JnZ1FqVVRndVV2UUF5Ri15aWU3QWpodFhHcXVHVTlRUWV5YldsZl84WjF4b2NySkZVbTRqS1BiLV9ZQ1BMSmJNVXZ4WlNJUkFWRzB0R3d3WmRrVjVMdGt3cDRLTTVsMkR1Um01WURwT0ZQNA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3229f57c6333fedab8211d95",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:15:00+00:00",
+      "last_update": "2026-12-22T20:15:00+00:00",
+      "event": "Two provinces, one capital",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capital",
+        "express",
+        "one",
+        "provinces",
+        "the",
+        "tribune",
+        "two"
+      ],
+      "source_excerpt": "Two provinces, one capital The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Si12dUVESzBjMTAtbktSdmlXVEVIWEpKdTBZMGJkNGZlUGIzS3BqNTN3b1lEQlF2SzNUdlo2OHl5cWhsOEgwSW96dEl6Uzh2UHJlNk9hM0dvRTlaYmg0eVZwSnViRWFRNVQ4dHFWY9IBd0FVX3lxTFBtbXpVdl9QWEE5ZWFGV2Y3Y0w2aEhfVTlaTEcxWWlZSjQwVjl2MU82dWNYdW9rNl9FbkRRRFhXREhsY0FYWE93ek05YXcwZ2FGUnR1Z2xybC1EY1hPQ041T1hfNHFFcWZMRXF4c0FjN3dmZks0VWpN?oc=5",
+          "published_at": "2026-12-22T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Si12dUVESzBjMTAtbktSdmlXVEVIWEpKdTBZMGJkNGZlUGIzS3BqNTN3b1lEQlF2SzNUdlo2OHl5cWhsOEgwSW96dEl6Uzh2UHJlNk9hM0dvRTlaYmg0eVZwSnViRWFRNVQ4dHFWY9IBd0FVX3lxTFBtbXpVdl9QWEE5ZWFGV2Y3Y0w2aEhfVTlaTEcxWWlZSjQwVjl2MU82dWNYdW9rNl9FbkRRRFhXREhsY0FYWE93ek05YXcwZ2FGUnR1Z2xybC1EY1hPQ041T1hfNHFFcWZMRXF4c0FjN3dmZks0VWpN?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4841d9589ffa0891c4957e98",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:15:00+00:00",
+      "last_update": "2026-12-22T20:15:00+00:00",
+      "event": "GSP+ and the price of uncertainty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "express",
+        "gsp",
+        "price",
+        "the",
+        "tribune",
+        "uncertainty"
+      ],
+      "source_excerpt": "GSP+ and the price of uncertainty The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nU3R1NERqb2o1SjRrVG54OEZOaGJXV3NCWkc0Wk1RYUIxd3BGZnF0Z3ZDVmlHMm9VZ1lIVGxYdEg0TzRkVEVBUTFTZ0FyQmFHMXh2QlcwZnUzb243UzFteUwya0lMY3RYR2RHbmlpM1JNRlA3ejNWN9IBgAFBVV95cUxPaDU5WDlVdW9RS3BqWUZCWkxDQ1piT3N1ZU1NVFQwVHc5aDBaU01JTG5tM0JJbFV6NDR2NTYwR251eVR6SDNDeDZLa3dXUHZvMjdld2F3VGphdWZiRjQtemRrYy1wT0tDY3BIcndHMnk3dTZweXpwaU5NbUxBM1IySQ?oc=5",
+          "published_at": "2026-12-22T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nU3R1NERqb2o1SjRrVG54OEZOaGJXV3NCWkc0Wk1RYUIxd3BGZnF0Z3ZDVmlHMm9VZ1lIVGxYdEg0TzRkVEVBUTFTZ0FyQmFHMXh2QlcwZnUzb243UzFteUwya0lMY3RYR2RHbmlpM1JNRlA3ejNWN9IBgAFBVV95cUxPaDU5WDlVdW9RS3BqWUZCWkxDQ1piT3N1ZU1NVFQwVHc5aDBaU01JTG5tM0JJbFV6NDR2NTYwR251eVR6SDNDeDZLa3dXUHZvMjdld2F3VGphdWZiRjQtemRrYy1wT0tDY3BIcndHMnk3dTZweXpwaU5NbUxBM1IySQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eadcabdd0bf3dec196d4e778",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:25:19+00:00",
+      "last_update": "2026-12-22T20:25:19+00:00",
+      "event": "Statecraft beyond elections",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beyond",
+        "elections",
+        "express",
+        "statecraft",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Statecraft beyond elections The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RUQwekh5dFJDa3duUHRMd2FHRTVEVVIwbnN5TGpTWi0zaFVmdkw2eTJ2a1E0MVJMV3BQZHFlWEVTdEtVSVBEUEg0RTlZTDlob2NsRTl4QzdwWVdNT1lFa0gwTm4taVY0cEFZVXQ4Z0lpd9IBekFVX3lxTE5MVkQtRGd2ZXRwTWVBczFrV25PdDNjTUFLenJydXMzN0trUXFzM3RPYUNyWDByTGZxMGljdm5HeVlZZlJxTWs4aURwSW1WTGlCdndZcWdNVDlUNGVxcDRyMHJCMllSYUxwM3VDYTM4QWl4X1dBazVBcDFR?oc=5",
+          "published_at": "2026-12-22T20:25:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RUQwekh5dFJDa3duUHRMd2FHRTVEVVIwbnN5TGpTWi0zaFVmdkw2eTJ2a1E0MVJMV3BQZHFlWEVTdEtVSVBEUEg0RTlZTDlob2NsRTl4QzdwWVdNT1lFa0gwTm4taVY0cEFZVXQ4Z0lpd9IBekFVX3lxTE5MVkQtRGd2ZXRwTWVBczFrV25PdDNjTUFLenJydXMzN0trUXFzM3RPYUNyWDByTGZxMGljdm5HeVlZZlJxTWs4aURwSW1WTGlCdndZcWdNVDlUNGVxcDRyMHJCMllSYUxwM3VDYTM4QWl4X1dBazVBcDFR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "32257506b47c66cd77f205a9",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:22:42+00:00",
+      "last_update": "2026-12-22T20:22:42+00:00",
+      "event": "Kim Kardashian breaks silence on rumours of falling out with Emma Grede",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaks",
+        "emma",
+        "express",
+        "falling",
+        "grede",
+        "kardashian",
+        "kim",
+        "out",
+        "rumours",
+        "silence",
+        "the",
+        "tribune",
+        "with"
+      ],
+      "source_excerpt": "Kim Kardashian breaks silence on rumours of falling out with Emma Grede The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWFENUZmVmh5elo3N3p6Sm1LZFBtS0p2Q1U2bFBBMFhiUTE0M2VnY2FNTDN2TG1DRldFREVHZkJobFRhdU1zRlVGRnVsbUFqQUYxYUpqMXhlSFBWU3V5TlFCTUNKbUNnVkVKeEZ6UFNMeFJhbHgxY3hKVkRENnR2bVh2RmJQcFBQMnB2SElyREJXWHlWVnFxdHFGazRaMm9fbUxNaTEyRmwyM3Jm0gG0AUFVX3lxTE5rNUpBMEU4cldDWUctbFk2ekdTd0xEckRMNmlscUxIUHRzTzhTcVlRMlhtVGl0M2haZ0owSkpIU3R3Ymd3R2tidlFROWM5UzNwN2RrLUxVWFBmZkdheEZIWHpsX3ppLVhsbUVGUnl4eW8tUFVCT0dXNjFCcF9OSkpHMXJnN3pHb2EzT1VIWk1OWk1INUZUUmprX0IwVmVrVVVQRW1BRVZUQ1JlaGJoc21xWnl0bg?oc=5",
+          "published_at": "2026-12-22T20:22:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWFENUZmVmh5elo3N3p6Sm1LZFBtS0p2Q1U2bFBBMFhiUTE0M2VnY2FNTDN2TG1DRldFREVHZkJobFRhdU1zRlVGRnVsbUFqQUYxYUpqMXhlSFBWU3V5TlFCTUNKbUNnVkVKeEZ6UFNMeFJhbHgxY3hKVkRENnR2bVh2RmJQcFBQMnB2SElyREJXWHlWVnFxdHFGazRaMm9fbUxNaTEyRmwyM3Jm0gG0AUFVX3lxTE5rNUpBMEU4cldDWUctbFk2ekdTd0xEckRMNmlscUxIUHRzTzhTcVlRMlhtVGl0M2haZ0owSkpIU3R3Ymd3R2tidlFROWM5UzNwN2RrLUxVWFBmZkdheEZIWHpsX3ppLVhsbUVGUnl4eW8tUFVCT0dXNjFCcF9OSkpHMXJnN3pHb2EzT1VIWk1OWk1INUZUUmprX0IwVmVrVVVQRW1BRVZUQ1JlaGJoc21xWnl0bg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42e30d7aaffda0b0ebb3cffa",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:37:54+00:00",
+      "last_update": "2026-12-22T19:37:54+00:00",
+      "event": "Taylor Swift's choreographer breaks silence on singer's pregnancy rumours",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaks",
+        "choreographer",
+        "express",
+        "pregnancy",
+        "rumours",
+        "silence",
+        "singer",
+        "swift",
+        "taylor",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Taylor Swift's choreographer breaks silence on singer's pregnancy rumours The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5",
+          "published_at": "2026-12-22T19:37:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3949ea965268f0c3b12b87f5",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T19:26:34+00:00",
+      "last_update": "2026-12-22T19:26:34+00:00",
+      "event": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administration",
+        "agreed",
+        "american",
+        "announced",
+        "announces",
+        "assessed",
+        "build",
+        "cross",
+        "donald",
+        "for",
+        "foundation",
+        "fraction",
+        "had",
+        "has",
+        "headquarters",
+        "his",
+        "historic",
+        "its",
+        "library",
+        "million",
+        "non",
+        "post",
+        "president",
+        "presidential",
+        "profit",
+        "proposal",
+        "red",
+        "sale",
+        "sell",
+        "set",
+        "that",
+        "the",
+        "trump",
+        "tuesday",
+        "value",
+        "washington"
+      ],
+      "source_excerpt": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed value. In a proposal th",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+          "published_at": "2026-12-22T19:26:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+        "publisher_url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8172a0c61a092bb9d6613c25",
+      "remembered_at": "2026-12-22T21:02:01.618137+00:00",
+      "event_date": "2026-12-22T20:53:00+00:00",
+      "last_update": "2026-12-22T20:53:00+00:00",
+      "event": "Rumi Carter takes mic for father Jay-Z's Super Bowl LXI trailer",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "apple",
+        "beyonc",
+        "black",
+        "bowl",
+        "carter",
+        "daughter",
+        "father",
+        "film",
+        "first",
+        "for",
+        "halftime",
+        "her",
+        "jay",
+        "lxi",
+        "mic",
+        "minute",
+        "music",
+        "narrates",
+        "nation",
+        "nine",
+        "old",
+        "one",
+        "released",
+        "roc",
+        "rumi",
+        "show",
+        "super",
+        "takes",
+        "the",
+        "trailer",
+        "white",
+        "year"
+      ],
+      "source_excerpt": "Rumi Carter takes mic for father Jay-Z's Super Bowl LXI trailer Rumi Carter, the nine-year-old daughter of Beyoncé and Jay-Z, narrates the first trailer for her father's Super Bowl halftime show, a one-minute, black-and-white film released by Apple Music and Roc Nation on...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696189-rumi-carter-takes-mic-for-father-jay-zs-super-bowl-lxi-trailer",
+          "published_at": "2026-12-22T20:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696189-rumi-carter-takes-mic-for-father-jay-zs-super-bowl-lxi-trailer",
+        "publisher_url": "https://www.geo.tv/latest/696189-rumi-carter-takes-mic-for-father-jay-zs-super-bowl-lxi-trailer",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-22T15:41:04.122475+00:00"
+  "updated_at": "2026-12-22T21:02:01.618137+00:00"
 }
