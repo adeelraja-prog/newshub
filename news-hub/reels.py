@@ -232,7 +232,7 @@ def render(item, output_path):
         list_path = os.path.join(folder, "concat.txt")
         with open(list_path, "w", encoding="utf-8") as f:
             for clip in scenes:
-                f.write("file '"+clip.replace("'", "'\\''")+" '\n")
+                f.write("file '" + clip + "'\n")
         music = os.path.join(folder, "original-bed.wav")
         _music(music, 4*SCENE_SECONDS)
         concat = os.path.join(folder, "joined.mp4")
