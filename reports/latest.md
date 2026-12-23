@@ -1,16 +1,16 @@
-# News Hub report - Wed 23 Dec, 07:59 PM PKT
+# News Hub report - Thu 24 Dec, 01:29 AM PKT
 
 ## Collection
-- New items this run: 191 | items in rolling pool: 206
-- Unique story clusters: 181 (duplicates merged: 25)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 6
-- Items per outlet: Geo News 32, samaa tv 17, Al Jazeera 15, Jang Urdu 13, TechJuice 11, ProPakistani 10, ARY News 9, The Express Tribune 6, Dawn Pakistan 6, Dawn 5, The Verge 5, UNITED24 Media 5
+- New items this run: 136 | items in rolling pool: 285
+- Unique story clusters: 250 (duplicates merged: 35)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 6
+- Items per outlet: Geo News 21, Pakistan Today 16, Al Jazeera 14, Dawn 10, The Express Tribune 9, ARY News 8, samaa tv 7, The News International 5, Ars Technica 5, Profit by Pakistan Today 5, Dawn Latest 3, TechCrunch 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEADERSHIP EXPOSED? | https://www.youtube.com/watch?v=OVZ5FkTeF28
-- Adeel Raja Shorts: MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRAWS THE RED LINE? | PTI IN TURMOIL | https://www.youtube.com/watch?v=F3CKgRWYpHM
+- Adeel Raja: WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPORT | PAKISTAN POLITICS | https://www.youtube.com/watch?v=t7mlq3HWRcQ
+- Pakistan Inside Adeel Raja: POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI HUMILIATED, SAMAR BILOUR & IMRAN KHAN | https://www.youtube.com/watch?v=AR1-mRnU9PM
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,20 +26,25 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 2
+- Overall feeds with entries: 110/120 | empty: 4 | failed: 6 | malformed/partial: 7
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Africa Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: WHO | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: CNN India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
 - Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -191,39 +196,32 @@
 - [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
 - [published] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
 - [published] promo | [YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO L | Tue 22 Dec, 08:41 PM PKT
-- [queued] promo | [YouTube] SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPE | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
-- [queued] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
+- [published] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEA | Wed 23 Dec, 07:59 PM PKT
 - [queued] promo | [YouTube] MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRA | Wed 23 Dec, 07:59 PM PKT
+- [queued] promo | [YouTube] WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPO | Thu 24 Dec, 01:29 AM PKT
+- [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO LAL & NAWAZ SHARIF’S SILENCE'.
+- Published '[YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E-AZAM? IMRAN KHAN ON PAROLE?'.
 
 ## Gemini usage
-- Calls: 8 | prompt tokens: 0 | output tokens: 0
-- Errors: 9
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+- Calls: 6 | prompt tokens: 7930 | output tokens: 2922
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
