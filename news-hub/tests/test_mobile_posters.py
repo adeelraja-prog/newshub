@@ -29,6 +29,17 @@ class MobileValuePosterTests(unittest.TestCase):
                     bright_pixels=sum(1 for px in headline.getdata() if min(px)>185)
                     self.assertGreater(bright_pixels,100)
 
+    def test_editorial_hero_variants_render_cleanly(self):
+        with tempfile.TemporaryDirectory() as folder:
+            for variant in range(4):
+                path=os.path.join(folder,f"variant-{variant}.jpg")
+                poster.render("پاکستان میں اہم پیش رفت","A major development in Pakistan",
+                              "politics",False,["Dawn"],"@adeelrajaviews",path,variant=variant)
+                with Image.open(path) as image:
+                    self.assertEqual(image.size,(1080,1350))
+                    self.assertEqual(image.format,"JPEG")
+                    self.assertGreater(image.convert("RGB").getextrema()[0][1],100)
+
     def test_explainer_data_and_timeline_render_as_phone_cards(self):
         cases = [
             {"type": "explainer", "title": "What changed?", "points": [
