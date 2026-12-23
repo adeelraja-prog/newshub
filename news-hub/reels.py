@@ -276,7 +276,7 @@ def publish_due(queue, state, t0, state_file, save_json, checkpoint):
         except Exception:
             pass
     candidates = [x for x in queue.get("items", [])
-                  if x.get("status") == "published" and not x.get("reel_status")
+                  if x.get("status") == "published" and x.get("reel_status") in (None, "queued")
                   and x.get("type") not in ("youtube", "social_link")]
     candidates.sort(key=lambda x: x.get("published", {}).get("time", ""), reverse=True)
     item = next((x for x in candidates
