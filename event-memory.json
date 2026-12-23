@@ -302704,7 +302704,1056 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1b9a4cf21bd6de04d371240",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:11:15+00:00",
+      "last_update": "2026-12-23T00:11:15+00:00",
+      "event": "Punjab launches industrial mapping survey",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "industrial",
+        "launches",
+        "mapping",
+        "punjab",
+        "survey",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Punjab launches industrial mapping survey The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5",
+          "published_at": "2026-12-23T00:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "98bb5b5adb27f0c6eff3880a",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:22:24+00:00",
+      "last_update": "2026-12-22T23:22:24+00:00",
+      "event": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "christos",
+        "clinch",
+        "cup",
+        "domestic",
+        "double",
+        "earns",
+        "final",
+        "for",
+        "gustav",
+        "inter",
+        "isaksen",
+        "italian",
+        "last",
+        "late",
+        "lazio",
+        "leaders",
+        "mandas",
+        "milan",
+        "onslaught",
+        "over",
+        "qualifying",
+        "san",
+        "saves",
+        "season",
+        "serie",
+        "siro",
+        "string",
+        "stunning",
+        "super",
+        "survived",
+        "thanks",
+        "the",
+        "thrilling",
+        "tuesday",
+        "victory",
+        "with",
+        "won"
+      ],
+      "source_excerpt": "Serie A leaders Lazio survived a late Inter Milan onslaught to clinch a thrilling 2-1 victory in the Italian Super Cup final on Tuesday at San Siro, thanks to Gustav Isaksen’s double and Christos Mandas’ string of stunning saves. Inter won the domestic double last season, with Lazio qualifying for t",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final",
+          "published_at": "2026-12-22T23:22:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final",
+        "publisher_url": "https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8a66f05cf9945823fdddf64",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:09:57+00:00",
+      "last_update": "2026-12-22T23:09:57+00:00",
+      "event": "Diego Maradona medical team convicted over football icon's death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "convicted",
+        "dawn",
+        "death",
+        "diego",
+        "football",
+        "icon",
+        "maradona",
+        "medical",
+        "over",
+        "team"
+      ],
+      "source_excerpt": "Diego Maradona medical team convicted over football icon's death Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDJ3SUNRaTI0M3R6ci04Q0dxckNDZloybjBReUdDLS1leFhFT0REc193NTRraFdLeGtCOFJ6NzF2VDJXQk8xb0c4TmlaM2RFdHJERzFqWGdJcUFhamJQdWdmVTZaVWlGeXN1VkJFVDcwYUZSYkw5VTd6bDdQQ19sa1p2TVV2ZjF6Ukw3bG1lTlVVR1B6azdoMVF4OEE1Zw?oc=5",
+          "published_at": "2026-12-22T23:09:57+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053194/diego-maradona-medical-team-convicted-over-football-icons-death",
+          "published_at": "2026-12-22T23:09:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDJ3SUNRaTI0M3R6ci04Q0dxckNDZloybjBReUdDLS1leFhFT0REc193NTRraFdLeGtCOFJ6NzF2VDJXQk8xb0c4TmlaM2RFdHJERzFqWGdJcUFhamJQdWdmVTZaVWlGeXN1VkJFVDcwYUZSYkw5VTd6bDdQQ19sa1p2TVV2ZjF6Ukw3bG1lTlVVR1B6azdoMVF4OEE1Zw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "76461e3ed3fdf6bfe27b15dd",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:52:48+00:00",
+      "last_update": "2026-12-23T00:52:48+00:00",
+      "event": "Karachi emerges as global drug transit hub",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "drug",
+        "emerges",
+        "express",
+        "global",
+        "hub",
+        "karachi",
+        "the",
+        "transit",
+        "tribune"
+      ],
+      "source_excerpt": "Karachi emerges as global drug transit hub The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5",
+          "published_at": "2026-12-23T00:52:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "635a63f8e3f888e1e7e9b641",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:18:00+00:00",
+      "last_update": "2026-12-23T00:18:00+00:00",
+      "event": "Korea urged to tap Karachi potential",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "karachi",
+        "korea",
+        "potential",
+        "tap",
+        "the",
+        "tribune",
+        "urged"
+      ],
+      "source_excerpt": "Korea urged to tap Karachi potential The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90UTJSN1ZQWTNuY09nbUE5b19hLUR2Z0dWUHBnakpiSGpFNGxrOGFtcDFHclBSMGUybVFkd293ZWNVVFpFTGF5eVEyZXA2OXNBNGlpQld6ang3aTU4VGFtTmNkZkVHenZOdUJtMzk1RDlUUW8zWTN3czRFSmVud9IBhgFBVV95cUxQTGEteXVWUlh6cWc3d0ZXZlNBaVhGMk1aTl90cXR2bGJMRzdVb0g5cDdGQTNrUFFuemtSUVhEbnRZeWRYLWF6a0lMem11S2M1cWFXaUNEUVFveDlscHNtTXB2bDZfRjFtNVNJQ3BFVDQtVUQ4SGRhY0otWUVTcG5IdXVlMDh4UQ?oc=5",
+          "published_at": "2026-12-23T00:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90UTJSN1ZQWTNuY09nbUE5b19hLUR2Z0dWUHBnakpiSGpFNGxrOGFtcDFHclBSMGUybVFkd293ZWNVVFpFTGF5eVEyZXA2OXNBNGlpQld6ang3aTU4VGFtTmNkZkVHenZOdUJtMzk1RDlUUW8zWTN3czRFSmVud9IBhgFBVV95cUxQTGEteXVWUlh6cWc3d0ZXZlNBaVhGMk1aTl90cXR2bGJMRzdVb0g5cDdGQTNrUFFuemtSUVhEbnRZeWRYLWF6a0lMem11S2M1cWFXaUNEUVFveDlscHNtTXB2bDZfRjFtNVNJQ3BFVDQtVUQ4SGRhY0otWUVTcG5IdXVlMDh4UQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "855b0070ddde1113470653ce",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:33:38+00:00",
+      "last_update": "2026-12-22T23:33:38+00:00",
+      "event": "Iran slams attack that left Pakistanis dead in Sistan-Baluchestan, pledges to collar culprits",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "addresses",
+        "affairs",
+        "afpfour",
+        "attack",
+        "baluchestan",
+        "baqaei",
+        "capital",
+        "collar",
+        "conference",
+        "coordinating",
+        "culprits",
+        "dead",
+        "dec",
+        "envoy",
+        "esmaeil",
+        "february",
+        "foreign",
+        "injured",
+        "iran",
+        "iranian",
+        "killed",
+        "left",
+        "ministry",
+        "pakistanis",
+        "pledges",
+        "press",
+        "probe",
+        "says",
+        "sistan",
+        "slams",
+        "spokesman",
+        "tehran",
+        "that",
+        "the",
+        "two",
+        "underway"
+      ],
+      "source_excerpt": "Iranian Foreign Ministry spokesman Esmaeil Baqaei addresses a press conference at the Ministry of Foreign Affairs in the capital, Tehran, on February 10, 2026.— AFPFour Pakistanis killed, two injured in Dec 19 attack in Sistan-Baluchestan.Iran says probe underway; envoy coordinating...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696197-iran-condemns-attack-that-killed-four-pakistanis-in-sistan-baluchestan-vows-action-against-perpetrators",
+          "published_at": "2026-12-22T23:33:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696197-iran-condemns-attack-that-killed-four-pakistanis-in-sistan-baluchestan-vows-action-against-perpetrators",
+        "publisher_url": "https://www.geo.tv/latest/696197-iran-condemns-attack-that-killed-four-pakistanis-in-sistan-baluchestan-vows-action-against-perpetrators",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f1882a5613094ed61c1ee3d9",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:46:51+00:00",
+      "last_update": "2026-12-23T00:46:51+00:00",
+      "event": "PM Shehbaz eyes $4b Pakistan-Oman trade",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "eyes",
+        "oman",
+        "pakistan",
+        "shehbaz",
+        "the",
+        "trade",
+        "tribune"
+      ],
+      "source_excerpt": "PM Shehbaz eyes $4b Pakistan-Oman trade The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3ctclZ6M3JqZTZqYU5RMnRSbUVJX0dqRjZja3NBR3BxR1EzOVU5eXRSY04tTU5JM3RCX016VU50NmpkTFlqTnpYd2RpVGd3NlNVdHZ4OGQtNDlabWdvLVJIZnJ6U2h2eUlZWTlxQUFfRkdaVTkxZklYSHltbjJzUNIBiAFBVV95cUxQS2h6WFVtUWFkY1JfenpYUFJ6R1ZhWU9pWUZGYzczelRVUTVGNUMxLTk0MWNXSzZ5bGdmbjQzZDY1b3l3Uzd3S1g3N0xETFc0STVJRlg0eE5UTGRiYnhUTlJlckRuUzlfNmp1N0hhVmtXMTQ3NFZ3TlZ0OGV1Z0hnNk9pMXM3VVIt?oc=5",
+          "published_at": "2026-12-23T00:46:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3ctclZ6M3JqZTZqYU5RMnRSbUVJX0dqRjZja3NBR3BxR1EzOVU5eXRSY04tTU5JM3RCX016VU50NmpkTFlqTnpYd2RpVGd3NlNVdHZ4OGQtNDlabWdvLVJIZnJ6U2h2eUlZWTlxQUFfRkdaVTkxZklYSHltbjJzUNIBiAFBVV95cUxQS2h6WFVtUWFkY1JfenpYUFJ6R1ZhWU9pWUZGYzczelRVUTVGNUMxLTk0MWNXSzZ5bGdmbjQzZDY1b3l3Uzd3S1g3N0xETFc0STVJRlg0eE5UTGRiYnhUTlJlckRuUzlfNmp1N0hhVmtXMTQ3NFZ3TlZ0OGV1Z0hnNk9pMXM3VVIt?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb4976befe12a75208acc286",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:47:50+00:00",
+      "last_update": "2026-12-23T00:47:50+00:00",
+      "event": "PTI's Gohar blames PPP for K-P govt ouster",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blames",
+        "express",
+        "for",
+        "gohar",
+        "govt",
+        "ouster",
+        "ppp",
+        "pti",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PTI's Gohar blames PPP for K-P govt ouster The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUE5SEQ3MmpjVzlUYWdodDdfYWtXVjFyUFBCV3FCaEtpTTFzVlpTUW83MlNILXJWcDFoWllEdndRcFhKZGktM3o3bWZRcmhINGV2M2lGWW9QTExGTFBSanZBRnNqMTNzUl9WNGZqYU83UGx4QVpZdmVCc01TT2NYeTZLZzHSAYwBQVVfeXFMT1dGQ1lJME54c0E0MGhodi1aZ3JUN3YyUVVhLVB1anBKajNPdjA3Y3BCdlZOMXl2Tk1lcTRuWkk0M3pqMHk5cDFpcHhZdUFrYnpaV2JkZGluM0Vfbjl1enBqNkVKVTlveS01UDBiRFpjU0hxcVc0T2pSMF9QWWROSG1BcGhzaG94eUdJNkY?oc=5",
+          "published_at": "2026-12-23T00:47:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUE5SEQ3MmpjVzlUYWdodDdfYWtXVjFyUFBCV3FCaEtpTTFzVlpTUW83MlNILXJWcDFoWllEdndRcFhKZGktM3o3bWZRcmhINGV2M2lGWW9QTExGTFBSanZBRnNqMTNzUl9WNGZqYU83UGx4QVpZdmVCc01TT2NYeTZLZzHSAYwBQVVfeXFMT1dGQ1lJME54c0E0MGhodi1aZ3JUN3YyUVVhLVB1anBKajNPdjA3Y3BCdlZOMXl2Tk1lcTRuWkk0M3pqMHk5cDFpcHhZdUFrYnpaV2JkZGluM0Vfbjl1enBqNkVKVTlveS01UDBiRFpjU0hxcVc0T2pSMF9QWWROSG1BcGhzaG94eUdJNkY?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b17dadc7dd75dc105703d6a6",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:40:39+00:00",
+      "last_update": "2026-12-23T00:40:39+00:00",
+      "event": "Envoy says Russia ready to supply wheat to Pakistan, other nations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dunya",
+        "envoy",
+        "nations",
+        "news",
+        "other",
+        "pakistan",
+        "ready",
+        "russia",
+        "says",
+        "supply",
+        "wheat"
+      ],
+      "source_excerpt": "Envoy says Russia ready to supply wheat to Pakistan, other nations Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0owM282OUZKMWhzakJCT3VsSlFNWk5jdUpEM0dVY21SNWhDOXJ2Y2tSYXNqRU8tZmczVWpBeUhQWU1WaGpBS0prcFVidlM0LU1Pelh1MzZfc3UzcDRyV1pxSzUyYUdpSmxLU0lSUTNLNnFXdnc0STgtbVlKcUxjWXNwNmZ0OVdRX2RrMTFuVThLVW82ZGt3LTM2RzI1THo4NHZsMTZrbUjSAVZBVV95cUxQQnptQzJnVWozdDR5WHFrT0dXZ2VkQ01ZRFhVS2RuTDZOVUxBNV9fV1pQRnNCUVpfMmNkS0htTGUyR1RJQVVhMEhrRWs4U05zd21PRWwzZw?oc=5",
+          "published_at": "2026-12-23T00:40:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0owM282OUZKMWhzakJCT3VsSlFNWk5jdUpEM0dVY21SNWhDOXJ2Y2tSYXNqRU8tZmczVWpBeUhQWU1WaGpBS0prcFVidlM0LU1Pelh1MzZfc3UzcDRyV1pxSzUyYUdpSmxLU0lSUTNLNnFXdnc0STgtbVlKcUxjWXNwNmZ0OVdRX2RrMTFuVThLVW82ZGt3LTM2RzI1THo4NHZsMTZrbUjSAVZBVV95cUxQQnptQzJnVWozdDR5WHFrT0dXZ2VkQ01ZRFhVS2RuTDZOVUxBNV9fV1pQRnNCUVpfMmNkS0htTGUyR1RJQVVhMEhrRWs4U05zd21PRWwzZw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "030b576f6ee865cb6f36fcb2",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T01:07:39+00:00",
+      "last_update": "2026-12-23T01:07:39+00:00",
+      "event": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+          "published_at": "2026-12-23T01:07:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "170ce9b2b97787087402a90d",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:34:07+00:00",
+      "last_update": "2026-12-22T23:34:07+00:00",
+      "event": "Argentine court convicts Maradona's medical team over negligence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "argentine",
+        "convicts",
+        "court",
+        "maradona",
+        "medical",
+        "negligence",
+        "over",
+        "samaa",
+        "team"
+      ],
+      "source_excerpt": "Argentine court convicts Maradona's medical team over negligence samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdG1LVTYtZkZzYkduT1UzbDZUMXg5VmQxZkhsRUY0SUxWYlpFR2hfMEVCcGRiQjN0a3NPQ3hoV1RoUkl1TmxTQWVlVGQ1blhVenAyM0N3TE9jSHItekJPVlVHYV9FQVFHRXBTOE5nNGhpTVJPTzZKenZnN3JKS25tLWtkX2sxcEJ4TUpoZDJjM2FJeDNkRzVLWXptRkg?oc=5",
+          "published_at": "2026-12-22T23:34:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdG1LVTYtZkZzYkduT1UzbDZUMXg5VmQxZkhsRUY0SUxWYlpFR2hfMEVCcGRiQjN0a3NPQ3hoV1RoUkl1TmxTQWVlVGQ1blhVenAyM0N3TE9jSHItekJPVlVHYV9FQVFHRXBTOE5nNGhpTVJPTzZKenZnN3JKS25tLWtkX2sxcEJ4TUpoZDJjM2FJeDNkRzVLWXptRkg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf116d69bc081b5e67ddc127",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:39:55+00:00",
+      "last_update": "2026-12-22T23:39:55+00:00",
+      "event": "No breakthrough on four CPEC goals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breakthrough",
+        "cpec",
+        "express",
+        "four",
+        "goals",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "No breakthrough on four CPEC goals The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsako4Y09MZ3BiR3YzYmlnVEZIYVVXV094VDl6VUFReHRHb2wwYnE0b1p2a0NLV3dJUXd0QzVLTzd6VzZxQ1FmSE5EdUdjNFZqMVhfQ3g3YWY5bS1ndTR0WTg2UGQ0RngzVDdvVFF2Zzl3Znp4QVgta2wzZ9IBgwFBVV95cUxPUTNhamswMDlrbHNjYnJtcXhnZnMxRHJWV0VwQXRZbGc2ODBxUzVQLXFndmZPVU5feVdCZlF1bjd2al83WHl2ajNUYVRxYUNQUWdaenZSdU5GQmF5VDhDa2Y5N2JwV0t4T2RtaU9HY3Q0b2M3Y3h1VEtscUUxUjBJWllHUQ?oc=5",
+          "published_at": "2026-12-22T23:39:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsako4Y09MZ3BiR3YzYmlnVEZIYVVXV094VDl6VUFReHRHb2wwYnE0b1p2a0NLV3dJUXd0QzVLTzd6VzZxQ1FmSE5EdUdjNFZqMVhfQ3g3YWY5bS1ndTR0WTg2UGQ0RngzVDdvVFF2Zzl3Znp4QVgta2wzZ9IBgwFBVV95cUxPUTNhamswMDlrbHNjYnJtcXhnZnMxRHJWV0VwQXRZbGc2ODBxUzVQLXFndmZPVU5feVdCZlF1bjd2al83WHl2ajNUYVRxYUNQUWdaenZSdU5GQmF5VDhDa2Y5N2JwV0t4T2RtaU9HY3Q0b2M3Y3h1VEtscUUxUjBJWllHUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9dba2521fe3e3c47cc2e1440",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:11:15+00:00",
+      "last_update": "2026-12-23T00:11:15+00:00",
+      "event": "D-8 transport centre opens in Baku",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baku",
+        "centre",
+        "express",
+        "opens",
+        "the",
+        "transport",
+        "tribune"
+      ],
+      "source_excerpt": "D-8 transport centre opens in Baku The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLXzd5REp6TXF2Rjdvc01iNGc4aHg0TE00ZWFCQnR4VTJqLWhrcFMzeEhrVUY0a3MzLUsySDdFQVdkaFNEYUJFQzBtdlFQS0NfbnJoT3VmeXgteHNDU0IxLVloSjYzcHo1cnlNWjFGbGh5ZTJkOXpnbTRRZ9IBgwFBVV95cUxNaGtOMXk4dV93MTNrSU40NlR6ejJFQ0huQmJfNkoxbTZ6ZjJtc0prNzRSVmt6eEdmTGhWbHVZRUNmQVhlaTdqYWN6NE9vTEhlV0JPWUM1LUZrajd0di00Mk4wTTU3TUxjU3ZERzFWdlNWX2RuNVRxenFtaXhmdDZhNU1mNA?oc=5",
+          "published_at": "2026-12-23T00:11:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLXzd5REp6TXF2Rjdvc01iNGc4aHg0TE00ZWFCQnR4VTJqLWhrcFMzeEhrVUY0a3MzLUsySDdFQVdkaFNEYUJFQzBtdlFQS0NfbnJoT3VmeXgteHNDU0IxLVloSjYzcHo1cnlNWjFGbGh5ZTJkOXpnbTRRZ9IBgwFBVV95cUxNaGtOMXk4dV93MTNrSU40NlR6ejJFQ0huQmJfNkoxbTZ6ZjJtc0prNzRSVmt6eEdmTGhWbHVZRUNmQVhlaTdqYWN6NE9vTEhlV0JPWUM1LUZrajd0di00Mk4wTTU3TUxjU3ZERzFWdlNWX2RuNVRxenFtaXhmdDZhNU1mNA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e5a50dd37cf02baa0ba42c6",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:58:50+00:00",
+      "last_update": "2026-12-22T23:58:50+00:00",
+      "event": "Chinese firms in talks to buy Reko Diq stake",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "buy",
+        "chinese",
+        "diq",
+        "express",
+        "firms",
+        "reko",
+        "stake",
+        "talks",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Chinese firms in talks to buy Reko Diq stake The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTy1oVENHYUVYZUR4MEhIN1RTQ1BGcmxKN1ZnaWhWUG96WlBkWDNUWmk4SmotREQwNFhMTmRrdFk1eERUdi1tWXo4NV9VMDhrWWJKWndRdEtXRlE0Y1dZT21xRFhfblBEbHJTTjJSbWlQMmY4MzItMWFPN3MwTTNjXzNPZXBzTlFi0gGQAUFVX3lxTE5VWThmbTRIMDlDRFRfR1h4dnRYR3hUc1ZHNjJUNTNsNHhyeEpQQ3BrMUxhV21vclEzNm10LUVXa2pzMHpld3o0OVdwUXNMX1JDV2FGRk9xbmxFOG1JMEpXUk1weUFGR1hCQ3NuZ253T0xvWEVPeVUzd0RFcnlHSGZILTAtUWV1X3dkSTNNSklkTw?oc=5",
+          "published_at": "2026-12-22T23:58:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTy1oVENHYUVYZUR4MEhIN1RTQ1BGcmxKN1ZnaWhWUG96WlBkWDNUWmk4SmotREQwNFhMTmRrdFk1eERUdi1tWXo4NV9VMDhrWWJKWndRdEtXRlE0Y1dZT21xRFhfblBEbHJTTjJSbWlQMmY4MzItMWFPN3MwTTNjXzNPZXBzTlFi0gGQAUFVX3lxTE5VWThmbTRIMDlDRFRfR1h4dnRYR3hUc1ZHNjJUNTNsNHhyeEpQQ3BrMUxhV21vclEzNm10LUVXa2pzMHpld3o0OVdwUXNMX1JDV2FGRk9xbmxFOG1JMEpXUk1weUFGR1hCQ3NuZ253T0xvWEVPeVUzd0RFcnlHSGZILTAtUWV1X3dkSTNNSklkTw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66d48090f8897ed1192eaa82",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:32:44+00:00",
+      "last_update": "2026-12-23T00:32:44+00:00",
+      "event": "First LAAM Couture Weekend set for Jan, 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "couture",
+        "express",
+        "first",
+        "for",
+        "jan",
+        "laam",
+        "set",
+        "the",
+        "tribune",
+        "weekend"
+      ],
+      "source_excerpt": "First LAAM Couture Weekend set for Jan, 2027 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWlOQTd5VVBvOTR3VXk5alVoN1YwTnZOeDNsYVhEYVN5dDY4ZmtuSWF6VWFncUxoWmNlaHdvZVZVS2pkOFRtaEN2M2FLRk9EQkdCNVBxNHJtZ0huYTJuZDRWQjE1WUU3Mk53cjFlOFJ4bVR3Qi1LSzFaVUlidDJzTWMzc1F2QTTSAY8BQVVfeXFMT3duaHRBVEEzcmFvNTZwYW05ek9OeDBIem1mQ3F0aUlqRHlEdTE2czJqdDFJclFnQ00tSk1QMmFWNURoa2hjYUhFME1Kbmp0NWRub0EzR0NKQ0c3Wm40WFBpT0lmbmVOR1VyVHpkWVotOU43Tk5BX3U4S0ZCTzlLUEI5WDEzb1BaT2pkVzc5aFk?oc=5",
+          "published_at": "2026-12-23T00:32:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWlOQTd5VVBvOTR3VXk5alVoN1YwTnZOeDNsYVhEYVN5dDY4ZmtuSWF6VWFncUxoWmNlaHdvZVZVS2pkOFRtaEN2M2FLRk9EQkdCNVBxNHJtZ0huYTJuZDRWQjE1WUU3Mk53cjFlOFJ4bVR3Qi1LSzFaVUlidDJzTWMzc1F2QTTSAY8BQVVfeXFMT3duaHRBVEEzcmFvNTZwYW05ek9OeDBIem1mQ3F0aUlqRHlEdTE2czJqdDFJclFnQ00tSk1QMmFWNURoa2hjYUhFME1Kbmp0NWRub0EzR0NKQ0c3Wm40WFBpT0lmbmVOR1VyVHpkWVotOU43Tk5BX3U4S0ZCTzlLUEI5WDEzb1BaT2pkVzc5aFk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8578ca35074989f13215c166",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:35:39+00:00",
+      "last_update": "2026-12-23T00:35:39+00:00",
+      "event": "PPP executive committee meets on Dec 26 to discuss new provinces, key issues",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "committee",
+        "dec",
+        "discuss",
+        "dunya",
+        "executive",
+        "issues",
+        "key",
+        "meets",
+        "new",
+        "news",
+        "ppp",
+        "provinces"
+      ],
+      "source_excerpt": "PPP executive committee meets on Dec 26 to discuss new provinces, key issues Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzNLQlhMTjRVT0VVYnRHLXhvVUVsRkhCMjlxTjBGYkRKa3dGN0ZRT0VveS1xOUxIRi1Pc2RBWEwxQTdBUVkxNHVfSWt3RzFMSTgyX2NsdXdFM0tYTE5lU2c3N0JITldIYTI5UFBNcnZyNGZZbGlYRDNQb3M0YXhIOUpYN0RHQ3ZILUlzZEh0ejdtSEFuNW5EVTZXaldqOC1Yb2paSVhWSkhfN0tndkHSAVZBVV95cUxPVk9FVlBUOGxPYXcxTFFUbnJZR3hwcFJ2ekpZSElGYUVxUng1enBzeDZvQ3k2Tko3U1Y3aFpfWFJ1Ri16azd0U091UU83RGtuYUw5c2ZJUQ?oc=5",
+          "published_at": "2026-12-23T00:35:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzNLQlhMTjRVT0VVYnRHLXhvVUVsRkhCMjlxTjBGYkRKa3dGN0ZRT0VveS1xOUxIRi1Pc2RBWEwxQTdBUVkxNHVfSWt3RzFMSTgyX2NsdXdFM0tYTE5lU2c3N0JITldIYTI5UFBNcnZyNGZZbGlYRDNQb3M0YXhIOUpYN0RHQ3ZILUlzZEh0ejdtSEFuNW5EVTZXaldqOC1Yb2paSVhWSkhfN0tndkHSAVZBVV95cUxPVk9FVlBUOGxPYXcxTFFUbnJZR3hwcFJ2ekpZSElGYUVxUng1enBzeDZvQ3k2Tko3U1Y3aFpfWFJ1Ri16azd0U091UU83RGtuYUw5c2ZJUQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2af861e896676c86fe7215a",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:12:12+00:00",
+      "last_update": "2026-12-23T00:12:12+00:00",
+      "event": "تربت ایئرپورٹ اپ گریڈ، ایئربس اور بوئنگ طیارے لینڈ کرسکیں گے",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "ایئربس",
+        "ایئرپورٹ",
+        "بحالی",
+        "بلوچستان",
+        "بوئنگ",
+        "تربت",
+        "توسیع",
+        "جنوبی",
+        "رابطوں",
+        "طیارے",
+        "فروغ",
+        "فضائی",
+        "لینڈ",
+        "منصوبہ",
+        "مکمل",
+        "میں",
+        "کرسکیں",
+        "کرلیا",
+        "کیلئے",
+        "گریڈ،",
+        "ہے،"
+      ],
+      "source_excerpt": "جنوبی بلوچستان میں فضائی رابطوں کے فروغ کیلئے تربت ایئرپورٹ کی توسیع اور بحالی کا منصوبہ مکمل کرلیا ہے، تربت ایئرپورٹ پر اب ایئربس...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1644416",
+          "published_at": "2026-12-23T00:12:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1644416",
+        "publisher_url": "https://jang.com.pk/news/1644416",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed8fecf9c145a25ab62d4bb3",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:00:00+00:00",
+      "last_update": "2026-12-23T00:00:00+00:00",
+      "event": "Alibaba offers exporters 50m buyers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "50m",
+        "alibaba",
+        "buyers",
+        "exporters",
+        "express",
+        "offers",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Alibaba offers exporters 50m buyers The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5",
+          "published_at": "2026-12-23T00:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "670e77f66ea76894aa8965f1",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-23T00:49:28+00:00",
+      "last_update": "2026-12-23T00:49:28+00:00",
+      "event": "Top brass vows full Reko Diq retribution",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brass",
+        "diq",
+        "express",
+        "full",
+        "reko",
+        "retribution",
+        "the",
+        "top",
+        "tribune",
+        "vows"
+      ],
+      "source_excerpt": "Top brass vows full Reko Diq retribution The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1NIdFNvalZFYWl2em5TOFM1anZ1VUMxVTZJcUVrYlprNkVydmt4NkdBNy03WXFBejVFdXdDNjBrWVpid29kTDVqYjZmSF90QjQzNVFXOUhOWGk3dWpmWk13Z2JOdnlLMmFQLWJsdjdXaGlmc2RibXA1OWhsS2hhQS1Wa9IBiwFBVV95cUxPMDY2TWJxMldLaGotSFMzcXpaR180STlWcG5zS1gwLTUweHY4QTM4cHpGRkl1eDRjOUZfWmJPUjNlUWw3UVBHc3NRS3pmNml2TlExUHF5WGZaSXhTYVJTTWVHNlBxNW1VOHh2RG82aXB5TERaMTdxTjdWeEwwcFNfNzdaZXU3blVQMExj?oc=5",
+          "published_at": "2026-12-23T00:49:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1NIdFNvalZFYWl2em5TOFM1anZ1VUMxVTZJcUVrYlprNkVydmt4NkdBNy03WXFBejVFdXdDNjBrWVpid29kTDVqYjZmSF90QjQzNVFXOUhOWGk3dWpmWk13Z2JOdnlLMmFQLWJsdjdXaGlmc2RibXA1OWhsS2hhQS1Wa9IBiwFBVV95cUxPMDY2TWJxMldLaGotSFMzcXpaR180STlWcG5zS1gwLTUweHY4QTM4cHpGRkl1eDRjOUZfWmJPUjNlUWw3UVBHc3NRS3pmNml2TlExUHF5WGZaSXhTYVJTTWVHNlBxNW1VOHh2RG82aXB5TERaMTdxTjdWeEwwcFNfNzdaZXU3blVQMExj?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f3e1f5686acd9a252f0a9553",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:58:50+00:00",
+      "last_update": "2026-12-22T23:58:50+00:00",
+      "event": "Gold falls Rs5,900 as global prices hit 3-week low",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "900",
+        "express",
+        "falls",
+        "global",
+        "gold",
+        "hit",
+        "low",
+        "prices",
+        "rs5",
+        "the",
+        "tribune",
+        "week"
+      ],
+      "source_excerpt": "Gold falls Rs5,900 as global prices hit 3-week low The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2lrQ0QyeHVuUlA3VWV6djljQUFUcVczNUU5T2x5akRTRmMwSTlrS2ZUNl9SbFhNUDBJRGZvM0QxY0E2djFSTjJxTGVRajlFR1F1Y290bWZfaEFLS1dHRFdqNjd3TFBGeF8xbFFUNHRKS3kyV2dHSlpNdFFtNGhFWGlkZEtsUlpvSWl4bkFYVdIBlwFBVV95cUxQU2xQWFZCQlctQk5TX2tfdVRHVFhISlJNOHgtRERnLVNuTEJNODFKNDNrOGM0SUxXSTZxemNhcVczNWVTQTVTNUJiMkU4bk95VHNQSnpIYzNKazc0eUJsWTVDeUdEd240TzRlOUs2VlJhcjY5OW9BRXotVm1YVFY3RWoyZ0pxU1JteWZDVFFkT1RPTWVQekU4?oc=5",
+          "published_at": "2026-12-22T23:58:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2lrQ0QyeHVuUlA3VWV6djljQUFUcVczNUU5T2x5akRTRmMwSTlrS2ZUNl9SbFhNUDBJRGZvM0QxY0E2djFSTjJxTGVRajlFR1F1Y290bWZfaEFLS1dHRFdqNjd3TFBGeF8xbFFUNHRKS3kyV2dHSlpNdFFtNGhFWGlkZEtsUlpvSWl4bkFYVdIBlwFBVV95cUxQU2xQWFZCQlctQk5TX2tfdVRHVFhISlJNOHgtRERnLVNuTEJNODFKNDNrOGM0SUxXSTZxemNhcVczNWVTQTVTNUJiMkU4bk95VHNQSnpIYzNKazc0eUJsWTVDeUdEd240TzRlOUs2VlJhcjY5OW9BRXotVm1YVFY3RWoyZ0pxU1JteWZDVFFkT1RPTWVQekU4?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b8320e35b7365eaf658b084e",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T23:40:38+00:00",
+      "last_update": "2026-12-22T23:40:38+00:00",
+      "event": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "completing",
+        "dunya",
+        "first",
+        "full",
+        "lands",
+        "news",
+        "orbital",
+        "recovery",
+        "rocket",
+        "spacex",
+        "starship",
+        "texas"
+      ],
+      "source_excerpt": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDQ3eGFoSG5vdmQ4YzRDMlJZN3V4MDdwVEhLenVLZGdKUlo1ZWxyZjRBaVJ6UndUU08zLU1wZEV5UF80eVlJZWw0ZGh2TkFhSFlTR1NPdDN5TzZiaFdNa0FqdTdlTTJIZ2V6b3MxUU5WX2VpVXk5MzBfYXBod3VxWldfM0tqTWlOYU4xNjhVV2tuc01KUElxZlNRZlRWYVMyM1RUREJYcTU1dE5NTEVB0gFWQVVfeXFMT2tzRzhrX2IteGNMY2JtSjN0MGV6a1RGUXBtenM3T2NsSHRLQmJFSS1XV3htZHRiNVFMbE5DU0FGQlZ2RXltRU1COWRna1IzRFlNRm45M3c?oc=5",
+          "published_at": "2026-12-22T23:40:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDQ3eGFoSG5vdmQ4YzRDMlJZN3V4MDdwVEhLenVLZGdKUlo1ZWxyZjRBaVJ6UndUU08zLU1wZEV5UF80eVlJZWw0ZGh2TkFhSFlTR1NPdDN5TzZiaFdNa0FqdTdlTTJIZ2V6b3MxUU5WX2VpVXk5MzBfYXBod3VxWldfM0tqTWlOYU4xNjhVV2tuc01KUElxZlNRZlRWYVMyM1RUREJYcTU1dE5NTEVB0gFWQVVfeXFMT2tzRzhrX2IteGNMY2JtSjN0MGV6a1RGUXBtenM3T2NsSHRLQmJFSS1XV3htZHRiNVFMbE5DU0FGQlZ2RXltRU1COWRna1IzRFlNRm45M3c?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6230bfe26626b16814b48d4e",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T22:42:36+00:00",
+      "last_update": "2026-12-22T22:42:36+00:00",
+      "event": "Refineries protest changes to petrol pricing formula",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "changes",
+        "express",
+        "formula",
+        "petrol",
+        "pricing",
+        "protest",
+        "refineries",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Refineries protest changes to petrol pricing formula The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjlCRVF3X1Iwa0ZiZ2dCMDlnTElUQVNsbWtMY2hxSXU4aU5qdERCelBUMzdtY0E1ZmRvSWppTHpIdV9TMlJtd3RJTmFCZk5TbWYyM2UzbGhVUFN0bkQwNVlrVTdmczFmdHBQcTEybWtUTUFvM0lPYVdPc0ZnanNCX0dLWHRVRmJRWjFyREI3UGNLM0FQNEHSAZ4BQVVfeXFMT1FiYmpzZ214dEpWNy1zdGZCZ1dMaE9GT0hjRXljbG1fM291LUZTNTJGdllTcFlySE15NGF2QWdtdnVRb0VaMUVGODI2QkhKSzN3cktTYlZPR3VBOWJ1Rl84YldZQUNldVZTTFJOd18zUGxtM0lRb0xRV0lRRHVZUFctamNRS0xrcVlYVEV0SWlEejZDSkNabkpsU3FHRWc?oc=5",
+          "published_at": "2026-12-22T22:42:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjlCRVF3X1Iwa0ZiZ2dCMDlnTElUQVNsbWtMY2hxSXU4aU5qdERCelBUMzdtY0E1ZmRvSWppTHpIdV9TMlJtd3RJTmFCZk5TbWYyM2UzbGhVUFN0bkQwNVlrVTdmczFmdHBQcTEybWtUTUFvM0lPYVdPc0ZnanNCX0dLWHRVRmJRWjFyREI3UGNLM0FQNEHSAZ4BQVVfeXFMT1FiYmpzZ214dEpWNy1zdGZCZ1dMaE9GT0hjRXljbG1fM291LUZTNTJGdllTcFlySE15NGF2QWdtdnVRb0VaMUVGODI2QkhKSzN3cktTYlZPR3VBOWJ1Rl84YldZQUNldVZTTFJOd18zUGxtM0lRb0xRV0lRRHVZUFctamNRS0xrcVlYVEV0SWlEejZDSkNabkpsU3FHRWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "971706e9e2128d36215a3888",
+      "remembered_at": "2026-12-23T01:14:30.551520+00:00",
+      "event_date": "2026-12-22T22:24:25+00:00",
+      "last_update": "2026-12-22T22:24:25+00:00",
+      "event": "Committee urges better access to heritage sites",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "better",
+        "committee",
+        "express",
+        "heritage",
+        "sites",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "Committee urges better access to heritage sites The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDN3UWx6ZEVuOVQxczY4SWUxbXhOSWJUUl9McEtyQUlRVXU0YzI4cGU2bnJPeTkyR1ZBdi04TUJPMXNEaW1NcVlwdl9oeHRwdEE2R1lzZFRVWDd6ekhyM0tmYTZwd2NjZUg2QzY2V0JqaDZzcGVSRnFRZGpNRTUwbXduY2I0SURyZGhJVdIBlAFBVV95cUxQbFFqTUJyN3JxNTh6VDR6ay1tN0RWck9wRTNFU1Y0T1c4a24wVTZiWXJpNXV6bTJSR1JjQ1pZVjVfSjFnX1hwQmR4TmQ3ZlVQcW9uZGQzckNmZHd5S3p3QUR2UFVBbHYzOFpiZ1dKVUk3Vm8tY3hkNVpnR011SE9NVXFDMmxGblRfU3VlVVFveHJ6YlJH?oc=5",
+          "published_at": "2026-12-22T22:24:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDN3UWx6ZEVuOVQxczY4SWUxbXhOSWJUUl9McEtyQUlRVXU0YzI4cGU2bnJPeTkyR1ZBdi04TUJPMXNEaW1NcVlwdl9oeHRwdEE2R1lzZFRVWDd6ekhyM0tmYTZwd2NjZUg2QzY2V0JqaDZzcGVSRnFRZGpNRTUwbXduY2I0SURyZGhJVdIBlAFBVV95cUxQbFFqTUJyN3JxNTh6VDR6ay1tN0RWck9wRTNFU1Y0T1c4a24wVTZiWXJpNXV6bTJSR1JjQ1pZVjVfSjFnX1hwQmR4TmQ3ZlVQcW9uZGQzckNmZHd5S3p3QUR2UFVBbHYzOFpiZ1dKVUk3Vm8tY3hkNVpnR011SE9NVXFDMmxGblRfU3VlVVFveHJ6YlJH?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-22T21:02:01.618137+00:00"
+  "updated_at": "2026-12-23T01:14:30.551520+00:00"
 }

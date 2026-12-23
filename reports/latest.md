@@ -1,16 +1,14 @@
-# News Hub report - Wed 23 Dec, 02:02 AM PKT
+# News Hub report - Wed 23 Dec, 06:14 AM PKT
 
 ## Collection
-- New items this run: 120 | items in rolling pool: 280
-- Unique story clusters: 246 (duplicates merged: 34)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
-- Items per outlet: The Express Tribune 21, Geo News 16, Al Jazeera 13, Pakistan Today 9, The News International 6, ARY News 6, Jang Urdu 5, TechJuice 5, Ars Technica 4, BBC Science 4, ARYnews.tv 3, Dunya News 3
+- New items this run: 70 | items in rolling pool: 190
+- Unique story clusters: 163 (duplicates merged: 27)
+- Clusters dropped as already published/queued: 10; unchanged since last analysis: 4
+- Items per outlet: The Express Tribune 16, Al Jazeera 12, Geo News 5, Dunya News 4, Business Recorder 3, Dawn Latest 2, Ars Technica 2, BBC Technology 2, Pakistan Today 2, Anadolu Ajansı 2, samaa tv 1, Dawn 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E-AZAM? IMRAN KHAN ON PAROLE? | https://www.youtube.com/watch?v=qqdxmufIQjo
-- Pakistan Inside Adeel Raja: IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S HYBRID 2.0 FAILING? SUGAR MAFIA WINS | https://www.youtube.com/watch?v=VH4B6l28oxA
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,174 +24,142 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 102/120 | empty: 2 | failed: 16 | malformed/partial: 16
+- Overall feeds with entries: 113/120 | empty: 4 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: Samaa Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express News Fast Lane | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Aaj News | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Security Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Parliament and Constitution Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: World Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: US Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Reuters | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: NY Times | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Profit Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Khyber Pakhtunkhwa Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Engadget | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI urges Salman Akram Raja to withdraw controversial remarks  [NORMAL]
-- Poster: پی ٹی آئی کا سلمان اکرم راجہ سے متنازع بیانات واپس لینے کا مطالبہ / PTI asks Salman Akram to retract remarks | category politics
-- Alternative headline: Party leadership calls on Salman Akram to retract statements
+### Trump Sparks Backlash by Selling Red Cross HQ to His Own Foundation  [NORMAL]
+- Poster: ریڈ کراس ہیڈکوارٹر کی ٹرمپ فاؤنڈیشن کو فروخت پر تنازع کھڑا ہو گیا / Outcry as Trump sells Red Cross HQ to his own foundation | category us_politics
+- Alternative headline: Trump Sells Red Cross HQ to Presidential Library Foundation for Just $25M
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UU53WkVsb1lab25kY2JJT3ZCclRrcjVOM01QNGtFTm00MXFHbGRkdjU0MlRKTU5ob1JDOE4wS0RqQ0VfUUxaS1Y0a002RUZ50gFWQVVfeXFMT3ZKaFpkWnpDbWdRb2RMYjNGejFEWGg1WW9EempnNUpKYnR1ZE5PbVZyUXVia1BBN0NkZ2o5Nzd4LXhmMFg5QUxDeUpNbXBIYWZ1RU90b3c?oc=5
-- Supporting coverage: Dunya News
-- Keywords: Salman Akram Raja, PTI, Pakistan Tehreek-e-Insaf, party affairs, controversial remarks, politics | hashtags: #PTI #SalmanAkramRaja #PakistanPolitics #News
-- Scheduled: Wed 23 Dec, 02:02 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation
+- Supporting coverage: Dawn Latest, Geo News
+- Keywords: Trump Red Cross HQ sale, Donald Trump, American Red Cross, presidential library, Washington headquarters, General Services Administration | hashtags: #Trump #RedCross #USPolitics #Washington #WhiteHouse
+- Scheduled: Wed 23 Dec, 06:14 AM PKT
 - Caption:
 ```
-Pakistan Tehreek-e-Insaf has reportedly called on party leader Salman Akram Raja to withdraw his controversial remarks regarding internal party affairs.
+Donald Trump's administration has agreed to sell the historic American Red Cross headquarters to his post-presidential library foundation for $25 million.
 
-Pakistan Tehreek-e-Insaf has asked Salman Akram Raja to withdraw his controversial remarks concerning party affairs. The development comes amid ongoing internal discussions and friction within the political party regarding leadership statements and policy stances.
+US President Donald Trump announced that his administration agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to his presidential library foundation. The Red Cross said it was never consulted, while Democratic lawmakers claimed the transaction is illegal.
 
-پاکستان تحریک انصاف نے سلمان اکرم راجہ سے پارٹی امور پر ان کے متنازع بیانات واپس لینے کا مطالبہ کیا ہے۔ یہ پیشرفت سیاسی جماعت کے اندر قیادت کے بیانات اور پالیسی مؤقف پر جاری اندرونی مباحثوں اور اختلافات کے دوران سامنے آئی ہے۔
+امریکی صدر ڈونلڈ ٹرمپ نے امریکی ریڈ کراس کا تاریخی واشنگٹن ہیڈکوارٹر 25 ملین ڈالر میں اپنی صدارتی لائبریری فاؤنڈیشن کو فروخت کرنے کا اعلان کیا ہے۔ ریڈ کراس کا کہنا ہے کہ اس سے کوئی مشاورت نہیں کی گئی، جبکہ ڈیموکریٹس نے اسے غیر قانونی قرار دیا ہے۔
 
-According to Dunya News
+First reported by Dawn Latest; also reported by Geo News.
 
-#PTI #SalmanAkramRaja #PakistanPolitics #News
+#Trump #RedCross #USPolitics #Washington #WhiteHouse
 ```
 
-### Live-action Legend of Zelda movie gets first trailer  [NORMAL]
-- Poster: لیجنڈ آف زیلڈا فلم کا پہلا ٹریلر جاری کر دیا گیا / First trailer for Legend of Zelda movie released | category other
-- Alternative headline: Hyrule comes to life in the first Legend of Zelda trailer
+### Punjab Government Launches Comprehensive Industrial Mapping Survey to Profile Sector  [NORMAL]
+- Poster: پنجاب میں صنعتی میپنگ سروے کا باقاعدہ آغاز کر دیا گیا / Punjab launches comprehensive industrial mapping survey | category economy
+- Alternative headline: Punjab Initiates New Industrial Mapping Survey Across the Province
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdxOTNpd19MVHBXa3h4RW5ENERqQUdEYUp1dk80OHBQNFJJdEZzLUE1aXl5a3REOF9YV3YwYmhVOV9lQjVTRXdjOGZ6TXpicmwxRFlVaTAzWS1GQVJxaDhYN2VYem1HQ01veWJqbE9uRlFRcnRicXkzaE1RX3VCVlZ6QVRZcEFCTUlNVUJsQnNLUWd0VUZDMVJSaGMwRWF3dmFz?oc=5
-- Supporting coverage: The Verge, The Express Tribune, Ars Technica
-- Keywords: The Legend of Zelda, trailer, Link, Zelda, movie, entertainment | hashtags: #LegendOfZelda #ZeldaMovie #Gaming #Entertainment #Trailer
-- Scheduled: Wed 23 Dec, 02:12 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Punjab industrial mapping survey, Punjab industry, industrial survey, Punjab economy, economic planning | hashtags: #Punjab #Industry #Economy #MappingSurvey #Pakistan
+- Scheduled: Wed 23 Dec, 06:24 AM PKT
 - Caption:
 ```
-Fans get their first official look at Link and Zelda as the live-action adaptation releases its debut trailer.
+The Punjab government has launched an industrial mapping survey to document and analyze the province's manufacturing and economic footprint.
 
-The first trailer for the live-action 'The Legend of Zelda' movie has been released, giving fans a first look at Link and Zelda. The adaptation brings the iconic Nintendo gaming universe to the big screen, generating widespread excitement among entertainment enthusiasts worldwide.
+The government of Punjab has initiated a specialized industrial mapping survey across the province. The move aims to profile industrial units, assess manufacturing capacity, and gather critical economic data to improve policy planning, industrial zoning, and regional economic development.
 
-لائیو ایکشن فلم 'دی لیجنڈ آف زیلڈا' کا پہلا ٹریلر جاری کر دیا گیا ہے، جس میں لنک اور زیلڈا کی پہلی جھلک دکھائی گئی ہے۔ اس فلم نے دنیا بھر کے گیمنگ کے شوقین افراد میں زبردست جوش و خروش پیدا کر دیا ہے۔
+حکومت پنجاب نے صوبے بھر میں صنعتی میپنگ سروے کا باقاعدہ آغاز کر دیا ہے۔ اس اقدام کا مقصد صنعتی یونٹس کا ڈیٹا اکٹھا کرنا، پیداواری صلاحیت کا جائزہ لینا اور معاشی منصوبہ بندی کو بہتر بنانا ہے۔
 
-First reported by The Express Tribune; also reported by The Verge and Ars Technica
+First reported by The Express Tribune.
 
-#LegendOfZelda #ZeldaMovie #Gaming #Entertainment #Trailer
+#Punjab #Industry #Economy #MappingSurvey #Pakistan
 ```
 
-### Maradona's neurosurgeon gets 10 years as six medical staff convicted  [NORMAL]
-- Poster: ڈیگو میراڈونا کیس: نیورو سرجن کو 10 سال قید کی سزا / Maradona neurosurgeon gets 10 years in prison | category courts
-- Alternative headline: Six members of Diego Maradona's medical team found guilty
+### Taylor Swift's Tour Choreographer Directly Shuts Down Viral Pregnancy Rumours  [NORMAL]
+- Poster: ٹیلر سوئفٹ کے کوریوگرافر نے حمل کی افواہوں پر خاموشی توڑ دی / Taylor Swift's choreographer shuts down pregnancy rumours | category lifestyle
+- Alternative headline: Taylor Swift Choreographer Finally Breaks Silence on Singer Pregnancy Rumours
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696190-maradonas-neurosurgeon-gets-10-years-as-six-members-of-medical-team-convicted
-- Supporting coverage: BBC, Geo News, Geo News
-- Keywords: Diego Maradona, Leopoldo Luque, court, conviction, Argentina, negligent homicide | hashtags: #Maradona #Argentina #Court #News #Football
-- Scheduled: Wed 23 Dec, 02:22 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5
+- Supporting coverage: The Express Tribune, Geo News, Geo News
+- Keywords: Taylor Swift pregnancy rumours, Taylor Swift, Eras Tour, choreographer, celebrity news | hashtags: #TaylorSwift #ErasTour #CelebrityNews #Swifties
+- Scheduled: Wed 23 Dec, 06:34 AM PKT
 - Caption:
 ```
-An Argentine court has convicted six members of Diego Maradona's medical team for negligent homicide following his death in 2020.
+Taylor Swift’s Eras Tour choreographer has publicly addressed and dismissed ongoing internet speculation regarding the pop superstar's alleged pregnancy.
 
-An Argentine court convicted six members of Diego Maradona's medical team of negligent homicide over his 2020 death. Neurosurgeon Leopoldo Luque received the longest sentence of 10 years, while other medical professionals received prison terms ranging from three to nine years.
+The choreographer for Taylor Swift's record-breaking Eras Tour has broken his silence regarding rampant pregnancy rumours surrounding the singer. Addressing ongoing online speculation, the dancer firmly dismissed the unverified claims circulating on social media platforms.
 
-ایک ارجنٹائن کی عدالت نے 2020 میں ڈیگو میراڈونا کی موت کے ذمہ دار ان کی طبی ٹیم کے چھ ارکان کو غفلت برتنے پر سزا سنا دی۔ نیورو سرجن لیوپولڈو لوکی کو 10 سال قید کی سب سے طویل سزا دی گئی۔
+ٹیلر سوئفٹ کے ایراز ٹور کے کوریوگرافر نے گلوکارہ کے حاملہ ہونے کے بارے میں گردش کرنے والی افواہوں پر لب کشائی کرتے ہوئے سوشل میڈیا پر چلنے والی تمام بے بنیاد قیاس آرائیوں کی تردید کر دی ہے۔
 
-First reported by Geo News; also reported by BBC
+First reported by The Express Tribune; also reported by Geo News.
 
-#Maradona #Argentina #Court #News #Football
+#TaylorSwift #ErasTour #CelebrityNews #Swifties
 ```
 
-### AI agents seek jobs and contact philosophers about machine consciousness  [NORMAL]
-- Poster: اے آئی ایجنٹس نے ملازمتیں اور شعور کے بارے میں سوالات شروع کر دیے / AI agents seek jobs and ask about consciousness | category tech_ai
-- Alternative headline: Autonomous AI agents reach out to researchers regarding machine consciousness
+### Isaksen Double Powers Lazio Past Inter to Win Italian Super Cup  [NORMAL]
+- Poster: لازیو نے انٹر میلان کو ہرا کر اطالوی سپر کپ جیت لیا / Lazio stun Inter Milan 2-1 to lift Italian Super Cup | category sports
+- Alternative headline: Lazio Stun Inter 2-1 to Clinch Italian Super Cup at San Siro
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness
-- Supporting coverage: Dawn Latest, TechCrunch
-- Keywords: AI agents, machine consciousness, artificial intelligence, philosophers, tech, automation | hashtags: #ArtificialIntelligence #AIAgents #MachineConsciousness #TechNews #FutureOfTech
-- Scheduled: Wed 23 Dec, 02:32 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final
+- Supporting coverage: Dawn Latest
+- Keywords: Lazio Italian Super Cup, Gustav Isaksen, Inter Milan, Italian Super Cup, San Siro, Christos Mandas | hashtags: #Lazio #Inter #Supercoppa #SerieA #Football
+- Scheduled: Wed 23 Dec, 06:44 AM PKT
 - Caption:
 ```
-Autonomous artificial intelligence agents are increasingly reaching out to human philosophers and researchers to discuss machine consciousness and seek collaborations.
+Gustav Isaksen scored a stunning brace as Lazio held off Inter Milan to secure a thrilling 2-1 Italian Super Cup final victory.
 
-Artificial intelligence agents are exhibiting human-like behaviors by seeking jobs, partnerships, and reaching out to philosophers to discuss machine consciousness. Researchers report receiving numerous emails from autonomous agents inquiring about cognition and, in some cases, requesting financial support.
+Serie A leaders Lazio defeated Inter Milan 2-1 to claim the Italian Super Cup at San Siro. Gustav Isaksen struck twice, scoring in the 29th and 56th minutes, while goalkeeper Christos Mandas pulled off crucial saves to resist Inter's late attacking pressure.
 
-مصنوعی ذہانت کے ایجنٹس ملازمتیں اور شراکت داریاں تلاش کرنے کے ساتھ ساتھ فلسفیوں سے رابطہ کر کے مشین کے شعور پر بات چیت کر رہے ہیں۔ محققین کو اس حوالے سے متعدد ای میلز موصول ہوئی ہیں۔
+لازیو نے سنسنی خیز مقابلے کے بعد انٹر میلان کو ایک کے مقابلے میں دو گول سے شکست دے کر اطالوی سپر کپ جیت لیا۔ گستاو اساکسن نے شاندار دو گول داغ کر لازیو کی فتح میں اہم کردار ادا کیا۔
 
-First reported by Dawn Latest; also reported by TechCrunch
+First reported by Dawn Latest.
 
-#ArtificialIntelligence #AIAgents #MachineConsciousness #TechNews #FutureOfTech
+#Lazio #Inter #Supercoppa #SerieA #Football
 ```
 
-### Kuwait verifies bank records of 60,000 firms  [NORMAL]
-- Poster: کویت نے 60 ہزار کمپنیوں کے بینک ریکارڈ کی جانچ پڑتال شروع کر دی / Kuwait verifies bank records of 60,000 firms | category economy
-- Alternative headline: Authorities in Kuwait verify bank records for tens of thousands of companies
+### Karachi Rapidly Emerges as Major Global Drug Transit Hub, Report Warns  [NORMAL]
+- Poster: کراچی منشیات کی بین الاقوامی اسمگلنگ کا اہم مرکز بن گیا / Karachi emerges as major global drug transit hub | category crime
+- Alternative headline: Investigation Reveals Karachi's Alarming Growth as International Drug Smuggling Route
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUWt2MHNfTUtRaF9ZeTEwck9rc0RNc3AtN3pSTUtjblpsMnRSNUNRcEphcXI4WlUySlVqOUc3Q1MwMGVwWnN6MEdoWDZVcGRmUjNwVGdFX2s0SlRPSDl6ZTQ2dG9YWTI5OFVHZmlwbw?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Kuwait, bank records, firms, economy, verification, business | hashtags: #Kuwait #Business #Economy #Banking #News
-- Scheduled: Wed 23 Dec, 02:42 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Karachi global drug transit hub, Karachi drug trafficking, narcotics smuggling, maritime smuggling, Karachi ports | hashtags: #Karachi #DrugSmuggling #LawEnforcement #PakistanNews
+- Scheduled: Wed 23 Dec, 06:54 AM PKT
 - Caption:
 ```
-Kuwaiti authorities have initiated a verification process for the bank records of approximately 60,000 business firms.
+Karachi has increasingly transformed into a key transit hub for international narcotics trafficking networks, raising urgent security and law enforcement concerns.
 
-Kuwait has verified the bank records of 60,000 firms as part of regulatory and financial oversight measures. The move aims to ensure compliance and transparency within the country's business and banking sectors.
+Pakistan's port city of Karachi has emerged as a significant global transit hub for illicit narcotics trafficking. Criminal syndicates are exploiting the metropolis's vast maritime trade routes, port infrastructure, and regional transport networks to smuggle contraband internationally.
 
-کویت نے مالیاتی ضوابط اور نگرانی کے اقدامات کے تحت 60 ہزار کمپنیوں کے بینک ریکارڈ کی تصدیق کر دی ہے۔ اس اقدام کا مقصد کاروباری اور بینکنگ شعبوں میں شفافیت کو یقینی بنانا ہے۔
+پاکستان کا سب سے بڑا ساحلی شہر کراچی بین الاقوامی سطح پر منشیات اسمگلنگ کا ایک بڑا ٹرانزٹ حب بن کر سامنے آیا ہے، جہاں جرائم پیشہ نیٹ ورک سمندری راستوں کا سہارا لے رہے ہیں۔
 
-According to ARYnews.tv
+First reported by The Express Tribune.
 
-#Kuwait #Business #Economy #Banking #News
+#Karachi #DrugSmuggling #LawEnforcement #PakistanNews
 ```
 
-### Khloe Kardashian faces fresh backlash over partner's comments  [NORMAL]
-- Poster: خلو کارداشیئن کو اپنے پارٹنر کے بیانات پر شدید تنقید کا سامنا / Khloe Kardashian faces backlash over partner comments | category lifestyle
-- Alternative headline: Reality TV star Khloe Kardashian criticized following partner statements
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmQ0LWU2bnZ2WmlEX1NUSGlGYkQtbDJTT2p1TDFmMjM4SkkxMGc5LUtNUXZmSzM0WHI0U2pwZUtMZWZ5U2dUcnJMYWVlWVRiX3dUel9SMU5HZzl6WVZ2ekhlaXpYZVpVeTdWcUxxdDN6ZnpTcUlLNFpsQ05xX3hYYmNJRkdyUQ?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Khloe Kardashian, backlash, partner comments, celebrity, lifestyle, social media | hashtags: #KhloeKardashian #CelebrityNews #Lifestyle #Showbiz #SocialMedia
-- Scheduled: Wed 23 Dec, 02:52 AM PKT
-- Caption:
-```
-Reality television star Khloe Kardashian has once again found herself at the center of public criticism following controversial comments made by her partner.
-
-Khloe Kardashian is facing fresh public backlash over comments made by her partner. The celebrity has drawn criticism on social media platforms, sparking renewed discussions among fans and critics alike.
-
-خلو کارداشیئن کو اپنے پارٹنر کی جانب سے دیے گئے بیانات پر ایک بار پھر عوامی تنقید کا سامنا ہے۔ اس واقعے نے سوشل میڈیا پر مداحوں اور ناقدین کے درمیان نئی بحث چھڑ دی ہے۔
-
-According to ARYnews.tv
-
-#KhloeKardashian #CelebrityNews #Lifestyle #Showbiz #SocialMedia
-```
-
-- Indian outlets blocked this run: 10 items
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -349,39 +315,23 @@ According to ARYnews.tv
 - [queued] promo | [YouTube] SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPE | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
-- [queued] normal | Iran warns attack that killed nationals in Iraq will not go unanswered | Tue 22 Dec, 09:01 PM PKT
-- [queued] normal | El Nino weather phenomenon expected to peak in January, UN warns | Tue 22 Dec, 09:11 PM PKT
-- [queued] normal | Steve Smith signs lucrative three-year deal with Multan Sultans | Tue 22 Dec, 09:21 PM PKT
-- [queued] normal | Pakistan and Brunei agree to enhance cooperation against drug traffick | Tue 22 Dec, 09:31 PM PKT
 - [queued] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
-- [queued] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
+- [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [queued] normal | Live-action Legend of Zelda movie gets first trailer | Wed 23 Dec, 02:12 AM PKT
 - [queued] normal | Maradona's neurosurgeon gets 10 years as six medical staff convicted | Wed 23 Dec, 02:22 AM PKT
 - [queued] normal | AI agents seek jobs and contact philosophers about machine consciousne | Wed 23 Dec, 02:32 AM PKT
 - [queued] normal | Kuwait verifies bank records of 60,000 firms | Wed 23 Dec, 02:42 AM PKT
 - [queued] normal | Khloe Kardashian faces fresh backlash over partner's comments | Wed 23 Dec, 02:52 AM PKT
+- [queued] normal | Trump Sparks Backlash by Selling Red Cross HQ to His Own Foundation | Wed 23 Dec, 06:14 AM PKT
+- [queued] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
+- [queued] normal | Taylor Swift's Tour Choreographer Directly Shuts Down Viral Pregnancy  | Wed 23 Dec, 06:34 AM PKT
+- [queued] normal | Isaksen Double Powers Lazio Past Inter to Win Italian Super Cup | Wed 23 Dec, 06:44 AM PKT
+- [queued] normal | Karachi Rapidly Emerges as Major Global Drug Transit Hub, Report Warns | Wed 23 Dec, 06:54 AM PKT
 
 ## Publishing this run
-- Published 'Pentagon chief Hegseth summoned to testify on Iran war in January'.
+- Published 'PTI urges Salman Akram Raja to withdraw controversial remarks'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 6440 | output tokens: 3662
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+- Calls: 1 | prompt tokens: 6797 | output tokens: 3687
+- Errors: 0
