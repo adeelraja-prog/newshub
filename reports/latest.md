@@ -1,17 +1,16 @@
-# News Hub report - Wed 23 Dec, 12:22 PM PKT
+# News Hub report - Wed 23 Dec, 07:59 PM PKT
 
 ## Collection
-- New items this run: 191 | items in rolling pool: 238
-- Unique story clusters: 181 (duplicates merged: 57)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 4
-- Items per outlet: Dawn Pakistan 25, Geo News 17, TechJuice 15, ARY News 13, Al Jazeera 11, samaa tv 10, Dawn 10, ProPakistani 10, Dawn Latest 7, PhoneWorld 7, Profit by Pakistan Today 7, Investify 7
+- New items this run: 191 | items in rolling pool: 206
+- Unique story clusters: 181 (duplicates merged: 25)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 6
+- Items per outlet: Geo News 32, samaa tv 17, Al Jazeera 15, Jang Urdu 13, TechJuice 11, ProPakistani 10, ARY News 9, The Express Tribune 6, Dawn Pakistan 6, Dawn 5, The Verge 5, UNITED24 Media 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEADERSHIP EXPOSED? | https://www.youtube.com/watch?v=OVZ5FkTeF28
+- Adeel Raja Shorts: MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRAWS THE RED LINE? | PTI IN TURMOIL | https://www.youtube.com/watch?v=F3CKgRWYpHM
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,165 +26,20 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
-- Trusted publisher desks with at least one healthy source: 8/10
+- Overall feeds with entries: 115/120 | empty: 4 | failed: 1 | malformed/partial: 2
+- Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Africa Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: WHO | HTTP/status=200 | entries=0 | malformed=True
-- ATTENTION: BBC India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
-- Trusted publisher desks with no healthy source: Express News, Dunya News TV
+- Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI tells IHC it does not operate Imran's X account  [NORMAL]
-- Poster: پی ٹی آئی کا عدالت میں عمران خان کے ایکس اکاؤنٹ سے لاتعلقی کا اظہار / PTI denies operating Imran's X account in IHC | category politics
-- Alternative headline: Pakistan Tehreek-e-Insaf clarifies position on Imran Khan's X account before IHC
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Imran Khan X account, PTI, IHC, Islamabad High Court, social media, Imran Khan | hashtags: #PTI #ImranKhan #IHC #IslamabadHighCourt #Pakistan
-- Scheduled: Wed 23 Dec, 12:22 PM PKT
-- Caption:
-```
-The Pakistan Tehreek-e-Insaf has informed the Islamabad High Court that it does not operate the social media X account of founding chairman Imran Khan.
-
-During a hearing at the Islamabad High Court, representatives of Pakistan Tehreek-e-Insaf stated that the party has no control or involvement in operating the X (formerly Twitter) social media account of former prime minister Imran Khan.
-
-اسلام آباد ہائی کورٹ میں سماعت کے دوران پاکستان تحریک انصاف کے نمائندوں نے واضح کیا کہ پارٹی کا سابق وزیراعظم عمران خان کے ایکس (سابقہ ٹوئٹر) سوشل میڈیا اکاؤنٹ کو چلانے میں کوئی عمل دخل یا کنٹرول نہیں ہے۔
-
-First reported by Dawn.
-
-#PTI #ImranKhan #IHC #IslamabadHighCourt #Pakistan
-```
-
-### Oil prices dip slightly after Trump rules out immediate Iran attack  [NORMAL]
-- Poster: ٹرمپ کے ایران پر حملے کے فوری منصوبے سے انکار پر تیل کی قیمتوں میں کمی / Oil prices dip after Trump rules out Iran attack | category world
-- Alternative headline: Donald Trump says no immediate military plan against Iran, causing oil prices to fall
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5
-- Supporting coverage: Sky News, Anadolu Ajansı, Dawn, Al Jazeera, MS NOW, The Express Tribune
-- Keywords: oil prices, Donald Trump, Iran, military action, crude oil, middle east | hashtags: #OilPrices #DonaldTrump #Iran #GlobalEconomy #Energy
-- Scheduled: Wed 23 Dec, 12:32 PM PKT
-- Caption:
-```
-Global oil prices saw a slight decline after US President-elect Donald Trump stated there is no immediate plan for military action against Iran.
-
-Global oil prices experienced a minor decrease after US leader Donald Trump stated that there are no immediate plans for new military action against Iran, following a meeting with senior officials.
-
-عالمی مارکیٹ میں تیل کی قیمتوں میں معمولی کمی دیکھی گئی جب امریکی رہنما ڈونلڈ ٹرمپ نے اعلیٰ حکام سے ملاقات کے بعد واضح کیا کہ ایران کے خلاف فوری طور پر کسی فوجی کارروائی کا کوئی منصوبہ نہیں ہے۔
-
-First reported by Dawn.
-
-#OilPrices #DonaldTrump #Iran #GlobalEconomy #Energy
-```
-
-### Hollywood icon and Oscar-winning director Clint Eastwood dies at 96  [NORMAL]
-- Poster: ہالی ووڈ کے معروف اداکار اور ہدایتکار کلنٹ ایسٹ ووڈ 96 برس کی عمر میں انتقال کر گئے / Hollywood icon Clint Eastwood dies at 96 | category other
-- Alternative headline: Legendary actor and filmmaker Clint Eastwood passes away peacefully at 96
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96
-- Supporting coverage: Al Jazeera, ARY News, samaa tv, Al Jazeera, The Current
-- Keywords: Clint Eastwood, Hollywood, actor, director, Oscar winner, obituary | hashtags: #ClintEastwood #Hollywood #Cinema #Legend #RestInPeace
-- Scheduled: Wed 23 Dec, 12:42 PM PKT
-- Caption:
-```
-Hollywood is in mourning following the peaceful death of legendary actor, Western icon, and Oscar-winning director Clint Eastwood at the age of 96.
-
-Hollywood icon Clint Eastwood, celebrated for his legendary roles in Westerns and his acclaimed career as an award-winning director, has passed away peacefully at his California ranch at the age of 96, according to a family statement.
-
-ہالی ووڈ کے مشہور لیجنڈری اداکار اور آسکر یافتہ ہدایتکار کلنٹ ایسٹ ووڈ 96 برس کی عمر میں کیلیفورنیا میں اپنے فارم ہاؤس پر انتقال کر گئے۔ خاندانی ترجمان کے مطابق وہ پرسکون انداز میں اس دنیا سے رخصت ہوئے۔
-
-First reported by ARY News.
-
-#ClintEastwood #Hollywood #Cinema #Legend #RestInPeace
-```
-
-### Karachi's expanding urban sprawl increasingly threatens sea turtle nests  [NORMAL]
-- Poster: کراچی میں شہری پھیلاؤ سمندری کچھوؤں کی افزائش گاہوں کے لیے خطرہ بن گیا / Urban expansion in Karachi threatens sea turtle nests | category disaster
-- Alternative headline: Rapid urban expansion in Karachi poses serious threats to local sea turtle nesting sites
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan, Geo News, Geo News
-- Keywords: sea turtle nests Karachi, urban sprawl, Karachi, environment, marine life, conservation | hashtags: #Karachi #SeaTurtles #UrbanSprawl #Environment #Wildlife
-- Scheduled: Wed 23 Dec, 12:52 PM PKT
-- Caption:
-```
-Environmental concerns rise as Karachi's expanding urban sprawl encroaches upon and severely threatens critical sea turtle nesting sites.
-
-Reports highlight that Karachi's rapid and expanding urban sprawl is posing a major threat to sea turtle nests along the coastal areas, endangering local marine wildlife conservation efforts.
-
-رپورٹس میں انکشاف کیا گیا ہے کہ کراچی میں شہری پھیلاؤ میں تیزی سے اضافہ سمندری کچھوؤں کے گھونسلوں کے لیے شدید خطرہ بن رہا ہے، جس سے ساحلی علاقوں میں جنگی حیات کی محافظت کو نقصان پہنچ رہا ہے۔
-
-First reported by Dawn.
-
-#Karachi #SeaTurtles #UrbanSprawl #Environment #Wildlife
-```
-
-### Alibaba offers Pakistani exporters access to 50 million buyers  [NORMAL]
-- Poster: علی بابا کی پاکستانی برآمد کنندگان کو 50 ملین خریداروں تک رسائی کی پیشکش / Alibaba offers Pakistani exporters 50m buyers | category economy
-- Alternative headline: E-commerce giant Alibaba opens doors for local exporters with 50m buyer network
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5
-- Supporting coverage: The Express Tribune, The Current
-- Keywords: Alibaba Pakistani exporters, Alibaba, exporters, ecommerce, trade, Pakistan | hashtags: #Alibaba #PakistanExports #Ecommerce #Business #Trade
-- Scheduled: Wed 23 Dec, 01:02 PM PKT
-- Caption:
-```
-Global e-commerce giant Alibaba has offered to connect Pakistani exporters with an expansive network of 50 million international buyers.
-
-Global e-commerce platform Alibaba has offered to onboard Pakistani exporters, providing them an opportunity to connect with a vast marketplace of 50 million international buyers to boost trade.
-
-عالمی ای کامرس ادارے علی بابا نے پاکستانی برآمد کنندگان کو اپنے پلیٹ فارم پر لانے کی پیشکش کی ہے تاکہ مقامی تاجروں کو 50 ملین بین الاقوامی خریداروں تک رسائی فراہم کی جا سکے۔
-
-First reported by The Express Tribune.
-
-#Alibaba #PakistanExports #Ecommerce #Business #Trade
-```
-
-### Eurasian Economic Union to begin talks with Pakistan on FTA  [NORMAL]
-- Poster: یوریشین اکنامک یونین کا پاکستان کے ساتھ آزاد تجارتی معاہدے پر مذاکرات کا فیصلہ / Eurasian Economic Union to start FTA talks with Pakistan | category economy
-- Alternative headline: Pakistan and Eurasian Economic Union set to start negotiations for free trade agreement
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Eurasian Economic Union Pakistan FTA, EAEU, Pakistan, free trade agreement, trade talks, economy | hashtags: #EAEU #Pakistan #FreeTrade #Economy #TradeTalks
-- Scheduled: Wed 23 Dec, 01:12 PM PKT
-- Caption:
-```
-Pakistan and the Eurasian Economic Union are gearing up to initiate formal negotiations aimed at finalising a comprehensive free trade agreement.
-
-The Eurasian Economic Union is scheduled to begin formal talks with Pakistan regarding the finalisation of a bilateral free trade agreement, aiming to strengthen regional economic cooperation.
-
-یوریشین اکنامک یونین نے پاکستان کے ساتھ دوطرفہ آزاد تجارتی معاہدے (ایف ٹی اے) کو حتمی شکل دینے کے لیے باضابطہ مذاکرات شروع کرنے کا فیصلہ کیا ہے جس سے تجارتی تعلقات کو فروغ ملے گا۔
-
-First reported by Dawn.
-
-#EAEU #Pakistan #FreeTrade #Economy #TradeTalks
-```
-
-- Indian outlets blocked this run: 8 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -336,8 +190,7 @@ First reported by Dawn.
 - [published] normal | Fourth Baby Dies of Extreme Cold in Gaza Since November | Mon 21 Dec, 01:48 AM PKT
 - [published] normal | Bilawal, Achakzai call for renewed political dialogue to address natio | Tue 22 Dec, 06:47 AM PKT
 - [published] normal | Israeli shells hit UN warehouse in Gaza, killing three people | Tue 22 Dec, 07:07 AM PKT
-- [queued] promo | [YouTube] BILAWAL SEEKS OPPOSITION ALLIANCE, HAMZA TAKES AIM AT MARYAM | Tue 22 Dec, 01:00 PM PKT
-- [queued] promo | [YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO L | Tue 22 Dec, 08:41 PM PKT
+- [published] promo | [YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO L | Tue 22 Dec, 08:41 PM PKT
 - [queued] promo | [YouTube] SUGAR MAFIA GETS RS190 BILLION! SHEHBAZ SHARIF’S POVERTY SPE | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
@@ -345,23 +198,19 @@ First reported by Dawn.
 - [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
-- [queued] normal | Taylor Swift's Tour Choreographer Directly Shuts Down Viral Pregnancy  | Wed 23 Dec, 06:34 AM PKT
-- [queued] normal | Isaksen Double Powers Lazio Past Inter to Win Italian Super Cup | Wed 23 Dec, 06:44 AM PKT
-- [queued] normal | Karachi Rapidly Emerges as Major Global Drug Transit Hub, Report Warns | Wed 23 Dec, 06:54 AM PKT
-- [queued] normal | PTI tells IHC it does not operate Imran's X account | Wed 23 Dec, 12:22 PM PKT
-- [queued] normal | Oil prices dip slightly after Trump rules out immediate Iran attack | Wed 23 Dec, 12:32 PM PKT
-- [queued] normal | Hollywood icon and Oscar-winning director Clint Eastwood dies at 96 | Wed 23 Dec, 12:42 PM PKT
-- [queued] normal | Karachi's expanding urban sprawl increasingly threatens sea turtle nes | Wed 23 Dec, 12:52 PM PKT
-- [queued] normal | Alibaba offers Pakistani exporters access to 50 million buyers | Wed 23 Dec, 01:02 PM PKT
-- [queued] normal | Eurasian Economic Union to begin talks with Pakistan on FTA | Wed 23 Dec, 01:12 PM PKT
+- [queued] promo | [YouTube] IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEA | Wed 23 Dec, 07:59 PM PKT
+- [queued] promo | [YouTube] MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRA | Wed 23 Dec, 07:59 PM PKT
 
 ## Publishing this run
-- Published 'Punjab Government Launches Comprehensive Industrial Mapping Survey to Profile Sector'.
+- Published '[YouTube] WHO RUNS PAKISTAN? RS 190 BILLION FOR SUGAR MILLS, NASEEBO LAL & NAWAZ SHARIF’S SILENCE'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 8861 | output tokens: 3048
-- Errors: 3
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 8 | prompt tokens: 0 | output tokens: 0
+- Errors: 9
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -370,3 +219,12 @@ First reported by Dawn.
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i

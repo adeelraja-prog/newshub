@@ -305210,7 +305210,1495 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60fddaab2bd0a7e2da60b7d3",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:39:36+00:00",
+      "last_update": "2026-12-23T14:55:47+00:00",
+      "event": "New polio case reported in Bajaur",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bajaur",
+        "case",
+        "new",
+        "polio",
+        "reported",
+        "samaa"
+      ],
+      "source_excerpt": "New polio case reported in Bajaur samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzZWeEFxTkhiT1NtVFpEMkl6LVJmMjVNZFBUcXM4dkUyd2JJRnNEUWFvTWg4cjRsNGI3dy1wZVpYWWRWRUdLN28yRF9uVEZtSzFrTXZHQUZ1c0puWlI5TnRkNzlqR3JFcmRHMlNNTHNjVGxyelNpd3FPNFFtX0FNNmlwZmNaQQ?oc=5",
+          "published_at": "2026-12-23T13:39:36+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHRpNklybmY1VEVDTjRQRFdvd3dOdy1PejVMaTRwQ3M1X0RpODZsd3VGTDdYS2dOU0JrVE54TkFmWk8zWkgxTVpGR3lIYlF5MEpYR011c0FIRkY5MjNOSjM2WWJaSmx4ZmZUTElKbFFpaU92S3haYWhHZHNtM0QtalItRVhpUWc2d1AtT2RSWWFXRndEVjAyN3V2N0FYMFVRbzdrYVhBRWpjWVJR0gFWQVVfeXFMTmFCMldfN2dFXzA0Vm5Qa2h5V0lSOFlYclpYeU9keEwtbkN0S2ozOXVkU1djNFloNjBKWDI4YVFYNENjc2NHUHRlMXhGUERqbGxYOFNWM1E?oc=5",
+          "published_at": "2026-12-23T13:41:15+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0NVRkxPVGpIRk14RG9VMzRvUEItMTY5UWxjakFZVkt3MzdqeXg5ak8wYm5hV1pTMm4xVUF3WlVJYVpsRmNYNVBudE9Ua1VrUG5jeWM3TGlka3pOZXlnVWxLOFRPX1NPekJJZ1YxaUFMZURmMks3ay1CcFFiVUNZMGk5R2FPdzJNcnhDcVA4cHpvZHFyby0zZk1qVQ?oc=5",
+          "published_at": "2026-12-23T14:10:32+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696280-bajaur-girl-becomes-pakistans-13th-polio-case-of-2026",
+          "published_at": "2026-12-23T14:52:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNW5BZ25kUzRvWTF4OGpZWFpOZzR5SVhZeXkxVmhnakhXYmpsTGJwaW5Na0RhcUluS0lFYTVrcnozckk2c0VnVC16bzl4Y0h2WnFjY0FkWm5Xc3UxQ2tZb2tNbkhrNXc4ck1DajdFNW5XcXNzUVRvYWc3ZVlmX1pQb09xSzMycmpHeFpCZG9qMA?oc=5",
+          "published_at": "2026-12-23T14:52:00+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053264/polio-case-from-bajaur-takes-countrywide-tally-for-2026-to-13",
+          "published_at": "2026-12-23T14:55:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzZWeEFxTkhiT1NtVFpEMkl6LVJmMjVNZFBUcXM4dkUyd2JJRnNEUWFvTWg4cjRsNGI3dy1wZVpYWWRWRUdLN28yRF9uVEZtSzFrTXZHQUZ1c0puWlI5TnRkNzlqR3JFcmRHMlNNTHNjVGxyelNpd3FPNFFtX0FNNmlwZmNaQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0eec72fdf31d1e74b0381c5f",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:02:33+00:00",
+      "last_update": "2026-12-23T14:02:33+00:00",
+      "event": "Lahore’s winter smog has worsened by around 45pc every decade since 2003, says WWF-Pakistan report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2003",
+        "2026",
+        "45pc",
+        "according",
+        "approximately",
+        "around",
+        "cent",
+        "crop",
+        "decade",
+        "december",
+        "despite",
+        "deterioration",
+        "every",
+        "fewest",
+        "fires",
+        "for",
+        "fund",
+        "has",
+        "having",
+        "lahore",
+        "nature",
+        "pakistan",
+        "per",
+        "recording",
+        "released",
+        "rep",
+        "report",
+        "says",
+        "sharpest",
+        "since",
+        "smog",
+        "the",
+        "wednesday",
+        "wide",
+        "winter",
+        "with",
+        "world",
+        "worsened",
+        "wwf"
+      ],
+      "source_excerpt": "LAHORE: Lahore’s winter smog has worsened by approximately 45 per cent every decade since 2003, with December 2026 recording the sharpest deterioration despite having the fewest crop fires, according to a report released by the World Wide Fund for Nature-Pakistan (WWF-Pakistan) on Wednesday. The rep",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
+          "published_at": "2026-12-23T14:02:33+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXQ4VkxsT1kxN1V2REsyZG5fZktoX1RlTW9ZWW5ORWtibzFxelVQRC1fWERldDdTdzNsSWNDeVZMVUtoWkZleFpRYjRETEVVQ1VEMHRXOTRxV3o5cnQxQS1WR2tPT0VvSE5wUVUwV2tueGc3Yjk3Zlo0U2Q4TF9uUkVIYVFJVVlJMFRxRWh0R3VoUmpnbzQ5OHNBNjhkOG1GQTZRQnV0TTB5ZERIVUtNSS1VVHVLdWdGLXhqMVkxVnRmMzlNd2ZkVFh3?oc=5",
+          "published_at": "2026-12-23T14:02:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
+        "publisher_url": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "625e80326984bd425b762f44",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:47:00+00:00",
+      "last_update": "2026-12-23T13:27:48+00:00",
+      "event": "Turkiye, Saudi Arabia seek joint production of fighter jets, drones",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advanced",
+        "aerial",
+        "agency",
+        "and",
+        "arabia",
+        "capabilities",
+        "chairs",
+        "defence",
+        "defencearabsaudi",
+        "developed",
+        "drones",
+        "engineering",
+        "facilities",
+        "fighter",
+        "gorgun",
+        "haluk",
+        "industry",
+        "jets",
+        "joint",
+        "khorayef",
+        "leading",
+        "locally",
+        "meeting",
+        "minister",
+        "platforms",
+        "president",
+        "production",
+        "professor",
+        "representatives",
+        "saudi",
+        "seek",
+        "the",
+        "turkish",
+        "turkiye",
+        "tusas",
+        "visits",
+        "with"
+      ],
+      "source_excerpt": "President of the Turkish Defence Industry Agency , Professor Dr Haluk Gorgun, chairs a meeting with Saudi representatives on advanced engineering capabilities and leading locally developed aerial and defence platforms. — X/@DefenceArabSaudi minister Al-Khorayef visits TUSAS facilities...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696257-turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-drones",
+          "published_at": "2026-12-23T12:47:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDQyZnRTMGtuLW83UVFqeGpYSUVUNE9YZXAzWFR1TWdaTzRqN2tHNDBFU0luRFB1WmtzU0hVRmZZLXE1TWRpLUxodndRVjVBcGRxWkhNc1o3STNIdy1tNDdPTHlLUkVPLUp2SmhUT01DY3FoWHN3V2s4YXpqOXlvQjJ4MC0tQmJRMktKZ203TGJLRmdvd1VVbmptMFFQczA?oc=5",
+          "published_at": "2026-12-23T12:47:00+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
+          "published_at": "2026-12-23T13:27:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696257-turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-drones",
+        "publisher_url": "https://www.geo.tv/latest/696257-turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-drones",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "973d13e7cc7715a1adad8f99",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:05:11+00:00",
+      "last_update": "2026-12-23T13:30:00+00:00",
+      "event": "JazzCash steps up merchant drive to support Ministry of Interior's 'Cashless Capital Initiative'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capital",
+        "cashless",
+        "drive",
+        "express",
+        "initiative",
+        "interior",
+        "jazzcash",
+        "merchant",
+        "ministry",
+        "steps",
+        "support",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "JazzCash steps up merchant drive to support Ministry of Interior's 'Cashless Capital Initiative' The Express Tribune",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/jazzcash-steps-up-merchant-drive-to-support-ministry-of-interiors-cashless-capital-initiative/",
+          "published_at": "2026-12-23T13:05:11+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2FDN3dqREhnMkVTVzMzY25yUnhSMF9pei1mRDczX0RIRFVKWW9rRElhTTBGUUQ4N1NHQ2ltWkdGRXRGWVI5SkhkazVUNWc5VlB0Um55aWFOaDdiaFRtWDZVakt6bGxpNHFUOE9qeXFEanFrRkpIcjNTbmY5R1RXWlZWTk01b3hqQ2dOMnZ2bWxUSGZ5NFNFSjJDMlYtYjhmSjVWSDd2Q3djemtXVnlxZWg2dll5OGEtUTRsTjhqYVV6aVFzTldIVjZR0gHSAUFVX3lxTE5MV3pyaFZJdldjNzQzc0hZNnNqYkt4MzM3NDM2bGY5b3ZLbkR4cTBncFBGV0RSbGdiU2VSaGUySnV2NjE4S0pGZktJUlA4Slc1akdUZjdNczU4cnRraWNWSnpzLTlhVXJvMWg4SGZ4TWo5Z0tDLW5fbS1hWWdoTUFEcVFQVlNRQkFDcFFXM18tYTY0YjdpOTNMMlYxSnltejh2cUNXT0VieG5wTUVKUjVPdk5Va2N0WlZoMzJYTGhpZ3dkMnltTTFHYnpEdExnOWczUQ?oc=5",
+          "published_at": "2026-12-23T13:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2FDN3dqREhnMkVTVzMzY25yUnhSMF9pei1mRDczX0RIRFVKWW9rRElhTTBGUUQ4N1NHQ2ltWkdGRXRGWVI5SkhkazVUNWc5VlB0Um55aWFOaDdiaFRtWDZVakt6bGxpNHFUOE9qeXFEanFrRkpIcjNTbmY5R1RXWlZWTk01b3hqQ2dOMnZ2bWxUSGZ5NFNFSjJDMlYtYjhmSjVWSDd2Q3djemtXVnlxZWg2dll5OGEtUTRsTjhqYVV6aVFzTldIVjZR0gHSAUFVX3lxTE5MV3pyaFZJdldjNzQzc0hZNnNqYkt4MzM3NDM2bGY5b3ZLbkR4cTBncFBGV0RSbGdiU2VSaGUySnV2NjE4S0pGZktJUlA4Slc1akdUZjdNczU4cnRraWNWSnpzLTlhVXJvMWg4SGZ4TWo5Z0tDLW5fbS1hWWdoTUFEcVFQVlNRQkFDcFFXM18tYTY0YjdpOTNMMlYxSnltejh2cUNXT0VieG5wTUVKUjVPdk5Va2N0WlZoMzJYTGhpZ3dkMnltTTFHYnpEdExnOWczUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2cb080082eb78f92ce3d81c1",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:19:00+00:00",
+      "last_update": "2026-12-23T14:22:00+00:00",
+      "event": "IHC dismisses plea against sealing of Maulana Fazl's Islamabad residence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "dismisses",
+        "fazl",
+        "geo",
+        "ihc",
+        "islamabad",
+        "maulana",
+        "news",
+        "plea",
+        "residence",
+        "sealing"
+      ],
+      "source_excerpt": "IHC dismisses plea against sealing of Maulana Fazl's Islamabad residence Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUtoS3lyS2lOT2c5QkhFUnZEeG43Q0ktMERPZzJFVjFDd2E0bEtMUnFqa2RwVXJUeWlaeTVPODV6RVNKMmJKN0ozTnlIMTBETVJrSUU4aHBlY09TUl9kUGQ4cnMxQXE2cDQ0TFBzclhJUzk0X2Q2cGpwMS16Ukd5V2FmQ3hObUNVWHpXSUJfbmFZczZNYnBQLW1XWElZNTR4QlU4eDUwZw?oc=5",
+          "published_at": "2026-12-23T14:19:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696276-ihc-dismisses-plea-against-sealing-of-maulana-fazls-islamabad-residence",
+          "published_at": "2026-12-23T14:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUtoS3lyS2lOT2c5QkhFUnZEeG43Q0ktMERPZzJFVjFDd2E0bEtMUnFqa2RwVXJUeWlaeTVPODV6RVNKMmJKN0ozTnlIMTBETVJrSUU4aHBlY09TUl9kUGQ4cnMxQXE2cDQ0TFBzclhJUzk0X2Q2cGpwMS16Ukd5V2FmQ3hObUNVWHpXSUJfbmFZczZNYnBQLW1XWElZNTR4QlU4eDUwZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4219bde6e8c8e0e61e4aaf2c",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:42:05+00:00",
+      "last_update": "2026-12-23T14:42:05+00:00",
+      "event": "PM Shehbaz stresses national unity to meet security challenges",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "challenges",
+        "meet",
+        "national",
+        "samaa",
+        "security",
+        "shehbaz",
+        "stresses",
+        "unity"
+      ],
+      "source_excerpt": "PM Shehbaz stresses national unity to meet security challenges samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREVubjdzVVBWd0VPLUszR09YTE1abWpIa2w5ZVFsWllZbVRLOUNNTzVxc19wSmplcllmZl9EelB3Z05Dd1Q4eXJJZzZDVHJVeXRTaDVnMlZiaGlpa21aU1JYYTlHcjdmcnRyQmZpMDVEbW1SeFRxbmxhWTZKeVE1d1Y1d0JGVzV3RkdQVm5LaC0yTU84VlBHU0dXQTY5Mk5zYnByZnJ2MzJqQmpo?oc=5",
+          "published_at": "2026-12-23T14:42:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREVubjdzVVBWd0VPLUszR09YTE1abWpIa2w5ZVFsWllZbVRLOUNNTzVxc19wSmplcllmZl9EelB3Z05Dd1Q4eXJJZzZDVHJVeXRTaDVnMlZiaGlpa21aU1JYYTlHcjdmcnRyQmZpMDVEbW1SeFRxbmxhWTZKeVE1d1Y1d0JGVzV3RkdQVm5LaC0yTU84VlBHU0dXQTY5Mk5zYnByZnJ2MzJqQmpo?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c06b73e3a2cc753394b368ea",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:19:44+00:00",
+      "last_update": "2026-12-23T13:19:44+00:00",
+      "event": "Rain alert issued for Punjab; Murree, Galiyat brace for snowfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "brace",
+        "for",
+        "galiyat",
+        "issued",
+        "murree",
+        "punjab",
+        "rain",
+        "samaa",
+        "snowfall"
+      ],
+      "source_excerpt": "Rain alert issued for Punjab; Murree, Galiyat brace for snowfall samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejdITldrdFBROXdtMHpoT3hsZjNHeDl5eGk1WjhfUGR1dmlSMTFqaktnd2ZmTmoxb3hyLWZ2VEJoZzllR1JvSkwyYzFDbWxYMWxfNkR4LTJKT2Jvb19kajdEOFh5Mk5ORlU1V0YtOE9yYllLUWtyQ2dXVGs2MWl3eFMwcFlaRE0yT3BXTkZYeC0xUEtUcWRscmJB?oc=5",
+          "published_at": "2026-12-23T13:19:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejdITldrdFBROXdtMHpoT3hsZjNHeDl5eGk1WjhfUGR1dmlSMTFqaktnd2ZmTmoxb3hyLWZ2VEJoZzllR1JvSkwyYzFDbWxYMWxfNkR4LTJKT2Jvb19kajdEOFh5Mk5ORlU1V0YtOE9yYllLUWtyQ2dXVGs2MWl3eFMwcFlaRE0yT3BXTkZYeC0xUEtUcWRscmJB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8d3558e4ccdf989c5ca9bd5e",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:13:42+00:00",
+      "last_update": "2026-12-23T13:13:42+00:00",
+      "event": "Pakistan will 'hunt down' terrorists wherever they are, even across borders: Khawaja Asif",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "are",
+        "asif",
+        "borders",
+        "down",
+        "even",
+        "express",
+        "hunt",
+        "khawaja",
+        "pakistan",
+        "terrorists",
+        "the",
+        "they",
+        "tribune",
+        "wherever",
+        "will"
+      ],
+      "source_excerpt": "Pakistan will 'hunt down' terrorists wherever they are, even across borders: Khawaja Asif The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlM4eHdDUkVDMlliWkd2QTBLYVZTczBoTlFETGFIWi1NbWtZdVBUMFdXZUdnYjBsSkNwb19VN3E0bFFubHB5V1NvaGota2NpcWhlZUxyZ1hVdlQtckZVZ3pwSVYwSFlfMjd4cG1Feng1c1dGNFN6Um8zb2U2Z29PSjJMUnZITXZOc2lTbE9QVnBpeDNXOEo5ZkdBTllwRHIzYnNIMFJGZ0hLOGNtVVhFdk5vcS01X0dST2VQUV96MNIBxwFBVV95cUxNdjAwUVpVUlR5WmtUcmFZSEljX3RPNjZjYXpNNTYxWnIwS1NYS0djdnY5aXhONlY2R1R2MkdEWG9UVnUtcC1BSlFuWEI4TDllLTJYWVg0c185eTE0aWFvUFNPSTd5T2NXR0FtbjNPNVBUR1NkVDUtdFAyLXJNR2JvUEpsQXpfdmhRVjI3TW1Hbk1tZlM4Y1JxWm9CUW15Nzc1N1FmTmRGRWtPWFQxVkNhaWVIMVBzbmF3V29CNE4weVhldWhSMWtR?oc=5",
+          "published_at": "2026-12-23T13:13:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlM4eHdDUkVDMlliWkd2QTBLYVZTczBoTlFETGFIWi1NbWtZdVBUMFdXZUdnYjBsSkNwb19VN3E0bFFubHB5V1NvaGota2NpcWhlZUxyZ1hVdlQtckZVZ3pwSVYwSFlfMjd4cG1Feng1c1dGNFN6Um8zb2U2Z29PSjJMUnZITXZOc2lTbE9QVnBpeDNXOEo5ZkdBTllwRHIzYnNIMFJGZ0hLOGNtVVhFdk5vcS01X0dST2VQUV96MNIBxwFBVV95cUxNdjAwUVpVUlR5WmtUcmFZSEljX3RPNjZjYXpNNTYxWnIwS1NYS0djdnY5aXhONlY2R1R2MkdEWG9UVnUtcC1BSlFuWEI4TDllLTJYWVg0c185eTE0aWFvUFNPSTd5T2NXR0FtbjNPNVBUR1NkVDUtdFAyLXJNR2JvUEpsQXpfdmhRVjI3TW1Hbk1tZlM4Y1JxWm9CUW15Nzc1N1FmTmRGRWtPWFQxVkNhaWVIMVBzbmF3V29CNE4weVhldWhSMWtR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff1da2aabc8e4585fee495fa",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:23:47+00:00",
+      "last_update": "2026-12-23T13:23:47+00:00",
+      "event": "Karachi court sentences Armaghan's father to 3 years in drugs possession case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accused",
+        "after",
+        "amir",
+        "anti",
+        "armaghan",
+        "arrested",
+        "asghar",
+        "case",
+        "court",
+        "crime",
+        "dawn",
+        "drugs",
+        "father",
+        "finding",
+        "guilty",
+        "him",
+        "kamran",
+        "karachi",
+        "main",
+        "majeed",
+        "murder",
+        "mustafa",
+        "nasrullah",
+        "possession",
+        "prison",
+        "prosecutor",
+        "qureshi",
+        "sentenced",
+        "sentences",
+        "the",
+        "three",
+        "told",
+        "violent",
+        "was",
+        "wednesday",
+        "years"
+      ],
+      "source_excerpt": "KARACHI: A Karachi court on Wednesday sentenced Kamran Asghar Qureshi, the father of the main accused in the Mustafa Amir murder case, to three years in prison after finding him guilty in a drugs possession case, prosecutor Nasrullah Majeed told Dawn . Qureshi was arrested by the Anti-Violent Crime",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053256/karachi-court-sentences-armaghans-father-to-3-years-in-drugs-possession-case",
+          "published_at": "2026-12-23T13:23:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053256/karachi-court-sentences-armaghans-father-to-3-years-in-drugs-possession-case",
+        "publisher_url": "https://www.dawn.com/news/2053256/karachi-court-sentences-armaghans-father-to-3-years-in-drugs-possession-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7338560f4c34c0714426919",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:44:39+00:00",
+      "last_update": "2026-12-23T13:44:39+00:00",
+      "event": "NA voices concern as JUI-F secretary general Haideri held under MPO in Islamabad",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abdul",
+        "ascertain",
+        "assembly",
+        "ayaz",
+        "chief",
+        "compelling",
+        "concern",
+        "concerns",
+        "detention",
+        "echoed",
+        "general",
+        "ghafoor",
+        "haideri",
+        "held",
+        "islam",
+        "islamabad",
+        "jamiat",
+        "jui",
+        "mna",
+        "mpo",
+        "national",
+        "police",
+        "regarding",
+        "sadiq",
+        "secretary",
+        "speaker",
+        "summon",
+        "summoned",
+        "the",
+        "ulema",
+        "under",
+        "voices",
+        "wednesday",
+        "whereabouts",
+        "with"
+      ],
+      "source_excerpt": "ISLAMABAD: The National Assembly on Wednesday echoed with concerns regarding the detention of Jamiat Ulema-i-Islam (JUI-F) Secretary General Abdul Ghafoor Haideri, compelling Speaker Ayaz Sadiq to summon the Islamabad police chief to ascertain the MNA’s whereabouts. The speaker summoned Islamabad In",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
+          "published_at": "2026-12-23T13:44:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
+        "publisher_url": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac9527de491a472d59bf3d35",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:24:05+00:00",
+      "last_update": "2026-12-23T14:24:05+00:00",
+      "event": "Islamabad, Malé seek stronger ties in trade, maritime and healthcare",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "healthcare",
+        "islamabad",
+        "mal",
+        "maritime",
+        "seek",
+        "stronger",
+        "ties",
+        "trade"
+      ],
+      "source_excerpt": "Islamabad, Malé seek stronger ties in trade, maritime and healthcare",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-male-seek-stronger-ties-in-trade-maritime-and-healthcare",
+          "published_at": "2026-12-23T14:24:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/islamabad-male-seek-stronger-ties-in-trade-maritime-and-healthcare",
+        "publisher_url": "https://arynews.tv/islamabad-male-seek-stronger-ties-in-trade-maritime-and-healthcare",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "45a763088a5ee0504eb98ad6",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:01:41+00:00",
+      "last_update": "2026-12-23T14:01:41+00:00",
+      "event": "Finance Minister commends PSO as a performing state-owned enterprise safeguarding Pakistan’s energy security",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commends",
+        "energy",
+        "enterprise",
+        "finance",
+        "minister",
+        "owned",
+        "pakistan",
+        "performing",
+        "pso",
+        "safeguarding",
+        "security",
+        "state"
+      ],
+      "source_excerpt": "Finance Minister commends PSO as a performing state-owned enterprise safeguarding Pakistan’s energy security",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/finance-minister-commends-pso-as-a-performing-state-owned-enterprise-safeguarding-pakistans-energy-security",
+          "published_at": "2026-12-23T14:01:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/finance-minister-commends-pso-as-a-performing-state-owned-enterprise-safeguarding-pakistans-energy-security",
+        "publisher_url": "https://arynews.tv/finance-minister-commends-pso-as-a-performing-state-owned-enterprise-safeguarding-pakistans-energy-security",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e03105d6ddcd8c9f5c9a110f",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:42:09+00:00",
+      "last_update": "2026-12-23T13:42:09+00:00",
+      "event": "Pakistan, France explore partnership in education, research and skills development",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "development",
+        "education",
+        "explore",
+        "france",
+        "pakistan",
+        "partnership",
+        "research",
+        "skills"
+      ],
+      "source_excerpt": "Pakistan, France explore partnership in education, research and skills development",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-france-partnership-education-research-skills-development",
+          "published_at": "2026-12-23T13:42:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-france-partnership-education-research-skills-development",
+        "publisher_url": "https://arynews.tv/pakistan-france-partnership-education-research-skills-development",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b0df2834b037dc4d123d4cda",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:39:33+00:00",
+      "last_update": "2026-12-23T13:39:33+00:00",
+      "event": "MoUs signed in Muscat to deepen Pakistan-Oman trade cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cooperation",
+        "deepen",
+        "mous",
+        "muscat",
+        "oman",
+        "pakistan",
+        "signed",
+        "trade"
+      ],
+      "source_excerpt": "MoUs signed in Muscat to deepen Pakistan-Oman trade cooperation",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mous-signed-in-muscat-to-deepen-pakistan-oman-trade-cooperation",
+          "published_at": "2026-12-23T13:39:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mous-signed-in-muscat-to-deepen-pakistan-oman-trade-cooperation",
+        "publisher_url": "https://arynews.tv/mous-signed-in-muscat-to-deepen-pakistan-oman-trade-cooperation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d02b8a845dedc5f3cda21e3",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:03:41+00:00",
+      "last_update": "2026-12-23T14:03:41+00:00",
+      "event": "Conference links Pakistan’s future to Quaid’s vision on 150th birth anniversary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "anniversary",
+        "birth",
+        "conference",
+        "express",
+        "future",
+        "links",
+        "pakistan",
+        "quaid",
+        "the",
+        "tribune",
+        "vision"
+      ],
+      "source_excerpt": "Conference links Pakistan’s future to Quaid’s vision on 150th birth anniversary The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWZtZXhnc2p1VWtBMWE0d3JWUnNGMHh1LUJLamZmT2hSNmF1SW9rR2hiUU5DSGNaN1JzMTZsbkdmcVhRQXdnY0E4ZHVWaG1LaWZqRTVDbkFZRzBEaWdxb044SE9WTnlCYVBMVFQycFdUbS1KTEM0Sk5oOGJqbXhGSVpocHFiN1VmX1R2QkhodkRWeUtIRGVCUHllX2dMLWVjTDJhOU9VWFlGbVN1Y2UzMWU3RFHSAbwBQVVfeXFMT0l4dlh5ZkhvdW9rbUVrcEVudFJ6b2tITG52RUs2X3VYb3RJLV96dVpTdG8wM1BjRUlPaDMwTmpZUXNuVkxCTkk4bFNBb2E3NVh5bUJrN0p4OEpVY255MXIwSldpSk1Mdkc1eE1xbWZxc2VydG5RNW9jeG54UVFGUFZXNVhVUndfejhvU2ZoaXFCLTFwTWlRTHV1aGdvZ2N2Q19QeUF1R1p3dHJGVTRIR0NSTnhpN3V0NEs0TW8?oc=5",
+          "published_at": "2026-12-23T14:03:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWZtZXhnc2p1VWtBMWE0d3JWUnNGMHh1LUJLamZmT2hSNmF1SW9rR2hiUU5DSGNaN1JzMTZsbkdmcVhRQXdnY0E4ZHVWaG1LaWZqRTVDbkFZRzBEaWdxb044SE9WTnlCYVBMVFQycFdUbS1KTEM0Sk5oOGJqbXhGSVpocHFiN1VmX1R2QkhodkRWeUtIRGVCUHllX2dMLWVjTDJhOU9VWFlGbVN1Y2UzMWU3RFHSAbwBQVVfeXFMT0l4dlh5ZkhvdW9rbUVrcEVudFJ6b2tITG52RUs2X3VYb3RJLV96dVpTdG8wM1BjRUlPaDMwTmpZUXNuVkxCTkk4bFNBb2E3NVh5bUJrN0p4OEpVY255MXIwSldpSk1Mdkc1eE1xbWZxc2VydG5RNW9jeG54UVFGUFZXNVhVUndfejhvU2ZoaXFCLTFwTWlRTHV1aGdvZ2N2Q19QeUF1R1p3dHJGVTRIR0NSTnhpN3V0NEs0TW8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "334131e2f137c2766a475ca3",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:09:24+00:00",
+      "last_update": "2026-12-23T14:09:24+00:00",
+      "event": "Johnny Lever's daughter Jamie praises Pakistani comedy legends Moin Akhtar, Umer Sharif",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "akhtar",
+        "comedy",
+        "daughter",
+        "jamie",
+        "johnny",
+        "legends",
+        "lever",
+        "moin",
+        "pakistani",
+        "praises",
+        "samaa",
+        "sharif",
+        "umer"
+      ],
+      "source_excerpt": "Johnny Lever's daughter Jamie praises Pakistani comedy legends Moin Akhtar, Umer Sharif samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWNnUEZ6Y0h4VDlqUEZmNjNaeWFhOGFKQkdXbVdTdWVrLXhlenF4amhBUF9iUjh0QnpkOFplSmFOLVMwbkpFMl91RHFUYlNqdGtINTNUMVEyd2RrMlhSdmdXOVdVMFE2M1JodWtDVXEycFpqNWk3MjAyZEVYc1JJdVNlczhQUk9maElGeFNRcjQzLVhJRmlrNXUyVTBxSmNqMUU4c3A1dEJIZHdYWVdnakJqMFRBQ0tHSkE?oc=5",
+          "published_at": "2026-12-23T14:09:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWNnUEZ6Y0h4VDlqUEZmNjNaeWFhOGFKQkdXbVdTdWVrLXhlenF4amhBUF9iUjh0QnpkOFplSmFOLVMwbkpFMl91RHFUYlNqdGtINTNUMVEyd2RrMlhSdmdXOVdVMFE2M1JodWtDVXEycFpqNWk3MjAyZEVYc1JJdVNlczhQUk9maElGeFNRcjQzLVhJRmlrNXUyVTBxSmNqMUU4c3A1dEJIZHdYWVdnakJqMFRBQ0tHSkE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ccdd0b371f8e3a6a09270356",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:48:31+00:00",
+      "last_update": "2026-12-23T13:48:31+00:00",
+      "event": "PML-N says progress on Punjab division depends on new provinces in Sindh: Sources",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "depends",
+        "division",
+        "new",
+        "pml",
+        "progress",
+        "provinces",
+        "punjab",
+        "samaa",
+        "says",
+        "sindh",
+        "sources"
+      ],
+      "source_excerpt": "PML-N says progress on Punjab division depends on new provinces in Sindh: Sources samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXExQ3U0VlotUjh0WTBZNFY2bUt3WENwa2JsQVlvZWRtSkFnTVpSQjZIblVJTFZlZTRRZE1FUXlRNGt6SDRKZ2NrV013Z3VzZ1lPZGVldTBoVXR3MjJVM1pFeG02RXlIdWlTWUZYTHdvb1lpM0JGM0V2aEVBdVBITUU1WnAxOHpnTzU5T181Z0RRUDZuajU2Y0FQOEJfOHhtc1E2LV84NE1hdzg0bFpRb1hrUlJGNWZ6ZkYwUzNwVE84UVBE?oc=5",
+          "published_at": "2026-12-23T13:48:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXExQ3U0VlotUjh0WTBZNFY2bUt3WENwa2JsQVlvZWRtSkFnTVpSQjZIblVJTFZlZTRRZE1FUXlRNGt6SDRKZ2NrV013Z3VzZ1lPZGVldTBoVXR3MjJVM1pFeG02RXlIdWlTWUZYTHdvb1lpM0JGM0V2aEVBdVBITUU1WnAxOHpnTzU5T181Z0RRUDZuajU2Y0FQOEJfOHhtc1E2LV84NE1hdzg0bFpRb1hrUlJGNWZ6ZkYwUzNwVE84UVBE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4a5ef2d9e1b83a2f7b78509f",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:55:00+00:00",
+      "last_update": "2026-12-23T12:55:00+00:00",
+      "event": "Pakistan, Sri Lanka to establish joint working group on security cooperation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cooperation",
+        "establish",
+        "geo",
+        "group",
+        "joint",
+        "lanka",
+        "news",
+        "pakistan",
+        "security",
+        "sri",
+        "working"
+      ],
+      "source_excerpt": "Pakistan, Sri Lanka to establish joint working group on security cooperation Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGFvTXgxUGc2S0pnd3BkWldZNmo0RUtIamQ0TnhDT0l2MENYQ3pBbDM5QXRiOGgtVmJuTk1QM1pVMzJjbzBxbVpFaTFKaDBfRWlfSUF2RlA4aHJwaTBEQmk2bmRGb2JaNjUtZ0pULXZRVDh1TGYxeUxxZGNUdFJ2THpRMjE4UnB0dEFYU19ZNWVaMkVveHV1UEI2LXNzQk1kUDVMZi1zUGpONDdq?oc=5",
+          "published_at": "2026-12-23T12:55:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696253-pakistan-sri-lanka-to-establish-joint-working-group-on-security-cooperation",
+          "published_at": "2026-12-23T12:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGFvTXgxUGc2S0pnd3BkWldZNmo0RUtIamQ0TnhDT0l2MENYQ3pBbDM5QXRiOGgtVmJuTk1QM1pVMzJjbzBxbVpFaTFKaDBfRWlfSUF2RlA4aHJwaTBEQmk2bmRGb2JaNjUtZ0pULXZRVDh1TGYxeUxxZGNUdFJ2THpRMjE4UnB0dEFYU19ZNWVaMkVveHV1UEI2LXNzQk1kUDVMZi1zUGpONDdq?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3ebb8238f4abbeda960b87a2",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:54:49+00:00",
+      "last_update": "2026-12-23T12:54:49+00:00",
+      "event": "IMF objections: Pakistan reviews EV taxes in new auto policy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "auto",
+        "imf",
+        "new",
+        "objections",
+        "pakistan",
+        "policy",
+        "reviews",
+        "samaa",
+        "taxes"
+      ],
+      "source_excerpt": "IMF objections: Pakistan reviews EV taxes in new auto policy samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjlpc2lwblFyZW80eFF6VGhSc3R2eGZtQWhudVV1MFBJTFdjUkR3Y2R2ZmhPT2JLV1FhWWJZS2NyOVhldnZ6OTk1OFJ5ZHQ3TklwNFZGOUxaQU1lZjZDTXpqcXdweHpxMG5SWjdLNk1hSzFTd0tSSXlGYjlvUzFtUE42NzdQa193X2psUzcyVW02eGtkTXc?oc=5",
+          "published_at": "2026-12-23T12:54:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjlpc2lwblFyZW80eFF6VGhSc3R2eGZtQWhudVV1MFBJTFdjUkR3Y2R2ZmhPT2JLV1FhWWJZS2NyOVhldnZ6OTk1OFJ5ZHQ3TklwNFZGOUxaQU1lZjZDTXpqcXdweHpxMG5SWjdLNk1hSzFTd0tSSXlGYjlvUzFtUE42NzdQa193X2psUzcyVW02eGtkTXc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71162cc92c6dd4c1354d580e",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:19:38+00:00",
+      "last_update": "2026-12-23T12:19:38+00:00",
+      "event": "Imran Khan undergoes dental examination at Adiala Jail",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adiala",
+        "dental",
+        "examination",
+        "imran",
+        "jail",
+        "khan",
+        "samaa",
+        "undergoes"
+      ],
+      "source_excerpt": "Imran Khan undergoes dental examination at Adiala Jail samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM214Zi1LbnBMdDJST1RwQkNfY1RRQTBSYjNDSmRjSjJZNm1LaUFNMG1tZUxkcFAwaWRyZ3lJQzhzbXVtY2hBeV9fOXBZa2lITnpZQ3lsaFQ1QVowY3ZkX3hfdFFtSVBOdFo2QUMwU2t3bDBiNkZtNGJiTjJmSEpMNlM5c09QeS1KVmc0dHdPOA?oc=5",
+          "published_at": "2026-12-23T12:19:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM214Zi1LbnBMdDJST1RwQkNfY1RRQTBSYjNDSmRjSjJZNm1LaUFNMG1tZUxkcFAwaWRyZ3lJQzhzbXVtY2hBeV9fOXBZa2lITnpZQ3lsaFQ1QVowY3ZkX3hfdFFtSVBOdFo2QUMwU2t3bDBiNkZtNGJiTjJmSEpMNlM5c09QeS1KVmc0dHdPOA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e34d965661e20cfe6eafe9cf",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:14:20+00:00",
+      "last_update": "2026-12-23T12:14:20+00:00",
+      "event": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "balochistan",
+        "based",
+        "dec",
+        "districts",
+        "fitna",
+        "forces",
+        "harnai",
+        "have",
+        "ibos",
+        "included",
+        "intelligence",
+        "inter",
+        "ispr",
+        "issued",
+        "kech",
+        "khawarij",
+        "kill",
+        "killed",
+        "multiple",
+        "number",
+        "operations",
+        "public",
+        "relations",
+        "said",
+        "security",
+        "services",
+        "since",
+        "statement",
+        "terrorists",
+        "the",
+        "wednesday"
+      ],
+      "source_excerpt": "Security forces have killed 20 terrorists in the Harnai and Kech districts of Balochistan in multiple intelligence-based operations (IBOs) since Dec 19, Inter-Services Public Relations (ISPR) said on Wednesday. The number included 15 ex- Fitna al Khawarij , a statement issued by ISPR said. Fitna al",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+          "published_at": "2026-12-23T12:14:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+        "publisher_url": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d2360e7c5e282bd86dc3c7e",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:13:16+00:00",
+      "last_update": "2026-12-23T12:13:16+00:00",
+      "event": "Arshad Khan urges Pakistan to fix spin pipeline",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arshad",
+        "express",
+        "fix",
+        "khan",
+        "pakistan",
+        "pipeline",
+        "spin",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "Arshad Khan urges Pakistan to fix spin pipeline The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3FGNk5WRzRLVVI5MS1WTWpUbHhOZVdYS2x4MWdDSnU2dEJJMFVHQ1BZQlhZenNoT1VpZENxZDRkZXZha2w1RWNWUzcxR05nUDVLYmVoYTVxbHUwNWdkZXpCNXBGaFlOT3ZwYm9MeXNXNWdsOUNFcE9fQlkwOS1jYzl1NEptQdIBjgFBVV95cUxORXBFQ0M4S3VHM3liMi1jdlZNRC1PSV9GUm5xc3ZjVXUxM1E2UEVQeE9Najk1TlYwY3FzRkR0akpsRXJPVlpoVldwTVc2VlcwSjcwX1Vzc1ZrVmdQLThyOVBReXdkdWlMb3RiZHpLZXFuWmY1UjF3Qi1GTUlhVmVjSklBdHJ4eTBiX0laZWZR?oc=5",
+          "published_at": "2026-12-23T12:13:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3FGNk5WRzRLVVI5MS1WTWpUbHhOZVdYS2x4MWdDSnU2dEJJMFVHQ1BZQlhZenNoT1VpZENxZDRkZXZha2w1RWNWUzcxR05nUDVLYmVoYTVxbHUwNWdkZXpCNXBGaFlOT3ZwYm9MeXNXNWdsOUNFcE9fQlkwOS1jYzl1NEptQdIBjgFBVV95cUxORXBFQ0M4S3VHM3liMi1jdlZNRC1PSV9GUm5xc3ZjVXUxM1E2UEVQeE9Najk1TlYwY3FzRkR0akpsRXJPVlpoVldwTVc2VlcwSjcwX1Vzc1ZrVmdQLThyOVBReXdkdWlMb3RiZHpLZXFuWmY1UjF3Qi1GTUlhVmVjSklBdHJ4eTBiX0laZWZR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef0ed89aadf6e9e9cd33ea08",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T12:03:19+00:00",
+      "last_update": "2026-12-23T12:03:19+00:00",
+      "event": "PTI disassociates itself from Imran's X account during IHC hearing",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "account",
+        "disassociates",
+        "during",
+        "express",
+        "from",
+        "hearing",
+        "ihc",
+        "imran",
+        "itself",
+        "pti",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PTI disassociates itself from Imran's X account during IHC hearing The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMllMZE5xMWNTZ2ZMTU9Ic1lqUGdFYzE0eFREVENWUjFtTDVManVEMElWS3NxY0xCakFiNUIySVNfNF9Rcl83SnJOLWZTNkI4TGpnSXpMMHNkVFdTTnlqUnZjd2p1V2FoVXk5TlB4MkVoSjR3S19NaFlhWEFGZWdLN09GMENUSTZvRFRTNTZ5NlVTVzR6dDZma0YwNVd2R2twRnM1Mw?oc=5",
+          "published_at": "2026-12-23T12:03:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMllMZE5xMWNTZ2ZMTU9Ic1lqUGdFYzE0eFREVENWUjFtTDVManVEMElWS3NxY0xCakFiNUIySVNfNF9Rcl83SnJOLWZTNkI4TGpnSXpMMHNkVFdTTnlqUnZjd2p1V2FoVXk5TlB4MkVoSjR3S19NaFlhWEFGZWdLN09GMENUSTZvRFRTNTZ5NlVTVzR6dDZma0YwNVd2R2twRnM1Mw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a48f22e241ba8c299aa8ff6",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T11:52:58+00:00",
+      "last_update": "2026-12-23T11:52:58+00:00",
+      "event": "How a largely invisible welfare system sustains millions and shapes Pakistani society's resilience",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "how",
+        "invisible",
+        "largely",
+        "millions",
+        "pakistani",
+        "resilience",
+        "shapes",
+        "society",
+        "sustains",
+        "system",
+        "welfare"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053253/how-a-largely-invisible-welfare-system-sustains-millions-and-shapes-pakistani-societys-resilience",
+          "published_at": "2026-12-23T11:52:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053253/how-a-largely-invisible-welfare-system-sustains-millions-and-shapes-pakistani-societys-resilience",
+        "publisher_url": "https://www.dawn.com/news/2053253/how-a-largely-invisible-welfare-system-sustains-millions-and-shapes-pakistani-societys-resilience",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c3001b4345ea22033db5e83",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:35:29+00:00",
+      "last_update": "2026-12-23T13:37:00+00:00",
+      "event": "Jessica Biel opens up about Justin Timberlake's 2019 scandal in documentary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2019",
+        "about",
+        "biel",
+        "documentary",
+        "geo",
+        "jessica",
+        "justin",
+        "news",
+        "opens",
+        "scandal",
+        "timberlake"
+      ],
+      "source_excerpt": "Jessica Biel opens up about Justin Timberlake's 2019 scandal in documentary Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmpvRmF5X2Y1czZVVDR4cGNUOGkwZnFkM3pHVU96U0ktVFNjUVExZkViTUQ4dkFiYnA2a1hzN0JzRWUtM0NMUDlKbm14OW90UVk4MGE2enYxVTVfeTFxanNZcTlhUmtGams0dnE2LW1iSFktYzBYcVl1OGNrWkxoankwOFhzdU15WUNuNUVQSHdLTFN0ZjJkUlJ5YzhnQ0R3MHZDSzVGZS1Malk?oc=5",
+          "published_at": "2026-12-23T13:35:29+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696270-jessica-biel-opens-up-about-justin-timberlakes-2019-scandal-in-documentary",
+          "published_at": "2026-12-23T13:37:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmpvRmF5X2Y1czZVVDR4cGNUOGkwZnFkM3pHVU96U0ktVFNjUVExZkViTUQ4dkFiYnA2a1hzN0JzRWUtM0NMUDlKbm14OW90UVk4MGE2enYxVTVfeTFxanNZcTlhUmtGams0dnE2LW1iSFktYzBYcVl1OGNrWkxoankwOFhzdU15WUNuNUVQSHdLTFN0ZjJkUlJ5YzhnQ0R3MHZDSzVGZS1Malk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "db24a7cfc772b162921aedbf",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:34:35+00:00",
+      "last_update": "2026-12-23T13:34:35+00:00",
+      "event": "Ahsan Iqbal calls for national mission to increase exports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "calls",
+        "exports",
+        "for",
+        "increase",
+        "iqbal",
+        "mission",
+        "national",
+        "samaa"
+      ],
+      "source_excerpt": "Ahsan Iqbal calls for national mission to increase exports samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFBRMGFyN050YU5ZdHpWZ3ZjMDdwSW5BQmdaSktHUVlIUTZFM2FMS21Lcm5xR19QVUpFTTB6UFY5alJMd0U0bVNzLWNHbVlhdnRuRWpZY2taQ2tSQUZCWmJ6clVoYkZrS2xYQUNIbWxib1gxNWIwX3h4YkdKUWpLOFpDRS01MTNkMDk2OExPMnZjRHlXckNGZ1NEbGw0Tnh4QXNKenE0OA?oc=5",
+          "published_at": "2026-12-23T13:34:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFBRMGFyN050YU5ZdHpWZ3ZjMDdwSW5BQmdaSktHUVlIUTZFM2FMS21Lcm5xR19QVUpFTTB6UFY5alJMd0U0bVNzLWNHbVlhdnRuRWpZY2taQ2tSQUZCWmJ6clVoYkZrS2xYQUNIbWxib1gxNWIwX3h4YkdKUWpLOFpDRS01MTNkMDk2OExPMnZjRHlXckNGZ1NEbGw0Tnh4QXNKenE0OA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5a7f29cea2d7423af4165a7",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:23:35+00:00",
+      "last_update": "2026-12-23T14:23:35+00:00",
+      "event": "Seven remarkable sky phenomena that caught world's attention in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "attention",
+        "caught",
+        "phenomena",
+        "remarkable",
+        "samaa",
+        "seven",
+        "sky",
+        "that",
+        "world"
+      ],
+      "source_excerpt": "Seven remarkable sky phenomena that caught world's attention in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONml0Z0UwMXFzeTU0WkoyTklnamxGbWM5X3o5ZUxtRlAzMTVzMFE1WGEyTGFUYUNsME9XLVdmVFRKUl9OckxwUzF5VVpoOElJQ3ZnR0c4R21QeVdMN09SM0JUVHppU3VjbkdXVEYweXBxeFZnYmU3SjdNWkxtZ3J5a0I1cDVyOTY1SnJtU0ZWOGVDekJqdnprWkZ2NmNtQ0hFZHc?oc=5",
+          "published_at": "2026-12-23T14:23:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONml0Z0UwMXFzeTU0WkoyTklnamxGbWM5X3o5ZUxtRlAzMTVzMFE1WGEyTGFUYUNsME9XLVdmVFRKUl9OckxwUzF5VVpoOElJQ3ZnR0c4R21QeVdMN09SM0JUVHppU3VjbkdXVEYweXBxeFZnYmU3SjdNWkxtZ3J5a0I1cDVyOTY1SnJtU0ZWOGVDekJqdnprWkZ2NmNtQ0hFZHc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a53e0dbcb09ce93d18b5be2d",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T14:38:54+00:00",
+      "last_update": "2026-12-23T14:38:54+00:00",
+      "event": "National Assembly passes bill to establish Defence Regulatory Authority",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assembly",
+        "authority",
+        "bill",
+        "defence",
+        "establish",
+        "national",
+        "passes",
+        "regulatory",
+        "samaa"
+      ],
+      "source_excerpt": "National Assembly passes bill to establish Defence Regulatory Authority samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTlwLWxVN3dkRjhLb1FYV1gyUFZhRUFMaHI4cUlPTlNSOGJKOEc4UU5pdU5Wanp1dGhlT3VBMkdiS21lb0JyMlJVMmJvQ1haSmdVbHdXZ09PcDlPZ0dGM252TloxY2NKQnZnUHNTRTNoaDZtbXlkWE04VlZrZnNtSjlMZUI0RXNXclM4cmpXdjlyelBrUkVtYU13eW5MSDRmT2tnU19R?oc=5",
+          "published_at": "2026-12-23T14:38:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTlwLWxVN3dkRjhLb1FYV1gyUFZhRUFMaHI4cUlPTlNSOGJKOEc4UU5pdU5Wanp1dGhlT3VBMkdiS21lb0JyMlJVMmJvQ1haSmdVbHdXZ09PcDlPZ0dGM252TloxY2NKQnZnUHNTRTNoaDZtbXlkWE04VlZrZnNtSjlMZUI0RXNXclM4cmpXdjlyelBrUkVtYU13eW5MSDRmT2tnU19R?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3d7eb3b626729f3602295666",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:38:47+00:00",
+      "last_update": "2026-12-23T13:38:47+00:00",
+      "event": "Oil prices falling gradually after US-Iran tensions, says Ahsan Iqbal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ahsan",
+        "falling",
+        "gradually",
+        "iqbal",
+        "iran",
+        "oil",
+        "prices",
+        "samaa",
+        "says",
+        "tensions"
+      ],
+      "source_excerpt": "Oil prices falling gradually after US-Iran tensions, says Ahsan Iqbal samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI3R2RGSWxBMGpKZV9LX1dVcl83UFJ3Nnl4REtSbmdCOW8ybGpBTzcwQWN1US1IWUJOYjgyYy0xTVlacHN6eTBDekRwS3BuSVFESjJEODVlRlFiZXdVS1hqZkI5N2dGLW4tbDd0b2JFb3REVVpMdWdhUTBtaUUzYW5MZjNvWEp3dElLdUNzdmtXTU9UQm15dzc1STlENHFQSFE?oc=5",
+          "published_at": "2026-12-23T13:38:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI3R2RGSWxBMGpKZV9LX1dVcl83UFJ3Nnl4REtSbmdCOW8ybGpBTzcwQWN1US1IWUJOYjgyYy0xTVlacHN6eTBDekRwS3BuSVFESjJEODVlRlFiZXdVS1hqZkI5N2dGLW4tbDd0b2JFb3REVVpMdWdhUTBtaUUzYW5MZjNvWEp3dElLdUNzdmtXTU9UQm15dzc1STlENHFQSFE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa56f66230793d26f0c7f8c5",
+      "remembered_at": "2026-12-23T14:59:48.876840+00:00",
+      "event_date": "2026-12-23T13:55:12+00:00",
+      "last_update": "2026-12-23T13:55:12+00:00",
+      "event": "Iranian official vows ‘heavier’ response to US, Israel following assassinations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assassinations",
+        "dawn",
+        "following",
+        "heavier",
+        "iranian",
+        "israel",
+        "official",
+        "response",
+        "vows"
+      ],
+      "source_excerpt": "Iranian official vows ‘heavier’ response to US, Israel following assassinations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOE5ScTFXUWhRS0g1RGpKZmpTYTlIWnZ2aXJYS2pJTHhSblc5b3o0TTRJMmNXbVdtMUlIc0xzNzFfeTAtYjZVMjZZVEp4bi1xZVBFdENvdnNzVzlaWUp3X1RzLWthbVpMVWF3SVN5X01rdk1fNGxmYkRHUWlocmxwU1REMVMzdl9vdFBOS0YxV2kta3VjSjdpSjlaZ2RmMDJKYWh1d1VDQ0tSeHdJSjhB?oc=5",
+          "published_at": "2026-12-23T13:55:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOE5ScTFXUWhRS0g1RGpKZmpTYTlIWnZ2aXJYS2pJTHhSblc5b3o0TTRJMmNXbVdtMUlIc0xzNzFfeTAtYjZVMjZZVEp4bi1xZVBFdENvdnNzVzlaWUp3X1RzLWthbVpMVWF3SVN5X01rdk1fNGxmYkRHUWlocmxwU1REMVMzdl9vdFBOS0YxV2kta3VjSjdpSjlaZ2RmMDJKYWh1d1VDQ0tSeHdJSjhB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-23T07:22:02.208496+00:00"
+  "updated_at": "2026-12-23T14:59:48.876840+00:00"
 }
