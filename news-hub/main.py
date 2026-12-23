@@ -1889,7 +1889,7 @@ def make_poster(item, tag):
         raise ValueError("Urdu-first poster blocked: valid Urdu-script headline is missing")
     poster.render(urdu_headline, item["poster"]["en"], item["category"],
                   item["priority"] == "breaking", [item.get("source_name") or "News Desk"],
-                  HANDLE, path, variant=0, tag=item.get("tag"),
+                  HANDLE, path, tag=item.get("tag"),
                   person=None, credit=item.get("source_name") or "News Desk",
                   value_addition=item.get("value_addition"),
                   variant=int((item.get("meta") or {}).get("poster_variant", 0)))
