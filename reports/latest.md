@@ -1,14 +1,17 @@
-# News Hub report - Wed 23 Dec, 06:14 AM PKT
+# News Hub report - Wed 23 Dec, 12:22 PM PKT
 
 ## Collection
-- New items this run: 70 | items in rolling pool: 190
-- Unique story clusters: 163 (duplicates merged: 27)
-- Clusters dropped as already published/queued: 10; unchanged since last analysis: 4
-- Items per outlet: The Express Tribune 16, Al Jazeera 12, Geo News 5, Dunya News 4, Business Recorder 3, Dawn Latest 2, Ars Technica 2, BBC Technology 2, Pakistan Today 2, Anadolu Ajansı 2, samaa tv 1, Dawn 1
+- New items this run: 191 | items in rolling pool: 238
+- Unique story clusters: 181 (duplicates merged: 57)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 4
+- Items per outlet: Dawn Pakistan 25, Geo News 17, TechJuice 15, ARY News 13, Al Jazeera 11, samaa tv 10, Dawn 10, ProPakistani 10, Dawn Latest 7, PhoneWorld 7, Profit by Pakistan Today 7, Investify 7
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,142 +27,165 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 113/120 | empty: 4 | failed: 3 | malformed/partial: 3
-- Trusted publisher desks with at least one healthy source: 9/10
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
+- Trusted publisher desks with at least one healthy source: 8/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Dunya News | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Imran Khan and Adiala Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Parliament and Constitution Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Khyber Pakhtunkhwa Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Engadget | HTTP/status=200 | entries=0 | malformed=False
-- Trusted publisher desks with no healthy source: Express News
+- ATTENTION: WHO | HTTP/status=200 | entries=0 | malformed=True
+- ATTENTION: BBC India entertainment | HTTP/status=ERROR | entries=0 | malformed=True
+- Trusted publisher desks with no healthy source: Express News, Dunya News TV
 
 ## Selected for the queue
-### Trump Sparks Backlash by Selling Red Cross HQ to His Own Foundation  [NORMAL]
-- Poster: ریڈ کراس ہیڈکوارٹر کی ٹرمپ فاؤنڈیشن کو فروخت پر تنازع کھڑا ہو گیا / Outcry as Trump sells Red Cross HQ to his own foundation | category us_politics
-- Alternative headline: Trump Sells Red Cross HQ to Presidential Library Foundation for Just $25M
+### PTI tells IHC it does not operate Imran's X account  [NORMAL]
+- Poster: پی ٹی آئی کا عدالت میں عمران خان کے ایکس اکاؤنٹ سے لاتعلقی کا اظہار / PTI denies operating Imran's X account in IHC | category politics
+- Alternative headline: Pakistan Tehreek-e-Insaf clarifies position on Imran Khan's X account before IHC
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation
-- Supporting coverage: Dawn Latest, Geo News
-- Keywords: Trump Red Cross HQ sale, Donald Trump, American Red Cross, presidential library, Washington headquarters, General Services Administration | hashtags: #Trump #RedCross #USPolitics #Washington #WhiteHouse
-- Scheduled: Wed 23 Dec, 06:14 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Imran Khan X account, PTI, IHC, Islamabad High Court, social media, Imran Khan | hashtags: #PTI #ImranKhan #IHC #IslamabadHighCourt #Pakistan
+- Scheduled: Wed 23 Dec, 12:22 PM PKT
 - Caption:
 ```
-Donald Trump's administration has agreed to sell the historic American Red Cross headquarters to his post-presidential library foundation for $25 million.
+The Pakistan Tehreek-e-Insaf has informed the Islamabad High Court that it does not operate the social media X account of founding chairman Imran Khan.
 
-US President Donald Trump announced that his administration agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to his presidential library foundation. The Red Cross said it was never consulted, while Democratic lawmakers claimed the transaction is illegal.
+During a hearing at the Islamabad High Court, representatives of Pakistan Tehreek-e-Insaf stated that the party has no control or involvement in operating the X (formerly Twitter) social media account of former prime minister Imran Khan.
 
-امریکی صدر ڈونلڈ ٹرمپ نے امریکی ریڈ کراس کا تاریخی واشنگٹن ہیڈکوارٹر 25 ملین ڈالر میں اپنی صدارتی لائبریری فاؤنڈیشن کو فروخت کرنے کا اعلان کیا ہے۔ ریڈ کراس کا کہنا ہے کہ اس سے کوئی مشاورت نہیں کی گئی، جبکہ ڈیموکریٹس نے اسے غیر قانونی قرار دیا ہے۔
+اسلام آباد ہائی کورٹ میں سماعت کے دوران پاکستان تحریک انصاف کے نمائندوں نے واضح کیا کہ پارٹی کا سابق وزیراعظم عمران خان کے ایکس (سابقہ ٹوئٹر) سوشل میڈیا اکاؤنٹ کو چلانے میں کوئی عمل دخل یا کنٹرول نہیں ہے۔
 
-First reported by Dawn Latest; also reported by Geo News.
+First reported by Dawn.
 
-#Trump #RedCross #USPolitics #Washington #WhiteHouse
+#PTI #ImranKhan #IHC #IslamabadHighCourt #Pakistan
 ```
 
-### Punjab Government Launches Comprehensive Industrial Mapping Survey to Profile Sector  [NORMAL]
-- Poster: پنجاب میں صنعتی میپنگ سروے کا باقاعدہ آغاز کر دیا گیا / Punjab launches comprehensive industrial mapping survey | category economy
-- Alternative headline: Punjab Initiates New Industrial Mapping Survey Across the Province
+### Oil prices dip slightly after Trump rules out immediate Iran attack  [NORMAL]
+- Poster: ٹرمپ کے ایران پر حملے کے فوری منصوبے سے انکار پر تیل کی قیمتوں میں کمی / Oil prices dip after Trump rules out Iran attack | category world
+- Alternative headline: Donald Trump says no immediate military plan against Iran, causing oil prices to fall
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmtJQnVxMDFGM0tFd0paNk5LdHNNUE9iZ1RaeDZhT1l3eHRsQ0szek5LZ29BdFdmaVVJdlBQcFZzTktXczBIejRuMnlCdjFRTndoT0VRaGFJZXVfeXFJcjNrUU5nWmppYWhtYUhsOU9hNWx6VFdleU5FZlctdkNIejBoYkHSAYwBQVVfeXFMTWE4bUlUUWdmbDNFOGJNMGtwdDAzdllvcjFkbmcxbi0zQlZjeHhJMWtjUkJ6NmxoM3ltTnQ4by0tRWNTUnRwUDJfTURiZGV2NzdoczhSbEdKc0FTYlY0Y0Q2NG9sWFgwbnFFcjJKbnVwOHZFdUZUOTFhdEJzN1VNYkRQTGp5dXB2YzQ5eWk?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Punjab industrial mapping survey, Punjab industry, industrial survey, Punjab economy, economic planning | hashtags: #Punjab #Industry #Economy #MappingSurvey #Pakistan
-- Scheduled: Wed 23 Dec, 06:24 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5
+- Supporting coverage: Sky News, Anadolu Ajansı, Dawn, Al Jazeera, MS NOW, The Express Tribune
+- Keywords: oil prices, Donald Trump, Iran, military action, crude oil, middle east | hashtags: #OilPrices #DonaldTrump #Iran #GlobalEconomy #Energy
+- Scheduled: Wed 23 Dec, 12:32 PM PKT
 - Caption:
 ```
-The Punjab government has launched an industrial mapping survey to document and analyze the province's manufacturing and economic footprint.
+Global oil prices saw a slight decline after US President-elect Donald Trump stated there is no immediate plan for military action against Iran.
 
-The government of Punjab has initiated a specialized industrial mapping survey across the province. The move aims to profile industrial units, assess manufacturing capacity, and gather critical economic data to improve policy planning, industrial zoning, and regional economic development.
+Global oil prices experienced a minor decrease after US leader Donald Trump stated that there are no immediate plans for new military action against Iran, following a meeting with senior officials.
 
-حکومت پنجاب نے صوبے بھر میں صنعتی میپنگ سروے کا باقاعدہ آغاز کر دیا ہے۔ اس اقدام کا مقصد صنعتی یونٹس کا ڈیٹا اکٹھا کرنا، پیداواری صلاحیت کا جائزہ لینا اور معاشی منصوبہ بندی کو بہتر بنانا ہے۔
+عالمی مارکیٹ میں تیل کی قیمتوں میں معمولی کمی دیکھی گئی جب امریکی رہنما ڈونلڈ ٹرمپ نے اعلیٰ حکام سے ملاقات کے بعد واضح کیا کہ ایران کے خلاف فوری طور پر کسی فوجی کارروائی کا کوئی منصوبہ نہیں ہے۔
+
+First reported by Dawn.
+
+#OilPrices #DonaldTrump #Iran #GlobalEconomy #Energy
+```
+
+### Hollywood icon and Oscar-winning director Clint Eastwood dies at 96  [NORMAL]
+- Poster: ہالی ووڈ کے معروف اداکار اور ہدایتکار کلنٹ ایسٹ ووڈ 96 برس کی عمر میں انتقال کر گئے / Hollywood icon Clint Eastwood dies at 96 | category other
+- Alternative headline: Legendary actor and filmmaker Clint Eastwood passes away peacefully at 96
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96
+- Supporting coverage: Al Jazeera, ARY News, samaa tv, Al Jazeera, The Current
+- Keywords: Clint Eastwood, Hollywood, actor, director, Oscar winner, obituary | hashtags: #ClintEastwood #Hollywood #Cinema #Legend #RestInPeace
+- Scheduled: Wed 23 Dec, 12:42 PM PKT
+- Caption:
+```
+Hollywood is in mourning following the peaceful death of legendary actor, Western icon, and Oscar-winning director Clint Eastwood at the age of 96.
+
+Hollywood icon Clint Eastwood, celebrated for his legendary roles in Westerns and his acclaimed career as an award-winning director, has passed away peacefully at his California ranch at the age of 96, according to a family statement.
+
+ہالی ووڈ کے مشہور لیجنڈری اداکار اور آسکر یافتہ ہدایتکار کلنٹ ایسٹ ووڈ 96 برس کی عمر میں کیلیفورنیا میں اپنے فارم ہاؤس پر انتقال کر گئے۔ خاندانی ترجمان کے مطابق وہ پرسکون انداز میں اس دنیا سے رخصت ہوئے۔
+
+First reported by ARY News.
+
+#ClintEastwood #Hollywood #Cinema #Legend #RestInPeace
+```
+
+### Karachi's expanding urban sprawl increasingly threatens sea turtle nests  [NORMAL]
+- Poster: کراچی میں شہری پھیلاؤ سمندری کچھوؤں کی افزائش گاہوں کے لیے خطرہ بن گیا / Urban expansion in Karachi threatens sea turtle nests | category disaster
+- Alternative headline: Rapid urban expansion in Karachi poses serious threats to local sea turtle nesting sites
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan, Geo News, Geo News
+- Keywords: sea turtle nests Karachi, urban sprawl, Karachi, environment, marine life, conservation | hashtags: #Karachi #SeaTurtles #UrbanSprawl #Environment #Wildlife
+- Scheduled: Wed 23 Dec, 12:52 PM PKT
+- Caption:
+```
+Environmental concerns rise as Karachi's expanding urban sprawl encroaches upon and severely threatens critical sea turtle nesting sites.
+
+Reports highlight that Karachi's rapid and expanding urban sprawl is posing a major threat to sea turtle nests along the coastal areas, endangering local marine wildlife conservation efforts.
+
+رپورٹس میں انکشاف کیا گیا ہے کہ کراچی میں شہری پھیلاؤ میں تیزی سے اضافہ سمندری کچھوؤں کے گھونسلوں کے لیے شدید خطرہ بن رہا ہے، جس سے ساحلی علاقوں میں جنگی حیات کی محافظت کو نقصان پہنچ رہا ہے۔
+
+First reported by Dawn.
+
+#Karachi #SeaTurtles #UrbanSprawl #Environment #Wildlife
+```
+
+### Alibaba offers Pakistani exporters access to 50 million buyers  [NORMAL]
+- Poster: علی بابا کی پاکستانی برآمد کنندگان کو 50 ملین خریداروں تک رسائی کی پیشکش / Alibaba offers Pakistani exporters 50m buyers | category economy
+- Alternative headline: E-commerce giant Alibaba opens doors for local exporters with 50m buyer network
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMifEFVX3lxTFBwd3pyazU3OWNtWV9IOUN5RHdqQ2p1dHVvMDVJX3A2ZjlHVlZ6U3VVRXBiZlBUTGt3RHdmSzR5aGdueno5V055dXFldXZlWmgwMVpRcGdPVjJFaW5kN0pxakYzd0FpSURVeWZXY1dhbE5fc040emdGc3JZVkLSAYQBQVVfeXFMTjU0amk1ZzhZOE83VGRVcTdMOUV1ZFJvTkhaZjBHWVVEOFRuX09VajVldHFPREl3Nm9ZUG9VR2hINW12V1Q2aW5UREoydHZrMFJkc181dEVnWGk5S2ZQTmo1OEFHNC01ajFlckEyNjVFRWpJeDIyNnRrMGlKSzZ5b1JvRGR2?oc=5
+- Supporting coverage: The Express Tribune, The Current
+- Keywords: Alibaba Pakistani exporters, Alibaba, exporters, ecommerce, trade, Pakistan | hashtags: #Alibaba #PakistanExports #Ecommerce #Business #Trade
+- Scheduled: Wed 23 Dec, 01:02 PM PKT
+- Caption:
+```
+Global e-commerce giant Alibaba has offered to connect Pakistani exporters with an expansive network of 50 million international buyers.
+
+Global e-commerce platform Alibaba has offered to onboard Pakistani exporters, providing them an opportunity to connect with a vast marketplace of 50 million international buyers to boost trade.
+
+عالمی ای کامرس ادارے علی بابا نے پاکستانی برآمد کنندگان کو اپنے پلیٹ فارم پر لانے کی پیشکش کی ہے تاکہ مقامی تاجروں کو 50 ملین بین الاقوامی خریداروں تک رسائی فراہم کی جا سکے۔
 
 First reported by The Express Tribune.
 
-#Punjab #Industry #Economy #MappingSurvey #Pakistan
+#Alibaba #PakistanExports #Ecommerce #Business #Trade
 ```
 
-### Taylor Swift's Tour Choreographer Directly Shuts Down Viral Pregnancy Rumours  [NORMAL]
-- Poster: ٹیلر سوئفٹ کے کوریوگرافر نے حمل کی افواہوں پر خاموشی توڑ دی / Taylor Swift's choreographer shuts down pregnancy rumours | category lifestyle
-- Alternative headline: Taylor Swift Choreographer Finally Breaks Silence on Singer Pregnancy Rumours
+### Eurasian Economic Union to begin talks with Pakistan on FTA  [NORMAL]
+- Poster: یوریشین اکنامک یونین کا پاکستان کے ساتھ آزاد تجارتی معاہدے پر مذاکرات کا فیصلہ / Eurasian Economic Union to start FTA talks with Pakistan | category economy
+- Alternative headline: Pakistan and Eurasian Economic Union set to start negotiations for free trade agreement
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2M1Z29KZHFXSVdCT3F3Vk1ZQnlGZVlLdTdZVDRqT05vM2JKNWhNV0VnNzVVemc2QzNlWFMxREtYU0F4MnhqM1NXZmZmZi1URDFXUzFwNzVkYkl5ODhqYjd0bnJTbEk2SWlQdG1ydHZVMWt4THh3Z2FQRUpuNEl6X3pNWmtITTlmb1lMRDI4czc5a0FWVjRIbnNtRXhHSWpkZzk4TTg5d1k0MnNQ0gG0AUFVX3lxTE1zSnBydFFlUEJRdVdnSllSRXNkWlNKa1B4YWpKX2VTMldIR2xSYXducmFYbmhXY0xiNW1faE9BVnBMNnVWN2dDNGY2a0pIR2FWTE5OUEl6Q3IxbkxYRGFFM3FoMWRpY0hPT19IT0laLS1KQUdIUGQ1Zy1RNkJmTVc0eUVVYlJpcVJVQTk0Yzh1dlhkb3JJb3N2aHBpTGN4UkRxWXJuQmpuLWR3Wk1vdVhVaDhQLQ?oc=5
-- Supporting coverage: The Express Tribune, Geo News, Geo News
-- Keywords: Taylor Swift pregnancy rumours, Taylor Swift, Eras Tour, choreographer, celebrity news | hashtags: #TaylorSwift #ErasTour #CelebrityNews #Swifties
-- Scheduled: Wed 23 Dec, 06:34 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Eurasian Economic Union Pakistan FTA, EAEU, Pakistan, free trade agreement, trade talks, economy | hashtags: #EAEU #Pakistan #FreeTrade #Economy #TradeTalks
+- Scheduled: Wed 23 Dec, 01:12 PM PKT
 - Caption:
 ```
-Taylor Swift’s Eras Tour choreographer has publicly addressed and dismissed ongoing internet speculation regarding the pop superstar's alleged pregnancy.
+Pakistan and the Eurasian Economic Union are gearing up to initiate formal negotiations aimed at finalising a comprehensive free trade agreement.
 
-The choreographer for Taylor Swift's record-breaking Eras Tour has broken his silence regarding rampant pregnancy rumours surrounding the singer. Addressing ongoing online speculation, the dancer firmly dismissed the unverified claims circulating on social media platforms.
+The Eurasian Economic Union is scheduled to begin formal talks with Pakistan regarding the finalisation of a bilateral free trade agreement, aiming to strengthen regional economic cooperation.
 
-ٹیلر سوئفٹ کے ایراز ٹور کے کوریوگرافر نے گلوکارہ کے حاملہ ہونے کے بارے میں گردش کرنے والی افواہوں پر لب کشائی کرتے ہوئے سوشل میڈیا پر چلنے والی تمام بے بنیاد قیاس آرائیوں کی تردید کر دی ہے۔
+یوریشین اکنامک یونین نے پاکستان کے ساتھ دوطرفہ آزاد تجارتی معاہدے (ایف ٹی اے) کو حتمی شکل دینے کے لیے باضابطہ مذاکرات شروع کرنے کا فیصلہ کیا ہے جس سے تجارتی تعلقات کو فروغ ملے گا۔
 
-First reported by The Express Tribune; also reported by Geo News.
+First reported by Dawn.
 
-#TaylorSwift #ErasTour #CelebrityNews #Swifties
+#EAEU #Pakistan #FreeTrade #Economy #TradeTalks
 ```
 
-### Isaksen Double Powers Lazio Past Inter to Win Italian Super Cup  [NORMAL]
-- Poster: لازیو نے انٹر میلان کو ہرا کر اطالوی سپر کپ جیت لیا / Lazio stun Inter Milan 2-1 to lift Italian Super Cup | category sports
-- Alternative headline: Lazio Stun Inter 2-1 to Clinch Italian Super Cup at San Siro
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053195/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final
-- Supporting coverage: Dawn Latest
-- Keywords: Lazio Italian Super Cup, Gustav Isaksen, Inter Milan, Italian Super Cup, San Siro, Christos Mandas | hashtags: #Lazio #Inter #Supercoppa #SerieA #Football
-- Scheduled: Wed 23 Dec, 06:44 AM PKT
-- Caption:
-```
-Gustav Isaksen scored a stunning brace as Lazio held off Inter Milan to secure a thrilling 2-1 Italian Super Cup final victory.
-
-Serie A leaders Lazio defeated Inter Milan 2-1 to claim the Italian Super Cup at San Siro. Gustav Isaksen struck twice, scoring in the 29th and 56th minutes, while goalkeeper Christos Mandas pulled off crucial saves to resist Inter's late attacking pressure.
-
-لازیو نے سنسنی خیز مقابلے کے بعد انٹر میلان کو ایک کے مقابلے میں دو گول سے شکست دے کر اطالوی سپر کپ جیت لیا۔ گستاو اساکسن نے شاندار دو گول داغ کر لازیو کی فتح میں اہم کردار ادا کیا۔
-
-First reported by Dawn Latest.
-
-#Lazio #Inter #Supercoppa #SerieA #Football
-```
-
-### Karachi Rapidly Emerges as Major Global Drug Transit Hub, Report Warns  [NORMAL]
-- Poster: کراچی منشیات کی بین الاقوامی اسمگلنگ کا اہم مرکز بن گیا / Karachi emerges as major global drug transit hub | category crime
-- Alternative headline: Investigation Reveals Karachi's Alarming Growth as International Drug Smuggling Route
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1RuemFDWm9RTEE5ZmFuTG9ibVVueGs3MWd6SEFwSGxURExkekx0LXI0TXRhbVc5RXZLanV1VEN0cjVvMW5jd1FxZUNoanExLXNDMDBRUXFxRFk3bGcwZnRHeWJfaUlUem92RUhUeXJ0eFZrM2tBZ0ZFWGxrel9OR0M2UGE4d9IBjgFBVV95cUxOMnVrUk1sRTBsNm9iSE9UWUdkNGZpVnphYS1qMmJEVzNVelZzeWZmUjc1M0xMTmVXSGtfTjRQekI0VVdmTVVQdlNhbkNJNW9GdHZ0b0k4Z0hVRHEyMTMwcWJ0WmVOQkE1a2J2Z3dReElxcVRxV0RYMTBhOGFKZzJGRFFxYUxETGh4WldzTldn?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Karachi global drug transit hub, Karachi drug trafficking, narcotics smuggling, maritime smuggling, Karachi ports | hashtags: #Karachi #DrugSmuggling #LawEnforcement #PakistanNews
-- Scheduled: Wed 23 Dec, 06:54 AM PKT
-- Caption:
-```
-Karachi has increasingly transformed into a key transit hub for international narcotics trafficking networks, raising urgent security and law enforcement concerns.
-
-Pakistan's port city of Karachi has emerged as a significant global transit hub for illicit narcotics trafficking. Criminal syndicates are exploiting the metropolis's vast maritime trade routes, port infrastructure, and regional transport networks to smuggle contraband internationally.
-
-پاکستان کا سب سے بڑا ساحلی شہر کراچی بین الاقوامی سطح پر منشیات اسمگلنگ کا ایک بڑا ٹرانزٹ حب بن کر سامنے آیا ہے، جہاں جرائم پیشہ نیٹ ورک سمندری راستوں کا سہارا لے رہے ہیں۔
-
-First reported by The Express Tribune.
-
-#Karachi #DrugSmuggling #LawEnforcement #PakistanNews
-```
-
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -318,20 +344,29 @@ First reported by The Express Tribune.
 - [queued] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
-- [queued] normal | Live-action Legend of Zelda movie gets first trailer | Wed 23 Dec, 02:12 AM PKT
-- [queued] normal | Maradona's neurosurgeon gets 10 years as six medical staff convicted | Wed 23 Dec, 02:22 AM PKT
-- [queued] normal | AI agents seek jobs and contact philosophers about machine consciousne | Wed 23 Dec, 02:32 AM PKT
-- [queued] normal | Kuwait verifies bank records of 60,000 firms | Wed 23 Dec, 02:42 AM PKT
-- [queued] normal | Khloe Kardashian faces fresh backlash over partner's comments | Wed 23 Dec, 02:52 AM PKT
-- [queued] normal | Trump Sparks Backlash by Selling Red Cross HQ to His Own Foundation | Wed 23 Dec, 06:14 AM PKT
-- [queued] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
+- [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
 - [queued] normal | Taylor Swift's Tour Choreographer Directly Shuts Down Viral Pregnancy  | Wed 23 Dec, 06:34 AM PKT
 - [queued] normal | Isaksen Double Powers Lazio Past Inter to Win Italian Super Cup | Wed 23 Dec, 06:44 AM PKT
 - [queued] normal | Karachi Rapidly Emerges as Major Global Drug Transit Hub, Report Warns | Wed 23 Dec, 06:54 AM PKT
+- [queued] normal | PTI tells IHC it does not operate Imran's X account | Wed 23 Dec, 12:22 PM PKT
+- [queued] normal | Oil prices dip slightly after Trump rules out immediate Iran attack | Wed 23 Dec, 12:32 PM PKT
+- [queued] normal | Hollywood icon and Oscar-winning director Clint Eastwood dies at 96 | Wed 23 Dec, 12:42 PM PKT
+- [queued] normal | Karachi's expanding urban sprawl increasingly threatens sea turtle nes | Wed 23 Dec, 12:52 PM PKT
+- [queued] normal | Alibaba offers Pakistani exporters access to 50 million buyers | Wed 23 Dec, 01:02 PM PKT
+- [queued] normal | Eurasian Economic Union to begin talks with Pakistan on FTA | Wed 23 Dec, 01:12 PM PKT
 
 ## Publishing this run
-- Published 'PTI urges Salman Akram Raja to withdraw controversial remarks'.
+- Published 'Punjab Government Launches Comprehensive Industrial Mapping Survey to Profile Sector'.
 
 ## Gemini usage
-- Calls: 1 | prompt tokens: 6797 | output tokens: 3687
-- Errors: 0
+- Calls: 4 | prompt tokens: 8861 | output tokens: 3048
+- Errors: 3
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

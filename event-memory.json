@@ -303753,7 +303753,1464 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a239618789948e14e14308af",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T00:33:45+00:00",
+      "last_update": "2026-12-23T06:15:28+00:00",
+      "event": "Oil prices fall slightly after Trump says no Iran attack plan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attack",
+        "dawn",
+        "fall",
+        "iran",
+        "oil",
+        "plan",
+        "prices",
+        "says",
+        "slightly",
+        "trump"
+      ],
+      "source_excerpt": "Oil prices fall slightly after Trump says no Iran attack plan Dawn",
+      "sources": [
+        {
+          "name": "Sky News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTm8ySV9CX0xJSVpPRHByMm96WEJaazBTUzc0YjVKbk50OVhDYTZsd2EtOVA4ak8wTUM2QWNzcUw3VGlIYUsyYkJVMXcyWXRNdHJQV0pQOF95VGwwZVZYbEMzRk9jOWJjQUF6MnpjZEx6VWc5VlMwY3Vod25QclRFR0VHMi1leDlRcnR6Z3FwUHdHdW8ybzhXRFFqbWNjcGptT1pXd3pEcFBrRzcwMVFNQ1N1RWkxYzR3bU9KUEMtWUd4UQ?oc=5",
+          "published_at": "2026-12-23T00:33:45+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbW53VnJwQWpFaklaRmR5UFpISHZjMDVqc2ZvckRsWDhTQVd0am9tVDBJQ3RDZFo5NldQLVVPOTF2LW4tVW51VUlFTHQxR3g0QnR6M1JxcHlVNmZ6Y1JCUFZ6YlN5TkpfTWdWTWJDbGFWaFRyS0NHajZleU1JVVE1c2dFQjFpcElBQ0sxdg?oc=5",
+          "published_at": "2026-12-23T00:57:40+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5",
+          "published_at": "2026-12-23T04:17:50+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FUczJ5QTVMZGFScmg1MVB6dG9EdEgtTW1uVloteVcwSlNVQzZ2U0hWeXhqSU1OZkFJb28xYkZaWFdIVHlFZHd4NVF0alhzamVtcFhFVzJ6MTF5UEVXS0E5NlpRZkR2WGgya1dMeWhiVTRDRGtybFBoTk9KUXlfQnpCVTlGNkZkVVJtczR5MEVKeW5UVjBOM2t1MFN0VkpHNVh6dGhzUEcyOUtl0gGyAUFVX3lxTFA5T0hJcXJIZWoyWEY3NXotM0ZEbFRxUHVOaDZTMDBCRGpUX2RIZmVoMndENHE1eEpYemQ4VDZReUprWVYyc1QzN3NPdEp5M2U5eFRpUHM4WThUNTBHZjNMMVIyRXMzZENBY0Nmd0h6MlZUeDFuamJaUWV5WFRTREVTWkNqLUhJdHlueDJjNElvSTdVQXRBUDFfWlZmamR4TFhKT0p2eGM4SkduYzVZeUxkUUE?oc=5",
+          "published_at": "2026-12-23T04:42:27+00:00"
+        },
+        {
+          "name": "MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjItUS1OYVhjVW1oREhpT2FZQzdOZE9YNHhfZ2pfcW11OUVtQnNWc1V2SThzZkFQOFhjcXRUS0pLV210WFVBRjJSWm0zRUVBNzFGbGRTMUVUbDlPUTRnMWtOOUVNZ3lBSHowazhYRVJJR1Fmc2tRTzNhQ25KLXRwaUVURjVDUQ?oc=5",
+          "published_at": "2026-12-23T05:14:38+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEp5WHhuWmxoVDA3NHlZaC0ycU9uaENLV2pCeVJHVGM0N2RPbzFqVFVHbVBweUJhT0xZUHNpck16U0Q2U0lKSXNIc2s4QlI3SEJYWTBIbkJPWkpFOThBTnoyYjYtVFcycDdISng5RXY0aFVNSjlST2R2Q0FqQld3YU0wb1VWT3lZV2xuaVJoSWNCSDNscTdXN2U1dEVkaWE1aWFxYi1GaHFOcTF2N3U0ak84c9IBuwFBVV95cUxOWEpaSDdVRVY1bE83S3lFbjM4VnZGN3F1N2RoREJRYThRc1dMQk5mSHpuSjZYdE9Oc3NyQThQT0VaeE9MVG9hcjlVQkQ3OWV2RThHeW5GS2FFR1BYcG5XR3BUSjk3Q3g3NnY0R1NZUW9TZWxPak5RNEZFOVZrRkd6RW1mQk1fWmltUl9DQWRHcEJZdXZ6R1Joa0lRclRtbFFnbVU5ajlTODBHeG9RUDNNb1lXc1l1ZE12NlR3?oc=5",
+          "published_at": "2026-12-23T05:33:24+00:00"
+        },
+        {
+          "name": "Pajhwok Afghan News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWtab1lpenZTeFVYLTJnX0paVlU4b29WR1BqZ2NUMWMtYmp5T0V4SkxZNVhpYUV3V1MyenBWeDNfcUQ4Tm5HWU5JV185N3BhazJnRWRTdWJzTVpLakQybDFqdm9ONmVPN3lvQ1YwU2hOb3dFV0kzeTBnQ0pyNDRST2J5SlFab1BHdFhzLXRwREdrdw?oc=5",
+          "published_at": "2026-12-23T05:37:54+00:00"
+        },
+        {
+          "name": "The New Region",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BZUdjd1RLTHNvbXNrWTg5cW9WeXVkWGkweTJ3QUliZ1VmRW9sNHdHVTEzdGpMd21HOTBpd3p0TkI3SDVFVWVXeGFUTQ?oc=5",
+          "published_at": "2026-12-23T05:49:13+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+          "published_at": "2026-12-23T06:10:29+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T06:15:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOakJyN3lGOWNHSDJFT3UxNkNtSXl5bHUwd1ppd3pxaU9ONDQ4Um5ZaThpYVI3R3pjb1UxNWxPWG1jeHdXQW11TDlGdkRWY1VfWnBScWQ4dFdtM0xuQ3JxQTBIN2NyaUxMNEpRWF9NVGdXZVZsUk1sc05fR1NZSnpySG1XZ1dweWZOUV9xSDRQeTNTNGJocU90TEctRQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4ffd9fa6abccb5d17e832a6",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:34:14+00:00",
+      "last_update": "2026-12-23T05:33:06+00:00",
+      "event": "Hollywood mourns as film icon Clint Eastwood dies at 96",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clint",
+        "dies",
+        "eastwood",
+        "film",
+        "hollywood",
+        "icon",
+        "mourns"
+      ],
+      "source_excerpt": "Hollywood mourns as film icon Clint Eastwood dies at 96",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+          "published_at": "2026-12-23T04:34:14+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96",
+          "published_at": "2026-12-23T05:23:39+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUaFl3bUh3M2dVTlhPT2IwUGd4TTFHOHBsSHdPb19Ra3dWcE1Ld080Mmg0RnpVdXI5TWhQa0d6RDBCSmRhZnVFMWlJbHBndjJZNGg4cXhZUFhQQVRpbWFTNmM1em9Pcm5nNWxwa3UtQ3doeW1iZS1Vd0tYYnlnQ0E?oc=5",
+          "published_at": "2026-12-23T05:31:40+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+          "published_at": "2026-12-23T05:32:08+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/hollywood-veteran-actor-and-director-clint-eastwood-dies-at-96/",
+          "published_at": "2026-12-23T05:33:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96",
+        "publisher_url": "https://arynews.tv/hollywood-mourns-as-film-icon-clint-eastwood-dies-at-96",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f511a88b72951d075f62511f",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:33:35+00:00",
+      "last_update": "2026-12-23T05:47:42+00:00",
+      "event": "Karachi's expanding urban sprawl threatens sea turtle nests",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "expanding",
+        "karachi",
+        "nests",
+        "sea",
+        "sprawl",
+        "threatens",
+        "turtle",
+        "urban"
+      ],
+      "source_excerpt": "Karachi's expanding urban sprawl threatens sea turtle nests Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5",
+          "published_at": "2026-12-23T05:33:35+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053220/karachis-expanding-urban-sprawl-threatens-sea-turtle-nests",
+          "published_at": "2026-12-23T05:35:16+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696213-pakistans-expanding-urban-sprawl-threatens-sea-turtle-nests",
+          "published_at": "2026-12-23T05:47:42+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHJyOHB3aDdUZWtZcXNfLUk4dkotUWxwUmM3RGpSc1NIMTRLSnRoT1g0amgtZnVVMGVEaHZFRnIzaTdCN3pxVTBBbFhWZWVzdUxiZzlIRzF0QXRIUGpaVEJBSWtEekRlVVhDd1Fka3Q0SnpUSXJ5UWNDdHZkQW5zYVN2U2VJWUhCanNOc2dIVEtkZ1prTEk4?oc=5",
+          "published_at": "2026-12-23T05:47:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJUYUNXem01cFl3LWdVc3NpbGxaMHBicmRwandzb29qdUxIa2s5bGxIMHNnaEJtQ0VwSi1nV3BNMlZ1Um1vN21LT3RsQkNPcjBqZFM5X0x3TEVIYXVBMGZZT0g2SkpBanNCVGVJcDhEMjd4bDVrc0Y3LWphb0VSbGhnRUpZMGZBdGpJSE9hLW9mY3gxa3Uw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ee8dbd023dc0a93f101db24",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:57:13+00:00",
+      "last_update": "2026-12-23T07:18:25+00:00",
+      "event": "Eurasian Economic Union to begin talks with Pakistan on finalising free trade agreement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agreement",
+        "begin",
+        "dawn",
+        "economic",
+        "eurasian",
+        "finalising",
+        "free",
+        "pakistan",
+        "talks",
+        "trade",
+        "union",
+        "with"
+      ],
+      "source_excerpt": "Eurasian Economic Union to begin talks with Pakistan on finalising free trade agreement Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5",
+          "published_at": "2026-12-23T06:57:13+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053224/eurasian-economic-union-to-begin-talks-with-pakistan-on-finalising-free-trade-agreement",
+          "published_at": "2026-12-23T07:18:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0FWakxnWWNmcmlNSm8yaEpZLVR0a3BYb2pqcG9iV3NpQXVzdFRGUG96RTZ4R09qeVk5VGd2S0hKME9IcG81cldrQ1M4SHczbUdwUHllaFJfNTBLNWhkY2tJLVNzQ2luQThpTk1JaUVDMEJRV0tNbHJDTUd6TDB4Mi1wZE9OZ3ExUzZBTHl5dkZiM19QcHA2TjVFMFpJUnViS1F0dDhGdVVjQmpsR3NjX05rWDlqMFpOTjc3aG9n?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d2322fd272044ce1275ad57",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:30:00+00:00",
+      "last_update": "2026-12-23T06:30:00+00:00",
+      "event": "Lahore cop arrested for making Naseebo Lal sing at police station",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "cop",
+        "for",
+        "lahore",
+        "lal",
+        "making",
+        "naseebo",
+        "police",
+        "sing",
+        "station"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053221/lahore-cop-arrested-for-making-naseebo-lal-sing-at-police-station",
+          "published_at": "2026-12-23T06:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053221/lahore-cop-arrested-for-making-naseebo-lal-sing-at-police-station",
+        "publisher_url": "https://www.dawn.com/news/2053221/lahore-cop-arrested-for-making-naseebo-lal-sing-at-police-station",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "751b814e102c7898078965aa",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:55:15+00:00",
+      "last_update": "2026-12-23T04:55:15+00:00",
+      "event": "Lahore Conservation Society says LDA approved Lahore Master Plan without sharing it with review body",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approved",
+        "body",
+        "conservation",
+        "lahore",
+        "lda",
+        "master",
+        "plan",
+        "review",
+        "says",
+        "sharing",
+        "society",
+        "with",
+        "without"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053215/lahore-conservation-society-says-lda-approved-lahore-master-plan-without-sharing-it-with-review-body",
+          "published_at": "2026-12-23T04:55:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053215/lahore-conservation-society-says-lda-approved-lahore-master-plan-without-sharing-it-with-review-body",
+        "publisher_url": "https://www.dawn.com/news/2053215/lahore-conservation-society-says-lda-approved-lahore-master-plan-without-sharing-it-with-review-body",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b45c0744f29685c4dd41b0a",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:21:45+00:00",
+      "last_update": "2026-12-23T05:57:23+00:00",
+      "event": "Intel secures major AI chip deals in China",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "chip",
+        "deals",
+        "intel",
+        "major",
+        "samaa",
+        "secures"
+      ],
+      "source_excerpt": "Intel secures major AI chip deals in China samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QXdxNkFxU1NxS0s1Ykd1RjBBWDlUOElQVEhVN1hoZXlNc0MydjNROVUwWmtzOGNpRFdmUUp5c2wzQ1RZNDV6X1hZajJmSzRaZUJPTElEOEtXYVVZTzZFZGxSR2RZbmEyNjBXV191Nk50c1hfM2s4cmdOeGRoWnM?oc=5",
+          "published_at": "2026-12-23T05:21:45+00:00"
+        },
+        {
+          "name": "PhoneWorld",
+          "url": "https://www.phoneworld.com.pk/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-faces-setbacks/",
+          "published_at": "2026-12-23T05:57:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QXdxNkFxU1NxS0s1Ykd1RjBBWDlUOElQVEhVN1hoZXlNc0MydjNROVUwWmtzOGNpRFdmUUp5c2wzQ1RZNDV6X1hZajJmSzRaZUJPTElEOEtXYVVZTzZFZGxSR2RZbmEyNjBXV191Nk50c1hfM2s4cmdOeGRoWnM?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fe0d1c34b0be5eb347b8c14d",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:52:36+00:00",
+      "last_update": "2026-12-23T07:12:46+00:00",
+      "event": "PTI tells IHC it does not operate Imran's X account",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "account",
+        "dawn",
+        "does",
+        "ihc",
+        "imran",
+        "not",
+        "operate",
+        "pti",
+        "tells"
+      ],
+      "source_excerpt": "PTI tells IHC it does not operate Imran's X account Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5",
+          "published_at": "2026-12-23T06:52:36+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053225/pti-tells-ihc-it-does-not-operate-imrans-x-account",
+          "published_at": "2026-12-23T07:12:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlTZm44bThXZ1BmQVkySmdlbTBxUFRRQkR2cU03WnpybTRqLWZLeVVKajV3dFN2aHFKMS1xbngtNW80enl0YUk5TmRTUUZ0d0VMdDZRcjdVbGhXMGIxalhiSDVfYTUxRV93OGhNV0Z3SUcyeldIQkhlYllrd2tpc0ZzVUNReE52R0RlZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e8623f81261bdd64abb04b1",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T07:06:45+00:00",
+      "last_update": "2026-12-23T07:18:55+00:00",
+      "event": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghanistan",
+        "camps",
+        "dawn",
+        "hideouts",
+        "pakistan",
+        "paktika",
+        "strikes",
+        "terrorist"
+      ],
+      "source_excerpt": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFZkY1BFY3BGSFR6UVVoU0R6cFhCYmNtMUF2VzZEbV9ici1rRjE2SmpQUXZrc3RuMUVXLVJXYWRaNWo4dkd3Y0NaTXB0aE9zLXNnazJPb21TaXFWSkpZZ3dDUGhydE9XYXJndU4xbWFQZGFjQy1WMjZVUXc1MEhXSnhpR2RZbGU4ck9WYzV3OTBJM2lkbWhXbG5IbEkzUTBD?oc=5",
+          "published_at": "2026-12-23T07:06:45+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+          "published_at": "2026-12-23T07:18:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFZkY1BFY3BGSFR6UVVoU0R6cFhCYmNtMUF2VzZEbV9ici1rRjE2SmpQUXZrc3RuMUVXLVJXYWRaNWo4dkd3Y0NaTXB0aE9zLXNnazJPb21TaXFWSkpZZ3dDUGhydE9XYXJndU4xbWFQZGFjQy1WMjZVUXc1MEhXSnhpR2RZbGU4ck9WYzV3OTBJM2lkbWhXbG5IbEkzUTBD?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a064522e84c5b7556aaf7ed1",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:36:37+00:00",
+      "last_update": "2026-12-23T06:36:37+00:00",
+      "event": "Sri Lanka, Pakistan to enhance cooperation to prevent cybercrime",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cooperation",
+        "cybercrime",
+        "dawn",
+        "enhance",
+        "lanka",
+        "pakistan",
+        "prevent",
+        "sri"
+      ],
+      "source_excerpt": "Sri Lanka, Pakistan to enhance cooperation to prevent cybercrime Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTNPTHZnTU8xMnlzVXJnbWNoMTdtUnRoakVvSzljYS1QSWlsSUFKZEE4Mkk0ZXhPTTlpbXhqQlJuRTAxbHhQZ1RmWFVtZlBEdkFWLS1iMHdhOXRfV3dKdERCNjduLUo4QkthQ0hka1UxTjB6Xy0zVnB0aUdGbG1MLWs3bWZ2RlVWRFh2cG8xTFplemZTRnE0bFJZWVQzQQ?oc=5",
+          "published_at": "2026-12-23T06:36:37+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053222/sri-lanka-pakistan-to-enhance-cooperation-to-prevent-cybercrime",
+          "published_at": "2026-12-23T06:36:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTNPTHZnTU8xMnlzVXJnbWNoMTdtUnRoakVvSzljYS1QSWlsSUFKZEE4Mkk0ZXhPTTlpbXhqQlJuRTAxbHhQZ1RmWFVtZlBEdkFWLS1iMHdhOXRfV3dKdERCNjduLUo4QkthQ0hka1UxTjB6Xy0zVnB0aUdGbG1MLWs3bWZ2RlVWRFh2cG8xTFplemZTRnE0bFJZWVQzQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "82a82576ae159183d14cb322",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:08:19+00:00",
+      "last_update": "2026-12-23T05:30:08+00:00",
+      "event": "Flour price reaches Rs4,100 per 20kg in KP",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "20kg",
+        "across",
+        "and",
+        "bag",
+        "bazaar",
+        "capital",
+        "flour",
+        "for",
+        "government",
+        "have",
+        "increased",
+        "khyber",
+        "market",
+        "much",
+        "pakhtunkhwa",
+        "per",
+        "peshawar",
+        "price",
+        "prices",
+        "provincial",
+        "punjab",
+        "rampura",
+        "reaches",
+        "restrictions",
+        "rising",
+        "rs4",
+        "selling",
+        "sharply",
+        "speculation",
+        "the",
+        "traders",
+        "transportation",
+        "wheat",
+        "with"
+      ],
+      "source_excerpt": "PESHAWAR: The Punjab government’s restrictions on the transportation of wheat and flour, rising wheat prices and market speculation have increased flour prices sharply across Khyber Pakhtunkhwa, with a 20kg bag selling for as much as Rs4,100 in the provincial capital. Traders at Rampura Bazaar, the",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053124/flour-price-reaches-rs4100-per-20kg-in-kp",
+          "published_at": "2026-12-23T05:08:19+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHh1cjZsRTduS1J3REROdkxrUzlQT19PTEtuX3BucmhUeW13bzIwUmJXajVwTTVJUUpxMUVqZk1LS3NPOUhVblZMVjBod1ZsU3pBVlNXNW9JUVNJbWljdkFMOFJqSTIyZ2VHTmg1ck5uNXBNSVI0RWNONWZ4YnRIT21DcUI3T1p2aFdFTEduOHFhZE41VzNRc3F3MFJyby1XTm5Rb2loNFlXYldEekVZWmozYnZPZmR1WVZKTXkxMnktRkx5dEFTX1RrcjB3QQ?oc=5",
+          "published_at": "2026-12-23T05:30:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053124/flour-price-reaches-rs4100-per-20kg-in-kp",
+        "publisher_url": "https://www.dawn.com/news/2053124/flour-price-reaches-rs4100-per-20kg-in-kp",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e12d583442e6afe11b9538d7",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:58:51+00:00",
+      "last_update": "2026-12-23T04:58:51+00:00",
+      "event": "After G-7, CDA targets encroachments in Islamabad’s posh sectors",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "and",
+        "authority",
+        "capital",
+        "carried",
+        "cda",
+        "cleared",
+        "development",
+        "encroachments",
+        "extra",
+        "fences",
+        "government",
+        "houses",
+        "islamabad",
+        "its",
+        "land",
+        "moved",
+        "officials",
+        "operation",
+        "outside",
+        "posh",
+        "razing",
+        "removing",
+        "rooms",
+        "said",
+        "sector",
+        "sectors",
+        "street",
+        "structures",
+        "targets",
+        "the",
+        "towards",
+        "unauthorised",
+        "would"
+      ],
+      "source_excerpt": "ISLAMABAD: After razing unauthorised extra rooms and structures outside government houses in Sector G-7, the Capital Development Authority (CDA) moved towards the F sectors. In Sector F-6, Street No 33, the CDA cleared its land after removing fences. CDA officials said the operation would be carried",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053110/after-g-7-cda-targets-encroachments-in-islamabads-posh-sectors",
+          "published_at": "2026-12-23T04:58:51+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFNReVk0cjBPd05RWFQ1dS1leXMxZUYxUWh2U3dSTG5OY051ZnNJRk1JWmVBR0RSaWM5bW5vSEN1NmQtUTRBMDV1TGx6bGJFUk40OEllUEZWS09GaHQ5VnJRVEVYZFp5clpCU0l3S2RLejV5a0dYOGx3QThaVm5rTjFqSnhXMlM1eThRcEhvOVRMWU9NN0FNNV85NmU?oc=5",
+          "published_at": "2026-12-23T04:58:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053110/after-g-7-cda-targets-encroachments-in-islamabads-posh-sectors",
+        "publisher_url": "https://www.dawn.com/news/2053110/after-g-7-cda-targets-encroachments-in-islamabads-posh-sectors",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4dc4263d6cd49221e89e5e1",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:04:26+00:00",
+      "last_update": "2026-12-23T06:41:43+00:00",
+      "event": "MC Stan places Bigg Boss trophy in toilet",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bigg",
+        "boss",
+        "places",
+        "samaa",
+        "stan",
+        "toilet",
+        "trophy"
+      ],
+      "source_excerpt": "MC Stan places Bigg Boss trophy in toilet samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIelIxMzhldnJaTXlEdmNtSnQ4QWVLZnZXUXA0UUhsZmlzUEFBX0k0bnc3VDlwLXNLeWo2WlJrSUJjenM1NEdMNmMtaHlCSTJiR3I3TUk3RFk4RVMwemRwa096Z3NLS05qUGxtckJIanFHbHlpNUFGRnZ5ZnNKUQ?oc=5",
+          "published_at": "2026-12-23T06:04:26+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mc-stan-puts-bigg-boss-16-trophy-inside-toilet-after-salman-khans-remark",
+          "published_at": "2026-12-23T06:41:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIelIxMzhldnJaTXlEdmNtSnQ4QWVLZnZXUXA0UUhsZmlzUEFBX0k0bnc3VDlwLXNLeWo2WlJrSUJjenM1NEdMNmMtaHlCSTJiR3I3TUk3RFk4RVMwemRwa096Z3NLS05qUGxtckJIanFHbHlpNUFGRnZ5ZnNKUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0aa2480bf1b375f1da8e5675",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:05:01+00:00",
+      "last_update": "2026-12-23T06:35:40+00:00",
+      "event": "Maradona medical team convicted over football icon’s death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "convicted",
+        "death",
+        "football",
+        "icon",
+        "maradona",
+        "medical",
+        "over",
+        "team"
+      ],
+      "source_excerpt": "Maradona medical team convicted over football icon’s death",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/diego-maradona-medical-team-convicted-over-football-icons-death",
+          "published_at": "2026-12-23T05:05:01+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckRBSUlRQV9wdGh5Y2hQdG9DSXA2THloQnItSE5IUjdIamI3NC14WDBFa0RrVlo2cjFtekpyUkFSOWJTQS16SlVpaFFNZjlpWnh2MkJNYkV4cTY2bm85cmttd3pYOFlVbEx0Qjg2MTNOMk5NNDNRVFFlYXI2Qkw4d3NzQXM2aE9tU0t1Rl9VaUR0ZjFYMHgw?oc=5",
+          "published_at": "2026-12-23T06:35:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/diego-maradona-medical-team-convicted-over-football-icons-death",
+        "publisher_url": "https://arynews.tv/diego-maradona-medical-team-convicted-over-football-icons-death",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "002e6f8147b7c3014982162f",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:22:51+00:00",
+      "last_update": "2026-12-23T07:12:05+00:00",
+      "event": "US military says it struck vessel in Caribbean, killing two",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "caribbean",
+        "killing",
+        "military",
+        "samaa",
+        "says",
+        "struck",
+        "two",
+        "vessel"
+      ],
+      "source_excerpt": "US military says it struck vessel in Caribbean, killing two samaa tv",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEYwSDVQM2c1NDNFaWtFV2V0dWZoSG5wMkl4LXdqQm5tQmNEaXh0Z3ZNWHJZT05haFNXNWdKazdSZGVDbWh3dEpBZjBmRG9qdU9jMFVQcG1YYnNQbzdnZ1kxaFhEVkxDTVBQSWxMYWJndGY1TzQxd3RpQXVLaWpHaXZfY0RlaVFsVDZ1M2tDYzlIYjlIN0tjREpHbk5YRmPSAVZBVV95cUxOcHI3OXR6MXhGal8xVDN2OGM1c1ZOZGtIY0dzOUJjQi1nQnZuc3Z0enlWWXJhdVp6a2FWaFRpOGRLY3hQclotWnJTN3VrQUtNQjcyRGZpZw?oc=5",
+          "published_at": "2026-12-23T06:22:51+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclM2bTktdFEtN0xiVmlzYWllWlc3SlZHcXVtTUdncTdkMmczTmVNNUR5aVJIdk9jM0VjemxxOE5RNE5sbWVobGhRWnRlWVMyTTdKQjBDVHM0NHJyU2ZaTk1hUzF4bjBlbVYwRy16NnNxQWFrYV8zVnJZQ0FSQk04MmNPN2h4UThSQ1hKV3RQNEh2NFRy?oc=5",
+          "published_at": "2026-12-23T07:12:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclM2bTktdFEtN0xiVmlzYWllWlc3SlZHcXVtTUdncTdkMmczTmVNNUR5aVJIdk9jM0VjemxxOE5RNE5sbWVobGhRWnRlWVMyTTdKQjBDVHM0NHJyU2ZaTk1hUzF4bjBlbVYwRy16NnNxQWFrYV8zVnJZQ0FSQk04MmNPN2h4UThSQ1hKV3RQNEh2NFRy?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b366f2cbbdd9ed370cb8160",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:02:23+00:00",
+      "last_update": "2026-12-23T05:02:23+00:00",
+      "event": "KP hospitals unable to pay enhanced stipend to house officers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "enhanced",
+        "hospitals",
+        "house",
+        "officers",
+        "pay",
+        "stipend",
+        "unable"
+      ],
+      "source_excerpt": "KP hospitals unable to pay enhanced stipend to house officers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1NyT1VxUkZBUjAycGZSQUhNakRFeFpQZ2p5TU9MZDFLenVRLWlvcmo1NmItZ2JVZVQ5eDAyTVR6LTlDYTNYTmhUM0sybFNXTUZYc3J4QTkzUDRsWDNlTE94dGw0SElfX1BuVng1V0kyR1RPd2FyaF9XaFR2WVRhdjBLVkxwYThOWExoTWZ2dDZlM3drODdrUGQ3OA?oc=5",
+          "published_at": "2026-12-23T05:02:23+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053121/kp-hospitals-unable-to-pay-enhanced-stipend-to-house-officers",
+          "published_at": "2026-12-23T05:02:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1NyT1VxUkZBUjAycGZSQUhNakRFeFpQZ2p5TU9MZDFLenVRLWlvcmo1NmItZ2JVZVQ5eDAyTVR6LTlDYTNYTmhUM0sybFNXTUZYc3J4QTkzUDRsWDNlTE94dGw0SElfX1BuVng1V0kyR1RPd2FyaF9XaFR2WVRhdjBLVkxwYThOWExoTWZ2dDZlM3drODdrUGQ3OA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "873b5d2dccb18a5037f860c6",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:59:27+00:00",
+      "last_update": "2026-12-23T06:59:27+00:00",
+      "event": "Putin announces zero-tariff free trade deal plan with Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "deal",
+        "free",
+        "pakistan",
+        "plan",
+        "putin",
+        "samaa",
+        "tariff",
+        "trade",
+        "with",
+        "zero"
+      ],
+      "source_excerpt": "Putin announces zero-tariff free trade deal plan with Pakistan samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVZkQnh4TzlETXF5a0VieGxQSS1yMVItU3NKVzVLcGtSbThlbWpCU0F0cWlxc2VxcVFOSjBET3phOHRHeW1FbFBEMGxHbERQTVBhaEJQdjY4V29UZkROZVhLQVF1dFNPS2QxaGstTmZwQzVtME1KazlGV3hyUkIzXzh5VW5pTFRDWDFFbU55ZzlkRHlIRkZnZTZR?oc=5",
+          "published_at": "2026-12-23T06:59:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVZkQnh4TzlETXF5a0VieGxQSS1yMVItU3NKVzVLcGtSbThlbWpCU0F0cWlxc2VxcVFOSjBET3phOHRHeW1FbFBEMGxHbERQTVBhaEJQdjY4V29UZkROZVhLQVF1dFNPS2QxaGstTmZwQzVtME1KazlGV3hyUkIzXzh5VW5pTFRDWDFFbU55ZzlkRHlIRkZnZTZR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4191444eee657e2921172787",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:23:22+00:00",
+      "last_update": "2026-12-23T06:23:22+00:00",
+      "event": "Pakistan, Russia deepen security and economic ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addres",
+        "agencies",
+        "agreement",
+        "albert",
+        "ambassador",
+        "and",
+        "between",
+        "combat",
+        "cooperation",
+        "crime",
+        "deepen",
+        "economic",
+        "emergency",
+        "enforcement",
+        "have",
+        "intergovernmental",
+        "islamabad",
+        "khorev",
+        "law",
+        "memorandums",
+        "new",
+        "pakistan",
+        "readmission",
+        "response",
+        "russia",
+        "russian",
+        "said",
+        "security",
+        "signing",
+        "stepped",
+        "their",
+        "ties",
+        "transnational",
+        "tuesday",
+        "understanding"
+      ],
+      "source_excerpt": "ISLAMABAD: Russia and Pakistan have stepped up cooperation between their law enforcement and emergency response agencies, signing an intergovernmental readmission agreement and new memorandums of understanding to combat transnational crime, Russian Ambassador Albert P. Khorev said on Tuesday. Addres",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053155/pakistan-russia-deepen-security-and-economic-ties",
+          "published_at": "2026-12-23T06:23:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053155/pakistan-russia-deepen-security-and-economic-ties",
+        "publisher_url": "https://www.dawn.com/news/2053155/pakistan-russia-deepen-security-and-economic-ties",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23177ee1980750d80093c461",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:52:00+00:00",
+      "last_update": "2026-12-23T06:52:00+00:00",
+      "event": "JUI-F leader Maulana Ghafoor Haideri detained under MPO in Islamabad: police sources",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abdul",
+        "about",
+        "addresses",
+        "denies",
+        "describes",
+        "detained",
+        "detention",
+        "facebook",
+        "gathering",
+        "general",
+        "ghafoor",
+        "haideri",
+        "haiderijui",
+        "illegal",
+        "informs",
+        "islamabad",
+        "jui",
+        "lawmaker",
+        "leader",
+        "maulana",
+        "mpo",
+        "photo",
+        "police",
+        "reported",
+        "secretary",
+        "sources",
+        "speaker",
+        "this",
+        "undated",
+        "under"
+      ],
+      "source_excerpt": "JUI-F leader Maulana Abdul Ghafoor Haideri addresses a gathering in this undated photo. — Facebook/Maulana Abdul Ghafoor HaideriJUI-F informs NA speaker about Haideri's reported detention.Lawmaker describes Haideri's reported detention as illegal.NA speaker denies JUI-F secretary general...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696217-jui-f-leader-maulana-ghafoor-haideri-detained-in-islamabad-under-mpo-police-sources",
+          "published_at": "2026-12-23T06:52:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTQwZjFoOF9FTUJfT21HUTNzRmJhRFdXOGNJYVJlaFhuV1Z3S0h4eUNlQkdnLUZHaE1PaWRqRzhFaXFPYWlrS1NHWEFqVGc3aXJtQmExTEVTSXVidERDdk51ZEozejFaVFJXUXlBRDc1a3ZlU3lyTDVFeXowbERKVThweDA0bnJrVV9sMlNnM25Rc3JQMWpnSktTcjRZVC1ocmR3elJPRnhEc1ZJV1FJWFpick1ORkk?oc=5",
+          "published_at": "2026-12-23T06:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696217-jui-f-leader-maulana-ghafoor-haideri-detained-in-islamabad-under-mpo-police-sources",
+        "publisher_url": "https://www.geo.tv/latest/696217-jui-f-leader-maulana-ghafoor-haideri-detained-in-islamabad-under-mpo-police-sources",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9e84e14384765d3d42e2037b",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:32:00+00:00",
+      "last_update": "2026-12-23T06:32:00+00:00",
+      "event": "Karachi police issue traffic plan for 13th Rajab procession",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "13th",
+        "ali",
+        "anniversary",
+        "birth",
+        "file",
+        "for",
+        "have",
+        "hazrat",
+        "inp",
+        "issue",
+        "issued",
+        "jinnah",
+        "karachi",
+        "main",
+        "management",
+        "marking",
+        "participants",
+        "pass",
+        "place",
+        "plan",
+        "police",
+        "procession",
+        "rajab",
+        "road",
+        "scheduled",
+        "take",
+        "the",
+        "through",
+        "traffic",
+        "wednesday",
+        "youm"
+      ],
+      "source_excerpt": "Participants in the main Youm-e-Ali procession pass through MA Jinnah Road in Karachi. — INP/File The Karachi traffic police have issued a traffic management plan for a procession marking the birth anniversary of Hazrat Ali , scheduled to take place on Wednesday...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696209-karachi-police-issue-traffic-plan-for-13th-rajab-procession",
+          "published_at": "2026-12-23T06:32:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0laeTBmVVZibXh6bVFxNVRzZ09NNkQwcUZEblNKa3ZFVnZScERkcS1CM3ZmN1lqN1N3VXVIN3M0Njd0NEMwRmRSY01Tck92UFI3bEdBQnFIanE4X3FsN011UVR4elRTQkpDMmFOOExqdnBYN1dOMWxVemVfamhTekRzYkJxOUpORTFtM3hFQm10YmpKSkow?oc=5",
+          "published_at": "2026-12-23T06:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696209-karachi-police-issue-traffic-plan-for-13th-rajab-procession",
+        "publisher_url": "https://www.geo.tv/latest/696209-karachi-police-issue-traffic-plan-for-13th-rajab-procession",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85fbe78b964b00e1936be27b",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:52:51+00:00",
+      "last_update": "2026-12-23T06:52:51+00:00",
+      "event": "Pakistan ‘collected’ Rs3.54 trillion in levies in two and half years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "collected",
+        "half",
+        "levies",
+        "pakistan",
+        "rs3",
+        "trillion",
+        "two",
+        "years"
+      ],
+      "source_excerpt": "Pakistan ‘collected’ Rs3.54 trillion in levies in two and half years",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-collected-rs3-54-trillion-in-levies-in-two-and-half-years",
+          "published_at": "2026-12-23T06:52:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-collected-rs3-54-trillion-in-levies-in-two-and-half-years",
+        "publisher_url": "https://arynews.tv/pakistan-collected-rs3-54-trillion-in-levies-in-two-and-half-years",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c8c39b0c6c735eed9e33e81c",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T06:31:42+00:00",
+      "last_update": "2026-12-23T06:31:42+00:00",
+      "event": "Punjab farmers reject Rs400/maund sugarcane price",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "farmers",
+        "maund",
+        "price",
+        "punjab",
+        "reject",
+        "rs400",
+        "sugarcane"
+      ],
+      "source_excerpt": "Punjab farmers reject Rs400/maund sugarcane price",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-farmers-reject-rs400-maund-sugarcane-price",
+          "published_at": "2026-12-23T06:31:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-farmers-reject-rs400-maund-sugarcane-price",
+        "publisher_url": "https://arynews.tv/punjab-farmers-reject-rs400-maund-sugarcane-price",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e32d6adc62e06fc2fb34f4e",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T05:10:15+00:00",
+      "last_update": "2026-12-23T05:10:15+00:00",
+      "event": "Rawalpindi sees significant decline in crime rate this year: police",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crime",
+        "decline",
+        "police",
+        "rate",
+        "rawalpindi",
+        "sees",
+        "significant",
+        "this",
+        "year"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053217/rawalpindi-sees-significant-decline-in-crime-rate-this-year-police",
+          "published_at": "2026-12-23T05:10:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053217/rawalpindi-sees-significant-decline-in-crime-rate-this-year-police",
+        "publisher_url": "https://www.dawn.com/news/2053217/rawalpindi-sees-significant-decline-in-crime-rate-this-year-police",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8049f30f8a03c05d57137361",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:56:08+00:00",
+      "last_update": "2026-12-23T04:56:08+00:00",
+      "event": "IMF says governance reforms offer biggest GDP gains for Pakistan",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biggest",
+        "for",
+        "gains",
+        "gdp",
+        "governance",
+        "imf",
+        "offer",
+        "pakistan",
+        "reforms",
+        "says"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
+          "published_at": "2026-12-23T04:56:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
+        "publisher_url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8b60f7dda2620b6d3b819e97",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:51:38+00:00",
+      "last_update": "2026-12-23T04:51:38+00:00",
+      "event": "Progress of barrage improvement project in Sindh termed significant",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "also",
+        "and",
+        "assessment",
+        "bank",
+        "barrage",
+        "barrages",
+        "been",
+        "being",
+        "exe",
+        "feasibility",
+        "full",
+        "funded",
+        "guddu",
+        "has",
+        "improvement",
+        "issued",
+        "kotri",
+        "modernisation",
+        "progress",
+        "project",
+        "rehabilitation",
+        "sbip",
+        "significant",
+        "sindh",
+        "statement",
+        "sukkur",
+        "swing",
+        "technical",
+        "termed",
+        "the",
+        "undertaken",
+        "while",
+        "world"
+      ],
+      "source_excerpt": "SUKKUR: The rehabilitation and modernisation of Sukkur and Guddu barrages is in full swing while technical feasibility assessment of Kotri Barrage has also been undertaken, according to a statement issued by the Sindh Barrage Improvement Project (SBIP). Funded by World Bank, the project is being exe",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053073/progress-of-barrage-improvement-project-in-sindh-termed-significant",
+          "published_at": "2026-12-23T04:51:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053073/progress-of-barrage-improvement-project-in-sindh-termed-significant",
+        "publisher_url": "https://www.dawn.com/news/2053073/progress-of-barrage-improvement-project-in-sindh-termed-significant",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56ec8b749b7937dcdebf3d84",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:49:34+00:00",
+      "last_update": "2026-12-23T04:49:34+00:00",
+      "event": "The chasm between Pakistan’s international rhetoric on climate, and its policy and practice",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "between",
+        "chasm",
+        "climate",
+        "international",
+        "its",
+        "pakistan",
+        "policy",
+        "practice",
+        "rhetoric",
+        "the"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053208/the-chasm-between-pakistans-international-rhetoric-on-climate-and-its-policy-and-practice",
+          "published_at": "2026-12-23T04:49:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053208/the-chasm-between-pakistans-international-rhetoric-on-climate-and-its-policy-and-practice",
+        "publisher_url": "https://www.dawn.com/news/2053208/the-chasm-between-pakistans-international-rhetoric-on-climate-and-its-policy-and-practice",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a17ad7ebd5be81f8ca42ea6",
+      "remembered_at": "2026-12-23T07:22:02.208496+00:00",
+      "event_date": "2026-12-23T04:48:37+00:00",
+      "last_update": "2026-12-23T04:48:37+00:00",
+      "event": "Sindh CM Murad approves Rs310m for restoring, maintaining RO plants in Tharparkar",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "amount",
+        "and",
+        "approved",
+        "approves",
+        "chief",
+        "described",
+        "desert",
+        "district",
+        "drinking",
+        "for",
+        "highly",
+        "insuf",
+        "karachi",
+        "maintaining",
+        "maintenance",
+        "million",
+        "minister",
+        "murad",
+        "osmosis",
+        "plants",
+        "rehabilitation",
+        "restoration",
+        "restoring",
+        "reverse",
+        "rs310",
+        "rs310m",
+        "safe",
+        "shah",
+        "sindh",
+        "strengthen",
+        "supply",
+        "syed",
+        "tharparkar",
+        "the",
+        "total",
+        "tuesday",
+        "was",
+        "water",
+        "which"
+      ],
+      "source_excerpt": "KARACHI: Chief Minister Syed Murad Ali Shah on Tuesday approved Rs310 million for the restoration, rehabilitation and maintenance of reverse osmosis (RO) plants in Tharparkar to strengthen supply of safe drinking water in the desert district. Of the total amount, which was described as “highly insuf",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053074/sindh-cm-murad-approves-rs310m-for-restoring-maintaining-ro-plants-in-tharparkar",
+          "published_at": "2026-12-23T04:48:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053074/sindh-cm-murad-approves-rs310m-for-restoring-maintaining-ro-plants-in-tharparkar",
+        "publisher_url": "https://www.dawn.com/news/2053074/sindh-cm-murad-approves-rs310m-for-restoring-maintaining-ro-plants-in-tharparkar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-23T01:14:30.551520+00:00"
+  "updated_at": "2026-12-23T07:22:02.208496+00:00"
 }
