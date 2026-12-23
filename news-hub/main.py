@@ -29,6 +29,7 @@ import editorial_quality as eq
 import editorial_policy as ep
 import youtube_promo as yt
 import social_promos as sp
+import reels as reel_desk
 from sources import SOURCES, TRUSTED_PUBLISHERS
 
 try:
@@ -2582,6 +2583,18 @@ def main():
     if DRY_RUN:  # draw posters for what was queued so they can be inspected
         for it in info["queued_now"]:
             make_poster(it, "dryrun")
+
+    # Reels are a separate hourly lane. They use only already-published news,
+    # so an editorially approved story is never held up by video rendering.
+    try:
+        reel_note = reel_desk.publish_due(
+            queue, state, t0, STATE_FILE, save_json, persist_publish_claim
+        )
+    except Exception as reel_error:
+        reel_note = f"Reel desk error (poster publishing unaffected): {str(reel_error)[:220]}"
+        USAGE["errors"].append(reel_note)
+    info["reels"] = reel_note
+    print("[reels] " + reel_note)
 
     info["youtube"] = youtube_info
     info["social"] = social_info
