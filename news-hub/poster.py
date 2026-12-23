@@ -672,7 +672,7 @@ def T7(c, flip, style):
     c.img=im; c.d=ImageDraw.Draw(c.img)
 
 
-TEMPLATES = [T7]
+TEMPLATES = [T5, T5, T5, T7]
 
 
 def render(headline_ur, headline_en, category, breaking, sources, handle, out_path, variant=0, tag=None,
@@ -680,11 +680,11 @@ def render(headline_ur, headline_en, category, breaking, sources, handle, out_pa
     """Render one fixed Adeel Raja navy newsroom poster. Content changes; visual identity stays locked."""
     icon_name, lab_ur, lab_en, acc = CATS.get(category, CATS["other"])
     c = Ctx()
-    # Locked Adeel Raja navy newsroom design is T7, the seventh template (zero-based index 6).
-    # Keep production on this master; never route through the older photo-led template.
-    t = 0
-    flip = 0
-    style = 0
+    # Premium editorial hero is the default. Cycle three restrained palette variants;
+    # reserve the broadcast treatment for every fourth post. All variants retain Adeel's portrait.
+    t = variant % 4
+    flip = (variant // 4) % 2
+    style = (variant // 4) % 3
     c.dark = t != 3
     c.acc = RED if breaking else acc
     if not c.dark:
