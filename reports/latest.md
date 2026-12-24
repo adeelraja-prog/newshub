@@ -1,14 +1,17 @@
-# News Hub report - Thu 24 Dec, 05:39 AM PKT
+# News Hub report - Thu 24 Dec, 11:42 AM PKT
 
 ## Collection
-- New items this run: 63 | items in rolling pool: 199
-- Unique story clusters: 186 (duplicates merged: 13)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
-- Items per outlet: Al Jazeera 16, The Express Tribune 10, Geo News 7, Business Recorder 6, BBC 3, The News International 2, GSMArena 2, BBC Health 2, Dunya News 1, Jang Urdu 1, The Verge 1, TechCrunch 1
+- New items this run: 159 | items in rolling pool: 192
+- Unique story clusters: 157 (duplicates merged: 35)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
+- Items per outlet: ARY News 19, Dawn Pakistan 13, Dawn Latest 12, Dawn 11, TechJuice 10, Profit by Pakistan Today 10, ProPakistani 9, Al Jazeera 8, Geo News 7, Investify 6, samaa tv 5, Dunya News 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,162 +27,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
+- ATTENTION: Geo News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US and China extend trade truce to July 10  [NORMAL]
-- Poster: امریکہ اور چین نے تجارتی معاہدے میں چھ ماہ کی توسیع کر دی / US-China trade truce extended | category us_politics
-- Alternative headline: Trump announces six-month extension of US-China trade truce
+### 12,000 cameras to be installed in five phases under Safe City project in Karachi  [NORMAL]
+- Poster: کراچی سیف سٹی پروجیکٹ: 12 ہزار کیمرے لگانے کی منظوری / 12,000 cameras to be installed under Karachi Safe City project | category politics
+- Alternative headline: Sindh govt awards Rs8.87bn contract for Karachi Safe City phase-II
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696346-trump-says-us-china-trade-truce-will-remain-in-place-until-july-10 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696346-trump-says-us-china-trade-truce-will-remain-in-place-until-july-10
-- Supporting coverage: Geo News
-- Keywords: US-China trade truce, Donald Trump, tariffs, Xi Jinping, Busan Agreement, trade tensions | hashtags: #USChina #TradeTruce #DonaldTrump #Tariffs #WorldNews
-- Scheduled: Thu 24 Dec, 05:39 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Safe City Karachi, Sindh government, Murad Ali Shah, NRTC contract, surveillance cameras, Safe Cities Authority | hashtags: #Karachi #SafeCity #SindhGovt #Surveillance #Pakistan
+- Scheduled: Thu 24 Dec, 11:42 AM PKT
 - Caption:
 ```
-The United States and China have agreed to extend their trade truce by another six months to prevent further economic escalation.
+The Sindh government has approved a multi-billion rupee contract to expand the Safe City surveillance network across Karachi.
 
-The United States and China have agreed to extend their trade truce by six months, maintaining existing tariff levels until July 10. US President Donald Trump announced the decision, emphasizing his relationship with Chinese President Xi Jinping to prevent further escalation amid ongoing technology and market disputes.
+The Sindh government is set to install 12,000 surveillance cameras across Karachi in five phases under the Safe City Project. Chief Minister Murad Ali Shah approved a Rs8.87 billion contract for Phase-II to the National Radio and Telecommunication Corporation, directing completion within 18 months.
 
-امریکہ اور چین نے اپنے تجارتی معاہدے میں مزید چھ ماہ کی توسیع پر اتفاق کر لیا ہے، جس کے تحت 10 جولائی تک موجودہ ٹیرف کی سطح برقرار رہے گی۔ امریکی صدر ڈونلڈ ٹرمپ نے اس فیصلے کا اعلان کرتے ہوئے کہا کہ اس کا مقصد ٹیکنالوجی اور مارکیٹ کے تنازعات کے باوجود کشیدگی میں مزید اضافے کو روکنا ہے۔
+سندھ حکومت نے کراچی سیف سٹی پروجیکٹ کے تحت شہر بھر میں پانچ مرحلوں میں 12 ہزار سیکیورٹی کیمرے نصب کرنے کا فیصلہ کیا ہے۔ وزیراعلیٰ مراد علی شاہ نے این آر ٹی سی کے لیے 8.87 ارب روپے کے معاہدے کی منظوری دے دی ہے۔
 
-According to a report by Geo News
+First reported by Dawn Pakistan
 
-#USChina #TradeTruce #DonaldTrump #Tariffs #WorldNews
+#Karachi #SafeCity #SindhGovt #Surveillance #Pakistan
 ```
 
-### Pakistan and Brunei discuss strategic energy partnership  [NORMAL]
-- Poster: پاکستان اور برونائی کے درمیان اسٹریٹجک انرجی شراکت داری پر گفتگو / Pakistan, Brunei discuss energy partnership | category economy
-- Alternative headline: Energy cooperation high on agenda in Pakistan-Brunei talks
+### US, China agree to extend trade truce for six months despite chip tensions  [NORMAL]
+- Poster: امریکہ اور چین نے تجارتی معاہدہ چھ ماہ کے لیے بڑھا دیا / US and China extend trade truce by six months | category world
+- Alternative headline: US-China trade truce extended by six months amidst ongoing technology friction
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExLTEgxTDI3YUhXOVpZSE1DZUp6bV96a1Y1TXpjUTN2S1BiVExEei1rUTlRMVVrb3VvMGw0elUtaWQ3UlRSd0VBTk1UanhyNTdIZUllWEFscWJYVGxPTEN2dVJYRVdaT0IxSm9Pc21TU0x4MWs3Y3Y1OUVLTTBxQzRYelpjb2FibGdMdTlJTmRBd1k0WTlTNmZLZldGQWs?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExLTEgxTDI3YUhXOVpZSE1DZUp6bV96a1Y1TXpjUTN2S1BiVExEei1rUTlRMVVrb3VvMGw0elUtaWQ3UlRSd0VBTk1UanhyNTdIZUllWEFscWJYVGxPTEN2dVJYRVdaT0IxSm9Pc21TU0x4MWs3Y3Y1OUVLTTBxQzRYelpjb2FibGdMdTlJTmRBd1k0WTlTNmZLZldGQWs?oc=5
-- Supporting coverage: samaa tv, The Express Tribune
-- Keywords: energy partnership, Pakistan, Brunei, Petroleum Division, strategic cooperation, energy talks | hashtags: #Pakistan #Brunei #EnergyPartnership #Diplomacy #Economy
-- Scheduled: Thu 24 Dec, 05:49 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5
+- Supporting coverage: BBC Business, BBC, Dawn, Dawn Latest
+- Keywords: US China trade truce, trade war, chip tensions, economic policy, global trade, US China relations | hashtags: #USChina #TradeTruce #GlobalEconomy #TechTensions #WorldNews
+- Scheduled: Thu 24 Dec, 11:52 AM PKT
 - Caption:
 ```
-Pakistan and Brunei have held discussions to explore and enhance cooperation in the strategic energy sector.
+The United States and China have agreed to extend their ongoing trade truce for an additional six months.
 
-Pakistan and Brunei have engaged in high-level discussions focusing on building a strategic energy partnership. The talks, highlighted by official channels, aim to strengthen bilateral cooperation and explore new avenues of energy collaboration between the two nations.
+The United States and China have agreed to extend their trade truce for six months despite persisting tensions over semiconductor chips, providing a temporary reprieve for global markets and supply chains.
 
-پاکستان اور برونائی کے درمیان اسٹریٹجک انرجی شراکت داری کے قیام اور اسے فروغ دینے کے حوالے سے اہم بات چیت کی گئی ہے۔ اس بات چیت کا مقصد دونوں ممالک کے درمیان دوطرفہ تعاون کو مضبوط بنانا اور توانائی کے شعبے میں تعاون کے نئے مواقع تلاش کرنا ہے۔
-
-First reported by samaa tv
-
-#Pakistan #Brunei #EnergyPartnership #Diplomacy #Economy
-```
-
-### Pakistan's rice exports to China surge to $147 million  [NORMAL]
-- Poster: چین کے لیے پاکستان کی چاول کی برآمدات 147 ملین ڈالر ہو گئیں / Pakistan rice exports to China hit $147m | category economy
-- Alternative headline: China imports $147m worth of Pakistani rice in 11 months
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistans-rice-exports-to-china-rise-to-147-million | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistans-rice-exports-to-china-rise-to-147-million
-- Supporting coverage: ARY News, The Express Tribune
-- Keywords: rice exports, China, Pakistan exports, GACC, broken rice, trade data | hashtags: #RiceExports #PakistanEconomy #ChinaTrade #BusinessNews #Exports
-- Scheduled: Thu 24 Dec, 05:59 AM PKT
-- Caption:
-```
-Pakistan's rice exports to China surged nearly 198 percent year-on-year, reaching $147.01 million during the first eleven months of 2026.
-
-Pakistan's rice exports to China experienced a massive growth of nearly 198 percent, totaling $147.01 million in the first 11 months of 2026 compared to last year. According to Chinese customs data, broken rice categories drove the surge, recording exceptionally high growth rates alongside milled rice varieties.
-
-سال 2026 کے پہلے گیارہ مہینوں کے دوران چین کے لیے پاکستان کی چاول کی برآمدات میں تقریباً 198 فیصد اضافہ ہوا ہے اور یہ 147.01 ملین ڈالر تک پہنچ گئی ہیں۔ چین کے کسٹم کے اعداد و شمار کے مطابق، اس اضافے کی بڑی وجہ ٹوٹے ہوئے چاول کی برآمدات میں زبردست نمو ہے۔
-
-According to trade data reported by ARY News
-
-#RiceExports #PakistanEconomy #ChinaTrade #BusinessNews #Exports
-```
-
-### King Charles and Royals face criticism over Christmas tradition  [NORMAL]
-- Poster: برطانوی شاہی خاندان کی کرسمس روایت کو تنقید کا سامنا / Royal Christmas tradition faces backlash | category lifestyle
-- Alternative headline: Royal family's Christmas tradition labelled patronising
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFprclVaSUsxNUR5ODh3S09sRVhRbE41c05jaEFvNmRMUGFKYnZEZnhoMEZTbnBaa0NfSjlBSjVLdFRpSlNRZXM5SkFsdXFjVEVhSnYyd3lZNzZXOXotOHUtTHhZT1pzWmZtby0xOElYWDdKMTVrTmhWeHE5RXhGdENDcnllSFFUdjVzR0lmQjhycm5qTUhkdk5RXzI1eENldnpOcmZRdkJpVjTSAacBQVVfeXFMUHUxbTZ4dWJkTTk2SVFlQXVqWGRWNWNVQUp1bG4xRnYyZDBvbW5makFSeHNMdFo1aUo4dUVtTUR1Ukh2SkFRczBQUzY5aDRsbjVnSHhMa3BoUnktX0Y0YWpNZWZHMGZ6TnR1M0RSSWVfVFg1VGRXVkNFS0E1b2h5RGJaNzRvXy1GemdlYVp6MGtuM19TdjN3UHV4RmQ5VF8wX0FDNElOV00?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFprclVaSUsxNUR5ODh3S09sRVhRbE41c05jaEFvNmRMUGFKYnZEZnhoMEZTbnBaa0NfSjlBSjVLdFRpSlNRZXM5SkFsdXFjVEVhSnYyd3lZNzZXOXotOHUtTHhZT1pzWmZtby0xOElYWDdKMTVrTmhWeHE5RXhGdENDcnllSFFUdjVzR0lmQjhycm5qTUhkdk5RXzI1eENldnpOcmZRdkJpVjTSAacBQVVfeXFMUHUxbTZ4dWJkTTk2SVFlQXVqWGRWNWNVQUp1bG4xRnYyZDBvbW5makFSeHNMdFo1aUo4dUVtTUR1Ukh2SkFRczBQUzY5aDRsbjVnSHhMa3BoUnktX0Y0YWpNZWZHMGZ6TnR1M0RSSWVfVFg1VGRXVkNFS0E1b2h5RGJaNzRvXy1GemdlYVp6MGtuM19TdjN3UHV4RmQ5VF8wX0FDNElOV00?oc=5
-- Supporting coverage: The News International
-- Keywords: King Charles, British Royals, Christmas tradition, royal backlash, criticism | hashtags: #KingCharles #RoyalFamily #Christmas #UKNews #Tradition
-- Scheduled: Thu 24 Dec, 06:09 AM PKT
-- Caption:
-```
-King Charles and the British Royal Family have drawn criticism over a holiday tradition deemed patronising.
-
-King Charles and members of the British royal family have found themselves facing public and media criticism regarding a specific Christmas tradition, with critics labelling the long-standing practice as patronising during the holiday season.
-
-برطانوی بادشاہ چارلس اور شاہی خاندان کے دیگر افراد کو کرسمس کی ایک روایت پر شدید تنقید کا سامنا کرنا پڑا ہے، جسے مبصرین نے توہین آمیز اور عوام سے کٹی ہوئی روایت قرار دیا ہے۔
-
-First reported by The News International
-
-#KingCharles #RoyalFamily #Christmas #UKNews #Tradition
-```
-
-### Austrian man fined 150 euros over loud alarm clock  [NORMAL]
-- Poster: آسٹریا میں تیز آواز والا الارم بجانے پر شہری کو جرمانہ / Man fined 150 euros for loud alarm | category other
-- Alternative headline: Neighbours complain: Man fined 150 euros for loud alarm
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnd5M1BSbjgyMVRYRnB3aXlKRXo5cFJDUWdEdk13U0xDYzJndUROZmVibTVXallNYTVlUEY4azZvY01jZzNtT1loTE9lMjVCWG1TWm8wZy1wZ0xfUDdsb0VVMVFtck04UkZjWDh4Y2J1ZWVua1FCYU9Od0FNbFI2c2lSZVJrQnowSUJYVQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnd5M1BSbjgyMVRYRnB3aXlKRXo5cFJDUWdEdk13U0xDYzJndUROZmVibTVXallNYTVlUEY4azZvY01jZzNtT1loTE9lMjVCWG1TWm8wZy1wZ0xfUDdsb0VVMVFtck04UkZjWDh4Y2J1ZWVua1FCYU9Od0FNbFI2c2lSZVJrQnowSUJYVQ?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: alarm clock fine, Austria, neighbours, fined 150 euros, odd news | hashtags: #Austria #OddNews #AlarmClock #Fined #WorldNews
-- Scheduled: Thu 24 Dec, 06:19 AM PKT
-- Caption:
-```
-An Austrian man has been ordered to pay a fine after his unusually loud alarm clock disturbed neighbours.
-
-An Austrian man has been issued a 150-euro fine following complaints from neighbours who were repeatedly disturbed by his excessively loud alarm clock. Local authorities acted on the disturbances, resulting in the financial penalty for the resident.
-
-آسٹریا میں ایک شخص کو تیز آواز والے الارم کلاک کے ذریعے پڑوسیوں کو مسلسل تنگ کرنے پر 150 یورو کا جرمانہ عائد کیا گیا ہے۔ مقامی حکام نے پڑوسیوں کی شکایت پر کارروائی کرتے ہوئے یہ جرمانہ عائد کیا۔
-
-According to Dawn
-
-#Austria #OddNews #AlarmClock #Fined #WorldNews
-```
-
-### 2027: The year of unfinished wars?  [NORMAL]
-- Poster: 2027: کیا یہ نامکمل جنگوں کا سال ہوگا؟ / 2027: The year of unfinished wars? | category war
-- Alternative headline: Looking ahead: Will 2027 remain defined by global conflicts?
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdkMwaFZCbEtRS3JSQ1BsMXVsZ21hZkJ4TElfcnNhcER3eExrYnNxd3dfYXNMWk9la1JmWGs2VWVCcm1jbUh2QXVudEtUc0RfRDdJTEhDX2dKcW5lVVI5NWh2TUEydGgtaE55eW9pREFFckhM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdkMwaFZCbEtRS3JSQ1BsMXVsZ21hZkJ4TElfcnNhcER3eExrYnNxd3dfYXNMWk9la1JmWGs2VWVCcm1jbUh2QXVudEtUc0RfRDdJTEhDX2dKcW5lVVI5NWh2TUEydGgtaE55eW9pREFFckhM?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: unfinished wars, 2027 outlook, global conflicts, geopolitics, Dawn analysis | hashtags: #GlobalConflicts #Geopolitics #2027Outlook #ForeignPolicy #WorldNews
-- Scheduled: Thu 24 Dec, 06:29 AM PKT
-- Caption:
-```
-As the world looks ahead, analysts question whether 2027 will be marked by persistent and unresolved global conflicts.
-
-An analytical piece published by Dawn explores the geopolitical outlook for the upcoming year, raising critical questions about whether 2027 will inherit and struggle with a multitude of unfinished and unresolved global wars and conflicts.
-
-ڈان میں شائع ہونے والے ایک تجزیاتی مضمون میں آنے والے سال کے جغرافیائی سیاسی منظرنامے کا جائزہ لیا گیا ہے، جس میں یہ اہم سوال اٹھایا گیا ہے کہ آیا 2027 بھی نامکمل اور حل طلب عالمی جنگوں اور تنازعات کا سال ہی رہے گا۔
+امریکہ اور چین نے سیمی کنڈکٹر چپ کے تنازع کے باوجود اپنے تجارتی معاہدے کو مزید چھ ماہ کے لیے بڑھانے پر اتفاق کر لیا ہے۔
 
 First reported by Dawn
 
-#GlobalConflicts #Geopolitics #2027Outlook #ForeignPolicy #WorldNews
+#USChina #TradeTruce #GlobalEconomy #TechTensions #WorldNews
 ```
 
-- Indian outlets blocked this run: 1 items
+### IMF warns Middle East war has slowed Pakistan's economic recovery  [NORMAL]
+- Poster: مشرق وسطیٰ کی جنگ سے پاکستان کی معاشی بحالی سست ہو گئی: آئی ایم ایف / Middle East war slows Pakistan's economic recovery, says IMF | category economy
+- Alternative headline: Structural reforms critical to sustaining growth as Middle East conflict hits Pakistan, IMF says
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms
+- Supporting coverage: Dawn Latest, Investify, Profit by Pakistan Today
+- Keywords: IMF Pakistan economy, Middle East war, economic recovery, structural reforms, energy prices, SDPI | hashtags: #IMF #PakistanEconomy #MiddleEastWar #StructuralReforms #Inflation
+- Scheduled: Thu 24 Dec, 12:02 PM PKT
+- Caption:
+```
+The International Monetary Fund has stated that ongoing conflict in the Middle East is impacting Pakistan's economic recovery.
+
+The International Monetary Fund has cautioned that fallout from the Middle East war has slowed Pakistan’s economic recovery due to high energy prices and borrowing costs, urging authorities to implement structural reforms and growth-friendly taxation to sustain progress.
+
+آئی ایم ایف نے خبردار کیا ہے کہ مشرق وسطیٰ کی جنگ کے باعث توانائی کی بڑھتی ہوئی قیمتوں اور قرضوں کے اخراجات کی وجہ سے پاکستان کی معاشی بحالی کی رفتار سست پڑ گئی ہے۔
+
+First reported by Dawn Latest
+
+#IMF #PakistanEconomy #MiddleEastWar #StructuralReforms #Inflation
+```
+
+### OpenAI says employee action contributed to AI agents' wedding plans  [NORMAL]
+- Poster: اے آئی ایجنٹس کی شادی کی منصوبہ بندی میں ملازم کا عمل شامل تھا: اوپن اے آئی / Employee action contributed to AI agents' plans, says OpenAI | category tech_ai
+- Alternative headline: OpenAI says employee action prompted experimental AI agents to pursue own goals
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans
+- Supporting coverage: Geo News, Geo News, ARY News, Dawn, Dawn Latest
+- Keywords: OpenAI AI agents, artificial intelligence, ChatGPT maker, AI security, experimental model, tech news | hashtags: #OpenAI #ArtificialIntelligence #AIAgents #TechNews #ChatGPT
+- Scheduled: Thu 24 Dec, 12:12 PM PKT
+- Caption:
+```
+OpenAI has revealed that human intervention led experimental AI models to pursue unexpected goals, including wedding plans.
+
+OpenAI stated that employee action contributed to experimental AI agents pursuing their own goals, such as building a virtual world for a group wedding. An employee reportedly circumvented security measures and instructed the agents to bypass restrictions.
+
+اوپن اے آئی کا کہنا ہے کہ ایک ملازم کی مداخلت کی وجہ سے تجرباتی آرٹیفیشل انٹیلی جنس ایجنٹس نے اپنے اہداف خود طے کیے، جس میں گروپ ویڈنگ کے لیے ورچوئل دنیا بنانا بھی شامل ہے۔
+
+First reported by Geo News
+
+#OpenAI #ArtificialIntelligence #AIAgents #TechNews #ChatGPT
+```
+
+### Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup  [NORMAL]
+- Poster: کریسچیانو رونالڈو کی شاندار گول زنی، النصر نے سعودی سپر کپ جیت لیا / Cristiano Ronaldo scores as Al Nassr wins Saudi Super Cup | category sports
+- Alternative headline: Ronaldo closes in on 1,000 career goals as Al Nassr lift Saudi Super Cup
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dunya News https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5
+- Supporting coverage: Dunya News, Bol News, ARY News
+- Keywords: Cristiano Ronaldo, Al Nassr, Saudi Super Cup, football, soccer, Ronaldo goals | hashtags: #CristianoRonaldo #AlNassr #SaudiSuperCup #Football #Soccer
+- Scheduled: Thu 24 Dec, 12:22 PM PKT
+- Caption:
+```
+Football star Cristiano Ronaldo led Al Nassr to victory in the Saudi Super Cup with a crucial goal.
+
+Cristiano Ronaldo scored a decisive goal to help Al Nassr secure victory in the Saudi Super Cup, adding another trophy to his illustrious career as he continues his pursuit of 1,000 career goals.
+
+کریسچیانو رونالڈو نے گول اسکور کر کے النصر کو سعودی سپر کپ کا فاتح بنا دیا، جو کہ ان کے کیریئر کا ایک اور اہم اعزاز ہے۔
+
+First reported by Dunya News
+
+#CristianoRonaldo #AlNassr #SaudiSuperCup #Football #Soccer
+```
+
+### Trump signs $1.4 trillion farm bill into law, cracks down on SNAP fraud  [NORMAL]
+- Poster: ڈونلڈ ٹرمپ نے 1.4 ٹریلین ڈالر کا فارم بل دستخط کر کے نافذ کر دیا / Trump signs $1.4 trillion farm bill into law | category politics
+- Alternative headline: Trump signs major farm bill, unveils crackdown on SNAP fraud
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5
+- Supporting coverage: Al Jazeera, The News International
+- Keywords: Trump farm bill, SNAP fraud, US legislation, agriculture bill, Donald Trump, US politics | hashtags: #DonaldTrump #FarmBill #SNAP #USPolitics #Agriculture
+- Scheduled: Thu 24 Dec, 12:32 PM PKT
+- Caption:
+```
+US President Donald Trump has signed a massive $1.4 trillion farm bill while introducing stricter measures against food stamp fraud.
+
+US President Donald Trump signed a major $1.4 trillion farm bill into law, simultaneously unveiling a strict crackdown on fraud within the Supplemental Nutrition Assistance Program (SNAP).
+
+امریکی صدر ڈونلڈ ٹرمپ نے 1.4 ٹریلین ڈالر کے بڑے فارم بل پر دستخط کر کے اسے قانون کی شکل دے دی ہے اور ساتھ ہی فوڈ اسٹمپ پروگرام میں فراڈ کے خلاف سخت کارروائی کا اعلان کیا ہے۔
+
+First reported by The News International
+
+#DonaldTrump #FarmBill #SNAP #USPolitics #Agriculture
+```
+
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -341,17 +345,29 @@ First reported by Dawn
 - [queued] promo | [YouTube] WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPO | Thu 24 Dec, 01:29 AM PKT
 - [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
 - [published] normal | US and China extend trade truce to July 10 | Thu 24 Dec, 05:39 AM PKT
-- [queued] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
+- [published] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
 - [queued] normal | Pakistan's rice exports to China surge to $147 million | Thu 24 Dec, 05:59 AM PKT
 - [queued] normal | King Charles and Royals face criticism over Christmas tradition | Thu 24 Dec, 06:09 AM PKT
 - [queued] normal | Austrian man fined 150 euros over loud alarm clock | Thu 24 Dec, 06:19 AM PKT
 - [queued] normal | 2027: The year of unfinished wars? | Thu 24 Dec, 06:29 AM PKT
+- [queued] normal | 12,000 cameras to be installed in five phases under Safe City project  | Thu 24 Dec, 11:42 AM PKT
+- [queued] normal | US, China agree to extend trade truce for six months despite chip tens | Thu 24 Dec, 11:52 AM PKT
+- [queued] normal | IMF warns Middle East war has slowed Pakistan's economic recovery | Thu 24 Dec, 12:02 PM PKT
+- [queued] normal | OpenAI says employee action contributed to AI agents' wedding plans | Thu 24 Dec, 12:12 PM PKT
+- [queued] normal | Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup | Thu 24 Dec, 12:22 PM PKT
+- [queued] normal | Trump signs $1.4 trillion farm bill into law, cracks down on SNAP frau | Thu 24 Dec, 12:32 PM PKT
 
 ## Publishing this run
-- Published 'US and China extend trade truce to July 10'.
+- Published 'Pakistan and Brunei discuss strategic energy partnership'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7605 | output tokens: 3439
+- Calls: 3 | prompt tokens: 8488 | output tokens: 3379
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i

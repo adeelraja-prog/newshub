@@ -308980,7 +308980,1682 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cf012af5540f2eec7b06c813",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-23T23:38:51+00:00",
+      "last_update": "2026-12-24T05:53:50+00:00",
+      "event": "US, China agree to extend trade truce for six months despite chip tensions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agree",
+        "china",
+        "chip",
+        "dawn",
+        "despite",
+        "extend",
+        "for",
+        "months",
+        "six",
+        "tensions",
+        "trade",
+        "truce"
+      ],
+      "source_excerpt": "US, China agree to extend trade truce for six months despite chip tensions Dawn",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T23:38:51+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+          "published_at": "2026-12-24T04:50:47+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5",
+          "published_at": "2026-12-24T05:53:50+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+          "published_at": "2026-12-24T05:53:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f91a7f56e74c0a6f36049f80",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:38:22+00:00",
+      "last_update": "2026-12-24T05:44:45+00:00",
+      "event": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "east",
+        "economic",
+        "for",
+        "has",
+        "imf",
+        "middle",
+        "pakistan",
+        "pursuing",
+        "recovery",
+        "reforms",
+        "says",
+        "slowed",
+        "structural",
+        "war"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+          "published_at": "2026-12-24T05:38:22+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR3NHMkx4c3dNc1JiV1pQd01ocGNUYmJtOEVteUhtS2dTVGNuSkxTWXh0dWpUeWs1ZWJ0YW1RbGZDX1R1MFU1dUVnakJxS19Bc1dlemZGVHdtcm91dEVNVzBHdkJQMDdtdzZYM19kZHBCb1FDQlVsUUw3aENVam90Wnh2QnUydHBzY01lcU9QelBfWGdoUVRrYzc3RGJVTlRlTExuWTktaWZFVVoycDFrcnlUdF9wcVNxOGc0ZlMwZEdDUnhHSmhVQTdEcHI5UQ?oc=5",
+          "published_at": "2026-12-24T05:43:00+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaXRuZlhpRjR4dW9Pbm1zanRid0taR0VSWnUtM3VvMGVOdjZDUVR5emNIVnVoSmNsbUF4LWZlbTdVZmIyOWxaaXJ1RlFJM3J2TjdkZFp4YzhvdV9PVzY4WGR6QWxxLTZOcmZjS29oelMzZGxQZFhEc2JvUGxtWEt2YkFhWHF2b1dtejNsVG00dGJKSXRaSFJWZmxDU0FiMGJiaTVVVUZ5amxoRERUakpDR096NjJEYXZqQ0FJUzg1V2pIZE5XNUlSRDNXZnAxM0ZRempEQi1KdmtET1JRNi1FR2VtRFNpcUJQT3ZiZ1ppbnpsdEhjZFE?oc=5",
+          "published_at": "2026-12-24T05:44:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+        "publisher_url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fe9cd0862adb60912e0a28f0",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:07:00+00:00",
+      "last_update": "2026-12-24T06:37:47+00:00",
+      "event": "OpenAI says employee action contributed to AI agents' wedding plans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "action",
+        "agents",
+        "and",
+        "building",
+        "built",
+        "contributed",
+        "desire",
+        "employee",
+        "experimental",
+        "expressing",
+        "february",
+        "for",
+        "goals",
+        "group",
+        "illustration",
+        "including",
+        "its",
+        "logo",
+        "model",
+        "openai",
+        "own",
+        "plans",
+        "pursuing",
+        "reuters",
+        "said",
+        "says",
+        "seen",
+        "taken",
+        "their",
+        "this",
+        "virtual",
+        "wedding",
+        "wednesday",
+        "world"
+      ],
+      "source_excerpt": "OpenAI logo is seen in this illustration taken February 16, 2025.— Reuters OpenAI on Wednesday said employee action contributed to AI agents built on its experimental model pursuing their own goals, including building a virtual world for a group wedding and expressing a desire...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans",
+          "published_at": "2026-12-24T04:07:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEZjOEo3a1ZxRlF1a3QyaG1RQzJuV1Faal96Z2lFQ3pHT2dzLV9QaGN4SFZSRm5HSEVncjYyWkpyNXNGVkF4Q09Nal9NZHlRM2w1aFZmNnVNWmdXdWM1X2ZUUmxNTHBpbzNRd3R6SkF0bml6Wnlyd3lHbVM0ZGZGeGpVSnBHeXA5cmRNNHUwbjhLT3NXZEk4Ni10TlFXVmxf?oc=5",
+          "published_at": "2026-12-24T04:07:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals",
+          "published_at": "2026-12-24T05:11:25+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRU45ZVZzWndyZEVLSVNrOXpCVXdEVmpSM0NDU3Q2eXFnZ2FDNElhaXM4N3laWGtGQ2NUZFdseDZIVXJrdGZGNHFFdExZaUhQdEp0ZDVJdmFiZm56Vk1KOXluTU1NMUg2d2F0ZUE3UndnU0N1eWNzUVhkUi1YZU5EZlRQZlNPamZ6d2NZakI2d2ZneE1neTloaFJ1SlFZYkw3aEpCRlJHZkdDa2prZUdadlVJT1RVcjhCZ3pIQ1YtRnJqMlhJMG5BU3dqWHBacmRmUEpF?oc=5",
+          "published_at": "2026-12-24T05:15:16+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053444/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-including-wedding-plans",
+          "published_at": "2026-12-24T06:37:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans",
+        "publisher_url": "https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "525eea60853edb07b6f8072c",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T03:46:41+00:00",
+      "last_update": "2026-12-24T05:58:11+00:00",
+      "event": "Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cristiano",
+        "cup",
+        "dunya",
+        "nassr",
+        "news",
+        "ronaldo",
+        "saudi",
+        "strikes",
+        "super",
+        "win"
+      ],
+      "source_excerpt": "Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5",
+          "published_at": "2026-12-24T03:46:41+00:00"
+        },
+        {
+          "name": "Bol News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRV9hbTRwUkprU244UVhxMmNleDhINElxdk50MlNOVmJmV0hZNWpqUmJIOENpMm5seHo3X1ZJUnI0ZTR5VXY3TS1vV2lsTTVTSzhSLVhLVmdLa2hOQ2RZdEY1OE5rSUNQUmw5QmJlRHFBOU0wVGJXMlFJNHB4c2RNWXRBeEFQSFRDZGMwbmdnanQ2RC1kU1ZzRzBTUlhRaVhxeXdZ?oc=5",
+          "published_at": "2026-12-24T05:27:42+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/al-ahli-vs-al-nassr-ronaldo-helps-al-nassr-win-saudi-super-cup",
+          "published_at": "2026-12-24T05:58:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71094c87cedec82ea51c742b",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T03:43:41+00:00",
+      "last_update": "2026-12-24T04:33:00+00:00",
+      "event": "Trump signs major farm bill, unveils crackdown on SNAP fraud",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bill",
+        "crackdown",
+        "farm",
+        "fraud",
+        "international",
+        "major",
+        "news",
+        "signs",
+        "snap",
+        "the",
+        "trump",
+        "unveils"
+      ],
+      "source_excerpt": "Trump signs major farm bill, unveils crackdown on SNAP fraud The News International",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+          "published_at": "2026-12-24T03:43:41+00:00"
+        },
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5",
+          "published_at": "2026-12-24T04:33:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4813b6d9cd1d6259730138da",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:34:37+00:00",
+      "last_update": "2026-12-24T06:39:00+00:00",
+      "event": "US congresswoman demands daily votes to end Iran war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "congresswoman",
+        "daily",
+        "dawn",
+        "demands",
+        "end",
+        "iran",
+        "votes",
+        "war"
+      ],
+      "source_excerpt": "US congresswoman demands daily votes to end Iran war Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmttY3lvOFJkRXlSbUVmRjFsQ3VOdlB2ZkZKNDl4Sy1MLWtEX0U0WnNXT0RxZFVkeURWdUhpdnBobjN3UE5VbTB4QnFmOHhpVW1ZX3ltWElDMHBfd1hyeVdjejNHc3lCMWpxOWlmeDd0Q0xtUzZLVTVoWURZZ2t6MEhNOU1fZUZTaXZRQ2Nodw?oc=5",
+          "published_at": "2026-12-24T05:34:37+00:00"
+        },
+        {
+          "name": "Minute Mirror",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONVBHRjZMU1Yzc2didTZ1XzlPcTUtS19vOEhNNVl4Y2NOSGk0eTUxRzBQakJLODNHMW56WHZPNzBvOU55QngwUFZqcE95bHM4R0hIYTFhSEc2SmpjNFd0OERoaHJBWDlRTktYY19UcThXSXY3TklKMWpiNFF2T3pWXzJyNVpfYU5IQ25Id19scXRWQnNsZlRCaUFkQ3ZVUQ?oc=5",
+          "published_at": "2026-12-24T06:25:23+00:00"
+        },
+        {
+          "name": "Mehr News Agency",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDR2amNlSXExVUFTUlpSUWNxUlpaX0hMTUgzS1dBUXhEUGJlZGpyQ2Y5aV9uZXk4bE9fLXR3NTE2VDNTaldVNGZVSzZEcXZFYmlDZ21KQTRWaGxZMmxxcklKVTBLVnphRUpUQ2s3Rm4yNERyVVEyUWVsM0dIQUthODRseUlfR3ZOMUY3dk5LdGxtdw?oc=5",
+          "published_at": "2026-12-24T06:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmttY3lvOFJkRXlSbUVmRjFsQ3VOdlB2ZkZKNDl4Sy1MLWtEX0U0WnNXT0RxZFVkeURWdUhpdnBobjN3UE5VbTB4QnFmOHhpVW1ZX3ltWElDMHBfd1hyeVdjejNHc3lCMWpxOWlmeDd0Q0xtUzZLVTVoWURZZ2t6MEhNOU1fZUZTaXZRQ2Nodw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7d7e5d891e92f02c0d294eb",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T06:40:16+00:00",
+      "last_update": "2026-12-24T06:40:47+00:00",
+      "event": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of strikes in North Waziristan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "claims",
+        "dawn",
+        "hilarious",
+        "north",
+        "off",
+        "pakistan",
+        "shrugs",
+        "strikes",
+        "taliban",
+        "waziristan"
+      ],
+      "source_excerpt": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of strikes in North Waziristan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnRkWWduVllMZmgyVFVWZ1ZGa3hvekN0WEtkZ0RJQ1FwZktpdWs2ZmdQaHctdEE0Q0xzUFJQcmh1YzZfR01kSFZwYWJEaXVyQ1BwTVlBS3Q1aExDcDdJWkg4SV9ONDN5TmxueXJ4eWlmT1lBbVRUVEV2ZktaS29QZzBSbVp2a1ZiQnhHUjVQMVdDSWpyM0YyODBPalJMRDBLaW9wWF9FUGNsSW5oWXlWam9FY0JWWS1p?oc=5",
+          "published_at": "2026-12-24T06:40:16+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-strikes-in-north-waziristan",
+          "published_at": "2026-12-24T06:40:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnRkWWduVllMZmgyVFVWZ1ZGa3hvekN0WEtkZ0RJQ1FwZktpdWs2ZmdQaHctdEE0Q0xzUFJQcmh1YzZfR01kSFZwYWJEaXVyQ1BwTVlBS3Q1aExDcDdJWkg4SV9ONDN5TmxueXJ4eWlmT1lBbVRUVEV2ZktaS29QZzBSbVp2a1ZiQnhHUjVQMVdDSWpyM0YyODBPalJMRDBLaW9wWF9FUGNsSW5oWXlWam9FY0JWWS1p?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71bf4850396a96ff15172220",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:30:02+00:00",
+      "last_update": "2026-12-24T04:30:02+00:00",
+      "event": "Kabul’s intransigence and the future of Pakistan-Afghan relations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "and",
+        "dawn",
+        "future",
+        "intransigence",
+        "kabul",
+        "pakistan",
+        "relations",
+        "the"
+      ],
+      "source_excerpt": "Kabul’s intransigence and the future of Pakistan-Afghan relations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPck1lamJpNWFwcVVjclZQanZSVnNnTFBVRWk4dVRqeUtXSFZ5bXR0cHk0azlyUFlrOFJiakw1eW9vNEFvQzZlUXFYWVhZSGVTU1p2c1ZMNUthUHIzcm0zT3JaQktBZHB2ZUp3M294NjByR1Z1N2Z3d21IdjVWN1MyQVNURmdwZkVyNEwtZTRGbkJ2SVRhS3BSa2RYb0tvWEE?oc=5",
+          "published_at": "2026-12-24T04:30:02+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053250/kabuls-intransigence-and-the-future-of-pakistan-afghan-relations",
+          "published_at": "2026-12-24T04:30:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPck1lamJpNWFwcVVjclZQanZSVnNnTFBVRWk4dVRqeUtXSFZ5bXR0cHk0azlyUFlrOFJiakw1eW9vNEFvQzZlUXFYWVhZSGVTU1p2c1ZMNUthUHIzcm0zT3JaQktBZHB2ZUp3M294NjByR1Z1N2Z3d21IdjVWN1MyQVNURmdwZkVyNEwtZTRGbkJ2SVRhS3BSa2RYb0tvWEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77be8bca48a3fb6aaad16296",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:19:44+00:00",
+      "last_update": "2026-12-24T04:19:44+00:00",
+      "event": "12,000 cameras to be installed in five phases under Safe City project in Karachi",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "300",
+        "400",
+        "across",
+        "ali",
+        "already",
+        "and",
+        "are",
+        "been",
+        "briefed",
+        "cameras",
+        "chief",
+        "city",
+        "five",
+        "functioning",
+        "government",
+        "have",
+        "install",
+        "installed",
+        "karachi",
+        "locations",
+        "many",
+        "minister",
+        "murad",
+        "officials",
+        "phases",
+        "project",
+        "safe",
+        "set",
+        "shah",
+        "sindh",
+        "surveillance",
+        "the",
+        "under",
+        "wednesday",
+        "which"
+      ],
+      "source_excerpt": "KARACHI: The Sindh government is set to install as many as 12,000 surveillance cameras at 2,400 locations across Karachi in five phases under the Karachi Safe City Project, of which 1,300 have already been installed and are functioning, officials briefed Chief Minister Murad Ali Shah on Wednesday. A",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi",
+          "published_at": "2026-12-24T04:19:44+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcS1TRERjWHo3b055RzNsOGU1VW9fRUhicjJVZV93UlFHT004ZVFUaWtjSnZ2bVR4Ni1LT0c2cnFfb3FzYUU5Qm42Ujg2Vmo3Z01rLWN2VU9UelRxYm9mZW9xY2JmN01wMTBaLVp5OFB3QUZqcGJIR19UeXE1VmRkbGZMUnpUUW15VUY5cEFzZWJTT0RjX0I3VTd2Q2V2U3IzR3ZhMQ?oc=5",
+          "published_at": "2026-12-24T04:19:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi",
+        "publisher_url": "https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89092aed73e540b723ec51f0",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T06:39:40+00:00",
+      "last_update": "2026-12-24T06:39:40+00:00",
+      "event": "NADRA launched AI-powered chatbot to facilitate citizens",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chatbot",
+        "citizens",
+        "facilitate",
+        "launched",
+        "nadra",
+        "powered"
+      ],
+      "source_excerpt": "NADRA launched AI-powered chatbot to facilitate citizens",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nadra-launched-ai-powered-chatbot-to-facilitate-citizens",
+          "published_at": "2026-12-24T06:39:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nadra-launched-ai-powered-chatbot-to-facilitate-citizens",
+        "publisher_url": "https://arynews.tv/nadra-launched-ai-powered-chatbot-to-facilitate-citizens",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5efe854bf6995dc3efcc5c6e",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:00:11+00:00",
+      "last_update": "2026-12-24T05:00:11+00:00",
+      "event": "Police detain 2 students in Peshawar after ruckus at Islamia College event",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "after",
+        "ali",
+        "and",
+        "arranged",
+        "azam",
+        "birthday",
+        "college",
+        "connection",
+        "crowd",
+        "culture",
+        "department",
+        "detain",
+        "detained",
+        "disrupted",
+        "event",
+        "held",
+        "here",
+        "islamia",
+        "jinnah",
+        "lawns",
+        "mohammad",
+        "peshawar",
+        "police",
+        "provincial",
+        "quaid",
+        "rowdy",
+        "ruckus",
+        "sprawling",
+        "students",
+        "the",
+        "tourism",
+        "two",
+        "was",
+        "wednesday",
+        "with"
+      ],
+      "source_excerpt": "PESHAWAR: Police detained two students here on Wednesday after a rowdy crowd disrupted an event held at Islamia College Peshawar in connection with the 150th birthday of Quaid-i-Azam Mohammad Ali Jinnah. The event was arranged by the provincial tourism and culture department on the sprawling lawns o",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
+          "published_at": "2026-12-24T05:00:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
+        "publisher_url": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8889c895051b950e73949c14",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:41:33+00:00",
+      "last_update": "2026-12-24T05:41:33+00:00",
+      "event": "Punjab private schools to undergo audit over 10pc free education quota",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "10pc",
+        "2014",
+        "accounts",
+        "act",
+        "all",
+        "and",
+        "assembly",
+        "audit",
+        "chil",
+        "committee",
+        "compulsory",
+        "directed",
+        "disadvantaged",
+        "education",
+        "elite",
+        "enforcement",
+        "free",
+        "has",
+        "iii",
+        "including",
+        "institutions",
+        "lahore",
+        "metropolis",
+        "over",
+        "pac",
+        "private",
+        "provide",
+        "provincial",
+        "public",
+        "punjab",
+        "quota",
+        "requiring",
+        "schools",
+        "strict",
+        "the",
+        "undergo"
+      ],
+      "source_excerpt": "LAHORE: The Public Accounts Committee (PAC-III) of the Punjab Assembly has directed strict enforcement of the Punjab Free and Compulsory Education Act, 2014, requiring all private schools, including elite institutions in the provincial metropolis, to provide free education to 10pc disadvantaged chil",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053349/punjab-private-schools-to-undergo-audit-over-10pc-free-education-quota",
+          "published_at": "2026-12-24T05:41:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053349/punjab-private-schools-to-undergo-audit-over-10pc-free-education-quota",
+        "publisher_url": "https://www.dawn.com/news/2053349/punjab-private-schools-to-undergo-audit-over-10pc-free-education-quota",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2406a037a3fcb76814cd1b42",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:39:38+00:00",
+      "last_update": "2026-12-24T05:39:38+00:00",
+      "event": "Lahore woman moves court against ‘denial of inheritance’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affluent",
+        "against",
+        "alleges",
+        "alleging",
+        "also",
+        "and",
+        "approached",
+        "banker",
+        "being",
+        "brother",
+        "chairman",
+        "civil",
+        "court",
+        "denial",
+        "denied",
+        "estate",
+        "family",
+        "father",
+        "former",
+        "from",
+        "has",
+        "have",
+        "her",
+        "inheritance",
+        "lahore",
+        "late",
+        "mother",
+        "moves",
+        "old",
+        "secp",
+        "share",
+        "she",
+        "single",
+        "sister",
+        "that",
+        "the",
+        "tried",
+        "veteran",
+        "woman",
+        "year"
+      ],
+      "source_excerpt": "LAHORE: A 45-year-old single woman from an affluent Lahore family has approached a civil court against her mother, brother and sister, alleging she is being denied her share in the estate of her late father, a veteran banker and former SECP chairman. She also alleges that her mother tried to have he",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053346/lahore-woman-moves-court-against-denial-of-inheritance",
+          "published_at": "2026-12-24T05:39:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053346/lahore-woman-moves-court-against-denial-of-inheritance",
+        "publisher_url": "https://www.dawn.com/news/2053346/lahore-woman-moves-court-against-denial-of-inheritance",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "900fa89fa87696bec1137762",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T06:12:53+00:00",
+      "last_update": "2026-12-24T06:12:53+00:00",
+      "event": "Exhibition of Quaid-i-Azam's portraits opens at Karachi's Arts Council",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arts",
+        "azam",
+        "council",
+        "exhibition",
+        "karachi",
+        "opens",
+        "portraits",
+        "quaid"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053449/exhibition-of-quaid-i-azams-portraits-opens-at-karachis-arts-council",
+          "published_at": "2026-12-24T06:12:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053449/exhibition-of-quaid-i-azams-portraits-opens-at-karachis-arts-council",
+        "publisher_url": "https://www.dawn.com/news/2053449/exhibition-of-quaid-i-azams-portraits-opens-at-karachis-arts-council",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d22a4c4d07545f63d77e7c46",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:48:04+00:00",
+      "last_update": "2026-12-24T05:48:04+00:00",
+      "event": "Want to visit Pakistan as a foreign national? Here’s your guide to getting an e-visa",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allows",
+        "and",
+        "application",
+        "apply",
+        "can",
+        "complete",
+        "country",
+        "eligible",
+        "foreign",
+        "getting",
+        "government",
+        "guide",
+        "having",
+        "here",
+        "how",
+        "national",
+        "nationals",
+        "obtain",
+        "official",
+        "online",
+        "pakistan",
+        "pakistani",
+        "planning",
+        "portal",
+        "process",
+        "system",
+        "the",
+        "through",
+        "travellers",
+        "trip",
+        "visa",
+        "visit",
+        "visiting",
+        "want",
+        "without",
+        "wondering",
+        "your"
+      ],
+      "source_excerpt": "Planning a trip to Pakistan and wondering how to obtain a visa? Foreign nationals visiting the country can apply online through the government’s Pakistan Online Visa System. The official portal allows eligible travellers to complete the visa application process without having to visit a Pakistani em",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2052772/want-to-visit-pakistan-as-a-foreign-national-heres-your-guide-to-getting-an-e-visa",
+          "published_at": "2026-12-24T05:48:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2052772/want-to-visit-pakistan-as-a-foreign-national-heres-your-guide-to-getting-an-e-visa",
+        "publisher_url": "https://www.dawn.com/news/2052772/want-to-visit-pakistan-as-a-foreign-national-heres-your-guide-to-getting-an-e-visa",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ad2453064266babb7a08949",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T06:41:20+00:00",
+      "last_update": "2026-12-24T06:41:20+00:00",
+      "event": "National T20 Cup Silver: Rizwan, Sadaqat shine in Peshawar Panthers’ dominant victory",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cup",
+        "dominant",
+        "national",
+        "panthers",
+        "peshawar",
+        "rizwan",
+        "sadaqat",
+        "shine",
+        "silver",
+        "t20",
+        "victory"
+      ],
+      "source_excerpt": "National T20 Cup Silver: Rizwan, Sadaqat shine in Peshawar Panthers’ dominant victory",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/national-t20-cup-silver-rizwan-sadaqat-shine-in-peshawar-panthers-dominant-victory",
+          "published_at": "2026-12-24T06:41:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/national-t20-cup-silver-rizwan-sadaqat-shine-in-peshawar-panthers-dominant-victory",
+        "publisher_url": "https://arynews.tv/national-t20-cup-silver-rizwan-sadaqat-shine-in-peshawar-panthers-dominant-victory",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64d46874d0c6a777e778986c",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:02:19+00:00",
+      "last_update": "2026-12-24T05:02:19+00:00",
+      "event": "Punjab traffic police clarifies which vehicles can be driven on an LTV licence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "clarifies",
+        "driven",
+        "licence",
+        "ltv",
+        "police",
+        "punjab",
+        "traffic",
+        "vehicles",
+        "which"
+      ],
+      "source_excerpt": "Punjab traffic police clarifies which vehicles can be driven on an LTV licence",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-traffic-police-clarifies-which-vehicles-can-be-driven-on-an-ltv-licence",
+          "published_at": "2026-12-24T05:02:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-traffic-police-clarifies-which-vehicles-can-be-driven-on-an-ltv-licence",
+        "publisher_url": "https://arynews.tv/punjab-traffic-police-clarifies-which-vehicles-can-be-driven-on-an-ltv-licence",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "092b0f48b7d810f02b8bcaec",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:24:25+00:00",
+      "last_update": "2026-12-24T05:24:25+00:00",
+      "event": "PM Shehbaz Sharif and Field Marshal Asim Munir's Important Visit to NDU! Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "asim",
+        "dunya",
+        "field",
+        "important",
+        "marshal",
+        "munir",
+        "ndu",
+        "news",
+        "sharif",
+        "shehbaz",
+        "visit"
+      ],
+      "source_excerpt": "PM Shehbaz Sharif and Field Marshal Asim Munir's Important Visit to NDU! Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYWZ3QXRRZkhiRGRyZFJ3WVpnbXVRbjhuSTM1TVRFTXZ4SUpZVlN0aVc3R3htYjEyM3gzT1BoczlBMmtwbWE2eC1hbmpmMnFMN05FR2pmRFZTbGJHdHEyckRNcHZ3MnAtYS1HcGJEc3cwelcxNExmb0k5Qi1jTUxiS1BVX2FsbXFOVjhpcmgwVWUyckFmaUk0SUVWU21DbGlDbEZpdDNNYlZ0eGt5RHNDaGNqOTJNcUtpQVktRmFvLXQ0aUhsTzN3NC1PanVfMS10OXBSeGF3?oc=5",
+          "published_at": "2026-12-24T05:24:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYWZ3QXRRZkhiRGRyZFJ3WVpnbXVRbjhuSTM1TVRFTXZ4SUpZVlN0aVc3R3htYjEyM3gzT1BoczlBMmtwbWE2eC1hbmpmMnFMN05FR2pmRFZTbGJHdHEyckRNcHZ3MnAtYS1HcGJEc3cwelcxNExmb0k5Qi1jTUxiS1BVX2FsbXFOVjhpcmgwVWUyckFmaUk0SUVWU21DbGlDbEZpdDNNYlZ0eGt5RHNDaGNqOTJNcUtpQVktRmFvLXQ0aUhsTzN3NC1PanVfMS10OXBSeGF3?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7ca8e469e99f5a3a941dd4ce",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:40:02+00:00",
+      "last_update": "2026-12-24T04:40:02+00:00",
+      "event": "Pakistan secures two seats in Commonwealth Youth Council elections",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commonwealth",
+        "council",
+        "elections",
+        "pakistan",
+        "samaa",
+        "seats",
+        "secures",
+        "two",
+        "youth"
+      ],
+      "source_excerpt": "Pakistan secures two seats in Commonwealth Youth Council elections samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMlZ5YUhjb3dyNnVVd0RqdnB0X1hmZFluWm44c285TDlwZkxoX25KWW9FM25xcTRmczZpLVoxMUE4d2hwbmdUaTM3VEMxZjhtYVVSNENubFg3M3ZXN3RSZ19VekZJSlJEQkpOVlRLUGkzeld0Z1BhV2VlYjNVYlc3THJTdUZCTlJfV0hhOXI1Sml2UF9GT2IzVDVsZy04UVU?oc=5",
+          "published_at": "2026-12-24T04:40:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMlZ5YUhjb3dyNnVVd0RqdnB0X1hmZFluWm44c285TDlwZkxoX25KWW9FM25xcTRmczZpLVoxMUE4d2hwbmdUaTM3VEMxZjhtYVVSNENubFg3M3ZXN3RSZ19VekZJSlJEQkpOVlRLUGkzeld0Z1BhV2VlYjNVYlc3THJTdUZCTlJfV0hhOXI1Sml2UF9GT2IzVDVsZy04UVU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1a0a78e943253b0b7bc051c0",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:29:41+00:00",
+      "last_update": "2026-12-24T04:29:41+00:00",
+      "event": "Karachi Bar Association general body rejects election results, announces re-polling on Jan 16",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "and",
+        "announces",
+        "are",
+        "association",
+        "ballot",
+        "bar",
+        "barr",
+        "body",
+        "cabinet",
+        "commissioner",
+        "continue",
+        "decided",
+        "decision",
+        "election",
+        "fresh",
+        "general",
+        "held",
+        "ister",
+        "jalbani",
+        "jan",
+        "karachi",
+        "kba",
+        "made",
+        "manual",
+        "meeting",
+        "notify",
+        "outgoing",
+        "papers",
+        "polling",
+        "polls",
+        "previous",
+        "rejects",
+        "results",
+        "sday",
+        "the",
+        "through",
+        "until",
+        "was",
+        "wedn",
+        "with",
+        "zulfiqar"
+      ],
+      "source_excerpt": "KARACHI: The outgoing body of the Karachi Bar Association (KBA) on Wedn­e­sday decided at a general body meeting to de-notify election commissioner Barr­ister Zulfiqar Ali Jalbani and continue with the previous cabinet until fresh polls are held through manual ballot papers. The decision was made af",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053358/karachi-bar-association-general-body-rejects-election-results-announces-re-polling-on-jan-16",
+          "published_at": "2026-12-24T04:29:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053358/karachi-bar-association-general-body-rejects-election-results-announces-re-polling-on-jan-16",
+        "publisher_url": "https://www.dawn.com/news/2053358/karachi-bar-association-general-body-rejects-election-results-announces-re-polling-on-jan-16",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "92029d55ad30a4136bb74094",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T03:58:27+00:00",
+      "last_update": "2026-12-24T03:58:27+00:00",
+      "event": "Russian, Polish climbers begin winter ascents of Broad Peak",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ascents",
+        "begin",
+        "broad",
+        "climbers",
+        "dawn",
+        "peak",
+        "polish",
+        "russian",
+        "winter"
+      ],
+      "source_excerpt": "Russian, Polish climbers begin winter ascents of Broad Peak Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckZCTFpXSXUtT1pzNjVGbzYtVE1acld3dVpSM0VoalRnczlhVWwwazRZZk9pWGR4VUV6TE1iMXBkb1hicm1yVV9RbU1DR3dacTNfS0VCR2VxRzNmRW42Sl9kQy1SV05nTC1MNllzcGVBUVlXc1hueHNvdTN2VElfZmlhVHlfR1pZRVJNTXhzbFg4VVVWR3Rz?oc=5",
+          "published_at": "2026-12-24T03:58:27+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053324/russian-polish-climbers-begin-winter-ascents-of-broad-peak",
+          "published_at": "2026-12-24T03:58:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckZCTFpXSXUtT1pzNjVGbzYtVE1acld3dVpSM0VoalRnczlhVWwwazRZZk9pWGR4VUV6TE1iMXBkb1hicm1yVV9RbU1DR3dacTNfS0VCR2VxRzNmRW42Sl9kQy1SV05nTC1MNllzcGVBUVlXc1hueHNvdTN2VElfZmlhVHlfR1pZRVJNTXhzbFg4VVVWR3Rz?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c51e6b8c7b96a9b6fa086c30",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:25:42+00:00",
+      "last_update": "2026-12-24T04:25:42+00:00",
+      "event": "Pakistan Medical Association questions country’s preparedness to detect Mers-CoV at entry points",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "association",
+        "capacity",
+        "cases",
+        "china",
+        "claimed",
+        "concern",
+        "coronavirus",
+        "country",
+        "cov",
+        "detect",
+        "east",
+        "entry",
+        "expressing",
+        "form",
+        "has",
+        "karachi",
+        "life",
+        "medical",
+        "mers",
+        "middle",
+        "operational",
+        "over",
+        "pakistan",
+        "pma",
+        "points",
+        "preparedness",
+        "questioned",
+        "questions",
+        "rare",
+        "recent",
+        "relatively",
+        "respiratory",
+        "syndrome",
+        "the",
+        "where"
+      ],
+      "source_excerpt": "KARACHI: Expressing concern over the recent cases of Middle East respiratory syndrome coronavirus (Mers-CoV) — a relatively rare form of coronavirus — in China, where it has claimed a life, the Pakistan Medical Association (PMA) has questioned the operational capacity and preparedness of Pakistan’s",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+          "published_at": "2026-12-24T04:25:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+        "publisher_url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5c865d17d0653240349aeda5",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:12:17+00:00",
+      "last_update": "2026-12-24T04:12:17+00:00",
+      "event": "Man sets ex-wife, her family on fire in Karachi's Orangi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arrived",
+        "bazaar",
+        "before",
+        "being",
+        "burnt",
+        "evening",
+        "family",
+        "fire",
+        "former",
+        "her",
+        "himself",
+        "his",
+        "house",
+        "iqra",
+        "jehanzeb",
+        "karachi",
+        "khan",
+        "laws",
+        "man",
+        "naz",
+        "orangi",
+        "pakistan",
+        "parents",
+        "petrol",
+        "police",
+        "said",
+        "set",
+        "sets",
+        "shahbaz",
+        "shazia",
+        "sho",
+        "sprinkled",
+        "town",
+        "wednesday",
+        "wife"
+      ],
+      "source_excerpt": "KARACHI: A man set his former wife and her family on fire before being burnt himself in Orangi Town on Wednesday evening, police said. Pakistan Bazaar SHO Shahbaz Khan said Jehanzeb, 33, arrived at his former in-laws’ house and sprinkled petrol on his ex-wife Iqra, 20, her parents, Shazia Naz, 50, a",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053354/man-sets-ex-wife-her-family-on-fire-in-karachis-orangi",
+          "published_at": "2026-12-24T04:12:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053354/man-sets-ex-wife-her-family-on-fire-in-karachis-orangi",
+        "publisher_url": "https://www.dawn.com/news/2053354/man-sets-ex-wife-her-family-on-fire-in-karachis-orangi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7ca856ddb6609176d0acc888",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:07:34+00:00",
+      "last_update": "2026-12-24T04:07:34+00:00",
+      "event": "Islamabad High Court drops terror charges in PAF officer murder case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "and",
+        "anti",
+        "asim",
+        "atc",
+        "captain",
+        "case",
+        "charges",
+        "court",
+        "down",
+        "drops",
+        "for",
+        "force",
+        "from",
+        "gravity",
+        "group",
+        "has",
+        "high",
+        "ihc",
+        "islamabad",
+        "its",
+        "murder",
+        "offence",
+        "officer",
+        "ordered",
+        "paf",
+        "pakistan",
+        "provisions",
+        "ruling",
+        "sessions",
+        "struck",
+        "tariq",
+        "terror",
+        "terrorism",
+        "that",
+        "the",
+        "transfer",
+        "trial"
+      ],
+      "source_excerpt": "ISLAMABAD: The Islamabad High Court (IHC) has struck down the anti-terrorism provisions in the murder case of Pakistan Air Force (PAF) Group Captain Asim Tariq and ordered its transfer from the Anti-Terrorism Court (ATC) to the sessions court for trial, ruling that the gravity of an offence or the o",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053307/islamabad-high-court-drops-terror-charges-in-paf-officer-murder-case",
+          "published_at": "2026-12-24T04:07:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053307/islamabad-high-court-drops-terror-charges-in-paf-officer-murder-case",
+        "publisher_url": "https://www.dawn.com/news/2053307/islamabad-high-court-drops-terror-charges-in-paf-officer-murder-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3b51ee5ddfa752628ef659b2",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:01:04+00:00",
+      "last_update": "2026-12-24T04:01:04+00:00",
+      "event": "Halt foreign interference in Sudan, Pakistan tells UN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "foreign",
+        "halt",
+        "interference",
+        "pakistan",
+        "sudan",
+        "tells",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Halt foreign interference in Sudan, Pakistan tells UN The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWtUUy1iZWt4MWc3aXR6VTloelVKbjd6SUFIMlZaUkRzWnhKbURITjBGaXYtSVU1MFpOSkpfWnZMX0lTUWxueGp4cnFVSi1iN3BoTG1LWGFjLWRHSzZGWmxhS1EyUlo1MGdLbFB5cEJRWFk4U2U2WFlXZzNtb3lSeUh4THBtb3Yxbkd0QWFkZVR0UFHSAZsBQVVfeXFMUEtQQkFjc1IzaFExdjlfc3NTc2hVYTJKbERCSmduR2QyenBfaHdfTERqeVBQR3NXeUpPbEFtQ1dYaFowQ1VhbDRqZ3hoOFNQcHB5c053Wmhlc3hxN1FJQ09tMmRUX25UaTViaU00ZVFjN2ZzZ0RaczllUWhFZFdEY3lreHNMRUNyVnpSa3lQcllVM3ByLUh5bDE2NkU?oc=5",
+          "published_at": "2026-12-24T04:01:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWtUUy1iZWt4MWc3aXR6VTloelVKbjd6SUFIMlZaUkRzWnhKbURITjBGaXYtSVU1MFpOSkpfWnZMX0lTUWxueGp4cnFVSi1iN3BoTG1LWGFjLWRHSzZGWmxhS1EyUlo1MGdLbFB5cEJRWFk4U2U2WFlXZzNtb3lSeUh4THBtb3Yxbkd0QWFkZVR0UFHSAZsBQVVfeXFMUEtQQkFjc1IzaFExdjlfc3NTc2hVYTJKbERCSmduR2QyenBfaHdfTERqeVBQR3NXeUpPbEFtQ1dYaFowQ1VhbDRqZ3hoOFNQcHB5c053Wmhlc3hxN1FJQ09tMmRUX25UaTViaU00ZVFjN2ZzZ0RaczllUWhFZFdEY3lreHNMRUNyVnpSa3lQcllVM3ByLUh5bDE2NkU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "34001c9d9caf8175fab1b56a",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T03:47:53+00:00",
+      "last_update": "2026-12-24T03:47:53+00:00",
+      "event": "Islamabad police, Quaid-i-Azam University teams out to clear hostels of ‘illegal occupants’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "azam",
+        "carried",
+        "clear",
+        "conducted",
+        "educational",
+        "for",
+        "from",
+        "hostels",
+        "illegal",
+        "institution",
+        "islamabad",
+        "joint",
+        "management",
+        "occupants",
+        "operation",
+        "out",
+        "police",
+        "qau",
+        "quaid",
+        "request",
+        "search",
+        "stated",
+        "teams",
+        "that",
+        "the",
+        "university",
+        "vacate",
+        "was"
+      ],
+      "source_excerpt": "ISLAMABAD: A joint operation to vacate illegal occupants from the hostels of Quaid-i-Azam University (QAU) was conducted by the police and the management of the educational institution. Police stated that the operation was carried out at the request of the university’s management to search for and r",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053326/islamabad-police-quaid-i-azam-university-teams-out-to-clear-hostels-of-illegal-occupants",
+          "published_at": "2026-12-24T03:47:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053326/islamabad-police-quaid-i-azam-university-teams-out-to-clear-hostels-of-illegal-occupants",
+        "publisher_url": "https://www.dawn.com/news/2053326/islamabad-police-quaid-i-azam-university-teams-out-to-clear-hostels-of-illegal-occupants",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "746db0347ee980380c528a74",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T03:35:13+00:00",
+      "last_update": "2026-12-24T03:35:13+00:00",
+      "event": "Pakistan, Oman to explore industrial partnerships, expand bilateral trade and investment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "bilateral",
+        "expand",
+        "explore",
+        "industrial",
+        "investment",
+        "oman",
+        "pakistan",
+        "partnerships",
+        "trade"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053439/pakistan-oman-to-explore-industrial-partnerships-expand-bilateral-trade-and-investment",
+          "published_at": "2026-12-24T03:35:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053439/pakistan-oman-to-explore-industrial-partnerships-expand-bilateral-trade-and-investment",
+        "publisher_url": "https://www.dawn.com/news/2053439/pakistan-oman-to-explore-industrial-partnerships-expand-bilateral-trade-and-investment",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54f141c924b1052a7e5ca503",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T04:53:19+00:00",
+      "last_update": "2026-12-24T05:20:02+00:00",
+      "event": "Naseebo Lal changes tune over viral police station video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "changes",
+        "lal",
+        "naseebo",
+        "over",
+        "police",
+        "samaa",
+        "station",
+        "tune",
+        "video",
+        "viral"
+      ],
+      "source_excerpt": "Naseebo Lal changes tune over viral police station video samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUZZS2hFNk4yclFZNktpTHdsVWlEeU11NzlhZ1NjUUlEdWRfNndObjM2T1Z2WWREbHFaQXF6cTRpSk1fWnM5MWdBeUpLNzdQWFZtVUx4Vld2UXFPeUhYRVhua2dacTZxMkN6QUJmalFzSUxtSWpmLUU5SXptRUsyUjNNTVB3dFdjOTUyaWV0eUo0dw?oc=5",
+          "published_at": "2026-12-24T04:53:19+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX21kQlJ5SmhBV3FLSFV3eW9EXzZpbnY5U0poTWRuNERiajQzRWNyOTNJUVZjcDEyNUE5VHhIUUNtQ1BaRzNuN0dTOUlTeGV6TWpoa2pVVzBnRWxPVzhDdnZnTW1wOFRCLUFybGxZVTU5WHE0cWJoRWV1dnAtWFJFbUxXT2hibW5VNnhtZG4tRmx4Z09wQ3pN?oc=5",
+          "published_at": "2026-12-24T05:20:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUZZS2hFNk4yclFZNktpTHdsVWlEeU11NzlhZ1NjUUlEdWRfNndObjM2T1Z2WWREbHFaQXF6cTRpSk1fWnM5MWdBeUpLNzdQWFZtVUx4Vld2UXFPeUhYRVhua2dacTZxMkN6QUJmalFzSUxtSWpmLUU5SXptRUsyUjNNTVB3dFdjOTUyaWV0eUo0dw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e82b1b7858004ec753125439",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T05:37:08+00:00",
+      "last_update": "2026-12-24T05:37:08+00:00",
+      "event": "Feroze Khan welcomes baby girl, reveals daughter’s name",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baby",
+        "daughter",
+        "feroze",
+        "girl",
+        "khan",
+        "name",
+        "reveals",
+        "samaa",
+        "welcomes"
+      ],
+      "source_excerpt": "Feroze Khan welcomes baby girl, reveals daughter’s name samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXkzd1ZPb0Y1WVgtOEVCc0JvSEd6SHdYX3VzU1k2YkFaa2FiSnZKdXNtWFZvQVhtOWFKRUVtNFM1cUZrRF9RWWtCTkxoQkJWMlVFaUFjbFlHVFhLR2xrSlhrbHJyaUc2bWZJMmdPeFJDSGZubkVWRFpKemNKNVo0ZW96ZDBVUzBKRmlPRXQ1MA?oc=5",
+          "published_at": "2026-12-24T05:37:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXkzd1ZPb0Y1WVgtOEVCc0JvSEd6SHdYX3VzU1k2YkFaa2FiSnZKdXNtWFZvQVhtOWFKRUVtNFM1cUZrRF9RWWtCTkxoQkJWMlVFaUFjbFlHVFhLR2xrSlhrbHJyaUc2bWZJMmdPeFJDSGZubkVWRFpKemNKNVo0ZW96ZDBVUzBKRmlPRXQ1MA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e788fc475625e281266285b7",
+      "remembered_at": "2026-12-24T06:42:28.121318+00:00",
+      "event_date": "2026-12-24T06:07:06+00:00",
+      "last_update": "2026-12-24T06:07:06+00:00",
+      "event": "Dar, Saudi counterpart discuss recent developments in Middle East: FO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "counterpart",
+        "dar",
+        "dawn",
+        "developments",
+        "discuss",
+        "east",
+        "middle",
+        "recent",
+        "saudi"
+      ],
+      "source_excerpt": "Dar, Saudi counterpart discuss recent developments in Middle East: FO Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODNDb2pWcnlWTVp3N3I3V2gyV0lWM0pIZVh1SnpPUGMtTzVpR1R4RTM1aGdJTlFMMi1MZGJkMWlROUJGSHlsd2VrWDhGckowbjJBTjNWRk93VlRuSVFYcXVRR2NzODZyWDFFSzhzcEswV1Z2TjdnMktta2pEZ2hnVERMZk1QLURmd0xIWURMa09mc1VNTDBPSjNaSUx6eWppLW9r?oc=5",
+          "published_at": "2026-12-24T06:07:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODNDb2pWcnlWTVp3N3I3V2gyV0lWM0pIZVh1SnpPUGMtTzVpR1R4RTM1aGdJTlFMMi1MZGJkMWlROUJGSHlsd2VrWDhGckowbjJBTjNWRk93VlRuSVFYcXVRR2NzODZyWDFFSzhzcEswV1Z2TjdnMktta2pEZ2hnVERMZk1QLURmd0xIWURMa09mc1VNTDBPSjNaSUx6eWppLW9r?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-24T00:39:37.298973+00:00"
+  "updated_at": "2026-12-24T06:42:28.121318+00:00"
 }
