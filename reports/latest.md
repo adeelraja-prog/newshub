@@ -1,16 +1,16 @@
-# News Hub report - Thu 24 Dec, 07:23 PM PKT
+# News Hub report - Fri 25 Dec, 01:03 AM PKT
 
 ## Collection
-- New items this run: 179 | items in rolling pool: 198
-- Unique story clusters: 174 (duplicates merged: 24)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
-- Items per outlet: Geo News 26, samaa tv 12, Jang Urdu 12, Al Jazeera 12, TechJuice 11, Dawn 10, ProPakistani 9, Dunya News 6, Dawn Pakistan 6, ARY News 6, The Verge 5, The Express Tribune 4
+- New items this run: 132 | items in rolling pool: 262
+- Unique story clusters: 224 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
+- Items per outlet: Geo News 16, Al Jazeera 15, Dawn 9, The News International 8, ARY News 8, ProPakistani 8, Pakistan Today 8, TechJuice 6, samaa tv 5, The Express Tribune 4, Dawn Latest 4, BBC World 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: SHEHZAD GHIAS VULGAR COMEDY, IFFAT OMAR SHAMEFUL DEFENCE & NADEEM NANIWALA EXPOSES BALOCHISTAN EXPO! | https://www.youtube.com/watch?v=cgCbcyHKZlg
-- Adeel Raja Shorts: LAHORE’S ROYAL WEDDING! MARYAM NAWAZ’S LAVISH DISPLAY | SALMA BUTT’S FLOUR CLAIM & MOHSIN NAQVI | https://www.youtube.com/watch?v=ZxlUeiNTnmc
+- Adeel Raja: IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKISTAN’S BLOODY LIBERALS EXPOSED! | https://www.youtube.com/watch?v=dFEOVRuiN54
+- Pakistan Inside Adeel Raja: BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? MOHSIN NAQVI’S NEW MOVE & IMRAN KHAN | https://www.youtube.com/watch?v=zkXgCEbr34Q
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Defence Production Bill Sails Through Senate Following Passage by NA  [NORMAL]
-- Poster: دفاعی پروڈکشن بل سینیٹ سے بھی منظور ہو گیا / Defence Production Bill Clears Senate | category politics
-- Alternative headline: Senate Passes Defence Production Bill After National Assembly Approval
+### Bangladesh acquires advanced Chinese J-10CE fighter jets  [NORMAL]
+- Poster: بنگلہ دیش کا چین سے جدید جے 10 لڑاکا طیارے خریدنے کا معاہدہ / Bangladesh acquires Chinese J-10CE fighter jets | category security
+- Alternative headline: China solidifies military ties with major Bangladesh jet deal
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces
+- Supporting coverage: Dawn Latest
+- Keywords: J-10CE, Bangladesh, China, fighter jets, military deal, Chengdu | hashtags: #Bangladesh #China #J10CE #MilitaryDeal #Defense
+- Scheduled: Fri 25 Dec, 01:03 AM PKT
+- Caption:
+```
+Bangladesh has signed an agreement with China to acquire advanced J-10CE multirole fighter jets in a major military procurement.
+
+Bangladesh has signed a government-to-government agreement with China to acquire advanced J-10CE multirole fighter jets. Developed by Chengdu, the 4.5-generation aircraft will upgrade Bangladesh's fighter fleet. Negotiations began under Muhammad Yunus's interim government and were confirmed in August, expanding defence cooperation between Dhaka and Beijing.
+
+بنگلہ دیش نے چین کے ساتھ جدید جے 10 سی ملٹی رول لڑاکا طیارے حاصل کرنے کے لیے ایک معاہدے پر دستخط کر دیے ہیں۔ یہ معاہدہ ڈھاکا میں طے پایا، جس سے بنگلہ دیشی فضائیہ کے پرانے بیڑے کو جدید بنایا جائے گا۔
+
+First reported by Dawn Latest
+
+#Bangladesh #China #J10CE #MilitaryDeal #Defense
+```
+
+### Dutch court orders immediate ban on Meta smart glasses  [NORMAL]
+- Poster: ڈچ عدالت کا نیدر لینڈز میں میٹا کے سمارٹ چشموں کی فروخت پر پابندی کا حکم / Dutch court bans Meta smart glasses sales | category tech
+- Alternative headline: Meta smart glasses sales halted in Netherlands over privacy
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/696426-dutch-court-orders-immediate-ban-on-meta-glasses-over-privacy-concerns-worldwide-ban-incoming | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696426-dutch-court-orders-immediate-ban-on-meta-glasses-over-privacy-concerns-worldwide-ban-incoming
+- Supporting coverage: BBC Technology, The Verge, Engadget, Al Jazeera, Geo News, Geo News
+- Keywords: Meta smart glasses, Netherlands, court ban, privacy concerns, smart glasses, Meta | hashtags: #Meta #SmartGlasses #Netherlands #Privacy #TechNews
+- Scheduled: Fri 25 Dec, 01:13 AM PKT
+- Caption:
+```
+A Dutch court has ordered Meta to immediately halt sales of its smart glasses in the Netherlands over privacy concerns.
+
+A Dutch court has ordered Meta to immediately halt sales of its smart glasses in the Netherlands due to privacy risks regarding secret recordings. Brought by privacy campaigners, the court ruled that the devices could cause structural privacy violations and barred Meta from processing Dutch residents' recordings without legal basis.
+
+ایک ڈچ عدالت نے نیدر لینڈز میں رازداری کے خدشات کے پیش نظر میٹا کے سمارٹ چشموں کی فروخت پر فوری پابندی عائد کرنے کا حکم دے دیا ہے۔ عدالت نے قرار دیا کہ یہ آلات بغیر اجازت خفیہ ریکارڈنگ کے لیے استعمال ہو سکتے ہیں۔
+
+First reported by Geo News
+
+#Meta #SmartGlasses #Netherlands #Privacy #TechNews
+```
+
+### PM Shehbaz calls for national consensus on development agenda  [NORMAL]
+- Poster: وزیراعظم شہباز شریف کا ترقیاتی ایجنڈے پر قومی اتفاقِ رائے پر زور / PM Shehbaz calls for national consensus | category politics
+- Alternative headline: Prime Minister urges nation to follow Quaid's principles
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5
+- Supporting coverage: The Express Tribune, GNN | Latest News
+- Keywords: PM Shehbaz Sharif, national consensus, development agenda, Quaid-e-Azam, Pakistan | hashtags: #PMShehbaz #Pakistan #Development #QuaidDay
+- Scheduled: Fri 25 Dec, 01:23 AM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif has called for a national consensus on the country's development agenda.
+
+Prime Minister Shehbaz Sharif has called for a national consensus on the country's development agenda, urging the nation to strictly follow the guiding principles of Quaid-e-Azam Muhammad Ali Jinnah to foster unity and drive national progress.
+
+وزیراعظم شہباز شریف نے ملک کے ترقیاتی ایجنڈے پر قومی اتفاق رائے پیدا کرنے پر زور دیا ہے اور قوم سے اپیل کی ہے کہ وہ قائد اعظم کے اصولوں پر عمل پیرا ہو۔
+
+First reported by The Express Tribune
+
+#PMShehbaz #Pakistan #Development #QuaidDay
+```
+
+### Regulatory framework endorsed for privatising FESCO, GEPCO and IESCO  [NORMAL]
+- Poster: فیسکو، گیپکو اور آئیسکو کی نجکاری کے لیے ریگولیٹری فریم ورک کی منظوری / Regulatory framework agreed for FESCO, GEPCO and IESCO privatisation | category economy
+- Alternative headline: Pakistan paves way for accelerated privatisation of major power companies
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/fesco-gepco-iesco-privatisation-framework-pakistan | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/fesco-gepco-iesco-privatisation-framework-pakistan
+- Supporting coverage: ARY News, Profit by Pakistan Today
+- Keywords: privatisation, FESCO, GEPCO, IESCO, regulatory framework, power sector | hashtags: #Privatisation #FESCO #GEPCO #IESCO #PakistanEconomy
+- Scheduled: Fri 25 Dec, 01:33 AM PKT
+- Caption:
+```
+Pakistan's Steering Committee has endorsed a regulatory framework paving the way for accelerated privatisation of FESCO, GEPCO, and IESCO.
+
+A Steering Committee chaired by the Federal Minister for Finance has endorsed the post-privatisation regulatory framework, paving the way for accelerated privatisation of FESCO, GEPCO, and IESCO. The reform aims to reduce distribution losses, ease the national exchequer's financial burden, and attract investments.
+
+وفاقی وزیر خزانہ کی زیر صدارت اسٹیئرنگ کمیٹی نے فیسکو، گیپکو اور آئیسکو کی تیز رفتار نجکاری کی راہ ہموار کرنے کے لیے ریگولیٹری فریم ورک کی منظوری دے دی ہے۔
+
+First reported by ARY News
+
+#Privatisation #FESCO #GEPCO #IESCO #PakistanEconomy
+```
+
+### Pakistan and Brunei exchange MoUs to combat drug trafficking  [NORMAL]
+- Poster: پاکستان اور برونائی کے درمیان منشیات کی اسمگلنگ کے خلاف معاہدوں کا تبادلہ / Pakistan, Brunei exchange MoUs on combatting drug trafficking | category politics
+- Alternative headline: Pakistan and Brunei step up cooperation against illicit trafficking
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOcld0YlJHcnZ0a2NINVBqWmR2X3Nxb1hxekNnTndkdVZKSjh3NlBCSmpFMGU5Nks5R3hJVlktWlRyd19jN1pyRW5OMTgyU3F0SlBBaUJDYkFhZVFYaC1IY1BHLWt2YjhBOXlQdmRSU0JteFVQRGZmTXhZcUU2a3FibXdYeWNOMVFBeGtxdEZPN2Myb01MM0x4R204X1o0RWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOcld0YlJHcnZ0a2NINVBqWmR2X3Nxb1hxekNnTndkdVZKSjh3NlBCSmpFMGU5Nks5R3hJVlktWlRyd19jN1pyRW5OMTgyU3F0SlBBaUJDYkFhZVFYaC1IY1BHLWt2YjhBOXlQdmRSU0JteFVQRGZmTXhZcUU2a3FibXdYeWNOMVFBeGtxdEZPN2Myb01MM0x4R204X1o0RWc?oc=5
 - Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Defence Production Bill, Senate, National Assembly, legislation, Pakistan | hashtags: #DefenceProductionBill #Senate #NationalAssembly #PakistanPolitics #Lawmaking
-- Scheduled: Thu 24 Dec, 07:23 PM PKT
+- Keywords: drug trafficking, Pakistan, Brunei, MoU, security cooperation | hashtags: #Pakistan #Brunei #Security #AntiNarcotics
+- Scheduled: Fri 25 Dec, 01:43 AM PKT
 - Caption:
 ```
-The Defence Production Bill has successfully sailed through the Senate after previously receiving approval from the National Assembly.
+Pakistan and Brunei have exchanged Memorandums of Understanding to enhance cooperation in combatting drug trafficking.
 
-The Defence Production Bill has successfully passed through the Senate following its earlier approval by the National Assembly, marking a significant legislative development.
+Pakistan and Brunei have exchanged Memorandums of Understanding aimed at combatting drug trafficking and illicit trade. The agreement marks a strengthening of bilateral security cooperation between the two nations.
 
-قومی اسمبلی سے منظوری کے بعد دفاعی پروڈکشن بل سینیٹ سے بھی پاس ہو گیا ہے۔
+پاکستان اور برونائی نے منشیات کی اسمگلنگ کے خلاف جنگ میں تعاون بڑھانے کے لیے مفاہمت کی یادداشتوں کا تبادلہ کیا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#DefenceProductionBill #Senate #NationalAssembly #PakistanPolitics #Lawmaking
+#Pakistan #Brunei #Security #AntiNarcotics
 ```
 
-### At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Khyber  [NORMAL]
-- Poster: خیبر میں جنازے کے دوران خودکش حملے میں 27 افراد جاں بحق / 27 Killed in Khyber Suicide Blast | category security
-- Alternative headline: Suicide Blast During Khyber Funeral Prayers Leaves 27 Dead
+### Another tanker catches fire in Strait of Hormuz, says Iranian navy  [NORMAL]
+- Poster: ایرانی بحریہ کا آبنائے ہرمز میں ایک اور ٹینکر کو آگ لگنے کا دعویٰ / Tanker catches fire in Strait of Hormuz, Iran navy says | category war
+- Alternative headline: Iranian navy reports fire on violating oil tanker in Hormuz
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5
-- Supporting coverage: The Current, Dawn, WE News English, Dawn Latest
-- Keywords: suicide attack, Khyber, funeral prayers, KP, blast, casualties | hashtags: #KhyberBlast #BreakingNews #PakistanSecurity #KPNews #Dawn
-- Scheduled: Thu 24 Dec, 07:33 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWhCZ2VhZi1VZENzSWRQTFNNNC1nWGx0bkJYaldJc1g3N3c2UTBVSURzNGJBOEVVdDMzdHA5ZWQxWVB1cGdFam82cWJBeExjemh1M2Y3Um1aSU5DejVyeHh1THF1aXFfNXNLUnJoYzhEY2tPb2RPWURvd1JQXzlDcmdjMll0ZHI2TUZwS0JDRDBPZm1vdU4xb0F5bl9ialpSYnB6d3BxZ1FvUjNscGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWhCZ2VhZi1VZENzSWRQTFNNNC1nWGx0bkJYaldJc1g3N3c2UTBVSURzNGJBOEVVdDMzdHA5ZWQxWVB1cGdFam82cWJBeExjemh1M2Y3Um1aSU5DejVyeHh1THF1aXFfNXNLUnJoYzhEY2tPb2RPWURvd1JQXzlDcmdjMll0ZHI2TUZwS0JDRDBPZm1vdU4xb0F5bl9ialpSYnB6d3BxZ1FvUjNscGc?oc=5
+- Supporting coverage: Anadolu Ajansı, Dawn
+- Keywords: Strait of Hormuz, Iranian navy, tanker fire, oil tanker, Middle East | hashtags: #StraitOfHormuz #Iran #OilTanker #MiddleEast #BreakingNews
+- Scheduled: Fri 25 Dec, 01:53 AM PKT
 - Caption:
 ```
-At least 27 people were killed and 37 others injured in a devastating suicide attack during funeral prayers in Khyber.
+The Iranian navy has reported that another violating tanker has caught fire in the strategic Strait of Hormuz.
 
-At least 27 people were killed and 37 injured in a suicide attack that targeted funeral prayers in Khyber, Khyber Pakhtunkhwa, according to reports by Dawn.
+The Iranian navy has announced that another 'violating' oil tanker has caught fire in the Strait of Hormuz. This incident follows previous maritime security tensions and explosions involving tankers in the crucial shipping lane near the Persian Gulf.
 
-خیبر پختونخوا کے ضلع خیبر میں جنازے کے دوران خودکش حملے کے نتیجے میں کم از کم 27 افراد جاں بحق اور 37 زخمی ہو گئے۔
+ایرانی بحریہ نے دعویٰ کیا ہے کہ آبنائے ہرمز میں قوانین کی مبینہ خلاف ورزی کرنے والا ایک اور تیل بردار ٹینکر آگ کی زد میں آ گیا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#KhyberBlast #BreakingNews #PakistanSecurity #KPNews #Dawn
+#StraitOfHormuz #Iran #OilTanker #MiddleEast #BreakingNews
 ```
 
-### David Warner Joins Rawalpindiz as Third Direct Overseas Signing for PSL 12  [NORMAL]
-- Poster: ڈیوڈ وارنر پی ایس ایل 12 کے لیے راولپنڈی کے اسکواڈ میں شامل / David Warner Joins Rawalpindiz for PSL 12 | category sports
-- Alternative headline: Warner Signs With Rawalpindiz While Karachi Kings Retain Hasan Ali
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali
-- Supporting coverage: Dawn Latest, ARY News
-- Keywords: David Warner, Rawalpindiz, Karachi Kings, Hasan Ali, PSL 12 | hashtags: #PSL12 #DavidWarner #Rawalpindiz #KarachiKings #HasanAli
-- Scheduled: Thu 24 Dec, 07:43 PM PKT
-- Caption:
-```
-Former Australia opener David Warner has joined the Rawalpindiz as their third direct overseas signing for the upcoming PSL season.
-
-Former Australia captain David Warner has joined the Rawalpindiz for a reported fee of $400,000 as their third direct overseas signing for PSL 12. Meanwhile, Karachi Kings have confirmed the retention of fast bowler Hasan Ali as their first pick.
-
-آسٹریلیا کے سابق کپتان ڈیوڈ وارنر کو پی ایس ایل 12 کے لیے راولپنڈی کی ٹیم نے براہ راست غیر ملکی کھلاڑی کے طور پر سائن کر لیا ہے، جبکہ کراچی کنگز نے حسن علی کو برقرار رکھا ہے۔
-
-First reported by Dawn Latest; also reported by ARY News.
-
-#PSL12 #DavidWarner #Rawalpindiz #KarachiKings #HasanAli
-```
-
-### Gold Prices in Pakistan Latest Update for December 24, 2026  [NORMAL]
-- Poster: پاکستان میں سونے کی تازہ ترین قیمتیں جاری / Latest Gold Prices in Pakistan | category economy
-- Alternative headline: Latest Gold Rates Across Pakistan Released for Today
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5
-- Supporting coverage: Investify, samaa tv
-- Keywords: gold price, Pakistan, market rates, bullion, December 2026 | hashtags: #GoldPrice #PakistanEconomy #GoldRates #BusinessNews #SamaaTV
-- Scheduled: Thu 24 Dec, 07:53 PM PKT
-- Caption:
-```
-Check out the latest gold prices in Pakistan for today, December 24, 2026, as reported by Samaa TV.
-
-The latest gold prices in Pakistan for December 24, 2026, have been reported by Samaa TV, reflecting ongoing market rates for precious metals across the country.
-
-سماء ٹی وی کی رپورٹ کے مطابق 24 دسمبر 2026 کو پاکستان میں سونے کی تازہ ترین قیمتیں جاری کر دی گئی ہیں۔
-
-First reported by samaa tv.
-
-#GoldPrice #PakistanEconomy #GoldRates #BusinessNews #SamaaTV
-```
-
-### Petition Seeks Complete Ban on Netflix and Amazon Prime Video in Pakistan  [NORMAL]
-- Poster: پاکستان میں نیٹ فلکس اور ایمیزون پر پابندی کی درخواست دائر / Petition Seeks Ban on Netflix and Amazon | category courts
-- Alternative headline: Court Pleaded to Ban Streaming Services Netflix and Amazon Prime in Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Netflix ban, Amazon Prime Video, petition, Pakistan, streaming services | hashtags: #Netflix #AmazonPrime #PakistanCourts #StreamingBan #SamaaTV
-- Scheduled: Thu 24 Dec, 08:03 PM PKT
-- Caption:
-```
-A petition has been filed in Pakistan seeking a total ban on major streaming platforms Netflix and Amazon Prime Video.
-
-A new petition filed in Pakistan is seeking a formal ban on popular international streaming services Netflix and Amazon Prime Video, as reported by Samaa TV.
-
-سماء ٹی وی کے مطابق پاکستان میں نیٹ فلکس اور ایمیزون پرائم ویڈیو پر پابندی عائد کرنے کے لیے ایک درخواست دائر کی گئی ہے۔
-
-First reported by samaa tv.
-
-#Netflix #AmazonPrime #PakistanCourts #StreamingBan #SamaaTV
-```
-
-### PM Shehbaz Says 'Quaid’s Pakistan is Shining' Ahead of 150th Birth Anniversary  [NORMAL]
-- Poster: قائد کا پاکستان چمک رہا ہے: وزیراعظم شہباز شریف / Quaid's Pakistan is Shining: PM Shehbaz | category politics
-- Alternative headline: PM Shehbaz and Army Chief Attend Ceremony Marking Jinnah’s 150th Birth Anniversary
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary
-- Supporting coverage: Dawn Pakistan
-- Keywords: PM Shehbaz Sharif, Quaid-i-Azam, 150th birth anniversary, Asim Munir, Pakistan Monument | hashtags: #QuaidAzam #PMShehbaz #Pakistan150 #JinnahBirthAnniversary #Dawn
-- Scheduled: Thu 24 Dec, 08:13 PM PKT
-- Caption:
-```
-Prime Minister Shehbaz Sharif stated that 'Quaid’s Pakistan is shining' during a ceremony commemorating the founder's 150th birth anniversary.
-
-Prime Minister Shehbaz Sharif and Chief of Defence Forces and Army Staff Field Marshal Asim Munir attended a ceremony at the Pakistan Monument ahead of Quaid-i-Azam Muhammad Ali Jinnah's 150th birth anniversary, where PM Shehbaz praised Pakistan's progress in diplomacy, technology, and governance.
-
-وزیراعظم شہباز شریف اور آرمی چیف فیلڈ مارشل عاصم منیر نے بانی پاکستان قائد اعظم محمد علی جنہاں کے 150 ویں یوم پیدائش کے سلسلے میں منعقدہ تقریب میں شرکت کی، جہاں وزیراعظم نے ملک کی ترقی کو سراہا۔
-
-First reported by Dawn Pakistan.
-
-#QuaidAzam #PMShehbaz #Pakistan150 #JinnahBirthAnniversary #Dawn
-```
-
-- Indian outlets blocked this run: 13 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -338,8 +338,6 @@ First reported by Dawn Pakistan.
 - [published] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEA | Wed 23 Dec, 07:59 PM PKT
-- [queued] promo | [YouTube] MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRA | Wed 23 Dec, 07:59 PM PKT
 - [queued] promo | [YouTube] WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPO | Thu 24 Dec, 01:29 AM PKT
 - [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
 - [published] normal | US and China extend trade truce to July 10 | Thu 24 Dec, 05:39 AM PKT
@@ -347,29 +345,32 @@ First reported by Dawn Pakistan.
 - [queued] promo | [YouTube] SHEHZAD GHIAS VULGAR COMEDY, IFFAT OMAR SHAMEFUL DEFENCE & N | Thu 24 Dec, 07:23 PM PKT
 - [queued] promo | [YouTube] LAHORE’S ROYAL WEDDING! MARYAM NAWAZ’S LAVISH DISPLAY | SALM | Thu 24 Dec, 07:23 PM PKT
 - [published] normal | Defence Production Bill Sails Through Senate Following Passage by NA | Thu 24 Dec, 07:23 PM PKT
-- [queued] normal | At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Kh | Thu 24 Dec, 07:33 PM PKT
+- [published] normal | At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Kh | Thu 24 Dec, 07:33 PM PKT
 - [queued] normal | David Warner Joins Rawalpindiz as Third Direct Overseas Signing for PS | Thu 24 Dec, 07:43 PM PKT
 - [queued] normal | Gold Prices in Pakistan Latest Update for December 24, 2026 | Thu 24 Dec, 07:53 PM PKT
 - [queued] normal | Petition Seeks Complete Ban on Netflix and Amazon Prime Video in Pakis | Thu 24 Dec, 08:03 PM PKT
 - [queued] normal | PM Shehbaz Says 'Quaid’s Pakistan is Shining' Ahead of 150th Birth Ann | Thu 24 Dec, 08:13 PM PKT
+- [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKIS | Fri 25 Dec, 01:03 AM PKT
+- [queued] promo | [YouTube] BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? | Fri 25 Dec, 01:03 AM PKT
+- [queued] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
+- [queued] normal | Dutch court orders immediate ban on Meta smart glasses | Fri 25 Dec, 01:13 AM PKT
+- [queued] normal | PM Shehbaz calls for national consensus on development agenda | Fri 25 Dec, 01:23 AM PKT
+- [queued] normal | Regulatory framework endorsed for privatising FESCO, GEPCO and IESCO | Fri 25 Dec, 01:33 AM PKT
+- [queued] normal | Pakistan and Brunei exchange MoUs to combat drug trafficking | Fri 25 Dec, 01:43 AM PKT
+- [queued] normal | Another tanker catches fire in Strait of Hormuz, says Iranian navy | Fri 25 Dec, 01:53 AM PKT
 
 ## Publishing this run
-- Published 'Defence Production Bill Sails Through Senate Following Passage by NA'.
+- Published 'At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Khyber'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 7628 | output tokens: 3730
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 5 | prompt tokens: 9231 | output tokens: 3542
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+    "message": "This model is currently experiencing high demand. Spikes i
