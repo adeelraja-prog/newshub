@@ -1,16 +1,14 @@
-# News Hub report - Thu 24 Dec, 01:29 AM PKT
+# News Hub report - Thu 24 Dec, 05:39 AM PKT
 
 ## Collection
-- New items this run: 136 | items in rolling pool: 285
-- Unique story clusters: 250 (duplicates merged: 35)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 6
-- Items per outlet: Geo News 21, Pakistan Today 16, Al Jazeera 14, Dawn 10, The Express Tribune 9, ARY News 8, samaa tv 7, The News International 5, Ars Technica 5, Profit by Pakistan Today 5, Dawn Latest 3, TechCrunch 3
+- New items this run: 63 | items in rolling pool: 199
+- Unique story clusters: 186 (duplicates merged: 13)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
+- Items per outlet: Al Jazeera 16, The Express Tribune 10, Geo News 7, Business Recorder 6, BBC 3, The News International 2, GSMArena 2, BBC Health 2, Dunya News 1, Jang Urdu 1, The Verge 1, TechCrunch 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPORT | PAKISTAN POLITICS | https://www.youtube.com/watch?v=t7mlq3HWRcQ
-- Pakistan Inside Adeel Raja: POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI HUMILIATED, SAMAR BILOUR & IMRAN KHAN | https://www.youtube.com/watch?v=AR1-mRnU9PM
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -26,25 +24,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 110/120 | empty: 4 | failed: 6 | malformed/partial: 7
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Samaa TV Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Judiciary and Courts Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Pakistan Parliament Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Middle East Politics Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: WHO | HTTP/status=200 | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: CNN India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 7 items
+### US and China extend trade truce to July 10  [NORMAL]
+- Poster: امریکہ اور چین نے تجارتی معاہدے میں چھ ماہ کی توسیع کر دی / US-China trade truce extended | category us_politics
+- Alternative headline: Trump announces six-month extension of US-China trade truce
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/696346-trump-says-us-china-trade-truce-will-remain-in-place-until-july-10 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696346-trump-says-us-china-trade-truce-will-remain-in-place-until-july-10
+- Supporting coverage: Geo News
+- Keywords: US-China trade truce, Donald Trump, tariffs, Xi Jinping, Busan Agreement, trade tensions | hashtags: #USChina #TradeTruce #DonaldTrump #Tariffs #WorldNews
+- Scheduled: Thu 24 Dec, 05:39 AM PKT
+- Caption:
+```
+The United States and China have agreed to extend their trade truce by another six months to prevent further economic escalation.
+
+The United States and China have agreed to extend their trade truce by six months, maintaining existing tariff levels until July 10. US President Donald Trump announced the decision, emphasizing his relationship with Chinese President Xi Jinping to prevent further escalation amid ongoing technology and market disputes.
+
+امریکہ اور چین نے اپنے تجارتی معاہدے میں مزید چھ ماہ کی توسیع پر اتفاق کر لیا ہے، جس کے تحت 10 جولائی تک موجودہ ٹیرف کی سطح برقرار رہے گی۔ امریکی صدر ڈونلڈ ٹرمپ نے اس فیصلے کا اعلان کرتے ہوئے کہا کہ اس کا مقصد ٹیکنالوجی اور مارکیٹ کے تنازعات کے باوجود کشیدگی میں مزید اضافے کو روکنا ہے۔
+
+According to a report by Geo News
+
+#USChina #TradeTruce #DonaldTrump #Tariffs #WorldNews
+```
+
+### Pakistan and Brunei discuss strategic energy partnership  [NORMAL]
+- Poster: پاکستان اور برونائی کے درمیان اسٹریٹجک انرجی شراکت داری پر گفتگو / Pakistan, Brunei discuss energy partnership | category economy
+- Alternative headline: Energy cooperation high on agenda in Pakistan-Brunei talks
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExLTEgxTDI3YUhXOVpZSE1DZUp6bV96a1Y1TXpjUTN2S1BiVExEei1rUTlRMVVrb3VvMGw0elUtaWQ3UlRSd0VBTk1UanhyNTdIZUllWEFscWJYVGxPTEN2dVJYRVdaT0IxSm9Pc21TU0x4MWs3Y3Y1OUVLTTBxQzRYelpjb2FibGdMdTlJTmRBd1k0WTlTNmZLZldGQWs?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExLTEgxTDI3YUhXOVpZSE1DZUp6bV96a1Y1TXpjUTN2S1BiVExEei1rUTlRMVVrb3VvMGw0elUtaWQ3UlRSd0VBTk1UanhyNTdIZUllWEFscWJYVGxPTEN2dVJYRVdaT0IxSm9Pc21TU0x4MWs3Y3Y1OUVLTTBxQzRYelpjb2FibGdMdTlJTmRBd1k0WTlTNmZLZldGQWs?oc=5
+- Supporting coverage: samaa tv, The Express Tribune
+- Keywords: energy partnership, Pakistan, Brunei, Petroleum Division, strategic cooperation, energy talks | hashtags: #Pakistan #Brunei #EnergyPartnership #Diplomacy #Economy
+- Scheduled: Thu 24 Dec, 05:49 AM PKT
+- Caption:
+```
+Pakistan and Brunei have held discussions to explore and enhance cooperation in the strategic energy sector.
+
+Pakistan and Brunei have engaged in high-level discussions focusing on building a strategic energy partnership. The talks, highlighted by official channels, aim to strengthen bilateral cooperation and explore new avenues of energy collaboration between the two nations.
+
+پاکستان اور برونائی کے درمیان اسٹریٹجک انرجی شراکت داری کے قیام اور اسے فروغ دینے کے حوالے سے اہم بات چیت کی گئی ہے۔ اس بات چیت کا مقصد دونوں ممالک کے درمیان دوطرفہ تعاون کو مضبوط بنانا اور توانائی کے شعبے میں تعاون کے نئے مواقع تلاش کرنا ہے۔
+
+First reported by samaa tv
+
+#Pakistan #Brunei #EnergyPartnership #Diplomacy #Economy
+```
+
+### Pakistan's rice exports to China surge to $147 million  [NORMAL]
+- Poster: چین کے لیے پاکستان کی چاول کی برآمدات 147 ملین ڈالر ہو گئیں / Pakistan rice exports to China hit $147m | category economy
+- Alternative headline: China imports $147m worth of Pakistani rice in 11 months
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/pakistans-rice-exports-to-china-rise-to-147-million | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistans-rice-exports-to-china-rise-to-147-million
+- Supporting coverage: ARY News, The Express Tribune
+- Keywords: rice exports, China, Pakistan exports, GACC, broken rice, trade data | hashtags: #RiceExports #PakistanEconomy #ChinaTrade #BusinessNews #Exports
+- Scheduled: Thu 24 Dec, 05:59 AM PKT
+- Caption:
+```
+Pakistan's rice exports to China surged nearly 198 percent year-on-year, reaching $147.01 million during the first eleven months of 2026.
+
+Pakistan's rice exports to China experienced a massive growth of nearly 198 percent, totaling $147.01 million in the first 11 months of 2026 compared to last year. According to Chinese customs data, broken rice categories drove the surge, recording exceptionally high growth rates alongside milled rice varieties.
+
+سال 2026 کے پہلے گیارہ مہینوں کے دوران چین کے لیے پاکستان کی چاول کی برآمدات میں تقریباً 198 فیصد اضافہ ہوا ہے اور یہ 147.01 ملین ڈالر تک پہنچ گئی ہیں۔ چین کے کسٹم کے اعداد و شمار کے مطابق، اس اضافے کی بڑی وجہ ٹوٹے ہوئے چاول کی برآمدات میں زبردست نمو ہے۔
+
+According to trade data reported by ARY News
+
+#RiceExports #PakistanEconomy #ChinaTrade #BusinessNews #Exports
+```
+
+### King Charles and Royals face criticism over Christmas tradition  [NORMAL]
+- Poster: برطانوی شاہی خاندان کی کرسمس روایت کو تنقید کا سامنا / Royal Christmas tradition faces backlash | category lifestyle
+- Alternative headline: Royal family's Christmas tradition labelled patronising
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFprclVaSUsxNUR5ODh3S09sRVhRbE41c05jaEFvNmRMUGFKYnZEZnhoMEZTbnBaa0NfSjlBSjVLdFRpSlNRZXM5SkFsdXFjVEVhSnYyd3lZNzZXOXotOHUtTHhZT1pzWmZtby0xOElYWDdKMTVrTmhWeHE5RXhGdENDcnllSFFUdjVzR0lmQjhycm5qTUhkdk5RXzI1eENldnpOcmZRdkJpVjTSAacBQVVfeXFMUHUxbTZ4dWJkTTk2SVFlQXVqWGRWNWNVQUp1bG4xRnYyZDBvbW5makFSeHNMdFo1aUo4dUVtTUR1Ukh2SkFRczBQUzY5aDRsbjVnSHhMa3BoUnktX0Y0YWpNZWZHMGZ6TnR1M0RSSWVfVFg1VGRXVkNFS0E1b2h5RGJaNzRvXy1GemdlYVp6MGtuM19TdjN3UHV4RmQ5VF8wX0FDNElOV00?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFprclVaSUsxNUR5ODh3S09sRVhRbE41c05jaEFvNmRMUGFKYnZEZnhoMEZTbnBaa0NfSjlBSjVLdFRpSlNRZXM5SkFsdXFjVEVhSnYyd3lZNzZXOXotOHUtTHhZT1pzWmZtby0xOElYWDdKMTVrTmhWeHE5RXhGdENDcnllSFFUdjVzR0lmQjhycm5qTUhkdk5RXzI1eENldnpOcmZRdkJpVjTSAacBQVVfeXFMUHUxbTZ4dWJkTTk2SVFlQXVqWGRWNWNVQUp1bG4xRnYyZDBvbW5makFSeHNMdFo1aUo4dUVtTUR1Ukh2SkFRczBQUzY5aDRsbjVnSHhMa3BoUnktX0Y0YWpNZWZHMGZ6TnR1M0RSSWVfVFg1VGRXVkNFS0E1b2h5RGJaNzRvXy1GemdlYVp6MGtuM19TdjN3UHV4RmQ5VF8wX0FDNElOV00?oc=5
+- Supporting coverage: The News International
+- Keywords: King Charles, British Royals, Christmas tradition, royal backlash, criticism | hashtags: #KingCharles #RoyalFamily #Christmas #UKNews #Tradition
+- Scheduled: Thu 24 Dec, 06:09 AM PKT
+- Caption:
+```
+King Charles and the British Royal Family have drawn criticism over a holiday tradition deemed patronising.
+
+King Charles and members of the British royal family have found themselves facing public and media criticism regarding a specific Christmas tradition, with critics labelling the long-standing practice as patronising during the holiday season.
+
+برطانوی بادشاہ چارلس اور شاہی خاندان کے دیگر افراد کو کرسمس کی ایک روایت پر شدید تنقید کا سامنا کرنا پڑا ہے، جسے مبصرین نے توہین آمیز اور عوام سے کٹی ہوئی روایت قرار دیا ہے۔
+
+First reported by The News International
+
+#KingCharles #RoyalFamily #Christmas #UKNews #Tradition
+```
+
+### Austrian man fined 150 euros over loud alarm clock  [NORMAL]
+- Poster: آسٹریا میں تیز آواز والا الارم بجانے پر شہری کو جرمانہ / Man fined 150 euros for loud alarm | category other
+- Alternative headline: Neighbours complain: Man fined 150 euros for loud alarm
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnd5M1BSbjgyMVRYRnB3aXlKRXo5cFJDUWdEdk13U0xDYzJndUROZmVibTVXallNYTVlUEY4azZvY01jZzNtT1loTE9lMjVCWG1TWm8wZy1wZ0xfUDdsb0VVMVFtck04UkZjWDh4Y2J1ZWVua1FCYU9Od0FNbFI2c2lSZVJrQnowSUJYVQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnd5M1BSbjgyMVRYRnB3aXlKRXo5cFJDUWdEdk13U0xDYzJndUROZmVibTVXallNYTVlUEY4azZvY01jZzNtT1loTE9lMjVCWG1TWm8wZy1wZ0xfUDdsb0VVMVFtck04UkZjWDh4Y2J1ZWVua1FCYU9Od0FNbFI2c2lSZVJrQnowSUJYVQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: alarm clock fine, Austria, neighbours, fined 150 euros, odd news | hashtags: #Austria #OddNews #AlarmClock #Fined #WorldNews
+- Scheduled: Thu 24 Dec, 06:19 AM PKT
+- Caption:
+```
+An Austrian man has been ordered to pay a fine after his unusually loud alarm clock disturbed neighbours.
+
+An Austrian man has been issued a 150-euro fine following complaints from neighbours who were repeatedly disturbed by his excessively loud alarm clock. Local authorities acted on the disturbances, resulting in the financial penalty for the resident.
+
+آسٹریا میں ایک شخص کو تیز آواز والے الارم کلاک کے ذریعے پڑوسیوں کو مسلسل تنگ کرنے پر 150 یورو کا جرمانہ عائد کیا گیا ہے۔ مقامی حکام نے پڑوسیوں کی شکایت پر کارروائی کرتے ہوئے یہ جرمانہ عائد کیا۔
+
+According to Dawn
+
+#Austria #OddNews #AlarmClock #Fined #WorldNews
+```
+
+### 2027: The year of unfinished wars?  [NORMAL]
+- Poster: 2027: کیا یہ نامکمل جنگوں کا سال ہوگا؟ / 2027: The year of unfinished wars? | category war
+- Alternative headline: Looking ahead: Will 2027 remain defined by global conflicts?
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdkMwaFZCbEtRS3JSQ1BsMXVsZ21hZkJ4TElfcnNhcER3eExrYnNxd3dfYXNMWk9la1JmWGs2VWVCcm1jbUh2QXVudEtUc0RfRDdJTEhDX2dKcW5lVVI5NWh2TUEydGgtaE55eW9pREFFckhM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdkMwaFZCbEtRS3JSQ1BsMXVsZ21hZkJ4TElfcnNhcER3eExrYnNxd3dfYXNMWk9la1JmWGs2VWVCcm1jbUh2QXVudEtUc0RfRDdJTEhDX2dKcW5lVVI5NWh2TUEydGgtaE55eW9pREFFckhM?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: unfinished wars, 2027 outlook, global conflicts, geopolitics, Dawn analysis | hashtags: #GlobalConflicts #Geopolitics #2027Outlook #ForeignPolicy #WorldNews
+- Scheduled: Thu 24 Dec, 06:29 AM PKT
+- Caption:
+```
+As the world looks ahead, analysts question whether 2027 will be marked by persistent and unresolved global conflicts.
+
+An analytical piece published by Dawn explores the geopolitical outlook for the upcoming year, raising critical questions about whether 2027 will inherit and struggle with a multitude of unfinished and unresolved global wars and conflicts.
+
+ڈان میں شائع ہونے والے ایک تجزیاتی مضمون میں آنے والے سال کے جغرافیائی سیاسی منظرنامے کا جائزہ لیا گیا ہے، جس میں یہ اہم سوال اٹھایا گیا ہے کہ آیا 2027 بھی نامکمل اور حل طلب عالمی جنگوں اور تنازعات کا سال ہی رہے گا۔
+
+First reported by Dawn
+
+#GlobalConflicts #Geopolitics #2027Outlook #ForeignPolicy #WorldNews
+```
+
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -199,30 +334,24 @@
 - [published] normal | Pakistan and Oman reaffirm commitment to regional peace and mediation  | Tue 22 Dec, 08:41 PM PKT
 - [published] normal | Pentagon chief Hegseth summoned to testify on Iran war in January | Tue 22 Dec, 08:51 PM PKT
 - [published] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN’S SISTERS DENIED MEETING AGAIN! SHEHBAZ SHARIF’S  | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN’S RED LINE: PUBLIC REACTION IN PESHAWAR | PTI LEA | Wed 23 Dec, 07:59 PM PKT
 - [queued] promo | [YouTube] MAULANA GHAFOOR HAIDERI ARRESTED! SPEAKER UNAWARE? | WHO DRA | Wed 23 Dec, 07:59 PM PKT
 - [queued] promo | [YouTube] WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPO | Thu 24 Dec, 01:29 AM PKT
 - [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
+- [published] normal | US and China extend trade truce to July 10 | Thu 24 Dec, 05:39 AM PKT
+- [queued] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
+- [queued] normal | Pakistan's rice exports to China surge to $147 million | Thu 24 Dec, 05:59 AM PKT
+- [queued] normal | King Charles and Royals face criticism over Christmas tradition | Thu 24 Dec, 06:09 AM PKT
+- [queued] normal | Austrian man fined 150 euros over loud alarm clock | Thu 24 Dec, 06:19 AM PKT
+- [queued] normal | 2027: The year of unfinished wars? | Thu 24 Dec, 06:29 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E-AZAM? IMRAN KHAN ON PAROLE?'.
+- Published 'US and China extend trade truce to July 10'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7930 | output tokens: 2922
-- Errors: 4
+- Calls: 3 | prompt tokens: 7605 | output tokens: 3439
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
