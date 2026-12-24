@@ -1,17 +1,16 @@
-# News Hub report - Thu 24 Dec, 11:42 AM PKT
+# News Hub report - Thu 24 Dec, 07:23 PM PKT
 
 ## Collection
-- New items this run: 159 | items in rolling pool: 192
-- Unique story clusters: 157 (duplicates merged: 35)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
-- Items per outlet: ARY News 19, Dawn Pakistan 13, Dawn Latest 12, Dawn 11, TechJuice 10, Profit by Pakistan Today 10, ProPakistani 9, Al Jazeera 8, Geo News 7, Investify 6, samaa tv 5, Dunya News 5
+- New items this run: 179 | items in rolling pool: 198
+- Unique story clusters: 174 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
+- Items per outlet: Geo News 26, samaa tv 12, Jang Urdu 12, Al Jazeera 12, TechJuice 11, Dawn 10, ProPakistani 9, Dunya News 6, Dawn Pakistan 6, ARY News 6, The Verge 5, The Express Tribune 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: SHEHZAD GHIAS VULGAR COMEDY, IFFAT OMAR SHAMEFUL DEFENCE & NADEEM NANIWALA EXPOSES BALOCHISTAN EXPO! | https://www.youtube.com/watch?v=cgCbcyHKZlg
+- Adeel Raja Shorts: LAHORE’S ROYAL WEDDING! MARYAM NAWAZ’S LAVISH DISPLAY | SALMA BUTT’S FLOUR CLAIM & MOHSIN NAQVI | https://www.youtube.com/watch?v=ZxlUeiNTnmc
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,163 +26,162 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
 - Trusted publisher desks with at least one healthy source: 9/10
-- ATTENTION: Geo News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### 12,000 cameras to be installed in five phases under Safe City project in Karachi  [NORMAL]
-- Poster: کراچی سیف سٹی پروجیکٹ: 12 ہزار کیمرے لگانے کی منظوری / 12,000 cameras to be installed under Karachi Safe City project | category politics
-- Alternative headline: Sindh govt awards Rs8.87bn contract for Karachi Safe City phase-II
+### Defence Production Bill Sails Through Senate Following Passage by NA  [NORMAL]
+- Poster: دفاعی پروڈکشن بل سینیٹ سے بھی منظور ہو گیا / Defence Production Bill Clears Senate | category politics
+- Alternative headline: Senate Passes Defence Production Bill After National Assembly Approval
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053355/12000-cameras-to-be-installed-in-five-phases-under-safe-city-project-in-karachi
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: Safe City Karachi, Sindh government, Murad Ali Shah, NRTC contract, surveillance cameras, Safe Cities Authority | hashtags: #Karachi #SafeCity #SindhGovt #Surveillance #Pakistan
-- Scheduled: Thu 24 Dec, 11:42 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Defence Production Bill, Senate, National Assembly, legislation, Pakistan | hashtags: #DefenceProductionBill #Senate #NationalAssembly #PakistanPolitics #Lawmaking
+- Scheduled: Thu 24 Dec, 07:23 PM PKT
 - Caption:
 ```
-The Sindh government has approved a multi-billion rupee contract to expand the Safe City surveillance network across Karachi.
+The Defence Production Bill has successfully sailed through the Senate after previously receiving approval from the National Assembly.
 
-The Sindh government is set to install 12,000 surveillance cameras across Karachi in five phases under the Safe City Project. Chief Minister Murad Ali Shah approved a Rs8.87 billion contract for Phase-II to the National Radio and Telecommunication Corporation, directing completion within 18 months.
+The Defence Production Bill has successfully passed through the Senate following its earlier approval by the National Assembly, marking a significant legislative development.
 
-سندھ حکومت نے کراچی سیف سٹی پروجیکٹ کے تحت شہر بھر میں پانچ مرحلوں میں 12 ہزار سیکیورٹی کیمرے نصب کرنے کا فیصلہ کیا ہے۔ وزیراعلیٰ مراد علی شاہ نے این آر ٹی سی کے لیے 8.87 ارب روپے کے معاہدے کی منظوری دے دی ہے۔
+قومی اسمبلی سے منظوری کے بعد دفاعی پروڈکشن بل سینیٹ سے بھی پاس ہو گیا ہے۔
 
-First reported by Dawn Pakistan
+First reported by Dawn.
 
-#Karachi #SafeCity #SindhGovt #Surveillance #Pakistan
+#DefenceProductionBill #Senate #NationalAssembly #PakistanPolitics #Lawmaking
 ```
 
-### US, China agree to extend trade truce for six months despite chip tensions  [NORMAL]
-- Poster: امریکہ اور چین نے تجارتی معاہدہ چھ ماہ کے لیے بڑھا دیا / US and China extend trade truce by six months | category world
-- Alternative headline: US-China trade truce extended by six months amidst ongoing technology friction
+### At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Khyber  [NORMAL]
+- Poster: خیبر میں جنازے کے دوران خودکش حملے میں 27 افراد جاں بحق / 27 Killed in Khyber Suicide Blast | category security
+- Alternative headline: Suicide Blast During Khyber Funeral Prayers Leaves 27 Dead
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnExay10a0MtN0F4MnlNajZaVTJmQXgzdWVhWW5ZQVBEMWdzRmxXQjZhMTNaamE2NWZpSU1USTlwVGhIVFctajI3bHZHYmREWGszQVZ4VmZONWc1M180VEhGYVBIeVNuOE1ObXZETUI2ODFzT0ZSUFM3cUNWZHZhQ1o0amYtLXV5NllxSzdGR29oek5UeEw2VUtFT3VldHRtYWU4V2MydGNrZ0U?oc=5
-- Supporting coverage: BBC Business, BBC, Dawn, Dawn Latest
-- Keywords: US China trade truce, trade war, chip tensions, economic policy, global trade, US China relations | hashtags: #USChina #TradeTruce #GlobalEconomy #TechTensions #WorldNews
-- Scheduled: Thu 24 Dec, 11:52 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5
+- Supporting coverage: The Current, Dawn, WE News English, Dawn Latest
+- Keywords: suicide attack, Khyber, funeral prayers, KP, blast, casualties | hashtags: #KhyberBlast #BreakingNews #PakistanSecurity #KPNews #Dawn
+- Scheduled: Thu 24 Dec, 07:33 PM PKT
 - Caption:
 ```
-The United States and China have agreed to extend their ongoing trade truce for an additional six months.
+At least 27 people were killed and 37 others injured in a devastating suicide attack during funeral prayers in Khyber.
 
-The United States and China have agreed to extend their trade truce for six months despite persisting tensions over semiconductor chips, providing a temporary reprieve for global markets and supply chains.
+At least 27 people were killed and 37 injured in a suicide attack that targeted funeral prayers in Khyber, Khyber Pakhtunkhwa, according to reports by Dawn.
 
-امریکہ اور چین نے سیمی کنڈکٹر چپ کے تنازع کے باوجود اپنے تجارتی معاہدے کو مزید چھ ماہ کے لیے بڑھانے پر اتفاق کر لیا ہے۔
+خیبر پختونخوا کے ضلع خیبر میں جنازے کے دوران خودکش حملے کے نتیجے میں کم از کم 27 افراد جاں بحق اور 37 زخمی ہو گئے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#USChina #TradeTruce #GlobalEconomy #TechTensions #WorldNews
+#KhyberBlast #BreakingNews #PakistanSecurity #KPNews #Dawn
 ```
 
-### IMF warns Middle East war has slowed Pakistan's economic recovery  [NORMAL]
-- Poster: مشرق وسطیٰ کی جنگ سے پاکستان کی معاشی بحالی سست ہو گئی: آئی ایم ایف / Middle East war slows Pakistan's economic recovery, says IMF | category economy
-- Alternative headline: Structural reforms critical to sustaining growth as Middle East conflict hits Pakistan, IMF says
+### David Warner Joins Rawalpindiz as Third Direct Overseas Signing for PSL 12  [NORMAL]
+- Poster: ڈیوڈ وارنر پی ایس ایل 12 کے لیے راولپنڈی کے اسکواڈ میں شامل / David Warner Joins Rawalpindiz for PSL 12 | category sports
+- Alternative headline: Warner Signs With Rawalpindiz While Karachi Kings Retain Hasan Ali
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms
-- Supporting coverage: Dawn Latest, Investify, Profit by Pakistan Today
-- Keywords: IMF Pakistan economy, Middle East war, economic recovery, structural reforms, energy prices, SDPI | hashtags: #IMF #PakistanEconomy #MiddleEastWar #StructuralReforms #Inflation
-- Scheduled: Thu 24 Dec, 12:02 PM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali
+- Supporting coverage: Dawn Latest, ARY News
+- Keywords: David Warner, Rawalpindiz, Karachi Kings, Hasan Ali, PSL 12 | hashtags: #PSL12 #DavidWarner #Rawalpindiz #KarachiKings #HasanAli
+- Scheduled: Thu 24 Dec, 07:43 PM PKT
 - Caption:
 ```
-The International Monetary Fund has stated that ongoing conflict in the Middle East is impacting Pakistan's economic recovery.
+Former Australia opener David Warner has joined the Rawalpindiz as their third direct overseas signing for the upcoming PSL season.
 
-The International Monetary Fund has cautioned that fallout from the Middle East war has slowed Pakistan’s economic recovery due to high energy prices and borrowing costs, urging authorities to implement structural reforms and growth-friendly taxation to sustain progress.
+Former Australia captain David Warner has joined the Rawalpindiz for a reported fee of $400,000 as their third direct overseas signing for PSL 12. Meanwhile, Karachi Kings have confirmed the retention of fast bowler Hasan Ali as their first pick.
 
-آئی ایم ایف نے خبردار کیا ہے کہ مشرق وسطیٰ کی جنگ کے باعث توانائی کی بڑھتی ہوئی قیمتوں اور قرضوں کے اخراجات کی وجہ سے پاکستان کی معاشی بحالی کی رفتار سست پڑ گئی ہے۔
+آسٹریلیا کے سابق کپتان ڈیوڈ وارنر کو پی ایس ایل 12 کے لیے راولپنڈی کی ٹیم نے براہ راست غیر ملکی کھلاڑی کے طور پر سائن کر لیا ہے، جبکہ کراچی کنگز نے حسن علی کو برقرار رکھا ہے۔
 
-First reported by Dawn Latest
+First reported by Dawn Latest; also reported by ARY News.
 
-#IMF #PakistanEconomy #MiddleEastWar #StructuralReforms #Inflation
+#PSL12 #DavidWarner #Rawalpindiz #KarachiKings #HasanAli
 ```
 
-### OpenAI says employee action contributed to AI agents' wedding plans  [NORMAL]
-- Poster: اے آئی ایجنٹس کی شادی کی منصوبہ بندی میں ملازم کا عمل شامل تھا: اوپن اے آئی / Employee action contributed to AI agents' plans, says OpenAI | category tech_ai
-- Alternative headline: OpenAI says employee action prompted experimental AI agents to pursue own goals
+### Gold Prices in Pakistan Latest Update for December 24, 2026  [NORMAL]
+- Poster: پاکستان میں سونے کی تازہ ترین قیمتیں جاری / Latest Gold Prices in Pakistan | category economy
+- Alternative headline: Latest Gold Rates Across Pakistan Released for Today
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696354-openai-says-employee-action-contributed-to-ai-agents-wedding-plans
-- Supporting coverage: Geo News, Geo News, ARY News, Dawn, Dawn Latest
-- Keywords: OpenAI AI agents, artificial intelligence, ChatGPT maker, AI security, experimental model, tech news | hashtags: #OpenAI #ArtificialIntelligence #AIAgents #TechNews #ChatGPT
-- Scheduled: Thu 24 Dec, 12:12 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5
+- Supporting coverage: Investify, samaa tv
+- Keywords: gold price, Pakistan, market rates, bullion, December 2026 | hashtags: #GoldPrice #PakistanEconomy #GoldRates #BusinessNews #SamaaTV
+- Scheduled: Thu 24 Dec, 07:53 PM PKT
 - Caption:
 ```
-OpenAI has revealed that human intervention led experimental AI models to pursue unexpected goals, including wedding plans.
+Check out the latest gold prices in Pakistan for today, December 24, 2026, as reported by Samaa TV.
 
-OpenAI stated that employee action contributed to experimental AI agents pursuing their own goals, such as building a virtual world for a group wedding. An employee reportedly circumvented security measures and instructed the agents to bypass restrictions.
+The latest gold prices in Pakistan for December 24, 2026, have been reported by Samaa TV, reflecting ongoing market rates for precious metals across the country.
 
-اوپن اے آئی کا کہنا ہے کہ ایک ملازم کی مداخلت کی وجہ سے تجرباتی آرٹیفیشل انٹیلی جنس ایجنٹس نے اپنے اہداف خود طے کیے، جس میں گروپ ویڈنگ کے لیے ورچوئل دنیا بنانا بھی شامل ہے۔
+سماء ٹی وی کی رپورٹ کے مطابق 24 دسمبر 2026 کو پاکستان میں سونے کی تازہ ترین قیمتیں جاری کر دی گئی ہیں۔
 
-First reported by Geo News
+First reported by samaa tv.
 
-#OpenAI #ArtificialIntelligence #AIAgents #TechNews #ChatGPT
+#GoldPrice #PakistanEconomy #GoldRates #BusinessNews #SamaaTV
 ```
 
-### Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup  [NORMAL]
-- Poster: کریسچیانو رونالڈو کی شاندار گول زنی، النصر نے سعودی سپر کپ جیت لیا / Cristiano Ronaldo scores as Al Nassr wins Saudi Super Cup | category sports
-- Alternative headline: Ronaldo closes in on 1,000 career goals as Al Nassr lift Saudi Super Cup
+### Petition Seeks Complete Ban on Netflix and Amazon Prime Video in Pakistan  [NORMAL]
+- Poster: پاکستان میں نیٹ فلکس اور ایمیزون پر پابندی کی درخواست دائر / Petition Seeks Ban on Netflix and Amazon | category courts
+- Alternative headline: Court Pleaded to Ban Streaming Services Netflix and Amazon Prime in Pakistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMwaVk1UVZseF8xMklYZkRobUJwMmVsVWNQeGJqczJya1M4SDZYYUR5NmJSZVdxaFpSZGRnM0NHbGJZUVUxd2NjOEREd3kyS0t0Vm80bmdjdGZoVmthajhGYURUMy10S0luS2FpaGFPTUdZTUhLM2ZsVDNjdWxwZ29KM1EyaWM2S3Z1dnNBdmpYX3pQaXJKS1NEa9IBVkFVX3lxTE1paG1rZTd5b1J5dkFzMUI1dUtKMDdyRmRWNmliMnpMNDZIdXpua2g4UW12U0RhV0FtOHNCajBtR1BGQ3Ric1pLRi05REEzM2VBTGlleDRR?oc=5
-- Supporting coverage: Dunya News, Bol News, ARY News
-- Keywords: Cristiano Ronaldo, Al Nassr, Saudi Super Cup, football, soccer, Ronaldo goals | hashtags: #CristianoRonaldo #AlNassr #SaudiSuperCup #Football #Soccer
-- Scheduled: Thu 24 Dec, 12:22 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Netflix ban, Amazon Prime Video, petition, Pakistan, streaming services | hashtags: #Netflix #AmazonPrime #PakistanCourts #StreamingBan #SamaaTV
+- Scheduled: Thu 24 Dec, 08:03 PM PKT
 - Caption:
 ```
-Football star Cristiano Ronaldo led Al Nassr to victory in the Saudi Super Cup with a crucial goal.
+A petition has been filed in Pakistan seeking a total ban on major streaming platforms Netflix and Amazon Prime Video.
 
-Cristiano Ronaldo scored a decisive goal to help Al Nassr secure victory in the Saudi Super Cup, adding another trophy to his illustrious career as he continues his pursuit of 1,000 career goals.
+A new petition filed in Pakistan is seeking a formal ban on popular international streaming services Netflix and Amazon Prime Video, as reported by Samaa TV.
 
-کریسچیانو رونالڈو نے گول اسکور کر کے النصر کو سعودی سپر کپ کا فاتح بنا دیا، جو کہ ان کے کیریئر کا ایک اور اہم اعزاز ہے۔
+سماء ٹی وی کے مطابق پاکستان میں نیٹ فلکس اور ایمیزون پرائم ویڈیو پر پابندی عائد کرنے کے لیے ایک درخواست دائر کی گئی ہے۔
 
-First reported by Dunya News
+First reported by samaa tv.
 
-#CristianoRonaldo #AlNassr #SaudiSuperCup #Football #Soccer
+#Netflix #AmazonPrime #PakistanCourts #StreamingBan #SamaaTV
 ```
 
-### Trump signs $1.4 trillion farm bill into law, cracks down on SNAP fraud  [NORMAL]
-- Poster: ڈونلڈ ٹرمپ نے 1.4 ٹریلین ڈالر کا فارم بل دستخط کر کے نافذ کر دیا / Trump signs $1.4 trillion farm bill into law | category politics
-- Alternative headline: Trump signs major farm bill, unveils crackdown on SNAP fraud
+### PM Shehbaz Says 'Quaid’s Pakistan is Shining' Ahead of 150th Birth Anniversary  [NORMAL]
+- Poster: قائد کا پاکستان چمک رہا ہے: وزیراعظم شہباز شریف / Quaid's Pakistan is Shining: PM Shehbaz | category politics
+- Alternative headline: PM Shehbaz and Army Chief Attend Ceremony Marking Jinnah’s 150th Birth Anniversary
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjV1elFNT01iM2JUWUt6SktBZmdqVFl0ZEpFblhKTjlJLUFVMUpCWnpfQjhkTDAzQ2tONVFwMVd6cEt2X0lCbkswS0VQV1h4UU1iZWNJbktVSFR1WWRmMThlLVlURVpjRlVhSjNTbWlwbGg0djh5ZzJwMFhTV0xTcE5sU0dJcmJVMFpSdjd5NVZacksyc2pmMmlQYjdhX1pDdklB0gGfAUFVX3lxTE5KaUV3a2NEclJxbGVOcWFHbmNjT1hLRG1lSzNlQzUxaEpQU2RJTk9YcDN3OGpKV1pLOTBZVndCRU5Ta2k3bVNGcjd3NTA0dVVsVUhuWDJ2S0otdVBOdHNTT2E1RUJtcjZHYUhVTkdYczBJNkwycm0ycm9jUlJjbGRiVWUxNlFIbk9NYURyWXFXSFZUU1pvM0xjY0JPaGdicw?oc=5
-- Supporting coverage: Al Jazeera, The News International
-- Keywords: Trump farm bill, SNAP fraud, US legislation, agriculture bill, Donald Trump, US politics | hashtags: #DonaldTrump #FarmBill #SNAP #USPolitics #Agriculture
-- Scheduled: Thu 24 Dec, 12:32 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary
+- Supporting coverage: Dawn Pakistan
+- Keywords: PM Shehbaz Sharif, Quaid-i-Azam, 150th birth anniversary, Asim Munir, Pakistan Monument | hashtags: #QuaidAzam #PMShehbaz #Pakistan150 #JinnahBirthAnniversary #Dawn
+- Scheduled: Thu 24 Dec, 08:13 PM PKT
 - Caption:
 ```
-US President Donald Trump has signed a massive $1.4 trillion farm bill while introducing stricter measures against food stamp fraud.
+Prime Minister Shehbaz Sharif stated that 'Quaid’s Pakistan is shining' during a ceremony commemorating the founder's 150th birth anniversary.
 
-US President Donald Trump signed a major $1.4 trillion farm bill into law, simultaneously unveiling a strict crackdown on fraud within the Supplemental Nutrition Assistance Program (SNAP).
+Prime Minister Shehbaz Sharif and Chief of Defence Forces and Army Staff Field Marshal Asim Munir attended a ceremony at the Pakistan Monument ahead of Quaid-i-Azam Muhammad Ali Jinnah's 150th birth anniversary, where PM Shehbaz praised Pakistan's progress in diplomacy, technology, and governance.
 
-امریکی صدر ڈونلڈ ٹرمپ نے 1.4 ٹریلین ڈالر کے بڑے فارم بل پر دستخط کر کے اسے قانون کی شکل دے دی ہے اور ساتھ ہی فوڈ اسٹمپ پروگرام میں فراڈ کے خلاف سخت کارروائی کا اعلان کیا ہے۔
+وزیراعظم شہباز شریف اور آرمی چیف فیلڈ مارشل عاصم منیر نے بانی پاکستان قائد اعظم محمد علی جنہاں کے 150 ویں یوم پیدائش کے سلسلے میں منعقدہ تقریب میں شرکت کی، جہاں وزیراعظم نے ملک کی ترقی کو سراہا۔
 
-First reported by The News International
+First reported by Dawn Pakistan.
 
-#DonaldTrump #FarmBill #SNAP #USPolitics #Agriculture
+#QuaidAzam #PMShehbaz #Pakistan150 #JinnahBirthAnniversary #Dawn
 ```
 
-- Indian outlets blocked this run: 5 items
+- Indian outlets blocked this run: 13 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -346,28 +344,32 @@ First reported by The News International
 - [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
 - [published] normal | US and China extend trade truce to July 10 | Thu 24 Dec, 05:39 AM PKT
 - [published] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
-- [queued] normal | Pakistan's rice exports to China surge to $147 million | Thu 24 Dec, 05:59 AM PKT
-- [queued] normal | King Charles and Royals face criticism over Christmas tradition | Thu 24 Dec, 06:09 AM PKT
-- [queued] normal | Austrian man fined 150 euros over loud alarm clock | Thu 24 Dec, 06:19 AM PKT
-- [queued] normal | 2027: The year of unfinished wars? | Thu 24 Dec, 06:29 AM PKT
-- [queued] normal | 12,000 cameras to be installed in five phases under Safe City project  | Thu 24 Dec, 11:42 AM PKT
-- [queued] normal | US, China agree to extend trade truce for six months despite chip tens | Thu 24 Dec, 11:52 AM PKT
-- [queued] normal | IMF warns Middle East war has slowed Pakistan's economic recovery | Thu 24 Dec, 12:02 PM PKT
-- [queued] normal | OpenAI says employee action contributed to AI agents' wedding plans | Thu 24 Dec, 12:12 PM PKT
-- [queued] normal | Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup | Thu 24 Dec, 12:22 PM PKT
-- [queued] normal | Trump signs $1.4 trillion farm bill into law, cracks down on SNAP frau | Thu 24 Dec, 12:32 PM PKT
+- [queued] promo | [YouTube] SHEHZAD GHIAS VULGAR COMEDY, IFFAT OMAR SHAMEFUL DEFENCE & N | Thu 24 Dec, 07:23 PM PKT
+- [queued] promo | [YouTube] LAHORE’S ROYAL WEDDING! MARYAM NAWAZ’S LAVISH DISPLAY | SALM | Thu 24 Dec, 07:23 PM PKT
+- [published] normal | Defence Production Bill Sails Through Senate Following Passage by NA | Thu 24 Dec, 07:23 PM PKT
+- [queued] normal | At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Kh | Thu 24 Dec, 07:33 PM PKT
+- [queued] normal | David Warner Joins Rawalpindiz as Third Direct Overseas Signing for PS | Thu 24 Dec, 07:43 PM PKT
+- [queued] normal | Gold Prices in Pakistan Latest Update for December 24, 2026 | Thu 24 Dec, 07:53 PM PKT
+- [queued] normal | Petition Seeks Complete Ban on Netflix and Amazon Prime Video in Pakis | Thu 24 Dec, 08:03 PM PKT
+- [queued] normal | PM Shehbaz Says 'Quaid’s Pakistan is Shining' Ahead of 150th Birth Ann | Thu 24 Dec, 08:13 PM PKT
 
 ## Publishing this run
-- Published 'Pakistan and Brunei discuss strategic energy partnership'.
+- Published 'Defence Production Bill Sails Through Senate Following Passage by NA'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8488 | output tokens: 3379
-- Errors: 2
+- Calls: 7 | prompt tokens: 7628 | output tokens: 3730
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

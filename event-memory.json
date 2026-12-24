@@ -310655,7 +310655,1445 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e1c9ac6f3d4ace6eb88cb3f",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T11:54:16+00:00",
+      "last_update": "2026-12-24T13:43:44+00:00",
+      "event": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "dawn",
+        "during",
+        "funeral",
+        "injured",
+        "khyber",
+        "killed",
+        "least",
+        "prayers",
+        "suicide"
+      ],
+      "source_excerpt": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber Dawn",
+      "sources": [
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/more-than-two-dozen-killed-in-suicide-blast-during-funeral-prayers-in-kps-khyber/",
+          "published_at": "2026-12-24T11:54:16+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5",
+          "published_at": "2026-12-24T13:11:23+00:00"
+        },
+        {
+          "name": "WE News English",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUG4zcUgwWGIxZ0pZVHU5YTJtN0dCWUkzZzlzYlVtX2FKNUJRbmdxQ0treUs3R1dxN3RYUHFEU1gzbGpOTDdHN3FEY0FZOHlIRkx1cE9id2Y0d1pUcWN1TUp4aEJyZERoSUxFbEU1SG5IMElZenRxMjR5N3VRbmtvb3E4RTVWQVF6c09nMzIwQVFIcTdQYkRuUkV2Wm01dw?oc=5",
+          "published_at": "2026-12-24T13:12:30+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+          "published_at": "2026-12-24T13:43:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zSjlwckJVeThXLTdGOTRnMFRrUmNaSlVZVmNmSlZLdkFXRVJZOGR2b3NmV2dBeFZxQTdsLW5PWnYwMUVTNmdEcQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "416cb6e6b902319215cfa281",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:13:18+00:00",
+      "last_update": "2026-12-24T13:20:54+00:00",
+      "event": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "12th",
+        "ali",
+        "australia",
+        "bowler",
+        "completed",
+        "david",
+        "deal",
+        "direct",
+        "edition",
+        "fast",
+        "first",
+        "for",
+        "former",
+        "hasan",
+        "have",
+        "hbl",
+        "joins",
+        "karachi",
+        "kings",
+        "league",
+        "one",
+        "opener",
+        "overseas",
+        "pakistan",
+        "pick",
+        "psl",
+        "rawalpindiz",
+        "retain",
+        "retained",
+        "season",
+        "securing",
+        "signing",
+        "signings",
+        "super",
+        "the",
+        "their",
+        "third",
+        "three",
+        "upcoming",
+        "warner",
+        "while",
+        "year"
+      ],
+      "source_excerpt": "The Rawalpindiz have completed their three direct overseas signings for the 12th edition of the HBL Pakistan Super League (PSL) by securing former Australia opener David Warner on a one-year deal, while the Karachi Kings have retained fast bowler Hasan Ali as their first pick for the upcoming season",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
+          "published_at": "2026-12-24T12:13:18+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-kings-retain-hasan-ali-for-psl12",
+          "published_at": "2026-12-24T13:20:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
+        "publisher_url": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6545764e8e82c9c5bcb9af66",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T06:30:37+00:00",
+      "last_update": "2026-12-24T12:11:46+00:00",
+      "event": "Gold price in Pakistan latest - December 24, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "gold",
+        "latest",
+        "pakistan",
+        "price",
+        "samaa"
+      ],
+      "source_excerpt": "Gold price in Pakistan latest - December 24, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmp0R2VqV3lIazY3UTFWNy1kOFBBT2dxZ3lQdVNqcjR1cGh2amRsdmV3YkJJMlp6YVRqWldwckVfckxJWnU0aFVfaVVWTnlwTExMeHpQdmY1eDZrRmV4N2lydzR6TTJHS1gzTmVCcDRzNFFIMUdlZkwzSUhSMkFkWDMtZ2MyUEs2TXFIM0JCdWYyS0hKZWE1Vkw1eDlyQWQ5QW1ydTVkUQ?oc=5",
+          "published_at": "2026-12-24T06:30:37+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5",
+          "published_at": "2026-12-24T12:11:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1VxS09VNUhrZ2NacVoyU1c2M2JreWVnYXhyejlrTE1GcGNxRnBXQmYwWkFTNG00eFVIcENPRjJocVZwLTFST0RPTVBFZW82dWpmeEY1RWZadFU2RHRzZXJUODBHbWhndklRSFVQT0dxd19LeHFqd0J5WVFHTkN2dDN3bUpEN3c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2c92902b75a559f43383314",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:00:13+00:00",
+      "last_update": "2026-12-24T12:00:13+00:00",
+      "event": "Defence production bill sails through Senate following passage by NA",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bill",
+        "dawn",
+        "defence",
+        "following",
+        "passage",
+        "production",
+        "sails",
+        "senate",
+        "through"
+      ],
+      "source_excerpt": "Defence production bill sails through Senate following passage by NA Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5",
+          "published_at": "2026-12-24T12:00:13+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na",
+          "published_at": "2026-12-24T12:00:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxGVC1TT1N5TGJyRGREME1LOHFUQmxtNG5PZnpIYm9DRUYzOElvTXdKQmZxRjZFM09fYTlUWmZzM1ZkQTBuRnpCdFVaOG1VOU15TlJ6eDdlZkdVQmppQXZkcU5yMWEtaUlpUzBzSVFNYVM0V2FaNXdWajFnZllEOUYyM1lOOWwtUUlJZjZNa2p1QThtcHVXcG5BZFBySDVmYXc3Mw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85da1a23e460f3791175bda9",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:57:49+00:00",
+      "last_update": "2026-12-24T13:57:49+00:00",
+      "event": "Petition seeks ban on Netflix, Amazon Prime Video in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amazon",
+        "ban",
+        "netflix",
+        "pakistan",
+        "petition",
+        "prime",
+        "samaa",
+        "seeks",
+        "video"
+      ],
+      "source_excerpt": "Petition seeks ban on Netflix, Amazon Prime Video in Pakistan samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5",
+          "published_at": "2026-12-24T13:57:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmx0cjRlc0lCTUZRZWxpeEY3bDVFcXo2UmY1WjVINFdMUXZ1SjRsaW82NklRZEVZdy1hMy1wSERIUWplVXZ2bExRMkRlZDJrZUJ4M2paaVdRWEp0UGQwN3U4V2ptY01fZE0yam11ZTRHRFJwUjlRSkdJZVNtQk56UVozX0VCQm1GNERSUk9kMUJtbnFnY2tz?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1400f915368ebcb92ca68523",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T14:09:51+00:00",
+      "last_update": "2026-12-24T14:09:51+00:00",
+      "event": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "accomplishments",
+        "ahead",
+        "among",
+        "and",
+        "anniversary",
+        "army",
+        "asim",
+        "birth",
+        "chief",
+        "country",
+        "defence",
+        "diplomacy",
+        "field",
+        "fields",
+        "forces",
+        "founder",
+        "governance",
+        "his",
+        "marshal",
+        "minister",
+        "munir",
+        "pakistan",
+        "pays",
+        "premier",
+        "prime",
+        "quaid",
+        "said",
+        "senior",
+        "sharif",
+        "shehbaz",
+        "shining",
+        "staff",
+        "such",
+        "technology",
+        "thanks",
+        "that",
+        "the",
+        "tribute",
+        "various",
+        "wednesday",
+        "were"
+      ],
+      "source_excerpt": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to Pakistan’s accomplishments in various fields such as diplomacy, technology and governance. The premier and Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among senior",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary",
+          "published_at": "2026-12-24T14:09:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary",
+        "publisher_url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "090c5ca8f7d3b4f72e0fc8dc",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:58:54+00:00",
+      "last_update": "2026-12-24T12:58:54+00:00",
+      "event": "Lahore court grants post-arrest bail to four suspects in Azeri woman rape case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "arrest",
+        "azeri",
+        "bail",
+        "business",
+        "caf",
+        "case",
+        "claimed",
+        "come",
+        "complainant",
+        "connection",
+        "court",
+        "for",
+        "four",
+        "gang",
+        "granted",
+        "grants",
+        "had",
+        "her",
+        "including",
+        "lahore",
+        "pakistan",
+        "post",
+        "rape",
+        "sessions",
+        "suspects",
+        "that",
+        "the",
+        "thre",
+        "thursday",
+        "took",
+        "two",
+        "unidentified",
+        "where",
+        "who",
+        "with",
+        "woman",
+        "women"
+      ],
+      "source_excerpt": "LAHORE: A sessions court on Thursday granted post-arrest bail to four suspects, including a woman, in connection with the alleged gang rape of an Azeri woman . The complainant, an Azeri woman who had come to Pakistan for business, had claimed that two unidentified women took her to a café where thre",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053478/lahore-court-grants-post-arrest-bail-to-four-suspects-in-azeri-woman-rape-case",
+          "published_at": "2026-12-24T12:58:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053478/lahore-court-grants-post-arrest-bail-to-four-suspects-in-azeri-woman-rape-case",
+        "publisher_url": "https://www.dawn.com/news/2053478/lahore-court-grants-post-arrest-bail-to-four-suspects-in-azeri-woman-rape-case",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60fbaa73cc5d1a1fb7dbf14b",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:40:16+00:00",
+      "last_update": "2026-12-24T13:40:16+00:00",
+      "event": "N-25: Karachi-Quetta-Chaman Highway officially been named “Pakistan Expressway”",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "been",
+        "chaman",
+        "expressway",
+        "highway",
+        "karachi",
+        "named",
+        "officially",
+        "pakistan",
+        "quetta"
+      ],
+      "source_excerpt": "N-25: Karachi-Quetta-Chaman Highway officially been named “Pakistan Expressway”",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/n-25-karachi-quetta-chaman-highway-officially-been-named-pakistan-expressway",
+          "published_at": "2026-12-24T13:40:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/n-25-karachi-quetta-chaman-highway-officially-been-named-pakistan-expressway",
+        "publisher_url": "https://arynews.tv/n-25-karachi-quetta-chaman-highway-officially-been-named-pakistan-expressway",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3c0f15ee4c811c0ce63ea1e",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:23:17+00:00",
+      "last_update": "2026-12-24T13:23:17+00:00",
+      "event": "Rs 73.35bn approved for Pakistan Space Center and PakSat-2 Satellite system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "35bn",
+        "and",
+        "approved",
+        "center",
+        "for",
+        "pakistan",
+        "paksat",
+        "satellite",
+        "space",
+        "system"
+      ],
+      "source_excerpt": "Rs 73.35bn approved for Pakistan Space Center and PakSat-2 Satellite system",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rs-73-35bn-approved-for-pakistan-space-center-and-paksat-2-satellite-system",
+          "published_at": "2026-12-24T13:23:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/rs-73-35bn-approved-for-pakistan-space-center-and-paksat-2-satellite-system",
+        "publisher_url": "https://arynews.tv/rs-73-35bn-approved-for-pakistan-space-center-and-paksat-2-satellite-system",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c5ae4522d6adb78dde279db",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:25:17+00:00",
+      "last_update": "2026-12-24T13:25:17+00:00",
+      "event": "PM Shehbaz, CDF Munir attend ceremony marking Quaid-i-Azam's 150th birth anniversary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "anniversary",
+        "attend",
+        "azam",
+        "birth",
+        "cdf",
+        "ceremony",
+        "dawn",
+        "marking",
+        "munir",
+        "quaid",
+        "shehbaz"
+      ],
+      "source_excerpt": "PM Shehbaz, CDF Munir attend ceremony marking Quaid-i-Azam's 150th birth anniversary Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd3cyNTZ3SXYzeHZaMFpVR0J3UTc4X1phaW1fMHVjLUdtNUd0STlKMWViUDltNWl4Ymdzblk0c291Tkk2aGdpUE1VVVc1S3FIdUxKMGF1czlUN2EyOEFnZEkybEMzdjZXMFZOQU5QbXZ3dTh5a2lWY0tyMHhXYTNJaE9HeUJCQTRrcTJQM3FpblNiVFUwUUp6WnZYcTgwQ2Npc3hwc3hwYWt1YUNhYlQwSnZRMlB4X0k?oc=5",
+          "published_at": "2026-12-24T13:25:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd3cyNTZ3SXYzeHZaMFpVR0J3UTc4X1phaW1fMHVjLUdtNUd0STlKMWViUDltNWl4Ymdzblk0c291Tkk2aGdpUE1VVVc1S3FIdUxKMGF1czlUN2EyOEFnZEkybEMzdjZXMFZOQU5QbXZ3dTh5a2lWY0tyMHhXYTNJaE9HeUJCQTRrcTJQM3FpblNiVFUwUUp6WnZYcTgwQ2Npc3hwc3hwYWt1YUNhYlQwSnZRMlB4X0k?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e914193c24e180b2543c1fb4",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:41:15+00:00",
+      "last_update": "2026-12-24T13:41:15+00:00",
+      "event": "Pakistan sweep Asian 6-Red medals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asian",
+        "express",
+        "medals",
+        "pakistan",
+        "red",
+        "sweep",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan sweep Asian 6-Red medals The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wRGZwc2lMaTFlVmRWdWtqVEpUT3ZZcTE3aTczOFhldmx1Y3V3SEN3YUFCNGdXSF9NY3lQS1BEckVURmdpWFQxY3FyUlYzTDZyYWdLUWxBUG12WDdYZkRIcmZkeTBVWjdiV0w2eC1JbnhXa0hTNFpSZHB30gGCAUFVX3lxTE1rMVJwQk9KRFJGdDVvb2lPTmJ2Mkt5eTIzRnpMTWEtQThleE9kbDZRN1VTbDlESWpxbW5RbkM0UnpkZHk1TnVkVm83SEpFRTJ3bF8ycGtzX1pJMDFpbm1QcXM0Ri01WXV2V002bjZSQjZsX1FaS2lPX3FtLS1rcUZqVkE?oc=5",
+          "published_at": "2026-12-24T13:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wRGZwc2lMaTFlVmRWdWtqVEpUT3ZZcTE3aTczOFhldmx1Y3V3SEN3YUFCNGdXSF9NY3lQS1BEckVURmdpWFQxY3FyUlYzTDZyYWdLUWxBUG12WDdYZkRIcmZkeTBVWjdiV0w2eC1JbnhXa0hTNFpSZHB30gGCAUFVX3lxTE1rMVJwQk9KRFJGdDVvb2lPTmJ2Mkt5eTIzRnpMTWEtQThleE9kbDZRN1VTbDlESWpxbW5RbkM0UnpkZHk1TnVkVm83SEpFRTJ3bF8ycGtzX1pJMDFpbm1QcXM0Ri01WXV2V002bjZSQjZsX1FaS2lPX3FtLS1rcUZqVkE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee8790bbebb79aa24c099c18",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:51:43+00:00",
+      "last_update": "2026-12-24T13:51:43+00:00",
+      "event": "Karachi to host World Squash Championship",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "championship",
+        "express",
+        "host",
+        "karachi",
+        "squash",
+        "the",
+        "tribune",
+        "world"
+      ],
+      "source_excerpt": "Karachi to host World Squash Championship The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRDJwTGFwcGdCOG42eHRfNmtsNkhZZlhxWl9DYk9xcjhYaDUzRnY2QlQtY1VtMEh4VHRtRTVhVUtNMGxjbGpBaS0wNkszbjZNSUZPUHdlM3FqM291ZFVkZC1ZaUVuYW5wbkotdUtiaWx1WWVNUFhpMWhkQ2F3Q3VpZlRXa3LSAYwBQVVfeXFMUEFUeF9wY2pWZWg3NEhEUUZPS0ZzNkZURURsdktvWEhxUmFSQk9jSGxWWmtPY3g0bUhNcmJVUHowVUlNc0hJYmltSUw4ZDluWWloZ3pBbU1jdHlFNnoyd21jZ2xwUHRQMmhwdDM5RDNhdWs0VjJma1h0MnA0Nmt5a1ByRGVCVGdYTzB6aGQ?oc=5",
+          "published_at": "2026-12-24T13:51:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRDJwTGFwcGdCOG42eHRfNmtsNkhZZlhxWl9DYk9xcjhYaDUzRnY2QlQtY1VtMEh4VHRtRTVhVUtNMGxjbGpBaS0wNkszbjZNSUZPUHdlM3FqM291ZFVkZC1ZaUVuYW5wbkotdUtiaWx1WWVNUFhpMWhkQ2F3Q3VpZlRXa3LSAYwBQVVfeXFMUEFUeF9wY2pWZWg3NEhEUUZPS0ZzNkZURURsdktvWEhxUmFSQk9jSGxWWmtPY3g0bUhNcmJVUHowVUlNc0hJYmltSUw4ZDluWWloZ3pBbU1jdHlFNnoyd21jZ2xwUHRQMmhwdDM5RDNhdWs0VjJma1h0MnA0Nmt5a1ByRGVCVGdYTzB6aGQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "597063169a893c88d40e401a",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T14:15:00+00:00",
+      "last_update": "2026-12-24T14:15:00+00:00",
+      "event": "PM Shehbaz calls for national consensus on development agenda, urges nation to follow Quaid's principles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agenda",
+        "calls",
+        "consensus",
+        "development",
+        "express",
+        "follow",
+        "for",
+        "nation",
+        "national",
+        "principles",
+        "quaid",
+        "shehbaz",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "PM Shehbaz calls for national consensus on development agenda, urges nation to follow Quaid's principles The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5",
+          "published_at": "2026-12-24T14:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9bacac305b66caf7a760b4d8",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:36:34+00:00",
+      "last_update": "2026-12-24T13:36:34+00:00",
+      "event": "Bilawal calls for national unity, democratic reset to tackle Pakistan’s crises",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "calls",
+        "crises",
+        "democratic",
+        "for",
+        "national",
+        "pakistan",
+        "reset",
+        "samaa",
+        "tackle",
+        "unity"
+      ],
+      "source_excerpt": "Bilawal calls for national unity, democratic reset to tackle Pakistan’s crises samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXlILXFULVFzYjVYQmRGZnIwRTBJMlBsRUhCb0JpMkt5MWtHQVFEMWZXdTRWTmI0QXVrbVRQNVlnWmkyZkwxckk4T1J6akFNbDR0cUZFOU5TRW9sSzNNeW55VG5GTTI2VXpQV1BRVDVjNnZnX25jaklXclJfaHBLRjJfa09acXNLV0h3MXBKSTEtRk40TW5yTUFMT0xmcS0yajdocG1XeXRxbjhnR0E?oc=5",
+          "published_at": "2026-12-24T13:36:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXlILXFULVFzYjVYQmRGZnIwRTBJMlBsRUhCb0JpMkt5MWtHQVFEMWZXdTRWTmI0QXVrbVRQNVlnWmkyZkwxckk4T1J6akFNbDR0cUZFOU5TRW9sSzNNeW55VG5GTTI2VXpQV1BRVDVjNnZnX25jaklXclJfaHBLRjJfa09acXNLV0h3MXBKSTEtRk40TW5yTUFMT0xmcS0yajdocG1XeXRxbjhnR0E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c425ec383c12ddd6e0e3b2f8",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:07:30+00:00",
+      "last_update": "2026-12-24T13:07:30+00:00",
+      "event": "PM Shehbaz calls for swift action to make special economic zones operational",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "calls",
+        "economic",
+        "for",
+        "make",
+        "operational",
+        "samaa",
+        "shehbaz",
+        "special",
+        "swift",
+        "zones"
+      ],
+      "source_excerpt": "PM Shehbaz calls for swift action to make special economic zones operational samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObW9Sd2VBMUR4dF8yZEVuSHVoaF8yUEdoMVhONjlZY1VYLUkxcVdwVEk3bnlveGZsanNnejBOMk5ucG1RbEd6bXY2eEdjTnJ6YXVSZGhVVmtycWJwU1d0SEdDNlZfWXJqRG5MdmJ5elN6TUswRmlZSm9aTVdOSlFuMC1XcnRDZVJaRVFYYzE1d013ZUhBN2tJU052RGg5cWlMOEpES1AxSjJuWlNURlhWTWtQSUI2bjJ4UThnSnowZw?oc=5",
+          "published_at": "2026-12-24T13:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObW9Sd2VBMUR4dF8yZEVuSHVoaF8yUEdoMVhONjlZY1VYLUkxcVdwVEk3bnlveGZsanNnejBOMk5ucG1RbEd6bXY2eEdjTnJ6YXVSZGhVVmtycWJwU1d0SEdDNlZfWXJqRG5MdmJ5elN6TUswRmlZSm9aTVdOSlFuMC1XcnRDZVJaRVFYYzE1d013ZUhBN2tJU052RGg5cWlMOEpES1AxSjJuWlNURlhWTWtQSUI2bjJ4UThnSnowZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fda3f615edc8b7f184d3b2ad",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:06:54+00:00",
+      "last_update": "2026-12-24T12:06:54+00:00",
+      "event": "Hassan Ali becomes Karachi Kings' first retention for PSL 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "ali",
+        "becomes",
+        "first",
+        "for",
+        "hassan",
+        "karachi",
+        "kings",
+        "psl",
+        "retention",
+        "samaa"
+      ],
+      "source_excerpt": "Hassan Ali becomes Karachi Kings' first retention for PSL 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS09ocE5NUl84UHlsLWZNYmx0UDVrb0hZWENSUDVMWnBMYnpkYjBzblZ2NThuTkpIc2FsMmJ2NlNyWmhXYWU2MGktbWphOTZMWVRINVpGdTMydWF2VWd6ODUxdG9wMXhfYU1KOGRaQW9uNFZ3T2hqSENhX055cG1TUjJzWUk3alV3NVRZd1cxajk3MDR4ZFZ3RA?oc=5",
+          "published_at": "2026-12-24T12:06:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS09ocE5NUl84UHlsLWZNYmx0UDVrb0hZWENSUDVMWnBMYnpkYjBzblZ2NThuTkpIc2FsMmJ2NlNyWmhXYWU2MGktbWphOTZMWVRINVpGdTMydWF2VWd6ODUxdG9wMXhfYU1KOGRaQW9uNFZ3T2hqSENhX055cG1TUjJzWUk3alV3NVRZd1cxajk3MDR4ZFZ3RA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6a674d40700bf24ee82c92fe",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:06:47+00:00",
+      "last_update": "2026-12-24T12:06:47+00:00",
+      "event": "Turkey changes visa rules for Pakistanis. Check here",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "changes",
+        "check",
+        "for",
+        "here",
+        "pakistanis",
+        "rules",
+        "samaa",
+        "turkey",
+        "visa"
+      ],
+      "source_excerpt": "Turkey changes visa rules for Pakistanis. Check here samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oa1I2N001djV4cEpxcnBrcUtsaUdZN1pMbE1kaE5Yb3U3MkFXRFZBYlNwejJBSmNMN3RkMVZwdkJhMzB1Q3BwTUFoV2Q2ZEdSN0lDNDJHX3kyU3hNNzdlbXc5czhmMjdfQTQ4YkVZRmtIMjY4aXRJbjQxQmQ?oc=5",
+          "published_at": "2026-12-24T12:06:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oa1I2N001djV4cEpxcnBrcUtsaUdZN1pMbE1kaE5Yb3U3MkFXRFZBYlNwejJBSmNMN3RkMVZwdkJhMzB1Q3BwTUFoV2Q2ZEdSN0lDNDJHX3kyU3hNNzdlbXc5czhmMjdfQTQ4YkVZRmtIMjY4aXRJbjQxQmQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2b1e145347ba9d4bf62ade44",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:00:00+00:00",
+      "last_update": "2026-12-24T12:00:00+00:00",
+      "event": "Pakistan’s fiscal deficit falls to 2.6% of GDP: Ministry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deficit",
+        "falls",
+        "fiscal",
+        "gdp",
+        "ministry",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan’s fiscal deficit falls to 2.6% of GDP: Ministry samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXJ0Z1VKOE9VZ2NiczNDaXNqT01IRTFVR2xpakh2UVpmdFVVU21lRENIMjlwdGphVC1razNPdklnX0Q4Q0xfSkpWY2tFSG95eDNPMWxsTW5EQy04YXdjd0RpZ0RhNjF3MVRwMkZuWjVpTUg5YTdKUUZ1bkNsTUc3NDJ6LTJEbjNNOUEtS2tCSQ?oc=5",
+          "published_at": "2026-12-24T12:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXJ0Z1VKOE9VZ2NiczNDaXNqT01IRTFVR2xpakh2UVpmdFVVU21lRENIMjlwdGphVC1razNPdklnX0Q4Q0xfSkpWY2tFSG95eDNPMWxsTW5EQy04YXdjd0RpZ0RhNjF3MVRwMkZuWjVpTUg5YTdKUUZ1bkNsTUc3NDJ6LTJEbjNNOUEtS2tCSQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7fbf4b0c2de2ff3e24c26a24",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T11:15:00+00:00",
+      "last_update": "2026-12-24T11:15:00+00:00",
+      "event": "PTI chief says party will resolve internal differences through consultation",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chief",
+        "consultation",
+        "differences",
+        "dunya",
+        "internal",
+        "news",
+        "party",
+        "pti",
+        "resolve",
+        "says",
+        "through",
+        "will"
+      ],
+      "source_excerpt": "PTI chief says party will resolve internal differences through consultation Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGNfbUJBVTJlRFcyOUdFV1hUSnYxTTN5dWF1cnZkT1laZ1NoMzhKcXRRWTd0S3VQUC1pQ3RUSzZQZjB3dEFKa3ZzMXNFR01HSHBJbFpHVGg1S3ZtYXJ5T1o5U2tSbllvU1RTLVNSeTFvWFRRU1BfVTJvcVQ1ck1BZUZ0UHZfNURwUEY5Tkx0bDlNOFowM2kxNFpUVmpqNW5jT2N3WHlEZGg4aEV5bERj0gFWQVVfeXFMUF9BZUpUNTF2WEVTX2ZqOENLWjNSZDdlYnNWWE5FcnBqVk9kdWdzM2x6c3R5aF8xZ01PWmR5X0JwR25kdTNBMUQ0bDFmOW5PeFVmbFltVGc?oc=5",
+          "published_at": "2026-12-24T11:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGNfbUJBVTJlRFcyOUdFV1hUSnYxTTN5dWF1cnZkT1laZ1NoMzhKcXRRWTd0S3VQUC1pQ3RUSzZQZjB3dEFKa3ZzMXNFR01HSHBJbFpHVGg1S3ZtYXJ5T1o5U2tSbllvU1RTLVNSeTFvWFRRU1BfVTJvcVQ1ck1BZUZ0UHZfNURwUEY5Tkx0bDlNOFowM2kxNFpUVmpqNW5jT2N3WHlEZGg4aEV5bERj0gFWQVVfeXFMUF9BZUpUNTF2WEVTX2ZqOENLWjNSZDdlYnNWWE5FcnBqVk9kdWdzM2x6c3R5aF8xZ01PWmR5X0JwR25kdTNBMUQ0bDFmOW5PeFVmbFltVGc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78a54bf2c3e8904b2247e276",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T11:15:00+00:00",
+      "last_update": "2026-12-24T11:15:00+00:00",
+      "event": "Pakistan, Sri Lankan interior ministers visit Taxila's Buddhist heritage sites",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "buddhist",
+        "dunya",
+        "heritage",
+        "interior",
+        "lankan",
+        "ministers",
+        "news",
+        "pakistan",
+        "sites",
+        "sri",
+        "taxila",
+        "visit"
+      ],
+      "source_excerpt": "Pakistan, Sri Lankan interior ministers visit Taxila's Buddhist heritage sites Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFIxbjU4cUwzcHBVUFFPOFBuenU2QnN2aUZyMWVCa3FOeWR4T3YzV0FCZUp6Ml9nc0Vsb3FVSkdJSEsybFRUVzhDTWo5RzVnY3F0Z2dpTkVISUNUdlVKU1FCbHJ6azA4ZnpEb2VFb2l6SHVHaG5KbVlKTHUwVjlhS2s3MmRubjZiNDlreng2QU5lQndaOVREZWNwRzVWSnFnOU9WMks2ZExILVUx0gFWQVVfeXFMTks4Wk5OWUZ6S2FsZGxHUW5FZGlGSzJybFBMRkhLazB2UzFnd1hTNDZNbzJCbXRVT1NsXzQ2cElJVlIzcDVlUldOT2E3X0xFLW92anpkWXc?oc=5",
+          "published_at": "2026-12-24T11:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFIxbjU4cUwzcHBVUFFPOFBuenU2QnN2aUZyMWVCa3FOeWR4T3YzV0FCZUp6Ml9nc0Vsb3FVSkdJSEsybFRUVzhDTWo5RzVnY3F0Z2dpTkVISUNUdlVKU1FCbHJ6azA4ZnpEb2VFb2l6SHVHaG5KbVlKTHUwVjlhS2s3MmRubjZiNDlreng2QU5lQndaOVREZWNwRzVWSnFnOU9WMks2ZExILVUx0gFWQVVfeXFMTks4Wk5OWUZ6S2FsZGxHUW5FZGlGSzJybFBMRkhLazB2UzFnd1hTNDZNbzJCbXRVT1NsXzQ2cElJVlIzcDVlUldOT2E3X0xFLW92anpkWXc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "454db13c53f00e580309b708",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:52:53+00:00",
+      "last_update": "2026-12-24T13:53:00+00:00",
+      "event": "Is Frank Ocean planning a surprise Christmas album and film?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "album",
+        "and",
+        "christmas",
+        "film",
+        "frank",
+        "geo",
+        "news",
+        "ocean",
+        "planning",
+        "surprise"
+      ],
+      "source_excerpt": "Is Frank Ocean planning a surprise Christmas album and film? Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNlRCU1VDSVBDNFp2Smtza19zeUZDSFFzRU5zN2F5VnNxRXNPX3lDcjVYVEpVaDVaMVJzWmtzcWxpQ1BWcmktZmlDdmNLR2ZhMzExOHdwRHV3aHNyaUVfRmhGQkYtQkhqdTh4Z3F6U25nY3pONUQxODV5ak8tUlJwX2FwS0gxX3FabW1GUFZuUnBaMnA3LUdv?oc=5",
+          "published_at": "2026-12-24T13:52:53+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696404-is-frank-ocean-planning-a-surprise-christmas-album-and-film",
+          "published_at": "2026-12-24T13:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNlRCU1VDSVBDNFp2Smtza19zeUZDSFFzRU5zN2F5VnNxRXNPX3lDcjVYVEpVaDVaMVJzWmtzcWxpQ1BWcmktZmlDdmNLR2ZhMzExOHdwRHV3aHNyaUVfRmhGQkYtQkhqdTh4Z3F6U25nY3pONUQxODV5ak8tUlJwX2FwS0gxX3FabW1GUFZuUnBaMnA3LUdv?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5d7869b646324b732e61fd2",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:35:00+00:00",
+      "last_update": "2026-12-24T12:35:00+00:00",
+      "event": "Eamonn Holmes' son Declan reveals how daughters brought smile to his face amid family loss",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "brought",
+        "daughters",
+        "declan",
+        "eamonn",
+        "face",
+        "family",
+        "geo",
+        "his",
+        "holmes",
+        "how",
+        "loss",
+        "news",
+        "reveals",
+        "smile",
+        "son"
+      ],
+      "source_excerpt": "Eamonn Holmes' son Declan reveals how daughters brought smile to his face amid family loss Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01bkxLYXFLWGF0N0N0LUtuR3Y1dl9MVllVVUE4QVc4dk9Dai1XLVdXOEdYSHV1Wlh3WnA2SXVpYmxZN0xDNE5maUN5X3ZCdmFKcjlhLURkQ3JQRFBGQ1kyUUZmX3E1Rmlk?oc=5",
+          "published_at": "2026-12-24T12:35:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696387-eamonn-holmes-son-declan",
+          "published_at": "2026-12-24T12:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01bkxLYXFLWGF0N0N0LUtuR3Y1dl9MVllVVUE4QVc4dk9Dai1XLVdXOEdYSHV1Wlh3WnA2SXVpYmxZN0xDNE5maUN5X3ZCdmFKcjlhLURkQ3JQRFBGQ1kyUUZmX3E1Rmlk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "18ca805f6f0aac753ac46ecd",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:48:00+00:00",
+      "last_update": "2026-12-24T12:48:00+00:00",
+      "event": "Margot Robbie tipped for major role in new 'James Bond' film",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "film",
+        "for",
+        "geo",
+        "james",
+        "major",
+        "margot",
+        "new",
+        "news",
+        "robbie",
+        "role",
+        "tipped"
+      ],
+      "source_excerpt": "Margot Robbie tipped for major role in new 'James Bond' film Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUpfQkc1bjl4ZzhjbVhUbDc3Z25mbzAwaTdhR2QxUzFpUmlaMXVGQ2pCekllRUZET0VIN0Y0Yk9rY0VKUTZmQnZqREhzS2J1bGtGWWg4a1dZMW1vWF9nUl9MU3J5VFRXcnBlVGozSW9Nb2ZHUmZ0bmZyenFoNnd5d0FiUmkweG9ORWZ3VjF1b3lZdFZLN3c?oc=5",
+          "published_at": "2026-12-24T12:48:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696390-margot-robbie-tipped-for-major-role-in-new-james-bond-film",
+          "published_at": "2026-12-24T12:48:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUpfQkc1bjl4ZzhjbVhUbDc3Z25mbzAwaTdhR2QxUzFpUmlaMXVGQ2pCekllRUZET0VIN0Y0Yk9rY0VKUTZmQnZqREhzS2J1bGtGWWg4a1dZMW1vWF9nUl9MU3J5VFRXcnBlVGozSW9Nb2ZHUmZ0bmZyenFoNnd5d0FiUmkweG9ORWZ3VjF1b3lZdFZLN3c?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cbdc1cc8c5cffc7a215a5ae5",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:48:16+00:00",
+      "last_update": "2026-12-24T14:08:00+00:00",
+      "event": "Palace shares photos of King, Queen's emotional reunion with beloved person",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beloved",
+        "emotional",
+        "geo",
+        "king",
+        "news",
+        "palace",
+        "person",
+        "photos",
+        "queen",
+        "reunion",
+        "shares",
+        "with"
+      ],
+      "source_excerpt": "Palace shares photos of King, Queen's emotional reunion with beloved person Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3laV05BWnM0dlRCVnRqci1qdGFoX1dJNHBLSjZzZnZMWlJGTnliYlAxMmhpc18wNzc1NkUzbG1qMXNJOWd5VWZjZHV5X3pQS0Q1aW9DRjBibXVYclJQM0Y1SThFNWFUN2h5ZTZ0cVZRc3lwSFdKalhUTGJWYXpUQ043b3A1LWFJc01kcktHaFN5dHRhZHQ1ZDJQVlJmMUNaMFB1SkFFbWoydw?oc=5",
+          "published_at": "2026-12-24T13:48:16+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696405-palace-shares-photos-of-king-queens-emotional-reunion-with-beloved-person",
+          "published_at": "2026-12-24T14:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3laV05BWnM0dlRCVnRqci1qdGFoX1dJNHBLSjZzZnZMWlJGTnliYlAxMmhpc18wNzc1NkUzbG1qMXNJOWd5VWZjZHV5X3pQS0Q1aW9DRjBibXVYclJQM0Y1SThFNWFUN2h5ZTZ0cVZRc3lwSFdKalhUTGJWYXpUQ043b3A1LWFJc01kcktHaFN5dHRhZHQ1ZDJQVlJmMUNaMFB1SkFFbWoydw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6eecacf7e0303173fb1a070f",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:34:08+00:00",
+      "last_update": "2026-12-24T12:34:08+00:00",
+      "event": "Naqvi meets opposition leaders; Gohar calls political situation critical",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "critical",
+        "gohar",
+        "leaders",
+        "meets",
+        "naqvi",
+        "opposition",
+        "political",
+        "samaa",
+        "situation"
+      ],
+      "source_excerpt": "Naqvi meets opposition leaders; Gohar calls political situation critical samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUFaZEpsVEczVVNCZU1BbkZLMFFxTTVLMGk3X1dZSnlYYW9aTGJhbUdhTE81Zjd2c1lKVmtLWF9tb1BEVFhpRUwwcU5oMWN4eXJyRTkxR2E2clFQYUxQUG1WUjdsdEFfS3VEREV3VXh3ZmRIQlJ1ZmpYajZlU0RFVG1nQWdwejVRbjFpYVQtWTdWR1pzM1NCN3pBU2RZOEN6UzJaZW13?oc=5",
+          "published_at": "2026-12-24T12:34:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUFaZEpsVEczVVNCZU1BbkZLMFFxTTVLMGk3X1dZSnlYYW9aTGJhbUdhTE81Zjd2c1lKVmtLWF9tb1BEVFhpRUwwcU5oMWN4eXJyRTkxR2E2clFQYUxQUG1WUjdsdEFfS3VEREV3VXh3ZmRIQlJ1ZmpYajZlU0RFVG1nQWdwejVRbjFpYVQtWTdWR1pzM1NCN3pBU2RZOEN6UzJaZW13?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9068f895f941c7fc9f9cdba7",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T14:06:58+00:00",
+      "last_update": "2026-12-24T14:06:58+00:00",
+      "event": "PM emphasises national unity to steer country towards prosperity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "country",
+        "emphasises",
+        "national",
+        "prosperity",
+        "samaa",
+        "steer",
+        "towards",
+        "unity"
+      ],
+      "source_excerpt": "PM emphasises national unity to steer country towards prosperity samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUlGbTdQRE5OMWtYMUgtN0VWdHFEYURKSlFxLXduSnNoLVVBelFtT25SVTJfdTZaYXMzMEV2Y1ZvTF9yd3VIRTFtdjluMlctZjAzQkpmbndNQ0ZHWUpnN1R1aWg4bHdQSE9qX0VLVU45NHlwLTM3bzFlYWhLNVExeXB4X3NKMm9NcHRBRFNOMjhzWDBJelNGN2xCeHI?oc=5",
+          "published_at": "2026-12-24T14:06:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUlGbTdQRE5OMWtYMUgtN0VWdHFEYURKSlFxLXduSnNoLVVBelFtT25SVTJfdTZaYXMzMEV2Y1ZvTF9yd3VIRTFtdjluMlctZjAzQkpmbndNQ0ZHWUpnN1R1aWg4bHdQSE9qX0VLVU45NHlwLTM3bzFlYWhLNVExeXB4X3NKMm9NcHRBRFNOMjhzWDBJelNGN2xCeHI?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f399c46d89abf09c468f1119",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:46:12+00:00",
+      "last_update": "2026-12-24T13:46:12+00:00",
+      "event": "MrBeast sets Guinness World Record with 1,107 cameras for reality show",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "107",
+        "cameras",
+        "for",
+        "guinness",
+        "mrbeast",
+        "reality",
+        "record",
+        "samaa",
+        "sets",
+        "show",
+        "with",
+        "world"
+      ],
+      "source_excerpt": "MrBeast sets Guinness World Record with 1,107 cameras for reality show samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXhJclNlUHBkQWM2ZWRsaUxmYVRFWkZzR0lETEM5R0JZcV9CZHllWnpqMy16UTZOMFZPbVZEZTNUTVFTQXp4LTlBUF90dVZ3N2I4SVYtTUlQZ2ZGVnJDVlI5SEhrZUNiUTB1N2lsbV91Y1VTVk1ockRxMy1IanpSSmxRbG1VMlhIano5UnRJSVNVbjVnMllzVFdVZlZpejNkV3kyag?oc=5",
+          "published_at": "2026-12-24T13:46:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXhJclNlUHBkQWM2ZWRsaUxmYVRFWkZzR0lETEM5R0JZcV9CZHllWnpqMy16UTZOMFZPbVZEZTNUTVFTQXp4LTlBUF90dVZ3N2I4SVYtTUlQZ2ZGVnJDVlI5SEhrZUNiUTB1N2lsbV91Y1VTVk1ockRxMy1IanpSSmxRbG1VMlhIano5UnRJSVNVbjVnMllzVFdVZlZpejNkV3kyag?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b54773932212bba02e828615",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T14:02:49+00:00",
+      "last_update": "2026-12-24T14:02:49+00:00",
+      "event": "TTP mastermind killed in police operation in Orakzai",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "killed",
+        "mastermind",
+        "operation",
+        "orakzai",
+        "police",
+        "samaa",
+        "ttp"
+      ],
+      "source_excerpt": "TTP mastermind killed in police operation in Orakzai samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXgzV3djUVVhMXJZbk1nNHFDWXJIc1NDQXlqWUxUbGdBSms1ckxrY2VrdzlDUEduV2djVXFNOXQ3RC1CU1lnRlpRUGpqSTJWWnlrbDZ0Zjl1Q2JmNXN1dVd2MFRQUmZGenhqa01EdVJxWUxCZm5Na3ZpMVNNVlRSbDhjeFNYbUhTM2kzZA?oc=5",
+          "published_at": "2026-12-24T14:02:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXgzV3djUVVhMXJZbk1nNHFDWXJIc1NDQXlqWUxUbGdBSms1ckxrY2VrdzlDUEduV2djVXFNOXQ3RC1CU1lnRlpRUGpqSTJWWnlrbDZ0Zjl1Q2JmNXN1dVd2MFRQUmZGenhqa01EdVJxWUxCZm5Na3ZpMVNNVlRSbDhjeFNYbUhTM2kzZA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b48b7c5dc372f08f1fb226f",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T13:43:48+00:00",
+      "last_update": "2026-12-24T13:43:48+00:00",
+      "event": "Oil prices extend losses amid easing of tensions in Middle East",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "dawn",
+        "easing",
+        "east",
+        "extend",
+        "losses",
+        "middle",
+        "oil",
+        "prices",
+        "tensions"
+      ],
+      "source_excerpt": "Oil prices extend losses amid easing of tensions in Middle East Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0ljVXp0RUJqR3dmMXdjblYwS2lJc2VMcU5Na0VxVm51eE1VMm5OYy11SGZfVXFIUjl2STNfNWxlTk4xdEp3c1JJaGliN2EtaEdDZThlZDJYUjRCX0t6ZE1JX2RwWkdyOVZtazd0MklCTXVaMUNUOGpuX3ZTc1p2ZHNBRURGVEZPUENmZWsxNkczNmNYd2FDdHI5NWttdw?oc=5",
+          "published_at": "2026-12-24T13:43:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0ljVXp0RUJqR3dmMXdjblYwS2lJc2VMcU5Na0VxVm51eE1VMm5OYy11SGZfVXFIUjl2STNfNWxlTk4xdEp3c1JJaGliN2EtaEdDZThlZDJYUjRCX0t6ZE1JX2RwWkdyOVZtazd0MklCTXVaMUNUOGpuX3ZTc1p2ZHNBRURGVEZPUENmZWsxNkczNmNYd2FDdHI5NWttdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea014a33fd706bbb40466c91",
+      "remembered_at": "2026-12-24T14:23:16.055633+00:00",
+      "event_date": "2026-12-24T12:56:31+00:00",
+      "last_update": "2026-12-24T12:56:31+00:00",
+      "event": "Iran shows off drone workshops as war threat lingers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "drone",
+        "iran",
+        "lingers",
+        "off",
+        "shows",
+        "threat",
+        "war",
+        "workshops"
+      ],
+      "source_excerpt": "Iran shows off drone workshops as war threat lingers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVFIeUUydDNkWnZMVFBMT1BhdVFWNFZyOHhuSUs3dGFlWjg4Z2dWSWNvZEVBVldLUGRER2VZcGpDS1Bya1RmVFpKX2tzTFU0ZDduaXEtN1dnQjBlZkVMT0F4OUN5RmlONGhsc1Q4NEFMczVUV0xPdUgzdFR0Mk40d24tRnIxWWR6V2oxcFAxaw?oc=5",
+          "published_at": "2026-12-24T12:56:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVFIeUUydDNkWnZMVFBMT1BhdVFWNFZyOHhuSUs3dGFlWjg4Z2dWSWNvZEVBVldLUGRER2VZcGpDS1Bya1RmVFpKX2tzTFU0ZDduaXEtN1dnQjBlZkVMT0F4OUN5RmlONGhsc1Q4NEFMczVUV0xPdUgzdFR0Mk40d24tRnIxWWR6V2oxcFAxaw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-24T06:42:28.121318+00:00"
+  "updated_at": "2026-12-24T14:23:16.055633+00:00"
 }
