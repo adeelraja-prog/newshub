@@ -1,15 +1,14 @@
-# News Hub report - Sat 26 Dec, 12:00 AM PKT
+# News Hub report - Sat 26 Dec, 04:23 AM PKT
 
 ## Collection
-- New items this run: 106 | items in rolling pool: 176
-- Unique story clusters: 153 (duplicates merged: 23)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 2
-- Items per outlet: Geo News 27, Pakistan Today 14, ARY News 9, Dawn 6, Al Jazeera 6, ProPakistani 6, samaa tv 5, Dawn Pakistan 4, Jang Urdu 4, The News International 3, The Express Tribune 2, BBC World 2
+- New items this run: 58 | items in rolling pool: 164
+- Unique story clusters: 140 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 2
+- Items per outlet: The Express Tribune 21, Al Jazeera 8, Geo News 5, Jang Urdu 4, Pakistan Today 2, UNITED24 Media 2, The News International 1, thedailystar.com 1, AP News 1, Engadget 1, GSMArena 1, BBC World 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: PAKISTAN JOURNALISM EXPOSED! Who Is Producing The Tout Journalists? | https://www.youtube.com/watch?v=sV2DbW3oV4g
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,18 +24,140 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 115/120 | empty: 3 | failed: 2 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 7 items
+### US Military Reports No Major Long-Range Attacks During Ukraine Ceasefire  [NORMAL]
+- Poster: یوکرین جنگ: کرسمس سیز فائر کے دوران بڑے حملوں کی کوئی اطلاع نہیں / No Major Long-Range Attacks Reported During Ukraine Ceasefire | category world
+- Alternative headline: Russia and Ukraine Observe Rare Quiet During Christmas Ceasefire
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire
+- Supporting coverage: Reuters, Geo News
+- Keywords: Ukraine ceasefire, Russia, US military, Christmas truce, long-range attacks, Dmitry Peskov | hashtags: #Ukraine #Russia #Ceasefire #US #WorldNews
+- Scheduled: Sat 26 Dec, 04:23 AM PKT
+- Caption:
+```
+Russia and Ukraine halted major long-range attacks for a Christmas truce, bringing rare quiet to Ukrainian cities.
+
+Russia and Ukraine both halted major long-range attacks for a Christmas truce, bringing rare quiet to Ukrainian cities, although battlefield clashes and drone strikes continued near the front line. The 48-hour ceasefire is part of a US-backed peace effort.
+
+روس اور یوکرین دونوں نے کرسمس کی عارضی جنگ بندی کے دوران بڑے طویل فاصلے کے حملے روک دیے ہیں، جس سے یوکرین کے شہروں میں نایاب خاموشی چھا گئی ہے، اگرچہ فرنٹ لائن کے قریب جھڑپیں جاری رہیں۔
+
+First reported by Geo News; also reported by Reuters
+
+#Ukraine #Russia #Ceasefire #US #WorldNews
+```
+
+### Pakistan Invalidates Al Jazeera Office Permits  [NORMAL]
+- Poster: پاکستان نے الجزیرہ کے دفتر کے پرمٹس منسوخ کر دیے / Pakistan Invalidates Al Jazeera Office Permits | category politics
+- Alternative headline: Al Jazeera Bureau Permits Cancelled by Pakistan Authorities
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Al Jazeera, Pakistan, office permits, media, news | hashtags: #Pakistan #AlJazeera #Media
+- Scheduled: Sat 26 Dec, 04:33 AM PKT
+- Caption:
+```
+Authorities in Pakistan have invalidated the office permits for international news broadcaster Al Jazeera.
+
+Pakistan has invalidated the office permits for international news broadcaster Al Jazeera, according to reports by The Express Tribune. Further details regarding the specific reasons or official notifications were not immediately detailed in the brief report.
+
+ایکسپریس ٹ্রিবিউন کی رپورٹ کے مطابق پاکستان نے بین الاقوامی نشریاتی ادارے الجزیرہ کے دفتر کے پرمٹس کو منسوخ کر دیا ہے۔ اس فیصلے سے متعلق مزید تفصیلات فوری طور پر سامنے نہیں آ سکیں۔
+
+First reported by The Express Tribune
+
+#Pakistan #AlJazeera #Media
+```
+
+### Building Quaid's Pakistan a Shared Responsibility: Prime Minister  [NORMAL]
+- Poster: قائد کا پاکستان بنانا ہم سب کی مشترکہ ذمہ داری ہے: وزیراعظم / Building Quaid's Pakistan a Shared Responsibility: PM | category politics
+- Alternative headline: PM Emphasizes Collective Effort to Realize Quaid-e-Azam's Vision
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Quaid's Pakistan, Prime Minister, shared responsibility, vision, Pakistan | hashtags: #Pakistan #PrimeMinister #QuaideAzam #Vision
+- Scheduled: Sat 26 Dec, 04:43 AM PKT
+- Caption:
+```
+Prime Minister stresses that constructing a progressive nation in line with Quaid-e-Azam's vision is a collective duty.
+
+Prime Minister stated that building Quaid-e-Azam's Pakistan is a shared responsibility, emphasizing national unity and adherence to the founding father's principles for the country's development and prosperity.
+
+وزیراعظم نے کہا ہے کہ قائد اعظم کے وژن کے مطابق پاکستان کی تعمیر ہم سب کی مشترکہ ذمہ داری ہے، انہوں نے ملک کی ترقی اور خوشحالی کے لیے قومی اتحاد پر زور دیا۔
+
+First reported by The Express Tribune
+
+#Pakistan #PrimeMinister #QuaideAzam #Vision
+```
+
+### Mushahid Announces Allama Iqbal Forums Across Pakistan Ahead of Birth Anniversary  [NORMAL]
+- Poster: مشاہد حسین نے علامہ اقبال کی 150 ویں سالگرہ پر ملک بھر میں فورمز بنانے کا اعلان کر دیا / Mushahid Announces Allama Iqbal Forums Across Pakistan | category politics
+- Alternative headline: Allama Iqbal Forums to Be Established Nationwide Ahead of 150th Anniversary
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Allama Iqbal forums, Mushahid, birth anniversary, Pakistan, philosophy | hashtags: #AllamaIqbal #Pakistan #Anniversary #Philosophy
+- Scheduled: Sat 26 Dec, 04:53 AM PKT
+- Caption:
+```
+Plans have been unveiled to establish Allama Iqbal forums across Pakistan ahead of the upcoming 150th birth anniversary.
+
+Mushahid has announced the establishment of Allama Iqbal forums across Pakistan in preparations leading up to the 150th birth anniversary of the national poet, aiming to promote his philosophy and vision.
+
+مشاہد نے قومی شاعر علامہ اقبال کی 150 ویں سالگرہ کی مناسبت سے پورے پاکستان میں علامہ اقبال فورمز قائم کرنے کا اعلان کیا ہے تاکہ ان کے فلسفے کو اجاگر کیا جا سکے۔
+
+First reported by The Express Tribune
+
+#AllamaIqbal #Pakistan #Anniversary #Philosophy
+```
+
+### Britney Spears Recalls Being 'Young, Dumb, and in Love' Amid Timberlake Drama  [NORMAL]
+- Poster: برٹنی سپیئرز کا ماضی کو یاد کرتے ہوئے 'جوان اور محبت میں پاگل' ہونے کا اعتراف / Britney Spears Recalls Being Young and in Love Amid Drama | category fashion
+- Alternative headline: Pop Star Britney Spears Reflects on Past Relationship Amid Justin Timberlake Docuseries
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama
+- Supporting coverage: Geo News
+- Keywords: Britney Spears, Justin Timberlake, Instagram, documentary, pop star | hashtags: #BritneySpears #JustinTimberlake #Entertainment #PopCulture
+- Scheduled: Sat 26 Dec, 05:03 AM PKT
+- Caption:
+```
+Pop star Britney Spears reflected on her past in a social media post amid discussions surrounding her ex Justin Timberlake.
+
+Pop star Britney Spears recalled being 'young, dumb, and in love' in a Christmas Eve Instagram post, days after publicly defending her ex-boyfriend Justin Timberlake following backlash over his new documentary series.
+
+پاپ اسٹار برٹنی سپیئرز نے کرسمس کے موقع پر سوشل میڈیا پوسٹ میں اپنی جوانی اور ماضی کے رشتوں کو یاد کرتے ہوئے کہا کہ وہ محبت میں نااداں تھیں، یہ بیان جسٹن ٹمبرلیک کی نئی دستاویزی فلم کے بعد سامنے آیا۔
+
+First reported by Geo News
+
+#BritneySpears #JustinTimberlake #Entertainment #PopCulture
+```
+
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 3
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -197,30 +318,26 @@
 - [published] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
 - [published] normal | Defence Production Bill Sails Through Senate Following Passage by NA | Thu 24 Dec, 07:23 PM PKT
 - [published] normal | At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Kh | Thu 24 Dec, 07:33 PM PKT
-- [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKIS | Fri 25 Dec, 01:03 AM PKT
-- [queued] promo | [YouTube] BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? | Fri 25 Dec, 01:03 AM PKT
 - [published] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
 - [published] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO’S REAL FEAR! PTI BLOCKING NEW PROVINCES? KPK  | Fri 25 Dec, 05:41 PM PKT
 - [published] normal | President and PM Praise Christian Community in Christmas Messages | Fri 25 Dec, 05:41 PM PKT
 - [published] normal | Overseas Pakistanis Granted Online Access to Passport and NADRA Servic | Fri 25 Dec, 06:01 PM PKT
-- [queued] normal | Pakistan Has Become a Global Diplomatic Player, Says Maryam | Fri 25 Dec, 06:11 PM PKT
-- [queued] normal | Pakistan Can Become Economic Power Just Like Nuclear State: Shehbaz | Fri 25 Dec, 06:21 PM PKT
-- [queued] normal | PM Shehbaz Admits Country Lost Years to Political Disputes | Fri 25 Dec, 06:31 PM PKT
 - [queued] promo | [YouTube] PAKISTAN JOURNALISM EXPOSED! Who Is Producing The Tout Journ | Sat 26 Dec, 12:00 AM PKT
+- [published] normal | US Military Reports No Major Long-Range Attacks During Ukraine Ceasefi | Sat 26 Dec, 04:23 AM PKT
+- [queued] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
+- [queued] normal | Building Quaid's Pakistan a Shared Responsibility: Prime Minister | Sat 26 Dec, 04:43 AM PKT
+- [queued] normal | Mushahid Announces Allama Iqbal Forums Across Pakistan Ahead of Birth  | Sat 26 Dec, 04:53 AM PKT
+- [queued] normal | Britney Spears Recalls Being 'Young, Dumb, and in Love' Amid Timberlak | Sat 26 Dec, 05:03 AM PKT
 
 ## Publishing this run
-- Published 'Overseas Pakistanis Granted Online Access to Passport and NADRA Services'.
+- Published 'US Military Reports No Major Long-Range Attacks During Ukraine Ceasefire'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8054 | output tokens: 3384
-- Errors: 6
+- Calls: 3 | prompt tokens: 7384 | output tokens: 3021
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 124 column 7 (char 5463)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin

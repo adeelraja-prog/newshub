@@ -319067,7 +319067,954 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8fc6cbe30c0b11883b9b4c64",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:07:30+00:00",
+      "last_update": "2026-12-25T22:07:30+00:00",
+      "event": "Pakistan invalidates Al Jazeera office permits",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "invalidates",
+        "jazeera",
+        "office",
+        "pakistan",
+        "permits",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan invalidates Al Jazeera office permits The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5",
+          "published_at": "2026-12-25T22:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "19f16cb41799f122254e75e3",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:44:18+00:00",
+      "last_update": "2026-12-25T21:44:18+00:00",
+      "event": "EU condemns Khyber suicide bombing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bombing",
+        "condemns",
+        "express",
+        "khyber",
+        "suicide",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "EU condemns Khyber suicide bombing The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoODh0YU1GTGMzUGk2SWJ4SWJkT0JnMDR0enVRSk4wX2RmNmhCanN3V295c3hMOTVVdS05VXpYOHAyRmVqM29KaHJESFMzQ1gtV1M4RWhEWDZrN3p2c3NNblRHd2EtTG1qMzNMeXd4Zi1taU51eWFGbUhzUdIBgwFBVV95cUxPUFJnYWQ0bERvMjJ1WDFlaE5MU3ZMNUQ2QlYzSlpsOW4xTDVLMTNUTzVFVXZ0enBEZFZ3VjREWlhDZmhiejVkRFZ2NkRSWVNJb1JEcEdteEVQenRDZjdZM2Z4S3JBNVhiR2hpM0xLeF9Fc3M0QWRadWQ4eEpLNkFNOHY5VQ?oc=5",
+          "published_at": "2026-12-25T21:44:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoODh0YU1GTGMzUGk2SWJ4SWJkT0JnMDR0enVRSk4wX2RmNmhCanN3V295c3hMOTVVdS05VXpYOHAyRmVqM29KaHJESFMzQ1gtV1M4RWhEWDZrN3p2c3NNblRHd2EtTG1qMzNMeXd4Zi1taU51eWFGbUhzUdIBgwFBVV95cUxPUFJnYWQ0bERvMjJ1WDFlaE5MU3ZMNUQ2QlYzSlpsOW4xTDVLMTNUTzVFVXZ0enBEZFZ3VjREWlhDZmhiejVkRFZ2NkRSWVNJb1JEcEdteEVQenRDZjdZM2Z4S3JBNVhiR2hpM0xLeF9Fc3M0QWRadWQ4eEpLNkFNOHY5VQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d699f657dea8ebb0df10b957",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:07:30+00:00",
+      "last_update": "2026-12-25T22:07:30+00:00",
+      "event": "Building Quaid's Pakistan a shared responsibility: PM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "building",
+        "express",
+        "pakistan",
+        "quaid",
+        "responsibility",
+        "shared",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Building Quaid's Pakistan a shared responsibility: PM The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5",
+          "published_at": "2026-12-25T22:07:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ad8dde33c9e1f43dd04334d4",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:48:53+00:00",
+      "last_update": "2026-12-25T21:48:53+00:00",
+      "event": "Mushahid announces Allama Iqbal forums across Pakistan ahead of 150th birth anniversary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "across",
+        "ahead",
+        "allama",
+        "anniversary",
+        "announces",
+        "birth",
+        "express",
+        "forums",
+        "iqbal",
+        "mushahid",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Mushahid announces Allama Iqbal forums across Pakistan ahead of 150th birth anniversary The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5",
+          "published_at": "2026-12-25T21:48:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f89c15848727f6ff68a42cec",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:37:00+00:00",
+      "last_update": "2026-12-25T21:37:00+00:00",
+      "event": "Leonardo DiCaprio 'expresses' real feelings about marriage with Vittoria Ceretti",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "ceretti",
+        "dicaprio",
+        "expresses",
+        "feelings",
+        "geo",
+        "leonardo",
+        "marriage",
+        "news",
+        "real",
+        "vittoria",
+        "with"
+      ],
+      "source_excerpt": "Leonardo DiCaprio 'expresses' real feelings about marriage with Vittoria Ceretti Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmRiOTNZQXMyNlFOb1NTQ2pxVEFTdHhrY3FBa2hwaFREV1FtUFNCenNGUWwtVEhyQ2Q2ZmdFQkpnQUhINTI4Sl91aXRxM09rZkcwVlBIMF9PX0Q4Z3FEMWlTWVFubDd3aWFxNTdtNm4yd1QtUUhqNFpDTHJPU0xnVTZNNktNSThfS05uLXZJVG15aVlqY2FtcUhaT3hpQXlTS2tQWnNrdDdKdEtNRnY5RA?oc=5",
+          "published_at": "2026-12-25T21:37:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696552-leonardo-dicaprio-expresses-real-feelings-about-marriage-with-vittoria-ceretti",
+          "published_at": "2026-12-25T21:37:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmRiOTNZQXMyNlFOb1NTQ2pxVEFTdHhrY3FBa2hwaFREV1FtUFNCenNGUWwtVEhyQ2Q2ZmdFQkpnQUhINTI4Sl91aXRxM09rZkcwVlBIMF9PX0Q4Z3FEMWlTWVFubDd3aWFxNTdtNm4yd1QtUUhqNFpDTHJPU0xnVTZNNktNSThfS05uLXZJVG15aVlqY2FtcUhaT3hpQXlTS2tQWnNrdDdKdEtNRnY5RA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fc53a2402252ebedfacb8a6b",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:01:00+00:00",
+      "last_update": "2026-12-25T22:01:00+00:00",
+      "event": "Tyga reveals Christmas traditions his son wakes up to",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "his",
+        "international",
+        "news",
+        "reveals",
+        "son",
+        "the",
+        "traditions",
+        "tyga",
+        "wakes"
+      ],
+      "source_excerpt": "Tyga reveals Christmas traditions his son wakes up to The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGxmY1JPbTd6NHYzN1VGcHI1UFV4S0kybmVOY2c2cl9rX1lLV1ZaT3NXZ3dITXp2MklHQ2p5OEppYzdIX0o1QXVfRS1ZSG5PR1JIbzJ2T1VudjNtQUt4S3JpcWl0dzlGcmxnam9tLUJoUGZjWVlqMDBKUXFYbUVuaWlfcnNmVl9TY1RXaVpQRk1wS05qY0Nj0gGXAUFVX3lxTE5IbGZjUk9tN3o0djM3VUZwcjVQVXhLSTJuZU5jZzZyX2tfWUtXVlpPc1dnd0hNenYySUdDank4SmljN0hfSjVBdV9FLVlIbk9HUkhvMnZPVW52M21BS3hLcmlxaXR3OUZybGdqb20tQmhQZmNZWWowMEpRcVhtRW5paV9yc2ZWX1NjVFdpWlBGTXBLTmpjQ2M?oc=5",
+          "published_at": "2026-12-25T22:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGxmY1JPbTd6NHYzN1VGcHI1UFV4S0kybmVOY2c2cl9rX1lLV1ZaT3NXZ3dITXp2MklHQ2p5OEppYzdIX0o1QXVfRS1ZSG5PR1JIbzJ2T1VudjNtQUt4S3JpcWl0dzlGcmxnam9tLUJoUGZjWVlqMDBKUXFYbUVuaWlfcnNmVl9TY1RXaVpQRk1wS05qY0Nj0gGXAUFVX3lxTE5IbGZjUk9tN3o0djM3VUZwcjVQVXhLSTJuZU5jZzZyX2tfWUtXVlpPc1dnd0hNenYySUdDank4SmljN0hfSjVBdV9FLVlIbk9HUkhvMnZPVW52M21BS3hLcmlxaXR3OUZybGdqb20tQmhQZmNZWWowMEpRcVhtRW5paV9yc2ZWX1NjVFdpWlBGTXBLTmpjQ2M?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64d47b7c1f85cbd82ba944ef",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:47:41+00:00",
+      "last_update": "2026-12-25T21:47:41+00:00",
+      "event": "PM warns against playing religious card",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "card",
+        "express",
+        "playing",
+        "religious",
+        "the",
+        "tribune",
+        "warns"
+      ],
+      "source_excerpt": "PM warns against playing religious card The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVXMwYmdLWlhPRXdwbGhjUE1XZl9GWDkxQ2pSbjdTTm02T1pjakkwd1lqMXVFb2xwWWpLV0NvWmxrYzVMS0VZbXZJelpucHlMY3Y3TGJfY2poQkMyckN4TFBROHFtdmh3cjg2dFJYdUY0NUd3N01FMHFGdWhvRVVVZ05B0gGKAUFVX3lxTE1Id0NuOGlDNmtCZlc2SWM2QVMwR2FQT19oc3hFYTBaMmNXM2k3NUxVX2FsaGg0M0NEVkFTMVBMNndVbVQ0MU1qRzlnNGFNT0ROX3M5UFdGdmJHMl9TRl9BdzBsOTliWjhESGotc3lUZ09NMVVIbko3aUVMSnRkdjIxYmJ1R2FLZmVhdw?oc=5",
+          "published_at": "2026-12-25T21:47:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVXMwYmdLWlhPRXdwbGhjUE1XZl9GWDkxQ2pSbjdTTm02T1pjakkwd1lqMXVFb2xwWWpLV0NvWmxrYzVMS0VZbXZJelpucHlMY3Y3TGJfY2poQkMyckN4TFBROHFtdmh3cjg2dFJYdUY0NUd3N01FMHFGdWhvRVVVZ05B0gGKAUFVX3lxTE1Id0NuOGlDNmtCZlc2SWM2QVMwR2FQT19oc3hFYTBaMmNXM2k3NUxVX2FsaGg0M0NEVkFTMVBMNndVbVQ0MU1qRzlnNGFNT0ROX3M5UFdGdmJHMl9TRl9BdzBsOTliWjhESGotc3lUZ09NMVVIbko3aUVMSnRkdjIxYmJ1R2FLZmVhdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef7ff508c7fb28fbb925711c",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:02:15+00:00",
+      "last_update": "2026-12-25T22:02:15+00:00",
+      "event": "LEAs arrest twelve Bara attack suspects",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "attack",
+        "bara",
+        "express",
+        "leas",
+        "suspects",
+        "the",
+        "tribune",
+        "twelve"
+      ],
+      "source_excerpt": "LEAs arrest twelve Bara attack suspects The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVRIbVdKS05yNFZaOFQyOUZZZDlVSkttQWVGLUZ0d1BOLWUzRjJMcTRzVUhFNXRCX2tEMlU0Mk01ZjNQYVhTN0c3bV93eDMwdWwwSFd4S1c0eVd2QUY1UzJORmlObmc5NDB6anFNV0lJXzlBYlFJNFp3a204XzBJY3h30gGKAUFVX3lxTE1iZzlZMDRsaXY5UUJJUVd6LUVCODlOVlFmaV9ROVlhaUxJSmhpbzB5QjdWeFRCUnNxNHhrYTBXYl93ZnEtX2pDbHdpemxfblVueTVPSmJPcFFCODNTaWtwb3BWeWcxS0NEdE1Pd1BZUGZSUi1nWmxpZWcyVmg1RVNzek9IZlUxaVVMZw?oc=5",
+          "published_at": "2026-12-25T22:02:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVRIbVdKS05yNFZaOFQyOUZZZDlVSkttQWVGLUZ0d1BOLWUzRjJMcTRzVUhFNXRCX2tEMlU0Mk01ZjNQYVhTN0c3bV93eDMwdWwwSFd4S1c0eVd2QUY1UzJORmlObmc5NDB6anFNV0lJXzlBYlFJNFp3a204XzBJY3h30gGKAUFVX3lxTE1iZzlZMDRsaXY5UUJJUVd6LUVCODlOVlFmaV9ROVlhaUxJSmhpbzB5QjdWeFRCUnNxNHhrYTBXYl93ZnEtX2pDbHdpemxfblVueTVPSmJPcFFCODNTaWtwb3BWeWcxS0NEdE1Pd1BZUGZSUi1nWmxpZWcyVmg1RVNzek9IZlUxaVVMZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44022116f76d76d1a038ab0d",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:03:38+00:00",
+      "last_update": "2026-12-25T22:03:38+00:00",
+      "event": "Ukraine truce holds",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "holds",
+        "the",
+        "tribune",
+        "truce",
+        "ukraine"
+      ],
+      "source_excerpt": "Ukraine truce holds The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3SlZoc2c1dFUtSFN0NFJxdDc4TEdEOEVqTm1zQWNqNUktWG9VX3lvRUNFUE1OemRZcThILUlvLVhRYU11VFFGbnRaOURSTk9aNkdUY2pVdnBqZ05HbklHMUJZTl8wbG_SAW9BVV95cUxPUGZyR0ppNnFwdXBSVzktUmU4b1BWQldFSFhfNF9QeGFxUWhpNWg4VXNYZGdaZnRqRnBrbDJzMldsWjBZVFpmMXdjZkttSTJMa1J6RjRZQ0xnV2hYdFZGaERQYWhrMXA5QXpfVjdOUjA?oc=5",
+          "published_at": "2026-12-25T22:03:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3SlZoc2c1dFUtSFN0NFJxdDc4TEdEOEVqTm1zQWNqNUktWG9VX3lvRUNFUE1OemRZcThILUlvLVhRYU11VFFGbnRaOURSTk9aNkdUY2pVdnBqZ05HbklHMUJZTl8wbG_SAW9BVV95cUxPUGZyR0ppNnFwdXBSVzktUmU4b1BWQldFSFhfNF9QeGFxUWhpNWg4VXNYZGdaZnRqRnBrbDJzMldsWjBZVFpmMXdjZkttSTJMa1J6RjRZQ0xnV2hYdFZGaERQYWhrMXA5QXpfVjdOUjA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05cd0e3dd03687923ffed825",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:32:00+00:00",
+      "last_update": "2026-12-25T22:32:00+00:00",
+      "event": "Brad Pitt wishes to end estrangement with his family this Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "another",
+        "brad",
+        "bring",
+        "but",
+        "children",
+        "christmas",
+        "close",
+        "end",
+        "estrangement",
+        "facing",
+        "families",
+        "family",
+        "his",
+        "holiday",
+        "page",
+        "painful",
+        "pitt",
+        "relationship",
+        "remains",
+        "reportedly",
+        "season",
+        "six",
+        "source",
+        "strained",
+        "supposed",
+        "the",
+        "this",
+        "together",
+        "told",
+        "wishes",
+        "with"
+      ],
+      "source_excerpt": "Brad Pitt wishes to end estrangement with his family this Christmas Christmas is supposed to bring families together, but Brad Pitt is reportedly facing another painful holiday season as his relationship with his children remains strained. A source close to the actor told Page Six...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696556-brad-pitt-wishes-to-end-estrangement-with-his-family-this-christmas",
+          "published_at": "2026-12-25T22:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696556-brad-pitt-wishes-to-end-estrangement-with-his-family-this-christmas",
+        "publisher_url": "https://www.geo.tv/latest/696556-brad-pitt-wishes-to-end-estrangement-with-his-family-this-christmas",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "772e14c1bb47a2c03d9c3559",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T22:02:41+00:00",
+      "last_update": "2026-12-25T22:02:41+00:00",
+      "event": "CDF stresses protection of minority rights",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cdf",
+        "express",
+        "minority",
+        "protection",
+        "rights",
+        "stresses",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "CDF stresses protection of minority rights The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmltYnFaTzREV3dkcksyZl92U2ZtWWJFdkdsdkExZzEyMl9tdE9Bd1FBSUc5RWJMZGdydXFSMm8tUXVRRGdObm5wY0MyQ0M5b0FHaTl0QUcxVDl0SEFhTl9VS0JQZWlWMmxxQTJBaHVzeldhTTFVQjJFUjhFcGIyTVRhQ1p4UdIBjgFBVV95cUxPMk04eUh4THVzU2RoYmlDRUZtWW4tZlN2WVlBWi1lcGI1b296QV9VZWNLYjNPa2E5Z2hRM19BbFpjNUNETDNXTDBDcXNZVVpVenpsRTZWRHExSkE5aHkxU29RWWlNamV4Qk9oTTgzaU9mOXgxUHdnLXhaOVkwVG8xd2tLb3JqcXZkOW9NN0hn?oc=5",
+          "published_at": "2026-12-25T22:02:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmltYnFaTzREV3dkcksyZl92U2ZtWWJFdkdsdkExZzEyMl9tdE9Bd1FBSUc5RWJMZGdydXFSMm8tUXVRRGdObm5wY0MyQ0M5b0FHaTl0QUcxVDl0SEFhTl9VS0JQZWlWMmxxQTJBaHVzeldhTTFVQjJFUjhFcGIyTVRhQ1p4UdIBjgFBVV95cUxPMk04eUh4THVzU2RoYmlDRUZtWW4tZlN2WVlBWi1lcGI1b296QV9VZWNLYjNPa2E5Z2hRM19BbFpjNUNETDNXTDBDcXNZVVpVenpsRTZWRHExSkE5aHkxU29RWWlNamV4Qk9oTTgzaU9mOXgxUHdnLXhaOVkwVG8xd2tLb3JqcXZkOW9NN0hn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "246dbb9c32dffcbabb30391b",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:44:18+00:00",
+      "last_update": "2026-12-25T21:44:18+00:00",
+      "event": "Zardari lauds Christian community's role",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christian",
+        "community",
+        "express",
+        "lauds",
+        "role",
+        "the",
+        "tribune",
+        "zardari"
+      ],
+      "source_excerpt": "Zardari lauds Christian community's role The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5",
+          "published_at": "2026-12-25T21:44:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "848902c89cbb0ee84dd373d7",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:12:42+00:00",
+      "last_update": "2026-12-25T21:12:42+00:00",
+      "event": "صحت کی سہولتیں دینا قائد اعظم کے وژن کی پاسداری ہے، صدر زرداری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اعظم",
+        "آصف",
+        "بلاامتیاز",
+        "بنانا",
+        "بہترین",
+        "دینا",
+        "رسائی",
+        "زرداری",
+        "سہولتیں",
+        "سہولیات",
+        "صحت",
+        "صدر",
+        "طریقہ",
+        "علی",
+        "قائد",
+        "وژن",
+        "پاسداری",
+        "کہا",
+        "کےوژن",
+        "ہے،",
+        "ہے۔ان",
+        "یقینی"
+      ],
+      "source_excerpt": "صدر آصف علی زرداری نے کہا ہے کہ صحت کی سہولیات تک بلاامتیاز رسائی یقینی بنانا قائد اعظم کےوژن کی پاسداری کا بہترین طریقہ ہے۔ان...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645073",
+          "published_at": "2026-12-25T21:12:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645073",
+        "publisher_url": "https://jang.com.pk/news/1645073",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b98461c49b4a5b8ed377ec32",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:12:08+00:00",
+      "last_update": "2026-12-25T21:12:08+00:00",
+      "event": "مریم نواز کی بیٹی ماہ نور کی مہندی کی تقریب، اہل خانہ، سیاسی و سماجی شخصیات کی شرکت",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اعلیٰ",
+        "امرا",
+        "اہل",
+        "بیٹی",
+        "تقریب",
+        "تقریب،",
+        "جاتی",
+        "خانہ،",
+        "سماجی",
+        "سیاسی",
+        "شخصیات",
+        "شرکت",
+        "شریف،",
+        "صفدر",
+        "ماہ",
+        "مریم",
+        "منعقد",
+        "مہندی",
+        "میں",
+        "نواز",
+        "نور",
+        "وزیر",
+        "پنجاب",
+        "پُروقار",
+        "کیپٹن",
+        "ہوئی۔تقریب"
+      ],
+      "source_excerpt": "جاتی امرا میں وزیر اعلیٰ پنجاب مریم نواز کی بیٹی ماہ نور صفدر کی مہندی کی پُروقار تقریب منعقد ہوئی۔تقریب میں نواز شریف، کیپٹن...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645076",
+          "published_at": "2026-12-25T21:12:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645076",
+        "publisher_url": "https://jang.com.pk/news/1645076",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f10a520172ac5cc1edc97bfa",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T21:12:02+00:00",
+      "last_update": "2026-12-25T21:12:02+00:00",
+      "event": "وفاقی وزیر داخلہ محسن نقوی کا اوورسیز پاکستانیوں کے لیے بڑا اعلان",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "اعلان",
+        "اور",
+        "اوورسیز",
+        "آئی",
+        "ایپ",
+        "بڑا",
+        "جنوری",
+        "خدمات",
+        "داخلہ",
+        "سمندرپار",
+        "لیے",
+        "محسن",
+        "نادرا",
+        "نقوی",
+        "وزیر",
+        "وفاقی",
+        "پاسپورٹ",
+        "پاک",
+        "پاکستانیوں",
+        "کیا",
+        "ہے۔یکم"
+      ],
+      "source_excerpt": "وفاقی وزیر داخلہ محسن نقوی نے سمندرپار پاکستانیوں کے لیے بڑا اعلان کیا ہے۔یکم جنوری 2027 سے پاسپورٹ اور نادرا کی خدمات پاک آئی ڈی ایپ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645077",
+          "published_at": "2026-12-25T21:12:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645077",
+        "publisher_url": "https://jang.com.pk/news/1645077",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1a9616425990bb6ac15d6780",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:52:11+00:00",
+      "last_update": "2026-12-25T20:52:11+00:00",
+      "event": "$8b Pak-China deals to help develop industries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "deals",
+        "develop",
+        "express",
+        "help",
+        "industries",
+        "pak",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "$8b Pak-China deals to help develop industries The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFl3M3BxdktaRFRQMmhfalo1U19uWVh5UFQ4QVRma2dubVpYclpmQ29KSGdSNFRhWVZmLUVtY3I2MWNwRTYxeThqRHBjRXloNEZXT2xBOFdjcXkxTHRodUIzWDJvOXZaMGFVOHhFZ2ZqeTRqZ044RllvS05xeW96UVZxVkh5YlAwUFHSAZIBQVVfeXFMUHdVT0JIeWc3eTdrQ1JUeUM2ZjJ0ZC1FUGczMFh2Qm5NM193TXEtZUFrLU1icjFfRGpURU05OWg3bnYwWTFxYzlqdHBJSHFnaDY5RDU5WEJfRDBhczdYSkU0VzFuUzBjN3NJa0RyRHROLXpZb2ZTQTEzVEhDZlFyQ0ptMnpEb0hNYmZZanRMYmt1SFE?oc=5",
+          "published_at": "2026-12-25T20:52:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFl3M3BxdktaRFRQMmhfalo1U19uWVh5UFQ4QVRma2dubVpYclpmQ29KSGdSNFRhWVZmLUVtY3I2MWNwRTYxeThqRHBjRXloNEZXT2xBOFdjcXkxTHRodUIzWDJvOXZaMGFVOHhFZ2ZqeTRqZ044RllvS05xeW96UVZxVkh5YlAwUFHSAZIBQVVfeXFMUHdVT0JIeWc3eTdrQ1JUeUM2ZjJ0ZC1FUGczMFh2Qm5NM193TXEtZUFrLU1icjFfRGpURU05OWg3bnYwWTFxYzlqdHBJSHFnaDY5RDU5WEJfRDBhczdYSkU0VzFuUzBjN3NJa0RyRHROLXpZb2ZTQTEzVEhDZlFyQ0ptMnpEb0hNYmZZanRMYmt1SFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aaeefc618bf18451d18b76da",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:52:11+00:00",
+      "last_update": "2026-12-25T20:52:11+00:00",
+      "event": "Real estate outperformsasset classes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "classes",
+        "estate",
+        "express",
+        "outperformsasset",
+        "real",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Real estate outperformsasset classes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80R1JxQm9TS0dUejBocXA1Z2FEcElRdk1wLU45LVN3NUtnME1pTFJQc0pLOWczZ19EMWR1YlR3Q0R4TmJJWlpFNWZQWElESllCa3dzdXVfRDc5aXFUbVpIYkI5S1dfc19VMzdyZkViSzFQVmkydHo1LTY5cWM4Z9IBhgFBVV95cUxNNmNpWGRqZkxQdnQ1c084Q2dYaFVJWEpJRDN2U2tUcGQxZzFxMmJ3UlZlb1hLbEUzelAxUXpjRWJGbk56WkVsVFlqUG12c1ViVlp0MnBqa1pKZGN3Wlp6VlJsY2diQlp0Q3ZGeGMyZjlqdW94VXVpaWVHY25lYlVyLW5lSlZDUQ?oc=5",
+          "published_at": "2026-12-25T20:52:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80R1JxQm9TS0dUejBocXA1Z2FEcElRdk1wLU45LVN3NUtnME1pTFJQc0pLOWczZ19EMWR1YlR3Q0R4TmJJWlpFNWZQWElESllCa3dzdXVfRDc5aXFUbVpIYkI5S1dfc19VMzdyZkViSzFQVmkydHo1LTY5cWM4Z9IBhgFBVV95cUxNNmNpWGRqZkxQdnQ1c084Q2dYaFVJWEpJRDN2U2tUcGQxZzFxMmJ3UlZlb1hLbEUzelAxUXpjRWJGbk56WkVsVFlqUG12c1ViVlp0MnBqa1pKZGN3Wlp6VlJsY2diQlp0Q3ZGeGMyZjlqdW94VXVpaWVHY25lYlVyLW5lSlZDUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec2c542b7cde9f03b8188c6e",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:48:45+00:00",
+      "last_update": "2026-12-25T20:48:45+00:00",
+      "event": "Modest recovery seen in 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "express",
+        "modest",
+        "recovery",
+        "seen",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Modest recovery seen in 2027 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa2ExMXp2Y1Q5dEJpamd0X19YUWpsUUx3cDV0cEtOOGQzV0FlN3k5ZW5FVXdYX0N5Ul94SG5hNDFpWGZZOE9SUzdWeWRkMm5sdjBLWXd4VDl4UWNEWnZyczZoS0pjY2lSMXNaMnNsaHRzYTjSAXtBVV95cUxPSjkzY2tYVVRwaEF3cTlkZzJPSHVhbi1qd19TRm9OU2I0a09jRkdDcjVsbVVIWDZfVDBqdVotcmlscU9oVXd4QTIweEdIM2hXZ2hZanF4RWFkaGlkeExkY0d1eVNtVVdXNnI4RnpPVWh0UjdRcUVHUHJRczQ?oc=5",
+          "published_at": "2026-12-25T20:48:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa2ExMXp2Y1Q5dEJpamd0X19YUWpsUUx3cDV0cEtOOGQzV0FlN3k5ZW5FVXdYX0N5Ul94SG5hNDFpWGZZOE9SUzdWeWRkMm5sdjBLWXd4VDl4UWNEWnZyczZoS0pjY2lSMXNaMnNsaHRzYTjSAXtBVV95cUxPSjkzY2tYVVRwaEF3cTlkZzJPSHVhbi1qd19TRm9OU2I0a09jRkdDcjVsbVVIWDZfVDBqdVotcmlscU9oVXd4QTIweEdIM2hXZ2hZanF4RWFkaGlkeExkY0d1eVNtVVdXNnI4RnpPVWh0UjdRcUVHUHJRczQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d17cb771fe6aa2da05447555",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:47:28+00:00",
+      "last_update": "2026-12-25T20:47:28+00:00",
+      "event": "Aurangzeb urges renewal of Quaid's economic vision",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aurangzeb",
+        "economic",
+        "express",
+        "quaid",
+        "renewal",
+        "the",
+        "tribune",
+        "urges",
+        "vision"
+      ],
+      "source_excerpt": "Aurangzeb urges renewal of Quaid's economic vision The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVRON3k3OTJFV2h0NGNxQkJNczRZYXEySGZYVGtkNjNjXzRSZFhCc29SUUprZi1JVE9vc3JuOE0zb3lIdDVfQXJNeUtDdjB3VXJlSk5aZ19uZkhRSFZ6V2FuSUF0M3h0RGJ1ODhZdnBhZUs1WG91TVhXNmZIR0FEcVhCQXFqQ2doZnRsUV9BWdIBlwFBVV95cUxPOGhKUnlIcnZsMDByVl96VUR5azZkM0pfelQwWk8wYUhJeDkwSEJZUS0wQldKbXEwZloyR1otVlc0ZGU1MTlnSE90VFBBVE8ydHpLOTF1TlFkNWcyVW5haVU5X0ZnaVB1ZFZqUHVHR0JQM3lKU1BlSENSUkV3d0tjV2kxNVN2SktXWWRJWklNcVB2bzdPS0kw?oc=5",
+          "published_at": "2026-12-25T20:47:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVRON3k3OTJFV2h0NGNxQkJNczRZYXEySGZYVGtkNjNjXzRSZFhCc29SUUprZi1JVE9vc3JuOE0zb3lIdDVfQXJNeUtDdjB3VXJlSk5aZ19uZkhRSFZ6V2FuSUF0M3h0RGJ1ODhZdnBhZUs1WG91TVhXNmZIR0FEcVhCQXFqQ2doZnRsUV9BWdIBlwFBVV95cUxPOGhKUnlIcnZsMDByVl96VUR5azZkM0pfelQwWk8wYUhJeDkwSEJZUS0wQldKbXEwZloyR1otVlc0ZGU1MTlnSE90VFBBVE8ydHpLOTF1TlFkNWcyVW5haVU5X0ZnaVB1ZFZqUHVHR0JQM3lKU1BlSENSUkV3d0tjV2kxNVN2SktXWWRJWklNcVB2bzdPS0kw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1862bf5c9e0b6b087c4fc758",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:46:18+00:00",
+      "last_update": "2026-12-25T20:46:18+00:00",
+      "event": "PSX extends losing streak amid thin liquidity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "express",
+        "extends",
+        "liquidity",
+        "losing",
+        "psx",
+        "streak",
+        "the",
+        "thin",
+        "tribune"
+      ],
+      "source_excerpt": "PSX extends losing streak amid thin liquidity The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmRtREY3QU9nb0xVLWc4bjRzRHBOYkNuMFJnRjJaSGh3S1h2UEhKbENMOFVGMFRkTXNFX3N4UWdSY0VOdnZ4cmpzTjRRUmZlaXQwQzRvTl80Y28wYk9rS2pnZ1NjTi1fZFp1NTJhdHd4SExxWm5pUlllRXhnRG4wVlFjeVlTYURJY2fSAZIBQVVfeXFMUHJfZWhmbXBTRklmSHJJOFJ2ZFFPVWlkcTZHUi1zVWVIYjhJb2lPMnJZdWdQc2VTaGJVOHZkTlZ6ODh4VHlNUWNUek1WTFZUTlgwcGxKRFhSR044SWRqbFBUeWo2NDJhRldxTHhWOHY3NWV0OHhLNDBaWjZHcURJQXdiMS1ySlFUUW1UcWRKbGxfeXc?oc=5",
+          "published_at": "2026-12-25T20:46:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmRtREY3QU9nb0xVLWc4bjRzRHBOYkNuMFJnRjJaSGh3S1h2UEhKbENMOFVGMFRkTXNFX3N4UWdSY0VOdnZ4cmpzTjRRUmZlaXQwQzRvTl80Y28wYk9rS2pnZ1NjTi1fZFp1NTJhdHd4SExxWm5pUlllRXhnRG4wVlFjeVlTYURJY2fSAZIBQVVfeXFMUHJfZWhmbXBTRklmSHJJOFJ2ZFFPVWlkcTZHUi1zVWVIYjhJb2lPMnJZdWdQc2VTaGJVOHZkTlZ6ODh4VHlNUWNUek1WTFZUTlgwcGxKRFhSR044SWRqbFBUeWo2NDJhRldxTHhWOHY3NWV0OHhLNDBaWjZHcURJQXdiMS1ySlFUUW1UcWRKbGxfeXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1922d1821e9aacaa9a630faa",
+      "remembered_at": "2026-12-25T23:23:16.089255+00:00",
+      "event_date": "2026-12-25T20:32:32+00:00",
+      "last_update": "2026-12-25T20:32:32+00:00",
+      "event": "Ignoring country's progress unfair: CM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "country",
+        "express",
+        "ignoring",
+        "progress",
+        "the",
+        "tribune",
+        "unfair"
+      ],
+      "source_excerpt": "Ignoring country's progress unfair: CM The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BbDBLYXFtYTNHZUZVZmQtOEs1QWhvOGQ4Q3pvN0lnWENwdUZnUWVUdWVZQldtTF95Q0FiXzBpRV94V2djeTJ3Q3VWTEQ4TkJxR0FEeHFGOUFveWh0SlQybzBVdk9GbW95bGVDTWpPRV85R2dTcWlzSDMtV1RhZ9IBhgFBVV95cUxPak1HNVdET0lQWWptZHFkSUl3NUxYYXE3Q2tJSDVwSGlUZlNTbFFCVm5nSUpNdG5PTktIb3BQVDBuVmVDekRIazMySmJGN21vWjgwNlFCekVjM085bXg1THJfZXBQRTZDQktkN05MYklpV3BuYzBNMGVuSnYzN2VZQmgtQ25nQQ?oc=5",
+          "published_at": "2026-12-25T20:32:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BbDBLYXFtYTNHZUZVZmQtOEs1QWhvOGQ4Q3pvN0lnWENwdUZnUWVUdWVZQldtTF95Q0FiXzBpRV94V2djeTJ3Q3VWTEQ4TkJxR0FEeHFGOUFveWh0SlQybzBVdk9GbW95bGVDTWpPRV85R2dTcWlzSDMtV1RhZ9IBhgFBVV95cUxPak1HNVdET0lQWWptZHFkSUl3NUxYYXE3Q2tJSDVwSGlUZlNTbFFCVm5nSUpNdG5PTktIb3BQVDBuVmVDekRIazMySmJGN21vWjgwNlFCekVjM085bXg1THJfZXBQRTZDQktkN05MYklpV3BuYzBNMGVuSnYzN2VZQmgtQ25nQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-25T19:00:42.866469+00:00"
+  "updated_at": "2026-12-25T23:23:16.089255+00:00"
 }
