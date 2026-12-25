@@ -313666,7 +313666,1223 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7b30ea8be649cf8aa01f6d1",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T18:38:02+00:00",
+      "last_update": "2026-12-24T23:57:12+00:00",
+      "event": "Hezbollah suspends Lebanon protests for Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "dawn",
+        "for",
+        "hezbollah",
+        "lebanon",
+        "protests",
+        "suspends"
+      ],
+      "source_excerpt": "Hezbollah suspends Lebanon protests for Christmas Dawn",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+          "published_at": "2026-12-24T18:38:02+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5",
+          "published_at": "2026-12-24T23:57:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "208a0c99e2cafec961763b1b",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T21:34:42+00:00",
+      "last_update": "2026-12-24T23:57:12+00:00",
+      "event": "Astronauts make Christmas Eve spacewalk",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "astronauts",
+        "christmas",
+        "dawn",
+        "eve",
+        "make",
+        "spacewalk"
+      ],
+      "source_excerpt": "Astronauts make Christmas Eve spacewalk Dawn",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T21:34:42+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5",
+          "published_at": "2026-12-24T23:57:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "59825b18d641eb23120cd448",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T17:07:08+00:00",
+      "last_update": "2026-12-24T23:57:00+00:00",
+      "event": "SECP names 82 illegal investment schemes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "illegal",
+        "investment",
+        "names",
+        "schemes",
+        "secp"
+      ],
+      "source_excerpt": "SECP names 82 illegal investment schemes Dawn",
+      "sources": [
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFQ1cmNtWFgtTWRlRHM5T01qazVjS3gwYXY0RFJKMGt3STVlMGNTYVlONEFZaU40TG1KbW1Ua2ZrWW5OSkhqa1VXLWxjbEl6aWRsZF9mdU4zT202OEMweTdCcXVibVEtNmlqcXA4N05CamVteXBCRUk4cXVIcTQybzl0VG81WXp5bUx4MXBNdzU3NHRTS1o0el9jdUM5RExaVk43NzhPSlRiNjUyU3ZZdERVZw?oc=5",
+          "published_at": "2026-12-24T17:07:08+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5",
+          "published_at": "2026-12-24T23:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15227f33dd7cf7cc65d26f5d",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:00+00:00",
+      "last_update": "2026-12-24T23:57:00+00:00",
+      "event": "Pakistan, Oman to curb monopolies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "curb",
+        "dawn",
+        "monopolies",
+        "oman",
+        "pakistan"
+      ],
+      "source_excerpt": "Pakistan, Oman to curb monopolies Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5",
+          "published_at": "2026-12-24T23:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8394bd2bc577dc7a835f52c9",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:24+00:00",
+      "last_update": "2026-12-24T23:57:24+00:00",
+      "event": "Lahore tops the cities with most-polluted air yet again",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "again",
+        "air",
+        "cities",
+        "dawn",
+        "lahore",
+        "most",
+        "polluted",
+        "the",
+        "tops",
+        "with",
+        "yet"
+      ],
+      "source_excerpt": "Lahore tops the cities with most-polluted air yet again Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5",
+          "published_at": "2026-12-24T23:57:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c772cf9a51bac82cd887475b",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:22+00:00",
+      "last_update": "2026-12-24T23:58:22+00:00",
+      "event": "Governor confers Tamgha-i-Jinnah on 37 Pakistan Movement pioneers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "confers",
+        "dawn",
+        "governor",
+        "jinnah",
+        "movement",
+        "pakistan",
+        "pioneers",
+        "tamgha"
+      ],
+      "source_excerpt": "Governor confers Tamgha-i-Jinnah on 37 Pakistan Movement pioneers Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3VVS1V2TW82QnZGTFVPbm1lWmZ2Z0FkZndfbzNRWk4xZ3o1VHNMZDJRYkdJRXBkdmljaDQ5b3V3S2lGTEFuekdFZUdrN3dXbkpnNzRTUWxodU1Nb1FuTTZZZmYtMmNpMVpjbVFHNHFIODhadzNPeFVmU3JYZ2JhZGk1cFJLMWNxaFo4YjFCLXhXMVVtY2Ywb1JPMW1FU01R?oc=5",
+          "published_at": "2026-12-24T23:58:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3VVS1V2TW82QnZGTFVPbm1lWmZ2Z0FkZndfbzNRWk4xZ3o1VHNMZDJRYkdJRXBkdmljaDQ5b3V3S2lGTEFuekdFZUdrN3dXbkpnNzRTUWxodU1Nb1FuTTZZZmYtMmNpMVpjbVFHNHFIODhadzNPeFVmU3JYZ2JhZGk1cFJLMWNxaFo4YjFCLXhXMVVtY2Ywb1JPMW1FU01R?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfb4dc8410ee194c2854b88f",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:22+00:00",
+      "last_update": "2026-12-24T23:58:22+00:00",
+      "event": "Plan to set up NCCIA offices in every Karachi district",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "district",
+        "every",
+        "karachi",
+        "nccia",
+        "offices",
+        "plan",
+        "set"
+      ],
+      "source_excerpt": "Plan to set up NCCIA offices in every Karachi district Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjFGSVhiZzl0dURZOVNRX0h2cDJOSWxBQU1saXJSMFI0ZTZCaTljdEtkV2tZMURycGpXOWdhbFZOZnJFQnZ1VFpZNW5EUGRtcElsbjlabFpQc1VYdE1aVWRMUjJFTjVrRW8xdU9MNkRrVWxMTzQxMkRTa1NiUGtjMFA4WF8wSXBuNXRSV2F2M3NWZw?oc=5",
+          "published_at": "2026-12-24T23:58:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjFGSVhiZzl0dURZOVNRX0h2cDJOSWxBQU1saXJSMFI0ZTZCaTljdEtkV2tZMURycGpXOWdhbFZOZnJFQnZ1VFpZNW5EUGRtcElsbjlabFpQc1VYdE1aVWRMUjJFTjVrRW8xdU9MNkRrVWxMTzQxMkRTa1NiUGtjMFA4WF8wSXBuNXRSV2F2M3NWZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "549d629c40c3c41e589c737c",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:15+00:00",
+      "last_update": "2026-12-24T23:56:15+00:00",
+      "event": "Balochistan Assembly adopts two bills amid uproar",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adopts",
+        "amid",
+        "assembly",
+        "balochistan",
+        "bills",
+        "dawn",
+        "two",
+        "uproar"
+      ],
+      "source_excerpt": "Balochistan Assembly adopts two bills amid uproar Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5",
+          "published_at": "2026-12-24T23:56:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89c0bd78e353004bc0dcbbe5",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:32+00:00",
+      "last_update": "2026-12-24T23:58:32+00:00",
+      "event": "Ordinance placing Islamabad under digital surveillance regime lands in Senate",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "digital",
+        "islamabad",
+        "lands",
+        "ordinance",
+        "placing",
+        "regime",
+        "senate",
+        "surveillance",
+        "under"
+      ],
+      "source_excerpt": "Ordinance placing Islamabad under digital surveillance regime lands in Senate Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWFSNFprTlBmdENTYzhkZE1aSE5VYU9uVUdDT2xFTTIwYS0wOTM0dXBJVmhoakNEd0d5ZVRTUjdFYmpNVTdmQlpTbnB6TnQ1VVAwSUo4Nl9nMDBkcGQzZzd3RS0zbHQ4ak9BYnJLVjl6MEIzQXZvTXZTSngzMVRvZjdLUWp0Zm9Mb2xqcTYyRUI5ZFc4LXZzNVg2Z0ljazZKMWNxYnZNZEFaM1psLXp3NQ?oc=5",
+          "published_at": "2026-12-24T23:58:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWFSNFprTlBmdENTYzhkZE1aSE5VYU9uVUdDT2xFTTIwYS0wOTM0dXBJVmhoakNEd0d5ZVRTUjdFYmpNVTdmQlpTbnB6TnQ1VVAwSUo4Nl9nMDBkcGQzZzd3RS0zbHQ4ak9BYnJLVjl6MEIzQXZvTXZTSngzMVRvZjdLUWp0Zm9Mb2xqcTYyRUI5ZFc4LXZzNVg2Z0ljazZKMWNxYnZNZEFaM1psLXp3NQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e0e10ecd6dd543c6c6f8961c",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:22+00:00",
+      "last_update": "2026-12-24T23:58:22+00:00",
+      "event": "Elderly couple, daughter stabbed to death in PECHS home",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "couple",
+        "daughter",
+        "dawn",
+        "death",
+        "elderly",
+        "home",
+        "pechs",
+        "stabbed"
+      ],
+      "source_excerpt": "Elderly couple, daughter stabbed to death in PECHS home Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenZHVmU1NXdmMks5cS1UbTl1b3ZPcXctaFBvUkFrSEhyUENfRDBYNm5hWG9GOFB4eFRFeUxMRUlYczdrWmZrRERmQW56T0xLQ1lVdVRQOTRRLUg2Q3czcmFtQnQwbTkwUFNfVVFXQk13clh5VEJjQk1KcXU4Y3ZwOWZwNVdhaktyd08yMWNUTkJmZw?oc=5",
+          "published_at": "2026-12-24T23:58:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenZHVmU1NXdmMks5cS1UbTl1b3ZPcXctaFBvUkFrSEhyUENfRDBYNm5hWG9GOFB4eFRFeUxMRUlYczdrWmZrRERmQW56T0xLQ1lVdVRQOTRRLUg2Q3czcmFtQnQwbTkwUFNfVVFXQk13clh5VEJjQk1KcXU4Y3ZwOWZwNVdhaktyd08yMWNUTkJmZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d091c91afd75e038d8fac7bc",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:54:32+00:00",
+      "last_update": "2026-12-24T23:54:32+00:00",
+      "event": "Achakzai, Abbas seek immediate meeting with Imran",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abbas",
+        "achakzai",
+        "dawn",
+        "immediate",
+        "imran",
+        "meeting",
+        "seek",
+        "with"
+      ],
+      "source_excerpt": "Achakzai, Abbas seek immediate meeting with Imran Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHBVR3NrN2l4bjBKaUxuVkZpQlNiTVNpWXVtendtOXlrZXR5SFByRHRmWHBCVVNRN3RrVEQ3dWNwaEZOd2dJbWV5LU0weTBBU0N6a0FCa252RGJYODYwYmhvbGR0Rk1yYk9QQ1lwMS1yMVRGWjNxNklYQWdTVmVVWmFHc1JqaVZoN0E?oc=5",
+          "published_at": "2026-12-24T23:54:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHBVR3NrN2l4bjBKaUxuVkZpQlNiTVNpWXVtendtOXlrZXR5SFByRHRmWHBCVVNRN3RrVEQ3dWNwaEZOd2dJbWV5LU0weTBBU0N6a0FCa252RGJYODYwYmhvbGR0Rk1yYk9QQ1lwMS1yMVRGWjNxNklYQWdTVmVVWmFHc1JqaVZoN0E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e05a41f3ae530ffb89fcf9e",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:54:32+00:00",
+      "last_update": "2026-12-24T23:54:32+00:00",
+      "event": "Dar, Saudi FM discuss next Makkah alliance moot",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alliance",
+        "dar",
+        "dawn",
+        "discuss",
+        "makkah",
+        "moot",
+        "next",
+        "saudi"
+      ],
+      "source_excerpt": "Dar, Saudi FM discuss next Makkah alliance moot Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUtrR0ZTeEw4dHpFTkNrYjgxQVhJT0U5TDRLVDZLUEwxRnpubnBDdDB6OG1IWW56aE8xem5DU0Z3MmJSb042TUpfNUdxVVNFNl9HRlRkV05zUzBKNmhPUUY1UmxURW5BejJQZkhVcE9DMU9tNTR0VjFGYWdDOVQ5S1otVmZoVU0?oc=5",
+          "published_at": "2026-12-24T23:54:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUtrR0ZTeEw4dHpFTkNrYjgxQVhJT0U5TDRLVDZLUEwxRnpubnBDdDB6OG1IWW56aE8xem5DU0Z3MmJSb042TUpfNUdxVVNFNl9HRlRkV05zUzBKNmhPUUY1UmxURW5BejJQZkhVcE9DMU9tNTR0VjFGYWdDOVQ5S1otVmZoVU0?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6510ea22e98570a917f5e772",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:04+00:00",
+      "last_update": "2026-12-24T23:56:04+00:00",
+      "event": "News stories for Muznah Naeem Gauhar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "for",
+        "gauhar",
+        "muznah",
+        "naeem",
+        "news",
+        "stories"
+      ],
+      "source_excerpt": "News stories for Muznah Naeem Gauhar Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RbVIwY2daZV9EN2NfYlhJN3BOZG5mR0RqUElKdUpSUFc3cWZNQ0ZNZ1ZSTExJaEt5ZnJGdTJyOTM4MWpsSnJucV9fdHRoWEFNVG1oYVZfYUxWVnI4cDhtd3NfS0Q?oc=5",
+          "published_at": "2026-12-24T23:56:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RbVIwY2daZV9EN2NfYlhJN3BOZG5mR0RqUElKdUpSUFc3cWZNQ0ZNZ1ZSTExJaEt5ZnJGdTJyOTM4MWpsSnJucV9fdHRoWEFNVG1oYVZfYUxWVnI4cDhtd3NfS0Q?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "79c2484d402ba974f96fd5b2",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:00+00:00",
+      "last_update": "2026-12-24T23:57:00+00:00",
+      "event": "13 bids likely in wheat tender",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bids",
+        "dawn",
+        "likely",
+        "tender",
+        "wheat"
+      ],
+      "source_excerpt": "13 bids likely in wheat tender Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWk2NVRPeVB3ak9YZVdnUWhNcVdXaE9RMF9IazI1bktnOUN2a0V5UGgwd2hRbXVHU2F2QW5JQWt3NTIzajA5Ry1FcDJFQ3MtSzVfMGZCMGx4YzdTS0o1WUhjQ0huM182VzdtdFdOVHFxZw?oc=5",
+          "published_at": "2026-12-24T23:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWk2NVRPeVB3ak9YZVdnUWhNcVdXaE9RMF9IazI1bktnOUN2a0V5UGgwd2hRbXVHU2F2QW5JQWt3NTIzajA5Ry1FcDJFQ3MtSzVfMGZCMGx4YzdTS0o1WUhjQ0huM182VzdtdFdOVHFxZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "725fc258fe01f74f1c370b1f",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:11+00:00",
+      "last_update": "2026-12-24T23:58:11+00:00",
+      "event": "Four terrorists killed in gunfight with security forces in Lakki",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "forces",
+        "four",
+        "gunfight",
+        "killed",
+        "lakki",
+        "security",
+        "terrorists",
+        "with"
+      ],
+      "source_excerpt": "Four terrorists killed in gunfight with security forces in Lakki Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzZBUnlYVDFtMUZiNFJ1Ull0UEY5UTVJaGwtWWFEOTZrNUZGY2pQdWsxWjNmOGdTNmhObjVONWsyN0h6XzNJWEdoX0IwbVFJSFB3S0tXZzZTR2U2aW5SS0dOaGNpaEo1bC1HMVpGaXZ1ZkpwWWxZc0Vja21kOFY0ZFVQSzg4ZF96NkFHUEFOdkVTU2EwTEs0cE9UREFGanc?oc=5",
+          "published_at": "2026-12-24T23:58:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzZBUnlYVDFtMUZiNFJ1Ull0UEY5UTVJaGwtWWFEOTZrNUZGY2pQdWsxWjNmOGdTNmhObjVONWsyN0h6XzNJWEdoX0IwbVFJSFB3S0tXZzZTR2U2aW5SS0dOaGNpaEo1bC1HMVpGaXZ1ZkpwWWxZc0Vja21kOFY0ZFVQSzg4ZF96NkFHUEFOdkVTU2EwTEs0cE9UREFGanc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "002ef21ad403c5a333a3f049",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:48+00:00",
+      "last_update": "2026-12-24T23:57:48+00:00",
+      "event": "Sunderland’s Brobbey suffers injury blow",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blow",
+        "brobbey",
+        "dawn",
+        "injury",
+        "suffers",
+        "sunderland"
+      ],
+      "source_excerpt": "Sunderland’s Brobbey suffers injury blow Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvOU4xT08yZnVsZmM4aXNEUmlUTG1YN2pPVDkta1V3Y2ZUM0twcVJfLVFFZW1naGhTdV9CbU5qX2hFSl9UNlZmQzA3aWdlZm1PLWczUlNPRXNyc1c3TllteGVKdFBZdzVMQ1ZtazZreG43WXBmUW80WG04YTVqZw?oc=5",
+          "published_at": "2026-12-24T23:57:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvOU4xT08yZnVsZmM4aXNEUmlUTG1YN2pPVDkta1V3Y2ZUM0twcVJfLVFFZW1naGhTdV9CbU5qX2hFSl9UNlZmQzA3aWdlZm1PLWczUlNPRXNyc1c3TllteGVKdFBZdzVMQ1ZtazZreG43WXBmUW80WG04YTVqZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e67bea25287253911ef16f3",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:11+00:00",
+      "last_update": "2026-12-24T23:58:11+00:00",
+      "event": "Skyrocketing flour prices hit KP people hard",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "flour",
+        "hard",
+        "hit",
+        "people",
+        "prices",
+        "skyrocketing"
+      ],
+      "source_excerpt": "Skyrocketing flour prices hit KP people hard Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0V3a3o3REJLblc3T1VjZTVtdTlLd0lHazNTdWViMTViVEw2UkNvRUFHdjZDdU9sbWJJOV93ZVh4aDBRSWRJTjVEM01vWTdWZFF5d1dDZzktdnBJVzZvbVN4bVMxTGtpU01ZSmM1SUVEaElUTHdTOElSNWE4dGd5b0R0Qjc?oc=5",
+          "published_at": "2026-12-24T23:58:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0V3a3o3REJLblc3T1VjZTVtdTlLd0lHazNTdWViMTViVEw2UkNvRUFHdjZDdU9sbWJJOV93ZVh4aDBRSWRJTjVEM01vWTdWZFF5d1dDZzktdnBJVzZvbVN4bVMxTGtpU01ZSmM1SUVEaElUTHdTOElSNWE4dGd5b0R0Qjc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e47c626cf29291018fb413e6",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:28+00:00",
+      "last_update": "2026-12-24T23:56:28+00:00",
+      "event": "Deadly reuse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "deadly",
+        "reuse"
+      ],
+      "source_excerpt": "Deadly reuse Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZkJrSjBVYkZMWWY4cnVfUnY5QWc5R3Bhd3RtdXlGWWVIbUkwNXhubDlLY3VVN2laSHRZU1Z3cWp3VXJUZTJHdTFBRkpnNHktTm1lVkNXcS0yZw?oc=5",
+          "published_at": "2026-12-24T23:56:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZkJrSjBVYkZMWWY4cnVfUnY5QWc5R3Bhd3RtdXlGWWVIbUkwNXhubDlLY3VVN2laSHRZU1Z3cWp3VXJUZTJHdTFBRkpnNHktTm1lVkNXcS0yZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f98108b30c260b773dda4e6",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:15+00:00",
+      "last_update": "2026-12-24T23:56:15+00:00",
+      "event": "Residents block highway over gas shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "block",
+        "dawn",
+        "gas",
+        "highway",
+        "over",
+        "residents",
+        "shortage"
+      ],
+      "source_excerpt": "Residents block highway over gas shortage Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkFyalI0QXgtSW9vUy1jbXJJc21vdjhFYlVoak9NQ3lDODFOeDhmN3JCcjRUV2FQYlBCczdMUVpIdGItOGxFaTgwdll0dWxTWm9Pd1pEc0dwbnNTZW51Vl9mNDN4MDdGUkVwYzUtWkNpb0RUaEt6cTlVT3NUSEdsdg?oc=5",
+          "published_at": "2026-12-24T23:56:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkFyalI0QXgtSW9vUy1jbXJJc21vdjhFYlVoak9NQ3lDODFOeDhmN3JCcjRUV2FQYlBCczdMUVpIdGItOGxFaTgwdll0dWxTWm9Pd1pEc0dwbnNTZW51Vl9mNDN4MDdGUkVwYzUtWkNpb0RUaEt6cTlVT3NUSEdsdg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "851b99cf8791e0f0b0897bf9",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:32+00:00",
+      "last_update": "2026-12-24T23:58:32+00:00",
+      "event": "One killed as speeding car overturns",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "car",
+        "dawn",
+        "killed",
+        "one",
+        "overturns",
+        "speeding"
+      ],
+      "source_excerpt": "One killed as speeding car overturns Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HeDlfZ3lldy1YOFdSS01UUWsyOWx3Y3RHcnNWTWVDMHlqZVEwTGFlcHgtVGJZZ0FPM0dwWDdSd1VUY2dnc1ZMN3ZwdVE5VUhIWkpPZWExZ2JoRDl4MHpuMzF0LUhLMFp1LWhEaFBSNFZwVGtxc21wRlZR?oc=5",
+          "published_at": "2026-12-24T23:58:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HeDlfZ3lldy1YOFdSS01UUWsyOWx3Y3RHcnNWTWVDMHlqZVEwTGFlcHgtVGJZZ0FPM0dwWDdSd1VUY2dnc1ZMN3ZwdVE5VUhIWkpPZWExZ2JoRDl4MHpuMzF0LUhLMFp1LWhEaFBSNFZwVGtxc21wRlZR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "acfc06f54c71a1359fd6479b",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:24+00:00",
+      "last_update": "2026-12-24T23:57:24+00:00",
+      "event": "Woman gets seven-year jail for drug smuggling",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "drug",
+        "for",
+        "gets",
+        "jail",
+        "seven",
+        "smuggling",
+        "woman",
+        "year"
+      ],
+      "source_excerpt": "Woman gets seven-year jail for drug smuggling Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNU9yeHk0OHlKNkxGTUNBLWw3WlVibUtoS2NKOUZlWE9xOEY4Y3NwaS1rZ245Q0NNQzI2QW1HN2R5ODBPVGhOVEtVc25uZHVGWFJuVERSSk5kdldSdmxZTWFpOVBQX3pMalZHRFhaTVdJTXh5aUVMdFlnc0wyZ2lkYnpmLW13Zw?oc=5",
+          "published_at": "2026-12-24T23:57:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNU9yeHk0OHlKNkxGTUNBLWw3WlVibUtoS2NKOUZlWE9xOEY4Y3NwaS1rZ245Q0NNQzI2QW1HN2R5ODBPVGhOVEtVc25uZHVGWFJuVERSSk5kdldSdmxZTWFpOVBQX3pMalZHRFhaTVdJTXh5aUVMdFlnc0wyZ2lkYnpmLW13Zw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cbd71f1074ffc6c4387cb36b",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:28+00:00",
+      "last_update": "2026-12-24T23:56:28+00:00",
+      "event": "Terrorism, again",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "again",
+        "dawn",
+        "terrorism"
+      ],
+      "source_excerpt": "Terrorism, again Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xdUVWR05oVmNQYnp2UWRJVFNhU2Z6X1lLZkFQc3ZKeW91WmE3M2FVdFdacEhCcE5XVnN5cHltYjJlck5FOHFnMzBiNW9RSTdSc3JnLWRMNkJSUy1HUlE?oc=5",
+          "published_at": "2026-12-24T23:56:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xdUVWR05oVmNQYnp2UWRJVFNhU2Z6X1lLZkFQc3ZKeW91WmE3M2FVdFdacEhCcE5XVnN5cHltYjJlck5FOHFnMzBiNW9RSTdSc3JnLWRMNkJSUy1HUlE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec14d8cc8bc4cc80c352107b",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:48+00:00",
+      "last_update": "2026-12-24T23:57:48+00:00",
+      "event": "Tottenham agree to sell Richarlison, say reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agree",
+        "dawn",
+        "reports",
+        "richarlison",
+        "say",
+        "sell",
+        "tottenham"
+      ],
+      "source_excerpt": "Tottenham agree to sell Richarlison, say reports Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1hIYml1UkNJdno3WEFQbFFKLU9jbWFqWlBacnJDRy14RUhud29HZGZmZloxR1VMdTZKNWpOZV8zcDVHMVNLVUd2U3JMX1NlRTgtcEI2Nl9fTXZIUVdRRHhPV24yWndkSWdNaUNYQ29RbWF6NnlQZ3JrbmV2OVVNR1hJZXJQckM2?oc=5",
+          "published_at": "2026-12-24T23:57:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1hIYml1UkNJdno3WEFQbFFKLU9jbWFqWlBacnJDRy14RUhud29HZGZmZloxR1VMdTZKNWpOZV8zcDVHMVNLVUd2U3JMX1NlRTgtcEI2Nl9fTXZIUVdRRHhPV24yWndkSWdNaUNYQ29RbWF6NnlQZ3JrbmV2OVVNR1hJZXJQckM2?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "873ad6054780bcbcb42885be",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:00+00:00",
+      "last_update": "2026-12-24T23:57:00+00:00",
+      "event": "Three Discos’ bids by May",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bids",
+        "dawn",
+        "discos",
+        "may",
+        "three"
+      ],
+      "source_excerpt": "Three Discos’ bids by May Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6N21LT3RSaFdDQU52WnVEUmZNV0UtUGs0Y2hfZzNabVlQbW43VXRRdFJranVkMHdWTEFIY1lxaE1hOUtTZjdmZDlnUzF1NTNvN3VsUDRnOW8xMjVyQ3oxVkpLTlhoTVhjMmc?oc=5",
+          "published_at": "2026-12-24T23:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6N21LT3RSaFdDQU52WnVEUmZNV0UtUGs0Y2hfZzNabVlQbW43VXRRdFJranVkMHdWTEFIY1lxaE1hOUtTZjdmZDlnUzF1NTNvN3VsUDRnOW8xMjVyQ3oxVkpLTlhoTVhjMmc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "414b92b4e605ceaa6e924875",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:11+00:00",
+      "last_update": "2026-12-24T23:58:11+00:00",
+      "event": "Afghan nationals among several held in Karak",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "among",
+        "dawn",
+        "held",
+        "karak",
+        "nationals",
+        "several"
+      ],
+      "source_excerpt": "Afghan nationals among several held in Karak Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFpvUV9qWG5MT1ZnZHJwUmtHNWo3R2t3Tzk2eDBSYTFGVU14am9WRDdIb3ZaTllsV1FvMnk0OEloeHk1ZjVTUHNOUUNOWFZTUnVvdllFblFPbGdhZUJHTFJIN1pRMEZrYU1oUDBGaDJxTHJaZl9yNWNvMzJqRWhYZ1dHS2I?oc=5",
+          "published_at": "2026-12-24T23:58:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFpvUV9qWG5MT1ZnZHJwUmtHNWo3R2t3Tzk2eDBSYTFGVU14am9WRDdIb3ZaTllsV1FvMnk0OEloeHk1ZjVTUHNOUUNOWFZTUnVvdllFblFPbGdhZUJHTFJIN1pRMEZrYU1oUDBGaDJxTHJaZl9yNWNvMzJqRWhYZ1dHS2I?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "28ebc18e4d2d2f02c3184d38",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:58:22+00:00",
+      "last_update": "2026-12-24T23:58:22+00:00",
+      "event": "PM due in city today to visit Mazar-i-Quaid",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "city",
+        "dawn",
+        "due",
+        "mazar",
+        "quaid",
+        "today",
+        "visit"
+      ],
+      "source_excerpt": "PM due in city today to visit Mazar-i-Quaid Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOG91dkZoREVpdDhGNkhYU3lIYmxDXzV1cTJmNFNxTlVJbmNwdFdtUWpaV0VOTi0zUUd6eVFLLWl5RkhvcGtHV1NKUVRib2ludWVpc1RuM214TTJ4VU5xTVNNVUd0REs3WXJHYzFhOHlUcEdyRGtWa3VBdUZFeTV1UEVFVQ?oc=5",
+          "published_at": "2026-12-24T23:58:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOG91dkZoREVpdDhGNkhYU3lIYmxDXzV1cTJmNFNxTlVJbmNwdFdtUWpaV0VOTi0zUUd6eVFLLWl5RkhvcGtHV1NKUVRib2ludWVpc1RuM214TTJ4VU5xTVNNVUd0REs3WXJHYzFhOHlUcEdyRGtWa3VBdUZFeTV1UEVFVQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3db1fce9f1b92d11ac045a96",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:12+00:00",
+      "last_update": "2026-12-24T23:57:12+00:00",
+      "event": "Damascus car blast claims three lives",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blast",
+        "car",
+        "claims",
+        "damascus",
+        "dawn",
+        "lives",
+        "three"
+      ],
+      "source_excerpt": "Damascus car blast claims three lives Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oOFlRYW5fZm9iaUdaT3VnRUFmRDZWYVBJQW9kZWNTVGVIMW00Tm5OMS1ncDd4YVYwQm5VQjBfaEVSMjF3S1Znd1hyUTBhb0FROTBEZXhhcGwzd29KSnVMYUxxVm9BVDhSNGs3NUxfd0hkZ2txNUlnY0ZJZw?oc=5",
+          "published_at": "2026-12-24T23:57:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oOFlRYW5fZm9iaUdaT3VnRUFmRDZWYVBJQW9kZWNTVGVIMW00Tm5OMS1ncDd4YVYwQm5VQjBfaEVSMjF3S1Znd1hyUTBhb0FROTBEZXhhcGwzd29KSnVMYUxxVm9BVDhSNGs3NUxfd0hkZ2txNUlnY0ZJZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b197c6e91376d41979270a25",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:57:12+00:00",
+      "last_update": "2026-12-24T23:57:12+00:00",
+      "event": "Casualties feared after ship struck off Oman",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "casualties",
+        "dawn",
+        "feared",
+        "off",
+        "oman",
+        "ship",
+        "struck"
+      ],
+      "source_excerpt": "Casualties feared after ship struck off Oman Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnVYR2ttdmZBQmdVLXZhRVM3RF9pVHlnQkV6Q3JDUnpCRUFnTVJtR1lRT1liRDBma1NaaGQ0UGRaaWg5Njd4SjJEeVNrYXItSjhkajBnYlJPTGFXUl9tMDIwZ1JOdmQ3U1JKVWduWVNoSUhJTTRaOFI0dTVFT29UMTQ5MGQ?oc=5",
+          "published_at": "2026-12-24T23:57:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnVYR2ttdmZBQmdVLXZhRVM3RF9pVHlnQkV6Q3JDUnpCRUFnTVJtR1lRT1liRDBma1NaaGQ0UGRaaWg5Njd4SjJEeVNrYXItSjhkajBnYlJPTGFXUl9tMDIwZ1JOdmQ3U1JKVWduWVNoSUhJTTRaOFI0dTVFT29UMTQ5MGQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3470aed6b2a09abf69ad8b2e",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:15+00:00",
+      "last_update": "2026-12-24T23:56:15+00:00",
+      "event": "Senate pays tribute to Quaid, extends greetings to Christians",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christians",
+        "dawn",
+        "extends",
+        "greetings",
+        "pays",
+        "quaid",
+        "senate",
+        "tribute"
+      ],
+      "source_excerpt": "Senate pays tribute to Quaid, extends greetings to Christians Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3pGV3FSTkpuaVpyY3FyX0xnYTJjbEZZUy1mMVlGQm53YUY0MVFaVldqbHZCNnVkRm8zMlYxbHBkUFFHbjlieDdnSW5GaXNaWVB5WUVSRHdPdFFLQ1JfbGRNQml6dEctNTMyZGlyUDVacGtkSE4zcUUwR3F0VHJPN0JUTUNQMU5PWmNxODdiLXY5RHgybGdOaUx3?oc=5",
+          "published_at": "2026-12-24T23:56:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3pGV3FSTkpuaVpyY3FyX0xnYTJjbEZZUy1mMVlGQm53YUY0MVFaVldqbHZCNnVkRm8zMlYxbHBkUFFHbjlieDdnSW5GaXNaWVB5WUVSRHdPdFFLQ1JfbGRNQml6dEctNTMyZGlyUDVacGtkSE4zcUUwR3F0VHJPN0JUTUNQMU5PWmNxODdiLXY5RHgybGdOaUx3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a6c90bb1bc9b2588ad257daa",
+      "remembered_at": "2026-12-25T00:08:23.145978+00:00",
+      "event_date": "2026-12-24T23:56:15+00:00",
+      "last_update": "2026-12-24T23:56:15+00:00",
+      "event": "Special coin issued on Quaid’s 150th birthday",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "birthday",
+        "coin",
+        "dawn",
+        "issued",
+        "quaid",
+        "special"
+      ],
+      "source_excerpt": "Special coin issued on Quaid’s 150th birthday Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHhfYk56T2pZbmZzamJWR2N4clZMS1o2emVsd01HVHl3YVZoVngzUGwwRUJXQ2lpTnlQZVJmTmZHaHh6SUQtbjZ3Mm9kcmJBUTlxQ1JFLUlCN2s4eHJuY1RnZ3kwVC1EZ0pUSk0xSjEyZDBTQ05NOGdKSnBLLThfZDc5OXI?oc=5",
+          "published_at": "2026-12-24T23:56:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHhfYk56T2pZbmZzamJWR2N4clZMS1o2emVsd01HVHl3YVZoVngzUGwwRUJXQ2lpTnlQZVJmTmZHaHh6SUQtbjZ3Mm9kcmJBUTlxQ1JFLUlCN2s4eHJuY1RnZ3kwVC1EZ0pUSk0xSjEyZDBTQ05NOGdKSnBLLThfZDc5OXI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-24T20:03:58.900525+00:00"
+  "updated_at": "2026-12-25T00:08:23.145978+00:00"
 }

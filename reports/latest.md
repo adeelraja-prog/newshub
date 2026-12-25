@@ -1,16 +1,14 @@
-# News Hub report - Fri 25 Dec, 01:03 AM PKT
+# News Hub report - Fri 25 Dec, 05:08 AM PKT
 
 ## Collection
-- New items this run: 132 | items in rolling pool: 262
-- Unique story clusters: 224 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 1
-- Items per outlet: Geo News 16, Al Jazeera 15, Dawn 9, The News International 8, ARY News 8, ProPakistani 8, Pakistan Today 8, TechJuice 6, samaa tv 5, The Express Tribune 4, Dawn Latest 4, BBC World 4
+- New items this run: 118 | items in rolling pool: 250
+- Unique story clusters: 227 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 4
+- Items per outlet: Dawn 63, The Express Tribune 7, Jang Urdu 6, Al Jazeera 6, Pakistan Today 6, BBC Science 5, Geo News 4, Dunya News 2, BBC Health 2, The News International 1, TechCrunch 1, Engadget 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKISTAN’S BLOODY LIBERALS EXPOSED! | https://www.youtube.com/watch?v=dFEOVRuiN54
-- Pakistan Inside Adeel Raja: BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? MOHSIN NAQVI’S NEW MOVE & IMRAN KHAN | https://www.youtube.com/watch?v=zkXgCEbr34Q
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +32,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Bangladesh acquires advanced Chinese J-10CE fighter jets  [NORMAL]
-- Poster: بنگلہ دیش کا چین سے جدید جے 10 لڑاکا طیارے خریدنے کا معاہدہ / Bangladesh acquires Chinese J-10CE fighter jets | category security
-- Alternative headline: China solidifies military ties with major Bangladesh jet deal
+### Balochistan Assembly passes two major bills amid fierce opposition uproar  [NORMAL]
+- Poster: بلوچستان اسمبلی میں ہنگامہ آرائی، دو بل منظور / Balochistan Assembly adopts two bills amid uproar | category politics
+- Alternative headline: Uproar in Balochistan Assembly as two new bills are adopted
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces
-- Supporting coverage: Dawn Latest
-- Keywords: J-10CE, Bangladesh, China, fighter jets, military deal, Chengdu | hashtags: #Bangladesh #China #J10CE #MilitaryDeal #Defense
-- Scheduled: Fri 25 Dec, 01:03 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5
+- Supporting coverage: Dawn
+- Keywords: Balochistan Assembly, bills, opposition, legislation, proceedings | hashtags: #BalochistanAssembly #PakistanPolitics #Quetta #News
+- Scheduled: Fri 25 Dec, 05:08 AM PKT
 - Caption:
 ```
-Bangladesh has signed an agreement with China to acquire advanced J-10CE multirole fighter jets in a major military procurement.
+The Balochistan Assembly witnessed intense scenes as lawmakers managed to adopt two key bills amidst a noisy uproar from the opposition.
 
-Bangladesh has signed a government-to-government agreement with China to acquire advanced J-10CE multirole fighter jets. Developed by Chengdu, the 4.5-generation aircraft will upgrade Bangladesh's fighter fleet. Negotiations began under Muhammad Yunus's interim government and were confirmed in August, expanding defence cooperation between Dhaka and Beijing.
+The Balochistan Assembly successfully adopted two new bills amid chaotic scenes and a strong uproar from the opposition benches. Proceedings were marked by intense disagreements before the legislative items were pushed through.
 
-بنگلہ دیش نے چین کے ساتھ جدید جے 10 سی ملٹی رول لڑاکا طیارے حاصل کرنے کے لیے ایک معاہدے پر دستخط کر دیے ہیں۔ یہ معاہدہ ڈھاکا میں طے پایا، جس سے بنگلہ دیشی فضائیہ کے پرانے بیڑے کو جدید بنایا جائے گا۔
+بلوچستان اسمبلی نے اپوزیشن کے شدید ہنگامے اور شور شرابے کے درمیان دو نئے بل منظور کر لیے۔ کارروائی کے دوران شدید اختلاف رائے دیکھنے میں آیا۔
 
-First reported by Dawn Latest
+First reported by Dawn.
 
-#Bangladesh #China #J10CE #MilitaryDeal #Defense
+#BalochistanAssembly #PakistanPolitics #Quetta #News
 ```
 
-### Dutch court orders immediate ban on Meta smart glasses  [NORMAL]
-- Poster: ڈچ عدالت کا نیدر لینڈز میں میٹا کے سمارٹ چشموں کی فروخت پر پابندی کا حکم / Dutch court bans Meta smart glasses sales | category tech
-- Alternative headline: Meta smart glasses sales halted in Netherlands over privacy
+### Hezbollah halts Lebanon protests for Christmas as Prime Minister condemns rioters  [NORMAL]
+- Poster: حزب اللہ نے کرسمس پر لبنان میں احتجاج معطل کر دیا / Hezbollah pauses protests for Christmas | category world
+- Alternative headline: Lebanon protests paused by Hezbollah over Christmas holidays
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696426-dutch-court-orders-immediate-ban-on-meta-glasses-over-privacy-concerns-worldwide-ban-incoming | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696426-dutch-court-orders-immediate-ban-on-meta-glasses-over-privacy-concerns-worldwide-ban-incoming
-- Supporting coverage: BBC Technology, The Verge, Engadget, Al Jazeera, Geo News, Geo News
-- Keywords: Meta smart glasses, Netherlands, court ban, privacy concerns, smart glasses, Meta | hashtags: #Meta #SmartGlasses #Netherlands #Privacy #TechNews
-- Scheduled: Fri 25 Dec, 01:13 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5
+- Supporting coverage: Al Jazeera, Dawn
+- Keywords: Hezbollah, Lebanon protests, Christmas, Prime Minister, rioters | hashtags: #Hezbollah #Lebanon #Christmas #WorldNews
+- Scheduled: Fri 25 Dec, 05:18 AM PKT
 - Caption:
 ```
-A Dutch court has ordered Meta to immediately halt sales of its smart glasses in the Netherlands over privacy concerns.
+Hezbollah has temporarily suspended its demonstrations across Lebanon for the Christmas holiday, following sharp condemnations of rioters by the prime minister.
 
-A Dutch court has ordered Meta to immediately halt sales of its smart glasses in the Netherlands due to privacy risks regarding secret recordings. Brought by privacy campaigners, the court ruled that the devices could cause structural privacy violations and barred Meta from processing Dutch residents' recordings without legal basis.
+Hezbollah announced a temporary suspension of its ongoing protests in Lebanon in observance of Christmas. The move follows strong statements from Lebanon's prime minister condemning recent rioters and urging calm.
 
-ایک ڈچ عدالت نے نیدر لینڈز میں رازداری کے خدشات کے پیش نظر میٹا کے سمارٹ چشموں کی فروخت پر فوری پابندی عائد کرنے کا حکم دے دیا ہے۔ عدالت نے قرار دیا کہ یہ آلات بغیر اجازت خفیہ ریکارڈنگ کے لیے استعمال ہو سکتے ہیں۔
+حزب اللہ نے کرسمس کے موقع پر لبنان میں جاری اپنے احتجاج کو عارضی طور پر معطل کر دیا ہے۔ یہ فیصلہ وزیر اعظم کی طرف سے ہنگامہ آرائی کی مذمت کے بعد سامنے آیا ہے۔
 
-First reported by Geo News
+First reported by Dawn; also reported by Al Jazeera.
 
-#Meta #SmartGlasses #Netherlands #Privacy #TechNews
+#Hezbollah #Lebanon #Christmas #WorldNews
 ```
 
-### PM Shehbaz calls for national consensus on development agenda  [NORMAL]
-- Poster: وزیراعظم شہباز شریف کا ترقیاتی ایجنڈے پر قومی اتفاقِ رائے پر زور / PM Shehbaz calls for national consensus | category politics
-- Alternative headline: Prime Minister urges nation to follow Quaid's principles
+### Astronauts face repeated technical glitches during urgent Christmas Eve spacewalk  [NORMAL]
+- Poster: خلابازوں کا کرسمس کے موقع پر مشکل اسپیس واک / Astronauts make Christmas Eve spacewalk | category science
+- Alternative headline: Christmas Eve spacewalk crew tackles repeated problems during repairs
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm54M1dMNHpMZThaVEZWRmdhVWFqWWVaaDFTMDl5aVd6ZlNhLW5VMkxRQldGM2RaY0dIeVZ3NmRCdUFHYVhKdi1taGtlM3k3eTV3YVhVSlhIMWVWcVllYWxwOTBCZXdnQV9wWVpydGVNcmNsU0JWaVlvODdFZXJOUWM1emF6OVpsRTh5aTlsS25PdjhNaF9uaUNDVV9qMGM?oc=5
-- Supporting coverage: The Express Tribune, GNN | Latest News
-- Keywords: PM Shehbaz Sharif, national consensus, development agenda, Quaid-e-Azam, Pakistan | hashtags: #PMShehbaz #Pakistan #Development #QuaidDay
-- Scheduled: Fri 25 Dec, 01:23 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5
+- Supporting coverage: BBC Science, Dawn
+- Keywords: spacewalk, astronauts, Christmas Eve, repairs, space mission | hashtags: #Space #Astronauts #ChristmasEve #ScienceNews
+- Scheduled: Fri 25 Dec, 05:28 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has called for a national consensus on the country's development agenda.
+Crew members conducting an urgent spacewalk on Christmas Eve encountered multiple technical hurdles while trying to complete critical repairs.
 
-Prime Minister Shehbaz Sharif has called for a national consensus on the country's development agenda, urging the nation to strictly follow the guiding principles of Quaid-e-Azam Muhammad Ali Jinnah to foster unity and drive national progress.
+Astronauts undertaking a critical spacewalk on Christmas Eve faced repeated problems and technical hurdles while executing urgent repairs in orbit. Despite the challenges, the crew worked to complete their mission objectives.
 
-وزیراعظم شہباز شریف نے ملک کے ترقیاتی ایجنڈے پر قومی اتفاق رائے پیدا کرنے پر زور دیا ہے اور قوم سے اپیل کی ہے کہ وہ قائد اعظم کے اصولوں پر عمل پیرا ہو۔
+خلاء بازوں نے کرسمس کی شام کو ایک ضروری مرمتی کام کے دوران اسپیس واک کی، جس میں انہیں کئی بار تکنیکی مشکلات کا سامنا کرنا پڑا۔
 
-First reported by The Express Tribune
+First reported by Dawn; also reported by BBC Science.
 
-#PMShehbaz #Pakistan #Development #QuaidDay
+#Space #Astronauts #ChristmasEve #ScienceNews
 ```
 
-### Regulatory framework endorsed for privatising FESCO, GEPCO and IESCO  [NORMAL]
-- Poster: فیسکو، گیپکو اور آئیسکو کی نجکاری کے لیے ریگولیٹری فریم ورک کی منظوری / Regulatory framework agreed for FESCO, GEPCO and IESCO privatisation | category economy
-- Alternative headline: Pakistan paves way for accelerated privatisation of major power companies
+### SECP publicly identifies 82 illegal investment schemes and top executives  [NORMAL]
+- Poster: ایس ای سی پی نے 82 غیر قانونی سرمایہ کاری اسکیموں کے نام جاری کر دیے / SECP names 82 illegal investment schemes | category economy
+- Alternative headline: Eighty-two illegal investment schemes named by SECP in new crackdown
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/fesco-gepco-iesco-privatisation-framework-pakistan | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/fesco-gepco-iesco-privatisation-framework-pakistan
-- Supporting coverage: ARY News, Profit by Pakistan Today
-- Keywords: privatisation, FESCO, GEPCO, IESCO, regulatory framework, power sector | hashtags: #Privatisation #FESCO #GEPCO #IESCO #PakistanEconomy
-- Scheduled: Fri 25 Dec, 01:33 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5
+- Supporting coverage: Profit by Pakistan Today, Dawn
+- Keywords: SECP, illegal investment, companies, executives, financial fraud | hashtags: #SECP #PakistanEconomy #Investment #BusinessNews
+- Scheduled: Fri 25 Dec, 05:38 AM PKT
 - Caption:
 ```
-Pakistan's Steering Committee has endorsed a regulatory framework paving the way for accelerated privatisation of FESCO, GEPCO, and IESCO.
+Pakistan's corporate regulator has cracked down by publicly releasing the names of 82 unauthorized investment schemes and their executives.
 
-A Steering Committee chaired by the Federal Minister for Finance has endorsed the post-privatisation regulatory framework, paving the way for accelerated privatisation of FESCO, GEPCO, and IESCO. The reform aims to reduce distribution losses, ease the national exchequer's financial burden, and attract investments.
+The Securities and Exchange Commission of Pakistan (SECP) has officially named 82 companies and associated executives operating unauthorized and illegal investment schemes, warning the public against financial fraud.
 
-وفاقی وزیر خزانہ کی زیر صدارت اسٹیئرنگ کمیٹی نے فیسکو، گیپکو اور آئیسکو کی تیز رفتار نجکاری کی راہ ہموار کرنے کے لیے ریگولیٹری فریم ورک کی منظوری دے دی ہے۔
+سیکیورٹیز اینڈ ایکسچینج کمیشن آف پاکستان (ایس ای سی پی) نے 82 غیر قانونی سرمایہ کاری اسکیموں اور ان کے ذمہ داروں کے نام عوام کے سامنے ظاہر کر دیے ہیں۔
 
-First reported by ARY News
+First reported by Dawn; also reported by Profit by Pakistan Today.
 
-#Privatisation #FESCO #GEPCO #IESCO #PakistanEconomy
+#SECP #PakistanEconomy #Investment #BusinessNews
 ```
 
-### Pakistan and Brunei exchange MoUs to combat drug trafficking  [NORMAL]
-- Poster: پاکستان اور برونائی کے درمیان منشیات کی اسمگلنگ کے خلاف معاہدوں کا تبادلہ / Pakistan, Brunei exchange MoUs on combatting drug trafficking | category politics
-- Alternative headline: Pakistan and Brunei step up cooperation against illicit trafficking
+### Pakistan and Oman join forces to curb monopolies and boost fair trade  [NORMAL]
+- Poster: پاکستان اور عمان کا اجارہ داریوں کو روکنے پر اتفاق / Pakistan and Oman to curb monopolies | category economy
+- Alternative headline: Oman and Pakistan agree on measures to prevent market monopolies
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOcld0YlJHcnZ0a2NINVBqWmR2X3Nxb1hxekNnTndkdVZKSjh3NlBCSmpFMGU5Nks5R3hJVlktWlRyd19jN1pyRW5OMTgyU3F0SlBBaUJDYkFhZVFYaC1IY1BHLWt2YjhBOXlQdmRSU0JteFVQRGZmTXhZcUU2a3FibXdYeWNOMVFBeGtxdEZPN2Myb01MM0x4R204X1o0RWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMinwFBVV95cUxOcld0YlJHcnZ0a2NINVBqWmR2X3Nxb1hxekNnTndkdVZKSjh3NlBCSmpFMGU5Nks5R3hJVlktWlRyd19jN1pyRW5OMTgyU3F0SlBBaUJDYkFhZVFYaC1IY1BHLWt2YjhBOXlQdmRSU0JteFVQRGZmTXhZcUU2a3FibXdYeWNOMVFBeGtxdEZPN2Myb01MM0x4R204X1o0RWc?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: drug trafficking, Pakistan, Brunei, MoU, security cooperation | hashtags: #Pakistan #Brunei #Security #AntiNarcotics
-- Scheduled: Fri 25 Dec, 01:43 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5
+- Supporting coverage: Dawn
+- Keywords: monopolies, Pakistan, Oman, fair trade, economic cooperation | hashtags: #Pakistan #Oman #Economy #Trade
+- Scheduled: Fri 25 Dec, 05:48 AM PKT
 - Caption:
 ```
-Pakistan and Brunei have exchanged Memorandums of Understanding to enhance cooperation in combatting drug trafficking.
+Pakistan and Oman have reached an agreement to cooperate on curbing market monopolies and promoting fair economic competition.
 
-Pakistan and Brunei have exchanged Memorandums of Understanding aimed at combatting drug trafficking and illicit trade. The agreement marks a strengthening of bilateral security cooperation between the two nations.
+Pakistan and Oman have agreed to collaborate closely on regulatory measures aimed at curbing monopolies. The pact seeks to foster fair competition and enhance economic cooperation between the two nations.
 
-پاکستان اور برونائی نے منشیات کی اسمگلنگ کے خلاف جنگ میں تعاون بڑھانے کے لیے مفاہمت کی یادداشتوں کا تبادلہ کیا ہے۔
+پاکستان اور عمان نے منڈی میں اجارہ داریوں کو روکنے اور منصفانہ تجارت کو فروغ دینے کے لیے باہمی تعاون پر اتفاق کیا ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#Pakistan #Brunei #Security #AntiNarcotics
+#Pakistan #Oman #Economy #Trade
 ```
 
-### Another tanker catches fire in Strait of Hormuz, says Iranian navy  [NORMAL]
-- Poster: ایرانی بحریہ کا آبنائے ہرمز میں ایک اور ٹینکر کو آگ لگنے کا دعویٰ / Tanker catches fire in Strait of Hormuz, Iran navy says | category war
-- Alternative headline: Iranian navy reports fire on violating oil tanker in Hormuz
+### Lahore ranked as the world's most polluted city once again  [NORMAL]
+- Poster: لاہور ایک بار پھر دنیا کا سب سے آلودہ شہر قرار / Lahore tops world pollution ranking again | category weather
+- Alternative headline: Smog crisis continues as Lahore tops global pollution rankings
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWhCZ2VhZi1VZENzSWRQTFNNNC1nWGx0bkJYaldJc1g3N3c2UTBVSURzNGJBOEVVdDMzdHA5ZWQxWVB1cGdFam82cWJBeExjemh1M2Y3Um1aSU5DejVyeHh1THF1aXFfNXNLUnJoYzhEY2tPb2RPWURvd1JQXzlDcmdjMll0ZHI2TUZwS0JDRDBPZm1vdU4xb0F5bl9ialpSYnB6d3BxZ1FvUjNscGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWhCZ2VhZi1VZENzSWRQTFNNNC1nWGx0bkJYaldJc1g3N3c2UTBVSURzNGJBOEVVdDMzdHA5ZWQxWVB1cGdFam82cWJBeExjemh1M2Y3Um1aSU5DejVyeHh1THF1aXFfNXNLUnJoYzhEY2tPb2RPWURvd1JQXzlDcmdjMll0ZHI2TUZwS0JDRDBPZm1vdU4xb0F5bl9ialpSYnB6d3BxZ1FvUjNscGc?oc=5
-- Supporting coverage: Anadolu Ajansı, Dawn
-- Keywords: Strait of Hormuz, Iranian navy, tanker fire, oil tanker, Middle East | hashtags: #StraitOfHormuz #Iran #OilTanker #MiddleEast #BreakingNews
-- Scheduled: Fri 25 Dec, 01:53 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5
+- Supporting coverage: Dawn
+- Keywords: Lahore pollution, smog, air quality, polluted cities, weather | hashtags: #Lahore #Smog #AirQuality #PakistanWeather
+- Scheduled: Fri 25 Dec, 05:58 AM PKT
 - Caption:
 ```
-The Iranian navy has reported that another violating tanker has caught fire in the strategic Strait of Hormuz.
+Lahore has once again claimed the top spot among major cities globally for having the most hazardous and polluted air.
 
-The Iranian navy has announced that another 'violating' oil tanker has caught fire in the Strait of Hormuz. This incident follows previous maritime security tensions and explosions involving tankers in the crucial shipping lane near the Persian Gulf.
+Lahore has retained its position at the top of the global list for the most polluted cities, as hazardous air quality and severe smog continue to grip the region.
 
-ایرانی بحریہ نے دعویٰ کیا ہے کہ آبنائے ہرمز میں قوانین کی مبینہ خلاف ورزی کرنے والا ایک اور تیل بردار ٹینکر آگ کی زد میں آ گیا ہے۔
+لاہور ایک بار پھر فضائی آلودگی کے لحاظ سے دنیا کے سرفہرست شہروں میں سرفہرست آ گیا ہے جہاں خطرناک اسموگ برقرار ہے۔
 
-First reported by Dawn
+First reported by Dawn.
 
-#StraitOfHormuz #Iran #OilTanker #MiddleEast #BreakingNews
+#Lahore #Smog #AirQuality #PakistanWeather
 ```
 
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -338,38 +336,34 @@ First reported by Dawn
 - [published] promo | [YouTube] GOVERNOR KUNDI HUMILIATED! MARYAM NAWAZ BIGGER THAN QUAID-E- | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | PTI urges Salman Akram Raja to withdraw controversial remarks | Wed 23 Dec, 02:02 AM PKT
 - [published] normal | Punjab Government Launches Comprehensive Industrial Mapping Survey to  | Wed 23 Dec, 06:24 AM PKT
-- [queued] promo | [YouTube] WHO RUNS IMRAN KHAN'S X ACCOUNT? GHARIDA FAROOQI'S FLOP REPO | Thu 24 Dec, 01:29 AM PKT
-- [queued] promo | [YouTube] POLITICAL DOUBLE STANDARDS EXPOSED! HAIDERI PICKED UP, KUNDI | Thu 24 Dec, 01:29 AM PKT
 - [published] normal | US and China extend trade truce to July 10 | Thu 24 Dec, 05:39 AM PKT
 - [published] normal | Pakistan and Brunei discuss strategic energy partnership | Thu 24 Dec, 05:49 AM PKT
 - [queued] promo | [YouTube] SHEHZAD GHIAS VULGAR COMEDY, IFFAT OMAR SHAMEFUL DEFENCE & N | Thu 24 Dec, 07:23 PM PKT
 - [queued] promo | [YouTube] LAHORE’S ROYAL WEDDING! MARYAM NAWAZ’S LAVISH DISPLAY | SALM | Thu 24 Dec, 07:23 PM PKT
 - [published] normal | Defence Production Bill Sails Through Senate Following Passage by NA | Thu 24 Dec, 07:23 PM PKT
 - [published] normal | At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Kh | Thu 24 Dec, 07:33 PM PKT
-- [queued] normal | David Warner Joins Rawalpindiz as Third Direct Overseas Signing for PS | Thu 24 Dec, 07:43 PM PKT
-- [queued] normal | Gold Prices in Pakistan Latest Update for December 24, 2026 | Thu 24 Dec, 07:53 PM PKT
-- [queued] normal | Petition Seeks Complete Ban on Netflix and Amazon Prime Video in Pakis | Thu 24 Dec, 08:03 PM PKT
-- [queued] normal | PM Shehbaz Says 'Quaid’s Pakistan is Shining' Ahead of 150th Birth Ann | Thu 24 Dec, 08:13 PM PKT
 - [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKIS | Fri 25 Dec, 01:03 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? | Fri 25 Dec, 01:03 AM PKT
-- [queued] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
+- [published] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
 - [queued] normal | Dutch court orders immediate ban on Meta smart glasses | Fri 25 Dec, 01:13 AM PKT
 - [queued] normal | PM Shehbaz calls for national consensus on development agenda | Fri 25 Dec, 01:23 AM PKT
 - [queued] normal | Regulatory framework endorsed for privatising FESCO, GEPCO and IESCO | Fri 25 Dec, 01:33 AM PKT
 - [queued] normal | Pakistan and Brunei exchange MoUs to combat drug trafficking | Fri 25 Dec, 01:43 AM PKT
 - [queued] normal | Another tanker catches fire in Strait of Hormuz, says Iranian navy | Fri 25 Dec, 01:53 AM PKT
+- [queued] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
+- [queued] normal | Hezbollah halts Lebanon protests for Christmas as Prime Minister conde | Fri 25 Dec, 05:18 AM PKT
+- [queued] normal | Astronauts face repeated technical glitches during urgent Christmas Ev | Fri 25 Dec, 05:28 AM PKT
+- [queued] normal | SECP publicly identifies 82 illegal investment schemes and top executi | Fri 25 Dec, 05:38 AM PKT
+- [queued] normal | Pakistan and Oman join forces to curb monopolies and boost fair trade | Fri 25 Dec, 05:48 AM PKT
+- [queued] normal | Lahore ranked as the world's most polluted city once again | Fri 25 Dec, 05:58 AM PKT
 
 ## Publishing this run
-- Published 'At Least 27 Killed in Suicide Attack During Funeral Prayers in KP's Khyber'.
+- Published 'Bangladesh acquires advanced Chinese J-10CE fighter jets'.
 
 ## Gemini usage
-- Calls: 5 | prompt tokens: 9231 | output tokens: 3542
-- Errors: 3
+- Calls: 3 | prompt tokens: 4872 | output tokens: 3057
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
