@@ -1,17 +1,15 @@
-# News Hub report - Fri 25 Dec, 10:50 AM PKT
+# News Hub report - Fri 25 Dec, 05:41 PM PKT
 
 ## Collection
-- New items this run: 90 | items in rolling pool: 185
-- Unique story clusters: 159 (duplicates merged: 26)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 2
-- Items per outlet: Dawn Pakistan 17, Dawn Latest 12, Al Jazeera 10, Profit by Pakistan Today 10, Geo News 5, Dawn 4, Dunya News 3, Dawn Epaper 2, The News International 2, Jang Urdu 2, The Express Tribune 2, TechJuice 2
+- New items this run: 114 | items in rolling pool: 143
+- Unique story clusters: 131 (duplicates merged: 12)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
+- Items per outlet: Geo News 16, Al Jazeera 11, ARY News 10, ProPakistani 10, samaa tv 8, The News International 7, Wired 6, Dunya News 5, TechJuice 5, The Express Tribune 3, Dawn Pakistan 3, Dawn 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: BILAWAL BHUTTO’S REAL FEAR! PTI BLOCKING NEW PROVINCES? KPK TERRORISM & THE VLOGGER PROPAGANDA | https://www.youtube.com/watch?v=pHYPCpAAPro
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,18 +25,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 117/120 | empty: 3 | failed: 0 | malformed/partial: 0
+- Overall feeds with entries: 116/120 | empty: 4 | failed: 0 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 2 items
+### President and PM Praise Christian Community in Christmas Messages  [NORMAL]
+- Poster: صدر اور وزیراعظم کا مسیحی برادری کو کرسمس پر خراج تحسین / President and PM Praise Christian Community on Christmas | category politics
+- Alternative headline: Leaders Laud Christian Contributions to Pakistan on Christmas
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzVlYW1maFh5cEh5VHQ4aEpvOHlpTmRQaDFvc2xNd1h3VkZOLVFkYmV6ZEdiNUstSGpFc3FpRmNrOTdlTGpSNV9lR0JLZF9obEtfRGQzTHkta0NTRFhxdHczaDg3YncwRVBQWjZaOVBQMnJMYml6Zzh6NDlBZ0xvYnRFcnVRTVJhZlhvRVFFblA3a3NrYXIxX1J2X1VmUjd3Q2lvemw4SFFyTEtaX0V3dDhlLTFwR0RxbG9ia0FOWjhvZzRwLUFzb0xPMVlRWWhP?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzVlYW1maFh5cEh5VHQ4aEpvOHlpTmRQaDFvc2xNd1h3VkZOLVFkYmV6ZEdiNUstSGpFc3FpRmNrOTdlTGpSNV9lR0JLZF9obEtfRGQzTHkta0NTRFhxdHczaDg3YncwRVBQWjZaOVBQMnJMYml6Zzh6NDlBZ0xvYnRFcnVRTVJhZlhvRVFFblA3a3NrYXIxX1J2X1VmUjd3Q2lvemw4SFFyTEtaX0V3dDhlLTFwR0RxbG9ia0FOWjhvZzRwLUFzb0xPMVlRWWhP?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Christmas, President, Prime Minister, Christian community, Pakistan, minorities | hashtags: #Christmas #Pakistan #Minorities #President #PM
+- Scheduled: Fri 25 Dec, 05:41 PM PKT
+- Caption:
+```
+President and the Prime Minister have extended warm greetings to the Christian community, acknowledging their vital role in Pakistan's progress.
+
+In their special Christmas messages, President and Prime Minister praised the Christian community for their continuous contributions to the development and prosperity of Pakistan. They highlighted national harmony and the role of minorities in nation-building.
+
+صدر اور وزیراعظم نے اپنے کرسمس کے پیغام میں پاکستان کی ترقی اور خوشحالی میں مسیحی برادری کی خدمات کو سراہا۔ انہوں نے قومی ہم آہنگی اور اقلیتوں کے کردار پر روشنی ڈالی۔
+
+First reported by Dawn.
+
+#Christmas #Pakistan #Minorities #President #PM
+```
+
+### Churches Across Pakistan Celebrate Christmas with Special Services  [NORMAL]
+- Poster: ملک بھر کے گرج گھروں میں کرسمس کی خصوصی تقریبات / Churches Across Pakistan Mark Christmas with Services | category other
+- Alternative headline: Festive Services Mark Christmas in Churches Nationwide
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1VfMlZBSFZGSkZEMGs3TWNhMlRoSmlVYlBoMDhTR0hyMkoxX2duSEc1RHZWOUZBcHpqV1BiVG4xd1ktYnlZYUtsb1pzMnBiTnAwM2RGZURDV0RNTFdWci1EcDh2Nmh6NTh4RTN2aXhoOFdwcDJfdWVXZGFYa193a1E4RVBkMnd4ZmVKNUFKdHpuM0ljbkJfSVQ2Y3FNR3pjTkNOdU5jcHV3Ulk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1VfMlZBSFZGSkZEMGs3TWNhMlRoSmlVYlBoMDhTR0hyMkoxX2duSEc1RHZWOUZBcHpqV1BiVG4xd1ktYnlZYUtsb1pzMnBiTnAwM2RGZURDV0RNTFdWci1EcDh2Nmh6NTh4RTN2aXhoOFdwcDJfdWVXZGFYa193a1E4RVBkMnd4ZmVKNUFKdHpuM0ljbkJfSVQ2Y3FNR3pjTkNOdU5jcHV3Ulk?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Christmas, Churches, Pakistan, Christian community, religious services, festive | hashtags: #Christmas #Pakistan #Churches #Festive #ChristianCommunity
+- Scheduled: Fri 25 Dec, 05:51 PM PKT
+- Caption:
+```
+Churches across Pakistan are holding special services and prayers as the Christian community celebrates Christmas with religious devotion.
+
+Churches across Pakistan hosted special services, prayers, and festive gatherings as the Christian community celebrated Christmas with religious fervor and traditional zeal.
+
+ملک بھر کے گرجا گھروں میں کرسمس کے موقع پر خصوصی عبادات اور تقریبات کا انعقاد کیا گیا جہاں مسیحی برادری نے مذہبی جوش و جذبے کے ساتھ دن منایا۔
+
+First reported by Dawn.
+
+#Christmas #Pakistan #Churches #Festive #ChristianCommunity
+```
+
+### Overseas Pakistanis Granted Online Access to Passport and NADRA Services  [NORMAL]
+- Poster: سمندر پار پاکستانیوں کے لیے پاسپورٹ اور نادرا کی آن لائن سہولت / Online Passport and NADRA Services for Overseas Pakistanis | category other
+- Alternative headline: Digital Portal Opens Passport and NADRA Services for Diaspora
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXFLa201WU5oMXJFVlNGdnlYRzZGUnJPWERRNkpUZ3FEQWRBeHdlMUdSMGctYVB5WllMd0tPV00yeDZJNVJEbEcyVXpsaEM2T3I0eGQ2YlRVcC1KRnFUWXYyeWhRT2Z0bGtSYjRSV3lQd2pqZ1lHRFVaNWdSWWFIQTZoVnV6c3JDTkJOTEFnWTRvVkdLN3ZV?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXFLa201WU5oMXJFVlNGdnlYRzZGUnJPWERRNkpUZ3FEQWRBeHdlMUdSMGctYVB5WllMd0tPV00yeDZJNVJEbEcyVXpsaEM2T3I0eGQ2YlRVcC1KRnFUWXYyeWhRT2Z0bGtSYjRSV3lQd2pqZ1lHRFVaNWdSWWFIQTZoVnV6c3JDTkJOTEFnWTRvVkdLN3ZV?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Overseas Pakistanis, NADRA, passport, online services, digital portal, Pakistan | hashtags: #OverseasPakistanis #NADRA #Passport #DigitalPakistan #OnlineServices
+- Scheduled: Fri 25 Dec, 06:01 PM PKT
+- Caption:
+```
+Overseas Pakistanis can now conveniently access essential passport and NADRA services through online digital platforms.
+
+Overseas Pakistanis have been granted digital access to essential passport and NADRA services online, streamlining administrative processes and documentation procedures for citizens living abroad.
+
+سمندر پار پاکستانیوں کو پاسپورٹ اور نادرا کی ضروری خدمات آن لائن فراہم کرنے کا فیصلہ کیا گیا ہے جس سے بیرون ملک مقیم شہریوں کو بڑی سہولت ملے گی۔
+
+First reported by samaa tv.
+
+#OverseasPakistanis #NADRA #Passport #DigitalPakistan #OnlineServices
+```
+
+### Pakistan Has Become a Global Diplomatic Player, Says Maryam  [NORMAL]
+- Poster: پاکستان عالمی سطح پر اہم سفارتی کھلاڑی بن چکا ہے: مریم نواز / Pakistan is Now a Global Diplomatic Player: Maryam | category other
+- Alternative headline: Maryam Nawaz Highlights Pakistan's Rising Global Diplomatic Stature
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0VaY1c5UklLbE5oXzM1WFZxcGlxRjNhaF9yaVZYWXhlUVpDdEJMNnJ0cFFYaEdaTlJLRkRMMGFfUW90N0xyZU02SkYtdlY1LTkwU2p4RGJGR0Iwek9ZZmFjTmFEVFdDOU1Wakg4aU9vS0c3ZnRMUWlldF9lcERQQW05RWV2WVVQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0VaY1c5UklLbE5oXzM1WFZxcGlxRjNhaF9yaVZYWXhlUVpDdEJMNnJ0cFFYaEdaTlJLRkRMMGFfUW90N0xyZU02SkYtdlY1LTkwU2p4RGJGR0Iwek9ZZmFjTmFEVFdDOU1Wakg4aU9vS0c3ZnRMUWlldF9lcERQQW05RWV2WVVQ?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Maryam Nawaz, diplomacy, global player, Pakistan, foreign policy, PML-N | hashtags: #MaryamNawaz #Pakistan #Diplomacy #ForeignPolicy #GlobalPlayer
+- Scheduled: Fri 25 Dec, 06:11 PM PKT
+- Caption:
+```
+PML-N leader Maryam Nawaz has stated that Pakistan has successfully emerged as a prominent global diplomatic player.
+
+Maryam Nawaz stated that Pakistan has evolved into a significant global diplomatic player, reflecting the country's growing influence and active engagement on the international stage.
+
+مریم نواز کا کہنا ہے کہ پاکستان عالمی سطح پر ایک اہم سفارتی کھلاڑی بن چکا ہے جو بین الاقوامی امور میں ملک کے بڑھتے ہوئے اثر و رسوخ کو ظاہر کرتا ہے۔
+
+First reported by samaa tv.
+
+#MaryamNawaz #Pakistan #Diplomacy #ForeignPolicy #GlobalPlayer
+```
+
+### Pakistan Can Become Economic Power Just Like Nuclear State: Shehbaz  [NORMAL]
+- Poster: پاکستان ایٹمی طاقت کی طرح معاشی طاقت بھی بن سکتا ہے: شہباز شریف / Pakistan Can Be Economic Power Like Nuclear State: Shehbaz | category other
+- Alternative headline: PM Shehbaz Draws Parallel Between Nuclear Capability and Economic Growth
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGF4Z0sweFVpVDVMYTh2VWdJa2gxUXNqVEVzMXdaUVZYemRqajVpbVdmaDB1WFJiVGRUQnVaVThYMUU4cDNZVXh1NlNEc0RHMktzMmtOeUdnZzJ3b0NmVmE2eHFPdm1XRjVIaUhhTzRCb2VCN1FKVUhZbXpQSVZhSG5rM1FLeDVBVk1WaE1IT3JXV1Fpb1c0VDIxVTQ1UEFkOUVFRkJR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGF4Z0sweFVpVDVMYTh2VWdJa2gxUXNqVEVzMXdaUVZYemRqajVpbVdmaDB1WFJiVGRUQnVaVThYMUU4cDNZVXh1NlNEc0RHMktzMmtOeUdnZzJ3b0NmVmE2eHFPdm1XRjVIaUhhTzRCb2VCN1FKVUhZbXpQSVZhSG5rM1FLeDVBVk1WaE1IT3JXV1Fpb1c0VDIxVTQ1UEFkOUVFRkJR?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Shehbaz Sharif, economic power, nuclear state, Pakistan, economy, Prime Minister | hashtags: #ShehbazSharif #Pakistan #Economy #NuclearState #Growth
+- Scheduled: Fri 25 Dec, 06:21 PM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif expressed strong confidence that Pakistan can achieve economic greatness similar to its nuclear status.
+
+Prime Minister Shehbaz Sharif stated that Pakistan possesses the potential to become a major economic power, drawing comparisons to how the nation successfully achieved nuclear state status through resilience and determination.
+
+وزیر اعظم شہباز شریف نے کہا ہے کہ پاکستان جس طرح ایک ایٹمی طاقت بنا، اسی طرح عزم و استقلال کے ساتھ ایک بڑی معاشی طاقت بھی بن سکتا ہے۔
+
+First reported by samaa tv.
+
+#ShehbazSharif #Pakistan #Economy #NuclearState #Growth
+```
+
+### PM Shehbaz Admits Country Lost Years to Political Disputes  [NORMAL]
+- Poster: سیاسی چپقلش میں قیمتی سال ضائع ہوئے، وزیراعظم کا اعتراف / PM Shehbaz Admits Country Lost Years to Political Disputes | category politics
+- Alternative headline: Shehbaz Says Political Strife Caused Pakistan to Drift from Jinnah's Vision
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnRWYmJaWV80R1QtekZGU2xiUFpxWUQtN0JBZWx3a3pRY3ZDelYzaFBWWFRhUzJKT2tvZ1BoT0hLWXpxdUY3dnRmdU9IVXIyS0lqbk9pVzlFaHBlUkRsTUpVT0Y4YW5nT2JjX0VOd1JlUmRoRjhUOE9GMFMzTGhBRGNVMGpnLVhZeHlLb3AxSEdwbl8zTzZRSHdrcGdXXzdxT1piVVN4Qlgzdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnRWYmJaWV80R1QtekZGU2xiUFpxWUQtN0JBZWx3a3pRY3ZDelYzaFBWWFRhUzJKT2tvZ1BoT0hLWXpxdUY3dnRmdU9IVXIyS0lqbk9pVzlFaHBlUkRsTUpVT0Y4YW5nT2JjX0VOd1JlUmRoRjhUOE9GMFMzTGhBRGNVMGpnLVhZeHlLb3AxSEdwbl8zTzZRSHdrcGdXXzdxT1piVVN4Qlgzdw?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Shehbaz Sharif, political disputes, Jinnah's vision, Pakistan, politics, Prime Minister | hashtags: #ShehbazSharif #PakistanPolitics #JinnahVision #PoliticalDisputes #ExpressTribune
+- Scheduled: Fri 25 Dec, 06:31 PM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif acknowledged that political conflicts have cost Pakistan precious years and strayed from the founding vision.
+
+Prime Minister Shehbaz Sharif candidly admitted that Pakistan lost precious years to persistent political disputes, causing the nation to drift away from the core ideals and vision set by Quaid-e-Azam Mohammad Ali Jinnah.
+
+وزیر اعظم شہباز شریف نے اعتراف کیا ہے کہ ملک نے سیاسی تنازعات کی نذر ہو کر قیمتی سال ضائع کیے ہیں اور بانی پاکستان قائد اعظم کے وژن سے دور ہو گیا ہے۔
+
+First reported by The Express Tribune.
+
+#ShehbazSharif #PakistanPolitics #JinnahVision #PoliticalDisputes #ExpressTribune
+```
+
+- Indian outlets blocked this run: 4 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -205,26 +348,33 @@
 - [queued] promo | [YouTube] BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? | Fri 25 Dec, 01:03 AM PKT
 - [published] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
 - [published] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
-- [queued] normal | Hezbollah halts Lebanon protests for Christmas as Prime Minister conde | Fri 25 Dec, 05:18 AM PKT
-- [queued] normal | Astronauts face repeated technical glitches during urgent Christmas Ev | Fri 25 Dec, 05:28 AM PKT
-- [queued] normal | SECP publicly identifies 82 illegal investment schemes and top executi | Fri 25 Dec, 05:38 AM PKT
-- [queued] normal | Pakistan and Oman join forces to curb monopolies and boost fair trade | Fri 25 Dec, 05:48 AM PKT
-- [queued] normal | Lahore ranked as the world's most polluted city once again | Fri 25 Dec, 05:58 AM PKT
+- [queued] promo | [YouTube] BILAWAL BHUTTO’S REAL FEAR! PTI BLOCKING NEW PROVINCES? KPK  | Fri 25 Dec, 05:41 PM PKT
+- [published] normal | President and PM Praise Christian Community in Christmas Messages | Fri 25 Dec, 05:41 PM PKT
+- [queued] normal | Churches Across Pakistan Celebrate Christmas with Special Services | Fri 25 Dec, 05:51 PM PKT
+- [queued] normal | Overseas Pakistanis Granted Online Access to Passport and NADRA Servic | Fri 25 Dec, 06:01 PM PKT
+- [queued] normal | Pakistan Has Become a Global Diplomatic Player, Says Maryam | Fri 25 Dec, 06:11 PM PKT
+- [queued] normal | Pakistan Can Become Economic Power Just Like Nuclear State: Shehbaz | Fri 25 Dec, 06:21 PM PKT
+- [queued] normal | PM Shehbaz Admits Country Lost Years to Political Disputes | Fri 25 Dec, 06:31 PM PKT
 
 ## Publishing this run
-- Published 'Balochistan Assembly passes two major bills amid fierce opposition uproar'.
+- Published 'President and PM Praise Christian Community in Christmas Messages'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 5779 | output tokens: 3092
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 6 | prompt tokens: 6304 | output tokens: 3167
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 235 column 7 (char 9661)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i

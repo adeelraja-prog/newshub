@@ -315958,7 +315958,1551 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4b0ea2fbe7d60f81b784d556",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:30:10+00:00",
+      "last_update": "2026-12-25T12:30:10+00:00",
+      "event": "In pictures: Churches across Pakistan mark Christmas with special services",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "christmas",
+        "churches",
+        "dawn",
+        "mark",
+        "pakistan",
+        "pictures",
+        "services",
+        "special",
+        "with"
+      ],
+      "source_excerpt": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1VfMlZBSFZGSkZEMGs3TWNhMlRoSmlVYlBoMDhTR0hyMkoxX2duSEc1RHZWOUZBcHpqV1BiVG4xd1ktYnlZYUtsb1pzMnBiTnAwM2RGZURDV0RNTFdWci1EcDh2Nmh6NTh4RTN2aXhoOFdwcDJfdWVXZGFYa193a1E4RVBkMnd4ZmVKNUFKdHpuM0ljbkJfSVQ2Y3FNR3pjTkNOdU5jcHV3Ulk?oc=5",
+          "published_at": "2026-12-25T12:30:10+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053720/in-pictures-churches-across-pakistan-mark-christmas-with-special-services",
+          "published_at": "2026-12-25T12:30:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1VfMlZBSFZGSkZEMGs3TWNhMlRoSmlVYlBoMDhTR0hyMkoxX2duSEc1RHZWOUZBcHpqV1BiVG4xd1ktYnlZYUtsb1pzMnBiTnAwM2RGZURDV0RNTFdWci1EcDh2Nmh6NTh4RTN2aXhoOFdwcDJfdWVXZGFYa193a1E4RVBkMnd4ZmVKNUFKdHpuM0ljbkJfSVQ2Y3FNR3pjTkNOdU5jcHV3Ulk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "abece46d5aacc1fc728c1ecf",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:18:02+00:00",
+      "last_update": "2026-12-25T11:54:48+00:00",
+      "event": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christian",
+        "christmas",
+        "community",
+        "contributions",
+        "dawn",
+        "development",
+        "messages",
+        "pakistan",
+        "praise",
+        "president"
+      ],
+      "source_excerpt": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzVlYW1maFh5cEh5VHQ4aEpvOHlpTmRQaDFvc2xNd1h3VkZOLVFkYmV6ZEdiNUstSGpFc3FpRmNrOTdlTGpSNV9lR0JLZF9obEtfRGQzTHkta0NTRFhxdHczaDg3YncwRVBQWjZaOVBQMnJMYml6Zzh6NDlBZ0xvYnRFcnVRTVJhZlhvRVFFblA3a3NrYXIxX1J2X1VmUjd3Q2lvemw4SFFyTEtaX0V3dDhlLTFwR0RxbG9ia0FOWjhvZzRwLUFzb0xPMVlRWWhP?oc=5",
+          "published_at": "2026-12-25T11:18:02+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053718/president-pm-praise-christian-communitys-contributions-to-pakistans-development-in-christmas-messages",
+          "published_at": "2026-12-25T11:54:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzVlYW1maFh5cEh5VHQ4aEpvOHlpTmRQaDFvc2xNd1h3VkZOLVFkYmV6ZEdiNUstSGpFc3FpRmNrOTdlTGpSNV9lR0JLZF9obEtfRGQzTHkta0NTRFhxdHczaDg3YncwRVBQWjZaOVBQMnJMYml6Zzh6NDlBZ0xvYnRFcnVRTVJhZlhvRVFFblA3a3NrYXIxX1J2X1VmUjd3Q2lvemw4SFFyTEtaX0V3dDhlLTFwR0RxbG9ia0FOWjhvZzRwLUFzb0xPMVlRWWhP?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ad4e9f79f49e9dcab0b54f0",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:27:01+00:00",
+      "last_update": "2026-12-25T11:27:01+00:00",
+      "event": "Overseas Pakistanis to access passport, NADRA services online",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "access",
+        "nadra",
+        "online",
+        "overseas",
+        "pakistanis",
+        "passport",
+        "samaa",
+        "services"
+      ],
+      "source_excerpt": "Overseas Pakistanis to access passport, NADRA services online samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXFLa201WU5oMXJFVlNGdnlYRzZGUnJPWERRNkpUZ3FEQWRBeHdlMUdSMGctYVB5WllMd0tPV00yeDZJNVJEbEcyVXpsaEM2T3I0eGQ2YlRVcC1KRnFUWXYyeWhRT2Z0bGtSYjRSV3lQd2pqZ1lHRFVaNWdSWWFIQTZoVnV6c3JDTkJOTEFnWTRvVkdLN3ZV?oc=5",
+          "published_at": "2026-12-25T11:27:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXFLa201WU5oMXJFVlNGdnlYRzZGUnJPWERRNkpUZ3FEQWRBeHdlMUdSMGctYVB5WllMd0tPV00yeDZJNVJEbEcyVXpsaEM2T3I0eGQ2YlRVcC1KRnFUWXYyeWhRT2Z0bGtSYjRSV3lQd2pqZ1lHRFVaNWdSWWFIQTZoVnV6c3JDTkJOTEFnWTRvVkdLN3ZV?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0719e2659215b5d53ff11a23",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:06:01+00:00",
+      "last_update": "2026-12-25T11:06:01+00:00",
+      "event": "Pakistan's become global diplomatic player: Maryam",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "become",
+        "diplomatic",
+        "global",
+        "maryam",
+        "pakistan",
+        "player",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan's become global diplomatic player: Maryam samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0VaY1c5UklLbE5oXzM1WFZxcGlxRjNhaF9yaVZYWXhlUVpDdEJMNnJ0cFFYaEdaTlJLRkRMMGFfUW90N0xyZU02SkYtdlY1LTkwU2p4RGJGR0Iwek9ZZmFjTmFEVFdDOU1Wakg4aU9vS0c3ZnRMUWlldF9lcERQQW05RWV2WVVQ?oc=5",
+          "published_at": "2026-12-25T11:06:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0VaY1c5UklLbE5oXzM1WFZxcGlxRjNhaF9yaVZYWXhlUVpDdEJMNnJ0cFFYaEdaTlJLRkRMMGFfUW90N0xyZU02SkYtdlY1LTkwU2p4RGJGR0Iwek9ZZmFjTmFEVFdDOU1Wakg4aU9vS0c3ZnRMUWlldF9lcERQQW05RWV2WVVQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8c2f9e3e04456f6c97b21c67",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:58:31+00:00",
+      "last_update": "2026-12-25T11:58:31+00:00",
+      "event": "Pakistan can become economic power like it became nuclear state: Shehbaz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "became",
+        "become",
+        "can",
+        "economic",
+        "like",
+        "nuclear",
+        "pakistan",
+        "power",
+        "samaa",
+        "shehbaz",
+        "state"
+      ],
+      "source_excerpt": "Pakistan can become economic power like it became nuclear state: Shehbaz samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGF4Z0sweFVpVDVMYTh2VWdJa2gxUXNqVEVzMXdaUVZYemRqajVpbVdmaDB1WFJiVGRUQnVaVThYMUU4cDNZVXh1NlNEc0RHMktzMmtOeUdnZzJ3b0NmVmE2eHFPdm1XRjVIaUhhTzRCb2VCN1FKVUhZbXpQSVZhSG5rM1FLeDVBVk1WaE1IT3JXV1Fpb1c0VDIxVTQ1UEFkOUVFRkJR?oc=5",
+          "published_at": "2026-12-25T11:58:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGF4Z0sweFVpVDVMYTh2VWdJa2gxUXNqVEVzMXdaUVZYemRqajVpbVdmaDB1WFJiVGRUQnVaVThYMUU4cDNZVXh1NlNEc0RHMktzMmtOeUdnZzJ3b0NmVmE2eHFPdm1XRjVIaUhhTzRCb2VCN1FKVUhZbXpQSVZhSG5rM1FLeDVBVk1WaE1IT3JXV1Fpb1c0VDIxVTQ1UEFkOUVFRkJR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b6ae6fe7bc3a736d60487057",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:57:53+00:00",
+      "last_update": "2026-12-25T11:57:53+00:00",
+      "event": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admits",
+        "country",
+        "disputes",
+        "drifted",
+        "express",
+        "from",
+        "jinnah",
+        "lost",
+        "political",
+        "precious",
+        "shehbaz",
+        "the",
+        "tribune",
+        "vision",
+        "years"
+      ],
+      "source_excerpt": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnRWYmJaWV80R1QtekZGU2xiUFpxWUQtN0JBZWx3a3pRY3ZDelYzaFBWWFRhUzJKT2tvZ1BoT0hLWXpxdUY3dnRmdU9IVXIyS0lqbk9pVzlFaHBlUkRsTUpVT0Y4YW5nT2JjX0VOd1JlUmRoRjhUOE9GMFMzTGhBRGNVMGpnLVhZeHlLb3AxSEdwbl8zTzZRSHdrcGdXXzdxT1piVVN4Qlgzdw?oc=5",
+          "published_at": "2026-12-25T11:57:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnRWYmJaWV80R1QtekZGU2xiUFpxWUQtN0JBZWx3a3pRY3ZDelYzaFBWWFRhUzJKT2tvZ1BoT0hLWXpxdUY3dnRmdU9IVXIyS0lqbk9pVzlFaHBlUkRsTUpVT0Y4YW5nT2JjX0VOd1JlUmRoRjhUOE9GMFMzTGhBRGNVMGpnLVhZeHlLb3AxSEdwbl8zTzZRSHdrcGdXXzdxT1piVVN4Qlgzdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "84eb4feb574a74de8f252093",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T10:58:21+00:00",
+      "last_update": "2026-12-25T10:58:21+00:00",
+      "event": "CDF Asim Munir joins Christmas celebrations at Rawalpindi Cathedral, pays tribute to Quaid-e-Azam",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asim",
+        "azam",
+        "cathedral",
+        "cdf",
+        "celebrations",
+        "christmas",
+        "dunya",
+        "joins",
+        "munir",
+        "news",
+        "pays",
+        "quaid",
+        "rawalpindi",
+        "tribute"
+      ],
+      "source_excerpt": "CDF Asim Munir joins Christmas celebrations at Rawalpindi Cathedral, pays tribute to Quaid-e-Azam Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2l2ZWZaR1BLN1EtMUZiYVh5cWZETUZBTjZDak5faVFzc3R5Z0VhVlotTlN6UjdSdmM4Z2ZIZUY4Z2FodHY3SGpUSTdkUF9yOVU3aGYxTFVBSnk0R1QzeGhZTjdaQ2h4RkF5bEN6Y2xWeUxMU0hGWURLZUJ4TlFpQkxlWXIyVE4wdXY3NzBmbi04VjA3cmw1MWRScjdjWHdzU19TM0EzcWhJaG1FVnfSAVZBVV95cUxQVDFZM3JmLWJWN0pyMGpQNXV1ZExFZHdDOGo2d01MVGlreGJ6bzZJY09WWXNHcDJTSmFDZW9UWHluRFh0a3VJV2dmN043bWpqS2NGbzhKdw?oc=5",
+          "published_at": "2026-12-25T10:58:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2l2ZWZaR1BLN1EtMUZiYVh5cWZETUZBTjZDak5faVFzc3R5Z0VhVlotTlN6UjdSdmM4Z2ZIZUY4Z2FodHY3SGpUSTdkUF9yOVU3aGYxTFVBSnk0R1QzeGhZTjdaQ2h4RkF5bEN6Y2xWeUxMU0hGWURLZUJ4TlFpQkxlWXIyVE4wdXY3NzBmbi04VjA3cmw1MWRScjdjWHdzU19TM0EzcWhJaG1FVnfSAVZBVV95cUxQVDFZM3JmLWJWN0pyMGpQNXV1ZExFZHdDOGo2d01MVGlreGJ6bzZJY09WWXNHcDJTSmFDZW9UWHluRFh0a3VJV2dmN043bWpqS2NGbzhKdw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eff5aa9a5170d11581aaecfb",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:28:21+00:00",
+      "last_update": "2026-12-25T11:28:21+00:00",
+      "event": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "addressing",
+        "among",
+        "and",
+        "ann",
+        "announced",
+        "announcement",
+        "apple",
+        "birth",
+        "blue",
+        "boys",
+        "chief",
+        "commemorate",
+        "distribute",
+        "event",
+        "for",
+        "friday",
+        "get",
+        "girls",
+        "government",
+        "held",
+        "its",
+        "lahore",
+        "laptop",
+        "laptops",
+        "made",
+        "maryam",
+        "minister",
+        "nawaz",
+        "pink",
+        "provincial",
+        "punjab",
+        "says",
+        "scheme",
+        "students",
+        "that",
+        "the",
+        "under",
+        "university",
+        "while",
+        "would"
+      ],
+      "source_excerpt": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to commemorate the 150th birth ann",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
+          "published_at": "2026-12-25T11:28:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
+        "publisher_url": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36eb821b3522ad8c6a5451d5",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:29:43+00:00",
+      "last_update": "2026-12-25T12:29:43+00:00",
+      "event": "Karachi triple murder case solved, domestic worker arrested",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrested",
+        "case",
+        "domestic",
+        "karachi",
+        "murder",
+        "solved",
+        "triple",
+        "worker"
+      ],
+      "source_excerpt": "Karachi triple murder case solved, domestic worker arrested",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-triple-murder-case-solved-domestic-worker-arrested",
+          "published_at": "2026-12-25T12:29:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-triple-murder-case-solved-domestic-worker-arrested",
+        "publisher_url": "https://arynews.tv/karachi-triple-murder-case-solved-domestic-worker-arrested",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "847f49bc273e65c387c36b25",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:57:53+00:00",
+      "last_update": "2026-12-25T11:57:53+00:00",
+      "event": "Maryam urges students to take pride in Pakistan, highlights Punjab youth initiatives",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "highlights",
+        "initiatives",
+        "maryam",
+        "pakistan",
+        "pride",
+        "punjab",
+        "students",
+        "take",
+        "the",
+        "tribune",
+        "urges",
+        "youth"
+      ],
+      "source_excerpt": "Maryam urges students to take pride in Pakistan, highlights Punjab youth initiatives The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjc0SXhjZGwxU2hqMklRakZtczE0MXg0dzdYLWVTR1pOYTg3SWI2WFEzN0NoWG5MdGY2dzhya3oyckNISGNnZ19TbTdLZ0xmSDBZMldtZXBHR3pEcWp4Y0p2R2RabVBBZlpGWm4wWEswb0RnQ0JIOW9qMWJMb2wzcm5VcXFJQlBmWkV3SmJwRkxyY2hnUVM2NmNHMjNZMjU5cFJRcExfaHhZeXR2YVliYUxzbUp3ekg2Z0Z1UHgwczhmZVZwRmJwNm5OM3hKZ9IB1gFBVV95cUxPQ1gtWDJ4dnVMWHNFaUUxbmpYT3FrYVVGNEIwSWpOb1R3UFFYSmRKcXhLam5WTFBseHc4T0w5SnROWFJ4ZmtYdnJjMWVwcHgycnJkU1J6S201bjlORlBQSGF0LUNRRVdDNTNZeVhvblF0dnFydnhZV3VYdDFmWFN5OFVVTE5Ra2ViREw1TFBYTEgxNkdCcWRwQnc0OWVKTVhobWV3djlBdXV0Y2tjQ0ZtVm5IU3BrS1lVN21NTEpKdktiRk9JcmZOVW9EV3VZeG9GSi1hOGl3?oc=5",
+          "published_at": "2026-12-25T11:57:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjc0SXhjZGwxU2hqMklRakZtczE0MXg0dzdYLWVTR1pOYTg3SWI2WFEzN0NoWG5MdGY2dzhya3oyckNISGNnZ19TbTdLZ0xmSDBZMldtZXBHR3pEcWp4Y0p2R2RabVBBZlpGWm4wWEswb0RnQ0JIOW9qMWJMb2wzcm5VcXFJQlBmWkV3SmJwRkxyY2hnUVM2NmNHMjNZMjU5cFJRcExfaHhZeXR2YVliYUxzbUp3ekg2Z0Z1UHgwczhmZVZwRmJwNm5OM3hKZ9IB1gFBVV95cUxPQ1gtWDJ4dnVMWHNFaUUxbmpYT3FrYVVGNEIwSWpOb1R3UFFYSmRKcXhLam5WTFBseHc4T0w5SnROWFJ4ZmtYdnJjMWVwcHgycnJkU1J6S201bjlORlBQSGF0LUNRRVdDNTNZeVhvblF0dnFydnhZV3VYdDFmWFN5OFVVTE5Ra2ViREw1TFBYTEgxNkdCcWRwQnc0OWVKTVhobWV3djlBdXV0Y2tjQ0ZtVm5IU3BrS1lVN21NTEpKdktiRk9JcmZOVW9EV3VZeG9GSi1hOGl3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02684ffaca5a7249b026f3d7",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:02:01+00:00",
+      "last_update": "2026-12-25T12:02:01+00:00",
+      "event": "Lahore Qalandars willing to pay Shaheen Afridi $8.4m if PSL rules allow",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afridi",
+        "allow",
+        "lahore",
+        "pay",
+        "psl",
+        "qalandars",
+        "rules",
+        "samaa",
+        "shaheen",
+        "willing"
+      ],
+      "source_excerpt": "Lahore Qalandars willing to pay Shaheen Afridi $8.4m if PSL rules allow samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnRCUnVmY2FySGdKMWkyQlFDbTI4TFREZ3BoYzN6QnNsZWMzWGVGS0tZbUZyMklKVkpQSk5nLXFsTC1teWpoaEo5QVZaQWVPS1VBd1ZsMXQteFhYQzUzb3BnQ2lRRDIzaUMzNWNTaHExNVlPWnVyeW1yaDRPVDBHM3ljbUdXT29neXFlNVB5MTdqRE1VSHk3QmNJSlFVV25RLWU5R1lES2EweDBwSHF6YmFVWm5INlk?oc=5",
+          "published_at": "2026-12-25T12:02:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnRCUnVmY2FySGdKMWkyQlFDbTI4TFREZ3BoYzN6QnNsZWMzWGVGS0tZbUZyMklKVkpQSk5nLXFsTC1teWpoaEo5QVZaQWVPS1VBd1ZsMXQteFhYQzUzb3BnQ2lRRDIzaUMzNWNTaHExNVlPWnVyeW1yaDRPVDBHM3ljbUdXT29neXFlNVB5MTdqRE1VSHk3QmNJSlFVV25RLWU5R1lES2EweDBwSHF6YmFVWm5INlk?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9f67d3a3b769c612a100363a",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T10:36:37+00:00",
+      "last_update": "2026-12-25T10:36:37+00:00",
+      "event": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arrested",
+        "attack",
+        "bara",
+        "been",
+        "blast",
+        "case",
+        "connection",
+        "counter",
+        "ctd",
+        "day",
+        "department",
+        "district",
+        "during",
+        "earlier",
+        "friday",
+        "fune",
+        "had",
+        "injured",
+        "khyber",
+        "killed",
+        "over",
+        "people",
+        "police",
+        "registered",
+        "said",
+        "suicide",
+        "suspects",
+        "tehsil",
+        "terrorism",
+        "that",
+        "the",
+        "were",
+        "with"
+      ],
+      "source_excerpt": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a suicide blast during a fune",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber",
+          "published_at": "2026-12-25T10:36:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber",
+        "publisher_url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f150a569e97cc9379e396fc0",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T10:11:11+00:00",
+      "last_update": "2026-12-25T10:11:11+00:00",
+      "event": "PM Shehbaz visits Quaid's Mausoleum, chairs special cabinet meeting",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cabinet",
+        "chairs",
+        "mausoleum",
+        "meeting",
+        "quaid",
+        "samaa",
+        "shehbaz",
+        "special",
+        "visits"
+      ],
+      "source_excerpt": "PM Shehbaz visits Quaid's Mausoleum, chairs special cabinet meeting samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenBUNW1pNkpLZTQwR0Ntd19fZVFzbllkN1h3c3JFSGxtQlFxRmJCd0dvQ0JmWDZJaHNGUExIaXFDdVE0U2JubkRZQ1o3NHF3YWlPWVRRYkpvY0kyNWUtR29Yc3R5cTJkaGpBYW5mLXVNU0U5N2Z0TXJGZ2VTR0xzRUd3N1JHTlo5akVGY1dJd3RqSkFIT2FlOEI2cmZtTDQ?oc=5",
+          "published_at": "2026-12-25T10:11:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenBUNW1pNkpLZTQwR0Ntd19fZVFzbllkN1h3c3JFSGxtQlFxRmJCd0dvQ0JmWDZJaHNGUExIaXFDdVE0U2JubkRZQ1o3NHF3YWlPWVRRYkpvY0kyNWUtR29Yc3R5cTJkaGpBYW5mLXVNU0U5N2Z0TXJGZ2VTR0xzRUd3N1JHTlo5akVGY1dJd3RqSkFIT2FlOEI2cmZtTDQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "214aaecfe3b149639acc882c",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T10:02:22+00:00",
+      "last_update": "2026-12-25T10:02:22+00:00",
+      "event": "Lahore High Court Takes Action Against Multiple Judges! Strict Orders | Breaking News | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "breaking",
+        "court",
+        "dunya",
+        "high",
+        "judges",
+        "lahore",
+        "multiple",
+        "news",
+        "orders",
+        "strict",
+        "takes"
+      ],
+      "source_excerpt": "Lahore High Court Takes Action Against Multiple Judges! Strict Orders | Breaking News | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmUyUktiU18wNjUxNkwzTy1zOV9FbFFySTFFcWhTMmx5UE04cmdpdUR6Y0NrcTU2eURuUVhCRTROOWZoZEhYU0tFTHBCQ2lXVVhMVF9OdUFrTHppWlF3QklrOExrdnVCcmJXSzBCUkRlYlg4SHFMOXJRM1VtcFN0dDIwakdaLVpBcHJCNHc0VTM2a05WMjc4ejd0QlF5SzFsTnFubXpsb01xaXZIQzYzclE1R3BNaHR0NHJpaXBFbjUtVHVqLVA0UThwUjJUWER5SVhVeVM0UU51OGo5dXdCTmd4R1hQekk?oc=5",
+          "published_at": "2026-12-25T10:02:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmUyUktiU18wNjUxNkwzTy1zOV9FbFFySTFFcWhTMmx5UE04cmdpdUR6Y0NrcTU2eURuUVhCRTROOWZoZEhYU0tFTHBCQ2lXVVhMVF9OdUFrTHppWlF3QklrOExrdnVCcmJXSzBCUkRlYlg4SHFMOXJRM1VtcFN0dDIwakdaLVpBcHJCNHc0VTM2a05WMjc4ejd0QlF5SzFsTnFubXpsb01xaXZIQzYzclE1R3BNaHR0NHJpaXBFbjUtVHVqLVA0UThwUjJUWER5SVhVeVM0UU51OGo5dXdCTmd4R1hQekk?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fde78776a40570b2d1332c50",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:28:00+00:00",
+      "last_update": "2026-12-25T12:28:00+00:00",
+      "event": "Harry Potter reboot sparks debate over JK Rowling's legacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "debate",
+        "geo",
+        "harry",
+        "legacy",
+        "news",
+        "over",
+        "potter",
+        "reboot",
+        "rowling",
+        "sparks"
+      ],
+      "source_excerpt": "Harry Potter reboot sparks debate over JK Rowling's legacy Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkk5VENWdVZKWVo5aVdEMmx5NFhyYTAyNGxNQnR3aTZERkdoSS1EYmVEc2drRVd1TVpBOV9GZnNESWhXck9NVEZxTGFxaUNZVWYzSVlkeDA0QURJVHBYYmxXNGtVcVE3N0M2YTFjT1JvQnRaMnAxM0c1TGMySWI1N29fTXo3d08tdTFyYWVxeFF4cmFy?oc=5",
+          "published_at": "2026-12-25T12:28:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696493-harry-potter-reboot-sparks-debate-over-jk-rowlings-legacy",
+          "published_at": "2026-12-25T12:28:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkk5VENWdVZKWVo5aVdEMmx5NFhyYTAyNGxNQnR3aTZERkdoSS1EYmVEc2drRVd1TVpBOV9GZnNESWhXck9NVEZxTGFxaUNZVWYzSVlkeDA0QURJVHBYYmxXNGtVcVE3N0M2YTFjT1JvQnRaMnAxM0c1TGMySWI1N29fTXo3d08tdTFyYWVxeFF4cmFy?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "57887c113e35a1e532d37e9f",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:07:24+00:00",
+      "last_update": "2026-12-25T12:07:24+00:00",
+      "event": "Araghchi says Tehran cannot be isolated, sets conditions for reopening Hormuz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "araghchi",
+        "cannot",
+        "conditions",
+        "for",
+        "hormuz",
+        "isolated",
+        "reopening",
+        "samaa",
+        "says",
+        "sets",
+        "tehran"
+      ],
+      "source_excerpt": "Araghchi says Tehran cannot be isolated, sets conditions for reopening Hormuz samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY18tR1dTdzl5QS1IMmJCblZYRnh1RWc4TXRPY3ktZXlBNEdmMEhNZjAyTXZ4UlhRWFlVSmlkRVZZZk5IbWJaMWVDbmN3dDBiaFk1eENxbXBiSHJEVmJmbDBMdWRDbzlNOG45YTJ5V3lSMkRLMnlSU2F1MVdpcDhWMzNBc05pckRpdUkxSHN2d1RlRDRabWtnem1Ba1NrQ0ZEVXNmdmtyOEZxb0Jf?oc=5",
+          "published_at": "2026-12-25T12:07:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY18tR1dTdzl5QS1IMmJCblZYRnh1RWc4TXRPY3ktZXlBNEdmMEhNZjAyTXZ4UlhRWFlVSmlkRVZZZk5IbWJaMWVDbmN3dDBiaFk1eENxbXBiSHJEVmJmbDBMdWRDbzlNOG45YTJ5V3lSMkRLMnlSU2F1MVdpcDhWMzNBc05pckRpdUkxSHN2d1RlRDRabWtnem1Ba1NrQ0ZEVXNmdmtyOEZxb0Jf?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2e38682353e25dc89b97d71",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:23:35+00:00",
+      "last_update": "2026-12-25T12:23:35+00:00",
+      "event": "Asim Munir stresses equal opportunities for every citizen regardless of religion, race",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asim",
+        "citizen",
+        "equal",
+        "every",
+        "for",
+        "munir",
+        "opportunities",
+        "race",
+        "regardless",
+        "religion",
+        "samaa",
+        "stresses"
+      ],
+      "source_excerpt": "Asim Munir stresses equal opportunities for every citizen regardless of religion, race samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEtiUWQzbjk2WWROdFVfaFk5d3lpb2FISjl0djF6ZHJfLUV4VWUwVHJrUHYzbnRSVk9BQnVQMmZZS2JDR2Z4NEs4akQwVTRhNXg5T2ZTTU16bUZqRjctQTFoaDdtR0dDNzZ2T3FEOHRyVGM4Q0c2U0hiM3RZc2JqMTl0d0lmWlhnb3dqeTN4akNFTklWSGRYZFNDdEtPemE5aTdUd2xzUldwdlNCT2txaFVqQXU5SDRy?oc=5",
+          "published_at": "2026-12-25T12:23:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEtiUWQzbjk2WWROdFVfaFk5d3lpb2FISjl0djF6ZHJfLUV4VWUwVHJrUHYzbnRSVk9BQnVQMmZZS2JDR2Z4NEs4akQwVTRhNXg5T2ZTTU16bUZqRjctQTFoaDdtR0dDNzZ2T3FEOHRyVGM4Q0c2U0hiM3RZc2JqMTl0d0lmWlhnb3dqeTN4akNFTklWSGRYZFNDdEtPemE5aTdUd2xzUldwdlNCT2txaFVqQXU5SDRy?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f9259ceb60caa6e52e82e48",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:37:00+00:00",
+      "last_update": "2026-12-25T12:37:00+00:00",
+      "event": "Imran Ashraf, co-host Ayesha Shakoor deny secret marriage rumours",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ashraf",
+        "ayesha",
+        "deny",
+        "host",
+        "imran",
+        "marriage",
+        "rumours",
+        "samaa",
+        "secret",
+        "shakoor"
+      ],
+      "source_excerpt": "Imran Ashraf, co-host Ayesha Shakoor deny secret marriage rumours samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZExlSzBmZmU5aDV3OG1wdEtwNTE0Rlh6R1lzZXBDVG9lbTVIYzZ5TzRTcDJJTzVJdUZ4WF9nV1Q2THl3WDBNbGktOUQzeXdTOUt2VjBpanpTRFBmYmoxY0ZHQ1M2UURBVHRmOEo1amMzdDN3OXY1eVdnRE1vOEdJczlmaVVyVVNsMzNEckZDbVBvOVJxVnZ1RS1rMl8?oc=5",
+          "published_at": "2026-12-25T12:37:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZExlSzBmZmU5aDV3OG1wdEtwNTE0Rlh6R1lzZXBDVG9lbTVIYzZ5TzRTcDJJTzVJdUZ4WF9nV1Q2THl3WDBNbGktOUQzeXdTOUt2VjBpanpTRFBmYmoxY0ZHQ1M2UURBVHRmOEo1amMzdDN3OXY1eVdnRE1vOEdJczlmaVVyVVNsMzNEckZDbVBvOVJxVnZ1RS1rMl8?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a91ca558a7fa0cbc6467e129",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:17:00+00:00",
+      "last_update": "2026-12-25T12:17:00+00:00",
+      "event": "Ariana Grande, beau Ricky Alvarez's Christmas plans laid bare",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alvarez",
+        "ariana",
+        "bare",
+        "beau",
+        "christmas",
+        "grande",
+        "international",
+        "laid",
+        "news",
+        "plans",
+        "ricky",
+        "the"
+      ],
+      "source_excerpt": "Ariana Grande, beau Ricky Alvarez's Christmas plans laid bare The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXczZDVCTUJ6S0tCWHg3MlI2cHE4NmhUcUZTUFNSVjFsZWNfVDRvbjN6MUstQU1uOEl0QzN4TTNUdnVmZGxCMnVNS205OGg3VXptNTA3VkxyUmxETTNZYlJhNHFwNndSZjdCVnVFQXRVNlVtZjJZUjBFQTR2TlVDcEx2d2FRdWlyYnhRams2ZlZjemRJVTZPVEZFQmJOQdIBngFBVV95cUxPOXczZDVCTUJ6S0tCWHg3MlI2cHE4NmhUcUZTUFNSVjFsZWNfVDRvbjN6MUstQU1uOEl0QzN4TTNUdnVmZGxCMnVNS205OGg3VXptNTA3VkxyUmxETTNZYlJhNHFwNndSZjdCVnVFQXRVNlVtZjJZUjBFQTR2TlVDcEx2d2FRdWlyYnhRams2ZlZjemRJVTZPVEZFQmJOQQ?oc=5",
+          "published_at": "2026-12-25T12:17:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXczZDVCTUJ6S0tCWHg3MlI2cHE4NmhUcUZTUFNSVjFsZWNfVDRvbjN6MUstQU1uOEl0QzN4TTNUdnVmZGxCMnVNS205OGg3VXptNTA3VkxyUmxETTNZYlJhNHFwNndSZjdCVnVFQXRVNlVtZjJZUjBFQTR2TlVDcEx2d2FRdWlyYnhRams2ZlZjemRJVTZPVEZFQmJOQdIBngFBVV95cUxPOXczZDVCTUJ6S0tCWHg3MlI2cHE4NmhUcUZTUFNSVjFsZWNfVDRvbjN6MUstQU1uOEl0QzN4TTNUdnVmZGxCMnVNS205OGg3VXptNTA3VkxyUmxETTNZYlJhNHFwNndSZjdCVnVFQXRVNlVtZjJZUjBFQTR2TlVDcEx2d2FRdWlyYnhRams2ZlZjemRJVTZPVEZFQmJOQQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f6cdce7302fd0c318b3db9a",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:44:00+00:00",
+      "last_update": "2026-12-25T11:44:00+00:00",
+      "event": "Mariah Carey makes rare comment about her famous Christmas song",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "carey",
+        "christmas",
+        "comment",
+        "famous",
+        "her",
+        "international",
+        "makes",
+        "mariah",
+        "news",
+        "rare",
+        "song",
+        "the"
+      ],
+      "source_excerpt": "Mariah Carey makes rare comment about her famous Christmas song The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRU1vaXlTMmtFTnd0aXE1c3Flb2dnTWlhUXctMlZOLXRMaWxIUkVWYTZEQzdybnFSNWFOUHdabUd3dVJEUTlscWQ1bEpaQUVVX3QwWmJJRVR3Tmt5UXhQTjZnTHVrQndLV21rRUNsUWJQcEk4eXZzTjRYSzFUcHV4WTdjZ2Vxc0M0TWprenNoZy1TU19lUjJ3MXpINVVtYW90b0hOWtIBpAFBVV95cUxNRU1vaXlTMmtFTnd0aXE1c3Flb2dnTWlhUXctMlZOLXRMaWxIUkVWYTZEQzdybnFSNWFOUHdabUd3dVJEUTlscWQ1bEpaQUVVX3QwWmJJRVR3Tmt5UXhQTjZnTHVrQndLV21rRUNsUWJQcEk4eXZzTjRYSzFUcHV4WTdjZ2Vxc0M0TWprenNoZy1TU19lUjJ3MXpINVVtYW90b0hOWg?oc=5",
+          "published_at": "2026-12-25T11:44:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRU1vaXlTMmtFTnd0aXE1c3Flb2dnTWlhUXctMlZOLXRMaWxIUkVWYTZEQzdybnFSNWFOUHdabUd3dVJEUTlscWQ1bEpaQUVVX3QwWmJJRVR3Tmt5UXhQTjZnTHVrQndLV21rRUNsUWJQcEk4eXZzTjRYSzFUcHV4WTdjZ2Vxc0M0TWprenNoZy1TU19lUjJ3MXpINVVtYW90b0hOWtIBpAFBVV95cUxNRU1vaXlTMmtFTnd0aXE1c3Flb2dnTWlhUXctMlZOLXRMaWxIUkVWYTZEQzdybnFSNWFOUHdabUd3dVJEUTlscWQ1bEpaQUVVX3QwWmJJRVR3Tmt5UXhQTjZnTHVrQndLV21rRUNsUWJQcEk4eXZzTjRYSzFUcHV4WTdjZ2Vxc0M0TWprenNoZy1TU19lUjJ3MXpINVVtYW90b0hOWg?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cbdff9b6f8a2d65cc629fb65",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T10:42:23+00:00",
+      "last_update": "2026-12-25T10:42:23+00:00",
+      "event": "Quaid e Azam's Historic Treasures! Rare Photographs and Personal Belongings Revealed | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "azam",
+        "belongings",
+        "dunya",
+        "historic",
+        "news",
+        "personal",
+        "photographs",
+        "quaid",
+        "rare",
+        "revealed",
+        "treasures"
+      ],
+      "source_excerpt": "Quaid e Azam's Historic Treasures! Rare Photographs and Personal Belongings Revealed | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdEhfNDJNSGR6aWVUYUszd2dMM21NQ2ZXSUZMMkNHajU0LXF2RXI1MXNTdl9OQlo4NEZuS0ZVUlA1ZndHQmtra3hYa19VcVBJbnd6SzYzdjhHbjJIcE9xREZJeVVEY0JMejBOVUtJTEpmVUtsQ0tydVIzMHMxMzcxREpTN0g4RDNMRGdGVWNHTldyM3JMb3k0ZFA1WXN1eGFRQjdWWjgzWTZRaGMwejRzbHdwYjJ3MldkWHplbVgtc25Oci1YY2xTZ3lqQWdxVEdJVk03dUdiTzlKdXVyVHd2SVZMdE1OeDQ?oc=5",
+          "published_at": "2026-12-25T10:42:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdEhfNDJNSGR6aWVUYUszd2dMM21NQ2ZXSUZMMkNHajU0LXF2RXI1MXNTdl9OQlo4NEZuS0ZVUlA1ZndHQmtra3hYa19VcVBJbnd6SzYzdjhHbjJIcE9xREZJeVVEY0JMejBOVUtJTEpmVUtsQ0tydVIzMHMxMzcxREpTN0g4RDNMRGdGVWNHTldyM3JMb3k0ZFA1WXN1eGFRQjdWWjgzWTZRaGMwejRzbHdwYjJ3MldkWHplbVgtc25Oci1YY2xTZ3lqQWdxVEdJVk03dUdiTzlKdXVyVHd2SVZMdE1OeDQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ad7b31cc8a0178a94ddfa525",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:38:00+00:00",
+      "last_update": "2026-12-25T12:38:00+00:00",
+      "event": "Olivia Rodrigo celebrates special milestone on Christmas Eve",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "achieved",
+        "ahead",
+        "became",
+        "celebrates",
+        "christmas",
+        "eve",
+        "home",
+        "milestone",
+        "most",
+        "new",
+        "old",
+        "olivia",
+        "pop",
+        "released",
+        "rodrigo",
+        "song",
+        "special",
+        "spotify",
+        "streamed",
+        "superstar",
+        "take",
+        "the",
+        "this",
+        "year"
+      ],
+      "source_excerpt": "Olivia Rodrigo celebrates special milestone on Christmas Eve Olivia Rodrigo's Christmas song achieved a new milestone on Christmas Eve this year as it became the most-streamed song on Spotify. The 23-year-old pop superstar released take me home ahead of the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696492-olivia-rodrigo-celebrates-special-milestone-on-christmas-eve",
+          "published_at": "2026-12-25T12:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696492-olivia-rodrigo-celebrates-special-milestone-on-christmas-eve",
+        "publisher_url": "https://www.geo.tv/latest/696492-olivia-rodrigo-celebrates-special-milestone-on-christmas-eve",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f4c8a7407893a846641d065a",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:07:00+00:00",
+      "last_update": "2026-12-25T12:07:00+00:00",
+      "event": "Beatrice, Eugenie royal chapter ends as King lists them with Harry, Meghan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "beatrice",
+        "chapter",
+        "charles",
+        "come",
+        "december",
+        "demoted",
+        "end",
+        "ends",
+        "eugenie",
+        "harry",
+        "has",
+        "king",
+        "led",
+        "lists",
+        "meghan",
+        "princess",
+        "royal",
+        "royals",
+        "seemingly",
+        "sisters",
+        "status",
+        "the",
+        "them",
+        "with"
+      ],
+      "source_excerpt": "Beatrice, Eugenie royal chapter ends as King lists them with Harry, Meghan Princess Beatrice and Princess Eugenie's royal chapter has seemingly come to an end as King Charles 'demoted' the sisters to Harry and Meghan's status. On December 25, King Charles led the royals to the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696491-beatrice-eugenie-royal-chapter-ends-as-king-lists-them-with-harry-meghan",
+          "published_at": "2026-12-25T12:07:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696491-beatrice-eugenie-royal-chapter-ends-as-king-lists-them-with-harry-meghan",
+        "publisher_url": "https://www.geo.tv/latest/696491-beatrice-eugenie-royal-chapter-ends-as-king-lists-them-with-harry-meghan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d3e7d663b0704623cc5aeb0e",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:57:00+00:00",
+      "last_update": "2026-12-25T11:57:00+00:00",
+      "event": "Margot Robbie's Bond girl rumours leave fans clashing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actress",
+        "after",
+        "and",
+        "appear",
+        "barbie",
+        "been",
+        "bond",
+        "clashing",
+        "expected",
+        "fans",
+        "florence",
+        "girl",
+        "has",
+        "have",
+        "hollywood",
+        "leave",
+        "margot",
+        "more",
+        "movie",
+        "named",
+        "new",
+        "next",
+        "pattinson",
+        "pugh",
+        "robbie",
+        "robert",
+        "role",
+        "rumours",
+        "stars",
+        "take",
+        "the",
+        "zendaya"
+      ],
+      "source_excerpt": "Margot Robbie's Bond girl rumours leave fans clashing Margot Robbie is expected to appear next to Robert Pattinson in the new Bond movie, after Florence Pugh, Zendaya, and more Hollywood stars have been named to take on the role. The Barbie actress has been...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696488-margot-robbies-bond-girl-rumours-leave-fans-clashing",
+          "published_at": "2026-12-25T11:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696488-margot-robbies-bond-girl-rumours-leave-fans-clashing",
+        "publisher_url": "https://www.geo.tv/latest/696488-margot-robbies-bond-girl-rumours-leave-fans-clashing",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "958d3efef0eb2ab7ea8a9e44",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:46:00+00:00",
+      "last_update": "2026-12-25T11:46:00+00:00",
+      "event": "'Obsession' director wishes he could change one thing about the movie",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "barker",
+        "become",
+        "but",
+        "cannot",
+        "change",
+        "could",
+        "curry",
+        "director",
+        "enjoy",
+        "fans",
+        "film",
+        "finding",
+        "given",
+        "hard",
+        "has",
+        "himself",
+        "his",
+        "horror",
+        "huge",
+        "movie",
+        "now",
+        "obsession",
+        "one",
+        "own",
+        "says",
+        "sees",
+        "stop",
+        "success",
+        "talking",
+        "the",
+        "they",
+        "thing",
+        "wishes",
+        "work"
+      ],
+      "source_excerpt": "'Obsession' director wishes he could change one thing about the movie Curry Barker has given horror fans a film they cannot stop talking about but the director himself is finding it hard to enjoy his own work. His film Obsession has become a huge success but Barker says he now sees...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696487-obsession-director-wishes-he-could-change-one-thing-about-the-movie",
+          "published_at": "2026-12-25T11:46:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696487-obsession-director-wishes-he-could-change-one-thing-about-the-movie",
+        "publisher_url": "https://www.geo.tv/latest/696487-obsession-director-wishes-he-could-change-one-thing-about-the-movie",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d7a6d8e3635c93c3857e5146",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:43:00+00:00",
+      "last_update": "2026-12-25T11:43:00+00:00",
+      "event": "Princess Kate takes on queen role as she walks beside King Charles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absence",
+        "beside",
+        "camilla",
+        "catherine",
+        "charles",
+        "church",
+        "during",
+        "family",
+        "for",
+        "grandkids",
+        "his",
+        "kate",
+        "king",
+        "led",
+        "monarch",
+        "prince",
+        "princess",
+        "queen",
+        "role",
+        "royal",
+        "she",
+        "stepped",
+        "steps",
+        "support",
+        "surrounded",
+        "takes",
+        "the",
+        "wales",
+        "walk",
+        "walks",
+        "with"
+      ],
+      "source_excerpt": "Princess Kate steps in for Queen Camilla in church walk with King Charles Catherine, the Princess of Wales, stepped in to support King Charles in Queen Camilla's absence during the walk to church. The monarch led the royal family to church, surrounded by his grandkids, Prince...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696486-princess-kate-takes-on-queen-role-as-she-walks-beside-king-charles",
+          "published_at": "2026-12-25T11:43:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696486-princess-kate-takes-on-queen-role-as-she-walks-beside-king-charles",
+        "publisher_url": "https://www.geo.tv/latest/696486-princess-kate-takes-on-queen-role-as-she-walks-beside-king-charles",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d0fe46268df5fc699f704911",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:36:00+00:00",
+      "last_update": "2026-12-25T11:36:00+00:00",
+      "event": "Paul Mescal, sister Nell share glimpse into Christmas with family",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "celebrations",
+        "christmas",
+        "cover",
+        "duet",
+        "family",
+        "from",
+        "glimpse",
+        "have",
+        "his",
+        "home",
+        "into",
+        "irish",
+        "little",
+        "merry",
+        "mescal",
+        "nell",
+        "paul",
+        "share",
+        "shared",
+        "singer",
+        "singing",
+        "sister",
+        "sweet",
+        "the",
+        "their",
+        "with",
+        "yourself"
+      ],
+      "source_excerpt": "Paul Mescal, sister Nell share glimpse into Christmas with family Paul Mescal and his sister Nell Mescal shared a sweet Christmas duet from their celebrations at home, singing a cover of Have Yourself a Merry Little Christmas. The Irish singer and Paul's...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696485-paul-mescal-sister-nell-share-glimpse-into-christmas-with-family",
+          "published_at": "2026-12-25T11:36:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696485-paul-mescal-sister-nell-share-glimpse-into-christmas-with-family",
+        "publisher_url": "https://www.geo.tv/latest/696485-paul-mescal-sister-nell-share-glimpse-into-christmas-with-family",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dc0e8763945e4de5ea3e5c88",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:05:00+00:00",
+      "last_update": "2026-12-25T11:05:00+00:00",
+      "event": "Prince Harry's ex returns to social media with surprise update",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "all",
+        "chelsy",
+        "davy",
+        "deaf",
+        "ear",
+        "former",
+        "gossip",
+        "harry",
+        "has",
+        "her",
+        "him",
+        "latest",
+        "losing",
+        "media",
+        "old",
+        "over",
+        "past",
+        "post",
+        "prince",
+        "repentance",
+        "returns",
+        "reveals",
+        "royal",
+        "senior",
+        "she",
+        "social",
+        "surprise",
+        "the",
+        "totally",
+        "turns",
+        "update",
+        "with",
+        "working",
+        "year",
+        "zero"
+      ],
+      "source_excerpt": "Prince Harry's ex returns to social media with surprise update Prince Harry's ex Chelsy Davy's latest post reveals she has zero repentance over losing the former senior working royal, as she totally turns a deaf ear to all the gossip about her past with him. The 41-year-old...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696484-prince-harrys-ex-returns-to-social-media-with-surprise-update",
+          "published_at": "2026-12-25T11:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696484-prince-harrys-ex-returns-to-social-media-with-surprise-update",
+        "publisher_url": "https://www.geo.tv/latest/696484-prince-harrys-ex-returns-to-social-media-with-surprise-update",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ad5bc6e52a26c695c7938c0",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T11:02:00+00:00",
+      "last_update": "2026-12-25T11:02:00+00:00",
+      "event": "Lana Del Rey teases major surprise on Christmas after delaying 'Stove'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "album",
+        "awaited",
+        "begun",
+        "but",
+        "christmas",
+        "coming",
+        "del",
+        "delaying",
+        "delays",
+        "despite",
+        "fans",
+        "festive",
+        "had",
+        "has",
+        "her",
+        "hope",
+        "however",
+        "lana",
+        "long",
+        "lose",
+        "major",
+        "musician",
+        "occasion",
+        "reignited",
+        "rey",
+        "spirits",
+        "stove",
+        "surprise",
+        "teases",
+        "that",
+        "the",
+        "their",
+        "together",
+        "told",
+        "was"
+      ],
+      "source_excerpt": "Lana Del Rey teases major surprise on Christmas after delaying 'Stove' Lana Del Rey told her fans that her long-awaited album Stove was coming together despite the delays, but fans had begun to lose hope. However, the musician has reignited their spirits on the festive occasion...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696482-lana-del-rey-teases-major-surprise-on-christmas-after-delaying-stove",
+          "published_at": "2026-12-25T11:02:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696482-lana-del-rey-teases-major-surprise-on-christmas-after-delaying-stove",
+        "publisher_url": "https://www.geo.tv/latest/696482-lana-del-rey-teases-major-surprise-on-christmas-after-delaying-stove",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3d1c8411892518b05c8ccb59",
+      "remembered_at": "2026-12-25T12:41:24.162880+00:00",
+      "event_date": "2026-12-25T12:40:05+00:00",
+      "last_update": "2026-12-25T12:40:05+00:00",
+      "event": "Ukraine and Russia report violations as Christmas truce nears end",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "christmas",
+        "end",
+        "nears",
+        "report",
+        "russia",
+        "truce",
+        "ukraine",
+        "violations"
+      ],
+      "source_excerpt": "Ukraine and Russia report violations as Christmas truce nears end",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ukraine-and-russia-report-violations-as-christmas-truce-nears-end",
+          "published_at": "2026-12-25T12:40:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/ukraine-and-russia-report-violations-as-christmas-truce-nears-end",
+        "publisher_url": "https://arynews.tv/ukraine-and-russia-report-violations-as-christmas-truce-nears-end",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-25T05:50:34.352498+00:00"
+  "updated_at": "2026-12-25T12:41:24.162880+00:00"
 }
