@@ -1,14 +1,17 @@
-# News Hub report - Fri 25 Dec, 05:08 AM PKT
+# News Hub report - Fri 25 Dec, 10:50 AM PKT
 
 ## Collection
-- New items this run: 118 | items in rolling pool: 250
-- Unique story clusters: 227 (duplicates merged: 23)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 4
-- Items per outlet: Dawn 63, The Express Tribune 7, Jang Urdu 6, Al Jazeera 6, Pakistan Today 6, BBC Science 5, Geo News 4, Dunya News 2, BBC Health 2, The News International 1, TechCrunch 1, Engadget 1
+- New items this run: 90 | items in rolling pool: 185
+- Unique story clusters: 159 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 2
+- Items per outlet: Dawn Pakistan 17, Dawn Latest 12, Al Jazeera 10, Profit by Pakistan Today 10, Geo News 5, Dawn 4, Dunya News 3, Dawn Epaper 2, The News International 2, Jang Urdu 2, The Express Tribune 2, TechJuice 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -32,154 +35,10 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Balochistan Assembly passes two major bills amid fierce opposition uproar  [NORMAL]
-- Poster: بلوچستان اسمبلی میں ہنگامہ آرائی، دو بل منظور / Balochistan Assembly adopts two bills amid uproar | category politics
-- Alternative headline: Uproar in Balochistan Assembly as two new bills are adopted
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTVLRzlSbUVtaXFpS0lqcXFaZ20zZWpSZUxFYTd1ejJSRzJXN3dxTFdzbjZZOGhvR3BBdGxTYUtHVHg3V0hjcXd4UzlfYVBwOGxkMTZXWGJMYlpydThNWGRmQUY0S3hYOXIyWjVtcE1TQ1BEV2ZtaWRhN0I2dzg5NG9KVGxBUXJ6aURz?oc=5
-- Supporting coverage: Dawn
-- Keywords: Balochistan Assembly, bills, opposition, legislation, proceedings | hashtags: #BalochistanAssembly #PakistanPolitics #Quetta #News
-- Scheduled: Fri 25 Dec, 05:08 AM PKT
-- Caption:
-```
-The Balochistan Assembly witnessed intense scenes as lawmakers managed to adopt two key bills amidst a noisy uproar from the opposition.
-
-The Balochistan Assembly successfully adopted two new bills amid chaotic scenes and a strong uproar from the opposition benches. Proceedings were marked by intense disagreements before the legislative items were pushed through.
-
-بلوچستان اسمبلی نے اپوزیشن کے شدید ہنگامے اور شور شرابے کے درمیان دو نئے بل منظور کر لیے۔ کارروائی کے دوران شدید اختلاف رائے دیکھنے میں آیا۔
-
-First reported by Dawn.
-
-#BalochistanAssembly #PakistanPolitics #Quetta #News
-```
-
-### Hezbollah halts Lebanon protests for Christmas as Prime Minister condemns rioters  [NORMAL]
-- Poster: حزب اللہ نے کرسمس پر لبنان میں احتجاج معطل کر دیا / Hezbollah pauses protests for Christmas | category world
-- Alternative headline: Lebanon protests paused by Hezbollah over Christmas holidays
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnBaOEloLWV6aDJhSGs0UGl6U0NVREdENmdfeFVvWmNWUUVjclRTMnZ4Z2FMMDE2TWxnMVVtSWlIT01lb2h2a2pNLVkyVkpXNUszN0hVUXlhUEl1cVJ4X3BqOWk1UHpyR3Vxc0VFSGdCWFBxR3ZQdWpyRjU0WlZ2M3dYLU1SM0QxUjJ3?oc=5
-- Supporting coverage: Al Jazeera, Dawn
-- Keywords: Hezbollah, Lebanon protests, Christmas, Prime Minister, rioters | hashtags: #Hezbollah #Lebanon #Christmas #WorldNews
-- Scheduled: Fri 25 Dec, 05:18 AM PKT
-- Caption:
-```
-Hezbollah has temporarily suspended its demonstrations across Lebanon for the Christmas holiday, following sharp condemnations of rioters by the prime minister.
-
-Hezbollah announced a temporary suspension of its ongoing protests in Lebanon in observance of Christmas. The move follows strong statements from Lebanon's prime minister condemning recent rioters and urging calm.
-
-حزب اللہ نے کرسمس کے موقع پر لبنان میں جاری اپنے احتجاج کو عارضی طور پر معطل کر دیا ہے۔ یہ فیصلہ وزیر اعظم کی طرف سے ہنگامہ آرائی کی مذمت کے بعد سامنے آیا ہے۔
-
-First reported by Dawn; also reported by Al Jazeera.
-
-#Hezbollah #Lebanon #Christmas #WorldNews
-```
-
-### Astronauts face repeated technical glitches during urgent Christmas Eve spacewalk  [NORMAL]
-- Poster: خلابازوں کا کرسمس کے موقع پر مشکل اسپیس واک / Astronauts make Christmas Eve spacewalk | category science
-- Alternative headline: Christmas Eve spacewalk crew tackles repeated problems during repairs
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnZPd0ViMm5paDhLRmFTUk5INUw5SjBXaTRuZjJMWlRuelQ0UlJqX05QVERTY0RwcWpKdWVmOWROcFhVTXNWUkxDMmxSZ09qV0JCVnBfRk8zN1hDNUlZVVN2Q2Y1aHllc1oteXBzNTlPZXdNeHR3bWNqeGxjQQ?oc=5
-- Supporting coverage: BBC Science, Dawn
-- Keywords: spacewalk, astronauts, Christmas Eve, repairs, space mission | hashtags: #Space #Astronauts #ChristmasEve #ScienceNews
-- Scheduled: Fri 25 Dec, 05:28 AM PKT
-- Caption:
-```
-Crew members conducting an urgent spacewalk on Christmas Eve encountered multiple technical hurdles while trying to complete critical repairs.
-
-Astronauts undertaking a critical spacewalk on Christmas Eve faced repeated problems and technical hurdles while executing urgent repairs in orbit. Despite the challenges, the crew worked to complete their mission objectives.
-
-خلاء بازوں نے کرسمس کی شام کو ایک ضروری مرمتی کام کے دوران اسپیس واک کی، جس میں انہیں کئی بار تکنیکی مشکلات کا سامنا کرنا پڑا۔
-
-First reported by Dawn; also reported by BBC Science.
-
-#Space #Astronauts #ChristmasEve #ScienceNews
-```
-
-### SECP publicly identifies 82 illegal investment schemes and top executives  [NORMAL]
-- Poster: ایس ای سی پی نے 82 غیر قانونی سرمایہ کاری اسکیموں کے نام جاری کر دیے / SECP names 82 illegal investment schemes | category economy
-- Alternative headline: Eighty-two illegal investment schemes named by SECP in new crackdown
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjlEZ0lZcmtfalExUXpYdG10MHVoWWx0NU5KYkphR1RVVDR2MmFuVlpOc2ZlOXRLb3RXOVZtaTVwRVI1VElrd1B3UGhoX1lDc2NKbnhoZURyQ0hlWE1pWTdXRXVxMDgyUU5VSVVfVUN0MUE0ai1kZVprTjhlVWM?oc=5
-- Supporting coverage: Profit by Pakistan Today, Dawn
-- Keywords: SECP, illegal investment, companies, executives, financial fraud | hashtags: #SECP #PakistanEconomy #Investment #BusinessNews
-- Scheduled: Fri 25 Dec, 05:38 AM PKT
-- Caption:
-```
-Pakistan's corporate regulator has cracked down by publicly releasing the names of 82 unauthorized investment schemes and their executives.
-
-The Securities and Exchange Commission of Pakistan (SECP) has officially named 82 companies and associated executives operating unauthorized and illegal investment schemes, warning the public against financial fraud.
-
-سیکیورٹیز اینڈ ایکسچینج کمیشن آف پاکستان (ایس ای سی پی) نے 82 غیر قانونی سرمایہ کاری اسکیموں اور ان کے ذمہ داروں کے نام عوام کے سامنے ظاہر کر دیے ہیں۔
-
-First reported by Dawn; also reported by Profit by Pakistan Today.
-
-#SECP #PakistanEconomy #Investment #BusinessNews
-```
-
-### Pakistan and Oman join forces to curb monopolies and boost fair trade  [NORMAL]
-- Poster: پاکستان اور عمان کا اجارہ داریوں کو روکنے پر اتفاق / Pakistan and Oman to curb monopolies | category economy
-- Alternative headline: Oman and Pakistan agree on measures to prevent market monopolies
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZ01fOXNCS0RTZE1EMG45WDd3QkE3MTVuUlQ1M3dUdFJTN1VuejVHNjloZ3FhT0VLcUY0d3Q0ZVV1Wl9Jb2tnS0pVYXUxeDFkc21VdXY2OC1XRkg0c2QwT1hGWEJXYUwydGpaTUx3dkhQQ3Vn?oc=5
-- Supporting coverage: Dawn
-- Keywords: monopolies, Pakistan, Oman, fair trade, economic cooperation | hashtags: #Pakistan #Oman #Economy #Trade
-- Scheduled: Fri 25 Dec, 05:48 AM PKT
-- Caption:
-```
-Pakistan and Oman have reached an agreement to cooperate on curbing market monopolies and promoting fair economic competition.
-
-Pakistan and Oman have agreed to collaborate closely on regulatory measures aimed at curbing monopolies. The pact seeks to foster fair competition and enhance economic cooperation between the two nations.
-
-پاکستان اور عمان نے منڈی میں اجارہ داریوں کو روکنے اور منصفانہ تجارت کو فروغ دینے کے لیے باہمی تعاون پر اتفاق کیا ہے۔
-
-First reported by Dawn.
-
-#Pakistan #Oman #Economy #Trade
-```
-
-### Lahore ranked as the world's most polluted city once again  [NORMAL]
-- Poster: لاہور ایک بار پھر دنیا کا سب سے آلودہ شہر قرار / Lahore tops world pollution ranking again | category weather
-- Alternative headline: Smog crisis continues as Lahore tops global pollution rankings
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2J4eU1Fam5WYXd5TDYwVnFwN1MxUFVYcXdBdFNHVUd0U1lDZXplYkRhWFFaZHNQWFhud0I1Y0E1Vzc5bC1adnB6bFB3X1ExOUFxLXBQVGZIeFFUY1IwT2ZDS296eVBtZVJEOG96eTMwM0RvV3VwS2VoUjFzbUNreFNfWjZtUHBPeXRiT09Ha3Q1ZTg?oc=5
-- Supporting coverage: Dawn
-- Keywords: Lahore pollution, smog, air quality, polluted cities, weather | hashtags: #Lahore #Smog #AirQuality #PakistanWeather
-- Scheduled: Fri 25 Dec, 05:58 AM PKT
-- Caption:
-```
-Lahore has once again claimed the top spot among major cities globally for having the most hazardous and polluted air.
-
-Lahore has retained its position at the top of the global list for the most polluted cities, as hazardous air quality and severe smog continue to grip the region.
-
-لاہور ایک بار پھر فضائی آلودگی کے لحاظ سے دنیا کے سرفہرست شہروں میں سرفہرست آ گیا ہے جہاں خطرناک اسموگ برقرار ہے۔
-
-First reported by Dawn.
-
-#Lahore #Smog #AirQuality #PakistanWeather
-```
-
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -345,12 +204,7 @@ First reported by Dawn.
 - [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER? MOHSIN NAQVI’S NEW MOVE & PAKIS | Fri 25 Dec, 01:03 AM PKT
 - [queued] promo | [YouTube] BILAWAL BHUTTO UNDER PRESSURE! WHY HAS HIS FACE TURNED PALE? | Fri 25 Dec, 01:03 AM PKT
 - [published] normal | Bangladesh acquires advanced Chinese J-10CE fighter jets | Fri 25 Dec, 01:03 AM PKT
-- [queued] normal | Dutch court orders immediate ban on Meta smart glasses | Fri 25 Dec, 01:13 AM PKT
-- [queued] normal | PM Shehbaz calls for national consensus on development agenda | Fri 25 Dec, 01:23 AM PKT
-- [queued] normal | Regulatory framework endorsed for privatising FESCO, GEPCO and IESCO | Fri 25 Dec, 01:33 AM PKT
-- [queued] normal | Pakistan and Brunei exchange MoUs to combat drug trafficking | Fri 25 Dec, 01:43 AM PKT
-- [queued] normal | Another tanker catches fire in Strait of Hormuz, says Iranian navy | Fri 25 Dec, 01:53 AM PKT
-- [queued] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
+- [published] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
 - [queued] normal | Hezbollah halts Lebanon protests for Christmas as Prime Minister conde | Fri 25 Dec, 05:18 AM PKT
 - [queued] normal | Astronauts face repeated technical glitches during urgent Christmas Ev | Fri 25 Dec, 05:28 AM PKT
 - [queued] normal | SECP publicly identifies 82 illegal investment schemes and top executi | Fri 25 Dec, 05:38 AM PKT
@@ -358,13 +212,19 @@ First reported by Dawn.
 - [queued] normal | Lahore ranked as the world's most polluted city once again | Fri 25 Dec, 05:58 AM PKT
 
 ## Publishing this run
-- Published 'Bangladesh acquires advanced Chinese J-10CE fighter jets'.
+- Published 'Balochistan Assembly passes two major bills amid fierce opposition uproar'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 4872 | output tokens: 3057
-- Errors: 2
+- Calls: 4 | prompt tokens: 5779 | output tokens: 3092
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 235 column 7 (char 9661)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin

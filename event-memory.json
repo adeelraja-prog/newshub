@@ -314882,7 +314882,1083 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "093fad00e4f00af4dfe60724",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-24T23:58:22+00:00",
+      "last_update": "2026-12-25T04:09:39+00:00",
+      "event": "Protest erupts on Mauripur Road after biker killed in accident",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accident",
+        "after",
+        "biker",
+        "dawn",
+        "erupts",
+        "killed",
+        "mauripur",
+        "protest",
+        "road"
+      ],
+      "source_excerpt": "Protest erupts on Mauripur Road after biker killed in accident Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY09PdndhMW5yWlBpLWZSenlxMmRxeUdyeHUyYVRVSDVxVnA4ZUdQdlFDOWpUd3NicFlqLW5zaVdpWnIwT3p5V0JDYzNOR01nbDRyUUU4SmJRT3pSV0JPOEUwTG92SXZ6QlItM1R0eWZWVWNZS2NMLWpKSUVtT2ZMemQ2c19yQll0ZnVPM1FhcUlOeWlseFFGTEd0bmQ?oc=5",
+          "published_at": "2026-12-24T23:58:22+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053559/protest-erupts-on-karachis-mauripur-road-after-biker-killed-in-accident",
+          "published_at": "2026-12-25T04:09:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY09PdndhMW5yWlBpLWZSenlxMmRxeUdyeHUyYVRVSDVxVnA4ZUdQdlFDOWpUd3NicFlqLW5zaVdpWnIwT3p5V0JDYzNOR01nbDRyUUU4SmJRT3pSV0JPOEUwTG92SXZ6QlItM1R0eWZWVWNZS2NMLWpKSUVtT2ZMemQ2c19yQll0ZnVPM1FhcUlOeWlseFFGTEd0bmQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "619a22ba40059a294b2997b9",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T03:24:25+00:00",
+      "last_update": "2026-12-25T03:24:26+00:00",
+      "event": "Dec 25, 2026 | Page 16: Metro - Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dawn",
+        "dec",
+        "epaper",
+        "karachi",
+        "metro",
+        "page"
+      ],
+      "source_excerpt": "Dec 25, 2026 | Page 16: Metro - Karachi Dawn Epaper",
+      "sources": [
+        {
+          "name": "Dawn Epaper",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45emdseGFRVmRaOEtqZG1LTkhFS0tvTERuZklKdk43TDRFSFhRd0N5MzQ0aHVXN2plVS16Yk9KU1FWcDRRNmlYd0t0NThQUWE4eE9BaFdOUQ?oc=5",
+          "published_at": "2026-12-25T03:24:25+00:00"
+        },
+        {
+          "name": "Dawn Epaper",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OSjhrcFl4LXdZQmEwb0RJbmVqSTFKSkdUTWpSY3Q1bVpkdUFTQnpZb3o4d2doR0I5RGpEdjYyeVRtWXJNMFBEdUpXazVqV0JIc1l3dmR3SQ?oc=5",
+          "published_at": "2026-12-25T03:24:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Epaper",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45emdseGFRVmRaOEtqZG1LTkhFS0tvTERuZklKdk43TDRFSFhRd0N5MzQ0aHVXN2plVS16Yk9KU1FWcDRRNmlYd0t0NThQUWE4eE9BaFdOUQ?oc=5",
+        "publisher_url": "https://epaper.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e3bb9b6bb07871165e278393",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-24T23:57:24+00:00",
+      "last_update": "2026-12-25T04:24:04+00:00",
+      "event": "Biker dies, 10 girl students injured as van overturns",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biker",
+        "dawn",
+        "dies",
+        "girl",
+        "injured",
+        "overturns",
+        "students",
+        "van"
+      ],
+      "source_excerpt": "Biker dies, 10 girl students injured as van overturns Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWpzU1hUVEpLZ3NMc243aUhZdHNoTm9ENVp2RjJ1SFhFUDBCLW02aEZ5eEZDdGxEUWd6MTJMNWFtZFBzSVQ0ZDFNZHBhbEpJRDE0YWJIOUJ6ZkNWejBQNGRfWWxaS1hyMXc1elRQdTRyYU1wRjg4bEZzWWJEQlhkV2NMcVFBNHJ2SW1pLURKTQ?oc=5",
+          "published_at": "2026-12-24T23:57:24+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053585/biker-dies-10-girl-students-injured-as-van-overturns-in-gujranwala",
+          "published_at": "2026-12-25T04:24:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWpzU1hUVEpLZ3NMc243aUhZdHNoTm9ENVp2RjJ1SFhFUDBCLW02aEZ5eEZDdGxEUWd6MTJMNWFtZFBzSVQ0ZDFNZHBhbEpJRDE0YWJIOUJ6ZkNWejBQNGRfWWxaS1hyMXc1elRQdTRyYU1wRjg4bEZzWWJEQlhkV2NMcVFBNHJ2SW1pLURKTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05b46af9e7b70a9b57fc01e1",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-24T23:58:11+00:00",
+      "last_update": "2026-12-25T04:22:25+00:00",
+      "event": "Wildlife dept gets equipment to control forest fires",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "control",
+        "dawn",
+        "dept",
+        "equipment",
+        "fires",
+        "forest",
+        "gets",
+        "wildlife"
+      ],
+      "source_excerpt": "Wildlife dept gets equipment to control forest fires Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOamdhM0NhUXZXbksyTV9xSXVvRkhXekhoQzdZNndkbE8tLUNZYkdSRjl5aXhqWEd0eEZ3YnQ0SnNHcFNNVVpCdUtoaDUtbnhLbmF2SFFBNEFWZU5LUlFtUnpCSzVwOXhMRTk4NDl0Y1BqUldtcEE5U2hiWWROdTVsU2dFczg4ZnAxcXc3WUl5SQ?oc=5",
+          "published_at": "2026-12-24T23:58:11+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053569/kp-wildlife-dept-gets-equipment-to-control-forest-fires",
+          "published_at": "2026-12-25T04:22:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOamdhM0NhUXZXbksyTV9xSXVvRkhXekhoQzdZNndkbE8tLUNZYkdSRjl5aXhqWEd0eEZ3YnQ0SnNHcFNNVVpCdUtoaDUtbnhLbmF2SFFBNEFWZU5LUlFtUnpCSzVwOXhMRTk4NDl0Y1BqUldtcEE5U2hiWWROdTVsU2dFczg4ZnAxcXc3WUl5SQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a6b0b7953d96a4058db1404",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-24T23:57:12+00:00",
+      "last_update": "2026-12-25T04:01:46+00:00",
+      "event": "Twin infants thrown out of apartment window in Paris",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "apartment",
+        "dawn",
+        "infants",
+        "out",
+        "paris",
+        "thrown",
+        "twin",
+        "window"
+      ],
+      "source_excerpt": "Twin infants thrown out of apartment window in Paris Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd20tTVFlTmFzZzZMT0lJMXdvRm9xYWExM3c1R1o3X2VUOVIwSUFtLVhWb2pzMTBwRjZzbGJQWjNhb3JrWmQ3UnFTMzJ6VmdHbV9abU1KNDIwQ3dvYl9NOWNJOHNMZ0RvYzVidGZPWEhyNTV1R0xheE1hbmUwTzFpUk5oVEtKaXhTM1d6RDFnaw?oc=5",
+          "published_at": "2026-12-24T23:57:12+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053693/man-allegedly-throws-ex-partners-twin-infants-out-of-apartment-window-in-paris",
+          "published_at": "2026-12-25T04:01:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd20tTVFlTmFzZzZMT0lJMXdvRm9xYWExM3c1R1o3X2VUOVIwSUFtLVhWb2pzMTBwRjZzbGJQWjNhb3JrWmQ3UnFTMzJ6VmdHbV9abU1KNDIwQ3dvYl9NOWNJOHNMZ0RvYzVidGZPWEhyNTV1R0xheE1hbmUwTzFpUk5oVEtKaXhTM1d6RDFnaw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31fa0c9e665c8f74f7bd07c6",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-24T23:54:32+00:00",
+      "last_update": "2026-12-25T04:35:00+00:00",
+      "event": "PM calls for revival of Quaid’s ideals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "dawn",
+        "for",
+        "ideals",
+        "quaid",
+        "revival"
+      ],
+      "source_excerpt": "PM calls for revival of Quaid’s ideals Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMkhkYWlYb1VnM2F3S3d4NnJLNEpNV0xGOWNUdTNaSy1oNE1RYlQyVEVqcWw5REh3ZEFTYnpxRnhSZ0dkNTFjVzYyMVIxYTNwNml2a2ZLa0Z2a1FNVzA3dmplQ2JBQUNBTWhzOEdPZmphOXc2a0I0emY4aw?oc=5",
+          "published_at": "2026-12-24T23:54:32+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696459-president-pm-urge-nation-to-uphold-quaids-democratic-ideals-on-150th-birth-anniversary",
+          "published_at": "2026-12-25T04:35:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDg3cmZUeXVNNmViaWszZlJqd3lmVVdCb3d6OWY4UnZyRlktVzc3RVVmTHZsc0dSQVhpeDVyZ25lTlhjRTZyTXQtV0hlbWFhSHloZE1YbmJURnNnUlRVTzdzTDFfV1MtcUNoQkE0d2N4end6ZWNHRzJmMVotYm4wSFc3NEVra1BicENUWjRXTVpaNll6WXBWa3RKZmJtdjFhOEI5QWZzcVBPaHcyY1E1bnA2YjNNSjB3amEw?oc=5",
+          "published_at": "2026-12-25T04:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMkhkYWlYb1VnM2F3S3d4NnJLNEpNV0xGOWNUdTNaSy1oNE1RYlQyVEVqcWw5REh3ZEFTYnpxRnhSZ0dkNTFjVzYyMVIxYTNwNml2a2ZLa0Z2a1FNVzA3dmplQ2JBQUNBTWhzOEdPZmphOXc2a0I0emY4aw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e82d5a6a7e9f26c900b15801",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:00:02+00:00",
+      "last_update": "2026-12-25T05:00:02+00:00",
+      "event": "From birth date to ham sandwiches: Unpacking myths about the Quaid",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "birth",
+        "date",
+        "dawn",
+        "from",
+        "ham",
+        "myths",
+        "quaid",
+        "sandwiches",
+        "the",
+        "unpacking"
+      ],
+      "source_excerpt": "From birth date to ham sandwiches: Unpacking myths about the Quaid Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWdTMElYVkVZd0RNeXhBOEZqa1BuOUZUU0hQUXdyc1FTMUxCdWZmbFFaZlNJQ0ppMFdqcUpVWDIwNy1VOHA1dWhmYzVRSFRkR25MT3RXWnY2WG05ZVVCVzZ6bUZuak9wUHNoZ1JpZ2tBYTBHTEl1U3F5MmxKZ0FvSGNTOExIdU51aE1xU0FBQWRhRXQ5SFRlVVZyNTZuQ3do?oc=5",
+          "published_at": "2026-12-25T05:00:02+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053479/from-birth-date-to-ham-sandwiches-unpacking-myths-about-the-quaid",
+          "published_at": "2026-12-25T05:00:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWdTMElYVkVZd0RNeXhBOEZqa1BuOUZUU0hQUXdyc1FTMUxCdWZmbFFaZlNJQ0ppMFdqcUpVWDIwNy1VOHA1dWhmYzVRSFRkR25MT3RXWnY2WG05ZVVCVzZ6bUZuak9wUHNoZ1JpZ2tBYTBHTEl1U3F5MmxKZ0FvSGNTOExIdU51aE1xU0FBQWRhRXQ5SFRlVVZyNTZuQ3do?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "36b91d11d3e1dc8f2add6ca1",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:21:00+00:00",
+      "last_update": "2026-12-25T05:21:00+00:00",
+      "event": "Christian community marks Christmas with religious devotion across Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "christian",
+        "christmas",
+        "community",
+        "devotion",
+        "geo",
+        "marks",
+        "news",
+        "pakistan",
+        "religious",
+        "with"
+      ],
+      "source_excerpt": "Christian community marks Christmas with religious devotion across Pakistan Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXJ4Q3VmaktaS1E0YXJmQ0JsUVV0SEpjOWpScHByVWFkeHlkS0pNdHNhUXlGbUtyUm1BTS1YdXI3NGVQazQ2dVJlbXNfSlNXeWduaFFpUDZlcVExZ0Y0djVRM08yTnVnOF92STVXVmQ4U0VKUVY4clZsQW41TWsyMlJsckZUcXEwV2NGajl5Uy1CTnk1S3FrYU5PeWx0SEx1akIzSm03STlzWlZ6?oc=5",
+          "published_at": "2026-12-25T05:21:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+          "published_at": "2026-12-25T05:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXJ4Q3VmaktaS1E0YXJmQ0JsUVV0SEpjOWpScHByVWFkeHlkS0pNdHNhUXlGbUtyUm1BTS1YdXI3NGVQazQ2dVJlbXNfSlNXeWduaFFpUDZlcVExZ0Y0djVRM08yTnVnOF92STVXVmQ4U0VKUVY4clZsQW41TWsyMlJsckZUcXEwV2NGajl5Uy1CTnk1S3FrYU5PeWx0SEx1akIzSm03STlzWlZ6?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b945216682326478e30c89df",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:26:55+00:00",
+      "last_update": "2026-12-25T05:26:55+00:00",
+      "event": "Balochistan braces for rain and snowfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "balochistan",
+        "braces",
+        "for",
+        "rain",
+        "samaa",
+        "snowfall"
+      ],
+      "source_excerpt": "Balochistan braces for rain and snowfall samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sWlBJczhJSzNEVmlXZC1KLXAtVjVpZ3g4OXpGd3ZtVFhiWFY4TDhaRW9EUFRtckIwZ3poZUJVQWljdUt5SHhJYjd1R0JtUXZmR1oxVkVYUjJRcERTTF9SNEdhc244TDNEQi1jak9zQjRrYVAtcERhY09vY3A?oc=5",
+          "published_at": "2026-12-25T05:26:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sWlBJczhJSzNEVmlXZC1KLXAtVjVpZ3g4OXpGd3ZtVFhiWFY4TDhaRW9EUFRtckIwZ3poZUJVQWljdUt5SHhJYjd1R0JtUXZmR1oxVkVYUjJRcERTTF9SNEdhc244TDNEQi1jak9zQjRrYVAtcERhY09vY3A?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab016d171cba0f360e7c252e",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:21:30+00:00",
+      "last_update": "2026-12-25T05:21:30+00:00",
+      "event": "Pakistan Army�s Grand Parade at Mazar e Quaid | Quaid Flag Displayed for the First Time | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "army",
+        "displayed",
+        "dunya",
+        "first",
+        "flag",
+        "for",
+        "grand",
+        "mazar",
+        "news",
+        "pakistan",
+        "parade",
+        "quaid",
+        "the",
+        "time"
+      ],
+      "source_excerpt": "Pakistan Army�s Grand Parade at Mazar e Quaid | Quaid Flag Displayed for the First Time | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbl9ORFBFejJibkdIeEtNNHY2SkgyaU5iRmY3WEd2eVhVbzA5Y09DU0s3VHZ1c043S1hWcjNfUzhfbnh1dE9qWUNaLVdhc0hYNEVtcDhjS3Q5VDlBamRFVmdvcVJTazBsT0RSYTRaQks3Sk5sYmN5SzNWZlRVaXp4ZnQ5LXM0Z3loakpySVRyY1VxbEV0ZURqTkljb09GQk1Vd2Jhd1NzSFNWT0xINUtKdmNlVGV6V2FSU1RGZ0JCOThneW01U0h4WFpPZWJYT082WjVkWHFpZk1BOTZQMUZ6NzY5czFHeV9RVnc?oc=5",
+          "published_at": "2026-12-25T05:21:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbl9ORFBFejJibkdIeEtNNHY2SkgyaU5iRmY3WEd2eVhVbzA5Y09DU0s3VHZ1c043S1hWcjNfUzhfbnh1dE9qWUNaLVdhc0hYNEVtcDhjS3Q5VDlBamRFVmdvcVJTazBsT0RSYTRaQks3Sk5sYmN5SzNWZlRVaXp4ZnQ5LXM0Z3loakpySVRyY1VxbEV0ZURqTkljb09GQk1Vd2Jhd1NzSFNWT0xINUtKdmNlVGV6V2FSU1RGZ0JCOThneW01U0h4WFpPZWJYT082WjVkWHFpZk1BOTZQMUZ6NzY5czFHeV9RVnc?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e48f7f81409f924cde49e4a1",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:27:26+00:00",
+      "last_update": "2026-12-25T04:27:26+00:00",
+      "event": "Military leadership reaffirms resolve to safeguard Pakistan's sovereignty, uphold Quaid's legacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dunya",
+        "leadership",
+        "legacy",
+        "military",
+        "news",
+        "pakistan",
+        "quaid",
+        "reaffirms",
+        "resolve",
+        "safeguard",
+        "sovereignty",
+        "uphold"
+      ],
+      "source_excerpt": "Military leadership reaffirms resolve to safeguard Pakistan's sovereignty, uphold Quaid's legacy Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdm1NcjZBTVhuclAzT1lnRm9GenNJMlg2dU5hb2NVbkFzX3ktNEdkRW00eHRpYkYyTmxucVRtRVVMa2ZPcllESXpZbWhtYVU5NTJPRjRFOE41NENqX09vS3Rsc0lQWGx2d1dJeXUtNHY2VzhXQXBYR1QyV0hUOEp5OGJocm1ib1N4SkdnSkZaa1NaVlktUzZ3MGlrX0xIZWJLYlJKcVozYk44OTZLVFHSAVZBVV95cUxNcXZPUnVpcWdhMnRtc185ck1aMGtJMWRkS2l0aVM0TUxRYlJGWjNJdnZGMXJWNm1zVmxXNFFJeHlOelNkVkxxbE9GQ0NlWEpuZEQzdEp5dw?oc=5",
+          "published_at": "2026-12-25T04:27:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdm1NcjZBTVhuclAzT1lnRm9GenNJMlg2dU5hb2NVbkFzX3ktNEdkRW00eHRpYkYyTmxucVRtRVVMa2ZPcllESXpZbWhtYVU5NTJPRjRFOE41NENqX09vS3Rsc0lQWGx2d1dJeXUtNHY2VzhXQXBYR1QyV0hUOEp5OGJocm1ib1N4SkdnSkZaa1NaVlktUzZ3MGlrX0xIZWJLYlJKcVozYk44OTZLVFHSAVZBVV95cUxNcXZPUnVpcWdhMnRtc185ck1aMGtJMWRkS2l0aVM0TUxRYlJGWjNJdnZGMXJWNm1zVmxXNFFJeHlOelNkVkxxbE9GQ0NlWEpuZEQzdEp5dw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f69ffdb546191c39ec7ebeac",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:13:12+00:00",
+      "last_update": "2026-12-25T04:13:12+00:00",
+      "event": "Dark web content: Lahore man gets death for killing stepson after torture, rape",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accepting",
+        "additional",
+        "after",
+        "ahmad",
+        "allegedly",
+        "and",
+        "assaulting",
+        "content",
+        "court",
+        "dark",
+        "death",
+        "district",
+        "down",
+        "for",
+        "gets",
+        "habibur",
+        "handed",
+        "his",
+        "judge",
+        "killing",
+        "lahore",
+        "man",
+        "minor",
+        "murdering",
+        "nisar",
+        "rape",
+        "rehman",
+        "sentence",
+        "sentenced",
+        "sessions",
+        "sexually",
+        "sold",
+        "stepson",
+        "testimony",
+        "the",
+        "thursday",
+        "torture",
+        "web"
+      ],
+      "source_excerpt": "LAHORE: A sessions court on Thursday sentenced a man to death for sexually assaulting and murdering his minor stepson, allegedly for the content to be sold on the dark web. Additional District & Sessions Judge Nisar Ahmad handed down the death sentence to Habibur Rehman after accepting the testimony",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053595/dark-web-content-lahore-man-gets-death-for-killing-stepson-after-torture-rape",
+          "published_at": "2026-12-25T04:13:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053595/dark-web-content-lahore-man-gets-death-for-killing-stepson-after-torture-rape",
+        "publisher_url": "https://www.dawn.com/news/2053595/dark-web-content-lahore-man-gets-death-for-killing-stepson-after-torture-rape",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "048e31c4365b71c1cd6eb9d6",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:29:39+00:00",
+      "last_update": "2026-12-25T05:29:39+00:00",
+      "event": "Rawalpindi RPOs directed to probe delays, lapses in sending accused to jail",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accused",
+        "after",
+        "been",
+        "committees",
+        "courts",
+        "custody",
+        "delays",
+        "determine",
+        "directed",
+        "either",
+        "far",
+        "form",
+        "from",
+        "had",
+        "have",
+        "jail",
+        "judicial",
+        "lapses",
+        "number",
+        "observed",
+        "occurred",
+        "officers",
+        "persons",
+        "police",
+        "probe",
+        "rawalpindi",
+        "regional",
+        "released",
+        "remanded",
+        "rpos",
+        "sending",
+        "stations",
+        "that",
+        "the",
+        "this",
+        "was",
+        "were",
+        "who",
+        "without",
+        "year"
+      ],
+      "source_excerpt": "RAWALPINDI: Regional police officers (RPOs) have been directed to form committees to determine the lapses that have occurred so far this year after it was observed that a number of accused persons, who had been remanded to judicial custody by courts, were either released from police stations without",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053541/rawalpindi-rpos-directed-to-probe-delays-lapses-in-sending-accused-to-jail",
+          "published_at": "2026-12-25T05:29:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053541/rawalpindi-rpos-directed-to-probe-delays-lapses-in-sending-accused-to-jail",
+        "publisher_url": "https://www.dawn.com/news/2053541/rawalpindi-rpos-directed-to-probe-delays-lapses-in-sending-accused-to-jail",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec24ef63c332e2925c4d1ab8",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:07:51+00:00",
+      "last_update": "2026-12-25T04:07:51+00:00",
+      "event": "Motorway closure due to low visibility across central Punjab leaves motorists high and dry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "and",
+        "causing",
+        "central",
+        "closure",
+        "commuters",
+        "dense",
+        "disrupted",
+        "dry",
+        "due",
+        "emergency",
+        "hand",
+        "high",
+        "highways",
+        "lahore",
+        "leaves",
+        "low",
+        "motorists",
+        "motorway",
+        "motorways",
+        "national",
+        "other",
+        "pakistan",
+        "prompting",
+        "punjab",
+        "reduced",
+        "remained",
+        "road",
+        "several",
+        "situation",
+        "smog",
+        "stuck",
+        "the",
+        "thursday",
+        "traffic",
+        "visibility",
+        "well"
+      ],
+      "source_excerpt": "LAHORE: Dense smog and reduced visibility disrupted road traffic across the central Punjab on Thursday, prompting the closure of several motorways and national highways, causing an emergency situation as motorists and commuters remained stuck on M2 as well as GT Road. On the other hand, the Pakistan",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053594/motorway-closure-due-to-low-visibility-across-central-punjab-leaves-motorists-high-and-dry",
+          "published_at": "2026-12-25T04:07:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053594/motorway-closure-due-to-low-visibility-across-central-punjab-leaves-motorists-high-and-dry",
+        "publisher_url": "https://www.dawn.com/news/2053594/motorway-closure-due-to-low-visibility-across-central-punjab-leaves-motorists-high-and-dry",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56a7c2e429463b2a45b8d5b4",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T05:26:47+00:00",
+      "last_update": "2026-12-25T05:26:47+00:00",
+      "event": "President, PM Shehbaz reaffirm commitment to minority rights on Christmas",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "commitment",
+        "express",
+        "minority",
+        "president",
+        "reaffirm",
+        "rights",
+        "shehbaz",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "President, PM Shehbaz reaffirm commitment to minority rights on Christmas The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWpnMU9ZYUVQMGYtQmhPa0xqMzFtb1U5enItNnJaUVFoTEszR2ozS2huLXg4dkN5RFEzVTgtemk3NG5EQk5VMU05dFpXNE14QXVnWUphMnp2VldDNDBHNmxFRUlzU2dUU1BjUEZvR1JBNjRFVUh0M0RyNDdJRDNqR002blRrUGJSa25oSG4xaTNJN1NXczFQejFScTF4MV95NWk5UWJtcjJqWUNOMWc?oc=5",
+          "published_at": "2026-12-25T05:26:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWpnMU9ZYUVQMGYtQmhPa0xqMzFtb1U5enItNnJaUVFoTEszR2ozS2huLXg4dkN5RFEzVTgtemk3NG5EQk5VMU05dFpXNE14QXVnWUphMnp2VldDNDBHNmxFRUlzU2dUU1BjUEZvR1JBNjRFVUh0M0RyNDdJRDNqR002blRrUGJSa25oSG4xaTNJN1NXczFQejFScTF4MV95NWk5UWJtcjJqWUNOMWc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "587a00c1a7f0d0af97a7b155",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T03:47:35+00:00",
+      "last_update": "2026-12-25T03:47:35+00:00",
+      "event": "Pakistan cannot remain dependent on imports for products that are central to its health security",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "are",
+        "cannot",
+        "central",
+        "dependent",
+        "for",
+        "health",
+        "imports",
+        "its",
+        "pakistan",
+        "products",
+        "remain",
+        "security",
+        "that"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053691/pakistan-cannot-remain-dependent-on-imports-for-products-that-are-central-to-its-health-security",
+          "published_at": "2026-12-25T03:47:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053691/pakistan-cannot-remain-dependent-on-imports-for-products-that-are-central-to-its-health-security",
+        "publisher_url": "https://www.dawn.com/news/2053691/pakistan-cannot-remain-dependent-on-imports-for-products-that-are-central-to-its-health-security",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a351e72c8f6e75c1921f068",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T03:19:09+00:00",
+      "last_update": "2026-12-25T03:19:09+00:00",
+      "event": "Whenever Pakistan defines its core red lines on world stage, it speaks in the language of its great founder",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "core",
+        "defines",
+        "founder",
+        "great",
+        "its",
+        "language",
+        "lines",
+        "pakistan",
+        "red",
+        "speaks",
+        "stage",
+        "the",
+        "whenever",
+        "world"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053688/whenever-pakistan-defines-its-core-red-lines-on-world-stage-it-speaks-in-the-language-of-its-great-founder",
+          "published_at": "2026-12-25T03:19:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053688/whenever-pakistan-defines-its-core-red-lines-on-world-stage-it-speaks-in-the-language-of-its-great-founder",
+        "publisher_url": "https://www.dawn.com/news/2053688/whenever-pakistan-defines-its-core-red-lines-on-world-stage-it-speaks-in-the-language-of-its-great-founder",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e0c2421ad01c35379369fcbe",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T03:10:31+00:00",
+      "last_update": "2026-12-25T03:10:31+00:00",
+      "event": "Govt to hold bids for Faisalabad, Gujranwala, Islamabad Discos by May 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "bids",
+        "discos",
+        "faisalabad",
+        "for",
+        "govt",
+        "gujranwala",
+        "hold",
+        "islamabad",
+        "may"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027",
+          "published_at": "2026-12-25T03:10:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027",
+        "publisher_url": "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c8a94a7830627ffbcc975bf",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T02:59:21+00:00",
+      "last_update": "2026-12-25T02:59:21+00:00",
+      "event": "Pakistan, Oman sign MoU to strengthen cooperation on competition protection, preventing monopolies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "competition",
+        "cooperation",
+        "monopolies",
+        "mou",
+        "oman",
+        "pakistan",
+        "preventing",
+        "protection",
+        "sign",
+        "strengthen"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053678/pakistan-oman-sign-mou-to-strengthen-cooperation-on-competition-protection-preventing-monopolies",
+          "published_at": "2026-12-25T02:59:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053678/pakistan-oman-sign-mou-to-strengthen-cooperation-on-competition-protection-preventing-monopolies",
+        "publisher_url": "https://www.dawn.com/news/2053678/pakistan-oman-sign-mou-to-strengthen-cooperation-on-competition-protection-preventing-monopolies",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "14cafe9bd08bf6894ff30a9e",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:48:10+00:00",
+      "last_update": "2026-12-25T04:48:10+00:00",
+      "event": "Iran rejects US assurances against escalation, warns of ‘swift, firm’ response",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "assurances",
+        "dawn",
+        "escalation",
+        "firm",
+        "iran",
+        "rejects",
+        "response",
+        "swift",
+        "warns"
+      ],
+      "source_excerpt": "Iran rejects US assurances against escalation, warns of ‘swift, firm’ response Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTVGYTZ0ZDFER19EbVZFRVB6VWc2WlkyYTJMZ1FGRWJsMGgwRm0wTjE2ekRITThKZVRQZEVzS01VVXFYaDdQalVpUk1JUllGcFAta3AwZkRjZEVGLWVuUWk5OXBMa2k1dzdiRm9Dd2dhZmx3ZURSd3c4N29QTzRCQ29PamJybVdCYnVQNTVRSGJTX09lMXBpbHAycHZzMWltcDkxQ0lsVy1SM21D?oc=5",
+          "published_at": "2026-12-25T04:48:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTVGYTZ0ZDFER19EbVZFRVB6VWc2WlkyYTJMZ1FGRWJsMGgwRm0wTjE2ekRITThKZVRQZEVzS01VVXFYaDdQalVpUk1JUllGcFAta3AwZkRjZEVGLWVuUWk5OXBMa2k1dzdiRm9Dd2dhZmx3ZURSd3c4N29QTzRCQ29PamJybVdCYnVQNTVRSGJTX09lMXBpbHAycHZzMWltcDkxQ0lsVy1SM21D?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e4369d9cc7e74dc734995ec",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:50:29+00:00",
+      "last_update": "2026-12-25T04:50:29+00:00",
+      "event": "More than 33,000 families displaced by Houthi assault in Yemen’s Taiz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "assault",
+        "dawn",
+        "displaced",
+        "families",
+        "houthi",
+        "more",
+        "taiz",
+        "than",
+        "yemen"
+      ],
+      "source_excerpt": "More than 33,000 families displaced by Houthi assault in Yemen’s Taiz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeXlKRzlwTVg4VEI4MjZoYWpfb215TUxoOW9jekFsUTJWRTRQcGRfT1A1N25BcHZ2SVh3WjUwLVRlbzFSYjRNcE9BdXZjMWt0LXlmMVhlV1g0RHFNMnl5d2RmSVQ0N3lCMWFybWlpQ284d203WlZVb0NZbU4yWWN5V2JXY1BxQkJpRE5lLU5nR1I1UmZEV244Q200R1BTMy1pNUhv?oc=5",
+          "published_at": "2026-12-25T04:50:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeXlKRzlwTVg4VEI4MjZoYWpfb215TUxoOW9jekFsUTJWRTRQcGRfT1A1N25BcHZ2SVh3WjUwLVRlbzFSYjRNcE9BdXZjMWt0LXlmMVhlV1g0RHFNMnl5d2RmSVQ0N3lCMWFybWlpQ284d203WlZVb0NZbU4yWWN5V2JXY1BxQkJpRE5lLU5nR1I1UmZEV244Q200R1BTMy1pNUhv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8cd161abb5e376c73c31e384",
+      "remembered_at": "2026-12-25T05:50:34.352498+00:00",
+      "event_date": "2026-12-25T04:55:00+00:00",
+      "last_update": "2026-12-25T04:55:00+00:00",
+      "event": "Keke Wyatt confirms death of 4-year-old son in tragic post",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "confirms",
+        "death",
+        "international",
+        "keke",
+        "news",
+        "old",
+        "post",
+        "son",
+        "the",
+        "tragic",
+        "wyatt",
+        "year"
+      ],
+      "source_excerpt": "Keke Wyatt confirms death of 4-year-old son in tragic post The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb29iNVp4RHItYnJ2clNoN2U4Q0JXb2hKZDVLalNGQjVFaUQzdkVXdUdZbHNWSHhmVGk3Zk12b2RsTXdlSFdUX2ZNNTJKMlNPeXZZbFBmMlM1OHZqUHF6Y1BuR05COEs3Ulp5YWtQcHI3YnNuYnhQWEVrQUttODhId1IzTXFOWGZCT01sXzY2Q05jT1E3cHY3TU9Kd1Z6QdIBngFBVV95cUxQb29iNVp4RHItYnJ2clNoN2U4Q0JXb2hKZDVLalNGQjVFaUQzdkVXdUdZbHNWSHhmVGk3Zk12b2RsTXdlSFdUX2ZNNTJKMlNPeXZZbFBmMlM1OHZqUHF6Y1BuR05COEs3Ulp5YWtQcHI3YnNuYnhQWEVrQUttODhId1IzTXFOWGZCT01sXzY2Q05jT1E3cHY3TU9Kd1Z6QQ?oc=5",
+          "published_at": "2026-12-25T04:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb29iNVp4RHItYnJ2clNoN2U4Q0JXb2hKZDVLalNGQjVFaUQzdkVXdUdZbHNWSHhmVGk3Zk12b2RsTXdlSFdUX2ZNNTJKMlNPeXZZbFBmMlM1OHZqUHF6Y1BuR05COEs3Ulp5YWtQcHI3YnNuYnhQWEVrQUttODhId1IzTXFOWGZCT01sXzY2Q05jT1E3cHY3TU9Kd1Z6QdIBngFBVV95cUxQb29iNVp4RHItYnJ2clNoN2U4Q0JXb2hKZDVLalNGQjVFaUQzdkVXdUdZbHNWSHhmVGk3Zk12b2RsTXdlSFdUX2ZNNTJKMlNPeXZZbFBmMlM1OHZqUHF6Y1BuR05COEs3Ulp5YWtQcHI3YnNuYnhQWEVrQUttODhId1IzTXFOWGZCT01sXzY2Q05jT1E3cHY3TU9Kd1Z6QQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-25T00:08:23.145978+00:00"
+  "updated_at": "2026-12-25T05:50:34.352498+00:00"
 }
