@@ -317502,7 +317502,1572 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca9fc85da0417a03105e73a9",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:15:02+00:00",
+      "last_update": "2026-12-25T18:33:00+00:00",
+      "event": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "above",
+        "amid",
+        "and",
+        "armed",
+        "attack",
+        "attacks",
+        "bethlehem",
+        "both",
+        "ceasefire",
+        "christmas",
+        "december",
+        "drone",
+        "during",
+        "eve",
+        "forces",
+        "halted",
+        "illuminated",
+        "kyiv",
+        "lifts",
+        "long",
+        "major",
+        "military",
+        "range",
+        "reported",
+        "reuters",
+        "russia",
+        "says",
+        "sophia",
+        "square",
+        "star",
+        "systems",
+        "the",
+        "ukraine",
+        "unmanned"
+      ],
+      "source_excerpt": "A drone of the Unmanned Systems Forces of the Armed Forces of Ukraine lifts an illuminated Star of Bethlehem above St Sophia Square on Christmas Eve, amid Russia's attack on Ukraine, in Kyiv, Ukraine, December 24, 2026.— Reuters Russia and Ukraine both halted major long-range...",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+          "published_at": "2026-12-25T17:15:02+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
+          "published_at": "2026-12-25T18:33:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
+        "publisher_url": "https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e3a05af661d28e6156109fc",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T16:53:54+00:00",
+      "last_update": "2026-12-25T16:53:54+00:00",
+      "event": "Police arrest suspect in Karachi's PECHS triple murder case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "case",
+        "dawn",
+        "karachi",
+        "murder",
+        "pechs",
+        "police",
+        "suspect",
+        "triple"
+      ],
+      "source_excerpt": "Police arrest suspect in Karachi's PECHS triple murder case Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2Z6Q0NYc1ZrajFZbDl0UVVlNExIekxacjBka2dZMUNPVEZZOUxDajVSVHdlY1VhSnlkT3pVOG1mcjJOZENhNVFqZmQzRWpHb1ZCQXd2OWRTNkdXNVRxS2VaR1VRZnotd184V3VYb2FrSFoyWFZIanFkQnJpa1hPc1Y2ajdsVGs2RmM2UVJrSTJsYlpmTmxB?oc=5",
+          "published_at": "2026-12-25T16:53:54+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053736/police-arrest-suspect-in-karachis-pechs-triple-murder-case",
+          "published_at": "2026-12-25T16:53:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2Z6Q0NYc1ZrajFZbDl0UVVlNExIekxacjBka2dZMUNPVEZZOUxDajVSVHdlY1VhSnlkT3pVOG1mcjJOZENhNVFqZmQzRWpHb1ZCQXd2OWRTNkdXNVRxS2VaR1VRZnotd184V3VYb2FrSFoyWFZIanFkQnJpa1hPc1Y2ajdsVGs2RmM2UVJrSTJsYlpmTmxB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4f0c2432795c1476c899f149",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:07:00+00:00",
+      "last_update": "2026-12-25T18:07:00+00:00",
+      "event": "Britney Spears recalls being 'young, dumb, and in love' amid Timberlake drama",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "amid",
+        "and",
+        "back",
+        "being",
+        "boyfriend",
+        "britney",
+        "christmas",
+        "days",
+        "december",
+        "defending",
+        "drama",
+        "dumb",
+        "eve",
+        "her",
+        "instagram",
+        "issued",
+        "justin",
+        "life",
+        "looking",
+        "love",
+        "pop",
+        "post",
+        "princess",
+        "public",
+        "recalled",
+        "recalls",
+        "shared",
+        "she",
+        "simpler",
+        "spears",
+        "statement",
+        "the",
+        "thursday",
+        "timberlake",
+        "times",
+        "young"
+      ],
+      "source_excerpt": "Britney Spears is looking back on the simpler times in life. In a Christmas Eve Instagram post shared on Thursday, December 24, the Princess of Pop recalled being “young, dumb, and in love,” days after she issued a public statement defending her ex-boyfriend, Justin...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama",
+          "published_at": "2026-12-25T18:07:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama",
+        "publisher_url": "https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "077f684075dfa9cc29e0d731",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T16:51:05+00:00",
+      "last_update": "2026-12-25T18:48:00+00:00",
+      "event": "Thursday drone attacks on Kuwait were launched from Iraqi territory: Kuwaiti foreign ministry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "dawn",
+        "drone",
+        "foreign",
+        "from",
+        "iraqi",
+        "kuwait",
+        "kuwaiti",
+        "launched",
+        "ministry",
+        "territory",
+        "thursday",
+        "were"
+      ],
+      "source_excerpt": "Thursday drone attacks on Kuwait were launched from Iraqi territory: Kuwaiti foreign ministry Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUQ1OGpZaEVKM0d4aVZHYTZabHg5ZzRHZEU3eDZEdzRNZ3lHVlRJeWRYYkQ5X01LVVR5RGlJbjNVN294dmYzdGhmQTV6T0F4RU1KM042Tlc5VU4yeE9vMzAybVdFOWVHVHlCb3J4cDd0VU9tdDRFaG1iRHk2UjNhbUdBeTJiY051Z3dwb1pvOUQtNmlHVTNpa1YxcVByX0FLUnduemdXRDZDeU5teHhFa2xfY2d6dnBLSWRQRkktU3ByTEY3?oc=5",
+          "published_at": "2026-12-25T16:51:05+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODJYc05FNnRDN3V1NVZXTEhZcTlwNFppMlBfNEUwaTg3RjVWOG41NXpFeTFhVHVsX0lwaXhPVEh1ZU52Nno5dTNWa185M3BMekdxZ0ZnR1ZfSXo5RndJZlplSDhwTnlfX3dCSXZrQVBPRmJraDdlaV9sa2R6dFJRekVYbkhpc2JoWWItTDM0eF93T1QwM01CWG50YlM?oc=5",
+          "published_at": "2026-12-25T18:48:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory",
+          "published_at": "2026-12-25T18:48:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUQ1OGpZaEVKM0d4aVZHYTZabHg5ZzRHZEU3eDZEdzRNZ3lHVlRJeWRYYkQ5X01LVVR5RGlJbjNVN294dmYzdGhmQTV6T0F4RU1KM042Tlc5VU4yeE9vMzAybVdFOWVHVHlCb3J4cDd0VU9tdDRFaG1iRHk2UjNhbUdBeTJiY051Z3dwb1pvOUQtNmlHVTNpa1YxcVByX0FLUnduemdXRDZDeU5teHhFa2xfY2d6dnBLSWRQRkktU3ByTEY3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60d59ab530ef217a9c880e26",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:46:50+00:00",
+      "last_update": "2026-12-25T18:46:50+00:00",
+      "event": "138 officials served notices over social media activity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "138",
+        "activity",
+        "dawn",
+        "media",
+        "notices",
+        "officials",
+        "over",
+        "served",
+        "social"
+      ],
+      "source_excerpt": "138 officials served notices over social media activity Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3V1REpEMEJqVmp0QzVVbjluN095Wkt2ekZRanhNQzFZM3hpZWRCd2NCU29qMEktcDdUTzYyYkRPbExFaXk3b0hSNmFvbkhBLXVJNjNKa2JHN3VtdThsVnRnNXk0OG0tajFhcmpJcnF3ZkwyVUJwdnNTa242djdxRlA3bXlMeEg4RkY3YmFxeVpXaDg?oc=5",
+          "published_at": "2026-12-25T18:46:50+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053741/138-officials-served-notices-over-social-media-activity",
+          "published_at": "2026-12-25T18:46:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3V1REpEMEJqVmp0QzVVbjluN095Wkt2ekZRanhNQzFZM3hpZWRCd2NCU29qMEktcDdUTzYyYkRPbExFaXk3b0hSNmFvbkhBLXVJNjNKa2JHN3VtdThsVnRnNXk0OG0tajFhcmpJcnF3ZkwyVUJwdnNTa242djdxRlA3bXlMeEg4RkY3YmFxeVpXaDg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d4812146eb891a37f3212279",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:42:20+00:00",
+      "last_update": "2026-12-25T18:15:49+00:00",
+      "event": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "compliance",
+        "dawn",
+        "govt",
+        "jazeera",
+        "non",
+        "operating",
+        "over",
+        "permission",
+        "regulatory",
+        "withdraws"
+      ],
+      "source_excerpt": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0FadnMwYnVvbGZaN0hOeUdqSy1JNGhIdmduOUZWUGU0UnhjT1dTUzVSaUduUHJfY3VQZ284S3dTdURtQ2VSNlFHV0djT0hGYWJDdnhGZzZMMXFaSWtqVmVqVlpSTzRIbThMa1ZDSTg1bnlXcWZRZnpmbnQzRHVXTjFGeV9ROEV6aUluY19HUkJpRnZuaXZyOHhxTTFSYzU0UTM0dVVRXzhZRGhjeHVoMTZ3?oc=5",
+          "published_at": "2026-12-25T17:42:20+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
+          "published_at": "2026-12-25T18:15:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0FadnMwYnVvbGZaN0hOeUdqSy1JNGhIdmduOUZWUGU0UnhjT1dTUzVSaUduUHJfY3VQZ284S3dTdURtQ2VSNlFHV0djT0hGYWJDdnhGZzZMMXFaSWtqVmVqVlpSTzRIbThMa1ZDSTg1bnlXcWZRZnpmbnQzRHVXTjFGeV9ROEV6aUluY19HUkJpRnZuaXZyOHhxTTFSYzU0UTM0dVVRXzhZRGhjeHVoMTZ3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "160c16b9d3a2efac04e28c96",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:36:44+00:00",
+      "last_update": "2026-12-25T17:36:44+00:00",
+      "event": "Pakistan hockey endure another disappointing year in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "another",
+        "disappointing",
+        "endure",
+        "hockey",
+        "pakistan",
+        "samaa",
+        "year"
+      ],
+      "source_excerpt": "Pakistan hockey endure another disappointing year in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEZ3NmFvUTBhbi1jdWlYTmJGelluelR3VHFOOHl4MDdCb2JHNmtpMU9rYlFXZC1pNThCaUdaVkpvRXlhSVN4UERpaTVZaUpWeFdfajdvbmEwSlV1c1p4aFlTamplQjRRMEFGZVlGbld4UXozZWNkdjJ5QXUyd2laLUdyYWxYREFval9VaWtfZERnTkZSem1rblFRaGlnNm9MeHdGTTlB?oc=5",
+          "published_at": "2026-12-25T17:36:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEZ3NmFvUTBhbi1jdWlYTmJGelluelR3VHFOOHl4MDdCb2JHNmtpMU9rYlFXZC1pNThCaUdaVkpvRXlhSVN4UERpaTVZaUpWeFdfajdvbmEwSlV1c1p4aFlTamplQjRRMEFGZVlGbld4UXozZWNkdjJ5QXUyd2laLUdyYWxYREFval9VaWtfZERnTkZSem1rblFRaGlnNm9MeHdGTTlB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0dfa5123ed22ccbd12eb498e",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:54:25+00:00",
+      "last_update": "2026-12-25T18:54:25+00:00",
+      "event": "Man shot dead over Rs 100 dispute in Karachi’s Orangi Town",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "dead",
+        "dispute",
+        "karachi",
+        "man",
+        "orangi",
+        "over",
+        "shot",
+        "town"
+      ],
+      "source_excerpt": "Man shot dead over Rs 100 dispute in Karachi’s Orangi Town",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/man-shot-dead-over-rs-100-dispute-in-karachis-orangi-town",
+          "published_at": "2026-12-25T18:54:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/man-shot-dead-over-rs-100-dispute-in-karachis-orangi-town",
+        "publisher_url": "https://arynews.tv/man-shot-dead-over-rs-100-dispute-in-karachis-orangi-town",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "531d5a1628ee27765386cebd",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:45:45+00:00",
+      "last_update": "2026-12-25T18:45:45+00:00",
+      "event": "Pakistan’s strength lies in diversity and minority rights, says Field Marshal at Christmas gathering",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "christmas",
+        "diversity",
+        "field",
+        "gathering",
+        "lies",
+        "marshal",
+        "minority",
+        "pakistan",
+        "rights",
+        "says",
+        "strength"
+      ],
+      "source_excerpt": "Pakistan’s strength lies in diversity and minority rights, says Field Marshal at Christmas gathering",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistans-strength-lies-in-diversity-and-minority-rights-says-field-marshal-at-christmas-gathering",
+          "published_at": "2026-12-25T18:45:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistans-strength-lies-in-diversity-and-minority-rights-says-field-marshal-at-christmas-gathering",
+        "publisher_url": "https://arynews.tv/pakistans-strength-lies-in-diversity-and-minority-rights-says-field-marshal-at-christmas-gathering",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "38a620e2cd670334de46211e",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T16:04:07+00:00",
+      "last_update": "2026-12-25T16:11:24+00:00",
+      "event": "Power division dismisses reports of surge in load-shedding over next three months",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dismisses",
+        "division",
+        "load",
+        "months",
+        "next",
+        "over",
+        "power",
+        "reports",
+        "shedding",
+        "surge",
+        "three"
+      ],
+      "source_excerpt": "Power division dismisses reports of surge in load-shedding over next three months",
+      "sources": [
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/25/power-division-rejects-reports-of-increased-load-shedding/",
+          "published_at": "2026-12-25T16:04:07+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/power-division-dismisses-reports-of-surge-in-load-shedding-over-next-three-months",
+          "published_at": "2026-12-25T16:11:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/power-division-dismisses-reports-of-surge-in-load-shedding-over-next-three-months",
+        "publisher_url": "https://arynews.tv/power-division-dismisses-reports-of-surge-in-load-shedding-over-next-three-months",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41b79dde6ca6badc65e0749a",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T16:21:13+00:00",
+      "last_update": "2026-12-25T16:21:13+00:00",
+      "event": "PM Shehbaz expresses hope for Gulf ceasefire in new year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ceasefire",
+        "dawn",
+        "expresses",
+        "for",
+        "gulf",
+        "hope",
+        "new",
+        "shehbaz",
+        "year"
+      ],
+      "source_excerpt": "PM Shehbaz expresses hope for Gulf ceasefire in new year Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUFsTGRKNXM2b0ZmMUs5dGRDVXFlUkVRODRVcXNGMElvaFdmR0ttdzg0SGdIT0p3T1dpSHluVlJZRlpNOXQ1TkRYZk9RU0wxWWtuNzl0b1ZkV2VYWlFLN2RLTGxuY0ZMVG9yUWtUT1ltdDB6eDdlaXlLN2JmRUt4XzVvTTZ0LXBucGh4OHl6YnZjVURX?oc=5",
+          "published_at": "2026-12-25T16:21:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUFsTGRKNXM2b0ZmMUs5dGRDVXFlUkVRODRVcXNGMElvaFdmR0ttdzg0SGdIT0p3T1dpSHluVlJZRlpNOXQ1TkRYZk9RU0wxWWtuNzl0b1ZkV2VYWlFLN2RLTGxuY0ZMVG9yUWtUT1ltdDB6eDdlaXlLN2JmRUt4XzVvTTZ0LXBucGh4OHl6YnZjVURX?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "107eb1de34158bdb9297d76e",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T15:53:42+00:00",
+      "last_update": "2026-12-25T15:53:42+00:00",
+      "event": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "assigned",
+        "available",
+        "been",
+        "both",
+        "census",
+        "claimed",
+        "commission",
+        "correct",
+        "data",
+        "decided",
+        "directing",
+        "disputed",
+        "ecp",
+        "election",
+        "elections",
+        "for",
+        "government",
+        "hands",
+        "has",
+        "islamabad",
+        "its",
+        "latter",
+        "local",
+        "maps",
+        "now",
+        "order",
+        "pakistan",
+        "rawalpindi",
+        "tells",
+        "that",
+        "the",
+        "village",
+        "website",
+        "with"
+      ],
+      "source_excerpt": "ISLAMABAD: A village claimed by both Islamabad and Rawalpindi has now been assigned to the latter for local government elections, with the Election Commission of Pakistan (ECP) directing Islamabad to correct its maps and census data. In an order available on its website, the ECP decided that Census",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
+          "published_at": "2026-12-25T15:53:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
+        "publisher_url": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5acc53425a873f8906d73b6",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:28:57+00:00",
+      "last_update": "2026-12-25T17:29:00+00:00",
+      "event": "BLACKPINK's Jisoo shares first glimpse of major new project",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blackpink",
+        "first",
+        "geo",
+        "glimpse",
+        "jisoo",
+        "major",
+        "new",
+        "news",
+        "project",
+        "shares"
+      ],
+      "source_excerpt": "BLACKPINK's Jisoo shares first glimpse of major new project Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamE4em5hV0hiWDZrNDZWcUtHcXV2c0JQTkFBNkRMQ0p3ZnNOUVZDZ282cmp3QldJajlxaVp3clI5eXlqMnJ0RWI5MHlUdWJVb3dzSVpaTHJUYW5CSU9KRHBDemhDdmwtQmlrM3ZHcU5NbFdrbkVxX3lQendYcWNfZklfRUlaUVhiYkpadEpnUG9Rc2l2S1E?oc=5",
+          "published_at": "2026-12-25T17:28:57+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696533-blackpinks-jisoo-shares-first-glimpse-of-major-new-project",
+          "published_at": "2026-12-25T17:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamE4em5hV0hiWDZrNDZWcUtHcXV2c0JQTkFBNkRMQ0p3ZnNOUVZDZ282cmp3QldJajlxaVp3clI5eXlqMnJ0RWI5MHlUdWJVb3dzSVpaTHJUYW5CSU9KRHBDemhDdmwtQmlrM3ZHcU5NbFdrbkVxX3lQendYcWNfZklfRUlaUVhiYkpadEpnUG9Rc2l2S1E?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d569b5cc80fba40bafed43ca",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:31:00+00:00",
+      "last_update": "2026-12-25T17:31:00+00:00",
+      "event": "'Coronation Street' star Melanie Hill reveals unexpected Christmas Eve hospital visit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "coronation",
+        "eve",
+        "geo",
+        "hill",
+        "hospital",
+        "melanie",
+        "news",
+        "reveals",
+        "star",
+        "street",
+        "unexpected",
+        "visit"
+      ],
+      "source_excerpt": "'Coronation Street' star Melanie Hill reveals unexpected Christmas Eve hospital visit Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0taU1xdlg5ZndzUkZQNjlNZDRuc2ZTTXdneHpzZlV3U2tBck1BT1NsNFliWXVJWGh6Z1R6VDRrcVhPS0lhQ01iOTRB?oc=5",
+          "published_at": "2026-12-25T17:31:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696531-c",
+          "published_at": "2026-12-25T17:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0taU1xdlg5ZndzUkZQNjlNZDRuc2ZTTXdneHpzZlV3U2tBck1BT1NsNFliWXVJWGh6Z1R6VDRrcVhPS0lhQ01iOTRB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed7bad438d1385c60de6b1aa",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:54:00+00:00",
+      "last_update": "2026-12-25T18:54:00+00:00",
+      "event": "Giovanni Pernice gets engaged to Bianca Guaccero",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bianca",
+        "engaged",
+        "geo",
+        "gets",
+        "giovanni",
+        "guaccero",
+        "news",
+        "pernice"
+      ],
+      "source_excerpt": "Giovanni Pernice gets engaged to Bianca Guaccero Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KRzFYaGxwbE1YLW1iMXVmamFNV3hsYTFuUU4td2lYSWJvWFNLbWFnMFFUcDJiS2dmakpmQWZFV09DZzhHWXAzb2s4b1FfVmotOUhEOVZwNE9Ud1JYZVE?oc=5",
+          "published_at": "2026-12-25T18:54:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696541-giovanni-pernice",
+          "published_at": "2026-12-25T18:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KRzFYaGxwbE1YLW1iMXVmamFNV3hsYTFuUU4td2lYSWJvWFNLbWFnMFFUcDJiS2dmakpmQWZFV09DZzhHWXAzb2s4b1FfVmotOUhEOVZwNE9Ud1JYZVE?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1178773d0917ee4f3dd09d5",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:57:51+00:00",
+      "last_update": "2026-12-25T18:57:51+00:00",
+      "event": "Federal ministers call for political consensus over provinces",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "call",
+        "consensus",
+        "federal",
+        "for",
+        "ministers",
+        "over",
+        "political",
+        "provinces",
+        "samaa"
+      ],
+      "source_excerpt": "Federal ministers call for political consensus over provinces samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGNoejl4cmlLR3RBdjNKdTVkc3N6N3BVemh4Q0RnZlVSMHNxa1pXSmtjRlZielRLYU5PRjVZM1hxZFliYmY2V2c4NDBIUjlFTWpqTjd3cW1QRW9MbjdGT0liVUNTM2JORmNjcVgzWUxQSndUZU9DTFFsU1B2ellpRGx5QnIybmZ2RVpOcWxhS0xCY1pIaHQ2dFhQNHFmSTNPSV9KYndiTEo3RDQ?oc=5",
+          "published_at": "2026-12-25T18:57:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGNoejl4cmlLR3RBdjNKdTVkc3N6N3BVemh4Q0RnZlVSMHNxa1pXSmtjRlZielRLYU5PRjVZM1hxZFliYmY2V2c4NDBIUjlFTWpqTjd3cW1QRW9MbjdGT0liVUNTM2JORmNjcVgzWUxQSndUZU9DTFFsU1B2ellpRGx5QnIybmZ2RVpOcWxhS0xCY1pIaHQ2dFhQNHFmSTNPSV9KYndiTEo3RDQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e1a640cfc512958ded24af9c",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:26:22+00:00",
+      "last_update": "2026-12-25T18:26:22+00:00",
+      "event": "Security forces kill two terrorists; arrest several suspects in Bannu operation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "bannu",
+        "forces",
+        "kill",
+        "operation",
+        "samaa",
+        "security",
+        "several",
+        "suspects",
+        "terrorists",
+        "two"
+      ],
+      "source_excerpt": "Security forces kill two terrorists; arrest several suspects in Bannu operation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXExQ1dfeHBhQ1V2U1lXUEJFTG9ldkFHVEdwSHM4MDE2SXE3WjVzT19ONTRiTnU2ckJyeExvWllyTERtRlRBSlNuZFRpSUtzazRxUFpQclI5SXJqRDlPSHljRWl2aTVpc1RQbm53c1lVYzl0dW9WQmxXZjljX1psTlVjZUlQYm9MbGtTaUY0MGdoZmQ5NUQtVkRiY012NTgzbTVtalFKTS1OTDBBTGEtVmVmZy05SDl3TWpjekw5ZzROZw?oc=5",
+          "published_at": "2026-12-25T18:26:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXExQ1dfeHBhQ1V2U1lXUEJFTG9ldkFHVEdwSHM4MDE2SXE3WjVzT19ONTRiTnU2ckJyeExvWllyTERtRlRBSlNuZFRpSUtzazRxUFpQclI5SXJqRDlPSHljRWl2aTVpc1RQbm53c1lVYzl0dW9WQmxXZjljX1psTlVjZUlQYm9MbGtTaUY0MGdoZmQ5NUQtVkRiY012NTgzbTVtalFKTS1OTDBBTGEtVmVmZy05SDl3TWpjekw5ZzROZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94b09719adfaec60f354183e",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:33:00+00:00",
+      "last_update": "2026-12-25T18:33:00+00:00",
+      "event": "Kate Hudson reveals her family's unusual Christmas tradition",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "family",
+        "her",
+        "hudson",
+        "international",
+        "kate",
+        "news",
+        "reveals",
+        "the",
+        "tradition",
+        "unusual"
+      ],
+      "source_excerpt": "Kate Hudson reveals her family's unusual Christmas tradition The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhlQldQVU51ajFlZGtIQ0l2YmtkUkctWWljS2FrRlBVZkVzOTFYUWNlM3p6c0xmcVZoTTk4NzB3bWQ5MnVhUjUybjF1SzhKR3BFaW1laDhtWVkyQno0T2FkTlFiVi1hZXpJaGdkRnIyakY5Z3VLSkpDX3JHckZuNF9RRXNxbk5tNHlCS0tNc04weDgtNXFhZmxFUDFva2fSAZ8BQVVfeXFMTXRIZUJXUFVOdWoxZWRrSENJdmJrZFJHLVlpY0tha0ZQVWZFczkxWFFjZTN6enNMZnFWaE05ODcwd21kOTJ1YVI1Mm4xdUs4SkdwRWltZWg4bVlZMkJ6NE9hZE5RYlYtYWV6SWhnZEZyMmpGOWd1S0pKQ19yR3JGbjRfUUVzcW5ObTR5QktLTXNOMHg4LTVxYWZsRVAxb2tn?oc=5",
+          "published_at": "2026-12-25T18:33:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhlQldQVU51ajFlZGtIQ0l2YmtkUkctWWljS2FrRlBVZkVzOTFYUWNlM3p6c0xmcVZoTTk4NzB3bWQ5MnVhUjUybjF1SzhKR3BFaW1laDhtWVkyQno0T2FkTlFiVi1hZXpJaGdkRnIyakY5Z3VLSkpDX3JHckZuNF9RRXNxbk5tNHlCS0tNc04weDgtNXFhZmxFUDFva2fSAZ8BQVVfeXFMTXRIZUJXUFVOdWoxZWRrSENJdmJrZFJHLVlpY0tha0ZQVWZFczkxWFFjZTN6enNMZnFWaE05ODcwd21kOTJ1YVI1Mm4xdUs4SkdwRWltZWg4bVlZMkJ6NE9hZE5RYlYtYWV6SWhnZEZyMmpGOWd1S0pKQ19yR3JGbjRfUUVzcW5ObTR5QktLTXNOMHg4LTVxYWZsRVAxb2tn?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e960ae1ca3e87310c9cc3ecd",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:56:17+00:00",
+      "last_update": "2026-12-25T17:56:17+00:00",
+      "event": "China vows to retaliate against US chip export controls",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "china",
+        "chip",
+        "controls",
+        "export",
+        "express",
+        "retaliate",
+        "the",
+        "tribune",
+        "vows"
+      ],
+      "source_excerpt": "China vows to retaliate against US chip export controls The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjVFRDA5LVBvcFBJRjRubUpSQm9EemtuRlhZcE0wTVRySDMxVEw1VkdXRGs4ajBjRnNzUUNMNVgwYWxVa3ZLS18teGtoVHBHWTJ3QzFuZUlsU193U0VhV0ZpcVR3T2JlazE3VUswWlJGNlhGbjQ2elZZRFBHVXRQUDA0akt2aTBWMi15N1pMcFpwYk1lZWRF?oc=5",
+          "published_at": "2026-12-25T17:56:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjVFRDA5LVBvcFBJRjRubUpSQm9EemtuRlhZcE0wTVRySDMxVEw1VkdXRGs4ajBjRnNzUUNMNVgwYWxVa3ZLS18teGtoVHBHWTJ3QzFuZUlsU193U0VhV0ZpcVR3T2JlazE3VUswWlJGNlhGbjQ2elZZRFBHVXRQUDA0akt2aTBWMi15N1pMcFpwYk1lZWRF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e1aab7e6f6b362a5f6791290",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:54:03+00:00",
+      "last_update": "2026-12-25T18:54:03+00:00",
+      "event": "King Charles III says new technology must not 'eclipse' our humanity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "allowed",
+        "amid",
+        "annual",
+        "artificial",
+        "broadcast",
+        "charles",
+        "christmas",
+        "concerns",
+        "day",
+        "development",
+        "eclipse",
+        "explicitly",
+        "friday",
+        "growing",
+        "his",
+        "humanity",
+        "iii",
+        "intelligence",
+        "king",
+        "light",
+        "message",
+        "must",
+        "new",
+        "not",
+        "our",
+        "rapid",
+        "referencing",
+        "said",
+        "says",
+        "should",
+        "technolo",
+        "technology",
+        "the",
+        "within",
+        "without"
+      ],
+      "source_excerpt": "New technology should not be allowed to “eclipse” the “light of humanity within us”, King Charles III said in his annual Christmas Day message broadcast Friday, amid growing concerns about the rapid development of artificial intelligence. Without explicitly referencing AI, the king said new technolo",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053746/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+          "published_at": "2026-12-25T18:54:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053746/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+        "publisher_url": "https://www.dawn.com/news/2053746/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac3267559ef11ded30159052",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:16:00+00:00",
+      "last_update": "2026-12-25T18:16:00+00:00",
+      "event": "Justin Timberlake reportedly avoids Britney Spears after explosive doc",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "another",
+        "apparently",
+        "avoids",
+        "britney",
+        "but",
+        "comfortable",
+        "complicated",
+        "conversation",
+        "direct",
+        "doc",
+        "explosive",
+        "famous",
+        "front",
+        "having",
+        "his",
+        "history",
+        "justin",
+        "millions",
+        "reportedly",
+        "revisiting",
+        "spears",
+        "story",
+        "the",
+        "timberlake",
+        "with"
+      ],
+      "source_excerpt": "Justin Timberlake reportedly avoids Britney Spears after explosive doc Justin Timberlake is apparently comfortable revisiting his complicated history with Britney Spears in front of millions, but having a direct conversation with his famous ex is reportedly another story. The...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696543-justin-timberlake-reportedly-avoids-britney-spears-after-explosive-doc",
+          "published_at": "2026-12-25T18:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696543-justin-timberlake-reportedly-avoids-britney-spears-after-explosive-doc",
+        "publisher_url": "https://www.geo.tv/latest/696543-justin-timberlake-reportedly-avoids-britney-spears-after-explosive-doc",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0c27860c3d20b5fe2e70e05",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:21:00+00:00",
+      "last_update": "2026-12-25T17:21:00+00:00",
+      "event": "Millie Bobby Brown gives peek into life with two kids in sweet Christmas video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "additions",
+        "bobby",
+        "brown",
+        "but",
+        "celebrated",
+        "christmas",
+        "family",
+        "fans",
+        "first",
+        "gives",
+        "giving",
+        "her",
+        "holiday",
+        "into",
+        "kids",
+        "life",
+        "little",
+        "magic",
+        "millie",
+        "new",
+        "peek",
+        "star",
+        "stranger",
+        "sweet",
+        "the",
+        "there",
+        "things",
+        "this",
+        "tiny",
+        "twist",
+        "two",
+        "video",
+        "with"
+      ],
+      "source_excerpt": "Millie Bobby Brown gives peek into life with two kids in sweet Christmas video Millie Bobby Brown is giving fans a little holiday magic, but this Christmas, there's a new twist: two tiny additions to the family! The Stranger Things star celebrated her first Christmas as a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696532-millie-bobby-brown-gives-peek-into-life-with-two-kids-in-sweet-christmas-video",
+          "published_at": "2026-12-25T17:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696532-millie-bobby-brown-gives-peek-into-life-with-two-kids-in-sweet-christmas-video",
+        "publisher_url": "https://www.geo.tv/latest/696532-millie-bobby-brown-gives-peek-into-life-with-two-kids-in-sweet-christmas-video",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "faa6e90c0ac7a373d7c80447",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:05:00+00:00",
+      "last_update": "2026-12-25T17:05:00+00:00",
+      "event": "China's all-electric passenger plane completes first piloted flight: When will it enter service?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aircraft",
+        "all",
+        "china",
+        "commercial",
+        "completed",
+        "completes",
+        "designed",
+        "developed",
+        "distance",
+        "domestically",
+        "electric",
+        "enter",
+        "first",
+        "flight",
+        "flights",
+        "has",
+        "its",
+        "operate",
+        "passenger",
+        "piloted",
+        "plane",
+        "service",
+        "short",
+        "successfully",
+        "test",
+        "the",
+        "when",
+        "will",
+        "without"
+      ],
+      "source_excerpt": "China's all-electric passenger plane completes first piloted flight: When will it enter service? China has successfully completed the first piloted test flight of its domestically developed all-electric passenger aircraft, designed to operate short-distance commercial flights without...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696530-chinas-all-electric-passenger-plane-completes-first-piloted-flight-when-will-it-enter-service",
+          "published_at": "2026-12-25T17:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696530-chinas-all-electric-passenger-plane-completes-first-piloted-flight-when-will-it-enter-service",
+        "publisher_url": "https://www.geo.tv/latest/696530-chinas-all-electric-passenger-plane-completes-first-piloted-flight-when-will-it-enter-service",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "efc70aac0f16177a77456754",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:03:00+00:00",
+      "last_update": "2026-12-25T17:03:00+00:00",
+      "event": "King Charles, WIlliam, George, Louis unite for emotional tribute",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "25th",
+        "charles",
+        "chose",
+        "christmas",
+        "church",
+        "day",
+        "december",
+        "emotional",
+        "family",
+        "for",
+        "friday",
+        "front",
+        "gathered",
+        "george",
+        "king",
+        "louis",
+        "magadalene",
+        "mary",
+        "morning",
+        "new",
+        "put",
+        "royal",
+        "sandringham",
+        "service",
+        "the",
+        "they",
+        "tribute",
+        "unite",
+        "united",
+        "unveil",
+        "william"
+      ],
+      "source_excerpt": "King Charles, WIlliam, George, Louis unite for emotional tribute The royal family put on a united front on Christmas Day as they gathered for the morning's service at Sandringham's Church of St Mary Magadalene on Friday. The King chose December 25th to unveil a new...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696529-king-charles-william-george-louis-unite-for-emotional-tribute",
+          "published_at": "2026-12-25T17:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696529-king-charles-william-george-louis-unite-for-emotional-tribute",
+        "publisher_url": "https://www.geo.tv/latest/696529-king-charles-william-george-louis-unite-for-emotional-tribute",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9ce634a5294b624ecce82ea",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:01:00+00:00",
+      "last_update": "2026-12-25T17:01:00+00:00",
+      "event": "Influencer Poppy Jamie welcomes baby girl after fertility journey",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "among",
+        "and",
+        "baby",
+        "could",
+        "embracing",
+        "experience",
+        "fertility",
+        "finally",
+        "girl",
+        "given",
+        "had",
+        "has",
+        "influencer",
+        "instagram",
+        "jamie",
+        "journey",
+        "joy",
+        "lucky",
+        "media",
+        "more",
+        "motherhood",
+        "nothing",
+        "ones",
+        "poppy",
+        "revealed",
+        "she",
+        "social",
+        "special",
+        "star",
+        "taking",
+        "than",
+        "the",
+        "this",
+        "welcomes"
+      ],
+      "source_excerpt": "Influencer Poppy Jamie welcomes baby girl after fertility journey Nothing could be more special than embracing motherhood, and Poppy Jamie is finally among the lucky ones to experience this joy. Taking to Instagram, the TV and social media star, 36, has revealed she had given...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696525-p",
+          "published_at": "2026-12-25T17:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696525-p",
+        "publisher_url": "https://www.geo.tv/latest/696525-p",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2d4865371f9451743ce4d7f",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:50:50+00:00",
+      "last_update": "2026-12-25T18:50:50+00:00",
+      "event": "UK parking rules hit hard: Five minutes to decide, zero mercy for older kids",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "decide",
+        "five",
+        "for",
+        "hard",
+        "hit",
+        "kids",
+        "mercy",
+        "minutes",
+        "older",
+        "parking",
+        "rules",
+        "zero"
+      ],
+      "source_excerpt": "UK parking rules hit hard: Five minutes to decide, zero mercy for older kids",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/uk-parking-rules-hit-hard-five-minutes-to-decide-zero-mercy-for-older-kids",
+          "published_at": "2026-12-25T18:50:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/uk-parking-rules-hit-hard-five-minutes-to-decide-zero-mercy-for-older-kids",
+        "publisher_url": "https://arynews.tv/uk-parking-rules-hit-hard-five-minutes-to-decide-zero-mercy-for-older-kids",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2777cee7f6b334b954bf6b9e",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:42:09+00:00",
+      "last_update": "2026-12-25T18:42:09+00:00",
+      "event": "Green crayon chaos: Robert Downey Jr.’s Doom list fuels Secret Wars frenzy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chaos",
+        "crayon",
+        "doom",
+        "downey",
+        "frenzy",
+        "fuels",
+        "green",
+        "list",
+        "robert",
+        "secret",
+        "wars"
+      ],
+      "source_excerpt": "Green crayon chaos: Robert Downey Jr.’s Doom list fuels Secret Wars frenzy",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/green-crayon-chaos-robert-downey-jr-s-doom-list-fuels-secret-wars-frenzy",
+          "published_at": "2026-12-25T18:42:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/green-crayon-chaos-robert-downey-jr-s-doom-list-fuels-secret-wars-frenzy",
+        "publisher_url": "https://arynews.tv/green-crayon-chaos-robert-downey-jr-s-doom-list-fuels-secret-wars-frenzy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7aeccfb3db71697285268a2",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T18:23:27+00:00",
+      "last_update": "2026-12-25T18:23:27+00:00",
+      "event": "Hackers steal payment data in cyber incident at Italy’s Nexi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cyber",
+        "data",
+        "hackers",
+        "incident",
+        "italy",
+        "nexi",
+        "payment",
+        "steal"
+      ],
+      "source_excerpt": "Hackers steal payment data in cyber incident at Italy’s Nexi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hackers-steal-payment-data-in-cyber-incident-at-italys-nexi",
+          "published_at": "2026-12-25T18:23:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/hackers-steal-payment-data-in-cyber-incident-at-italys-nexi",
+        "publisher_url": "https://arynews.tv/hackers-steal-payment-data-in-cyber-incident-at-italys-nexi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1057185f08f24ca5fd9babee",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:12:50+00:00",
+      "last_update": "2026-12-25T17:12:50+00:00",
+      "event": "اسلام آباد میں مشرق وسطیٰ کے میڈیا نیٹ ورک کے رابطہ دفتر کے اجازت نامے غیر موثر قرار",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آباد",
+        "اجازت",
+        "اسلام",
+        "انویسٹمنٹ",
+        "ایک",
+        "بورڈ",
+        "دفتر",
+        "دیے۔",
+        "رابطہ",
+        "غیر",
+        "قرار",
+        "مشرق",
+        "موثر",
+        "میڈیا",
+        "میں",
+        "نامے",
+        "نیٹ",
+        "ورک",
+        "وسطیٰ"
+      ],
+      "source_excerpt": "بورڈ آف انویسٹمنٹ نے اسلام آباد میں مشرق وسطیٰ کے ایک میڈیا نیٹ ورک کے رابطہ دفتر کے اجازت نامے غیر موثر قرار دے دیے۔ نیٹ ورک کو...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645022",
+          "published_at": "2026-12-25T17:12:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645022",
+        "publisher_url": "https://jang.com.pk/news/1645022",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b6ecf5cbafda8c21405642d",
+      "remembered_at": "2026-12-25T19:00:42.866469+00:00",
+      "event_date": "2026-12-25T17:12:03+00:00",
+      "last_update": "2026-12-25T17:12:03+00:00",
+      "event": "وادی نیلم میں کیل سیری کے مقام پر 45 سیاح پھنس گئے",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آزاد",
+        "ریسکیو",
+        "سیاح",
+        "سیاحوں",
+        "سیری",
+        "لیا",
+        "مقام",
+        "میں",
+        "نیلم",
+        "وادی",
+        "پھنس",
+        "پھنسے",
+        "کشمیر",
+        "کیل",
+        "گئے",
+        "گیا۔"
+      ],
+      "source_excerpt": "آزاد کشمیر کی وادی نیلم میں کیل سیری کے مقام پر پھنسے 45 سیاحوں کو ریسکیو کر لیا گیا۔ وادی نیلم میں کیل سیری کے مقام پر پھنسے 45...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645020",
+          "published_at": "2026-12-25T17:12:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645020",
+        "publisher_url": "https://jang.com.pk/news/1645020",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-25T12:41:24.162880+00:00"
+  "updated_at": "2026-12-25T19:00:42.866469+00:00"
 }
