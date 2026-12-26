@@ -325630,7 +325630,1027 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78e3e70377fe452dcd6604d5",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T19:36:02+00:00",
+      "last_update": "2026-12-26T20:40:58+00:00",
+      "event": "BRI trade surges to 25.5tr yuan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "5tr",
+        "bri",
+        "express",
+        "surges",
+        "the",
+        "trade",
+        "tribune",
+        "yuan"
+      ],
+      "source_excerpt": "BRI trade surges to 25.5tr yuan The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFlhUEhPa2RGSktmOE1YZ3poN05VNndpaVp2dUtTTjIwaktRS2VRUUhWcGhTVDE0N3luSWM4cjFwc1JrRUNndjBuVGxscE9xT3FkQllFS185cEpRZEh0M2NBRXBMbTNqa3N6NFpZOU5QaERjQ0p0amk5QVg2eUJkMkFGSl9ISmE3ZmdGdGgwcW5yc1BFbk9jVUt0OVRMYTZISk5rX1R1MEpJcEI2eEY1eks0TmR5S1JLekJj?oc=5",
+          "published_at": "2026-12-26T19:36:02+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvYTVmUHkzQlJ3cy13V1dyMDRRaXlpSHh3TDJJenlXTTNOSnVmZU05b1RvQnI3SmF4NUE2eU5oTWNPZjBGWUxRNUtoRlpUcDJkUGFPM0V2LWZxOG80Nkg0bjNZbGd0OVJTX2VCNlB1Y1RMQ3JBbFHSAX5BVV95cUxOVFhndlhFRmxUZjUtclhVbEZiLWpjUVo5M1VIZnlnZXl6MF94V0tmdWFCLXJuOFBUM25NX2k0MU92QUtCeXpMZEFJNTlucDdqWkY3V3ZIYWFLUXFpUGFDREhncGVRNGhNbjlDUVhsRHhYTUpSNVVyLVNEdm51TFE?oc=5",
+          "published_at": "2026-12-26T20:40:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvYTVmUHkzQlJ3cy13V1dyMDRRaXlpSHh3TDJJenlXTTNOSnVmZU05b1RvQnI3SmF4NUE2eU5oTWNPZjBGWUxRNUtoRlpUcDJkUGFPM0V2LWZxOG80Nkg0bjNZbGd0OVJTX2VCNlB1Y1RMQ3JBbFHSAX5BVV95cUxOVFhndlhFRmxUZjUtclhVbEZiLWpjUVo5M1VIZnlnZXl6MF94V0tmdWFCLXJuOFBUM25NX2k0MU92QUtCeXpMZEFJNTlucDdqWkY3V3ZIYWFLUXFpUGFDREhncGVRNGhNbjlDUVhsRHhYTUpSNVVyLVNEdm51TFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ddfd90c6650a3a2cdb21cbf1",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T22:18:10+00:00",
+      "last_update": "2026-12-26T23:21:25+00:00",
+      "event": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "after",
+        "airport",
+        "airstrike",
+        "and",
+        "arabia",
+        "attack",
+        "attacks",
+        "bereaved",
+        "condemns",
+        "condolences",
+        "deadly",
+        "demand",
+        "expresses",
+        "families",
+        "from",
+        "halt",
+        "hitting",
+        "houthi",
+        "injured",
+        "international",
+        "islamabad",
+        "july",
+        "killed",
+        "near",
+        "prompts",
+        "region",
+        "reports",
+        "reuters",
+        "rises",
+        "riyadh",
+        "sanaa",
+        "saudi",
+        "seen",
+        "smoke",
+        "strike",
+        "that",
+        "the",
+        "two",
+        "wishes",
+        "yemen"
+      ],
+      "source_excerpt": "Smoke rises after reports of an airstrike hitting near the Sanaa International Airport, as seen from Sanaa, Yemen, July 13, 2026.— Reuters Islamabad condemns attack on Riyadh region that killed two and injured 24.Expresses condolences to bereaved families and wishes injured a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+          "published_at": "2026-12-26T22:18:10+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFJGeDd1UXd4WEswTnJKU1BwUWVCaWxYRXJrdjRBbWVCM25hQ0N2NG94MW9oU1pFN081YkF5OUVqRGNZek9Lckd6SXNYTEtIRTFvQW5McmZYdDQ3UDQ0YUJEbFk3VnIzYTRzQzJqMTlkVkY1bFl0NndIRTdYYWV2VkZ4TGlNd3l3UGJ1MXV5TUVOOEtVOFplaWx4MzEwZEpMaGZCQVpmaFBKR3ljQjk2UFRUUWs?oc=5",
+          "published_at": "2026-12-26T23:21:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+        "publisher_url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e8e6f888a0762b0fbac417bb",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T23:09:07+00:00",
+      "last_update": "2026-12-26T23:09:07+00:00",
+      "event": "Urban sprawl threatens Karachi sea turtles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "karachi",
+        "sea",
+        "sprawl",
+        "the",
+        "threatens",
+        "tribune",
+        "turtles",
+        "urban"
+      ],
+      "source_excerpt": "Urban sprawl threatens Karachi sea turtles The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdTJQYmZzTXhmYUVIV2hpQlFRbjMtSmRtNWptQi1EcTh2LXdWbjZxVnE4RVJoMTJMbXhLSXNHQUNDQ1BMSXNlSDc2X29YbHRJMHpMTE1WNldiWWZILWNaT0pwWXk2ZE50QTlCU1pkdjJRSUItRFdNYkRwZHNTRkJwMDVpQ0dlQdIBjgFBVV95cUxNRW9sZzJKOU1FY19fOUlBLTBBWVoxUENpTEprRWZCbWp4Y3Z2VW5rRjBuSkNWcEdzWXdYMWJpeG9KWjZUdlBqaVZ6eFh6M3NHalpoMVRsSWZPakZBWlR5WE5UVDNrVnQzVU5RZ29VVW5OUDJwRlFna0JjYjZRQkVpNkZTTEtqSUkyNlRLWVFn?oc=5",
+          "published_at": "2026-12-26T23:09:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdTJQYmZzTXhmYUVIV2hpQlFRbjMtSmRtNWptQi1EcTh2LXdWbjZxVnE4RVJoMTJMbXhLSXNHQUNDQ1BMSXNlSDc2X29YbHRJMHpMTE1WNldiWWZILWNaT0pwWXk2ZE50QTlCU1pkdjJRSUItRFdNYkRwZHNTRkJwMDVpQ0dlQdIBjgFBVV95cUxNRW9sZzJKOU1FY19fOUlBLTBBWVoxUENpTEprRWZCbWp4Y3Z2VW5rRjBuSkNWcEdzWXdYMWJpeG9KWjZUdlBqaVZ6eFh6M3NHalpoMVRsSWZPakZBWlR5WE5UVDNrVnQzVU5RZ29VVW5OUDJwRlFna0JjYjZRQkVpNkZTTEtqSUkyNlRLWVFn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8ed0d7aa509b3725dae40b6",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T22:13:48+00:00",
+      "last_update": "2026-12-26T22:13:48+00:00",
+      "event": "Gwyneth Paltrow's kids Apple and Moses share Christmas cookies with fans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "apple",
+        "christmas",
+        "cookies",
+        "fans",
+        "gwyneth",
+        "international",
+        "kids",
+        "moses",
+        "news",
+        "paltrow",
+        "share",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Gwyneth Paltrow's kids Apple and Moses share Christmas cookies with fans The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3l2X1VPV3FiXzJvdmlDamFfNmFDR3YwR3JqTzEweGliMjBIeFJRU01XSm5oZy1XVjFxVlNzcktmRW1fRG9oeXRoVVRHSXY1MjhrY1daaDhfNmRfOGVGUlNNdHpsSTFZZ2FSMlJKMlpUdUZKMWhxNW1kZHQ1WEMxMXJiS2ZLWlZWZVd6eUlacDhsQk1qZ3dpbHJmbjVIcUZvYkkxOVg2SEFrUV9kR09j0gGvAUFVX3lxTE0zeXZfVU9XcWJfMm92aUNqYV82YUNHdjBHcmpPMTB4aWIyMEh4UlFTTVdKbmhnLVdWMXFWU3NyS2ZFbV9Eb2h5dGhVVEdJdjUyOGtjV1poOF82ZF84ZUZSU010emxJMVlnYVIyUkoyWlR1RkoxaHE1bWRkdDVYQzExcmJLZktaVlZlV3p5SVpwOGxCTWpnd2lscmZuNUhxRm9iSTE5WDZIQWtRX2RHT2M?oc=5",
+          "published_at": "2026-12-26T22:13:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3l2X1VPV3FiXzJvdmlDamFfNmFDR3YwR3JqTzEweGliMjBIeFJRU01XSm5oZy1XVjFxVlNzcktmRW1fRG9oeXRoVVRHSXY1MjhrY1daaDhfNmRfOGVGUlNNdHpsSTFZZ2FSMlJKMlpUdUZKMWhxNW1kZHQ1WEMxMXJiS2ZLWlZWZVd6eUlacDhsQk1qZ3dpbHJmbjVIcUZvYkkxOVg2SEFrUV9kR09j0gGvAUFVX3lxTE0zeXZfVU9XcWJfMm92aUNqYV82YUNHdjBHcmpPMTB4aWIyMEh4UlFTTVdKbmhnLVdWMXFWU3NyS2ZFbV9Eb2h5dGhVVEdJdjUyOGtjV1poOF82ZF84ZUZSU010emxJMVlnYVIyUkoyWlR1RkoxaHE1bWRkdDVYQzExcmJLZktaVlZlV3p5SVpwOGxCTWpnd2lscmZuNUhxRm9iSTE5WDZIQWtRX2RHT2M?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f46c501ae4aba896b2922dc1",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T22:38:00+00:00",
+      "last_update": "2026-12-26T22:38:00+00:00",
+      "event": "Emma Watson faces 'Harry Potter' fans backlash over new Hermoine actress",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actress",
+        "and",
+        "arabella",
+        "backlash",
+        "contact",
+        "emma",
+        "faces",
+        "fans",
+        "from",
+        "getting",
+        "granger",
+        "harry",
+        "has",
+        "hermione",
+        "hermoine",
+        "new",
+        "nothing",
+        "over",
+        "potter",
+        "reportedly",
+        "some",
+        "stanton",
+        "story",
+        "the",
+        "this",
+        "time",
+        "unexpected",
+        "watson",
+        "with",
+        "yet"
+      ],
+      "source_excerpt": "Emma Watson faces 'Harry Potter' fans backlash over new Hermoine actress Emma Watson is getting some unexpected backlash from Harry Potter fans, and this time it has nothing to do with Hermione Granger's story. The actress has reportedly yet to contact Arabella Stanton, the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696660-emma-watson-faces-harry-potter-fans-backlash-over-new-hermoine-actress",
+          "published_at": "2026-12-26T22:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696660-emma-watson-faces-harry-potter-fans-backlash-over-new-hermoine-actress",
+        "publisher_url": "https://www.geo.tv/latest/696660-emma-watson-faces-harry-potter-fans-backlash-over-new-hermoine-actress",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae3c72bcdb487fe6481533f3",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T21:46:34+00:00",
+      "last_update": "2026-12-26T21:46:34+00:00",
+      "event": "Revenues swell, still unsafe tracks remain a concern",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "concern",
+        "express",
+        "remain",
+        "revenues",
+        "still",
+        "swell",
+        "the",
+        "tracks",
+        "tribune",
+        "unsafe"
+      ],
+      "source_excerpt": "Revenues swell, still unsafe tracks remain a concern The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMW9LNk8yNmhsb1pBclVTMEJrR3RmQkYwQ0s5TnI5bGNBclRBQjd3SHNUV3pNdXZYVjJaemhrNFNlek8zbUhoTk1qU3d0MzNSSVVNZ2Y3V2lfRUZYWkI3X2V6UURsSnlCczZtQlF3SXlnek1YZEZVeF82R1l5bHdtUjNhWldfR0JXWXNoM0kwUy1vd9IBmgFBVV95cUxOYS16M3lsUTFZSng1VzBveXpwVkJZNm5NNno5c0NOS2lWcEVBV1VKekd4Tl9iQ1ZHS1o4R3BRRFJJUktBV3JURFZGWjFucEtKRDBhUVVBWlVmS0lYd1Vvc3Q1OGdGWnphYVk4UVFnazhzeXdYcmpqVjFYY2h2cV9LM0RtYVViRC1ybFBRc3Y4YXVrM3ZwSzA3ZVh3?oc=5",
+          "published_at": "2026-12-26T21:46:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMW9LNk8yNmhsb1pBclVTMEJrR3RmQkYwQ0s5TnI5bGNBclRBQjd3SHNUV3pNdXZYVjJaemhrNFNlek8zbUhoTk1qU3d0MzNSSVVNZ2Y3V2lfRUZYWkI3X2V6UURsSnlCczZtQlF3SXlnek1YZEZVeF82R1l5bHdtUjNhWldfR0JXWXNoM0kwUy1vd9IBmgFBVV95cUxOYS16M3lsUTFZSng1VzBveXpwVkJZNm5NNno5c0NOS2lWcEVBV1VKekd4Tl9iQ1ZHS1o4R3BRRFJJUktBV3JURFZGWjFucEtKRDBhUVVBWlVmS0lYd1Vvc3Q1OGdGWnphYVk4UVFnazhzeXdYcmpqVjFYY2h2cV9LM0RtYVViRC1ybFBRc3Y4YXVrM3ZwSzA3ZVh3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e1c515eecf54b55831b2d44b",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T22:54:19+00:00",
+      "last_update": "2026-12-26T22:54:19+00:00",
+      "event": "$565.7b needed to meet climate targets by 2035",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2035",
+        "565",
+        "climate",
+        "express",
+        "meet",
+        "needed",
+        "targets",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "$565.7b needed to meet climate targets by 2035 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXU5aml2b3JreFZZamZRQnFncXZ2RTk0Rk5YTTlPMHVCWEZENFpLVnRuUFhYal9XVHVBYmFxUTNnRE0ybU5sYU45VlhlaFprRVR0dUFWRlE1SWVKWTlUdFRINDl5TzNfdE13dFd5bTNJZnRkcllmcnBxUngzcVlLeUxHekNmTmt60gGQAUFVX3lxTFB2NHdUU3VEdkNpS1pOZ2Q1d2w4YmJNZ1h2ZkVkNVZRMHlOT1dGMjE2SkxWT1lKaW44TjlqRWVIM1ZkRThnb0wtT09VeDFoYkE4RjBXZmRtVEItZFIyRmoyOVpFS3IzTUVpang1T1JJZF85R3dkYk5Sc2Q3RkdNM2xsZG8ycWY5TjVHUnFueEtQZA?oc=5",
+          "published_at": "2026-12-26T22:54:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXU5aml2b3JreFZZamZRQnFncXZ2RTk0Rk5YTTlPMHVCWEZENFpLVnRuUFhYal9XVHVBYmFxUTNnRE0ybU5sYU45VlhlaFprRVR0dUFWRlE1SWVKWTlUdFRINDl5TzNfdE13dFd5bTNJZnRkcllmcnBxUngzcVlLeUxHekNmTmt60gGQAUFVX3lxTFB2NHdUU3VEdkNpS1pOZ2Q1d2w4YmJNZ1h2ZkVkNVZRMHlOT1dGMjE2SkxWT1lKaW44TjlqRWVIM1ZkRThnb0wtT09VeDFoYkE4RjBXZmRtVEItZFIyRmoyOVpFS3IzTUVpang1T1JJZF85R3dkYk5Sc2Q3RkdNM2xsZG8ycWY5TjVHUnFueEtQZA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56536e412f8991d14813ea69",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T23:14:47+00:00",
+      "last_update": "2026-12-26T23:14:47+00:00",
+      "event": "Govt plans wheat imports amid protest",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "express",
+        "govt",
+        "imports",
+        "plans",
+        "protest",
+        "the",
+        "tribune",
+        "wheat"
+      ],
+      "source_excerpt": "Govt plans wheat imports amid protest The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5va1ZGcVZkWmFYTS16ODkzQVJvcDZtWmp4SHZmTWxwRWZzcGtTNkY0d1VlVXkwQ1h4Y1Nub3AwSldCV2tGeV91TFhBRDg3bUJTXzcxMnlyWDdLR0MtM25BM2I4NjZHRUZndHJ1ZWZvOTNnVTlZQUFhQmd3clFJdHPSAYcBQVVfeXFMTzN3WjFPSTVfZVB3X1NzeGMwVTVQdDg2SWlMZzJ2VWxzVEl0UE5BdE5SVTIyS2lTV2JkdnQxVUpSLWZWOGE5a1BvazlTazgya0trNTh6RTVSWFpJWGVteDltQkdRVmk3YjVzYnZnWGRFQkJTU09GYzZxeFV6WW1ydld4Y3ROMFRZ?oc=5",
+          "published_at": "2026-12-26T23:14:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5va1ZGcVZkWmFYTS16ODkzQVJvcDZtWmp4SHZmTWxwRWZzcGtTNkY0d1VlVXkwQ1h4Y1Nub3AwSldCV2tGeV91TFhBRDg3bUJTXzcxMnlyWDdLR0MtM25BM2I4NjZHRUZndHJ1ZWZvOTNnVTlZQUFhQmd3clFJdHPSAYcBQVVfeXFMTzN3WjFPSTVfZVB3X1NzeGMwVTVQdDg2SWlMZzJ2VWxzVEl0UE5BdE5SVTIyS2lTV2JkdnQxVUpSLWZWOGE5a1BvazlTazgya0trNTh6RTVSWFpJWGVteDltQkdRVmk3YjVzYnZnWGRFQkJTU09GYzZxeFV6WW1ydld4Y3ROMFRZ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "926c3faa81f5facb353fe88a",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T22:52:30+00:00",
+      "last_update": "2026-12-26T22:52:30+00:00",
+      "event": "PM lauds Benazir's invaluable services for democracy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "benazir",
+        "democracy",
+        "express",
+        "for",
+        "invaluable",
+        "lauds",
+        "services",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM lauds Benazir's invaluable services for democracy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVpEam9FUDlJUmIyU05sdDBfOC1NOEdvM2Z1SEUwc3pNajhpZUtLbFBsZEMxYTJaZF8xRm5SNzdNdjRscWZlOEFSVDh1dUhGQ190Nkk1ZHdSRjRFLVFPWmExS3QwTFFONnpsQkhJY0d4SjE4MUNXYzc5ZmZRTnowQ3o5Q1ZJNVlYcm05Ty1MZkd2d9IBmgFBVV95cUxQQ1NoZndqSlQyMXRxZ0lsRklrUnZqTk9uQl9Wazk5b0V5c3B3bE42X1Z2Sl9DWmxNZVE2Q2pNN2ItNEhuaXJ4ZldIMWRtci1odEtmbE8xRGkzUFZhWTdsNFdBRmUySHBrV1dZVWNUZHZOcFNtWi1tVDhhTFNLTXZEZzRCYjNROFEzNnY3bkVRVmNFTVc0dHBWb3hR?oc=5",
+          "published_at": "2026-12-26T22:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVpEam9FUDlJUmIyU05sdDBfOC1NOEdvM2Z1SEUwc3pNajhpZUtLbFBsZEMxYTJaZF8xRm5SNzdNdjRscWZlOEFSVDh1dUhGQ190Nkk1ZHdSRjRFLVFPWmExS3QwTFFONnpsQkhJY0d4SjE4MUNXYzc5ZmZRTnowQ3o5Q1ZJNVlYcm05Ty1MZkd2d9IBmgFBVV95cUxQQ1NoZndqSlQyMXRxZ0lsRklrUnZqTk9uQl9Wazk5b0V5c3B3bE42X1Z2Sl9DWmxNZVE2Q2pNN2ItNEhuaXJ4ZldIMWRtci1odEtmbE8xRGkzUFZhWTdsNFdBRmUySHBrV1dZVWNUZHZOcFNtWi1tVDhhTFNLTXZEZzRCYjNROFEzNnY3bkVRVmNFTVc0dHBWb3hR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d35aad676dc0f9c3ae9e2956",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T21:22:00+00:00",
+      "last_update": "2026-12-26T21:22:00+00:00",
+      "event": "Is their new beef brewing between Jennifer Lawrence, Kim Kardashian?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beef",
+        "between",
+        "brewing",
+        "geo",
+        "jennifer",
+        "kardashian",
+        "kim",
+        "lawrence",
+        "new",
+        "news",
+        "their"
+      ],
+      "source_excerpt": "Is their new beef brewing between Jennifer Lawrence, Kim Kardashian? Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUVqRHBiWk9RaXlsTWlzVkR0VmF0aTJlV0JubWxqR3ItN1JmUUhsSi1oaWFmcWFlWUcxcFFjR3B0cHA2d0FJanNINHMyVHVqM2F2QlV3NnZZMmJ5bTU1SjZaNVp3bWc3MmdLMFpLVDJZdW1xQzJlWkRnUDh4eHdDYXdxTXpGcjYzdnU2MlQyZ29oSG9vUGRqNVJQYzNVWHE5?oc=5",
+          "published_at": "2026-12-26T21:22:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696658-is-their-new-beef-brewing-between-jennifer-lawrence-kim-kardashian",
+          "published_at": "2026-12-26T21:22:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUVqRHBiWk9RaXlsTWlzVkR0VmF0aTJlV0JubWxqR3ItN1JmUUhsSi1oaWFmcWFlWUcxcFFjR3B0cHA2d0FJanNINHMyVHVqM2F2QlV3NnZZMmJ5bTU1SjZaNVp3bWc3MmdLMFpLVDJZdW1xQzJlWkRnUDh4eHdDYXdxTXpGcjYzdnU2MlQyZ29oSG9vUGRqNVJQYzNVWHE5?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "684c7474ce1b39e54611eda6",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T21:12:28+00:00",
+      "last_update": "2026-12-26T21:12:28+00:00",
+      "event": "بینظیر بھٹو کی زندگی جمہوریت اور آئین کی بالادستی سے عبارت تھی، مراد علی شاہ",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آئین",
+        "انہوں",
+        "اور",
+        "بالادستی",
+        "بھٹو",
+        "بینظیر",
+        "تھی،",
+        "جمہوریت",
+        "زندگی",
+        "سندھ",
+        "سید",
+        "شاہ",
+        "عبارت",
+        "علی",
+        "عوامی",
+        "فائل",
+        "فوٹووزیراعلیٰ",
+        "مراد",
+        "کہا"
+      ],
+      "source_excerpt": "فائل فوٹووزیراعلیٰ سندھ سید مراد علی شاہ نے کہا ہے کہ بینظیر بھٹو کی زندگی جمہوریت اور آئین کی بالادستی سے عبارت تھی، انہوں نے عوامی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645303",
+          "published_at": "2026-12-26T21:12:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645303",
+        "publisher_url": "https://jang.com.pk/news/1645303",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b14e0efa6b45301cd027ce8",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:59:37+00:00",
+      "last_update": "2026-12-26T20:59:37+00:00",
+      "event": "Entertainment News, Gossip, Fashion, Beauty, Celebrity Photos, Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beauty",
+        "celebrity",
+        "entertainment",
+        "fashion",
+        "gossip",
+        "jang",
+        "news",
+        "photos",
+        "videos"
+      ],
+      "source_excerpt": "Entertainment News, Gossip, Fashion, Beauty, Celebrity Photos, Videos Jang",
+      "sources": [
+        {
+          "name": "Jang",
+          "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1oM0VIalFaZFhGYVN0UlZPRDZjeDhmNE9NMU85V2cwNWhjX3A0YmdUV0VxZXZ1Sm5pRXc?oc=5",
+          "published_at": "2026-12-26T20:59:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang",
+        "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1oM0VIalFaZFhGYVN0UlZPRDZjeDhmNE9NMU85V2cwNWhjX3A0YmdUV0VxZXZ1Sm5pRXc?oc=5",
+        "publisher_url": "https://jang.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4141161e69a5304207e5690c",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:49:30+00:00",
+      "last_update": "2026-12-26T20:49:30+00:00",
+      "event": "PM shared no roadmap on new units in talks with Bilawal: Sherry Rehman",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "dunya",
+        "new",
+        "news",
+        "rehman",
+        "roadmap",
+        "shared",
+        "sherry",
+        "talks",
+        "units",
+        "with"
+      ],
+      "source_excerpt": "PM shared no roadmap on new units in talks with Bilawal: Sherry Rehman Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjBPb3VfSGJCaHNmTml4N3dKUXpQY2JwZ1JfbkRFQlJWTzE3M3lpZXN4NEFXcHZGQzcyMFpZOEVWQXZSbjZTU0FhaE5YMzBESDNjdGxBSHlYbjhtbHlYRFBjOGFQS0xTbktYdWVxRWZYZlJualFUNDl4UXVtZjVIeWpzNFBQTXU4UXprLVkzNUdmU0dNaEZOT29ESGdlSjBVakJEUzNrSE04cF8zdXfSAVZBVV95cUxNd1VjZl9obUptZ1BWdy1xbjA0U0dKVXM3eW5PTmRjbEQ5QXF2U0doS2g2MGFSZ3lTcnd4cFVwbzhSZXhRdVBqSkNmcDRYeVR3OTV2VC1Ydw?oc=5",
+          "published_at": "2026-12-26T20:49:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjBPb3VfSGJCaHNmTml4N3dKUXpQY2JwZ1JfbkRFQlJWTzE3M3lpZXN4NEFXcHZGQzcyMFpZOEVWQXZSbjZTU0FhaE5YMzBESDNjdGxBSHlYbjhtbHlYRFBjOGFQS0xTbktYdWVxRWZYZlJualFUNDl4UXVtZjVIeWpzNFBQTXU4UXprLVkzNUdmU0dNaEZOT29ESGdlSjBVakJEUzNrSE04cF8zdXfSAVZBVV95cUxNd1VjZl9obUptZ1BWdy1xbjA0U0dKVXM3eW5PTmRjbEQ5QXF2U0doS2g2MGFSZ3lTcnd4cFVwbzhSZXhRdVBqSkNmcDRYeVR3OTV2VC1Ydw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56446a065e34415afe14cded",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:25:53+00:00",
+      "last_update": "2026-12-26T20:25:53+00:00",
+      "event": "Preventing thalassemia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "preventing",
+        "thalassemia",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Preventing thalassemia The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZai01QmtaYnNKUWMyVXZoYlgwNFNhdHZFMWxWWHhFdkt1YktCMXhPZDQ3aFBoczhCYjhNTHp5cGpXd3d2X3IxNklUMWk5MDdLNWsycEdsMTVSdllDY0NGOG05cGNNckMwNXFBdw?oc=5",
+          "published_at": "2026-12-26T20:25:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZai01QmtaYnNKUWMyVXZoYlgwNFNhdHZFMWxWWHhFdkt1YktCMXhPZDQ3aFBoczhCYjhNTHp5cGpXd3d2X3IxNklUMWk5MDdLNWsycEdsMTVSdllDY0NGOG05cGNNckMwNXFBdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "42224399d5e982741ad1f8d0",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:25:53+00:00",
+      "last_update": "2026-12-26T20:25:53+00:00",
+      "event": "Unfair delays",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "delays",
+        "express",
+        "the",
+        "tribune",
+        "unfair"
+      ],
+      "source_excerpt": "Unfair delays The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kM3ZtMDZfM3hlMGh1UEtaUzF6ekJYU1o3QnlYb0QwM1dqakNrWjBvajRhUHBfdTBuTUd4S3FIMjRMVTBVNl9PX2RmOUxyRnlHZlEzR0Voc0lEQ3djMHVjdA?oc=5",
+          "published_at": "2026-12-26T20:25:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kM3ZtMDZfM3hlMGh1UEtaUzF6ekJYU1o3QnlYb0QwM1dqakNrWjBvajRhUHBfdTBuTUd4S3FIMjRMVTBVNl9PX2RmOUxyRnlHZlEzR0Voc0lEQ3djMHVjdA?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b4498a617b743f0050f12104",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:25:53+00:00",
+      "last_update": "2026-12-26T20:25:53+00:00",
+      "event": "Broken footpaths",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "broken",
+        "express",
+        "footpaths",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Broken footpaths The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DdFc0dXZON2k1ampDczBsYXFaenRKaHpfTEF3dy1xZlZMYUpUaDVfaFFOem9SZ203VldCbVNZd25lMUZuTkpIczZNU1VGZkJmUGJsMnFTVGZaYk5IVGlVUm5iVUM?oc=5",
+          "published_at": "2026-12-26T20:25:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DdFc0dXZON2k1ampDczBsYXFaenRKaHpfTEF3dy1xZlZMYUpUaDVfaFFOem9SZ203VldCbVNZd25lMUZuTkpIczZNU1VGZkJmUGJsMnFTVGZaYk5IVGlVUm5iVUM?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f79aba370da0cffc71605095",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:25:53+00:00",
+      "last_update": "2026-12-26T20:25:53+00:00",
+      "event": "Education without electricity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "education",
+        "electricity",
+        "express",
+        "the",
+        "tribune",
+        "without"
+      ],
+      "source_excerpt": "Education without electricity The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5udFJ1ZU04Q1Q2aUY5aFF3ZTVpanFzRHR3QXloaHZtY1Z4Xy1MQ1Z4QWwwRFZDOUN6eVZMaHdHNlBDNGU4UGlGVlFKZTJwUHI3THh5enBLQXE1c3pyYVBYTndoNXNpMC11eGI5ZWZPcGZBbTMtQmc?oc=5",
+          "published_at": "2026-12-26T20:25:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5udFJ1ZU04Q1Q2aUY5aFF3ZTVpanFzRHR3QXloaHZtY1Z4Xy1MQ1Z4QWwwRFZDOUN6eVZMaHdHNlBDNGU4UGlGVlFKZTJwUHI3THh5enBLQXE1c3pyYVBYTndoNXNpMC11eGI5ZWZPcGZBbTMtQmc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c60f6d750a974545737bcfb",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:15:00+00:00",
+      "last_update": "2026-12-26T20:15:00+00:00",
+      "event": "Campus drug menace",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "campus",
+        "drug",
+        "express",
+        "menace",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Campus drug menace The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sSFV1QlphRng1Mktad2VtUXk0QnZ3clpibndLd3huZWpvcFdpalVtZHN0cGswazZZTWZIaEpmamNrSHRKNjNIRmJzeGJzRGJnZzQ5UTBMZjFwRmVBYWpqSm5aSVZLZ9IBbkFVX3lxTFB4Qm9vRXJhQkZVM3BBSThPM0p1eTBab3Q3MmQwNWJfZjlkVDRPYUNhc2ttNmEwWlZQaTM4VjVvRHJJdUxGWGxrbGxaaW16RkRJOEo3UklpWU9rWnVCdG1weWtzTWtYQjhQRDVMbGFn?oc=5",
+          "published_at": "2026-12-26T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sSFV1QlphRng1Mktad2VtUXk0QnZ3clpibndLd3huZWpvcFdpalVtZHN0cGswazZZTWZIaEpmamNrSHRKNjNIRmJzeGJzRGJnZzQ5UTBMZjFwRmVBYWpqSm5aSVZLZ9IBbkFVX3lxTFB4Qm9vRXJhQkZVM3BBSThPM0p1eTBab3Q3MmQwNWJfZjlkVDRPYUNhc2ttNmEwWlZQaTM4VjVvRHJJdUxGWGxrbGxaaW16RkRJOEo3UklpWU9rWnVCdG1weWtzTWtYQjhQRDVMbGFn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3aa2f2ca8e6c9e833b4a939a",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:15:00+00:00",
+      "last_update": "2026-12-26T20:15:00+00:00",
+      "event": "Despite the imports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "despite",
+        "express",
+        "imports",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Despite the imports The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qa1R3ZjRNay1SQy1pd1BJQnJlUXpQN2JCVzQzakNrbHBBSVZMOUpoZW5aQi1UUWtBX3lHSTBuQkEyQWVwSV9VeDF5V3NLblhvUG1GODRaS3g2aS1jbDJaNmlDb3BRaWPSAW9BVV95cUxQWmdwM1ZjZTFVc25NV3lBa3FHZGpLaHNfMWkyWHpoSWdmZmV5WXp3UUhDTmJ1cUs1NWFWSWh1UW1DZEE0NndGcWxBdFdicVY2N2x3WGVtVDc4RTRrVmhTRWhUdkxTeDBCVWZBSWwwTGs?oc=5",
+          "published_at": "2026-12-26T20:15:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qa1R3ZjRNay1SQy1pd1BJQnJlUXpQN2JCVzQzakNrbHBBSVZMOUpoZW5aQi1UUWtBX3lHSTBuQkEyQWVwSV9VeDF5V3NLblhvUG1GODRaS3g2aS1jbDJaNmlDb3BRaWPSAW9BVV95cUxQWmdwM1ZjZTFVc25NV3lBa3FHZGpLaHNfMWkyWHpoSWdmZmV5WXp3UUhDTmJ1cUs1NWFWSWh1UW1DZEE0NndGcWxBdFdicVY2N2x3WGVtVDc4RTRrVmhTRWhUdkxTeDBCVWZBSWwwTGs?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "96f2aa9861cf77ebe6175cb9",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:12:37+00:00",
+      "last_update": "2026-12-26T20:12:37+00:00",
+      "event": "وزیر اعظم شہباز شریف کا شہید بینظیر بھٹو کی 19ویں برسی پر پیغام",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اعظم",
+        "اور",
+        "برسی",
+        "بھٹو",
+        "بینظیر",
+        "بیٹی",
+        "جمہوری",
+        "خدمات",
+        "خراجِ",
+        "دیتے",
+        "سیاسی،",
+        "شریف",
+        "شہباز",
+        "شہید",
+        "عوامی",
+        "قرار",
+        "محترمہ",
+        "ممتاز",
+        "وزیر",
+        "وزیراعظم",
+        "ویں",
+        "پاکستان",
+        "پیغام",
+        "ہوئے"
+      ],
+      "source_excerpt": "وزیراعظم شہباز شریف نے شہید محترمہ بینظیر بھٹو کو پاکستان کی ممتاز بیٹی قرار دیتے ہوئے ان کی سیاسی، عوامی اور جمہوری خدمات پر خراجِ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645300",
+          "published_at": "2026-12-26T20:12:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645300",
+        "publisher_url": "https://jang.com.pk/news/1645300",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "40e73c80a9580ae785e39c74",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T20:12:35+00:00",
+      "last_update": "2026-12-26T20:12:35+00:00",
+      "event": "بینظیر بھٹو کا وژن آج بھی زندہ ہے، صدر زرداری",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "انہیں",
+        "اور",
+        "آئین",
+        "آج",
+        "آصف",
+        "برسی",
+        "بھٹو",
+        "بھی",
+        "بینظیر",
+        "جمہوریت",
+        "خراج",
+        "زرداری",
+        "زندگی",
+        "زندہ",
+        "صدر",
+        "عقیدت",
+        "وژن",
+        "ویں",
+        "پیش",
+        "کرتے",
+        "کہا",
+        "ہوئے",
+        "ہے،"
+      ],
+      "source_excerpt": "صدر آصف زرداری نے بینظیر بھٹو کی 19ویں برسی پر انہیں خراج عقیدت پیش کرتے ہوئے کہا ہے کہ بینظیر بھٹو نے زندگی جمہوریت اور آئین کی...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645302",
+          "published_at": "2026-12-26T20:12:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645302",
+        "publisher_url": "https://jang.com.pk/news/1645302",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb301f282b56165e03f62dbe",
+      "remembered_at": "2026-12-26T23:24:11.549065+00:00",
+      "event_date": "2026-12-26T19:40:41+00:00",
+      "last_update": "2026-12-26T19:40:41+00:00",
+      "event": "20 rescued after iron bridge collapses in AJK's Neelum Valley",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ajk",
+        "bridge",
+        "collapses",
+        "express",
+        "iron",
+        "neelum",
+        "rescued",
+        "the",
+        "tribune",
+        "valley"
+      ],
+      "source_excerpt": "20 rescued after iron bridge collapses in AJK's Neelum Valley The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDB4TnBqcXIxVXFCRC13RW9xZkFFaUpjV21GR2Mza3hMUTk3cmJvcU9wZW5uY084UW1DREJ1RDFLNUtsMy1pZUZIbll0N3dIUWd2Tmpva2N1cUI1eUdqMGI2aklvRFo1aGZFUlJvSFNNTURyRTVsTUctcDRXRkp3WmF4emwwbTQxOWRWVmNlN1poQ0lYYUp6clJRS29kQdIBpgFBVV95cUxQNF8wazFTdlJKSnZDeFZKZXNlVnhLZnUzbi1ZYTluenNxd0NDWWVUcm9wTWF0cUtCN0VCY1VsOVZoaWJuTFlEbHFqOUJxQm14NnAzTDFadEZtNXAwTnFNY2h0NUxyVDRwd0pCSGpCb2RZcW5mSWdrd2U2MFZ2S2dqTWdFc1BYalNPUEpJUmxIQ3BRbEUzTHRVR1ItSHhWTXJ4c21DcUVR?oc=5",
+          "published_at": "2026-12-26T19:40:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDB4TnBqcXIxVXFCRC13RW9xZkFFaUpjV21GR2Mza3hMUTk3cmJvcU9wZW5uY084UW1DREJ1RDFLNUtsMy1pZUZIbll0N3dIUWd2Tmpva2N1cUI1eUdqMGI2aklvRFo1aGZFUlJvSFNNTURyRTVsTUctcDRXRkp3WmF4emwwbTQxOWRWVmNlN1poQ0lYYUp6clJRS29kQdIBpgFBVV95cUxQNF8wazFTdlJKSnZDeFZKZXNlVnhLZnUzbi1ZYTluenNxd0NDWWVUcm9wTWF0cUtCN0VCY1VsOVZoaWJuTFlEbHFqOUJxQm14NnAzTDFadEZtNXAwTnFNY2h0NUxyVDRwd0pCSGpCb2RZcW5mSWdrd2U2MFZ2S2dqTWdFc1BYalNPUEpJUmxIQ3BRbEUzTHRVR1ItSHhWTXJ4c21DcUVR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-26T19:56:38.341702+00:00"
+  "updated_at": "2026-12-26T23:24:11.549065+00:00"
 }

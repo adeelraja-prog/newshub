@@ -1,15 +1,14 @@
-# News Hub report - Sun 27 Dec, 12:56 AM PKT
+# News Hub report - Sun 27 Dec, 04:24 AM PKT
 
 ## Collection
-- New items this run: 126 | items in rolling pool: 274
-- Unique story clusters: 246 (duplicates merged: 28)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 0
-- Items per outlet: Geo News 21, Engadget 16, Pakistan Today 15, The News International 10, ARY News 9, Al Jazeera 8, samaa tv 6, ProPakistani 6, Dawn Latest 5, Dawn 4, Jang Urdu 4, BBC World 4
+- New items this run: 62 | items in rolling pool: 211
+- Unique story clusters: 190 (duplicates merged: 21)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 2
+- Items per outlet: The Express Tribune 14, Al Jazeera 9, Engadget 9, Pakistan Today 6, Geo News 5, Jang Urdu 3, TechCrunch 2, BBC World 2, Jang 1, The News International 1, Dunya News 1, Breakingthenews.net 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDEELI KA ASAL HAAL | ADEEL RAJA | https://www.youtube.com/watch?v=DU-MVhGo1RY
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,116 +24,21 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: ARY News | HTTP/status=200 | entries=75 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=78 | malformed=True
+- ATTENTION: Express Urdu | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and strands citizens  [NORMAL]
-- Poster: گلگت بلتستان میں شدید برفباری، ہنگامی صورتحال نافذ / GB declares emergency as heavy snow blocks roads | category disaster
-- Alternative headline: Six feet of snow strands upper areas of GB, forcing emergency measures
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded
-- Supporting coverage: Dawn Pakistan
-- Keywords: snowfall, Gilgit Baltistan, emergency, Astore, roads, stranded | hashtags: #GilgitBaltistan #Snowfall #Emergency #Weather #Pakistan
-- Scheduled: Sun 27 Dec, 12:56 AM PKT
-- Caption:
-```
-Unprecedented heavy snowfall has brought life to a standstill across Gilgit-Baltistan, leaving travelers stranded and cutting off road links.
-
-Unprecedented heavy snowfall across Gilgit-Baltistan has blocked roads, disrupted power supplies, and left residents stranded in multiple upper areas. The GB government has ordered emergency measures, while the Health Department declared an emergency in government hospitals across the Astore district following a high-level meeting chaired by Chief Secretary Arshad Majeed.
-
-گلگت بلتستان میں شدید برفباری کی وجہ سے نظامِ زندگی معطل ہو گیا ہے، سڑکیں بند ہیں اور بجلی کا نظام درہم برہم ہو چکا ہے۔ جی بی حکومت نے ہنگامی اقدامات کا حکم دیتے ہوئے استور کے سرکاری اسپتالوں میں ایمرجنسی نافذ کر دی ہے۔
-
-First reported by Dawn Pakistan.
-
-#GilgitBaltistan #Snowfall #Emergency #Weather #Pakistan
-```
-
-### China’s lab-grown diamond boom and fading demand squeeze global luxury industry  [NORMAL]
-- Poster: چین میں لیب میں تیار ہیرے عام، عالمی مارکیٹ کو دھچکا / China's lab-grown diamond boom squeezes global trade | category economy
-- Alternative headline: Cheap lab-grown diamonds from China threaten natural gemstone market
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2
-- Supporting coverage: ARY News
-- Keywords: lab-grown diamonds, China, luxury industry, natural diamonds, manufacturing, economy | hashtags: #Diamonds #China #GlobalEconomy #MarketTrends #Business
-- Scheduled: Sun 27 Dec, 01:06 AM PKT
-- Caption:
-```
-China's massive manufacturing capacity is upending the global diamond industry by producing cheap lab-grown stones as local buyers turn away from natural gems.
-
-China's booming production of synthetic diamonds and shifting consumer preferences away from natural stones are squeezing the global luxury diamond industry. Lab-grown diamonds now sell at a steep discount compared to natural gemstones, mirroring how Chinese manufacturing previously disrupted global markets for electric vehicles and solar panels.
-
-چین میں لیب میں تیار کردہ ہیروں کی پیداوار میں اضافے اور قدرتی ہیروں سے صارفین کی بے رخی نے عالمی لکژری مارکیٹ کو مشکلات سے دوچار کر دیا ہے۔ یہ مصنوعی ہیرے اب انتہائی کم قیمت پر فروخت ہو رہے ہیں۔
-
-First reported by ARY News.
-
-#Diamonds #China #GlobalEconomy #MarketTrends #Business
-```
-
-### Iran’s nuclear policy remains unchanged, asserts Foreign Minister Araghchi  [NORMAL]
-- Poster: ایران کی جوہری پالیسی میں کوئی تبدیلی نہیں آئی: وزیر خارجہ عراقچی / Iran says nuclear policy remains unchanged: Araghchi | category world
-- Alternative headline: FM Araghchi states Tehran's nuclear policy has not shifted
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQbE8xVDlLd2d6RUlUYVk3dHNHZ3hfTXNZdmhwaFR5SjFDVDQtUDZKbWlGQzZiSnNHOXdOQ3ZyM0NiR0dRY25ET1o5Z3l0OXhaSGVxXzFlSjRxMlF4VEt2LVB3QVNDRlpxU0FRSFBUa2h1dzl6VUlqUkJvQXJCenMtNEt0Rk1DSGZTR0x4SWZ3WUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQbE8xVDlLd2d6RUlUYVk3dHNHZ3hfTXNZdmhwaFR5SjFDVDQtUDZKbWlGQzZiSnNHOXdOQ3ZyM0NiR0dRY25ET1o5Z3l0OXhaSGVxXzFlSjRxMlF4VEt2LVB3QVNDRlpxU0FRSFBUa2h1dzl6VUlqUkJvQXJCenMtNEt0Rk1DSGZTR0x4SWZ3WUE?oc=5
-- Supporting coverage: Dawn, samaa tv
-- Keywords: nuclear policy, Iran, Abbas Araghchi, foreign minister, diplomacy | hashtags: #Iran #NuclearPolicy #ForeignPolicy #MiddleEast #Diplomacy
-- Scheduled: Sun 27 Dec, 01:16 AM PKT
-- Caption:
-```
-Iranian Foreign Minister Abbas Araghchi has firmly stated that Tehran's official nuclear policy remains completely unchanged.
-
-Iranian Foreign Minister Araghchi has publicly stated that Tehran's nuclear policy has not undergone any changes. The statement comes amid ongoing international discussions and regional tensions concerning Iran's nuclear program and diplomatic stances.
-
-ایرانی وزیر خارجہ عباس عراقچی نے واضح کیا ہے کہ تہران کی جوہری پالیسی میں کوئی تبدیلی نہیں آئی ہے۔ یہ بیان خطے میں جاری کشیدگی اور بین الاقوامی مذاکرات کے تناظر میں سامنے آیا ہے۔
-
-First reported by Dawn.
-
-#Iran #NuclearPolicy #ForeignPolicy #MiddleEast #Diplomacy
-```
-
-### Ending 'neither war nor peace' stalemate is a top priority for Iran, says Ghalibaf  [NORMAL]
-- Poster: جنگ نہ امن کی کیفیت کا خاتمہ ایران کی ترجیح ہے: قالیباف / Ending war-peace stalemate is Iran's priority: Ghalibaf | category world
-- Alternative headline: Ghalibaf urges urgent end to Iran's 'neither war nor peace' situation
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxQX21qbTktODNRaDY2NEtvMXFrQ0J1YU9ZSWQwNTdxNmxkWnFCcXJ3V3FKSFBnbnJqUGFMRG10QUlHM2EzMW5yTnRIZG5PVFRBMWhsSl8yeVZncG9nRUtvZ29RUk9BaXVRZjd5NjkxRC1melo5a3lsM21TM3k3N09ESnVuVHhnZC1EVEV3aWNYUk9RVy1POGlfYk4tX251U0t6N3ZyVGJYZEI1bjY4UFBsczNndlVHTFk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxQX21qbTktODNRaDY2NEtvMXFrQ0J1YU9ZSWQwNTdxNmxkWnFCcXJ3V3FKSFBnbnJqUGFMRG10QUlHM2EzMW5yTnRIZG5PVFRBMWhsSl8yeVZncG9nRUtvZ29RUk9BaXVRZjd5NjkxRC1melo5a3lsM21TM3k3N09ESnVuVHhnZC1EVEV3aWNYUk9RVy1POGlfYk4tX251U0t6N3ZyVGJYZEI1bjY4UFBsczNndlVHTFk?oc=5
-- Supporting coverage: Dawn, samaa tv
-- Keywords: Ghalibaf, Iran, war and peace, stale mate, priorities | hashtags: #Iran #Ghalibaf #Geopolitics #MiddleEast #ForeignAffairs
-- Scheduled: Sun 27 Dec, 01:26 AM PKT
-- Caption:
-```
-Iranian parliament speaker Ghalibaf has emphasized that resolving the prolonged stalemate is among the nation's most urgent priorities.
-
-Iranian parliament speaker Ghalibaf has stated that ending the persistent 'neither war nor peace' situation is among Iran's top strategic priorities. The remarks underscore Tehran's focus on shifting the current geopolitical stalemate through enhanced deterrence and diplomatic posture.
-
-ایرانی پارلیمنٹ کے اسپیکر قالیباف نے کہا ہے کہ 'نہ جنگ نہ امن' کی کیفیت کا خاتمہ ایران کی اولین ترجیحات میں شامل ہے۔ انہوں نے اس تعطل کو جلد ختم کرنے کی ضرورت پر زور دیا ہے۔
-
-First reported by Dawn.
-
-#Iran #Ghalibaf #Geopolitics #MiddleEast #ForeignAffairs
-```
-
 - Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 3
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -305,24 +209,29 @@ First reported by Dawn.
 - [queued] promo | [YouTube] LAHORE TRAVEL NIGHTMARE! MOTORWAY CHAOS & MARYAM NAWAZ’S SPE | Sat 26 Dec, 02:48 PM PKT
 - [published] normal | PTI Demands Restoration of Elected KP Government and Release of Detain | Sat 26 Dec, 08:56 PM PKT
 - [published] normal | Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel  | Sat 26 Dec, 09:06 PM PKT
-- [queued] normal | Karachi Did Not Record Freezing Temperatures, PMD Clarifies Technical  | Sat 26 Dec, 09:16 PM PKT
-- [queued] normal | Pakistan Post Issues 15 Commemorative Stamps for Quaid-e-Azam's 150th  | Sat 26 Dec, 09:26 PM PKT
-- [queued] normal | Seven Killed and 60 Wounded in Houthi Drone Strike on School in Yemen' | Sat 26 Dec, 09:36 PM PKT
-- [queued] normal | Pakistan Sees Decline in Non-Performing Loans, According to ADB Report | Sat 26 Dec, 09:46 PM PKT
 - [queued] promo | [YouTube] ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDE | Sun 27 Dec, 12:56 AM PKT
-- [queued] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
+- [published] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
 - [queued] normal | China’s lab-grown diamond boom and fading demand squeeze global luxury | Sun 27 Dec, 01:06 AM PKT
 - [queued] normal | Iran’s nuclear policy remains unchanged, asserts Foreign Minister Arag | Sun 27 Dec, 01:16 AM PKT
 - [queued] normal | Ending 'neither war nor peace' stalemate is a top priority for Iran, s | Sun 27 Dec, 01:26 AM PKT
 
 ## Publishing this run
-- Published 'Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel Ever'.
+- Published 'Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and strands citizens'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 7684 | output tokens: 3382
-- Errors: 2
+- Calls: 4 | prompt tokens: 7983 | output tokens: 3476
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 124 column 7 (char 5517)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message"
