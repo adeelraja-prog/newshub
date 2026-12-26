@@ -322698,7 +322698,1346 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b29e4346443548f5480e4b33",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:07:29+00:00",
+      "last_update": "2026-12-26T15:07:29+00:00",
+      "event": "Karachi did not record freezing temperature, PMD clarifies after 'technical glitch'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "4pm",
+        "added",
+        "after",
+        "celsius",
+        "clarified",
+        "clarifies",
+        "day",
+        "degrees",
+        "department",
+        "did",
+        "displayed",
+        "due",
+        "earlier",
+        "freezing",
+        "glitch",
+        "had",
+        "its",
+        "karachi",
+        "last",
+        "met",
+        "meteorological",
+        "minimum",
+        "night",
+        "not",
+        "office",
+        "pakistan",
+        "pmd",
+        "post",
+        "record",
+        "recorded",
+        "said",
+        "saturday",
+        "technical",
+        "temperature",
+        "that",
+        "the",
+        "was",
+        "website"
+      ],
+      "source_excerpt": "The Pakistan Meteorological Department (PMD) on Saturday clarified that the minimum temperature recorded in Karachi last night was 11 degrees Celsius, not 0°C. In a post on X at 4pm, the PMD said that due to a technical glitch, its website had displayed 0°C earlier in the day. The Met Office added t",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+          "published_at": "2026-12-26T15:07:29+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWVFbjZ0MWl0MzNvb2x1dGpwLUl1QkRxN0ZjSmRqcEJSOENUS2IyQmlYVWp5LWhwR0hkaHpuQUFtMXhvRHpMNEVRTERWYTdSSWRZXzBaSnlwREh0cEpfWEUxNDd2a1JzY1pTWEoxNm1Yc2lCRHlzTWtNeXgzM0NhcjhVQTYwWnZUUlpLYkIwRS1QR21uVlozX1BTdGVaRVRaUGlhRGxuZm1CZ0dXQjVtNV95ekU?oc=5",
+          "published_at": "2026-12-26T15:07:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+        "publisher_url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2489675656c67b4fa929b2be",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T13:29:18+00:00",
+      "last_update": "2026-12-26T15:13:31+00:00",
+      "event": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "killed",
+        "medical",
+        "say",
+        "school",
+        "seven",
+        "sources",
+        "strike",
+        "taiz",
+        "yemen"
+      ],
+      "source_excerpt": "Seven killed in strike on school in Yemen’s Taiz, medical sources say Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdSTXc2N3d4RHllRUJKNDFweEtEUEZVek1OOWhXTVRRY24zS1V4SDVxUzlBdG9XRmR3MmU2cU1JaWgyMS1pYXh1WkdPZThybzhra2tpREIyLTI1TXl2RDNocmpJRjdyMmh5RTl1Y29jQ0tVb2NsMi15YnNnMF8wZmxieklCeTE0U0hQekFTZURfVkJhMmRxbVl1V3FNbldXcFJF?oc=5",
+          "published_at": "2026-12-26T13:29:18+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696606-seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-says-govt",
+          "published_at": "2026-12-26T14:53:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+          "published_at": "2026-12-26T15:13:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdSTXc2N3d4RHllRUJKNDFweEtEUEZVek1OOWhXTVRRY24zS1V4SDVxUzlBdG9XRmR3MmU2cU1JaWgyMS1pYXh1WkdPZThybzhra2tpREIyLTI1TXl2RDNocmpJRjdyMmh5RTl1Y29jQ0tVb2NsMi15YnNnMF8wZmxieklCeTE0U0hQekFTZURfVkJhMmRxbVl1V3FNbldXcFJF?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a1e36b39e1512641523c985f",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T13:18:07+00:00",
+      "last_update": "2026-12-26T13:18:07+00:00",
+      "event": "Pakistan sees decline in non-performing loans: ADB report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "2026",
+        "85pc",
+        "according",
+        "adb",
+        "asia",
+        "asian",
+        "ban",
+        "bank",
+        "cent",
+        "december",
+        "decline",
+        "declined",
+        "development",
+        "early",
+        "from",
+        "how",
+        "illustrate",
+        "islamabad",
+        "loan",
+        "loans",
+        "non",
+        "nonperforming",
+        "npl",
+        "pakistan",
+        "per",
+        "performing",
+        "published",
+        "records",
+        "report",
+        "sees",
+        "stock",
+        "supervisory",
+        "the",
+        "watch"
+      ],
+      "source_excerpt": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early December, Pakistan’s supervisory records illustrate how a ban",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
+          "published_at": "2026-12-26T13:18:07+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ21OcEw0RnBBN2lRelJ4M3c4azBOZnlELVdsVXR6NzhtdzBaWnZWRFMxOEo1ckpkcllmdmRuUEJDRnFsVkRCbldsUHQ5TjJCcUdjTDhGMGVjRW5jM1F0am9KT2tWWnd5TXg0RzdJaXFLb21pWXN6MEhqMl93VjVFM0g3bk5QUWt2OU9fY21HQWhBSjN4aC1SSWI2blJrbldQ?oc=5",
+          "published_at": "2026-12-26T13:18:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
+        "publisher_url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d7dbc99e560f9cdee5327fd",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:42:33+00:00",
+      "last_update": "2026-12-26T14:42:33+00:00",
+      "event": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "citing",
+        "cuba",
+        "dawn",
+        "flights",
+        "florida",
+        "nearby",
+        "off",
+        "operations",
+        "rerouted",
+        "south",
+        "special",
+        "spotted",
+        "warship"
+      ],
+      "source_excerpt": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XQ2hqSnp5ZDJRUHFkM1F3TmdQZmZXRW5sbVlOeFF1azJDQ0o3UEZkNjJtTG5wbFpNYzFxUS0zMzBKNHNVcF91Yw?oc=5",
+          "published_at": "2026-12-26T14:42:33+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-flights-to-nearby-south-florida-rerouted-citing-special-operations",
+          "published_at": "2026-12-26T14:42:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XQ2hqSnp5ZDJRUHFkM1F3TmdQZmZXRW5sbVlOeFF1azJDQ0o3UEZkNjJtTG5wbFpNYzFxUS0zMzBKNHNVcF91Yw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2825d133730965eebdf4ac2",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:00:45+00:00",
+      "last_update": "2026-12-26T15:00:45+00:00",
+      "event": "Police identify 20 more suspects in Islamia College Peshawar disturbance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "college",
+        "disturbance",
+        "identify",
+        "islamia",
+        "more",
+        "peshawar",
+        "police",
+        "samaa",
+        "suspects"
+      ],
+      "source_excerpt": "Police identify 20 more suspects in Islamia College Peshawar disturbance samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVF85RTJ1eFRMejhheVRsVThRT1Nfd3NUTlVKTXNMeDRQaFlZZWxtX0paOFVXYjkyTzhRcHpsRjRyNHV2UDZyWkplc3c4TnVQRlMxRVUxOWpMbG8zS1dVX09NR3dPZ2M2X0FUcF9XOHlVT29KdW5Cb1JidzRpQTQ5TG80czZhMnNCdElIQUpNOXBRYXdfVWZOUHIxb2dLODJoTmJjS0hqMA?oc=5",
+          "published_at": "2026-12-26T15:00:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVF85RTJ1eFRMejhheVRsVThRT1Nfd3NUTlVKTXNMeDRQaFlZZWxtX0paOFVXYjkyTzhRcHpsRjRyNHV2UDZyWkplc3c4TnVQRlMxRVUxOWpMbG8zS1dVX09NR3dPZ2M2X0FUcF9XOHlVT29KdW5Cb1JidzRpQTQ5TG80czZhMnNCdElIQUpNOXBRYXdfVWZOUHIxb2dLODJoTmJjS0hqMA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa8f0ab1c07ceb161192ccc9",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:36:01+00:00",
+      "last_update": "2026-12-26T14:36:01+00:00",
+      "event": "Editorial: How Punjab can ensure its considerable spending on smog control delivers results",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "considerable",
+        "control",
+        "delivers",
+        "editorial",
+        "ensure",
+        "how",
+        "its",
+        "punjab",
+        "results",
+        "smog",
+        "spending"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053933/editorial-how-punjab-can-ensure-its-considerable-spending-on-smog-control-delivers-results",
+          "published_at": "2026-12-26T14:36:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053933/editorial-how-punjab-can-ensure-its-considerable-spending-on-smog-control-delivers-results",
+        "publisher_url": "https://www.dawn.com/news/2053933/editorial-how-punjab-can-ensure-its-considerable-spending-on-smog-control-delivers-results",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "583cd17c2fbfa38cb3803e4b",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:59:35+00:00",
+      "last_update": "2026-12-26T14:59:35+00:00",
+      "event": "Wheat prices surge in Lahore as flour shortage persists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "flour",
+        "lahore",
+        "persists",
+        "prices",
+        "shortage",
+        "surge",
+        "wheat"
+      ],
+      "source_excerpt": "Wheat prices surge in Lahore as flour shortage persists",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/wheat-prices-surge-in-lahore-as-flour-shortage-persists",
+          "published_at": "2026-12-26T14:59:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/wheat-prices-surge-in-lahore-as-flour-shortage-persists",
+        "publisher_url": "https://arynews.tv/wheat-prices-surge-in-lahore-as-flour-shortage-persists",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "28229ff063e26193a474c1f8",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:37:48+00:00",
+      "last_update": "2026-12-26T14:37:48+00:00",
+      "event": "Asif, Irfan power Pakistan into semis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asif",
+        "express",
+        "into",
+        "irfan",
+        "pakistan",
+        "power",
+        "semis",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Asif, Irfan power Pakistan into semis The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aWU9GVlJRSmk1TFZDS3ktaVJINUktVzZ6a2JSQzVUekxpX2J5b0FYdk5IN2pKNi0wa2dhdWdCZFo1a3p5eGxDZ0JDd3pXemwtX2Z5T1dzY3hrRVRGaDNqRktzbXhlVlBLcG9EREFwUVVXM0xPdGUyNFUwLWhzZ9IBhgFBVV95cUxNT3dmVUN5LU04MGtOLXQxcDJfaW9CUnVZVTA4OWhvYURNcEptM3ZFSmJGd1QteW5uMW50LWJMaEZmODBGYk9TR2JsNXVIc05sbVdZbzAzblJ4N0xUX3VleTVINFhZWEJuazA4R1ExdUFnS01RakdRWGdzWkpCbm9wYVpYaFQ2Zw?oc=5",
+          "published_at": "2026-12-26T14:37:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aWU9GVlJRSmk1TFZDS3ktaVJINUktVzZ6a2JSQzVUekxpX2J5b0FYdk5IN2pKNi0wa2dhdWdCZFo1a3p5eGxDZ0JDd3pXemwtX2Z5T1dzY3hrRVRGaDNqRktzbXhlVlBLcG9EREFwUVVXM0xPdGUyNFUwLWhzZ9IBhgFBVV95cUxNT3dmVUN5LU04MGtOLXQxcDJfaW9CUnVZVTA4OWhvYURNcEptM3ZFSmJGd1QteW5uMW50LWJMaEZmODBGYk9TR2JsNXVIc05sbVdZbzAzblJ4N0xUX3VleTVINFhZWEJuazA4R1ExdUFnS01RakdRWGdzWkpCbm9wYVpYaFQ2Zw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "37223773ee01db7da4be0ab2",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T13:52:30+00:00",
+      "last_update": "2026-12-26T13:52:30+00:00",
+      "event": "PTI demands restoration of elected K-P government, release of detained leaders, workers",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demands",
+        "detained",
+        "elected",
+        "express",
+        "government",
+        "leaders",
+        "pti",
+        "release",
+        "restoration",
+        "the",
+        "tribune",
+        "workers"
+      ],
+      "source_excerpt": "PTI demands restoration of elected K-P government, release of detained leaders, workers The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclBFMWx6R3lMa1k3TTNzeWdqSTl6NHA4LW90dTV4Zi1JRnNyaFNjM3diYkFBSVVqUl92Mjc3MlU4MUNSN0FQTFN5cUk0R0RlT2R5THBqUnNxYzJycThZZnM2NG5qSURnZHlXdmdyR18wYmFzLVpYNEVQdHRMZENOaG10bkRMSGFyZmVHWUMxb0stZ0todERHbElVX1NuU3JhREpGVEtiMzBXXzRsYTBCRFBuZUxiWklGcEVUSXdJTQ?oc=5",
+          "published_at": "2026-12-26T13:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclBFMWx6R3lMa1k3TTNzeWdqSTl6NHA4LW90dTV4Zi1JRnNyaFNjM3diYkFBSVVqUl92Mjc3MlU4MUNSN0FQTFN5cUk0R0RlT2R5THBqUnNxYzJycThZZnM2NG5qSURnZHlXdmdyR18wYmFzLVpYNEVQdHRMZENOaG10bkRMSGFyZmVHWUMxb0stZ0todERHbElVX1NuU3JhREpGVEtiMzBXXzRsYTBCRFBuZUxiWklGcEVUSXdJTQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7cf2f8c3f0304cb31db8c31c",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T13:14:51+00:00",
+      "last_update": "2026-12-26T13:14:51+00:00",
+      "event": "AI in Pakistan: Survey finds only 15% use chatbots",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chatbots",
+        "finds",
+        "only",
+        "pakistan",
+        "samaa",
+        "survey",
+        "use"
+      ],
+      "source_excerpt": "AI in Pakistan: Survey finds only 15% use chatbots samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalo1X05tanc5azZfNjJlZzZIT0JpMS1PLUktblpDZ3U5TXI0alVIY1l0QzRsRkRFMndRMjA4TjJiX2Ezb2tWX1VqNFY3eHAxaTBCYlJjc1hyaUZtZEh3M2ZJVWg1RHJtbzRfWWJPZTVoeERwbjR3d0JWRkdySkxibVhvdGhvZE0?oc=5",
+          "published_at": "2026-12-26T13:14:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalo1X05tanc5azZfNjJlZzZIT0JpMS1PLUktblpDZ3U5TXI0alVIY1l0QzRsRkRFMndRMjA4TjJiX2Ezb2tWX1VqNFY3eHAxaTBCYlJjc1hyaUZtZEh3M2ZJVWg1RHJtbzRfWWJPZTVoeERwbjR3d0JWRkdySkxibVhvdGhvZE0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f6935c82cd4588bc634dd2ac",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T12:44:34+00:00",
+      "last_update": "2026-12-26T12:44:34+00:00",
+      "event": "2026: Another forgettable year for Pakistan Test team",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "another",
+        "for",
+        "forgettable",
+        "pakistan",
+        "samaa",
+        "team",
+        "test",
+        "year"
+      ],
+      "source_excerpt": "2026: Another forgettable year for Pakistan Test team samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR29qWnMta1hFS2d1RzVxMjB4OFhxdXNfNUd5M21kdGJnNUpCRDZyRGJ6OXllNU1HTkFhTTJvMUNRNFBDM0lfTEI1OXh1N0F0dnJYQmxrbG1Sb3ZoVURHdGN2b05QU3dpWWFKNTZqd3hTQkZHaTJUVTBDWDk2NlZ0RWNETHNvV1ZZMG5Sd3pmTVU0U3dmc1JKcjg2Rk9RQmc?oc=5",
+          "published_at": "2026-12-26T12:44:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR29qWnMta1hFS2d1RzVxMjB4OFhxdXNfNUd5M21kdGJnNUpCRDZyRGJ6OXllNU1HTkFhTTJvMUNRNFBDM0lfTEI1OXh1N0F0dnJYQmxrbG1Sb3ZoVURHdGN2b05QU3dpWWFKNTZqd3hTQkZHaTJUVTBDWDk2NlZ0RWNETHNvV1ZZMG5Sd3pmTVU0U3dmc1JKcjg2Rk9RQmc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "def0b33aba9b5282fcefb905",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:34:00+00:00",
+      "last_update": "2026-12-26T15:34:00+00:00",
+      "event": "Khloe Kardashian gives special glimpse into Kardashian-Jenner Christmas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "geo",
+        "gives",
+        "glimpse",
+        "into",
+        "jenner",
+        "kardashian",
+        "khloe",
+        "news",
+        "special"
+      ],
+      "source_excerpt": "Khloe Kardashian gives special glimpse into Kardashian-Jenner Christmas Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUEtpM3AtWUNOQmVTamFHbTJ5bnN4MHg0T3N2UlNFRzJLQnk5UW5VbnFyWV9VM1ljR3pBT3BCWFY5bTBDcnkxU2xlUkUzWDlVUTBpY2R1YUstWHJyQ0E?oc=5",
+          "published_at": "2026-12-26T15:34:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696611-khloe-kardashian",
+          "published_at": "2026-12-26T15:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUEtpM3AtWUNOQmVTamFHbTJ5bnN4MHg0T3N2UlNFRzJLQnk5UW5VbnFyWV9VM1ljR3pBT3BCWFY5bTBDcnkxU2xlUkUzWDlVUTBpY2R1YUstWHJyQ0E?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b192ac48542adeae2b3ab0d9",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:01:00+00:00",
+      "last_update": "2026-12-26T15:01:00+00:00",
+      "event": "PlayStation security warning explained: How to set up a passkey on PS5",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "explained",
+        "geo",
+        "how",
+        "news",
+        "passkey",
+        "playstation",
+        "ps5",
+        "security",
+        "set",
+        "warning"
+      ],
+      "source_excerpt": "PlayStation security warning explained: How to set up a passkey on PS5 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnltVTJWZkxRX2VoT1hPM2xUTUxtQ3I0ekFZUWE4VnBpRTc2dk53Z1ZDY3pGOXRMNGw2RlUtanNwS3J5M3piYXpwQnAtNVdsMmRLY01QMkhFSlMySExGWnFXdUFTQ284RG5CLXRtTmdsYlJJRlZPNE1jTGFob1JXTmMyeUN1aldNSmtfSGFqblkwck5fY0lnMllqM1ozMlYxdHBBOQ?oc=5",
+          "published_at": "2026-12-26T15:01:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696605-playstation-security-warning-explained-how-to-set-up-a-passkey-on-ps5",
+          "published_at": "2026-12-26T15:01:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnltVTJWZkxRX2VoT1hPM2xUTUxtQ3I0ekFZUWE4VnBpRTc2dk53Z1ZDY3pGOXRMNGw2RlUtanNwS3J5M3piYXpwQnAtNVdsMmRLY01QMkhFSlMySExGWnFXdUFTQ284RG5CLXRtTmdsYlJJRlZPNE1jTGFob1JXTmMyeUN1aldNSmtfSGFqblkwck5fY0lnMllqM1ozMlYxdHBBOQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a8065b27262f15afbf2a4263",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:40:00+00:00",
+      "last_update": "2026-12-26T14:40:00+00:00",
+      "event": "Stacey Solomon sends Christmas wishes as she shares festive snap with friends",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "christmas",
+        "festive",
+        "friends",
+        "geo",
+        "news",
+        "sends",
+        "shares",
+        "she",
+        "snap",
+        "solomon",
+        "stacey",
+        "wishes",
+        "with"
+      ],
+      "source_excerpt": "Stacey Solomon sends Christmas wishes as she shares festive snap with friends Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVY0dFZRbHRwTThYTUpSLVdxX2lWTlp6MFc0M0tORnVhMlQwamk1akt3RjlUS1ZGNzNxSU91N2FnODZLYkNTenZ1T0hiTXVqRG16bnQ5XzF3clJPRE9GenQ5a2tCVnpmNUMzdzYyYTRxbVBfT2JPTmdycDh4LTg1dUpjSlhyV1lPVW83WmVBd1JFbWVjT1JIQmtRNXNMSFJLXy0yX2tITDJieVp4N2kw?oc=5",
+          "published_at": "2026-12-26T14:40:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696602-stacey-solomon-sends-christmas-wishes-as-she-shares-festive-snap-with-friends",
+          "published_at": "2026-12-26T14:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVY0dFZRbHRwTThYTUpSLVdxX2lWTlp6MFc0M0tORnVhMlQwamk1akt3RjlUS1ZGNzNxSU91N2FnODZLYkNTenZ1T0hiTXVqRG16bnQ5XzF3clJPRE9GenQ5a2tCVnpmNUMzdzYyYTRxbVBfT2JPTmdycDh4LTg1dUpjSlhyV1lPVW83WmVBd1JFbWVjT1JIQmtRNXNMSFJLXy0yX2tITDJieVp4N2kw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba85c7ec17475f16c2d04b3c",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:18:09+00:00",
+      "last_update": "2026-12-26T14:18:09+00:00",
+      "event": "Shah Rukh Khan’s 'King' to remove controversial scene after backlash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "backlash",
+        "controversial",
+        "khan",
+        "king",
+        "remove",
+        "rukh",
+        "samaa",
+        "scene",
+        "shah"
+      ],
+      "source_excerpt": "Shah Rukh Khan’s 'King' to remove controversial scene after backlash samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnlCNHhFenFQNS0tUzFiem53MFpKdHpwb201Q3poQ3E1WUxKUTBET1ZwcGJfMzBrTWdhY0ZSbk9RWUNnMXhzYi0tTGZhREl2blBMMEE5dGwwZTlQQ1JEZjJVdDd1N2xOd2ZnVjhKN0M4cjQteDFOYVg0NVR1OHlodGNrclQ1UGw3ZklDeXo1emxjUkxjYzQ0NjMzSHUzVjQ?oc=5",
+          "published_at": "2026-12-26T14:18:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnlCNHhFenFQNS0tUzFiem53MFpKdHpwb201Q3poQ3E1WUxKUTBET1ZwcGJfMzBrTWdhY0ZSbk9RWUNnMXhzYi0tTGZhREl2blBMMEE5dGwwZTlQQ1JEZjJVdDd1N2xOd2ZnVjhKN0M4cjQteDFOYVg0NVR1OHlodGNrclQ1UGw3ZklDeXo1emxjUkxjYzQ0NjMzSHUzVjQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "66bb5360c8f1c7687f38c970",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:13:09+00:00",
+      "last_update": "2026-12-26T15:13:09+00:00",
+      "event": "Iran urges Iraqi parties to exercise restraint amid security tensions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "exercise",
+        "iran",
+        "iraqi",
+        "parties",
+        "restraint",
+        "samaa",
+        "security",
+        "tensions",
+        "urges"
+      ],
+      "source_excerpt": "Iran urges Iraqi parties to exercise restraint amid security tensions samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczRNcXlIbzRha1hGRGJpaG9wczF1TDd6b0kyaEhfdHRJS1RvS0JDMkRORi1mUldZY1Fac2YydlJCS1BuUkR2RkluZmFCZzBzZ1hjUG9hc1UyT1BYR3g2ZFlQVlRVX0JrdWxWVm5ET0w3dlN2V3ExeFJHU0JfZkVhYXpZVllCZkZycFJ3U09YelFxTjVrZU5XcTBrRW1VYV9uaEVJ?oc=5",
+          "published_at": "2026-12-26T15:13:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczRNcXlIbzRha1hGRGJpaG9wczF1TDd6b0kyaEhfdHRJS1RvS0JDMkRORi1mUldZY1Fac2YydlJCS1BuUkR2RkluZmFCZzBzZ1hjUG9hc1UyT1BYR3g2ZFlQVlRVX0JrdWxWVm5ET0w3dlN2V3ExeFJHU0JfZkVhYXpZVllCZkZycFJ3U09YelFxTjVrZU5XcTBrRW1VYV9uaEVJ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "275093adbfc85a808be06c82",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:38:04+00:00",
+      "last_update": "2026-12-26T14:38:04+00:00",
+      "event": "Arafat hails PSL’s lucrative offers as ‘game-changer’ for franchise cricket",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arafat",
+        "changer",
+        "cricket",
+        "for",
+        "franchise",
+        "game",
+        "hails",
+        "lucrative",
+        "offers",
+        "psl",
+        "samaa"
+      ],
+      "source_excerpt": "Arafat hails PSL’s lucrative offers as ‘game-changer’ for franchise cricket samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWJuVGhLWkgyUkx4YXJMbTliY3Q3VUI2Uk01ckxPbHc0NFZoVG9jTGdFcUdCLUpiOW1jUTNnblpWYzdTbUZoZXpHeVBzX1VmNkZTWTdZZEF4dk5QVjFtakVBR2w1dHk0WGpEbDFaVFVZR1JUTTdDS3hVeER2UTFxcHk4Ylh2cERiZE1oRXVPM2pYSjI2T01NcXFWVmpwLVdXWnRKLUdJcUJETGEtMlZBZ3ByQUJkTVVDaUlj?oc=5",
+          "published_at": "2026-12-26T14:38:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWJuVGhLWkgyUkx4YXJMbTliY3Q3VUI2Uk01ckxPbHc0NFZoVG9jTGdFcUdCLUpiOW1jUTNnblpWYzdTbUZoZXpHeVBzX1VmNkZTWTdZZEF4dk5QVjFtakVBR2w1dHk0WGpEbDFaVFVZR1JUTTdDS3hVeER2UTFxcHk4Ylh2cERiZE1oRXVPM2pYSjI2T01NcXFWVmpwLVdXWnRKLUdJcUJETGEtMlZBZ3ByQUJkTVVDaUlj?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6e0465564622b636c571f34",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T13:59:52+00:00",
+      "last_update": "2026-12-26T13:59:52+00:00",
+      "event": "Maryam Nawaz’s daughter Mahnoor Safdar gets married",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "daughter",
+        "gets",
+        "mahnoor",
+        "married",
+        "maryam",
+        "nawaz",
+        "safdar",
+        "samaa"
+      ],
+      "source_excerpt": "Maryam Nawaz’s daughter Mahnoor Safdar gets married samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJaMTdBa0ptdTJrLU1xYjhrN1l6V1kyVzMybTZGdXpsck45N1c2c0hwZVd5ZERNVzBWdDQ3R190bmtCMkQwbE9xR3RIekVTVkFtQk9YU29WcDNjUnBXUnlFUnI1RThObjVfVUJORlFfSjR4UkxkUzlaS3hsa2k4Ym1mN2Rpbmc0MnlZNw?oc=5",
+          "published_at": "2026-12-26T13:59:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJaMTdBa0ptdTJrLU1xYjhrN1l6V1kyVzMybTZGdXpsck45N1c2c0hwZVd5ZERNVzBWdDQ3R190bmtCMkQwbE9xR3RIekVTVkFtQk9YU29WcDNjUnBXUnlFUnI1RThObjVfVUJORlFfSjR4UkxkUzlaS3hsa2k4Ym1mN2Rpbmc0MnlZNw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e5744e4ba33038cd0d6c127",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:31:43+00:00",
+      "last_update": "2026-12-26T15:31:43+00:00",
+      "event": "The demographic divide",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "demographic",
+        "divide",
+        "the"
+      ],
+      "source_excerpt": "The demographic divide Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xdFE5RE9kWmxSckVNTW56cDBvWnN6MERhSkpiX3JQdjVaQ05veGs4ZXNjZDR0eDJ2cXhGUFJmbnRSbW9RaE5URA?oc=5",
+          "published_at": "2026-12-26T15:31:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xdFE5RE9kWmxSckVNTW56cDBvWnN6MERhSkpiX3JQdjVaQ05veGs4ZXNjZDR0eDJ2cXhGUFJmbnRSbW9RaE5URA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e66daa85087dc184c08db7df",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:11:00+00:00",
+      "last_update": "2026-12-26T14:11:00+00:00",
+      "event": "‘Harry Potter’ star Dominic McLaughlin gets candid about meeting Daniel Radcliffe",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "candid",
+        "daniel",
+        "dominic",
+        "gets",
+        "harry",
+        "international",
+        "mclaughlin",
+        "meeting",
+        "news",
+        "potter",
+        "radcliffe",
+        "star",
+        "the"
+      ],
+      "source_excerpt": "‘Harry Potter’ star Dominic McLaughlin gets candid about meeting Daniel Radcliffe The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbm1qNkFWY201QnpZSjdFSFR0VWJaeFVPTHZCRmoyTkhoem04cWNMbWtGUG1hRXRiZXdMZTVaTjFselFZeFhlQTk3WDdNM3NDU2FWMUtZaDVpMFFJaGRtQjlkNmFic1pocDR2alJmTmpXbUtfd3ItbThCdFgxU05Xc0JmU1BPVmg3RXZ1eFo1VlZJZTEtRDI4RFhRR2t1ZkNiU0hib2EtS1JkTHFjSnBSYkw2T0hvdEw5WGfSAboBQVVfeXFMTW5tajZBVmNtNUJ6WUo3RUhUdFViWnhVT0x2QkZqMk5IaHptOHFjTG1rRlBtYUV0YmV3TGU1Wk4xbHpRWXhYZUE5N1g3TTNzQ1NhVjFLWWg1aTBRSWhkbUI5ZDZhYnNaaHA0dmpSZk5qV21LX3dyLW04QnRYMVNOV3NCZlNQT1ZoN0V2dXhaNVZWSWUxLUQyOERYUUdrdWZDYlNIYm9hLUtSZExxY0pwUmJMNk9Ib3RMOVhn?oc=5",
+          "published_at": "2026-12-26T14:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbm1qNkFWY201QnpZSjdFSFR0VWJaeFVPTHZCRmoyTkhoem04cWNMbWtGUG1hRXRiZXdMZTVaTjFselFZeFhlQTk3WDdNM3NDU2FWMUtZaDVpMFFJaGRtQjlkNmFic1pocDR2alJmTmpXbUtfd3ItbThCdFgxU05Xc0JmU1BPVmg3RXZ1eFo1VlZJZTEtRDI4RFhRR2t1ZkNiU0hib2EtS1JkTHFjSnBSYkw2T0hvdEw5WGfSAboBQVVfeXFMTW5tajZBVmNtNUJ6WUo3RUhUdFViWnhVT0x2QkZqMk5IaHptOHFjTG1rRlBtYUV0YmV3TGU1Wk4xbHpRWXhYZUE5N1g3TTNzQ1NhVjFLWWg1aTBRSWhkbUI5ZDZhYnNaaHA0dmpSZk5qV21LX3dyLW04QnRYMVNOV3NCZlNQT1ZoN0V2dXhaNVZWSWUxLUQyOERYUUdrdWZDYlNIYm9hLUtSZExxY0pwUmJMNk9Ib3RMOVhn?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "458f175443c3a62d486f6d06",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T14:34:00+00:00",
+      "last_update": "2026-12-26T14:34:00+00:00",
+      "event": "Andrew Garfield, Monica Barbaro share surprising New Year wish",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "andrew",
+        "barbaro",
+        "garfield",
+        "international",
+        "monica",
+        "new",
+        "news",
+        "share",
+        "surprising",
+        "the",
+        "wish",
+        "year"
+      ],
+      "source_excerpt": "Andrew Garfield, Monica Barbaro share surprising New Year wish The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSE05aXBOTGlOMmxiSTZfXzZ0SUNUeEEzdGVaUkJoQ01fcDJJZng0dkZjckVFcXhELUhDYUswQ1pzTW9LNGRwSHhlRG1WZERaR0VxNVU5Mk5JQjNWRFRudUsyN3ktQjZrVUtOQTZJTnp1QU1zcHB6ZnhKSmJZQU1GM0RnazVzRHlqbXVBRjZDeXVEYlVBQUxBdDFRclhVcUxmSUHSAaIBQVVfeXFMTkhNOWlwTkxpTjJsYkk2X182dElDVHhBM3RlWlJCaENNX3AySWZ4NHZGY3JFRXF4RC1IQ2FLMENac01vSzRkcEh4ZURtVmREWkdFcTVVOTJOSUIzVkRUbnVLMjd5LUI2a1VLTkE2SU56dUFNc3BwemZ4SkpiWUFNRjNEZ2s1c0R5am11QUY2Q3l1RGJVQUFMQXQxUXJYVXFMZklB?oc=5",
+          "published_at": "2026-12-26T14:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSE05aXBOTGlOMmxiSTZfXzZ0SUNUeEEzdGVaUkJoQ01fcDJJZng0dkZjckVFcXhELUhDYUswQ1pzTW9LNGRwSHhlRG1WZERaR0VxNVU5Mk5JQjNWRFRudUsyN3ktQjZrVUtOQTZJTnp1QU1zcHB6ZnhKSmJZQU1GM0RnazVzRHlqbXVBRjZDeXVEYlVBQUxBdDFRclhVcUxmSUHSAaIBQVVfeXFMTkhNOWlwTkxpTjJsYkk2X182dElDVHhBM3RlWlJCaENNX3AySWZ4NHZGY3JFRXF4RC1IQ2FLMENac01vSzRkcEh4ZURtVmREWkdFcTVVOTJOSUIzVkRUbnVLMjd5LUI2a1VLTkE2SU56dUFNc3BwemZ4SkpiWUFNRjNEZ2s1c0R5am11QUY2Q3l1RGJVQUFMQXQxUXJYVXFMZklB?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b6a1ddffd9138480a592d490",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:38:21+00:00",
+      "last_update": "2026-12-26T15:38:21+00:00",
+      "event": "New Zealand strike early as Australia take shelter in rain-hit Melbourne Test",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100th",
+        "australia",
+        "been",
+        "before",
+        "damage",
+        "day",
+        "early",
+        "for",
+        "further",
+        "gloomy",
+        "having",
+        "hit",
+        "including",
+        "intervened",
+        "jamieson",
+        "kyle",
+        "lively",
+        "melbourn",
+        "melbourne",
+        "midway",
+        "milestone",
+        "new",
+        "opening",
+        "rain",
+        "saturday",
+        "second",
+        "sent",
+        "session",
+        "shelter",
+        "spared",
+        "strike",
+        "take",
+        "test",
+        "the",
+        "third",
+        "three",
+        "through",
+        "took",
+        "were",
+        "when",
+        "wickets",
+        "zealand"
+      ],
+      "source_excerpt": "New Zealand took three wickets including a milestone 100th for Kyle Jamieson before rain spared Australia further damage on a gloomy opening day of the third Test on Saturday. Australia were 81 for three when rain intervened midway through the second session, having been sent in on a lively Melbourn",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053941/new-zealand-strike-early-as-australia-take-shelter-in-rain-hit-melbourne-test",
+          "published_at": "2026-12-26T15:38:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053941/new-zealand-strike-early-as-australia-take-shelter-in-rain-hit-melbourne-test",
+        "publisher_url": "https://www.dawn.com/news/2053941/new-zealand-strike-early-as-australia-take-shelter-in-rain-hit-melbourne-test",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85925bd97ffcd768c71bc37a",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:53:00+00:00",
+      "last_update": "2026-12-26T15:53:00+00:00",
+      "event": "Bitcoin quantum threat explained: Why Satoshi's coins could move and what it means for price",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adam",
+        "after",
+        "and",
+        "are",
+        "bitcoin",
+        "bitcoins",
+        "coins",
+        "confronting",
+        "could",
+        "dormant",
+        "estimated",
+        "explained",
+        "finally",
+        "for",
+        "intensified",
+        "investors",
+        "long",
+        "means",
+        "million",
+        "move",
+        "moving",
+        "nakamoto",
+        "price",
+        "quantum",
+        "question",
+        "satoshi",
+        "speculation",
+        "the",
+        "threat",
+        "what",
+        "whether",
+        "why"
+      ],
+      "source_excerpt": "Bitcoin quantum threat explained: Why Satoshi’s coins could move and what it means for price Bitcoin investors are confronting a long-dormant question of whether Satoshi Nakamoto’s estimated 1.1 million bitcoins are finally moving. The speculation intensified after Adam...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696619-bitcoin-quantum-threat-explained-why-satoshis-coins-could-move-and-what-it-means-for-price",
+          "published_at": "2026-12-26T15:53:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696619-bitcoin-quantum-threat-explained-why-satoshis-coins-could-move-and-what-it-means-for-price",
+        "publisher_url": "https://www.geo.tv/latest/696619-bitcoin-quantum-threat-explained-why-satoshis-coins-could-move-and-what-it-means-for-price",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "44e2f5f7d1d648bcf2c2a4c2",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:41:00+00:00",
+      "last_update": "2026-12-26T15:41:00+00:00",
+      "event": "Andrew Garfield, Monica Barbaro holiday plans laid bare",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "absolutely",
+        "and",
+        "andrew",
+        "barbaro",
+        "bare",
+        "chance",
+        "chatting",
+        "christmas",
+        "couple",
+        "garfield",
+        "have",
+        "holiday",
+        "laid",
+        "lists",
+        "magazine",
+        "monica",
+        "much",
+        "nothing",
+        "people",
+        "plans",
+        "revealed",
+        "rumoured",
+        "separately",
+        "simpler",
+        "something",
+        "the",
+        "their",
+        "while",
+        "wish",
+        "with"
+      ],
+      "source_excerpt": "Andrew Garfield, Monica Barbaro holiday plans laid bare Andrew Garfield and Monica Barbaro have something much simpler on their Christmas wish lists: a chance to do absolutely nothing. The rumoured couple revealed their holiday plans separately while chatting with People magazine at...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696614-andrew-garfield-monica-barbaro-holiday-plans-laid-bare",
+          "published_at": "2026-12-26T15:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696614-andrew-garfield-monica-barbaro-holiday-plans-laid-bare",
+        "publisher_url": "https://www.geo.tv/latest/696614-andrew-garfield-monica-barbaro-holiday-plans-laid-bare",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "40535e2fcc5c50bb1e7a3214",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:40:00+00:00",
+      "last_update": "2026-12-26T15:40:00+00:00",
+      "event": "Megan Fox makes unexpected confession about her love life",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "actress",
+        "after",
+        "are",
+        "been",
+        "buzzing",
+        "cameras",
+        "celibate",
+        "clear",
+        "confession",
+        "for",
+        "fox",
+        "got",
+        "has",
+        "her",
+        "life",
+        "love",
+        "made",
+        "makes",
+        "megan",
+        "michele",
+        "morrone",
+        "only",
+        "past",
+        "people",
+        "preview",
+        "recently",
+        "reveals",
+        "scenes",
+        "sharing",
+        "she",
+        "steamy",
+        "that",
+        "the",
+        "two",
+        "unexpected",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "Megan Fox makes unexpected confession about her love life Megan Fox has made it clear that her steamy scenes with Michele Morrone are only for the cameras, as she reveals she has been celibate for the past two years. The actress recently got people buzzing after sharing a preview of...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696601-megan-fox-makes-unexpected-confession-about-her-love-life",
+          "published_at": "2026-12-26T15:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696601-megan-fox-makes-unexpected-confession-about-her-love-life",
+        "publisher_url": "https://www.geo.tv/latest/696601-megan-fox-makes-unexpected-confession-about-her-love-life",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "00c64ef9030aa8d80e422279",
+      "remembered_at": "2026-12-26T15:56:31.313716+00:00",
+      "event_date": "2026-12-26T15:25:00+00:00",
+      "last_update": "2026-12-26T15:25:00+00:00",
+      "event": "China scraps over 12,000 university programmes as AI threatens future of arts degrees",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "arts",
+        "china",
+        "chinese",
+        "country",
+        "degree",
+        "degrees",
+        "discontinued",
+        "education",
+        "five",
+        "future",
+        "graduates",
+        "have",
+        "institutions",
+        "ministry",
+        "modern",
+        "more",
+        "over",
+        "produce",
+        "programmes",
+        "pushes",
+        "required",
+        "scraps",
+        "skills",
+        "than",
+        "the",
+        "threatens",
+        "universities",
+        "university",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "China scraps over 12,000 university programmes as AI threatens future of arts degrees Chinese universities have discontinued more than 12,000 degree programmes in five years as the country's education ministry pushes institutions to produce graduates with skills required by modern...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696612-china-scraps-over-12000-university-programmes-as-ai-threatens-future-of-arts-degrees",
+          "published_at": "2026-12-26T15:25:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2lvT2hXbFQ0SnhFTTJHZTQwSGpKa0x0TnFkOVFrSUNuZVpPM210VERCUm5uYVhQQ2xWbVBvOHFvS21lMjY1T1BIMUtOWFpNNmFGR29mbEJoTFpMZnVKYVh4a3gxTjdfQ3R6Ny1TSFJMb2dSSWI2MG01S3hLZWtfdDBVczNqeG9qOVhyaWtlMF81bTdLLWVoMENGY2lUclp4VGF1ZzZmM2NOUDZSXzJFZzdXSTRaeE5K?oc=5",
+          "published_at": "2026-12-26T15:25:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696612-china-scraps-over-12000-university-programmes-as-ai-threatens-future-of-arts-degrees",
+        "publisher_url": "https://www.geo.tv/latest/696612-china-scraps-over-12000-university-programmes-as-ai-threatens-future-of-arts-degrees",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-26T09:48:33.667058+00:00"
+  "updated_at": "2026-12-26T15:56:31.313716+00:00"
 }
