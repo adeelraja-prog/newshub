@@ -320014,7 +320014,1327 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a138cb8a6e1492994497bc61",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:36:14+00:00",
+      "last_update": "2026-12-26T02:58:25+00:00",
+      "event": "World rallies behind Pakistan after deadly KP bombing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "behind",
+        "bombing",
+        "dawn",
+        "deadly",
+        "pakistan",
+        "rallies",
+        "world"
+      ],
+      "source_excerpt": "World rallies behind Pakistan after deadly KP bombing Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5",
+          "published_at": "2026-12-26T02:36:14+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053852/world-rallies-behind-pakistan-after-deadly-kp-bombing",
+          "published_at": "2026-12-26T02:58:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae95824d95299c2f46196784",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:36:14+00:00",
+      "last_update": "2026-12-26T02:36:14+00:00",
+      "event": "Extreme weather batters Christmas festivities across Americas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "across",
+        "alert",
+        "americas",
+        "battered",
+        "batters",
+        "care",
+        "celebrations",
+        "christmas",
+        "day",
+        "disrupts",
+        "extreme",
+        "festivities",
+        "flights",
+        "friday",
+        "heat",
+        "hit",
+        "holiday",
+        "hottest",
+        "medical",
+        "new",
+        "northeast",
+        "outages",
+        "paulo",
+        "power",
+        "pummell",
+        "records",
+        "rio",
+        "sao",
+        "seek",
+        "storm",
+        "the",
+        "thousands",
+        "three",
+        "travel",
+        "under",
+        "weather",
+        "widespread",
+        "winter",
+        "years",
+        "york"
+      ],
+      "source_excerpt": "• Winter storm disrupts thousands of US flights, holiday travel; widespread power outages hit the Northeast • Rio under heat alert as 4,000 seek medical care; Sao Paulo records hottest day in three years NEW YORK: Extreme weather battered Christmas celebrations across the Americas on Friday, pummell",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas",
+          "published_at": "2026-12-26T02:36:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas",
+        "publisher_url": "https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fbf83855d16525a8f014c001",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:36:14+00:00",
+      "last_update": "2026-12-26T02:36:14+00:00",
+      "event": "Iran keeps Hormuz open for China",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "dawn",
+        "for",
+        "hormuz",
+        "iran",
+        "keeps",
+        "open"
+      ],
+      "source_excerpt": "Iran keeps Hormuz open for China Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5",
+          "published_at": "2026-12-26T02:36:14+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053850/iran-keeps-hormuz-open-for-china",
+          "published_at": "2026-12-26T02:36:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d38dc15be4c7c480baf3dbaa",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:29:51+00:00",
+      "last_update": "2026-12-26T02:29:51+00:00",
+      "event": "PM urges nation to rise above petty divisions",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "above",
+        "academy",
+        "and",
+        "anniversary",
+        "announces",
+        "azam",
+        "benefit",
+        "birth",
+        "cabinet",
+        "chairs",
+        "confrontation",
+        "creation",
+        "divisions",
+        "economic",
+        "equal",
+        "for",
+        "households",
+        "jinnah",
+        "job",
+        "lost",
+        "mazar",
+        "meeting",
+        "merit",
+        "modern",
+        "must",
+        "nation",
+        "opportunities",
+        "ordinary",
+        "petty",
+        "political",
+        "quaid",
+        "recovery",
+        "regrets",
+        "rise",
+        "says",
+        "stresses",
+        "urges",
+        "youth"
+      ],
+      "source_excerpt": "• Chairs cabinet meeting at Mazar-i-Quaid on Jinnah’s 150th birth anniversary • Regrets opportunities lost to political confrontation • Says economic recovery must benefit ordinary households • Stresses merit, job creation and equal opportunities for youth • Announces modern Quaid-i-Azam Academy at",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions",
+          "published_at": "2026-12-26T02:29:51+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3RuQXZ6UW1jVzNOVTJfeUNtM0JSaHV3eVhHMjJqZFZFb09zYUdGQ3ZDUkFqYUtyR3JZdXJsbTdhRnB6c3AycUJYUWVNOTUydEx0cEI2QmhPN19XUzRkZnNtVHdBUU4wRURhUlgxS0E0ZlVscWN0NFlsYlRHY0tYd1ozR1AtQQ?oc=5",
+          "published_at": "2026-12-26T02:29:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions",
+        "publisher_url": "https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec1d7651bd4b2071bf567c24",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:31:27+00:00",
+      "last_update": "2026-12-26T02:31:27+00:00",
+      "event": "LHC says disqualification binding in plea bargain cases",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accountability",
+        "and",
+        "avails",
+        "bargain",
+        "bench",
+        "binding",
+        "bureau",
+        "cases",
+        "comprising",
+        "convicted",
+        "court",
+        "deemed",
+        "discretion",
+        "disqualification",
+        "division",
+        "face",
+        "from",
+        "has",
+        "held",
+        "high",
+        "justice",
+        "lahore",
+        "lhc",
+        "must",
+        "nab",
+        "national",
+        "office",
+        "person",
+        "plea",
+        "public",
+        "says",
+        "syed",
+        "that",
+        "the",
+        "which",
+        "who",
+        "withhold",
+        "year"
+      ],
+      "source_excerpt": "LAHORE: The Lahore High Court (LHC) has held that a person who avails a plea bargain of the National Accountability Bureau (NAB) is deemed convicted and must face a 10-year disqualification from public office, which the court has no discretion to withhold. A division bench comprising Justice Syed Sh",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+          "published_at": "2026-12-26T02:31:27+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONG1YZmNFU2pYTnhjWVhxZkQxamNpbzdvRXJpaHRvcXR1eFJDLWY4RHBZUzUyZC1ob2RqMDBlVW1Xc1RHVzdoMU5LNmRKRE5WeFBXWEpBeHJWZF8zU1UxUjF2eDJaMWNOZ3JQNEd1YW5aUG1ZRDBSYlJYU3lnQU5DNHJNWFg1dUE5eDlpcXdpSDdGUUE?oc=5",
+          "published_at": "2026-12-26T02:31:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+        "publisher_url": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2d59f5fad178b90d21f45d8b",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:40:09+00:00",
+      "last_update": "2026-12-26T02:40:09+00:00",
+      "event": "Trade gap with seven Mideast countries narrows",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "01pc",
+        "33bn",
+        "405bn",
+        "67pc",
+        "billion",
+        "contraction",
+        "corresponding",
+        "countries",
+        "deficit",
+        "driven",
+        "eastern",
+        "first",
+        "five",
+        "from",
+        "fy27",
+        "gap",
+        "however",
+        "imports",
+        "islamabad",
+        "largely",
+        "last",
+        "middle",
+        "mideast",
+        "months",
+        "narrowed",
+        "narrows",
+        "pakistan",
+        "period",
+        "seven",
+        "the",
+        "trade",
+        "widened",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "ISLAMABAD: Pakistan’s trade deficit with seven Middle Eastern countries narrowed by 20.67pc to $5.08 billion in the first five months of FY27 from $6.405bn in the corresponding period last year, driven largely by a contraction in imports. However, the trade deficit widened by 18.01pc to $1.33bn in N",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053855/trade-gap-with-seven-mideast-countries-narrows",
+          "published_at": "2026-12-26T02:40:09+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTExtSk5LRndyMkozby16dUpyN0NFdlNjcUdhSnlvMzBWU3c4V3FBVnFtakFnWXVYUG1seWoyOExndC1Wa1ZHR3dZUGRKZXlub3RfOEhhaHVxNFFaLTNfVFl1T29LOFJTZlVHVklXWW13djlVbldocEptdnp4TDA4SUpvdzFTOTA?oc=5",
+          "published_at": "2026-12-26T02:40:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053855/trade-gap-with-seven-mideast-countries-narrows",
+        "publisher_url": "https://www.dawn.com/news/2053855/trade-gap-with-seven-mideast-countries-narrows",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4bfc58433de736196f1796d3",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:40:09+00:00",
+      "last_update": "2026-12-26T02:40:09+00:00",
+      "event": "Real estate outshines other assets in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "18pc",
+        "2026",
+        "22pc",
+        "accor",
+        "and",
+        "appreciated",
+        "asset",
+        "assets",
+        "best",
+        "bitcoin",
+        "cent",
+        "class",
+        "commercial",
+        "emerged",
+        "equities",
+        "estate",
+        "gold",
+        "growth",
+        "karachi",
+        "lahore",
+        "lower",
+        "other",
+        "outshines",
+        "per",
+        "performing",
+        "plot",
+        "pressure",
+        "prices",
+        "real",
+        "remained",
+        "residential",
+        "respectively",
+        "saw",
+        "the",
+        "under",
+        "while",
+        "within"
+      ],
+      "source_excerpt": "KARACHI: Real estate emerged as the best-performing asset class in 2026, while bitcoin, gold, and equities remained under pressure. Within real estate, commercial and residential plot prices in Karachi appreciated by 24 per cent and 22pc, respectively, while Lahore saw lower growth of 15-18pc, accor",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2053857/real-estate-outshines-other-assets-in-2026",
+          "published_at": "2026-12-26T02:40:09+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFBMQXhqcEluempxcUVsRWlqMkR5TDA2TVRSd0RCdkdkUUQtbGVZaFBTY0p5SWZmNGN6ODZ3bnk0YzR1WXRPb09Vc3dLUGw3OVJMZmY2LTE5QnBQVVFSNGFIMkhQeTlIeTdYWGVXZWE3bnl3QUNyZUZmN283QnNaQ1lR?oc=5",
+          "published_at": "2026-12-26T02:40:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2053857/real-estate-outshines-other-assets-in-2026",
+        "publisher_url": "https://www.dawn.com/news/2053857/real-estate-outshines-other-assets-in-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f00fe7134d66d1414174e4a2",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:38:18+00:00",
+      "last_update": "2026-12-26T02:38:18+00:00",
+      "event": "NGOs urge review of Balochistan charities bill",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "bill",
+        "charities",
+        "dawn",
+        "ngos",
+        "review",
+        "urge"
+      ],
+      "source_excerpt": "NGOs urge review of Balochistan charities bill Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3ZjOVZRdURaeDk2SkI1eUNab1FhZTU4YldqQnZUWGMteHhyNjE4NnZ5WmJCN0FwVHhjRnFmUi1GazAyUEZSakliakNFeF9TbXFod0FfbzFISm50aEFlSEhoOHF4OFdYZUtEX0lCeFFUXzJJeU1CcWlvSHdQblllb2t2Q3JRX1k?oc=5",
+          "published_at": "2026-12-26T02:38:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3ZjOVZRdURaeDk2SkI1eUNab1FhZTU4YldqQnZUWGMteHhyNjE4NnZ5WmJCN0FwVHhjRnFmUi1GazAyUEZSakliakNFeF9TbXFod0FfbzFISm50aEFlSEhoOHF4OFdYZUtEX0lCeFFUXzJJeU1CcWlvSHdQblllb2t2Q3JRX1k?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61d38f0eaf9fbcf91af1a374",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:39:02+00:00",
+      "last_update": "2026-12-26T02:39:02+00:00",
+      "event": "Mixed fortunes for Pakistan at Asian Team Snooker",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asian",
+        "dawn",
+        "for",
+        "fortunes",
+        "mixed",
+        "pakistan",
+        "snooker",
+        "team"
+      ],
+      "source_excerpt": "Mixed fortunes for Pakistan at Asian Team Snooker Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1BQ1YwZ240bThncElYZXZSX2N6bVc0UVVVR1dSbXZ3bjl3cjJxb2dTa0pFTUtrSmJ5bGVCNnVBX0dNczM3MDJPemRVVWNKLUM1MUJOclBCeFJYaHdkUkw4Y013S1l3MlRLTTJPSzhQdmRoZmZpaGh5N2hGRDJDVGZIR0hFd2lyN1Vz?oc=5",
+          "published_at": "2026-12-26T02:39:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1BQ1YwZ240bThncElYZXZSX2N6bVc0UVVVR1dSbXZ3bjl3cjJxb2dTa0pFTUtrSmJ5bGVCNnVBX0dNczM3MDJPemRVVWNKLUM1MUJOclBCeFJYaHdkUkw4Y013S1l3MlRLTTJPSzhQdmRoZmZpaGh5N2hGRDJDVGZIR0hFd2lyN1Vz?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a7954907e2574bde361263d",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:02+00:00",
+      "last_update": "2026-12-26T02:42:02+00:00",
+      "event": "150th birth anniversary of Quaid-i-Azam celebrated across Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "across",
+        "anniversary",
+        "azam",
+        "birth",
+        "celebrated",
+        "dawn",
+        "quaid",
+        "sindh"
+      ],
+      "source_excerpt": "150th birth anniversary of Quaid-i-Azam celebrated across Sindh Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHBMOHRhNDl0N2x1Qk1yTzlzVTV5dzVXYWRiSFFhZU9uR29acDBOM0ZXTGtRb0hjd2dLR1FYT1FzWEFGb3gyN0hsSUhzYkEyN1E3TlcxWGdyemw3T3RSV3FPOGE5c1B0WGs5YUlJby1Pc1hseDJ6TTBZLTJsTzlMcTdOMmlrMVJ1MFVoUkJfLWljVUxyV01nQkZXUFF4UQ?oc=5",
+          "published_at": "2026-12-26T02:42:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHBMOHRhNDl0N2x1Qk1yTzlzVTV5dzVXYWRiSFFhZU9uR29acDBOM0ZXTGtRb0hjd2dLR1FYT1FzWEFGb3gyN0hsSUhzYkEyN1E3TlcxWGdyemw3T3RSV3FPOGE5c1B0WGs5YUlJby1Pc1hseDJ6TTBZLTJsTzlMcTdOMmlrMVJ1MFVoUkJfLWljVUxyV01nQkZXUFF4UQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da5c011c987894f64131d3ea",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:39:02+00:00",
+      "last_update": "2026-12-26T02:39:02+00:00",
+      "event": "Empower women’s sports tournament ends in Karachi with record entries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "empower",
+        "ends",
+        "entries",
+        "karachi",
+        "record",
+        "sports",
+        "tournament",
+        "with",
+        "women"
+      ],
+      "source_excerpt": "Empower women’s sports tournament ends in Karachi with record entries Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGdkdVYyZzBTQ2ZqaEhDeUdMdkNTTHJ6NVZ2WE80RGZHTkZINVE3dXR4ZklhSlhtZnV0cWRTWUxDVnJWQTF3c3BlU3BFUHVDa2tlSDJzUXpKLUpyVDN6WEI2Q09TbzVveloxc0d0bEhzdEVMLXNKTWlSaGRZX09ST3VQWHc0OUNOd3IxYVZyNXI5NU41bWR1VTZ5ekFFd2o3bmY5eA?oc=5",
+          "published_at": "2026-12-26T02:39:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGdkdVYyZzBTQ2ZqaEhDeUdMdkNTTHJ6NVZ2WE80RGZHTkZINVE3dXR4ZklhSlhtZnV0cWRTWUxDVnJWQTF3c3BlU3BFUHVDa2tlSDJzUXpKLUpyVDN6WEI2Q09TbzVveloxc0d0bEhzdEVMLXNKTWlSaGRZX09ST3VQWHc0OUNOd3IxYVZyNXI5NU41bWR1VTZ5ekFFd2o3bmY5eA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b2e9655df8fa1231ea161a9f",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:38:18+00:00",
+      "last_update": "2026-12-26T02:38:18+00:00",
+      "event": "PTI reaffirms commitment to Quaid’s vision",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commitment",
+        "dawn",
+        "pti",
+        "quaid",
+        "reaffirms",
+        "vision"
+      ],
+      "source_excerpt": "PTI reaffirms commitment to Quaid’s vision Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlVlRjZhMjVJUUpfNGJULTJobkhTQTBYTjZuRW1Sck1veUlubTdlQVJmNHYtYkhfTHpUNHdPUmRFc1pZYm1IR0hvcW11Ullqa1dIRktSX0t1b2UwaVhfT2hNR19RWGdZWXAxNFo0ZkNKdF83YW4zT3Nna3RkUXYtRw?oc=5",
+          "published_at": "2026-12-26T02:38:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlVlRjZhMjVJUUpfNGJULTJobkhTQTBYTjZuRW1Sck1veUlubTdlQVJmNHYtYkhfTHpUNHdPUmRFc1pZYm1IR0hvcW11Ullqa1dIRktSX0t1b2UwaVhfT2hNR19RWGdZWXAxNFo0ZkNKdF83YW4zT3Nna3RkUXYtRw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bc8563d036a5b538871b76d4",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:39:02+00:00",
+      "last_update": "2026-12-26T02:39:02+00:00",
+      "event": "Warner hits back at criticism over Rawalpindiz deal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "back",
+        "criticism",
+        "dawn",
+        "deal",
+        "hits",
+        "over",
+        "rawalpindiz",
+        "warner"
+      ],
+      "source_excerpt": "Warner hits back at criticism over Rawalpindiz deal Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFZ5VDV4NV95RFNZNXdFR3pmclJPaHdYeFRoZmtJbkhzWENyVjd2RktjRjctczE3aEpmRTlONUJKWDlocGdyQl95Y2tyLXJtZ1NTaE9OVDRfQmw0UUtRbURHNS1ORTlFUjdodU1iczViVFhoLVJzdXdvSktrdG9icDNrMXVHbHpvdHo3ZVRR?oc=5",
+          "published_at": "2026-12-26T02:39:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFZ5VDV4NV95RFNZNXdFR3pmclJPaHdYeFRoZmtJbkhzWENyVjd2RktjRjctczE3aEpmRTlONUJKWDlocGdyQl95Y2tyLXJtZ1NTaE9OVDRfQmw0UUtRbURHNS1ORTlFUjdodU1iczViVFhoLVJzdXdvSktrdG9icDNrMXVHbHpvdHo3ZVRR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b22434e3a70150287c0a5c0c",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:42+00:00",
+      "last_update": "2026-12-26T02:42:42+00:00",
+      "event": "Maryam urges youth to recognise Pakistan’s achievements",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "achievements",
+        "dawn",
+        "maryam",
+        "pakistan",
+        "recognise",
+        "urges",
+        "youth"
+      ],
+      "source_excerpt": "Maryam urges youth to recognise Pakistan’s achievements Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlhXMC00cXI4dkZHMzN6TzQ5R3ZmZTdhbUpBQ2xsRHN1RjhhZXBjQ2VxcDl2RWxRSU9mU2VCZUNpLTg4ZTc1dlRlVjBQUk9fSEtJZTA3X2NGeUFhWHVTQ0p1TDhLaW9ydGJqekdXYm40RGNMY2JaT0p4dVFBZzVtYnpkdU9qR0ZaT3hMQUdmUEVZQQ?oc=5",
+          "published_at": "2026-12-26T02:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlhXMC00cXI4dkZHMzN6TzQ5R3ZmZTdhbUpBQ2xsRHN1RjhhZXBjQ2VxcDl2RWxRSU9mU2VCZUNpLTg4ZTc1dlRlVjBQUk9fSEtJZTA3X2NGeUFhWHVTQ0p1TDhLaW9ydGJqekdXYm40RGNMY2JaT0p4dVFBZzVtYnpkdU9qR0ZaT3hMQUdmUEVZQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4984ecd79828209efedb3821",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:44:22+00:00",
+      "last_update": "2026-12-26T02:44:22+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Quaid’s wit & humour",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "dawn",
+        "fifty",
+        "from",
+        "humour",
+        "pages",
+        "past",
+        "quaid",
+        "the",
+        "wit",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Quaid’s wit & humour Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHJDc3JYTjQwbmRGQTNJUENCcjN3dlhtLXBJZGNyTWFMbHhVdU9LblRWTEkxems0Rm1PSXZGNjdWR3N3ZzEyM0cyWXdybWZkSC1iY2VweS1xSTZZNVVmM2YyQnhSMXZyakdjVy1EaUdacVJKRk44cUcxOHJjZFl6a2s5bGlMNDBVczN0QzduQ25UTG85NktUaGpQRzdyRlhxclBPd2lDdw?oc=5",
+          "published_at": "2026-12-26T02:44:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHJDc3JYTjQwbmRGQTNJUENCcjN3dlhtLXBJZGNyTWFMbHhVdU9LblRWTEkxems0Rm1PSXZGNjdWR3N3ZzEyM0cyWXdybWZkSC1iY2VweS1xSTZZNVVmM2YyQnhSMXZyakdjVy1EaUdacVJKRk44cUcxOHJjZFl6a2s5bGlMNDBVczN0QzduQ25UTG85NktUaGpQRzdyRlhxclBPd2lDdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3ab4d7b20aa4ebcf8a76aba5",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:38:19+00:00",
+      "last_update": "2026-12-26T02:38:19+00:00",
+      "event": "45 tourists rescued after avalanche blocks Neelum road",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "avalanche",
+        "blocks",
+        "dawn",
+        "neelum",
+        "rescued",
+        "road",
+        "tourists"
+      ],
+      "source_excerpt": "45 tourists rescued after avalanche blocks Neelum road Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMS13YWtQTkRmYnpjYVZ1dzVZYkYxdXF3MkE2ZGN3aEwyejlnMmhrVWJpV1ZsOEFXNjVMei1Ra0hNTVYxdDVVYkRSaXQ2bU9RWVpvd3BvN2M2eWdjOHN1RkYxX3VsV0xzSjVjZjYzdDVOTHEzMXBzTm4wbFJTM2kySWdmREQwWUVPR2NNOWtLdkVzZw?oc=5",
+          "published_at": "2026-12-26T02:38:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMS13YWtQTkRmYnpjYVZ1dzVZYkYxdXF3MkE2ZGN3aEwyejlnMmhrVWJpV1ZsOEFXNjVMei1Ra0hNTVYxdDVVYkRSaXQ2bU9RWVpvd3BvN2M2eWdjOHN1RkYxX3VsV0xzSjVjZjYzdDVOTHEzMXBzTm4wbFJTM2kySWdmREQwWUVPR2NNOWtLdkVzZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a2a8f5b26d9eca9aba9d38f3",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:43:49+00:00",
+      "last_update": "2026-12-26T02:43:49+00:00",
+      "event": "Students display AI projects, creative models at Chitral expo",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chitral",
+        "creative",
+        "dawn",
+        "display",
+        "expo",
+        "models",
+        "projects",
+        "students"
+      ],
+      "source_excerpt": "Students display AI projects, creative models at Chitral expo Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3FSNFZuam96eDdTWDBtUTNwSGVlVzdfV3lxc3Z1d3pRSHUzOW1xZUxrNWwxUFE1aTlqaTdKdjdkNGNwSUZvdThyc0x4elJBVjlkVVAxWktNTVZQbWpuQ1hGN0ZDT1lhRFp6NW5fUlpvQ1ZNUDc3MzFOMGNLLTlRRW5CYV90Y1lDckZMdURyRkZjdVdwYnBkOURn?oc=5",
+          "published_at": "2026-12-26T02:43:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3FSNFZuam96eDdTWDBtUTNwSGVlVzdfV3lxc3Z1d3pRSHUzOW1xZUxrNWwxUFE1aTlqaTdKdjdkNGNwSUZvdThyc0x4elJBVjlkVVAxWktNTVZQbWpuQ1hGN0ZDT1lhRFp6NW5fUlpvQ1ZNUDc3MzFOMGNLLTlRRW5CYV90Y1lDckZMdURyRkZjdVdwYnBkOURn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "017c61588f9e7853e92fc931",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:41:01+00:00",
+      "last_update": "2026-12-26T02:41:01+00:00",
+      "event": "Cold wave sweeps through Hazara after rain, snowfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cold",
+        "dawn",
+        "hazara",
+        "rain",
+        "snowfall",
+        "sweeps",
+        "through",
+        "wave"
+      ],
+      "source_excerpt": "Cold wave sweeps through Hazara after rain, snowfall Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDVfSUJTWVhKQkxONmFXUmlKU3JaQ0l0V2NqM0VWcFctX2F0SnpYVmliTHBNZER0WjR1bG9iOFBENHJuN1d6ekpWdVdxcG0yYVdNS2lQcFVaQjl4blNSY3pwbml6cHcwVjV1dGtsdXNxQ2ZtUGYwa3BOSmR3QUhGYUtxdVVtWDNxMC1yRzZB?oc=5",
+          "published_at": "2026-12-26T02:41:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDVfSUJTWVhKQkxONmFXUmlKU3JaQ0l0V2NqM0VWcFctX2F0SnpYVmliTHBNZER0WjR1bG9iOFBENHJuN1d6ekpWdVdxcG0yYVdNS2lQcFVaQjl4blNSY3pwbml6cHcwVjV1dGtsdXNxQ2ZtUGYwa3BOSmR3QUhGYUtxdVVtWDNxMC1yRzZB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4dc9178874078b522f2b49e9",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:02+00:00",
+      "last_update": "2026-12-26T02:42:02+00:00",
+      "event": "Attendant held for killing couple, daughter in PECHS",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attendant",
+        "couple",
+        "daughter",
+        "dawn",
+        "for",
+        "held",
+        "killing",
+        "pechs"
+      ],
+      "source_excerpt": "Attendant held for killing couple, daughter in PECHS Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0lVbGwwT2lXeWVGVEo0T3BxTmowYlZGUm1kbmJwcWZMdThGVEFEUUtZOXJtMXRXdHZ6blNyQ3d1QU9lbC1XMEFlUVZJaDktQW9tczQzRk8xWjZFVHd0cl8yY3MzZEZGOHREb3NSWEpHLTBtakZQVE1STU5sZE1yUWxIUG1FVVZyeFBHV1lB?oc=5",
+          "published_at": "2026-12-26T02:42:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0lVbGwwT2lXeWVGVEo0T3BxTmowYlZGUm1kbmJwcWZMdThGVEFEUUtZOXJtMXRXdHZ6blNyQ3d1QU9lbC1XMEFlUVZJaDktQW9tczQzRk8xWjZFVHd0cl8yY3MzZEZGOHREb3NSWEpHLTBtakZQVE1STU5sZE1yUWxIUG1FVVZyeFBHV1lB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "33acb5593febdba19608c0ef",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:02+00:00",
+      "last_update": "2026-12-26T02:42:02+00:00",
+      "event": "Mushaira held to commemorate Quaid’s birth anniversary",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "anniversary",
+        "birth",
+        "commemorate",
+        "dawn",
+        "held",
+        "mushaira",
+        "quaid"
+      ],
+      "source_excerpt": "Mushaira held to commemorate Quaid’s birth anniversary Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWZnblRhX09ITWVfZEVWM0NlRG9Pc3lvSzNWN2hCYlRJTE5hdkNyd3M4MDRueURXUUNfOFp1RTlQdEJIQWc5a21vR0c1YnMwekstWXJnNVcyX21BeTN3ckV4UUZpU1lIMGNrN2p0NUZVQ0pxaERyX1BIbWhxdUxsOUNJWm1zdWVpMU51SWNPcGs?oc=5",
+          "published_at": "2026-12-26T02:42:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWZnblRhX09ITWVfZEVWM0NlRG9Pc3lvSzNWN2hCYlRJTE5hdkNyd3M4MDRueURXUUNfOFp1RTlQdEJIQWc5a21vR0c1YnMwekstWXJnNVcyX21BeTN3ckV4UUZpU1lIMGNrN2p0NUZVQ0pxaERyX1BIbWhxdUxsOUNJWm1zdWVpMU51SWNPcGs?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2cb5ca506f28addc8d470281",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:42+00:00",
+      "last_update": "2026-12-26T02:42:42+00:00",
+      "event": "Two suspects killed in ‘encounters’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "encounters",
+        "killed",
+        "suspects",
+        "two"
+      ],
+      "source_excerpt": "Two suspects killed in ‘encounters’ Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZNU1kZkpVUDd2b3JjNWNIekpZOVBEMERsRl8yeHoxdS1ZSkduZlEzTjRrUWZzLVpHVW13WW1yaXpRc1VFOE1BWUJ3Ny1OVW9BRGM3MEpLTFRiRE1RUlFZaVR5WHhnSUdscGZSYk53ckRKR3JGUHc?oc=5",
+          "published_at": "2026-12-26T02:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZNU1kZkpVUDd2b3JjNWNIekpZOVBEMERsRl8yeHoxdS1ZSkduZlEzTjRrUWZzLVpHVW13WW1yaXpRc1VFOE1BWUJ3Ny1OVW9BRGM3MEpLTFRiRE1RUlFZaVR5WHhnSUdscGZSYk53ckRKR3JGUHc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f913b396d8c9151def72f0b7",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:46:13+00:00",
+      "last_update": "2026-12-26T02:46:13+00:00",
+      "event": "Quiz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "quiz"
+      ],
+      "source_excerpt": "Quiz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MS3p0ckcxWFpQcUszbWlPZGF2TTBKeU4xdzZCTXp5V2lsa0Jqb3dJMVBDTm5nWk5nODRuOS15WHZYekxMczZtOFJlVlRkM28?oc=5",
+          "published_at": "2026-12-26T02:46:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MS3p0ckcxWFpQcUszbWlPZGF2TTBKeU4xdzZCTXp5V2lsa0Jqb3dJMVBDTm5nWk5nODRuOS15WHZYekxMczZtOFJlVlRkM28?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "953eeb367cfdc6ab4b24465e",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:43:49+00:00",
+      "last_update": "2026-12-26T02:43:49+00:00",
+      "event": "Four terrorists killed in Bannu, Lakki operations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bannu",
+        "dawn",
+        "four",
+        "killed",
+        "lakki",
+        "operations",
+        "terrorists"
+      ],
+      "source_excerpt": "Four terrorists killed in Bannu, Lakki operations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUJ3OTFMWDFZaXE2MWVjRFhLNk51andrQUFzc1NUUWhPRUlKM1pMNmotTmZ5WFNNb3BIX0d3RWw5RGVLR00teWtmam1ZV0RCSFlVVWFDWC1ybWY5dmVHSTVVcHY3Y0J2TURYME9SWjBjUFdnN0pKTGd6c1ZmcGFNa3cwVXZ1ZlBjN2c?oc=5",
+          "published_at": "2026-12-26T02:43:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUJ3OTFMWDFZaXE2MWVjRFhLNk51andrQUFzc1NUUWhPRUlKM1pMNmotTmZ5WFNNb3BIX0d3RWw5RGVLR00teWtmam1ZV0RCSFlVVWFDWC1ybWY5dmVHSTVVcHY3Y0J2TURYME9SWjBjUFdnN0pKTGd6c1ZmcGFNa3cwVXZ1ZlBjN2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e0cabed3dfe2a1e67d0017c",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:42+00:00",
+      "last_update": "2026-12-26T02:42:42+00:00",
+      "event": "Farmers file complaint with CCP against sugar mills",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "ccp",
+        "complaint",
+        "dawn",
+        "farmers",
+        "file",
+        "mills",
+        "sugar",
+        "with"
+      ],
+      "source_excerpt": "Farmers file complaint with CCP against sugar mills Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUVNdkV5TlFjbVJHRHVNZ2gyWDFYM1lhNld0dmM0QmRvckF5Y1d6SXNSLTQ1UnVGN2ZlS1IzQVN5V2h2Nm1vYVJwcHY1bVVHWXoyZlBmY2VrZ3d6TU5lZVFvSFhPUGw1WWkzMGZPQWU0YjhMcUpJanB5VmdZQlEwckl4c1FaamhRQ0docHB3?oc=5",
+          "published_at": "2026-12-26T02:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUVNdkV5TlFjbVJHRHVNZ2gyWDFYM1lhNld0dmM0QmRvckF5Y1d6SXNSLTQ1UnVGN2ZlS1IzQVN5V2h2Nm1vYVJwcHY1bVVHWXoyZlBmY2VrZ3d6TU5lZVFvSFhPUGw1WWkzMGZPQWU0YjhMcUpJanB5VmdZQlEwckl4c1FaamhRQ0docHB3?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df8ad46d0e14cd71adf5c22f",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:43:22+00:00",
+      "last_update": "2026-12-26T02:43:22+00:00",
+      "event": "NCCIA, PTA approached to investigate fake e-challan scam",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approached",
+        "challan",
+        "dawn",
+        "fake",
+        "investigate",
+        "nccia",
+        "pta",
+        "scam"
+      ],
+      "source_excerpt": "NCCIA, PTA approached to investigate fake e-challan scam Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmtxcUpmT09reHFyMFJIeU5ncS1tR1hIWDZwd3MtbVJiZFktQlFNT3A3a1dBQkZkUjJVUHVPZkIxUDZOVC1JZDVoYXJGMkRpaVgzMWIza09iMC1faFRFRHlfVUJjOHQ1cnZIYUt3dEhHczh0TDdMS2puaXNpaUNTMHBDZ3JtUVcwVGt3bEhhZHM5eXM?oc=5",
+          "published_at": "2026-12-26T02:43:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmtxcUpmT09reHFyMFJIeU5ncS1tR1hIWDZwd3MtbVJiZFktQlFNT3A3a1dBQkZkUjJVUHVPZkIxUDZOVC1JZDVoYXJGMkRpaVgzMWIza09iMC1faFRFRHlfVUJjOHQ1cnZIYUt3dEhHczh0TDdMS2puaXNpaUNTMHBDZ3JtUVcwVGt3bEhhZHM5eXM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "97a5bea4ef4eae9294c0febf",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:43:22+00:00",
+      "last_update": "2026-12-26T02:43:49+00:00",
+      "event": "Operation against encroachments continues: CDA",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "cda",
+        "continues",
+        "dawn",
+        "encroachments",
+        "operation"
+      ],
+      "source_excerpt": "Operation against encroachments continues: CDA Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQXZUUkZHbWJFTHBWd0RoRlo0eWVpZXlYR0Y2YkZWbTlUOVRnZjV0WV9XX1JBS19SUWJLZVZaMVVjQmFvVm9pTmVHYmQ1bENpQ1lQSFk0cXR0bXdQUVVocF9qQ0ctdUFWcHNVcXhGWVVZWllCbHFUMW1PcmxnUTkyTmk0VGp2Zw?oc=5",
+          "published_at": "2026-12-26T02:43:22+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZi1KRl81SXd4WEdDQjJINVVNT2Z0bTF6VkEzOWh0MTJaN2FiM1FPalROOUNyS3dtWUhNYlY2c2tDWjhVTlVqZS1MTGRaZjBLYk9XamxTQ09wSUd5bl9hZExTUkVBQ2ZWdVd1MFg0c0RJYVhTRTBfdzFtT0hHNEFMaw?oc=5",
+          "published_at": "2026-12-26T02:43:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQXZUUkZHbWJFTHBWd0RoRlo0eWVpZXlYR0Y2YkZWbTlUOVRnZjV0WV9XX1JBS19SUWJLZVZaMVVjQmFvVm9pTmVHYmQ1bENpQ1lQSFk0cXR0bXdQUVVocF9qQ0ctdUFWcHNVcXhGWVVZWllCbHFUMW1PcmxnUTkyTmk0VGp2Zw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "70e643b1ee6ecec7827ab06b",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:42+00:00",
+      "last_update": "2026-12-26T02:42:42+00:00",
+      "event": "Six killed in road accidents",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accidents",
+        "dawn",
+        "killed",
+        "road",
+        "six"
+      ],
+      "source_excerpt": "Six killed in road accidents Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JUWxIMExOa1VGTjM1ODhNeXo0MktUQm9PRUE3amtKTDEzcFhhYjBEM0FjalFhVXNhOTNwdGZuVWs3eFZMYVZoYk83SUNOY2xpY1NKVjhHNmpDVEI1S2FGeXNPNTktUW1hdm5ISmUtZw?oc=5",
+          "published_at": "2026-12-26T02:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JUWxIMExOa1VGTjM1ODhNeXo0MktUQm9PRUE3amtKTDEzcFhhYjBEM0FjalFhVXNhOTNwdGZuVWs3eFZMYVZoYk83SUNOY2xpY1NKVjhHNmpDVEI1S2FGeXNPNTktUW1hdm5ISmUtZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "295c148514df9b3692a2be79",
+      "remembered_at": "2026-12-26T03:10:03.280283+00:00",
+      "event_date": "2026-12-26T02:42:42+00:00",
+      "last_update": "2026-12-26T02:42:42+00:00",
+      "event": "Woman dies after car hits police cabin",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cabin",
+        "car",
+        "dawn",
+        "dies",
+        "hits",
+        "police",
+        "woman"
+      ],
+      "source_excerpt": "Woman dies after car hits police cabin Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1eW1ieTVfRHRNS1pPUjVqaGlxR2NmbXd5SHBWcUtUVk5jeEF1Qm1xRVRyWldzZG1vTUdJV2hQdTg4MFZfeWowT05NMkdLMFR4bDAxRGxzNVRwZGRrb0ZXTjd5d005SjQ3Sk1uOER1RjctZVE5T0x3Q3YxWHA?oc=5",
+          "published_at": "2026-12-26T02:42:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1eW1ieTVfRHRNS1pPUjVqaGlxR2NmbXd5SHBWcUtUVk5jeEF1Qm1xRVRyWldzZG1vTUdJV2hQdTg4MFZfeWowT05NMkdLMFR4bDAxRGxzNVRwZGRrb0ZXTjd5d005SjQ3Sk1uOER1RjctZVE5T0x3Q3YxWHA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-25T23:23:16.089255+00:00"
+  "updated_at": "2026-12-26T03:10:03.280283+00:00"
 }

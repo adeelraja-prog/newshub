@@ -1,10 +1,10 @@
-# News Hub report - Sat 26 Dec, 04:23 AM PKT
+# News Hub report - Sat 26 Dec, 08:10 AM PKT
 
 ## Collection
-- New items this run: 58 | items in rolling pool: 164
-- Unique story clusters: 140 (duplicates merged: 24)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 2
-- Items per outlet: The Express Tribune 21, Al Jazeera 8, Geo News 5, Jang Urdu 4, Pakistan Today 2, UNITED24 Media 2, The News International 1, thedailystar.com 1, AP News 1, Engadget 1, GSMArena 1, BBC World 1
+- New items this run: 117 | items in rolling pool: 175
+- Unique story clusters: 151 (duplicates merged: 24)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
+- Items per outlet: Dawn 82, Al Jazeera 11, Dawn Latest 7, Dawn Pakistan 4, Dunya News 2, The Guardian 2, GSMArena 1, BBC Technology 1, BBC World 1, WSJ 1, Türkiye Today 1, Iran International 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,140 +24,165 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 3 | failed: 2 | malformed/partial: 2
+- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: CNN India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US Military Reports No Major Long-Range Attacks During Ukraine Ceasefire  [NORMAL]
-- Poster: یوکرین جنگ: کرسمس سیز فائر کے دوران بڑے حملوں کی کوئی اطلاع نہیں / No Major Long-Range Attacks Reported During Ukraine Ceasefire | category world
-- Alternative headline: Russia and Ukraine Observe Rare Quiet During Christmas Ceasefire
+### PM Shehbaz urges nation to rise above political divisions for economic growth  [NORMAL]
+- Poster: وزیراعظم کا سیاسی تقسیم سے بالاتر ہو کر معاشی ترقی پر زور / PM urges nation to rise above petty divisions | category politics
+- Alternative headline: PM Shehbaz calls for unity and reconciliation on Quaid-e-Azam's birth anniversary
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire
-- Supporting coverage: Reuters, Geo News
-- Keywords: Ukraine ceasefire, Russia, US military, Christmas truce, long-range attacks, Dmitry Peskov | hashtags: #Ukraine #Russia #Ceasefire #US #WorldNews
-- Scheduled: Sat 26 Dec, 04:23 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Shehbaz Sharif, cabinet meeting, Mazar-i-Quaid, economic recovery, politics, Pakistan | hashtags: #ShehbazSharif #Pakistan #QuaidAzam #Economy #Politics
+- Scheduled: Sat 26 Dec, 08:10 AM PKT
 - Caption:
 ```
-Russia and Ukraine halted major long-range attacks for a Christmas truce, bringing rare quiet to Ukrainian cities.
+Prime Minister Shehbaz Sharif has called on political leaders and citizens to rise above personal interests and divisions to steer Pakistan towards prosperity.
 
-Russia and Ukraine both halted major long-range attacks for a Christmas truce, bringing rare quiet to Ukrainian cities, although battlefield clashes and drone strikes continued near the front line. The 48-hour ceasefire is part of a US-backed peace effort.
+Addressing a federal cabinet meeting at Mazar-i-Quaid on Quaid-i-Azam's 150th birth anniversary, Prime Minister Shehbaz Sharif urged the nation to overcome political confrontation and personal egos. He stressed that economic recovery must benefit ordinary households, emphasizing merit, job creation, and equal opportunities for youth.
 
-روس اور یوکرین دونوں نے کرسمس کی عارضی جنگ بندی کے دوران بڑے طویل فاصلے کے حملے روک دیے ہیں، جس سے یوکرین کے شہروں میں نایاب خاموشی چھا گئی ہے، اگرچہ فرنٹ لائن کے قریب جھڑپیں جاری رہیں۔
+قائد اعظم کے 150 ویں یوم پیدائش پر مزار قائد پر وفاقی کابینہ کے اجلاس سے خطاب کرتے ہوئے وزیراعظم شہباز شریف نے قوم پر زور دیا کہ وہ سیاسی محاذ آرائی اور ذاتی مفادات سے بالاتر ہو کر کام کریں۔ انہوں نے اس بات پر زور دیا کہ معاشی بحالی کا فائدہ عام گھرانوں تک پہنچنا چاہیے۔
 
-First reported by Geo News; also reported by Reuters
+According to Dawn Pakistan
 
-#Ukraine #Russia #Ceasefire #US #WorldNews
+#ShehbazSharif #Pakistan #QuaidAzam #Economy #Politics
 ```
 
-### Pakistan Invalidates Al Jazeera Office Permits  [NORMAL]
-- Poster: پاکستان نے الجزیرہ کے دفتر کے پرمٹس منسوخ کر دیے / Pakistan Invalidates Al Jazeera Office Permits | category politics
-- Alternative headline: Al Jazeera Bureau Permits Cancelled by Pakistan Authorities
+### President Zardari pays tribute to Christian community on Christmas  [NORMAL]
+- Poster: صدر زرداری کا مسیحی برادری کے کردار کو خراج تحسین / Zardari lauds Christian community's role | category other
+- Alternative headline: Zardari lauds Christian community's vital role in Pakistan's progress
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Al Jazeera, Pakistan, office permits, media, news | hashtags: #Pakistan #AlJazeera #Media
-- Scheduled: Sat 26 Dec, 04:33 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5
+- Supporting coverage: The Express Tribune, Dawn
+- Keywords: Asif Ali Zardari, Christian community, Christmas, Pakistan, tribute | hashtags: #AsifAliZardari #Christmas #Pakistan #ChristianCommunity
+- Scheduled: Sat 26 Dec, 08:20 AM PKT
 - Caption:
 ```
-Authorities in Pakistan have invalidated the office permits for international news broadcaster Al Jazeera.
+President Asif Ali Zardari has lauded the vital contributions and role of the Christian community in Pakistan on the occasion of Christmas.
 
-Pakistan has invalidated the office permits for international news broadcaster Al Jazeera, according to reports by The Express Tribune. Further details regarding the specific reasons or official notifications were not immediately detailed in the brief report.
+President Asif Ali Zardari praised the Christian community for their significant role and contributions to the development and progress of Pakistan, offering warm wishes on the occasion of Christmas.
 
-ایکسپریس ٹ্রিবিউন کی رپورٹ کے مطابق پاکستان نے بین الاقوامی نشریاتی ادارے الجزیرہ کے دفتر کے پرمٹس کو منسوخ کر دیا ہے۔ اس فیصلے سے متعلق مزید تفصیلات فوری طور پر سامنے نہیں آ سکیں۔
+صدر آصف علی زرداری نے کرسمس کے موقع پر پاکستان کی ترقی اور فلاح و بہبود میں مسیحی برادری کے اہم کردار اور خدمات کو سراہا ہے۔
 
 First reported by The Express Tribune
 
-#Pakistan #AlJazeera #Media
+#AsifAliZardari #Christmas #Pakistan #ChristianCommunity
 ```
 
-### Building Quaid's Pakistan a Shared Responsibility: Prime Minister  [NORMAL]
-- Poster: قائد کا پاکستان بنانا ہم سب کی مشترکہ ذمہ داری ہے: وزیراعظم / Building Quaid's Pakistan a Shared Responsibility: PM | category politics
-- Alternative headline: PM Emphasizes Collective Effort to Realize Quaid-e-Azam's Vision
+### Global community expresses solidarity with Pakistan following deadly KP bombing  [NORMAL]
+- Poster: کے پی میں بم دھماکے کے بعد عالمی برادری کا پاکستان سے اظہار یکجہتی / World rallies behind Pakistan after KP bombing | category other
+- Alternative headline: World rallies behind Pakistan after tragic KP bomb blast
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Quaid's Pakistan, Prime Minister, shared responsibility, vision, Pakistan | hashtags: #Pakistan #PrimeMinister #QuaideAzam #Vision
-- Scheduled: Sat 26 Dec, 04:43 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: KP bombing, World rallies, Pakistan, terrorism, solidarity | hashtags: #Pakistan #KhyberPakhtunkhwa #GlobalSupport #CounterTerrorism
+- Scheduled: Sat 26 Dec, 08:30 AM PKT
 - Caption:
 ```
-Prime Minister stresses that constructing a progressive nation in line with Quaid-e-Azam's vision is a collective duty.
+International leaders and nations have expressed strong support and solidarity with Pakistan following the recent deadly bombing in Khyber Pakhtunkhwa.
 
-Prime Minister stated that building Quaid-e-Azam's Pakistan is a shared responsibility, emphasizing national unity and adherence to the founding father's principles for the country's development and prosperity.
+The international community has rallied behind Pakistan, offering strong condemnations of the deadly bombing in Khyber Pakhtunkhwa and expressing full support and solidarity with the government and people of Pakistan in combating terrorism.
 
-وزیراعظم نے کہا ہے کہ قائد اعظم کے وژن کے مطابق پاکستان کی تعمیر ہم سب کی مشترکہ ذمہ داری ہے، انہوں نے ملک کی ترقی اور خوشحالی کے لیے قومی اتحاد پر زور دیا۔
+عالمی برادری نے خیبر پختونخوا میں ہونے والے ہلاکت خیز بم دھماکے کی شدید مذمت کرتے ہوئے پاکستان کے ساتھ بھرپور یکجہتی اور حمایت کا اظہار کیا ہے۔
 
-First reported by The Express Tribune
+According to Dawn
 
-#Pakistan #PrimeMinister #QuaideAzam #Vision
+#Pakistan #KhyberPakhtunkhwa #GlobalSupport #CounterTerrorism
 ```
 
-### Mushahid Announces Allama Iqbal Forums Across Pakistan Ahead of Birth Anniversary  [NORMAL]
-- Poster: مشاہد حسین نے علامہ اقبال کی 150 ویں سالگرہ پر ملک بھر میں فورمز بنانے کا اعلان کر دیا / Mushahid Announces Allama Iqbal Forums Across Pakistan | category politics
-- Alternative headline: Allama Iqbal Forums to Be Established Nationwide Ahead of 150th Anniversary
+### Severe winter storm and intense heatwave disrupt Christmas across the Americas  [NORMAL]
+- Poster: شدید موسم نے امریکہ اور برازیل میں کرسمس کی خوشیاں متاثر کر دیں / Extreme weather batters Americas on Christmas | category weather
+- Alternative headline: Extreme weather ruins holiday travel in US and triggers heat alerts in Brazil
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Allama Iqbal forums, Mushahid, birth anniversary, Pakistan, philosophy | hashtags: #AllamaIqbal #Pakistan #Anniversary #Philosophy
-- Scheduled: Sat 26 Dec, 04:53 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas
+- Supporting coverage: Dawn Latest
+- Keywords: extreme weather, winter storm, US flights, Brazil heatwave, Christmas travel, power outages | hashtags: #Weather #USStorm #BrazilHeatwave #Christmas #FlightDelays
+- Scheduled: Sat 26 Dec, 08:40 AM PKT
 - Caption:
 ```
-Plans have been unveiled to establish Allama Iqbal forums across Pakistan ahead of the upcoming 150th birth anniversary.
+Extreme weather has disrupted Christmas celebrations across the Americas, bringing heavy snow and flight delays to the US alongside intense heat in Brazil.
 
-Mushahid has announced the establishment of Allama Iqbal forums across Pakistan in preparations leading up to the 150th birth anniversary of the national poet, aiming to promote his philosophy and vision.
+A powerful winter storm disrupted holiday travel across the United States, causing thousands of flight delays and cancellations alongside widespread power outages in the Northeast. Meanwhile, major Brazilian cities like Rio de Janeiro and Sao Paulo faced punishing heatwaves.
 
-مشاہد نے قومی شاعر علامہ اقبال کی 150 ویں سالگرہ کی مناسبت سے پورے پاکستان میں علامہ اقبال فورمز قائم کرنے کا اعلان کیا ہے تاکہ ان کے فلسفے کو اجاگر کیا جا سکے۔
+امریکہ میں شدید سردی کے طوفان نے کرسمس کی چھٹیوں کے دوران پروازوں اور سفری انتظامات کو درہم برہم کر دیا جبکہ شمال مشرق میں بجلی بھی معطل ہو گئی۔ دوسری جانب برازیل کے شہروں میں شدید گرمی کی لہر ریکارڈ کی گئی۔
 
-First reported by The Express Tribune
+According to Dawn Latest
 
-#AllamaIqbal #Pakistan #Anniversary #Philosophy
+#Weather #USStorm #BrazilHeatwave #Christmas #FlightDelays
 ```
 
-### Britney Spears Recalls Being 'Young, Dumb, and in Love' Amid Timberlake Drama  [NORMAL]
-- Poster: برٹنی سپیئرز کا ماضی کو یاد کرتے ہوئے 'جوان اور محبت میں پاگل' ہونے کا اعتراف / Britney Spears Recalls Being Young and in Love Amid Drama | category fashion
-- Alternative headline: Pop Star Britney Spears Reflects on Past Relationship Amid Justin Timberlake Docuseries
+### Iran keeps Strait of Hormuz open specifically for Chinese shipping  [NORMAL]
+- Poster: ایران نے چین کے لیے آبنائے ہرمز کھلی رکھی / Iran keeps Hormuz open for China | category world
+- Alternative headline: Reports indicate Iran maintains Strait of Hormuz access for China
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696540-britney-spears-recalls-being-young-dumb-and-in-love-amid-timberlake-drama
-- Supporting coverage: Geo News
-- Keywords: Britney Spears, Justin Timberlake, Instagram, documentary, pop star | hashtags: #BritneySpears #JustinTimberlake #Entertainment #PopCulture
-- Scheduled: Sat 26 Dec, 05:03 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Strait of Hormuz, Iran, China, shipping, Middle East | hashtags: #Iran #China #StraitOfHormuz #Geopolitics
+- Scheduled: Sat 26 Dec, 08:50 AM PKT
 - Caption:
 ```
-Pop star Britney Spears reflected on her past in a social media post amid discussions surrounding her ex Justin Timberlake.
+Reports indicate that Iran has kept the strategic Strait of Hormuz open to facilitate shipping operations for China.
 
-Pop star Britney Spears recalled being 'young, dumb, and in love' in a Christmas Eve Instagram post, days after publicly defending her ex-boyfriend Justin Timberlake following backlash over his new documentary series.
+Reports have emerged detailing strategic regional arrangements, noting that Iran has maintained access through the crucial Strait of Hormuz specifically to accommodate Chinese vessels and interests.
 
-پاپ اسٹار برٹنی سپیئرز نے کرسمس کے موقع پر سوشل میڈیا پوسٹ میں اپنی جوانی اور ماضی کے رشتوں کو یاد کرتے ہوئے کہا کہ وہ محبت میں نااداں تھیں، یہ بیان جسٹن ٹمبرلیک کی نئی دستاویزی فلم کے بعد سامنے آیا۔
+رپورٹس کے مطابق ایران نے چین کے بحری جہازوں اور تجارتی مفادات کی نقل و حمل کو جاری رکھنے کے لیے آبنائے ہرمز کو کھلا رکھا ہے۔
 
-First reported by Geo News
+According to Dawn
 
-#BritneySpears #JustinTimberlake #Entertainment #PopCulture
+#Iran #China #StraitOfHormuz #Geopolitics
 ```
 
-- Indian outlets blocked this run: 4 items
+### LHC rules 10-year disqualification mandatory in NAB plea bargain cases  [NORMAL]
+- Poster: نیب پلی بارین کیسز میں نااہلی لازمی قرار، لاہور ہائی کورٹ کا فیصلہ / LHC says disqualification binding in plea bargains | category courts
+- Alternative headline: Lahore High Court declares public office disqualification binding after NAB plea bargain
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases
+- Supporting coverage: Dawn Pakistan, Dawn
+- Keywords: Lahore High Court, NAB plea bargain, disqualification, public office, corruption case | hashtags: #LHC #NAB #PakistanCourts #AntiCorruption #Law
+- Scheduled: Sat 26 Dec, 09:00 AM PKT
+- Caption:
+```
+The Lahore High Court has ruled that individuals who enter into a NAB plea bargain face a mandatory 10-year disqualification from holding public office.
+
+The Lahore High Court ruled that a person entering a NAB plea bargain is deemed convicted and must face a strict 10-year disqualification from public office, leaving courts with no discretion to withhold the ban. The ruling came while dismissing a revenue official's appeal.
+
+لاہور ہائی کورٹ نے فیصلہ دیا ہے کہ نیب کے ساتھ پلی بارین کرنے والا شخص مجرم مانا جاتا ہے اور اسے سرکاری عہدے کے لیے 10 سالہ نااہلی کا سامنا کرنا ہوگا جس میں عدالت کے پاس کوئی صوابدیدی اختیار نہیں۔
+
+According to Dawn Pakistan
+
+#LHC #NAB #PakistanCourts #AntiCorruption #Law
+```
+
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 4
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -325,19 +350,22 @@ First reported by Geo News
 - [published] normal | Overseas Pakistanis Granted Online Access to Passport and NADRA Servic | Fri 25 Dec, 06:01 PM PKT
 - [queued] promo | [YouTube] PAKISTAN JOURNALISM EXPOSED! Who Is Producing The Tout Journ | Sat 26 Dec, 12:00 AM PKT
 - [published] normal | US Military Reports No Major Long-Range Attacks During Ukraine Ceasefi | Sat 26 Dec, 04:23 AM PKT
-- [queued] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
+- [published] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
 - [queued] normal | Building Quaid's Pakistan a Shared Responsibility: Prime Minister | Sat 26 Dec, 04:43 AM PKT
 - [queued] normal | Mushahid Announces Allama Iqbal Forums Across Pakistan Ahead of Birth  | Sat 26 Dec, 04:53 AM PKT
 - [queued] normal | Britney Spears Recalls Being 'Young, Dumb, and in Love' Amid Timberlak | Sat 26 Dec, 05:03 AM PKT
+- [queued] normal | PM Shehbaz urges nation to rise above political divisions for economic | Sat 26 Dec, 08:10 AM PKT
+- [queued] normal | President Zardari pays tribute to Christian community on Christmas | Sat 26 Dec, 08:20 AM PKT
+- [queued] normal | Global community expresses solidarity with Pakistan following deadly K | Sat 26 Dec, 08:30 AM PKT
+- [queued] normal | Severe winter storm and intense heatwave disrupt Christmas across the  | Sat 26 Dec, 08:40 AM PKT
+- [queued] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
+- [queued] normal | LHC rules 10-year disqualification mandatory in NAB plea bargain cases | Sat 26 Dec, 09:00 AM PKT
 
 ## Publishing this run
-- Published 'US Military Reports No Major Long-Range Attacks During Ukraine Ceasefire'.
+- Published 'Pakistan Invalidates Al Jazeera Office Permits'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7384 | output tokens: 3021
+- Calls: 3 | prompt tokens: 5716 | output tokens: 3071
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
