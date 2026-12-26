@@ -321334,7 +321334,1371 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1d029c47710739f27fbcc3e0",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T06:45:00+00:00",
+      "last_update": "2026-12-26T09:07:00+00:00",
+      "event": "Kyiv faces missile attack as Russia-Ukraine Christmas truce ends",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "christmas",
+        "ends",
+        "faces",
+        "kyiv",
+        "missile",
+        "russia",
+        "samaa",
+        "truce",
+        "ukraine"
+      ],
+      "source_excerpt": "Kyiv faces missile attack as Russia-Ukraine Christmas truce ends samaa tv",
+      "sources": [
+        {
+          "name": "Yahoo News New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVNya1FLMHRkcVRrUFNOUDhTaUJjaExHanVJVWtfQkNQUmFxWUJDMVdpb2tXSWpBQ2M5b0NQd2Ftc2lHNnpacWk4aFY3X2Faa2E2MGxoNVBSell1aUM1YjM2aDAwV0ZyQTVyR2VfdmtsZlpYYklDNzhLUE1lSkJfSnVn?oc=5",
+          "published_at": "2026-12-26T06:45:00+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUVTVGhVZTQ3YjBHeDJiUG9LUlFZbUdlb3AyVENnUThzZVZNQlhpcTBjWERVOUt6LVpwd3gtMnRNNENzWHN3eVBTYkxuUWlOQXpYZGFGYUd3eGxiNy13bFFGR0c2bm9EeGgzM05tX2JaWGhNYlgxTmFVNFBsMFIySnB3NzdYTDEza0tsbzE1UlZQUHRlY1VQTEFwazQ?oc=5",
+          "published_at": "2026-12-26T07:23:13+00:00"
+        },
+        {
+          "name": "EA WorldView",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnlqQm1SUFhzaEt5QkR2WWUzSWRkNmExdDJuODNXc3FEZGppYXd6RVROUEhZQUpMSy15TlQ5b19zREJUT2NNbmgtUXJvTnIwS3JQbjdwOWphVzRJLU5CZjRiZC1xamM5aFdtMERTVEoxWXdGV3FFZlZXVkJiRnRJN21iSnVjdjBraDlPbUVKb3NtRl9MVG43Q1VaOGEtQQ?oc=5",
+          "published_at": "2026-12-26T07:24:59+00:00"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ19MTlVmaE5OT0wtYkpSYnVuODNjUDJXcXUzdi13WGhXY3ZSTDFUUWZBbHExRU5paWQyRFo5ZVRVVW1FUTVURW1fVkhqWkhzVmFDaUpFQUFCN1puWkYyY0NpZjIzWGFEZ2Z4SzJkVTRfeUVIZFd1Y0ZPT0ZOemZFNEhjNTZUeHNocWtwV2l4R1pBRUUxYngtZQ?oc=5",
+          "published_at": "2026-12-26T07:42:42+00:00"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3I0TkMzLW9rZGRaLS1EOHI1X2pMUmVrTTJYSXVCclhCTGwyX0pkZGFiend0WVlwWWxYOXp1MmpqNkMycXI0T1NIbTc3enNIdGlaQ1dqeFdVVHZhZUlWa3RsMkpPWXRua2xFc0hGNjNOa2pVaVZueDRWakpJSENMbmNCWmNuMHFFNk5HNzhaaXg3Z09RQUdrTg?oc=5",
+          "published_at": "2026-12-26T09:07:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUVTVGhVZTQ3YjBHeDJiUG9LUlFZbUdlb3AyVENnUThzZVZNQlhpcTBjWERVOUt6LVpwd3gtMnRNNENzWHN3eVBTYkxuUWlOQXpYZGFGYUd3eGxiNy13bFFGR0c2bm9EeGgzM05tX2JaWGhNYlgxTmFVNFBsMFIySnB3NzdYTDEza0tsbzE1UlZQUHRlY1VQTEFwazQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5f9c551566a847951e4d0081",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:19:56+00:00",
+      "last_update": "2026-12-26T08:40:47+00:00",
+      "event": "Karachi Port handles deepest-draft vessel in its history",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deepest",
+        "draft",
+        "handles",
+        "history",
+        "its",
+        "karachi",
+        "port",
+        "samaa",
+        "vessel"
+      ],
+      "source_excerpt": "Karachi Port handles deepest-draft vessel in its history samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQampSWnNaS2NmS2NlQ0w4T1AxTzNSUjU5MUR4LUJXdzJyeXZLNkt2T1FONFpoRldheXl4b1lpV1gxbWhnaUNYdGRkaVd6SjktVWdmenVJb2pXbDI5UXlhVTRhblp1RllHbEhYSUlERm9VaG9VUEpYZU16TmlNQVFJQVlYanYwTXlRRENhQi1nMzR1UQ?oc=5",
+          "published_at": "2026-12-26T08:19:56+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12bGFEbm5LcTBXdFNfb3NHWnhZRmV3d05Gb2xXeGNOYkRCcEt4RlBld0JZQ1JzRnc2TzhvX3FuOU9lYkRIOW5zNjc1LUJDcGwxNmlDVQ?oc=5",
+          "published_at": "2026-12-26T08:32:40+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+          "published_at": "2026-12-26T08:40:47+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUZCVnZjaXN0VTNQX1JITTZ5NUxxU2M2MDZSZTJGRk1PVUhIYUwtaXJnYXJ5anhVRVc2TmNXbEZfdlhSbDA2OFBweGdabXBxWi1XMHBGcFJTMm9tSGM1WUJDTE5OT0VpQXl6S0c4Z0JEVTNheFpad1lUb3UzNUJiQXdFZ2lnNHRZYm1oNEozV2h0bVA5Rkh4RjFxMVRoNFhXMDB5b2JfNFRkZlJZNFo2TGViYkdJVXJjTFZhRC0yVzRDNm1NM0hF?oc=5",
+          "published_at": "2026-12-26T08:40:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQampSWnNaS2NmS2NlQ0w4T1AxTzNSUjU5MUR4LUJXdzJyeXZLNkt2T1FONFpoRldheXl4b1lpV1gxbWhnaUNYdGRkaVd6SjktVWdmenVJb2pXbDI5UXlhVTRhblp1RllHbEhYSUlERm9VaG9VUEpYZU16TmlNQVFJQVlYanYwTXlRRENhQi1nMzR1UQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b41bb1376c76026e6976a9eb",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:51:05+00:00",
+      "last_update": "2026-12-26T09:08:28+00:00",
+      "event": "Boko Haram attack kills 56 Chadian soldiers, injures 145",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "145",
+        "attack",
+        "boko",
+        "chadian",
+        "haram",
+        "injures",
+        "kills",
+        "samaa",
+        "soldiers"
+      ],
+      "source_excerpt": "Boko Haram attack kills 56 Chadian soldiers, injures 145 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFpuTE9vOXg3Y09zVFJNYTd5V1dnYUFiTzRpa1ZZdVVkMHZCeEZXcUFJNkVkQVlOTzB2enJZRXZuZTlvY2l0LW5lakRaZFlhZ09OQVJIMWU0VFhLNjdkcUFLQ01JVml0NXVRN2pZSkdmWHBZZVhJdDFTejJlanJEMlNUN0U1R0dJME5JOTBPNVA?oc=5",
+          "published_at": "2026-12-26T07:51:05+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T08:34:20+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "published_at": "2026-12-26T09:08:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFpuTE9vOXg3Y09zVFJNYTd5V1dnYUFiTzRpa1ZZdVVkMHZCeEZXcUFJNkVkQVlOTzB2enJZRXZuZTlvY2l0LW5lakRaZFlhZ09OQVJIMWU0VFhLNjdkcUFLQ01JVml0NXVRN2pZSkdmWHBZZVhJdDFTejJlanJEMlNUN0U1R0dJME5JOTBPNVA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "afa9aacbfa6fdf0cc0f963c6",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:30:35+00:00",
+      "last_update": "2026-12-26T07:43:35+00:00",
+      "event": "Brazil retirement home fire kills 14, injures 8",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brazil",
+        "fire",
+        "home",
+        "injures",
+        "kills",
+        "retirement",
+        "samaa"
+      ],
+      "source_excerpt": "Brazil retirement home fire kills 14, injures 8 samaa tv",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+          "published_at": "2026-12-26T07:30:35+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS29lQ3RVS3lmUEx0RU5waFhrLVltUzB1OTlfWU5NLS10MjExNlM4em1aQUl2dGFTMFBQaTctX183ZXlSTElOUG0zUkxyZzZubm1rNWVVVzhZRHA4VHZGOVRnRUl4NVFBdmhOV2Q5YTg5VGtFQWxoQllTOHpVTTZPZ1lDa0k?oc=5",
+          "published_at": "2026-12-26T07:43:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS29lQ3RVS3lmUEx0RU5waFhrLVltUzB1OTlfWU5NLS10MjExNlM4em1aQUl2dGFTMFBQaTctX183ZXlSTElOUG0zUkxyZzZubm1rNWVVVzhZRHA4VHZGOVRnRUl4NVFBdmhOV2Q5YTg5VGtFQWxoQllTOHpVTTZPZ1lDa0k?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8380a6e1b9eeb188bd2238f5",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:10:59+00:00",
+      "last_update": "2026-12-26T07:25:15+00:00",
+      "event": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "boom",
+        "china",
+        "demand",
+        "diamond",
+        "fading",
+        "global",
+        "grown",
+        "industry",
+        "lab",
+        "squeeze"
+      ],
+      "source_excerpt": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+          "published_at": "2026-12-26T07:10:59+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+          "published_at": "2026-12-26T07:25:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+        "publisher_url": "https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "81e37ccddb224cd91b332545",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:46:44+00:00",
+      "last_update": "2026-12-26T08:52:56+00:00",
+      "event": "Murder case registered after TikToker found dead at home near Charsadda-Mardan border",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "border",
+        "case",
+        "charsadda",
+        "dawn",
+        "dead",
+        "found",
+        "home",
+        "mardan",
+        "murder",
+        "near",
+        "registered",
+        "tiktoker"
+      ],
+      "source_excerpt": "Murder case registered after TikToker found dead at home near Charsadda-Mardan border Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjJNVnRsTVZyMHNnRkxLNXRMVnFsc3EtQkRVUWFBcHgwdHktV0J1UVg3b1lFMldxWmNmTHZLMGRsUEI0QUJrWTZrSFB5VFVmVVl0emxLWXJhMk5qZ29IVjhDZkstTDFSbnhFU0hLTFZuUlpQSlMxbWhEMUp1Z0Vmbk1LQ2ZLMTQ0WTdhcS1nRVU2QU5FRmxOMXhuWjZOOXFGY0JhSDZaQlNsQ05DeDEwOWx1UlRpR0o0WmxJ?oc=5",
+          "published_at": "2026-12-26T08:46:44+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2053910/murder-case-registered-after-tiktoker-found-shot-dead-at-home-near-charsadda-mardan-border",
+          "published_at": "2026-12-26T08:52:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjJNVnRsTVZyMHNnRkxLNXRMVnFsc3EtQkRVUWFBcHgwdHktV0J1UVg3b1lFMldxWmNmTHZLMGRsUEI0QUJrWTZrSFB5VFVmVVl0emxLWXJhMk5qZ29IVjhDZkstTDFSbnhFU0hLTFZuUlpQSlMxbWhEMUp1Z0Vmbk1LQ2ZLMTQ0WTdhcS1nRVU2QU5FRmxOMXhuWjZOOXFGY0JhSDZaQlNsQ05DeDEwOWx1UlRpR0o0WmxJ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83c24db358cc9cece650412a",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:53:06+00:00",
+      "last_update": "2026-12-26T09:34:48+00:00",
+      "event": "Sheheryar Munawar teases ‘surprise gift’ for ‘Dar-e-Nijaat’ fans on December 26",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dar",
+        "december",
+        "fans",
+        "for",
+        "gift",
+        "munawar",
+        "nijaat",
+        "sheheryar",
+        "surprise",
+        "teases"
+      ],
+      "source_excerpt": "Sheheryar Munawar teases ‘surprise gift’ for ‘Dar-e-Nijaat’ fans on December 26",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sheheryar-munawar-teases-surprise-gift-for-dar-e-nijaat-fans-on-december-26",
+          "published_at": "2026-12-26T07:53:06+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/sheheryar-munawar-hints-at-special-surprise-for-dar-e-nijaat-viewers/",
+          "published_at": "2026-12-26T09:34:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sheheryar-munawar-teases-surprise-gift-for-dar-e-nijaat-fans-on-december-26",
+        "publisher_url": "https://arynews.tv/sheheryar-munawar-teases-surprise-gift-for-dar-e-nijaat-fans-on-december-26",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "31c412808f7ec7dcbe5a3c4c",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T09:15:55+00:00",
+      "last_update": "2026-12-26T09:15:55+00:00",
+      "event": "Pakistan invites bids for fresh LNG cargo by Dec 28",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bids",
+        "cargo",
+        "dec",
+        "for",
+        "fresh",
+        "invites",
+        "lng",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan invites bids for fresh LNG cargo by Dec 28 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVEVUNHF4UzVwUE9uZE5Bd1FBSXBWUTFZeDRBeC0ycWk3T0U1ckZEMjdrTmFmRXdqdmtaR2tlbHFZT3Vldl8xM2gzV3BZMUIwcnNTbmNweG81bnNWZGNPUHBzSURpbmxBdEN2cE14dUNaN1duc2pwaXpEVE5DbEtTUm1LQkNkRFRPRnhj?oc=5",
+          "published_at": "2026-12-26T09:15:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVEVUNHF4UzVwUE9uZE5Bd1FBSXBWUTFZeDRBeC0ycWk3T0U1ckZEMjdrTmFmRXdqdmtaR2tlbHFZT3Vldl8xM2gzV3BZMUIwcnNTbmNweG81bnNWZGNPUHBzSURpbmxBdEN2cE14dUNaN1duc2pwaXpEVE5DbEtTUm1LQkNkRFRPRnhj?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1faa996b52a2b13798676430",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:38:36+00:00",
+      "last_update": "2026-12-26T08:38:36+00:00",
+      "event": "Pakistan Post releases 15 stamps for Quaid’s 150th birthday",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "150th",
+        "birthday",
+        "for",
+        "pakistan",
+        "post",
+        "quaid",
+        "releases",
+        "samaa",
+        "stamps"
+      ],
+      "source_excerpt": "Pakistan Post releases 15 stamps for Quaid’s 150th birthday samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUk4bkZGM2s5VVliWlR6TFl4ZkpENTZyT2NpLTNGOFp1b1RiMkxNMVl2c2hDQjhFM1M5a2FhNi1wbHFQaS1QX2ktWXBQSnNpVHI2QlJ2Yzk4VEpzZm11cGk0cjRnSXNJVTQ2bUxpVFU2aG1VRTV6UzJoa1V5ZlRUTl9uR0ZielVQUXJaYnRTaXB6bXZXMGc?oc=5",
+          "published_at": "2026-12-26T08:38:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUk4bkZGM2s5VVliWlR6TFl4ZkpENTZyT2NpLTNGOFp1b1RiMkxNMVl2c2hDQjhFM1M5a2FhNi1wbHFQaS1QX2ktWXBQSnNpVHI2QlJ2Yzk4VEpzZm11cGk0cjRnSXNJVTQ2bUxpVFU2aG1VRTV6UzJoa1V5ZlRUTl9uR0ZielVQUXJaYnRTaXB6bXZXMGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "401f9e4a409f2092dafdbb50",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:03:45+00:00",
+      "last_update": "2026-12-26T08:03:45+00:00",
+      "event": "China-backed education initiative launched in 259 schools across Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "259",
+        "across",
+        "backed",
+        "balochistan",
+        "china",
+        "dunya",
+        "education",
+        "initiative",
+        "launched",
+        "news",
+        "schools"
+      ],
+      "source_excerpt": "China-backed education initiative launched in 259 schools across Balochistan Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU09lQzhIMzhHbFo4Rm1XM2xuTE02X0RESXI4Y1JPT1Q2Sl9RZjJpT2dWUDVadFc3am1QWWlFZVlCVnFUUC1fRkpPdmJDMGJac2Q5c083S3lNZ1g2NGc5X2QyRE5GalZ6N1VHZ1djamtQcFBOWHZsVmhVNzlRVkgwSS0tXzBxYXhKZkpGWDFEQ3Y2cjM1NWJOM0lrWFpUMzhoTjJibjNlZHQ5MlQwLVHSAVZBVV95cUxOcHVSajRhQWdOamtjb1g3S2x3SDR3YzgwODUzUktucGJqVjBDVUk0NzRKWV9GNHVaY2doVTRONXBic0pPN3BpejBlbDNOcnVnRTJ1R2VPZw?oc=5",
+          "published_at": "2026-12-26T08:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU09lQzhIMzhHbFo4Rm1XM2xuTE02X0RESXI4Y1JPT1Q2Sl9RZjJpT2dWUDVadFc3am1QWWlFZVlCVnFUUC1fRkpPdmJDMGJac2Q5c083S3lNZ1g2NGc5X2QyRE5GalZ6N1VHZ1djamtQcFBOWHZsVmhVNzlRVkgwSS0tXzBxYXhKZkpGWDFEQ3Y2cjM1NWJOM0lrWFpUMzhoTjJibjNlZHQ5MlQwLVHSAVZBVV95cUxOcHVSajRhQWdOamtjb1g3S2x3SDR3YzgwODUzUktucGJqVjBDVUk0NzRKWV9GNHVaY2doVTRONXBic0pPN3BpejBlbDNOcnVnRTJ1R2VPZw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a2dccf3adbec5e6170815e73",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:54:40+00:00",
+      "last_update": "2026-12-26T08:54:40+00:00",
+      "event": "Gold, silver prices decline in Pakistan amid global market uncertainty",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "decline",
+        "global",
+        "gold",
+        "market",
+        "pakistan",
+        "prices",
+        "silver",
+        "uncertainty"
+      ],
+      "source_excerpt": "Gold, silver prices decline in Pakistan amid global market uncertainty",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gold-silver-prices-decline-in-pakistan-amid-global-market-uncertainty",
+          "published_at": "2026-12-26T08:54:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gold-silver-prices-decline-in-pakistan-amid-global-market-uncertainty",
+        "publisher_url": "https://arynews.tv/gold-silver-prices-decline-in-pakistan-amid-global-market-uncertainty",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f582438e77bc8366b9c5783",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:51:25+00:00",
+      "last_update": "2026-12-26T08:51:25+00:00",
+      "event": "Hania Aamir brings Christmas vibes to Asim Azhar’s tour finale in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aamir",
+        "asim",
+        "azhar",
+        "brings",
+        "christmas",
+        "finale",
+        "hania",
+        "karachi",
+        "tour",
+        "vibes"
+      ],
+      "source_excerpt": "Hania Aamir brings Christmas vibes to Asim Azhar’s tour finale in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hania-aamir-brings-christmas-vibes-to-asim-azhars-tour-finale-in-karachi",
+          "published_at": "2026-12-26T08:51:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/hania-aamir-brings-christmas-vibes-to-asim-azhars-tour-finale-in-karachi",
+        "publisher_url": "https://arynews.tv/hania-aamir-brings-christmas-vibes-to-asim-azhars-tour-finale-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "137c3f1fd37c1b76be3b1a1c",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:42:53+00:00",
+      "last_update": "2026-12-26T08:42:53+00:00",
+      "event": "Geo Pakistan - 25th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "25th",
+        "december",
+        "geo",
+        "news",
+        "pakistan"
+      ],
+      "source_excerpt": "Geo Pakistan - 25th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYTVadG5oWHBpUExUbVZzTXlWZzR2VVpGejFiaTdHZ1NVcUQ1aEc3MW5YV1E4bnd4TlpNRTMwR1ItN25aVXpLR1lEV0tUOE5vT1dFTkg5TVFHcDR2bGdicUN1YWlpeklsVGhkSzNUU2hBazg2TGhqblM5RlBLRXY1RHNB?oc=5",
+          "published_at": "2026-12-26T08:42:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYTVadG5oWHBpUExUbVZzTXlWZzR2VVpGejFiaTdHZ1NVcUQ1aEc3MW5YV1E4bnd4TlpNRTMwR1ItN25aVXpLR1lEV0tUOE5vT1dFTkg5TVFHcDR2bGdicUN1YWlpeklsVGhkSzNUU2hBazg2TGhqblM5RlBLRXY1RHNB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f59cd504b68eca8d69faf97",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:41:19+00:00",
+      "last_update": "2026-12-26T08:41:19+00:00",
+      "event": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dunya",
+        "latest",
+        "news",
+        "pakistan",
+        "sports",
+        "videos",
+        "world"
+      ],
+      "source_excerpt": "Dunya News - Latest News, Pakistan News, World News, Sports News and Videos Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+          "published_at": "2026-12-26T08:41:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE04endIOGU0MGxTbzM2cUYxU0RuX0hvSTFtdTF4cThMVkNKTEJUYmdrM0VWSkN5ZkR1?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61ec1c2a44eb538ed59186a9",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:47:00+00:00",
+      "last_update": "2026-12-26T07:47:00+00:00",
+      "event": "New provinces can end hereditary politics in Pakistan: Mustafa Kamal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "end",
+        "hereditary",
+        "kamal",
+        "mustafa",
+        "new",
+        "pakistan",
+        "politics",
+        "provinces"
+      ],
+      "source_excerpt": "New provinces can end hereditary politics in Pakistan: Mustafa Kamal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/new-provinces-can-end-hereditary-politics-in-pakistan-mustafa-kamal",
+          "published_at": "2026-12-26T07:47:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/new-provinces-can-end-hereditary-politics-in-pakistan-mustafa-kamal",
+        "publisher_url": "https://arynews.tv/new-provinces-can-end-hereditary-politics-in-pakistan-mustafa-kamal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5429c88420df71f5902fe538",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:31:23+00:00",
+      "last_update": "2026-12-26T07:31:23+00:00",
+      "event": "Attaullah Tarar's Strong Statement! Pakistan Takes Firm Stand Against Terrorism | Breaking News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "attaullah",
+        "breaking",
+        "dunya",
+        "firm",
+        "news",
+        "pakistan",
+        "stand",
+        "statement",
+        "strong",
+        "takes",
+        "tarar",
+        "terrorism"
+      ],
+      "source_excerpt": "Attaullah Tarar's Strong Statement! Pakistan Takes Firm Stand Against Terrorism | Breaking News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFBclY5MDBSV0Z5TXVjT1FzSVV4d1N0cmhCbkRXS1FtU3hMSFF5WTNRNFJfbUxmems0UGk2aHFuZnY5NjVaMEFuWkRLSzFLUEc2amNxdG05Sk9hYjNZU3lGTDVxTXBqeXVXVXcwc0F2Qll3WW9EbXBVOHd0QWszS3ZaUm5uVG9VUHZEY1RSc3BfS3RkZVpxTE1lcURqTkwwbUptcUQ0TEROUlllQlRiREw1ZC1BcHJ6UURpVUVUM0ZDckRLamtFSjN4ZHhJNVBIUmhtMG51WU41S2N2dkRNR2doNF8?oc=5",
+          "published_at": "2026-12-26T07:31:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFBclY5MDBSV0Z5TXVjT1FzSVV4d1N0cmhCbkRXS1FtU3hMSFF5WTNRNFJfbUxmems0UGk2aHFuZnY5NjVaMEFuWkRLSzFLUEc2amNxdG05Sk9hYjNZU3lGTDVxTXBqeXVXVXcwc0F2Qll3WW9EbXBVOHd0QWszS3ZaUm5uVG9VUHZEY1RSc3BfS3RkZVpxTE1lcURqTkwwbUptcUQ0TEROUlllQlRiREw1ZC1BcHJ6UURpVUVUM0ZDckRLamtFSjN4ZHhJNVBIUmhtMG51WU41S2N2dkRNR2doNF8?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83d205057c4949896d8e9916",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:30:30+00:00",
+      "last_update": "2026-12-26T07:30:30+00:00",
+      "event": "From ‘DEN’ to ‘MZHT’: 5 love confession scenes that made Pakistani dramas fans swoon in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "confession",
+        "den",
+        "dramas",
+        "fans",
+        "from",
+        "love",
+        "made",
+        "mzht",
+        "pakistani",
+        "scenes",
+        "swoon",
+        "that"
+      ],
+      "source_excerpt": "From ‘DEN’ to ‘MZHT’: 5 love confession scenes that made Pakistani dramas fans swoon in 2026",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/from-den-to-mzht-5-love-confession-scenes-that-made-pakistani-dramas-fans-swoon-in-2026",
+          "published_at": "2026-12-26T07:30:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/from-den-to-mzht-5-love-confession-scenes-that-made-pakistani-dramas-fans-swoon-in-2026",
+        "publisher_url": "https://arynews.tv/from-den-to-mzht-5-love-confession-scenes-that-made-pakistani-dramas-fans-swoon-in-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dbdd2b729dd4e13469f8a7b0",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:15:14+00:00",
+      "last_update": "2026-12-26T07:15:14+00:00",
+      "event": "PFA discards 1,000kg of unfit meat in Rawalpindi crackdown",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000kg",
+        "crackdown",
+        "discards",
+        "meat",
+        "pfa",
+        "rawalpindi",
+        "unfit"
+      ],
+      "source_excerpt": "PFA discards 1,000kg of unfit meat in Rawalpindi crackdown",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pfa-discards-1000kg-of-unfit-meat-in-rawalpindi-crackdown",
+          "published_at": "2026-12-26T07:15:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pfa-discards-1000kg-of-unfit-meat-in-rawalpindi-crackdown",
+        "publisher_url": "https://arynews.tv/pfa-discards-1000kg-of-unfit-meat-in-rawalpindi-crackdown",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a6136d879c98b674241686ce",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T06:40:50+00:00",
+      "last_update": "2026-12-26T06:40:50+00:00",
+      "event": "Kareena Kapoor, Alia Bhatt and Katrina Kaif celebrate Christmas 2026 with family",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "alia",
+        "and",
+        "arynews",
+        "bhatt",
+        "celebrate",
+        "christmas",
+        "family",
+        "kaif",
+        "kapoor",
+        "kareena",
+        "katrina",
+        "with"
+      ],
+      "source_excerpt": "Kareena Kapoor, Alia Bhatt and Katrina Kaif celebrate Christmas 2026 with family ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamRkN1lYaEthYzNGbVpXM3l0LUU3SlhlR3ZnVVkwaFk1MF9TZmp5aUlJM2ZSNElySHFNNEFURTBaNDZGVDNKN2J3MHJrbTAzWVdsZDdBbnB2RF9fLXhYc2c0TmI1WG1LQU5XRmRLRVkwTWVkS2IzbmdudTBlYzFrVm9XbjVZWkhjMnR1VXpUQUttNHNELVQyT3FlbTlHZ0k?oc=5",
+          "published_at": "2026-12-26T06:40:50+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kareena-kapoor-alia-bhatt-and-katrina-kaif-celebrate-christmas-2026-with-family",
+          "published_at": "2026-12-26T06:40:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamRkN1lYaEthYzNGbVpXM3l0LUU3SlhlR3ZnVVkwaFk1MF9TZmp5aUlJM2ZSNElySHFNNEFURTBaNDZGVDNKN2J3MHJrbTAzWVdsZDdBbnB2RF9fLXhYc2c0TmI1WG1LQU5XRmRLRVkwTWVkS2IzbmdudTBlYzFrVm9XbjVZWkhjMnR1VXpUQUttNHNELVQyT3FlbTlHZ0k?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "17ad13099bf2256b1d0abc8f",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T07:03:40+00:00",
+      "last_update": "2026-12-26T07:03:40+00:00",
+      "event": "Mercury drops in Karachi, may go down to single-digit tomorrow",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "digit",
+        "down",
+        "drops",
+        "karachi",
+        "may",
+        "mercury",
+        "single",
+        "tomorrow"
+      ],
+      "source_excerpt": "Mercury drops in Karachi, may go down to single-digit tomorrow",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mercury-drops-in-karachi-may-go-down-to-single-digit-tomorrow",
+          "published_at": "2026-12-26T07:03:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mercury-drops-in-karachi-may-go-down-to-single-digit-tomorrow",
+        "publisher_url": "https://arynews.tv/mercury-drops-in-karachi-may-go-down-to-single-digit-tomorrow",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a09b3d8f963b5f3977c06115",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T06:58:14+00:00",
+      "last_update": "2026-12-26T06:58:14+00:00",
+      "event": "Man, wife killed as trailer crushes motorcycle in Karachi’s Nazimabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crushes",
+        "karachi",
+        "killed",
+        "man",
+        "motorcycle",
+        "nazimabad",
+        "trailer",
+        "wife"
+      ],
+      "source_excerpt": "Man, wife killed as trailer crushes motorcycle in Karachi’s Nazimabad",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/man-wife-killed-as-trailer-crushes-motorcycle-in-karachis-nazimabad",
+          "published_at": "2026-12-26T06:58:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/man-wife-killed-as-trailer-crushes-motorcycle-in-karachis-nazimabad",
+        "publisher_url": "https://arynews.tv/man-wife-killed-as-trailer-crushes-motorcycle-in-karachis-nazimabad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "09c04deb1d099f21985dac2b",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T09:06:00+00:00",
+      "last_update": "2026-12-26T09:06:00+00:00",
+      "event": "Ruth Langsford puts grief aside to celebrate Christmas with mum Joan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aside",
+        "celebrate",
+        "christmas",
+        "geo",
+        "grief",
+        "joan",
+        "langsford",
+        "mum",
+        "news",
+        "puts",
+        "ruth",
+        "with"
+      ],
+      "source_excerpt": "Ruth Langsford puts grief aside to celebrate Christmas with mum Joan Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5OWhfeFkzMDBnUmFXRnEwaFdQQjZRb1ZSdDVDWkRuSmE5LWdSQk9VbjZTMzZ5eUZUZXRWV09fcTZidFFiMzFJbHJR?oc=5",
+          "published_at": "2026-12-26T09:06:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696576-r",
+          "published_at": "2026-12-26T09:06:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5OWhfeFkzMDBnUmFXRnEwaFdQQjZRb1ZSdDVDWkRuSmE5LWdSQk9VbjZTMzZ5eUZUZXRWV09fcTZidFFiMzFJbHJR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fbd060d4f3be185be1849f74",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:36:02+00:00",
+      "last_update": "2026-12-26T08:36:02+00:00",
+      "event": "Iran sees no serious ceasefire negotiations with US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ceasefire",
+        "iran",
+        "negotiations",
+        "samaa",
+        "sees",
+        "serious",
+        "with"
+      ],
+      "source_excerpt": "Iran sees no serious ceasefire negotiations with US samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEM0X2ZVNHlUQXlLQnhRTGJsWnk2OElDeDZzQUtiWm5KQWllZlg5RkVTd21pY3NMZGtRaVpUYUpWcUFLMUgwenZuX1Y5dmFNTjVnWDdib0NlcnprY0xFSXFLRUI5RnRVU2tXYjBIWUJFa3kwdTk3a1kyMXFaN2dIb3IzNnhPdk1KZUZZ?oc=5",
+          "published_at": "2026-12-26T08:36:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEM0X2ZVNHlUQXlLQnhRTGJsWnk2OElDeDZzQUtiWm5KQWllZlg5RkVTd21pY3NMZGtRaVpUYUpWcUFLMUgwenZuX1Y5dmFNTjVnWDdib0NlcnprY0xFSXFLRUI5RnRVU2tXYjBIWUJFa3kwdTk3a1kyMXFaN2dIb3IzNnhPdk1KZUZZ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f93408159ff9d3d4a019c7fa",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:58:16+00:00",
+      "last_update": "2026-12-26T08:58:16+00:00",
+      "event": "Mahnoor Safdar embraces traditional red for her baraat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baraat",
+        "embraces",
+        "for",
+        "her",
+        "mahnoor",
+        "red",
+        "safdar",
+        "samaa",
+        "traditional"
+      ],
+      "source_excerpt": "Mahnoor Safdar embraces traditional red for her baraat samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnJmX1RkV09ROTFmdzhsMk83ZE5kTXBEZlhRd0J1TG5RemRnSFF0WlpmV2EyYXZzazFuS25uUnFEeW10TFpxUmdTWEMtc0RXUmJzUkFVT3hQaDJTRGQzR1c5T3E4bEdwNGVJazlWT2xVc29rb2J2MmhJR2g2aGpPRm1TVVljb2M1bUFHRWRJRQ?oc=5",
+          "published_at": "2026-12-26T08:58:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnJmX1RkV09ROTFmdzhsMk83ZE5kTXBEZlhRd0J1TG5RemRnSFF0WlpmV2EyYXZzazFuS25uUnFEeW10TFpxUmdTWEMtc0RXUmJzUkFVT3hQaDJTRGQzR1c5T3E4bEdwNGVJazlWT2xVc29rb2J2MmhJR2g2aGpPRm1TVVljb2M1bUFHRWRJRQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e66d84a9d7083142ecd1fbb",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:18:40+00:00",
+      "last_update": "2026-12-26T08:18:40+00:00",
+      "event": "Social media misuse: Shehrbano Naqvi, Hamza Shafqaat, over 130 officers get notices",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "130",
+        "get",
+        "hamza",
+        "media",
+        "misuse",
+        "naqvi",
+        "notices",
+        "officers",
+        "over",
+        "samaa",
+        "shafqaat",
+        "shehrbano",
+        "social"
+      ],
+      "source_excerpt": "Social media misuse: Shehrbano Naqvi, Hamza Shafqaat, over 130 officers get notices samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmlObDA4QU13OFNhcUdnZXNfVVE5NjlWbXFKZWlGelF5aVFBVDRwdkNBcjR0UHlDSElYRlRVY1hTQlpFZkNiQTNQMl9CWWxBbHcyUTBTSVJ3T0tqQkQxRWNIWkJZWF9KTmJiQjlCaDV2SWRzQ29TYWhBUHFwb2FyWkVnbVNHVm9oZ3RMczlnQ3lpTU5BUU9uWUN3blRWQW9UZWd6eVpiWldCSjQycU5fcDFR?oc=5",
+          "published_at": "2026-12-26T08:18:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmlObDA4QU13OFNhcUdnZXNfVVE5NjlWbXFKZWlGelF5aVFBVDRwdkNBcjR0UHlDSElYRlRVY1hTQlpFZkNiQTNQMl9CWWxBbHcyUTBTSVJ3T0tqQkQxRWNIWkJZWF9KTmJiQjlCaDV2SWRzQ29TYWhBUHFwb2FyWkVnbVNHVm9oZ3RMczlnQ3lpTU5BUU9uWUN3blRWQW9UZWd6eVpiWldCSjQycU5fcDFR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ced6b8652249959d723668ab",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:25:05+00:00",
+      "last_update": "2026-12-26T08:25:05+00:00",
+      "event": "Iran war forces airlines to fly 46m extra miles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "46m",
+        "airlines",
+        "dawn",
+        "extra",
+        "fly",
+        "forces",
+        "iran",
+        "miles",
+        "war"
+      ],
+      "source_excerpt": "Iran war forces airlines to fly 46m extra miles Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWliZFotOW8zcEIwanpTQW1NdVE3TldlY254ejduOTA0dzVXVzlwN2g1ZHV2d0dkRkN5N1hIUVlBZFk5dDJ1eXVvdEllM0lNc0IzNDJkSHM4RWdmR3cwYlp5OVVPdlNkVVlLR3FFZTQxQXl6bGFydC14aEJNcjV0OHM0WXg0RVNh?oc=5",
+          "published_at": "2026-12-26T08:25:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWliZFotOW8zcEIwanpTQW1NdVE3TldlY254ejduOTA0dzVXVzlwN2g1ZHV2d0dkRkN5N1hIUVlBZFk5dDJ1eXVvdEllM0lNc0IzNDJkSHM4RWdmR3cwYlp5OVVPdlNkVVlLR3FFZTQxQXl6bGFydC14aEJNcjV0OHM0WXg0RVNh?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1be97e42534329c714b41ca9",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:25:13+00:00",
+      "last_update": "2026-12-26T08:25:13+00:00",
+      "event": "From glowing clouds to fiery meteors: 7 breathtaking celestial spectacles of 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "breathtaking",
+        "celestial",
+        "clouds",
+        "dunya",
+        "fiery",
+        "from",
+        "glowing",
+        "meteors",
+        "news",
+        "spectacles"
+      ],
+      "source_excerpt": "From glowing clouds to fiery meteors: 7 breathtaking celestial spectacles of 2026 Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUhiUVNYRXcxVzNwWXhJQmJZVTlMSTN4Rzk0Y2tzS3JQWU1SSmVSU1lwc1BTQ3JoQkxSVzIwNzNyVmRfWGxwaXp1VEp5V0M1cWI5R1NWaVJhcmhuQ1R3bHFaaHNjU0FzcV9lX2E1VHpiZTc1VlZ5bGpXMi1tM01WWEdCZmhYZi13WUNFMjk0bEc2Q1JLZm1Ea2dQMy1iNTRLRmtpbDZMV0xnYkxpblpV0gFWQVVfeXFMTVpDTllkX0xEeERDRUlhYlNwTkV3S25fbDlPOGtNQ3VCd29RSUltdGxzUnR5eHlqOG41Z05DRG9pUzlpNE4ycEtKNGNKOWtsRUQyMEdVa3c?oc=5",
+          "published_at": "2026-12-26T08:25:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUhiUVNYRXcxVzNwWXhJQmJZVTlMSTN4Rzk0Y2tzS3JQWU1SSmVSU1lwc1BTQ3JoQkxSVzIwNzNyVmRfWGxwaXp1VEp5V0M1cWI5R1NWaVJhcmhuQ1R3bHFaaHNjU0FzcV9lX2E1VHpiZTc1VlZ5bGpXMi1tM01WWEdCZmhYZi13WUNFMjk0bEc2Q1JLZm1Ea2dQMy1iNTRLRmtpbDZMV0xnYkxpblpV0gFWQVVfeXFMTVpDTllkX0xEeERDRUlhYlNwTkV3S25fbDlPOGtNQ3VCd29RSUltdGxzUnR5eHlqOG41Z05DRG9pUzlpNE4ycEtKNGNKOWtsRUQyMEdVa3c?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "283669d9db4d326f8da53130",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T09:16:00+00:00",
+      "last_update": "2026-12-26T09:16:00+00:00",
+      "event": "Duchess Sophie melts hearts as she gives little girl memory of lifetime",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "appeared",
+        "awe",
+        "break",
+        "chic",
+        "christmas",
+        "dressed",
+        "duchess",
+        "during",
+        "family",
+        "fans",
+        "gesture",
+        "girl",
+        "give",
+        "gives",
+        "hearts",
+        "her",
+        "leaving",
+        "lifetime",
+        "little",
+        "melts",
+        "memory",
+        "protocol",
+        "royal",
+        "she",
+        "sophie",
+        "sweet",
+        "the",
+        "traditional",
+        "walkabout"
+      ],
+      "source_excerpt": "Duchess Sophie melts hearts as she gives little girl memory of lifetime Duchess Sophie appeared to break royal protocol to give a little girl a memory of a lifetime during the royal family's traditional Christmas walkabout, leaving fans in awe of her sweet gesture. Dressed in a chic...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696577-duchess-sophie-melts-hearts-as-she-gives-little-girl-memory-of-lifetime",
+          "published_at": "2026-12-26T09:16:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696577-duchess-sophie-melts-hearts-as-she-gives-little-girl-memory-of-lifetime",
+        "publisher_url": "https://www.geo.tv/latest/696577-duchess-sophie-melts-hearts-as-she-gives-little-girl-memory-of-lifetime",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02945c4e67d45c068181cad9",
+      "remembered_at": "2026-12-26T09:48:33.667058+00:00",
+      "event_date": "2026-12-26T08:52:00+00:00",
+      "last_update": "2026-12-26T08:52:00+00:00",
+      "event": "Celtics rout Heat 131-85 on Christmas Day: Biggest Christmas blowout since 1960",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "131",
+        "1960",
+        "and",
+        "assists",
+        "biggest",
+        "blowout",
+        "celtics",
+        "chasing",
+        "christmas",
+        "conference",
+        "cruised",
+        "day",
+        "east",
+        "eastern",
+        "facing",
+        "game",
+        "have",
+        "heat",
+        "high",
+        "jayson",
+        "leading",
+        "made",
+        "memory",
+        "miami",
+        "night",
+        "nine",
+        "over",
+        "own",
+        "points",
+        "rout",
+        "scored",
+        "since",
+        "tatum",
+        "team",
+        "the",
+        "their",
+        "them",
+        "victory",
+        "while",
+        "win",
+        "with"
+      ],
+      "source_excerpt": "The Celtics have made their own Christmas Day memory while facing the team chasing them in the Eastern Conference. Jayson Tatum scored a game-high 30 points with nine assists, and the East-leading Celtics cruised to a 131-85 victory over the Miami Heat on Christmas night.The win...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696574-celtics-rout-heat-131-85-on-christmas-day-behind-tatums-30-points-as-win-streak-hits-11",
+          "published_at": "2026-12-26T08:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696574-celtics-rout-heat-131-85-on-christmas-day-behind-tatums-30-points-as-win-streak-hits-11",
+        "publisher_url": "https://www.geo.tv/latest/696574-celtics-rout-heat-131-85-on-christmas-day-behind-tatums-30-points-as-win-streak-hits-11",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-26T03:10:03.280283+00:00"
+  "updated_at": "2026-12-26T09:48:33.667058+00:00"
 }

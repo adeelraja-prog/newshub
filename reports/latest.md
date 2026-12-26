@@ -1,14 +1,15 @@
-# News Hub report - Sat 26 Dec, 08:10 AM PKT
+# News Hub report - Sat 26 Dec, 02:48 PM PKT
 
 ## Collection
-- New items this run: 117 | items in rolling pool: 175
-- Unique story clusters: 151 (duplicates merged: 24)
-- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
-- Items per outlet: Dawn 82, Al Jazeera 11, Dawn Latest 7, Dawn Pakistan 4, Dunya News 2, The Guardian 2, GSMArena 1, BBC Technology 1, BBC World 1, WSJ 1, Türkiye Today 1, Iran International 1
+- New items this run: 125 | items in rolling pool: 229
+- Unique story clusters: 197 (duplicates merged: 32)
+- Clusters dropped as already published/queued: 5; unchanged since last analysis: 3
+- Items per outlet: samaa tv 18, ARY News 14, Al Jazeera 10, ProPakistani 10, Geo News 9, The Current 8, Dawn 7, Dunya News 7, Profit by Pakistan Today 6, TechJuice 5, Investify 5, Anadolu Ajansı 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: LAHORE TRAVEL NIGHTMARE! MOTORWAY CHAOS & MARYAM NAWAZ’S SPEECH WITHOUT A SCRIPT | https://www.youtube.com/watch?v=FYhOba2H2XQ
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,165 +25,20 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
+- Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: ARY News | HTTP/status=200 | entries=82 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: Political and Court Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: CNN India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PM Shehbaz urges nation to rise above political divisions for economic growth  [NORMAL]
-- Poster: وزیراعظم کا سیاسی تقسیم سے بالاتر ہو کر معاشی ترقی پر زور / PM urges nation to rise above petty divisions | category politics
-- Alternative headline: PM Shehbaz calls for unity and reconciliation on Quaid-e-Azam's birth anniversary
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: Shehbaz Sharif, cabinet meeting, Mazar-i-Quaid, economic recovery, politics, Pakistan | hashtags: #ShehbazSharif #Pakistan #QuaidAzam #Economy #Politics
-- Scheduled: Sat 26 Dec, 08:10 AM PKT
-- Caption:
-```
-Prime Minister Shehbaz Sharif has called on political leaders and citizens to rise above personal interests and divisions to steer Pakistan towards prosperity.
-
-Addressing a federal cabinet meeting at Mazar-i-Quaid on Quaid-i-Azam's 150th birth anniversary, Prime Minister Shehbaz Sharif urged the nation to overcome political confrontation and personal egos. He stressed that economic recovery must benefit ordinary households, emphasizing merit, job creation, and equal opportunities for youth.
-
-قائد اعظم کے 150 ویں یوم پیدائش پر مزار قائد پر وفاقی کابینہ کے اجلاس سے خطاب کرتے ہوئے وزیراعظم شہباز شریف نے قوم پر زور دیا کہ وہ سیاسی محاذ آرائی اور ذاتی مفادات سے بالاتر ہو کر کام کریں۔ انہوں نے اس بات پر زور دیا کہ معاشی بحالی کا فائدہ عام گھرانوں تک پہنچنا چاہیے۔
-
-According to Dawn Pakistan
-
-#ShehbazSharif #Pakistan #QuaidAzam #Economy #Politics
-```
-
-### President Zardari pays tribute to Christian community on Christmas  [NORMAL]
-- Poster: صدر زرداری کا مسیحی برادری کے کردار کو خراج تحسین / Zardari lauds Christian community's role | category other
-- Alternative headline: Zardari lauds Christian community's vital role in Pakistan's progress
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFQyejdfTVd4TTBCVWJ1b2d1Xy1tb1dfYjBsZ2twVlF0UGJqd3hUbXhRREhvWnZRSk5INDZ3V3ljNm00SzgyXzdXLXBlWUpxeG96eVZSNHJpelctYzE2RThYTWN1RTZxZVlNQnVzRi1WSl94QS1aOXJndHpxZ05VZ0J30gGKAUFVX3lxTE0xNC1BSXBnaWhITzVoVXRPcThOalhTQzh5SExheFo2d1NEVl80M0EzUnBiLXREVFhWbHl5ekIwSGU4XzhVRGFOQjg4a2hFMmNraWVvNV94SVJ0MkRfSWZMNERZdjNlQy1weW1CaWtaem1EUkhyUmdQZ2F6VU5YTmhicUhOQW5KMF91QQ?oc=5
-- Supporting coverage: The Express Tribune, Dawn
-- Keywords: Asif Ali Zardari, Christian community, Christmas, Pakistan, tribute | hashtags: #AsifAliZardari #Christmas #Pakistan #ChristianCommunity
-- Scheduled: Sat 26 Dec, 08:20 AM PKT
-- Caption:
-```
-President Asif Ali Zardari has lauded the vital contributions and role of the Christian community in Pakistan on the occasion of Christmas.
-
-President Asif Ali Zardari praised the Christian community for their significant role and contributions to the development and progress of Pakistan, offering warm wishes on the occasion of Christmas.
-
-صدر آصف علی زرداری نے کرسمس کے موقع پر پاکستان کی ترقی اور فلاح و بہبود میں مسیحی برادری کے اہم کردار اور خدمات کو سراہا ہے۔
-
-First reported by The Express Tribune
-
-#AsifAliZardari #Christmas #Pakistan #ChristianCommunity
-```
-
-### Global community expresses solidarity with Pakistan following deadly KP bombing  [NORMAL]
-- Poster: کے پی میں بم دھماکے کے بعد عالمی برادری کا پاکستان سے اظہار یکجہتی / World rallies behind Pakistan after KP bombing | category other
-- Alternative headline: World rallies behind Pakistan after tragic KP bomb blast
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: KP bombing, World rallies, Pakistan, terrorism, solidarity | hashtags: #Pakistan #KhyberPakhtunkhwa #GlobalSupport #CounterTerrorism
-- Scheduled: Sat 26 Dec, 08:30 AM PKT
-- Caption:
-```
-International leaders and nations have expressed strong support and solidarity with Pakistan following the recent deadly bombing in Khyber Pakhtunkhwa.
-
-The international community has rallied behind Pakistan, offering strong condemnations of the deadly bombing in Khyber Pakhtunkhwa and expressing full support and solidarity with the government and people of Pakistan in combating terrorism.
-
-عالمی برادری نے خیبر پختونخوا میں ہونے والے ہلاکت خیز بم دھماکے کی شدید مذمت کرتے ہوئے پاکستان کے ساتھ بھرپور یکجہتی اور حمایت کا اظہار کیا ہے۔
-
-According to Dawn
-
-#Pakistan #KhyberPakhtunkhwa #GlobalSupport #CounterTerrorism
-```
-
-### Severe winter storm and intense heatwave disrupt Christmas across the Americas  [NORMAL]
-- Poster: شدید موسم نے امریکہ اور برازیل میں کرسمس کی خوشیاں متاثر کر دیں / Extreme weather batters Americas on Christmas | category weather
-- Alternative headline: Extreme weather ruins holiday travel in US and triggers heat alerts in Brazil
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053847/extreme-weather-batters-christmas-festivities-across-americas
-- Supporting coverage: Dawn Latest
-- Keywords: extreme weather, winter storm, US flights, Brazil heatwave, Christmas travel, power outages | hashtags: #Weather #USStorm #BrazilHeatwave #Christmas #FlightDelays
-- Scheduled: Sat 26 Dec, 08:40 AM PKT
-- Caption:
-```
-Extreme weather has disrupted Christmas celebrations across the Americas, bringing heavy snow and flight delays to the US alongside intense heat in Brazil.
-
-A powerful winter storm disrupted holiday travel across the United States, causing thousands of flight delays and cancellations alongside widespread power outages in the Northeast. Meanwhile, major Brazilian cities like Rio de Janeiro and Sao Paulo faced punishing heatwaves.
-
-امریکہ میں شدید سردی کے طوفان نے کرسمس کی چھٹیوں کے دوران پروازوں اور سفری انتظامات کو درہم برہم کر دیا جبکہ شمال مشرق میں بجلی بھی معطل ہو گئی۔ دوسری جانب برازیل کے شہروں میں شدید گرمی کی لہر ریکارڈ کی گئی۔
-
-According to Dawn Latest
-
-#Weather #USStorm #BrazilHeatwave #Christmas #FlightDelays
-```
-
-### Iran keeps Strait of Hormuz open specifically for Chinese shipping  [NORMAL]
-- Poster: ایران نے چین کے لیے آبنائے ہرمز کھلی رکھی / Iran keeps Hormuz open for China | category world
-- Alternative headline: Reports indicate Iran maintains Strait of Hormuz access for China
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZzgwMGZ3Z0pKb1pOYTZ2YXJyb0pRNklrcThzY1lpQmxxLTdmX0lJRHB5aEpwbHBxUHl6VUFhZGJYZ3p3Q3lUcktaWG5LRllqQjdOYU9BYzRKSWQxWjRmVExtd2d1SWVoR3JZVVBNaHpBN0hh?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Strait of Hormuz, Iran, China, shipping, Middle East | hashtags: #Iran #China #StraitOfHormuz #Geopolitics
-- Scheduled: Sat 26 Dec, 08:50 AM PKT
-- Caption:
-```
-Reports indicate that Iran has kept the strategic Strait of Hormuz open to facilitate shipping operations for China.
-
-Reports have emerged detailing strategic regional arrangements, noting that Iran has maintained access through the crucial Strait of Hormuz specifically to accommodate Chinese vessels and interests.
-
-رپورٹس کے مطابق ایران نے چین کے بحری جہازوں اور تجارتی مفادات کی نقل و حمل کو جاری رکھنے کے لیے آبنائے ہرمز کو کھلا رکھا ہے۔
-
-According to Dawn
-
-#Iran #China #StraitOfHormuz #Geopolitics
-```
-
-### LHC rules 10-year disqualification mandatory in NAB plea bargain cases  [NORMAL]
-- Poster: نیب پلی بارین کیسز میں نااہلی لازمی قرار، لاہور ہائی کورٹ کا فیصلہ / LHC says disqualification binding in plea bargains | category courts
-- Alternative headline: Lahore High Court declares public office disqualification binding after NAB plea bargain
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: Lahore High Court, NAB plea bargain, disqualification, public office, corruption case | hashtags: #LHC #NAB #PakistanCourts #AntiCorruption #Law
-- Scheduled: Sat 26 Dec, 09:00 AM PKT
-- Caption:
-```
-The Lahore High Court has ruled that individuals who enter into a NAB plea bargain face a mandatory 10-year disqualification from holding public office.
-
-The Lahore High Court ruled that a person entering a NAB plea bargain is deemed convicted and must face a strict 10-year disqualification from public office, leaving courts with no discretion to withhold the ban. The ruling came while dismissing a revenue official's appeal.
-
-لاہور ہائی کورٹ نے فیصلہ دیا ہے کہ نیب کے ساتھ پلی بارین کرنے والا شخص مجرم مانا جاتا ہے اور اسے سرکاری عہدے کے لیے 10 سالہ نااہلی کا سامنا کرنا ہوگا جس میں عدالت کے پاس کوئی صوابدیدی اختیار نہیں۔
-
-According to Dawn Pakistan
-
-#LHC #NAB #PakistanCourts #AntiCorruption #Law
-```
-
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 10 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 9
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 1
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -351,21 +207,31 @@ According to Dawn Pakistan
 - [queued] promo | [YouTube] PAKISTAN JOURNALISM EXPOSED! Who Is Producing The Tout Journ | Sat 26 Dec, 12:00 AM PKT
 - [published] normal | US Military Reports No Major Long-Range Attacks During Ukraine Ceasefi | Sat 26 Dec, 04:23 AM PKT
 - [published] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
-- [queued] normal | Building Quaid's Pakistan a Shared Responsibility: Prime Minister | Sat 26 Dec, 04:43 AM PKT
-- [queued] normal | Mushahid Announces Allama Iqbal Forums Across Pakistan Ahead of Birth  | Sat 26 Dec, 04:53 AM PKT
-- [queued] normal | Britney Spears Recalls Being 'Young, Dumb, and in Love' Amid Timberlak | Sat 26 Dec, 05:03 AM PKT
-- [queued] normal | PM Shehbaz urges nation to rise above political divisions for economic | Sat 26 Dec, 08:10 AM PKT
-- [queued] normal | President Zardari pays tribute to Christian community on Christmas | Sat 26 Dec, 08:20 AM PKT
-- [queued] normal | Global community expresses solidarity with Pakistan following deadly K | Sat 26 Dec, 08:30 AM PKT
-- [queued] normal | Severe winter storm and intense heatwave disrupt Christmas across the  | Sat 26 Dec, 08:40 AM PKT
-- [queued] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
+- [published] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
 - [queued] normal | LHC rules 10-year disqualification mandatory in NAB plea bargain cases | Sat 26 Dec, 09:00 AM PKT
+- [queued] promo | [YouTube] LAHORE TRAVEL NIGHTMARE! MOTORWAY CHAOS & MARYAM NAWAZ’S SPE | Sat 26 Dec, 02:48 PM PKT
 
 ## Publishing this run
-- Published 'Pakistan Invalidates Al Jazeera Office Permits'.
+- Published 'Iran keeps Strait of Hormuz open specifically for Chinese shipping'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 5716 | output tokens: 3071
-- Errors: 2
+- Calls: 7 | prompt tokens: 206 | output tokens: 86
+- Errors: 7
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
