@@ -1,14 +1,15 @@
-# News Hub report - Sat 26 Dec, 08:56 PM PKT
+# News Hub report - Sun 27 Dec, 12:56 AM PKT
 
 ## Collection
-- New items this run: 148 | items in rolling pool: 211
-- Unique story clusters: 183 (duplicates merged: 28)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
-- Items per outlet: Geo News 29, Al Jazeera 12, Engadget 11, samaa tv 10, ARY News 10, TechJuice 9, The News International 7, Jang Urdu 7, ProPakistani 7, Dawn 6, Dawn Latest 4, Bol News 4
+- New items this run: 126 | items in rolling pool: 274
+- Unique story clusters: 246 (duplicates merged: 28)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 0
+- Items per outlet: Geo News 21, Engadget 16, Pakistan Today 15, The News International 10, ARY News 9, Al Jazeera 8, samaa tv 6, ProPakistani 6, Dawn Latest 5, Dawn 4, Jang Urdu 4, BBC World 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDEELI KA ASAL HAAL | ADEEL RAJA | https://www.youtube.com/watch?v=DU-MVhGo1RY
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,161 +28,113 @@
 - Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: ARY News | HTTP/status=200 | entries=111 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=75 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI Demands Restoration of Elected KP Government and Release of Detained Workers  [NORMAL]
-- Poster: پی ٹی آئی کا کے پی میں منتخب حکومت کی بحالی اور کارکنوں کی رہائی کا مطالبہ / PTI Demands KP Government Restoration and Workers' Release | category politics
-- Alternative headline: PTI Calls for Immediate Release of Detained Leaders and KP Government Restoration
+### Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and strands citizens  [NORMAL]
+- Poster: گلگت بلتستان میں شدید برفباری، ہنگامی صورتحال نافذ / GB declares emergency as heavy snow blocks roads | category disaster
+- Alternative headline: Six feet of snow strands upper areas of GB, forcing emergency measures
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxPclBFMWx6R3lMa1k3TTNzeWdqSTl6NHA4LW90dTV4Zi1JRnNyaFNjM3diYkFBSVVqUl92Mjc3MlU4MUNSN0FQTFN5cUk0R0RlT2R5THBqUnNxYzJycThZZnM2NG5qSURnZHlXdmdyR18wYmFzLVpYNEVQdHRMZENOaG10bkRMSGFyZmVHWUMxb0stZ0todERHbElVX1NuU3JhREpGVEtiMzBXXzRsYTBCRFBuZUxiWklGcEVUSXdJTQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMivwFBVV95cUxPclBFMWx6R3lMa1k3TTNzeWdqSTl6NHA4LW90dTV4Zi1JRnNyaFNjM3diYkFBSVVqUl92Mjc3MlU4MUNSN0FQTFN5cUk0R0RlT2R5THBqUnNxYzJycThZZnM2NG5qSURnZHlXdmdyR18wYmFzLVpYNEVQdHRMZENOaG10bkRMSGFyZmVHWUMxb0stZ0todERHbElVX1NuU3JhREpGVEtiMzBXXzRsYTBCRFBuZUxiWklGcEVUSXdJTQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: PTI, Khyber Pakhtunkhwa, detained workers, government restoration, protest, politics | hashtags: #PTI #KhyberPakhtunkhwa #PakistanPolitics #BreakingNews
-- Scheduled: Sat 26 Dec, 08:56 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded
+- Supporting coverage: Dawn Pakistan
+- Keywords: snowfall, Gilgit Baltistan, emergency, Astore, roads, stranded | hashtags: #GilgitBaltistan #Snowfall #Emergency #Weather #Pakistan
+- Scheduled: Sun 27 Dec, 12:56 AM PKT
 - Caption:
 ```
-Pakistan Tehreek-e-Insaf has demanded the restoration of the elected Khyber Pakhtunkhwa government and the immediate release of all detained leaders and workers.
+Unprecedented heavy snowfall has brought life to a standstill across Gilgit-Baltistan, leaving travelers stranded and cutting off road links.
 
-Pakistan Tehreek-e-Insaf (PTI) has demanded the restoration of the elected government in Khyber Pakhtunkhwa along with the immediate release of its detained leaders and workers. The demand comes amid ongoing crackdowns and detentions of party supporters.
+Unprecedented heavy snowfall across Gilgit-Baltistan has blocked roads, disrupted power supplies, and left residents stranded in multiple upper areas. The GB government has ordered emergency measures, while the Health Department declared an emergency in government hospitals across the Astore district following a high-level meeting chaired by Chief Secretary Arshad Majeed.
 
-پاکستان تحریک انصاف (پی ٹی آئی) نے خیبر پختونخوا میں منتخب حکومت کی بحالی اور زیر حراست رہنماؤں اور کارکنوں کی فوری رہائی کا مطالبہ کیا ہے۔ یہ مطالبہ پارٹی کارکنوں کی گرفتاریوں کے تناظر میں سامنے آیا ہے۔
+گلگت بلتستان میں شدید برفباری کی وجہ سے نظامِ زندگی معطل ہو گیا ہے، سڑکیں بند ہیں اور بجلی کا نظام درہم برہم ہو چکا ہے۔ جی بی حکومت نے ہنگامی اقدامات کا حکم دیتے ہوئے استور کے سرکاری اسپتالوں میں ایمرجنسی نافذ کر دی ہے۔
 
-First reported by The Express Tribune
+First reported by Dawn Pakistan.
 
-#PTI #KhyberPakhtunkhwa #PakistanPolitics #BreakingNews
+#GilgitBaltistan #Snowfall #Emergency #Weather #Pakistan
 ```
 
-### Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel Ever  [NORMAL]
-- Poster: کراچی پورٹ پر تاریخ کا سب سے زیادہ ڈرافٹ رکھنے والا جہاز لنگر انداز / Deepest-Draft Vessel Berths at Karachi Port in Historic First | category other
-- Alternative headline: Largest-Draft Vessel in Karachi Port History Berths at South Asia Pakistan Terminal
+### China’s lab-grown diamond boom and fading demand squeeze global luxury industry  [NORMAL]
+- Poster: چین میں لیب میں تیار ہیرے عام، عالمی مارکیٹ کو دھچکا / China's lab-grown diamond boom squeezes global trade | category economy
+- Alternative headline: Cheap lab-grown diamonds from China threaten natural gemstone market
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMikgFBVV95cUxQampSWnNaS2NmS2NlQ0w4T1AxTzNSUjU5MUR4LUJXdzJyeXZLNkt2T1FONFpoRldheXl4b1lpV1gxbWhnaUNYdGRkaVd6SjktVWdmenVJb2pXbDI5UXlhVTRhblp1RllHbEhYSUlERm9VaG9VUEpYZU16TmlNQVFJQVlYanYwTXlRRENhQi1nMzR1UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMikgFBVV95cUxQampSWnNaS2NmS2NlQ0w4T1AxTzNSUjU5MUR4LUJXdzJyeXZLNkt2T1FONFpoRldheXl4b1lpV1gxbWhnaUNYdGRkaVd6SjktVWdmenVJb2pXbDI5UXlhVTRhblp1RllHbEhYSUlERm9VaG9VUEpYZU16TmlNQVFJQVlYanYwTXlRRENhQi1nMzR1UQ?oc=5
-- Supporting coverage: samaa tv, Dawn, Dawn Pakistan, Investify, ARY News
-- Keywords: Karachi Port, deepest-draft vessel, South Asia Pakistan Terminal, maritime milestone, Junaid Anwar Chaudhry, shipping | hashtags: #KarachiPort #MaritimeMilestone #PakistanShipping #Economy
-- Scheduled: Sat 26 Dec, 09:06 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2
+- Supporting coverage: ARY News
+- Keywords: lab-grown diamonds, China, luxury industry, natural diamonds, manufacturing, economy | hashtags: #Diamonds #China #GlobalEconomy #MarketTrends #Business
+- Scheduled: Sun 27 Dec, 01:06 AM PKT
 - Caption:
 ```
-Karachi Port has achieved a historic milestone by successfully accommodating the deepest-draft vessel in its history at the South Asia Pakistan Terminal.
+China's massive manufacturing capacity is upending the global diamond industry by producing cheap lab-grown stones as local buyers turn away from natural gems.
 
-In a historic milestone, Karachi Port has successfully accommodated the deepest-draft container vessel in its history. The landmark berthing took place at the South Asia Pakistan Terminal, marking a major operational achievement for Pakistan's maritime sector.
+China's booming production of synthetic diamonds and shifting consumer preferences away from natural stones are squeezing the global luxury diamond industry. Lab-grown diamonds now sell at a steep discount compared to natural gemstones, mirroring how Chinese manufacturing previously disrupted global markets for electric vehicles and solar panels.
 
-کراچی پورٹ نے اپنی تاریخ کے سب سے گہرے ڈرافٹ والے کنٹینر جہاز کو کامیابی سے لنگر انداز کر کے ایک تاریخی سنگ میل عبور کر لیا ہے۔ یہ جہاز ساؤتھ ایشیا پاکستان ٹرمینل پر لنگر انداز ہوا۔
+چین میں لیب میں تیار کردہ ہیروں کی پیداوار میں اضافے اور قدرتی ہیروں سے صارفین کی بے رخی نے عالمی لکژری مارکیٹ کو مشکلات سے دوچار کر دیا ہے۔ یہ مصنوعی ہیرے اب انتہائی کم قیمت پر فروخت ہو رہے ہیں۔
 
-First reported by samaa tv
+First reported by ARY News.
 
-#KarachiPort #MaritimeMilestone #PakistanShipping #Economy
+#Diamonds #China #GlobalEconomy #MarketTrends #Business
 ```
 
-### Karachi Did Not Record Freezing Temperatures, PMD Clarifies Technical Glitch  [NORMAL]
-- Poster: کراچی میں درجہ حرارت صفر نہیں ہوا، محکمہ موسمیات کی تکنیکی خرابی کی تردید / Karachi Temperature Not 0°C, PMD Clarifies Website Glitch | category weather
-- Alternative headline: Met Office Confirms Karachi's Lowest Temperature Was 11°C After Website Glitch
+### Iran’s nuclear policy remains unchanged, asserts Foreign Minister Araghchi  [NORMAL]
+- Poster: ایران کی جوہری پالیسی میں کوئی تبدیلی نہیں آئی: وزیر خارجہ عراقچی / Iran says nuclear policy remains unchanged: Araghchi | category world
+- Alternative headline: FM Araghchi states Tehran's nuclear policy has not shifted
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch
-- Supporting coverage: Dawn Pakistan, Dawn
-- Keywords: PMD, Karachi weather, temperature glitch, cold wave, Met Office, winter | hashtags: #KarachiWeather #PMD #WeatherUpdate #Pakistan
-- Scheduled: Sat 26 Dec, 09:16 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQbE8xVDlLd2d6RUlUYVk3dHNHZ3hfTXNZdmhwaFR5SjFDVDQtUDZKbWlGQzZiSnNHOXdOQ3ZyM0NiR0dRY25ET1o5Z3l0OXhaSGVxXzFlSjRxMlF4VEt2LVB3QVNDRlpxU0FRSFBUa2h1dzl6VUlqUkJvQXJCenMtNEt0Rk1DSGZTR0x4SWZ3WUE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQbE8xVDlLd2d6RUlUYVk3dHNHZ3hfTXNZdmhwaFR5SjFDVDQtUDZKbWlGQzZiSnNHOXdOQ3ZyM0NiR0dRY25ET1o5Z3l0OXhaSGVxXzFlSjRxMlF4VEt2LVB3QVNDRlpxU0FRSFBUa2h1dzl6VUlqUkJvQXJCenMtNEt0Rk1DSGZTR0x4SWZ3WUE?oc=5
+- Supporting coverage: Dawn, samaa tv
+- Keywords: nuclear policy, Iran, Abbas Araghchi, foreign minister, diplomacy | hashtags: #Iran #NuclearPolicy #ForeignPolicy #MiddleEast #Diplomacy
+- Scheduled: Sun 27 Dec, 01:16 AM PKT
 - Caption:
 ```
-The Pakistan Meteorological Department has clarified that Karachi did not record freezing temperatures, attributing a 0°C reading on its website to a technical glitch.
+Iranian Foreign Minister Abbas Araghchi has firmly stated that Tehran's official nuclear policy remains completely unchanged.
 
-The Pakistan Meteorological Department (PMD) clarified that Karachi's minimum temperature was 11 degrees Celsius, not 0°C as erroneously displayed on its website due to a technical glitch. Social media reports had sparked concern over the supposed freezing temperatures in the metropolis.
+Iranian Foreign Minister Araghchi has publicly stated that Tehran's nuclear policy has not undergone any changes. The statement comes amid ongoing international discussions and regional tensions concerning Iran's nuclear program and diplomatic stances.
 
-محکمہ موسمیات (پی ایم ڈی) نے واضح کیا ہے کہ کراچی میں کم از کم درجہ حرارت 11 ڈگری سینٹی گریڈ ریکارڈ ہوا نہ کہ زیرو ڈگری، جو ویب سائٹ پر تکنیکی خرابی کی وجہ سے ظاہر ہوا تھا۔
+ایرانی وزیر خارجہ عباس عراقچی نے واضح کیا ہے کہ تہران کی جوہری پالیسی میں کوئی تبدیلی نہیں آئی ہے۔ یہ بیان خطے میں جاری کشیدگی اور بین الاقوامی مذاکرات کے تناظر میں سامنے آیا ہے۔
 
-First reported by Dawn Pakistan
+First reported by Dawn.
 
-#KarachiWeather #PMD #WeatherUpdate #Pakistan
+#Iran #NuclearPolicy #ForeignPolicy #MiddleEast #Diplomacy
 ```
 
-### Pakistan Post Issues 15 Commemorative Stamps for Quaid-e-Azam's 150th Birthday  [NORMAL]
-- Poster: پاکستان پوسٹ نے قائد اعظم کی 150ویں سالگرہ پر 15 یادگار ٹکٹ جاری کر دیے / Pakistan Post Releases 15 Stamps for Quaid's 150th Birthday | category other
-- Alternative headline: Pakistan Post Releases 15 Stamps to Mark Jinnah's 150th Birth Anniversary
+### Ending 'neither war nor peace' stalemate is a top priority for Iran, says Ghalibaf  [NORMAL]
+- Poster: جنگ نہ امن کی کیفیت کا خاتمہ ایران کی ترجیح ہے: قالیباف / Ending war-peace stalemate is Iran's priority: Ghalibaf | category world
+- Alternative headline: Ghalibaf urges urgent end to Iran's 'neither war nor peace' situation
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUk4bkZGM2s5VVliWlR6TFl4ZkpENTZyT2NpLTNGOFp1b1RiMkxNMVl2c2hDQjhFM1M5a2FhNi1wbHFQaS1QX2ktWXBQSnNpVHI2QlJ2Yzk4VEpzZm11cGk0cjRnSXNJVTQ2bUxpVFU2aG1VRTV6UzJoa1V5ZlRUTl9uR0ZielVQUXJaYnRTaXB6bXZXMGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUk4bkZGM2s5VVliWlR6TFl4ZkpENTZyT2NpLTNGOFp1b1RiMkxNMVl2c2hDQjhFM1M5a2FhNi1wbHFQaS1QX2ktWXBQSnNpVHI2QlJ2Yzk4VEpzZm11cGk0cjRnSXNJVTQ2bUxpVFU2aG1VRTV6UzJoa1V5ZlRUTl9uR0ZielVQUXJaYnRTaXB6bXZXMGc?oc=5
-- Supporting coverage: samaa tv, Pakistan Today
-- Keywords: Pakistan Post, Quaid-e-Azam, 150th birthday, commemorative stamps, Muhammad Ali Jinnah, postal stamps | hashtags: #PakistanPost #QuaidAzam #Jinnah150 #Pakistan
-- Scheduled: Sat 26 Dec, 09:26 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxQX21qbTktODNRaDY2NEtvMXFrQ0J1YU9ZSWQwNTdxNmxkWnFCcXJ3V3FKSFBnbnJqUGFMRG10QUlHM2EzMW5yTnRIZG5PVFRBMWhsSl8yeVZncG9nRUtvZ29RUk9BaXVRZjd5NjkxRC1melo5a3lsM21TM3k3N09ESnVuVHhnZC1EVEV3aWNYUk9RVy1POGlfYk4tX251U0t6N3ZyVGJYZEI1bjY4UFBsczNndlVHTFk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMitwFBVV95cUxQX21qbTktODNRaDY2NEtvMXFrQ0J1YU9ZSWQwNTdxNmxkWnFCcXJ3V3FKSFBnbnJqUGFMRG10QUlHM2EzMW5yTnRIZG5PVFRBMWhsSl8yeVZncG9nRUtvZ29RUk9BaXVRZjd5NjkxRC1melo5a3lsM21TM3k3N09ESnVuVHhnZC1EVEV3aWNYUk9RVy1POGlfYk4tX251U0t6N3ZyVGJYZEI1bjY4UFBsczNndlVHTFk?oc=5
+- Supporting coverage: Dawn, samaa tv
+- Keywords: Ghalibaf, Iran, war and peace, stale mate, priorities | hashtags: #Iran #Ghalibaf #Geopolitics #MiddleEast #ForeignAffairs
+- Scheduled: Sun 27 Dec, 01:26 AM PKT
 - Caption:
 ```
-Pakistan Post has released 15 special commemorative stamps to mark the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah.
+Iranian parliament speaker Ghalibaf has emphasized that resolving the prolonged stalemate is among the nation's most urgent priorities.
 
-Pakistan Post has officially released 15 commemorative postage stamps to mark the 150th birth anniversary of the founder of the nation, Quaid-e-Azam Muhammad Ali Jinnah. The special release honors his legacy and contributions to the creation of Pakistan.
+Iranian parliament speaker Ghalibaf has stated that ending the persistent 'neither war nor peace' situation is among Iran's top strategic priorities. The remarks underscore Tehran's focus on shifting the current geopolitical stalemate through enhanced deterrence and diplomatic posture.
 
-پاکستان پوسٹ نے بانی پاکستان قائد اعظم محمد علی جناح کی 150ویں سالگرہ کے موقع پر 15 یادگار ڈاک ٹکٹ جاری کر دیے ہیں۔ یہ اجراء ان کی قومی خدمات کو خراج تحسین پیش کرنے کے لیے ہے۔
+ایرانی پارلیمنٹ کے اسپیکر قالیباف نے کہا ہے کہ 'نہ جنگ نہ امن' کی کیفیت کا خاتمہ ایران کی اولین ترجیحات میں شامل ہے۔ انہوں نے اس تعطل کو جلد ختم کرنے کی ضرورت پر زور دیا ہے۔
 
-First reported by samaa tv
+First reported by Dawn.
 
-#PakistanPost #QuaidAzam #Jinnah150 #Pakistan
+#Iran #Ghalibaf #Geopolitics #MiddleEast #ForeignAffairs
 ```
 
-### Seven Killed and 60 Wounded in Houthi Drone Strike on School in Yemen's Taiz  [NORMAL]
-- Poster: یمن کے شہر تعز میں اسکول پر ڈرون حملہ، 7 افراد جاں بحق اور 60 زخمی / Seven Killed in Drone Strike on Yemen School | category war
-- Alternative headline: Medical Sources Report Seven Killed in Deadly Attack on Yemeni School in Taiz
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdSTXc2N3d4RHllRUJKNDFweEtEUEZVek1OOWhXTVRRY24zS1V4SDVxUzlBdG9XRmR3MmU2cU1JaWgyMS1pYXh1WkdPZThybzhra2tpREIyLTI1TXl2RDNocmpJRjdyMmh5RTl1Y29jQ0tVb2NsMi15YnNnMF8wZmxieklCeTE0U0hQekFTZURfVkJhMmRxbVl1V3FNbldXcFJF?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdSTXc2N3d4RHllRUJKNDFweEtEUEZVek1OOWhXTVRRY24zS1V4SDVxUzlBdG9XRmR3MmU2cU1JaWgyMS1pYXh1WkdPZThybzhra2tpREIyLTI1TXl2RDNocmpJRjdyMmh5RTl1Y29jQ0tVb2NsMi15YnNnMF8wZmxieklCeTE0U0hQekFTZURfVkJhMmRxbVl1V3FNbldXcFJF?oc=5
-- Supporting coverage: Dawn, Geo News, ARY News
-- Keywords: Yemen strike, Taiz school attack, Houthi drone strike, casualties, medical sources, world news | hashtags: #Yemen #Taiz #WorldNews #BreakingNews
-- Scheduled: Sat 26 Dec, 09:36 PM PKT
-- Caption:
-```
-At least seven people were killed and 60 others wounded in a reported Houthi drone strike on a school in Yemen’s Taiz province.
-
-According to medical sources and government reports, at least seven people were killed and 60 others wounded following a drone strike on a school in Yemen’s Taiz province. The attack has drawn widespread condemnation amid the ongoing conflict in the region.
-
-طبی ذرائع اور حکام کے مطابق یمن کے شہر تعز میں ایک اسکول پر ہونے والے ڈرون حملے میں کم از کم 7 افراد جاں بحق اور 60 زخمی ہو گئے ہیں۔
-
-First reported by Dawn
-
-#Yemen #Taiz #WorldNews #BreakingNews
-```
-
-### Pakistan Sees Decline in Non-Performing Loans, According to ADB Report  [NORMAL]
-- Poster: اے ڈی بی کی رپورٹ کے مطابق پاکستان میں نان پرفارمنس لونز میں کمی / Pakistan NPLs Decline According to ADB Report | category economy
-- Alternative headline: Asian Development Bank Reports Reduction in Pakistan's Non-Performing Loan Stock
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report
-- Supporting coverage: Dawn Latest, Investify
-- Keywords: ADB report, non-performing loans, Pakistan economy, NPL decline, banking sector, Asian Development Bank | hashtags: #PakistanEconomy #ADB #Banking #Finance
-- Scheduled: Sat 26 Dec, 09:46 PM PKT
-- Caption:
-```
-Pakistan has experienced a noticeable decline in its non-performing loan stock, dropping from 5.36 percent in 2025 to 4.85 percent in 2026, the ADB reports.
-
-According to the Asian Development Bank's Nonperforming Loans Watch in Asia 2026, Pakistan’s non-performing loan (NPL) stock declined from 5.36pc in 2025 to 4.85pc in 2026. The report highlights supervisory records and guidelines introduced for transferring non-performing assets.
-
-ایشین ڈویلپمنٹ بینک (اے ڈی بی) کی رپورٹ کے مطابق پاکستان میں نان پرفارمنگ لونز (این پی ایل) کی شرح 2025 کے 5.36 فیصد سے کم ہو کر 2026 میں 4.85 فیصد پر آ گئی ہے۔
-
-First reported by Dawn Latest
-
-#PakistanEconomy #ADB #Banking #Finance
-```
-
-- Indian outlets blocked this run: 10 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 8
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -346,28 +299,29 @@ First reported by Dawn Latest
 - [published] normal | Balochistan Assembly passes two major bills amid fierce opposition upr | Fri 25 Dec, 05:08 AM PKT
 - [published] normal | President and PM Praise Christian Community in Christmas Messages | Fri 25 Dec, 05:41 PM PKT
 - [published] normal | Overseas Pakistanis Granted Online Access to Passport and NADRA Servic | Fri 25 Dec, 06:01 PM PKT
-- [queued] promo | [YouTube] PAKISTAN JOURNALISM EXPOSED! Who Is Producing The Tout Journ | Sat 26 Dec, 12:00 AM PKT
 - [published] normal | US Military Reports No Major Long-Range Attacks During Ukraine Ceasefi | Sat 26 Dec, 04:23 AM PKT
 - [published] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
 - [published] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
 - [queued] promo | [YouTube] LAHORE TRAVEL NIGHTMARE! MOTORWAY CHAOS & MARYAM NAWAZ’S SPE | Sat 26 Dec, 02:48 PM PKT
 - [published] normal | PTI Demands Restoration of Elected KP Government and Release of Detain | Sat 26 Dec, 08:56 PM PKT
-- [queued] normal | Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel  | Sat 26 Dec, 09:06 PM PKT
+- [published] normal | Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel  | Sat 26 Dec, 09:06 PM PKT
 - [queued] normal | Karachi Did Not Record Freezing Temperatures, PMD Clarifies Technical  | Sat 26 Dec, 09:16 PM PKT
 - [queued] normal | Pakistan Post Issues 15 Commemorative Stamps for Quaid-e-Azam's 150th  | Sat 26 Dec, 09:26 PM PKT
 - [queued] normal | Seven Killed and 60 Wounded in Houthi Drone Strike on School in Yemen' | Sat 26 Dec, 09:36 PM PKT
 - [queued] normal | Pakistan Sees Decline in Non-Performing Loans, According to ADB Report | Sat 26 Dec, 09:46 PM PKT
+- [queued] promo | [YouTube] ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDE | Sun 27 Dec, 12:56 AM PKT
+- [queued] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
+- [queued] normal | China’s lab-grown diamond boom and fading demand squeeze global luxury | Sun 27 Dec, 01:06 AM PKT
+- [queued] normal | Iran’s nuclear policy remains unchanged, asserts Foreign Minister Arag | Sun 27 Dec, 01:16 AM PKT
+- [queued] normal | Ending 'neither war nor peace' stalemate is a top priority for Iran, s | Sun 27 Dec, 01:26 AM PKT
 
 ## Publishing this run
-- Published 'PTI Demands Restoration of Elected KP Government and Release of Detained Workers'.
+- Published 'Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel Ever'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8404 | output tokens: 3380
+- Calls: 4 | prompt tokens: 7684 | output tokens: 3382
 - Errors: 2
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
