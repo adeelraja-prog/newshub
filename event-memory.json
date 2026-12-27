@@ -330685,7 +330685,1508 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02e5e952e75e3382df80c28a",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:20:34+00:00",
+      "last_update": "2026-12-27T20:04:38+00:00",
+      "event": "Kalat records -12ºC, Quetta -5°C as cold winds sweep through Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "cold",
+        "dawn",
+        "kalat",
+        "quetta",
+        "records",
+        "sweep",
+        "through",
+        "winds"
+      ],
+      "source_excerpt": "Kalat records -12ºC, Quetta -5°C as cold winds sweep through Balochistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5",
+          "published_at": "2026-12-27T18:20:34+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan",
+          "published_at": "2026-12-27T20:04:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a2494e821140e9939790e9bf",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:14:00+00:00",
+      "last_update": "2026-12-27T19:14:00+00:00",
+      "event": "Frank Ocean returns with new song after years away from spotlight",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "away",
+        "confirming",
+        "decade",
+        "december",
+        "dropped",
+        "frank",
+        "from",
+        "grammy",
+        "heard",
+        "instagram",
+        "its",
+        "just",
+        "nearly",
+        "new",
+        "ocean",
+        "returns",
+        "rolling",
+        "shared",
+        "singer",
+        "song",
+        "spotlight",
+        "stone",
+        "sunday",
+        "surprise",
+        "that",
+        "the",
+        "track",
+        "untitled",
+        "winning",
+        "with",
+        "woman",
+        "years"
+      ],
+      "source_excerpt": "Frank Ocean returns with new song after years away from spotlight Frank Ocean just dropped a surprise new song after nearly a decade. The Grammy-winning singer shared the untitled track on Instagram on Sunday, December 27, with Rolling Stone confirming that the woman heard in its...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight",
+          "published_at": "2026-12-27T19:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight",
+        "publisher_url": "https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de75741d0981d0939fe46b44",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:29:00+00:00",
+      "last_update": "2026-12-27T18:29:00+00:00",
+      "event": "Frank Ocean surprises fans with first new song in years",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fans",
+        "first",
+        "frank",
+        "new",
+        "ocean",
+        "song",
+        "surprises",
+        "with",
+        "years"
+      ],
+      "source_excerpt": "Frank Ocean surprises fans with first new song in years",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years",
+          "published_at": "2026-12-27T18:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years",
+        "publisher_url": "https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f824c02e59cc944c055f7f3",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:12:18+00:00",
+      "last_update": "2026-12-27T19:12:18+00:00",
+      "event": "Motorway shut between Islamabad, Kot Momin due to dense fog",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "between",
+        "dense",
+        "due",
+        "fog",
+        "islamabad",
+        "kot",
+        "momin",
+        "motorway",
+        "samaa",
+        "shut"
+      ],
+      "source_excerpt": "Motorway shut between Islamabad, Kot Momin due to dense fog samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5",
+          "published_at": "2026-12-27T19:12:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c8e797b72a6465899df9c1d",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:32:06+00:00",
+      "last_update": "2026-12-27T20:32:06+00:00",
+      "event": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "against",
+        "ali",
+        "and",
+        "asif",
+        "attaullah",
+        "came",
+        "defence",
+        "emotional",
+        "exception",
+        "firm",
+        "from",
+        "information",
+        "karachi",
+        "khawaja",
+        "leaders",
+        "minister",
+        "opposition",
+        "pml",
+        "possible",
+        "ppp",
+        "president",
+        "province",
+        "reiterated",
+        "separation",
+        "shortly",
+        "sindh",
+        "speeches",
+        "statement",
+        "sunday",
+        "take",
+        "tarar",
+        "the",
+        "their",
+        "they",
+        "took",
+        "zardari"
+      ],
+      "source_excerpt": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’ statement came shortly after President Asif Ali Zardari and PPP",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+          "published_at": "2026-12-27T20:32:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+        "publisher_url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cc8b40d4f79fda186f6c986c",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:19:32+00:00",
+      "last_update": "2026-12-27T18:19:32+00:00",
+      "event": "Emma Watson faces fan backlash after HBO's new Hermione reveals they haven't spoken",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "arynews",
+        "backlash",
+        "emma",
+        "faces",
+        "fan",
+        "haven",
+        "hbo",
+        "hermione",
+        "new",
+        "reveals",
+        "spoken",
+        "they",
+        "watson"
+      ],
+      "source_excerpt": "Emma Watson faces fan backlash after HBO's new Hermione reveals they haven't spoken ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5",
+          "published_at": "2026-12-27T18:19:32+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/emma-watson-faces-fan-backlash-after-hbos-new-hermione-reveals-they-havent-spoken",
+          "published_at": "2026-12-27T18:19:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e4a5921d1c75e7dd4bd4cf2f",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:03:54+00:00",
+      "last_update": "2026-12-27T18:03:54+00:00",
+      "event": "Peshawar honors Benazir’s democratic legacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "benazir",
+        "democratic",
+        "express",
+        "honors",
+        "legacy",
+        "peshawar",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Peshawar honors Benazir’s democratic legacy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjlLMklUTFNTTVBJa3h5dFFmNFEtZFkzSV9OTnJGYVZWN0piMVhibVVCMHM3TXA2a1NBSC1JYkpuZThVVko5SlJ5cXNnUUZTVm1VQmRvamhmV0lSSXJmelRSeENWNU1mS0FQTU9OQXNjU2oyN1QyNDFobTFCbEkxck5EQmZid9IBjgFBVV95cUxOcDVaWWdYTEY1ZDlRQVJLTmtrZVM0Ym1LbzRzZE1Ddi1icEluUm5zNWZ1MndiNnJqdFhBX3dOV0x5RlNGU3JJWTEwa1VuWjhjLVVuR3puUmE2bjhvR1R6M2tsUWhaMUhZYlZxZzFyTW1XZl9sYW53OXZVSDhNLVpUdXlXa2dpTE12bVVKUVdR?oc=5",
+          "published_at": "2026-12-27T18:03:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjlLMklUTFNTTVBJa3h5dFFmNFEtZFkzSV9OTnJGYVZWN0piMVhibVVCMHM3TXA2a1NBSC1JYkpuZThVVko5SlJ5cXNnUUZTVm1VQmRvamhmV0lSSXJmelRSeENWNU1mS0FQTU9OQXNjU2oyN1QyNDFobTFCbEkxck5EQmZid9IBjgFBVV95cUxOcDVaWWdYTEY1ZDlRQVJLTmtrZVM0Ym1LbzRzZE1Ddi1icEluUm5zNWZ1MndiNnJqdFhBX3dOV0x5RlNGU3JJWTEwa1VuWjhjLVVuR3puUmE2bjhvR1R6M2tsUWhaMUhZYlZxZzFyTW1XZl9sYW53OXZVSDhNLVpUdXlXa2dpTE12bVVKUVdR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9c95dff4aacdf7409c2ddb24",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:12:00+00:00",
+      "last_update": "2026-12-27T20:12:00+00:00",
+      "event": "Hugh Jackman reveals one of his favourite movies he's ever done",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "done",
+        "ever",
+        "favourite",
+        "geo",
+        "his",
+        "hugh",
+        "jackman",
+        "movies",
+        "news",
+        "one",
+        "reveals"
+      ],
+      "source_excerpt": "Hugh Jackman reveals one of his favourite movies he's ever done Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEN2RV90ZUJBSWQzUWRCbjJMUzBCM21zNDFVVmZOb1d1X2RWNkVxWThuMENBX2ZDSnZYZ3puUUFDRm9aSDQxazg3aUI5N3Blbzg0cEdjVmVpUi1BRHlVUm5WZ2RDY1VNbHYwZ2otMXY4TUFMaF9meU90QmdxeG9weGRpYXNlbkx0ZmFyRWRfWDlWOGZQUHlQN3RGQQ?oc=5",
+          "published_at": "2026-12-27T20:12:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696729-hugh-jackman-reveals-one-of-his-favourite-movies-hes-ever-done",
+          "published_at": "2026-12-27T20:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEN2RV90ZUJBSWQzUWRCbjJMUzBCM21zNDFVVmZOb1d1X2RWNkVxWThuMENBX2ZDSnZYZ3puUUFDRm9aSDQxazg3aUI5N3Blbzg0cEdjVmVpUi1BRHlVUm5WZ2RDY1VNbHYwZ2otMXY4TUFMaF9meU90QmdxeG9weGRpYXNlbkx0ZmFyRWRfWDlWOGZQUHlQN3RGQQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4952d9102b81c784bb15021f",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:07:27+00:00",
+      "last_update": "2026-12-27T20:07:27+00:00",
+      "event": "Trump questions Iran's claim of stronger nuclear programme",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claim",
+        "iran",
+        "nuclear",
+        "programme",
+        "questions",
+        "samaa",
+        "stronger",
+        "trump"
+      ],
+      "source_excerpt": "Trump questions Iran's claim of stronger nuclear programme samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdHRRSGZnN3NPZndEc0Mway15U0ZoaFVLbVFISExfbjdCX0NLamZOaHg4aW4xMXZ2U3VHdFpzT0E2b1k3bFZ0RHdpR2N5ZG1jbEREd1Z1dkU1OXNfSWd4X2JXSkRDSEFCT0xsLWRUZDBCVndqSWEzYWt5SXc2TzB4UERlMUx0S1VRUi1DWlFJOTdxemNK?oc=5",
+          "published_at": "2026-12-27T20:07:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdHRRSGZnN3NPZndEc0Mway15U0ZoaFVLbVFISExfbjdCX0NLamZOaHg4aW4xMXZ2U3VHdFpzT0E2b1k3bFZ0RHdpR2N5ZG1jbEREd1Z1dkU1OXNfSWd4X2JXSkRDSEFCT0xsLWRUZDBCVndqSWEzYWt5SXc2TzB4UERlMUx0S1VRUi1DWlFJOTdxemNK?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "afa371a6159d4a52a5729a9c",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:08:51+00:00",
+      "last_update": "2026-12-27T19:08:51+00:00",
+      "event": "Trump plans to ban US remittances to Somalia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ban",
+        "plans",
+        "remittances",
+        "samaa",
+        "somalia",
+        "trump"
+      ],
+      "source_excerpt": "Trump plans to ban US remittances to Somalia samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeG5xMlBNUE4yeFEyM0hBR1lpSXlLZFh6Q3l4N3pYTFN3ZnVFOTNXSzRoeVhvU1pKdFAyTlZNYzZfa3VrajZFc0ltNFdzZDF2czNaN09OZTh2dHlqc3lHS0FwTC1tZmJ5SHlrT25EUmNWMzJtdWkyQ0tFVDNCMHBnRThB?oc=5",
+          "published_at": "2026-12-27T19:08:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeG5xMlBNUE4yeFEyM0hBR1lpSXlLZFh6Q3l4N3pYTFN3ZnVFOTNXSzRoeVhvU1pKdFAyTlZNYzZfa3VrajZFc0ltNFdzZDF2czNaN09OZTh2dHlqc3lHS0FwTC1tZmJ5SHlrT25EUmNWMzJtdWkyQ0tFVDNCMHBnRThB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7b9ab63c56ffea2f6bb44e2f",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:54:51+00:00",
+      "last_update": "2026-12-27T18:54:51+00:00",
+      "event": "Seven more undocumented Afghans arrested from Pindi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghans",
+        "arrested",
+        "from",
+        "more",
+        "pindi",
+        "samaa",
+        "seven",
+        "undocumented"
+      ],
+      "source_excerpt": "Seven more undocumented Afghans arrested from Pindi samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU1TaXNpSW8yeXNKMnZheWlyV3FPa29lMkM2Ml9kRnFlZkExcE9mSGJtUDBldTY0NzJrWUktcE1MQlpWTjJwdF8wRExwRVhrRTl3YmdLQ0cxbExLVjU4QnFBaGVRcGwtMkdrU2hvNHBkdDlRSW1hMTMzNktrT2NIcVhnNjZjdXBlcm5v?oc=5",
+          "published_at": "2026-12-27T18:54:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU1TaXNpSW8yeXNKMnZheWlyV3FPa29lMkM2Ml9kRnFlZkExcE9mSGJtUDBldTY0NzJrWUktcE1MQlpWTjJwdF8wRExwRVhrRTl3YmdLQ0cxbExLVjU4QnFBaGVRcGwtMkdrU2hvNHBkdDlRSW1hMTMzNktrT2NIcVhnNjZjdXBlcm5v?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e75e9fc5b398be9ae3c8aa7",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:27:10+00:00",
+      "last_update": "2026-12-27T20:27:10+00:00",
+      "event": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alfie",
+        "and",
+        "ashley",
+        "behind",
+        "but",
+        "chemistry",
+        "chen",
+        "credit",
+        "deserves",
+        "emily",
+        "fans",
+        "for",
+        "friendship",
+        "has",
+        "have",
+        "laviscount",
+        "life",
+        "lucien",
+        "making",
+        "might",
+        "mindy",
+        "paris",
+        "park",
+        "played",
+        "real",
+        "reveals",
+        "romance",
+        "rooting",
+        "secret",
+        "some",
+        "the",
+        "their",
+        "who",
+        "work"
+      ],
+      "source_excerpt": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry Ashley Park and Lucien Laviscount might have fans rooting for Mindy Chen and Alfie in Emily in Paris, but their real-life friendship deserves some credit for making the romance work. Park, who has played Mindy...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
+          "published_at": "2026-12-27T20:27:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
+        "publisher_url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0707731f1dae8735abbe0ba2",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:31:00+00:00",
+      "last_update": "2026-12-27T19:31:00+00:00",
+      "event": "'Emily in Paris' star reveals Sylvie's surprising love-life decision in finale",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambitions",
+        "attention",
+        "beaulieu",
+        "but",
+        "competing",
+        "convince",
+        "decision",
+        "emily",
+        "finale",
+        "for",
+        "going",
+        "grateau",
+        "had",
+        "has",
+        "have",
+        "her",
+        "hold",
+        "leroy",
+        "life",
+        "love",
+        "may",
+        "men",
+        "neither",
+        "own",
+        "paris",
+        "philippine",
+        "put",
+        "reveals",
+        "star",
+        "surprising",
+        "sylvie",
+        "the",
+        "two",
+        "was",
+        "wealthy"
+      ],
+      "source_excerpt": "'Emily in Paris' star reveals Sylvie's surprising love-life decision in finale Sylvie Grateau may have had two wealthy men competing for her attention in the Emily in Paris finale, but neither was going to convince her to put her own ambitions on hold. Philippine Leroy-Beaulieu has...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696727-emily-in-paris-star-reveals-sylvies-surprising-love-life-decision-in-finale",
+          "published_at": "2026-12-27T19:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696727-emily-in-paris-star-reveals-sylvies-surprising-love-life-decision-in-finale",
+        "publisher_url": "https://www.geo.tv/latest/696727-emily-in-paris-star-reveals-sylvies-surprising-love-life-decision-in-finale",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86feb334d4a1d61318eb7ad5",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:37:46+00:00",
+      "last_update": "2026-12-27T20:37:46+00:00",
+      "event": "Riyadh deputy emir leads funeral prayers for women killed in Houthi attack",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "deputy",
+        "emir",
+        "for",
+        "funeral",
+        "houthi",
+        "killed",
+        "leads",
+        "prayers",
+        "riyadh",
+        "women"
+      ],
+      "source_excerpt": "Riyadh deputy emir leads funeral prayers for women killed in Houthi attack",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/riyadh-deputy-emir-leads-funeral-prayers-for-women-killed-in-houthi-attack",
+          "published_at": "2026-12-27T20:37:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/riyadh-deputy-emir-leads-funeral-prayers-for-women-killed-in-houthi-attack",
+        "publisher_url": "https://arynews.tv/riyadh-deputy-emir-leads-funeral-prayers-for-women-killed-in-houthi-attack",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "30c9fa8cd955f50e8ab3d7d6",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:05:31+00:00",
+      "last_update": "2026-12-27T20:05:31+00:00",
+      "event": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chelsea",
+        "lampard",
+        "pedro",
+        "reunion",
+        "suffers",
+        "treble",
+        "unhappy"
+      ],
+      "source_excerpt": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion",
+          "published_at": "2026-12-27T20:05:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion",
+        "publisher_url": "https://arynews.tv/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3e0c71959f5363d2f4c8e68b",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:02:26+00:00",
+      "last_update": "2026-12-27T20:02:26+00:00",
+      "event": "HBO’s Harry Potter series casts a polarizing spell with critics and viewers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "casts",
+        "critics",
+        "harry",
+        "hbo",
+        "polarizing",
+        "potter",
+        "series",
+        "spell",
+        "viewers",
+        "with"
+      ],
+      "source_excerpt": "HBO’s Harry Potter series casts a polarizing spell with critics and viewers",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hbos-harry-potter-series-casts-a-polarizing-spell-with-critics-and-viewers",
+          "published_at": "2026-12-27T20:02:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/hbos-harry-potter-series-casts-a-polarizing-spell-with-critics-and-viewers",
+        "publisher_url": "https://arynews.tv/hbos-harry-potter-series-casts-a-polarizing-spell-with-critics-and-viewers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9abeb840cc879fb618cedd7",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:36:30+00:00",
+      "last_update": "2026-12-27T19:36:30+00:00",
+      "event": "Jessica Biel gets honest feedback from her two sons",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biel",
+        "feedback",
+        "from",
+        "gets",
+        "her",
+        "honest",
+        "jessica",
+        "sons",
+        "two"
+      ],
+      "source_excerpt": "Jessica Biel gets honest feedback from her two sons",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/jessica-biel-gets-honest-feedback-from-her-two-sons",
+          "published_at": "2026-12-27T19:36:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/jessica-biel-gets-honest-feedback-from-her-two-sons",
+        "publisher_url": "https://arynews.tv/jessica-biel-gets-honest-feedback-from-her-two-sons",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9c37ba76e0121f9643157a2",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:29:10+00:00",
+      "last_update": "2026-12-27T19:29:10+00:00",
+      "event": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "attack",
+        "cuba",
+        "democrats",
+        "republicans",
+        "some",
+        "trump",
+        "warn"
+      ],
+      "source_excerpt": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+          "published_at": "2026-12-27T19:29:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+        "publisher_url": "https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0397b996537de01ae795c9c",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:17:14+00:00",
+      "last_update": "2026-12-27T19:17:14+00:00",
+      "event": "Talk of bloodshed and bullets not a solution to political problems: Khawaja Asif",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "asif",
+        "bloodshed",
+        "bullets",
+        "khawaja",
+        "not",
+        "political",
+        "problems",
+        "solution",
+        "talk"
+      ],
+      "source_excerpt": "Talk of bloodshed and bullets not a solution to political problems: Khawaja Asif",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/talk-of-bloodshed-and-bullets-not-a-solution-to-political-problems-khawaja-asif",
+          "published_at": "2026-12-27T19:17:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/talk-of-bloodshed-and-bullets-not-a-solution-to-political-problems-khawaja-asif",
+        "publisher_url": "https://arynews.tv/talk-of-bloodshed-and-bullets-not-a-solution-to-political-problems-khawaja-asif",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a878deaada5501b5f87decad",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:12:07+00:00",
+      "last_update": "2026-12-27T20:12:07+00:00",
+      "event": "بی بی شہید کی برسی کیسے منانی ہے، یہ حکومت ڈکٹیٹ نہیں کرسکتی، ترجمان سندھ حکومت",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "اور",
+        "بات",
+        "برسی",
+        "تارڑ",
+        "ترجمان",
+        "حکومت",
+        "سندھ",
+        "شہید",
+        "عطا",
+        "منانی",
+        "نہیں",
+        "وفاقی",
+        "ڈکٹیٹ",
+        "کرسکتی،",
+        "کرسکتی۔سندھ",
+        "کرنی",
+        "کہا",
+        "کیا",
+        "کیسے",
+        "ہے،"
+      ],
+      "source_excerpt": "ترجمان سندھ حکومت نے کہا ہے کہ بی بی شہید کی برسی کیسے منانی ہے اور کیا بات کرنی ہے، یہ عطا تارڑ یا وفاقی حکومت ڈکٹیٹ نہیں کرسکتی۔سندھ...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645532",
+          "published_at": "2026-12-27T20:12:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645532",
+        "publisher_url": "https://jang.com.pk/news/1645532",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c7d73611fd9efd1cef7094b",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:12:30+00:00",
+      "last_update": "2026-12-27T20:12:30+00:00",
+      "event": "قومی قیادت کا کام جذبات بھڑکانا نہیں، قوم کو متحد رکھنا ہے، خواجہ آصف",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "آصف",
+        "بلاول",
+        "بھٹو",
+        "بھڑکانا",
+        "تقریر",
+        "جذبات",
+        "خواجہ",
+        "دفاع",
+        "ردعمل",
+        "رکھنا",
+        "زرداری",
+        "قوم",
+        "قومی",
+        "قیادت",
+        "متحد",
+        "نہیں،",
+        "وزیر",
+        "کام",
+        "کہا",
+        "ہے،"
+      ],
+      "source_excerpt": "وزیر دفاع خواجہ آصف نے بلاول بھٹو زرداری کی تقریر پر ردعمل پر کہا ہے کہ قومی قیادت کا کام جذبات بھڑکانا نہیں، قوم کو متحد رکھنا...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645531",
+          "published_at": "2026-12-27T20:12:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645531",
+        "publisher_url": "https://jang.com.pk/news/1645531",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "644c010fb6af7f402e8f5886",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T19:12:43+00:00",
+      "last_update": "2026-12-27T19:12:43+00:00",
+      "event": "گلگت اسکردو متاثر، ملک بھر سے 524 پروازیں آپریٹ، 71 منسوخ 130 میں تاخیر",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "130",
+        "524",
+        "آباد",
+        "آپریٹ",
+        "آپریٹ،",
+        "اتوار",
+        "اسلام",
+        "اسکردو",
+        "اور",
+        "آپریشنل",
+        "بھر",
+        "تاخیر",
+        "رہیں،",
+        "متاثر،",
+        "ملک",
+        "منسوخ",
+        "میں",
+        "نان",
+        "پروازوں",
+        "پروازیں",
+        "گئیں،",
+        "گلگت",
+        "ہوئی۔"
+      ],
+      "source_excerpt": "اتوار کو ملک بھر سے 524 پروازیں آپریٹ کی گئیں، 71 منسوخ یا نان آپریشنل رہیں، 130 پروازوں میں تاخیر ہوئی۔ اسلام آباد سے گلگت اور اسکردو...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1645530",
+          "published_at": "2026-12-27T19:12:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1645530",
+        "publisher_url": "https://jang.com.pk/news/1645530",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1792022003fa75260469f578",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:58:48+00:00",
+      "last_update": "2026-12-27T18:58:48+00:00",
+      "event": "Lebanese army says it has cleared Beirut airport road after Hezbollah supporters blockaded it",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "airport",
+        "army",
+        "beirut",
+        "blockaded",
+        "cleared",
+        "dawn",
+        "has",
+        "hezbollah",
+        "lebanese",
+        "road",
+        "says",
+        "supporters"
+      ],
+      "source_excerpt": "Lebanese army says it has cleared Beirut airport road after Hezbollah supporters blockaded it Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnBLQXZOUzgwMDRNTmk4VlZYUWxIdU5FUjQyQTlmQmJteU1fNExFOVJTU2hITHpoTXVtNVBHZkY3a09FTjYxSXVlb0NQSGlWaklMT1JPb0RGTFh5TkpTbGNfZzk4WGw3VG1rRUg3bkhoZXotWjhVcWxZbC00M3BCSl9MNWc0VTI4dXExZU5sQ0lERkUwNUFWcnB4OGRFTjFqLVFTR2dCOEgxcHVzWUM1RllwOHp0Q3FrQUxNdXc2TUhXYWJRX1E?oc=5",
+          "published_at": "2026-12-27T18:58:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnBLQXZOUzgwMDRNTmk4VlZYUWxIdU5FUjQyQTlmQmJteU1fNExFOVJTU2hITHpoTXVtNVBHZkY3a09FTjYxSXVlb0NQSGlWaklMT1JPb0RGTFh5TkpTbGNfZzk4WGw3VG1rRUg3bkhoZXotWjhVcWxZbC00M3BCSl9MNWc0VTI4dXExZU5sQ0lERkUwNUFWcnB4OGRFTjFqLVFTR2dCOEgxcHVzWUM1RllwOHp0Q3FrQUxNdXc2TUhXYWJRX1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bcc335914c358ea5bc494f1a",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T20:48:54+00:00",
+      "last_update": "2026-12-27T20:48:54+00:00",
+      "event": "GEO HEADLINES 28-12-26",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "GEO HEADLINES 28-12-26 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SY1dzQUhobmNvVGhSeXRQcmZodzU2OEVpYU5OZjkybkt6aG5HRGZMaDhrWmJ5WDVVTS1pVm03ZW9QTFc4UU9TYWpDOHBydURHRUtEcWtPNWMxVnpHQTlMMThmX1F6Z2VkWGdHOU5UT2w1SVUtR0FR?oc=5",
+          "published_at": "2026-12-27T20:48:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SY1dzQUhobmNvVGhSeXRQcmZodzU2OEVpYU5OZjkybkt6aG5HRGZMaDhrWmJ5WDVVTS1pVm03ZW9QTFc4UU9TYWpDOHBydURHRUtEcWtPNWMxVnpHQTlMMThmX1F6Z2VkWGdHOU5UT2w1SVUtR0FR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c6177f7bd496a30fb0f7dc0e",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:40:25+00:00",
+      "last_update": "2026-12-27T18:40:25+00:00",
+      "event": "Dua Lipa gives fans peek into her first Christmas with Callum Turner",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "callum",
+        "carols",
+        "celebrated",
+        "christmas",
+        "dua",
+        "enjoying",
+        "every",
+        "fans",
+        "first",
+        "for",
+        "gives",
+        "guinness",
+        "her",
+        "holiday",
+        "husband",
+        "into",
+        "lipa",
+        "moment",
+        "newlyweds",
+        "out",
+        "peek",
+        "pints",
+        "right",
+        "season",
+        "sold",
+        "stadiums",
+        "the",
+        "their",
+        "there",
+        "this",
+        "traded",
+        "turner",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "Dua Lipa gives fans peek into her first Christmas with Callum Turner Dua Lipa traded sold-out stadiums for Christmas carols and pints of Guinness this holiday season, and husband Callum Turner was right there enjoying every moment. The newlyweds celebrated their first Christmas...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696723-dua-lipa-gives-fans-peek-into-her-first-christmas-with-callum-turner",
+          "published_at": "2026-12-27T18:40:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696723-dua-lipa-gives-fans-peek-into-her-first-christmas-with-callum-turner",
+        "publisher_url": "https://www.geo.tv/latest/696723-dua-lipa-gives-fans-peek-into-her-first-christmas-with-callum-turner",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7033394022dce3d986cbde4",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:35:18+00:00",
+      "last_update": "2026-12-27T18:35:18+00:00",
+      "event": "High-level Govt delegation to visit Naudero Monday to deliver PM message for Zardari, Bilawal",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bilawal",
+        "delegation",
+        "deliver",
+        "for",
+        "govt",
+        "high",
+        "level",
+        "message",
+        "monday",
+        "naudero",
+        "visit",
+        "zardari"
+      ],
+      "source_excerpt": "High-level Govt delegation to visit Naudero Monday to deliver PM message for Zardari, Bilawal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/high-level-govt-delegation-to-visit-naudero-monday-to-deliver-pm-message-for-zardari-bilawal",
+          "published_at": "2026-12-27T18:35:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/high-level-govt-delegation-to-visit-naudero-monday-to-deliver-pm-message-for-zardari-bilawal",
+        "publisher_url": "https://arynews.tv/high-level-govt-delegation-to-visit-naudero-monday-to-deliver-pm-message-for-zardari-bilawal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a8786300ca8bd52a9ec000a",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:30:24+00:00",
+      "last_update": "2026-12-27T18:30:24+00:00",
+      "event": "Heavy snowfall claims four lives, damages homes and roads in AJK",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "and",
+        "claims",
+        "damages",
+        "express",
+        "four",
+        "heavy",
+        "homes",
+        "lives",
+        "roads",
+        "snowfall",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Heavy snowfall claims four lives, damages homes and roads in AJK The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzRNRDJFNWg2TDQwSkhRUWg3R3VlYkJLT1hhX2Z6Y2tBdlFJQUpLWkd4a2xlVlV1QXZPUUI3VTFhNEp2bE1OVWhzVFZmN19jbWNDNFFtSFVBSnAzcDNxWmZNZlVMNkk0XzZEa3NyRFFRU0drWXh2dmJOWmR1MElkYzdrWElxVkJiU2VYQ3hSRGNOMTVZbzZUSmdsUDJXLVhyT2fSAaoBQVVfeXFMUEhwN3lTUWxzVmRzdjJuNVBETlAzZmt3Z0F0MmZVSWd2X3FRZ2w0SV9zN3BJMkZTWVRGQ0FhUDZUVnBBNUs1UDdMVWZpMkp0MDF2OXExQ1FRcGk1a2l6U1V4dkl6SlBXQ3RTSE5tVDNDdGthRnNiSTJPZ2ZrLS1MWHVEZmp6YlJaRE84MGhTY0NSNkNFMEQtMElUdG90Y0hBYTZwcFhkbmdtQ0E?oc=5",
+          "published_at": "2026-12-27T18:30:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzRNRDJFNWg2TDQwSkhRUWg3R3VlYkJLT1hhX2Z6Y2tBdlFJQUpLWkd4a2xlVlV1QXZPUUI3VTFhNEp2bE1OVWhzVFZmN19jbWNDNFFtSFVBSnAzcDNxWmZNZlVMNkk0XzZEa3NyRFFRU0drWXh2dmJOWmR1MElkYzdrWElxVkJiU2VYQ3hSRGNOMTVZbzZUSmdsUDJXLVhyT2fSAaoBQVVfeXFMUEhwN3lTUWxzVmRzdjJuNVBETlAzZmt3Z0F0MmZVSWd2X3FRZ2w0SV9zN3BJMkZTWVRGQ0FhUDZUVnBBNUs1UDdMVWZpMkp0MDF2OXExQ1FRcGk1a2l6U1V4dkl6SlBXQ3RTSE5tVDNDdGthRnNiSTJPZ2ZrLS1MWHVEZmp6YlJaRE84MGhTY0NSNkNFMEQtMElUdG90Y0hBYTZwcFhkbmdtQ0E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aaf2af84e6c06373edc717d8",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:26:00+00:00",
+      "last_update": "2026-12-27T18:26:00+00:00",
+      "event": "Duchess Sophie reacts to 'beautiful' compliment from royal family mega fan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "beautiful",
+        "compliment",
+        "duchess",
+        "during",
+        "edinburgh",
+        "family",
+        "fan",
+        "from",
+        "greet",
+        "leaving",
+        "lovely",
+        "mattins",
+        "mega",
+        "megafan",
+        "onlookers",
+        "outing",
+        "reacts",
+        "received",
+        "recent",
+        "royal",
+        "service",
+        "some",
+        "sophie",
+        "stopped",
+        "sunday",
+        "the",
+        "while"
+      ],
+      "source_excerpt": "Duchess Sophie reacts to 'beautiful' compliment from royal family mega fan Duchess Sophie received a lovely compliment from a royal family megafan during a recent outing. The Duchess of Edinburgh stopped to greet some onlookers while leaving Sunday Mattins Service on the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696722-duchess-sophie-reacts-to-beautiful-compliment-from-royal-family-mega-fan",
+          "published_at": "2026-12-27T18:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696722-duchess-sophie-reacts-to-beautiful-compliment-from-royal-family-mega-fan",
+        "publisher_url": "https://www.geo.tv/latest/696722-duchess-sophie-reacts-to-beautiful-compliment-from-royal-family-mega-fan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a9bf5d49491189e32abff5e",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:22:08+00:00",
+      "last_update": "2026-12-27T18:22:08+00:00",
+      "event": "3 killed, 6 injured in snow-related accidents across AJK",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accidents",
+        "across",
+        "after",
+        "ajk",
+        "and",
+        "areas",
+        "azad",
+        "bridge",
+        "collapsed",
+        "heavy",
+        "hours",
+        "injured",
+        "into",
+        "jammu",
+        "kashmir",
+        "killed",
+        "landslides",
+        "least",
+        "missing",
+        "mountainous",
+        "muzaffarabad",
+        "neelum",
+        "officials",
+        "one",
+        "others",
+        "over",
+        "past",
+        "people",
+        "person",
+        "related",
+        "river",
+        "six",
+        "snow",
+        "snowfall",
+        "the",
+        "three",
+        "triggered",
+        "went",
+        "were",
+        "while"
+      ],
+      "source_excerpt": "MUZAFFARABAD: At least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in the mountainous areas of Azad Jammu and Kashmir (AJK) over the past 24 hours, while one person went missing after a bridge collapsed into the Neelum River, officials",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+          "published_at": "2026-12-27T18:22:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+        "publisher_url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "503e36f7d9ead915289f6f01",
+      "remembered_at": "2026-12-27T20:54:17.355325+00:00",
+      "event_date": "2026-12-27T18:16:52+00:00",
+      "last_update": "2026-12-27T18:16:52+00:00",
+      "event": "US Treasury chief claims Iranian rial has lost over 90pc of its value",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "90pc",
+        "chief",
+        "claims",
+        "dawn",
+        "has",
+        "iranian",
+        "its",
+        "lost",
+        "over",
+        "rial",
+        "treasury",
+        "value"
+      ],
+      "source_excerpt": "US Treasury chief claims Iranian rial has lost over 90pc of its value Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVZEcWdMMkNNMFFxRGxuVUt4WTEtckk0TWR1ZlZtX29meW1QSHR1U2piZUd1a1lHWjBrdFpmZVpxZ0Y2dUEtcDVia2xTMW1qUHl3SlU2dXBwZmRkVVNWVEF5MzlmTVJFTkxaelFIWlNSZHVfSXhpUmpVV1NJbXFGMXh0LUdjajRzNWRkMmpkXzNBb3JoSnRNTFNYQ0ZOQXdJOHVZMGlB?oc=5",
+          "published_at": "2026-12-27T18:16:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVZEcWdMMkNNMFFxRGxuVUt4WTEtckk0TWR1ZlZtX29meW1QSHR1U2piZUd1a1lHWjBrdFpmZVpxZ0Y2dUEtcDVia2xTMW1qUHl3SlU2dXBwZmRkVVNWVEF5MzlmTVJFTkxaelFIWlNSZHVfSXhpUmpVV1NJbXFGMXh0LUdjajRzNWRkMmpkXzNBb3JoSnRNTFNYQ0ZOQXdJOHVZMGlB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-27T16:30:05.581122+00:00"
+  "updated_at": "2026-12-27T20:54:17.355325+00:00"
 }

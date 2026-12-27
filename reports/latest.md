@@ -1,15 +1,15 @@
-# News Hub report - Sun 27 Dec, 09:30 PM PKT
+# News Hub report - Mon 28 Dec, 01:54 AM PKT
 
 ## Collection
-- New items this run: 108 | items in rolling pool: 139
-- Unique story clusters: 129 (duplicates merged: 10)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
-- Items per outlet: Engadget 12, Geo News 9, ARY News 9, Al Jazeera 9, Dawn 6, samaa tv 5, The News International 5, Bol News 5, Dawn Latest 4, Jang Urdu 4, ProPakistani 4, Profit by Pakistan Today 4
+- New items this run: 118 | items in rolling pool: 226
+- Unique story clusters: 200 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 7; unchanged since last analysis: 0
+- Items per outlet: Pakistan Today 17, Engadget 13, Geo News 11, Al Jazeera 11, ARY News 10, Jang Urdu 6, Dawn 5, samaa tv 4, Dawn Pakistan 4, The Express Tribune 3, Anadolu Ajansı 3, capitaltv.pk 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS & ESTABLISHMENT | https://www.youtube.com/watch?v=-sNjRd0UAg4
+- Adeel Raja: BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | BENAZIR BHUTTO DEATH: THE UNTOLD STORY | https://www.youtube.com/watch?v=_cO9lo2c1Uc
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,164 +25,165 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
+- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: ARY News | HTTP/status=200 | entries=118 | malformed=True
+- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### President Zardari vows Karachi cannot be separated from Sindh  [NORMAL]
-- Poster: کراچی سندھ کی رگ جاں ہے، الگ نہیں ہو سکتا: صدر زرداری / Karachi can't be separated from Sindh: President Zardari | category politics
-- Alternative headline: President Zardari terms Karachi jugular vein of Sindh
+### Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province  [NORMAL]
+- Poster: کراچی کی تقسیم کے معاملے پر مسلم لیگ ن کی پیپلز پارٹی پر تنقید / Asif and Tarar hit out at PPP over Karachi province speeches | category politics
+- Alternative headline: PML-N Leaders Criticize PPP Over Karachi Division Remarks
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNOUUhkMno2Wm1hcHRhaV85cHFiam5Oc05TU2lSRWlTM05LVTNuS2lWR1ItcW9DQTNRS1cxNmt0QVBhQ3dpM3g0ZWNFdkh5c2oyQUN2andId2dmaC10RXluZnNjbkZBTlZPbTlRSzdqdzE1a084endRWk02WVVnZzNvVGJZWXVYYnRab04yZ0lqSVlxZXU5MS02WU9VMnhxRjdJbEJ4WGg5VDlwV1NJUEJXZG02WmF0SHFn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNOUUhkMno2Wm1hcHRhaV85cHFiam5Oc05TU2lSRWlTM05LVTNuS2lWR1ItcW9DQTNRS1cxNmt0QVBhQ3dpM3g0ZWNFdkh5c2oyQUN2andId2dmaC10RXluZnNjbkZBTlZPbTlRSzdqdzE1a084endRWk02WVVnZzNvVGJZWXVYYnRab04yZ0lqSVlxZXU5MS02WU9VMnhxRjdJbEJ4WGg5VDlwV1NJUEJXZG02WmF0SHFn?oc=5
-- Supporting coverage: Geo News, Dawn Pakistan
-- Keywords: Karachi, President Zardari, Sindh, politics, Pakistan, governance | hashtags: #Karachi #Sindh #PresidentZardari #PakistanPolitics #GeoNews
-- Scheduled: Sun 27 Dec, 09:30 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province
+- Supporting coverage: Dawn Pakistan
+- Keywords: Karachi province, Khawaja Asif, Attaullah Tarar, Bilawal Bhutto, Asif Ali Zardari, PPP | hashtags: #Karachi #Sindh #PPP #PMLN #Pakistan
+- Scheduled: Mon 28 Dec, 01:54 AM PKT
 - Caption:
 ```
-President Asif Ali Zardari has firmly declared that Karachi is the jugular vein of Sindh and can never be separated from the province.
+Defence Minister Khawaja Asif and Information Minister Attaullah Tarar have strongly criticized PPP leaders for emotional speeches regarding a potential separate Karachi province.
 
-President Asif Ali Zardari stated that Karachi serves as the jugular vein of Sindh and cannot be separated from the province under any circumstances. His remarks come amidst ongoing discussions regarding administrative units and provincial governance.
+Defence Minister Khawaja Asif and Information Minister Attaullah Tarar criticized PPP leaders for delivering emotional speeches following remarks made at Garhi Khuda Bakhsh. President Asif Ali Zardari and Bilawal Bhutto-Zardari had reiterated their firm opposition to separating Karachi from Sindh, prompting the PML-N ministers to state that the occasion should honour Benazir Bhutto rather than focus on political rhetoric.
 
-صدر آصف علی زرداری نے کہا ہے کہ کراچی سندھ کی رگ جاں ہے اور اسے صوبے سے کسی صورت الگ نہیں کیا جا سکتا۔ ان کا یہ بیان انتظامی یونٹس کے حوالے سے جاری بحث کے تناظر میں سامنے آیا ہے۔
+وزیر دفاع خواجہ آصف اور اطلاعات کے وزیر عطااللہ تارڑ نے گڑھی خدا بخش میں پیپلز پارٹی کے رہنماؤں کے جذباتی بیانات پر تنقید کی ہے۔ صدر آصف علی زرداری اور چیئرمین بلاول بھٹو زرداری نے سندھ سے کراچی کی علیحدگی کی شدید مخالفت کی تھی، جس پر مسلم لیگ ن کے رہنماؤں کا کہنا تھا کہ اس دن کا مقصد سیاسی تقاریر کے بجائے بے نظیر بھutto کی خدمات کو خراج تحسین پیش کرنا تھا۔
 
-First reported by Geo News.
+First reported by Dawn Pakistan
 
-#Karachi #Sindh #PresidentZardari #PakistanPolitics #GeoNews
+#Karachi #Sindh #PPP #PMLN #Pakistan
 ```
 
-### Pakistan needs urgent fixes for Test cricket woes  [NORMAL]
-- Poster: پی ایس ایل کی توجہ کے دوران ٹیسٹ کرکٹ کے مسائل حل کرنا ہوں گے / Pakistan must fix Test cricket woes amid PSL spotlight | category sports
-- Alternative headline: Addressing Pakistan's Test cricket challenges amid PSL focus
+### Kalat Records -12°C and Quetta -5°C as Severe Cold Wave Grips Balochistan  [NORMAL]
+- Poster: بلوچستان میں سردی کی لہر، قلات میں درجہ حرارت منفی 12 اور کوئٹہ میں منفی 5 ریکارڈ / Kalat drops to -12°C as intense cold wave sweeps Balochistan | category weather
+- Alternative headline: Mercury Plummets to -12°C in Kalat Amid Freezing Winds in Balochistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TWNrakpkVGpNcUxyZE5Makt3ZmFIQ3FFT1lrNFZLZzNUc0FRNFlXTVhGaDQ5QUJtb0VnTUlUOU1SMHUwMDlXUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TWNrakpkVGpNcUxyZE5Makt3ZmFIQ3FFT1lrNFZLZzNUc0FRNFlXTVhGaDQ5QUJtb0VnTUlUOU1SMHUwMDlXUQ?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: Test cricket, Pakistan, PSL, PCB, sports, cricket | hashtags: #TestCricket #PakistanCricket #PSL #PCB #Cricket
-- Scheduled: Sun 27 Dec, 09:40 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Balochistan weather, Kalat, Quetta, cold wave, temperature, winter | hashtags: #Balochistan #Kalat #Quetta #Weather #Pakistan
+- Scheduled: Mon 28 Dec, 02:04 AM PKT
 - Caption:
 ```
-As attention shifts towards the Pakistan Super League, experts highlight the pressing need to address deeper issues within Pakistan's Test cricket structure.
+Intense cold winds have swept across Balochistan, with Kalat recording a freezing -12°C and Quetta dropping to -5°C.
 
-A recent commentary highlights that Pakistan cricket authorities need to address ongoing Test cricket challenges while the spotlight remains on the Pakistan Super League. Observers stress the importance of balancing shorter formats with traditional red-ball cricket development.
+A severe cold wave has gripped Balochistan, with Kalat recording a freezing temperature of -12°C and Quetta dropping to -5°C. Cold winds continue to sweep through the region, intensifying winter conditions for local residents.
 
-ایک تازہ تبصرے میں کہا گیا ہے کہ پاکستان کرکٹ حکام کو پی ایس ایل پر توجہ کے ساتھ ساتھ ٹیسٹ کرکٹ کے دیرینہ مسائل کو بھی حل کرنے کی ضرورت ہے۔ مبصرین نے طویل اور مختصر دورانیے کی کرکٹ میں توازن کی اہمیت پر زور دیا ہے۔
+بلوچستان میں شدید سردی کی لہر دوڑ گئی ہے جہاں قلات میں درجہ حرارت منفی 12 ڈگری سینٹی گریڈ اور کوئٹہ میں منفی 5 ڈگری سینٹی گریڈ ریکارڈ کیا گیا۔ سرد ہواؤں کے باعث علاقے میں سردی کی شدت میں نمایاں اضافہ ہو گیا ہے۔
 
-First reported by Dawn.
+First reported by Dawn
 
-#TestCricket #PakistanCricket #PSL #PCB #Cricket
+#Balochistan #Kalat #Quetta #Weather #Pakistan
 ```
 
-### President Zardari opposes separate Karachi province demand  [NORMAL]
-- Poster: صدر زرداری نے الگ کراچی صوبے کی مخالفت کر دی / President Zardari opposes separate Karachi province | category politics
-- Alternative headline: Zardari draws red line against split of Sindh province
+### Frank Ocean Returns With Surprise New Song After Years Away  [NORMAL]
+- Poster: فرینک اوشن نے کئی سال بعد نیا گانا جاری کر کے مداحوں کو حیران کر دیا / Frank Ocean surprises fans with first new song in years | category other
+- Alternative headline: Grammy Winner Frank Ocean Drops Surprise Track Featuring Taylor Russell
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/president-zardari-opposes-separate-karachi-province-vows-never-to-sign-against-sindh | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/president-zardari-opposes-separate-karachi-province-vows-never-to-sign-against-sindh
-- Supporting coverage: ARY News, Bol News
-- Keywords: Karachi province, President Zardari, Sindh, Benazir Bhutto, ARY News, politics | hashtags: #KarachiProvince #PresidentZardari #Sindh #ARYNews #Pakistan
-- Scheduled: Sun 27 Dec, 09:50 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight
+- Supporting coverage: Geo News
+- Keywords: Frank Ocean, new song, Taylor Russell, Instagram, music, comeback | hashtags: #FrankOcean #NewMusic #TaylorRussell #MusicNews
+- Scheduled: Mon 28 Dec, 02:14 AM PKT
 - Caption:
 ```
-Addressing a public rally in Garhi Khuda Bakhsh, President Asif Ali Zardari firmly ruled out any move to create a separate Karachi province.
+Grammy-winning singer Frank Ocean has surprised fans by releasing his first new song in nearly a decade, featuring actress Taylor Russell.
 
-Speaking at a public rally in Garhi Khuda Bakhsh marking Benazir Bhutto's 19th death anniversary, President Asif Ali Zardari opposed calls for a separate Karachi province. He stated that Karachi is Sindh's jugular vein and vowed he would never sign any division of the province.
+Grammy-winning singer Frank Ocean dropped a surprise untitled track on Instagram after nearly a decade away from the spotlight. The acoustic track features an opening voicemail from actress Taylor Russell, alongside grainy footage of Ocean driving.
 
-گڑھی خدا بخش میں بینظیر بھٹو کی برسی کے اجتماع سے خطاب کرتے ہوئے صدر آصف علی زرداری نے الگ کراچی صوبے کی مخالفت کی۔ انہوں نے کہا کہ کراچی سندھ کی رگ جاں ہے اور وہ صوبے کی تقسیم پر کبھی دستخط نہیں کریں گے۔
+گریمی ایوارڈ یافتہ گلوکار فرینک اوشن نے تقریباً ایک دہائی کے بعد انسٹاگرام پر ایک نیا گانا جاری کر کے مداحوں کو حیران کر دیا۔ اس صوتی گانے کے آغاز میں اداکارہ ٹیلر رسل کی وائس میل شامل ہے۔
 
-First reported by ARY News.
+First reported by Geo News
 
-#KarachiProvince #PresidentZardari #Sindh #ARYNews #Pakistan
+#FrankOcean #NewMusic #TaylorRussell #MusicNews
 ```
 
-### Commission proposes reforms to fix power distribution issues  [NORMAL]
-- Poster: بجلی کی تقسیم کے مسائل حل کرنے کے لیے اصلاحات کی تجاویز / Reforms proposed to fix power distribution issues | category economy
-- Alternative headline: Post-privatisation reforms suggested for power distribution challenges
+### Frank Ocean Surprises Fans With First New Track in Years  [NORMAL]
+- Poster: فرینک اوشن کا برسوں بعد نیا گانا جاری، مداح حیران / Frank Ocean drops surprise new song after years | category other
+- Alternative headline: Singer Frank Ocean Shares Untitled Acoustic Song on Instagram
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTBiWUo3STdCMUJPM3ZRZEhyekxMTUJOMzcxeU5NVUllR08tNHA0WTdUanI0cjZRQURzd1oxLW5RYzVaVTF4NHFpRmZUdEs4V2dnMDA3RXBrb19xWVREc2VqNkgyVG9EaE5VNnZ3N241MV9xeWtNRURDWHpsNXF2ZHc3Skx1Z1otTHRIMTZvR2l2emtTYktEa1dBM2JtUVFKZEZoeTRIdHJoQjVwczAzbE5wUXA4TWxVSFpj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTBiWUo3STdCMUJPM3ZRZEhyekxMTUJOMzcxeU5NVUllR08tNHA0WTdUanI0cjZRQURzd1oxLW5RYzVaVTF4NHFpRmZUdEs4V2dnMDA3RXBrb19xWVREc2VqNkgyVG9EaE5VNnZ3N241MV9xeWtNRURDWHpsNXF2ZHc3Skx1Z1otTHRIMTZvR2l2emtTYktEa1dBM2JtUVFKZEZoeTRIdHJoQjVwczAzbE5wUXA4TWxVSFpj?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: power distribution, privatisation, reforms, energy sector, Dawn, economy | hashtags: #PowerSector #Privatisation #EnergyReforms #Dawn #PakistanEconomy
-- Scheduled: Sun 27 Dec, 10:00 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years
+- Supporting coverage: ARY News
+- Keywords: Frank Ocean, Instagram, new song, Taylor Russell, music, acoustic | hashtags: #FrankOcean #Instagram #NewSong #Music
+- Scheduled: Mon 28 Dec, 02:24 AM PKT
 - Caption:
 ```
-A newly proposed reform framework aims to tackle persistent power distribution challenges following privatisation efforts.
+Fans were taken aback as singer Frank Ocean posted a brand-new, untitled six-minute acoustic song on Instagram.
 
-A commission has put forward post-privatisation reforms designed to alleviate long-standing power distribution issues. The recommendations focus on improving operational efficiency and addressing structural bottlenecks in the energy sector.
+Frank Ocean surprised fans by releasing an untitled, six-minute acoustic track on Instagram. The song features a sparse arrangement of guitar and piano, and includes an opening voicemail from actress Taylor Russell apologizing for being late.
 
-ایک کمیشن نے نجکاری کے بعد بجلی کی تقسیم کے دیرینہ مسائل کو حل کرنے کے لیے نئی اصلاحات تجویز کی ہیں۔ ان تجاویز کا مقصد توانائی کے شعبے میں آپریشنل کارکردگی کو بہتر بنانا ہے۔
+فرینک اوشن نے انسٹاگرام پر ایک نیا چھ منٹ کا گانا جاری کر کے مداحوں کو دنگ کر دیا۔ گانے میں گٹار اور پیانو کا استعمال کیا گیا ہے جبکہ اس کے آغاز میں اداکارہ ٹیلر رسل کی وائس میل بھی شامل ہے۔
 
-First reported by Dawn.
+First reported by ARY News
 
-#PowerSector #Privatisation #EnergyReforms #Dawn #PakistanEconomy
+#FrankOcean #Instagram #NewSong #Music
 ```
 
-### Iran vows to continue nuclear activities stronger than before  [NORMAL]
-- Poster: ایران پہلے سے زیادہ مضبوطی سے جوہری سرگرمیاں جاری رکھے گا / Iran to continue nuclear activities stronger than before | category science
-- Alternative headline: Nuclear chief says Iran will advance atomic program robustly
+### Motorway Closed Between Islamabad and Kot Momin Due to Dense Fog  [NORMAL]
+- Poster: شدید دھند کے باعث موٹروے اسلام آباد سے کوٹ مومن تک بند / Motorway shut between Islamabad and Kot Momin due to fog | category weather
+- Alternative headline: Dense Fog Forces Motorway Closure From Islamabad to Kot Momin
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYm5tU0Q3YkxyTm1hemE0MWZOR0RZY2VXb2ZMa0I1T1dFNnVvQko4OHhxSkRhN1o5ck1fc3RFdlJROW9MT1R0eWhJdVRpNHE1WXREaDhORFJBZXJxUXd3OGVXenhYV0dEZXFYOVhrQ3V2NFVKVENMa0xRSnlRQkgtVWQ1Mmx1Vk1uSHNaQjl3aVlpTGVhckdlOVoyS05qd21neUZkRjR0VDZsQ3VGdFpGbC1iMk1WRnZRc2Mw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYm5tU0Q3YkxyTm1hemE0MWZOR0RZY2VXb2ZMa0I1T1dFNnVvQko4OHhxSkRhN1o5ck1fc3RFdlJROW9MT1R0eWhJdVRpNHE1WXREaDhORFJBZXJxUXd3OGVXenhYV0dEZXFYOVhrQ3V2NFVKVENMa0xRSnlRQkgtVWQ1Mmx1Vk1uSHNaQjl3aVlpTGVhckdlOVoyS05qd21neUZkRjR0VDZsQ3VGdFpGbC1iMk1WRnZRc2Mw?oc=5
-- Supporting coverage: Dawn, Geo News
-- Keywords: Iran nuclear activities, nuclear chief, Dawn, Geo News, atomic program, international relations | hashtags: #Iran #NuclearProgram #Dawn #GeoNews #GlobalNews
-- Scheduled: Sun 27 Dec, 10:10 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Motorway closure, Islamabad, Kot Momin, dense fog, traffic, weather | hashtags: #Motorway #Fog #Islamabad #KotMomin #Weather
+- Scheduled: Mon 28 Dec, 02:34 AM PKT
 - Caption:
 ```
-Iran's nuclear chief has announced that the country will press ahead with its atomic activities with renewed determination.
+The motorway has been closed for traffic between Islamabad and Kot Momin due to dense fog reducing visibility.
 
-Iran's nuclear chief stated that the country will continue its nuclear activities with greater intensity than before. The announcement underscores Tehran's ongoing commitment to its atomic program despite external pressures.
+Authorities have shut down the motorway between Islamabad and Kot Momin as dense fog sweeps across the region, severely reducing visibility and posing risks to motorists.
 
-ایران کے جوہری سربراہ نے اعلان کیا ہے کہ ملک پہلے سے زیادہ شدت کے ساتھ اپنی جوہری سرگرمیاں جاری رکھے گا۔ اس بیان سے بیرونی دباؤ کے باوجود تہران کے اپنے ایٹمی پروگرام پر عزم کا اظہار ہوتا ہے۔
+شدید دھند اور حد نگاہ کم ہونے کے باعث اسلام آباد اور کوٹ مومن کے درمیان موٹروے کو ٹریفک کے لیے بند کر دیا گیا ہے۔
 
-First reported by Dawn.
+First reported by samaa tv
 
-#Iran #NuclearProgram #Dawn #GeoNews #GlobalNews
+#Motorway #Fog #Islamabad #KotMomin #Weather
 ```
 
-### Iran increases military budget allocation amid financial strain  [NORMAL]
-- Poster: جنگی دباؤ کے باعث ایران کا دفاعی بجٹ بڑھانے کا اعلان / Iran prioritises military spending as war squeezes finances | category economy
-- Alternative headline: Iran to spend nearly 13 percent of budget on military
+### Emma Watson Faces Fan Backlash After New Hermione's Revelation  [NORMAL]
+- Poster: نئی ہرمنی کے بیان کے بعد ایما واٹسن کو مداحوں کی تنقید کا سامنا / Emma Watson faces backlash after new Hermione comments | category other
+- Alternative headline: Harry Potter Fans Criticize Emma Watson Over New Hermione Comments
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/iran-prioritises-military-spending-as-war-squeezes-finances | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/iran-prioritises-military-spending-as-war-squeezes-finances
-- Supporting coverage: Arab News PK, ARY News
-- Keywords: military spending, Iran budget, Masoud Pezeshkian, economy, defense, ARY News | hashtags: #IranBudget #MilitarySpending #MasoudPezeshkian #ARYNews #GlobalEconomy
-- Scheduled: Sun 27 Dec, 10:20 PM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Emma Watson, Hermione, HBO, Harry Potter, fan backlash, actress | hashtags: #EmmaWatson #Hermione #HBOMax #HarryPotter #Backlash
+- Scheduled: Mon 28 Dec, 02:44 AM PKT
 - Caption:
 ```
-President Masoud Pezeshkian announced that Iran will allocate nearly 13 percent of its public budget to military capabilities next year.
+Emma Watson is facing backlash from Harry Potter fans after HBO's new Hermione actress revealed they have never spoken.
 
-Iranian President Masoud Pezeshkian announced that the country plans to devote nearly 13 percent of its public budget to bolster military capabilities amid ongoing financial pressures from the conflict. This allocation significantly exceeds the minimum target set under the five-year development plan.
+Emma Watson faces criticism from Harry Potter fans after the newly cast actress for HBO's adaptation of Hermione revealed that the two have never spoken to each other.
 
-ایرانی صدر مسعود پزشکیان نے اعلان کیا ہے کہ جاری تنازع کے مالی دباؤ کے باوجود ملک آئندہ سال اپنے عوامی بجٹ کا تقریبا 13 فیصد حصہ دفاعی صلاحیتوں کو مضبوط بنانے کے لیے مختص کرے گا۔
+ایچ بی او کی نئی ہیری پوٹر سیریز میں ہرمنی کا کردار ادا کرنے والی اداکارہ کے انکشاف کے بعد کہ دونوں نے کبھی بات نہیں کی، ایما واٹسن کو مداحوں کی سخت تنقید کا سامنا ہے۔
 
-First reported by ARY News.
+First reported by ARYnews.tv
 
-#IranBudget #MilitarySpending #MasoudPezeshkian #ARYNews #GlobalEconomy
+#EmmaWatson #Hermione #HBOMax #HarryPotter #Backlash
 ```
 
-- Indian outlets blocked this run: 8 items
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -352,35 +353,31 @@ First reported by ARY News.
 - [published] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
 - [published] normal | PTI Demands Restoration of Elected KP Government and Release of Detain | Sat 26 Dec, 08:56 PM PKT
 - [published] normal | Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel  | Sat 26 Dec, 09:06 PM PKT
-- [queued] promo | [YouTube] ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDE | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Pakistan strongly condemns deadly Houthi missile attack on Riyadh | Sun 27 Dec, 07:44 AM PKT
 - [published] normal | Met Office technical glitch recording 0°C leaves Karachiites stunned | Sun 27 Dec, 08:34 AM PKT
 - [queued] promo | [YouTube] UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS | Sun 27 Dec, 09:30 PM PKT
 - [published] normal | President Zardari vows Karachi cannot be separated from Sindh | Sun 27 Dec, 09:30 PM PKT
-- [queued] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
+- [published] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
 - [queued] normal | President Zardari opposes separate Karachi province demand | Sun 27 Dec, 09:50 PM PKT
 - [queued] normal | Commission proposes reforms to fix power distribution issues | Sun 27 Dec, 10:00 PM PKT
 - [queued] normal | Iran vows to continue nuclear activities stronger than before | Sun 27 Dec, 10:10 PM PKT
 - [queued] normal | Iran increases military budget allocation amid financial strain | Sun 27 Dec, 10:20 PM PKT
+- [queued] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
+- [queued] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
+- [queued] normal | Kalat Records -12°C and Quetta -5°C as Severe Cold Wave Grips Balochis | Mon 28 Dec, 02:04 AM PKT
+- [queued] normal | Frank Ocean Returns With Surprise New Song After Years Away | Mon 28 Dec, 02:14 AM PKT
+- [queued] normal | Frank Ocean Surprises Fans With First New Track in Years | Mon 28 Dec, 02:24 AM PKT
+- [queued] normal | Motorway Closed Between Islamabad and Kot Momin Due to Dense Fog | Mon 28 Dec, 02:34 AM PKT
+- [queued] normal | Emma Watson Faces Fan Backlash After New Hermione's Revelation | Mon 28 Dec, 02:44 AM PKT
 
 ## Publishing this run
-- Published 'President Zardari vows Karachi cannot be separated from Sindh'.
+- Published 'Pakistan needs urgent fixes for Test cricket woes'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 7960 | output tokens: 3902
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 6 | prompt tokens: 6508 | output tokens: 3585
+- Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
