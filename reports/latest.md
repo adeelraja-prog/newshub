@@ -1,14 +1,15 @@
-# News Hub report - Sun 27 Dec, 02:30 PM PKT
+# News Hub report - Sun 27 Dec, 09:30 PM PKT
 
 ## Collection
-- New items this run: 97 | items in rolling pool: 111
-- Unique story clusters: 102 (duplicates merged: 9)
-- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
-- Items per outlet: Geo News 13, ARY News 12, samaa tv 9, Al Jazeera 9, Dawn 8, BBC Science 5, The News International 4, TechJuice 4, The Express Tribune 3, Jang Urdu 3, EA WorldView 3, Dunya News 2
+- New items this run: 108 | items in rolling pool: 139
+- Unique story clusters: 129 (duplicates merged: 10)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
+- Items per outlet: Engadget 12, Geo News 9, ARY News 9, Al Jazeera 9, Dawn 6, samaa tv 5, The News International 5, Bol News 5, Dawn Latest 4, Jang Urdu 4, ProPakistani 4, Profit by Pakistan Today 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS & ESTABLISHMENT | https://www.youtube.com/watch?v=-sNjRd0UAg4
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,17 +28,161 @@
 - Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: ARY News | HTTP/status=200 | entries=101 | malformed=True
+- ATTENTION: ARY News | HTTP/status=200 | entries=118 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 2 items
+### President Zardari vows Karachi cannot be separated from Sindh  [NORMAL]
+- Poster: کراچی سندھ کی رگ جاں ہے، الگ نہیں ہو سکتا: صدر زرداری / Karachi can't be separated from Sindh: President Zardari | category politics
+- Alternative headline: President Zardari terms Karachi jugular vein of Sindh
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNOUUhkMno2Wm1hcHRhaV85cHFiam5Oc05TU2lSRWlTM05LVTNuS2lWR1ItcW9DQTNRS1cxNmt0QVBhQ3dpM3g0ZWNFdkh5c2oyQUN2andId2dmaC10RXluZnNjbkZBTlZPbTlRSzdqdzE1a084endRWk02WVVnZzNvVGJZWXVYYnRab04yZ0lqSVlxZXU5MS02WU9VMnhxRjdJbEJ4WGg5VDlwV1NJUEJXZG02WmF0SHFn?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNOUUhkMno2Wm1hcHRhaV85cHFiam5Oc05TU2lSRWlTM05LVTNuS2lWR1ItcW9DQTNRS1cxNmt0QVBhQ3dpM3g0ZWNFdkh5c2oyQUN2andId2dmaC10RXluZnNjbkZBTlZPbTlRSzdqdzE1a084endRWk02WVVnZzNvVGJZWXVYYnRab04yZ0lqSVlxZXU5MS02WU9VMnhxRjdJbEJ4WGg5VDlwV1NJUEJXZG02WmF0SHFn?oc=5
+- Supporting coverage: Geo News, Dawn Pakistan
+- Keywords: Karachi, President Zardari, Sindh, politics, Pakistan, governance | hashtags: #Karachi #Sindh #PresidentZardari #PakistanPolitics #GeoNews
+- Scheduled: Sun 27 Dec, 09:30 PM PKT
+- Caption:
+```
+President Asif Ali Zardari has firmly declared that Karachi is the jugular vein of Sindh and can never be separated from the province.
+
+President Asif Ali Zardari stated that Karachi serves as the jugular vein of Sindh and cannot be separated from the province under any circumstances. His remarks come amidst ongoing discussions regarding administrative units and provincial governance.
+
+صدر آصف علی زرداری نے کہا ہے کہ کراچی سندھ کی رگ جاں ہے اور اسے صوبے سے کسی صورت الگ نہیں کیا جا سکتا۔ ان کا یہ بیان انتظامی یونٹس کے حوالے سے جاری بحث کے تناظر میں سامنے آیا ہے۔
+
+First reported by Geo News.
+
+#Karachi #Sindh #PresidentZardari #PakistanPolitics #GeoNews
+```
+
+### Pakistan needs urgent fixes for Test cricket woes  [NORMAL]
+- Poster: پی ایس ایل کی توجہ کے دوران ٹیسٹ کرکٹ کے مسائل حل کرنا ہوں گے / Pakistan must fix Test cricket woes amid PSL spotlight | category sports
+- Alternative headline: Addressing Pakistan's Test cricket challenges amid PSL focus
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TWNrakpkVGpNcUxyZE5Makt3ZmFIQ3FFT1lrNFZLZzNUc0FRNFlXTVhGaDQ5QUJtb0VnTUlUOU1SMHUwMDlXUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TWNrakpkVGpNcUxyZE5Makt3ZmFIQ3FFT1lrNFZLZzNUc0FRNFlXTVhGaDQ5QUJtb0VnTUlUOU1SMHUwMDlXUQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: Test cricket, Pakistan, PSL, PCB, sports, cricket | hashtags: #TestCricket #PakistanCricket #PSL #PCB #Cricket
+- Scheduled: Sun 27 Dec, 09:40 PM PKT
+- Caption:
+```
+As attention shifts towards the Pakistan Super League, experts highlight the pressing need to address deeper issues within Pakistan's Test cricket structure.
+
+A recent commentary highlights that Pakistan cricket authorities need to address ongoing Test cricket challenges while the spotlight remains on the Pakistan Super League. Observers stress the importance of balancing shorter formats with traditional red-ball cricket development.
+
+ایک تازہ تبصرے میں کہا گیا ہے کہ پاکستان کرکٹ حکام کو پی ایس ایل پر توجہ کے ساتھ ساتھ ٹیسٹ کرکٹ کے دیرینہ مسائل کو بھی حل کرنے کی ضرورت ہے۔ مبصرین نے طویل اور مختصر دورانیے کی کرکٹ میں توازن کی اہمیت پر زور دیا ہے۔
+
+First reported by Dawn.
+
+#TestCricket #PakistanCricket #PSL #PCB #Cricket
+```
+
+### President Zardari opposes separate Karachi province demand  [NORMAL]
+- Poster: صدر زرداری نے الگ کراچی صوبے کی مخالفت کر دی / President Zardari opposes separate Karachi province | category politics
+- Alternative headline: Zardari draws red line against split of Sindh province
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/president-zardari-opposes-separate-karachi-province-vows-never-to-sign-against-sindh | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/president-zardari-opposes-separate-karachi-province-vows-never-to-sign-against-sindh
+- Supporting coverage: ARY News, Bol News
+- Keywords: Karachi province, President Zardari, Sindh, Benazir Bhutto, ARY News, politics | hashtags: #KarachiProvince #PresidentZardari #Sindh #ARYNews #Pakistan
+- Scheduled: Sun 27 Dec, 09:50 PM PKT
+- Caption:
+```
+Addressing a public rally in Garhi Khuda Bakhsh, President Asif Ali Zardari firmly ruled out any move to create a separate Karachi province.
+
+Speaking at a public rally in Garhi Khuda Bakhsh marking Benazir Bhutto's 19th death anniversary, President Asif Ali Zardari opposed calls for a separate Karachi province. He stated that Karachi is Sindh's jugular vein and vowed he would never sign any division of the province.
+
+گڑھی خدا بخش میں بینظیر بھٹو کی برسی کے اجتماع سے خطاب کرتے ہوئے صدر آصف علی زرداری نے الگ کراچی صوبے کی مخالفت کی۔ انہوں نے کہا کہ کراچی سندھ کی رگ جاں ہے اور وہ صوبے کی تقسیم پر کبھی دستخط نہیں کریں گے۔
+
+First reported by ARY News.
+
+#KarachiProvince #PresidentZardari #Sindh #ARYNews #Pakistan
+```
+
+### Commission proposes reforms to fix power distribution issues  [NORMAL]
+- Poster: بجلی کی تقسیم کے مسائل حل کرنے کے لیے اصلاحات کی تجاویز / Reforms proposed to fix power distribution issues | category economy
+- Alternative headline: Post-privatisation reforms suggested for power distribution challenges
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTBiWUo3STdCMUJPM3ZRZEhyekxMTUJOMzcxeU5NVUllR08tNHA0WTdUanI0cjZRQURzd1oxLW5RYzVaVTF4NHFpRmZUdEs4V2dnMDA3RXBrb19xWVREc2VqNkgyVG9EaE5VNnZ3N241MV9xeWtNRURDWHpsNXF2ZHc3Skx1Z1otTHRIMTZvR2l2emtTYktEa1dBM2JtUVFKZEZoeTRIdHJoQjVwczAzbE5wUXA4TWxVSFpj?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTBiWUo3STdCMUJPM3ZRZEhyekxMTUJOMzcxeU5NVUllR08tNHA0WTdUanI0cjZRQURzd1oxLW5RYzVaVTF4NHFpRmZUdEs4V2dnMDA3RXBrb19xWVREc2VqNkgyVG9EaE5VNnZ3N241MV9xeWtNRURDWHpsNXF2ZHc3Skx1Z1otTHRIMTZvR2l2emtTYktEa1dBM2JtUVFKZEZoeTRIdHJoQjVwczAzbE5wUXA4TWxVSFpj?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: power distribution, privatisation, reforms, energy sector, Dawn, economy | hashtags: #PowerSector #Privatisation #EnergyReforms #Dawn #PakistanEconomy
+- Scheduled: Sun 27 Dec, 10:00 PM PKT
+- Caption:
+```
+A newly proposed reform framework aims to tackle persistent power distribution challenges following privatisation efforts.
+
+A commission has put forward post-privatisation reforms designed to alleviate long-standing power distribution issues. The recommendations focus on improving operational efficiency and addressing structural bottlenecks in the energy sector.
+
+ایک کمیشن نے نجکاری کے بعد بجلی کی تقسیم کے دیرینہ مسائل کو حل کرنے کے لیے نئی اصلاحات تجویز کی ہیں۔ ان تجاویز کا مقصد توانائی کے شعبے میں آپریشنل کارکردگی کو بہتر بنانا ہے۔
+
+First reported by Dawn.
+
+#PowerSector #Privatisation #EnergyReforms #Dawn #PakistanEconomy
+```
+
+### Iran vows to continue nuclear activities stronger than before  [NORMAL]
+- Poster: ایران پہلے سے زیادہ مضبوطی سے جوہری سرگرمیاں جاری رکھے گا / Iran to continue nuclear activities stronger than before | category science
+- Alternative headline: Nuclear chief says Iran will advance atomic program robustly
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYm5tU0Q3YkxyTm1hemE0MWZOR0RZY2VXb2ZMa0I1T1dFNnVvQko4OHhxSkRhN1o5ck1fc3RFdlJROW9MT1R0eWhJdVRpNHE1WXREaDhORFJBZXJxUXd3OGVXenhYV0dEZXFYOVhrQ3V2NFVKVENMa0xRSnlRQkgtVWQ1Mmx1Vk1uSHNaQjl3aVlpTGVhckdlOVoyS05qd21neUZkRjR0VDZsQ3VGdFpGbC1iMk1WRnZRc2Mw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYm5tU0Q3YkxyTm1hemE0MWZOR0RZY2VXb2ZMa0I1T1dFNnVvQko4OHhxSkRhN1o5ck1fc3RFdlJROW9MT1R0eWhJdVRpNHE1WXREaDhORFJBZXJxUXd3OGVXenhYV0dEZXFYOVhrQ3V2NFVKVENMa0xRSnlRQkgtVWQ1Mmx1Vk1uSHNaQjl3aVlpTGVhckdlOVoyS05qd21neUZkRjR0VDZsQ3VGdFpGbC1iMk1WRnZRc2Mw?oc=5
+- Supporting coverage: Dawn, Geo News
+- Keywords: Iran nuclear activities, nuclear chief, Dawn, Geo News, atomic program, international relations | hashtags: #Iran #NuclearProgram #Dawn #GeoNews #GlobalNews
+- Scheduled: Sun 27 Dec, 10:10 PM PKT
+- Caption:
+```
+Iran's nuclear chief has announced that the country will press ahead with its atomic activities with renewed determination.
+
+Iran's nuclear chief stated that the country will continue its nuclear activities with greater intensity than before. The announcement underscores Tehran's ongoing commitment to its atomic program despite external pressures.
+
+ایران کے جوہری سربراہ نے اعلان کیا ہے کہ ملک پہلے سے زیادہ شدت کے ساتھ اپنی جوہری سرگرمیاں جاری رکھے گا۔ اس بیان سے بیرونی دباؤ کے باوجود تہران کے اپنے ایٹمی پروگرام پر عزم کا اظہار ہوتا ہے۔
+
+First reported by Dawn.
+
+#Iran #NuclearProgram #Dawn #GeoNews #GlobalNews
+```
+
+### Iran increases military budget allocation amid financial strain  [NORMAL]
+- Poster: جنگی دباؤ کے باعث ایران کا دفاعی بجٹ بڑھانے کا اعلان / Iran prioritises military spending as war squeezes finances | category economy
+- Alternative headline: Iran to spend nearly 13 percent of budget on military
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARY News https://arynews.tv/iran-prioritises-military-spending-as-war-squeezes-finances | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/iran-prioritises-military-spending-as-war-squeezes-finances
+- Supporting coverage: Arab News PK, ARY News
+- Keywords: military spending, Iran budget, Masoud Pezeshkian, economy, defense, ARY News | hashtags: #IranBudget #MilitarySpending #MasoudPezeshkian #ARYNews #GlobalEconomy
+- Scheduled: Sun 27 Dec, 10:20 PM PKT
+- Caption:
+```
+President Masoud Pezeshkian announced that Iran will allocate nearly 13 percent of its public budget to military capabilities next year.
+
+Iranian President Masoud Pezeshkian announced that the country plans to devote nearly 13 percent of its public budget to bolster military capabilities amid ongoing financial pressures from the conflict. This allocation significantly exceeds the minimum target set under the five-year development plan.
+
+ایرانی صدر مسعود پزشکیان نے اعلان کیا ہے کہ جاری تنازع کے مالی دباؤ کے باوجود ملک آئندہ سال اپنے عوامی بجٹ کا تقریبا 13 فیصد حصہ دفاعی صلاحیتوں کو مضبوط بنانے کے لیے مختص کرے گا۔
+
+First reported by ARY News.
+
+#IranBudget #MilitarySpending #MasoudPezeshkian #ARYNews #GlobalEconomy
+```
+
+- Indian outlets blocked this run: 8 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 5 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -205,24 +350,32 @@
 - [published] normal | US Military Reports No Major Long-Range Attacks During Ukraine Ceasefi | Sat 26 Dec, 04:23 AM PKT
 - [published] normal | Pakistan Invalidates Al Jazeera Office Permits | Sat 26 Dec, 04:33 AM PKT
 - [published] normal | Iran keeps Strait of Hormuz open specifically for Chinese shipping | Sat 26 Dec, 08:50 AM PKT
-- [queued] promo | [YouTube] LAHORE TRAVEL NIGHTMARE! MOTORWAY CHAOS & MARYAM NAWAZ’S SPE | Sat 26 Dec, 02:48 PM PKT
 - [published] normal | PTI Demands Restoration of Elected KP Government and Release of Detain | Sat 26 Dec, 08:56 PM PKT
 - [published] normal | Karachi Port Sets Historic Milestone by Handling Deepest-Draft Vessel  | Sat 26 Dec, 09:06 PM PKT
 - [queued] promo | [YouTube] ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDE | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Pakistan strongly condemns deadly Houthi missile attack on Riyadh | Sun 27 Dec, 07:44 AM PKT
 - [published] normal | Met Office technical glitch recording 0°C leaves Karachiites stunned | Sun 27 Dec, 08:34 AM PKT
+- [queued] promo | [YouTube] UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS | Sun 27 Dec, 09:30 PM PKT
+- [published] normal | President Zardari vows Karachi cannot be separated from Sindh | Sun 27 Dec, 09:30 PM PKT
+- [queued] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
+- [queued] normal | President Zardari opposes separate Karachi province demand | Sun 27 Dec, 09:50 PM PKT
+- [queued] normal | Commission proposes reforms to fix power distribution issues | Sun 27 Dec, 10:00 PM PKT
+- [queued] normal | Iran vows to continue nuclear activities stronger than before | Sun 27 Dec, 10:10 PM PKT
+- [queued] normal | Iran increases military budget allocation amid financial strain | Sun 27 Dec, 10:20 PM PKT
 
 ## Publishing this run
-- Published 'Met Office technical glitch recording 0°C leaves Karachiites stunned'.
+- Published 'President Zardari vows Karachi cannot be separated from Sindh'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 0 | output tokens: 0
+- Calls: 7 | prompt tokens: 7960 | output tokens: 3902
 - Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -231,11 +384,3 @@
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message"
