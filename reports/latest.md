@@ -1,10 +1,10 @@
-# News Hub report - Sun 27 Dec, 07:44 AM PKT
+# News Hub report - Sun 27 Dec, 02:30 PM PKT
 
 ## Collection
-- New items this run: 107 | items in rolling pool: 203
-- Unique story clusters: 181 (duplicates merged: 22)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 4
-- Items per outlet: Dawn 70, Al Jazeera 8, The Express Tribune 6, Engadget 5, Dunya News 3, Dawn Pakistan 2, Geo News 2, BBC World 2, Dawn Latest 1, Jang Urdu 1, GSMArena 1, BBC Health 1
+- New items this run: 97 | items in rolling pool: 111
+- Unique story clusters: 102 (duplicates merged: 9)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 1
+- Items per outlet: Geo News 13, ARY News 12, samaa tv 9, Al Jazeera 9, Dawn 8, BBC Science 5, The News International 4, TechJuice 4, The Express Tribune 3, Jang Urdu 3, EA WorldView 3, Dunya News 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,165 +24,20 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 4 | failed: 1 | malformed/partial: 2
+- Overall feeds with entries: 115/120 | empty: 3 | failed: 1 | malformed/partial: 2
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: ARY News | HTTP/status=200 | entries=78 | malformed=True
-- ATTENTION: Express Urdu | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: ARY News | HTTP/status=200 | entries=101 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Pakistan strongly condemns deadly Houthi missile attack on Riyadh  [NORMAL]
-- Poster: پاکستان کی ریاض پر حوثی میزائل حملے کی شدید مذمت / Pakistan condemns deadly Riyadh missile attack | category security
-- Alternative headline: Riyadh missile attack kills two, drawing strong condemnation from Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-strongly-condemns-houthi-missile-attack-on-riyadh | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-strongly-condemns-houthi-missile-attack-on-riyadh
-- Supporting coverage: ARY News, Dawn Latest, Breakingthenews.net, The Express Tribune
-- Keywords: Houthi missile attack, Riyadh, Pakistan Foreign Office, Saudi Arabia, missile debris | hashtags: #Pakistan #Riyadh #SaudiArabia #HouthiAttack
-- Scheduled: Sun 27 Dec, 07:44 AM PKT
-- Caption:
-```
-Pakistan has strongly condemned a deadly Houthi missile attack on Riyadh that left two people dead and 24 injured.
-
-Pakistan has strongly condemned the Houthi missile attack on Saudi Arabia's Riyadh region, which resulted in two deaths and 24 injuries. The Foreign Office expressed deep sorrow, termed the attacks a threat to regional peace, and reaffirmed Pakistan's complete solidarity and support for Saudi sovereignty.
-
-پاکستان نے سعودی عرب کے علاقے ریاض پر حوثی میزائل حملے کی شدید مذمت کی ہے جس کے نتیجے میں دو افراد جاں بحق اور چوبیس زخمی ہو گئے۔ دفتر خارجہ نے قیمتی جانوں کے ضیاع پر گہرے دکھ کا اظہار کیا اور سعودی عرب کی سلامتی کے ساتھ بھرپور یکجہتی کا اعادہ کیا۔
-
-First reported by ARY News
-
-#Pakistan #Riyadh #SaudiArabia #HouthiAttack
-```
-
-### Mexico announces massive seizure of 1.2 tonnes of cocaine  [NORMAL]
-- Poster: میکسیکو کے قریب بحرالکاہل میں 1.2 ٹن کوکین ضبط / 1.2 tonnes of cocaine seized off Mexico coast | category crime
-- Alternative headline: 1.2 tonnes of cocaine seized in Mexico's Pacific waters
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0pac0RxakFkUzU5ZDV6VmRUb2s5MjBPZjBRUHlyMGFWUHRqSEx3SVdPMFhPaXhKS1VGQ1JjOGxLaWlMRUFSSDZLTDM0eVhwejhQUWUyR2JPbnlhZ1JxNzFxN1VudUVJY2tfVXBiYUVwZmNsRVI4SkV0cnk0bzdTWTF2dXhYRWlYR0l2SF9qLXI?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0pac0RxakFkUzU5ZDV6VmRUb2s5MjBPZjBRUHlyMGFWUHRqSEx3SVdPMFhPaXhKS1VGQ1JjOGxLaWlMRUFSSDZLTDM0eVhwejhQUWUyR2JPbnlhZ1JxNzFxN1VudUVJY2tfVXBiYUVwZmNsRVI4SkV0cnk0bzdTWTF2dXhYRWlYR0l2SF9qLXI?oc=5
-- Supporting coverage: Al Jazeera, Dawn
-- Keywords: cocaine seizure, Mexico, Pacific waters, drug bust, narcotics | hashtags: #Mexico #CocaineSeizure #DrugBust #Pacific
-- Scheduled: Sun 27 Dec, 07:54 AM PKT
-- Caption:
-```
-Authorities in Mexico have intercepted and seized 1.2 tonnes of cocaine in Pacific waters.
-
-Mexican authorities have successfully intercepted and seized 1.2 tonnes of cocaine off the country's Pacific coast. The major drug bust highlights ongoing regional efforts by law enforcement to crack down on maritime narcotics trafficking and transnational smuggling rings operating in the region.
-
-میکسیکو کے حکام نے بحرالکاہل میں کارروائی کرتے ہوئے 1.2 ٹن کوکین ضبط کر لی ہے۔ منشیات کی اس بڑی کھیپ کو پکڑنے کی کارروائی سمندر کے راستے غیر قانونی اسمگلنگ کی روک تھام کی کوششوں کا حصہ ہے۔
-
-First reported by Dawn
-
-#Mexico #CocaineSeizure #DrugBust #Pacific
-```
-
-### US assists Dominican Republic in seizing Cuba-bound fuel shipment  [NORMAL]
-- Poster: امریکہ کی مدد سے ڈومینیکن ریپبلک میں کیوبا جانے والا ایندھن ضبط / Dominican Republic seizes Cuba fuel with US help | category world
-- Alternative headline: Dominican Republic seizes fuel shipment bound for Cuba with US help
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dunya News https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlQ4ZjdSSzkwSTdQZkZUb0RGWEF3MmFnNnVmbFJmQmFhb3BMN3dqQllPYVRpc1lHTWxnNWVrczlRZW90Mmw5cDNUUk9pdUg3ODhxN0JmSThUaU5WbnlwV2Ztbmh1R0liQU05eEdRc3lhMUtBclBLdFlDUkVzcWFMV0xNdEdnTzB5SnEzNGlVMFEtMjNzejhyVU92bFBRNmFy0gFWQVVfeXFMTTRneW0wSU10ZTdsWjdEZFE4MVlRUWRBNnhROENfNlV1ZUlJanFNR2llYk5RQkNYZ3VoODh0Rkw0SXloRVRSQ3lFalRtTU9nQ1NIRUpEUHc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dunya News https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlQ4ZjdSSzkwSTdQZkZUb0RGWEF3MmFnNnVmbFJmQmFhb3BMN3dqQllPYVRpc1lHTWxnNWVrczlRZW90Mmw5cDNUUk9pdUg3ODhxN0JmSThUaU5WbnlwV2Ztbmh1R0liQU05eEdRc3lhMUtBclBLdFlDUkVzcWFMV0xNdEdnTzB5SnEzNGlVMFEtMjNzejhyVU92bFBRNmFy0gFWQVVfeXFMTTRneW0wSU10ZTdsWjdEZFE4MVlRUWRBNnhROENfNlV1ZUlJanFNR2llYk5RQkNYZ3VoODh0Rkw0SXloRVRSQ3lFalRtTU9nQ1NIRUpEUHc?oc=5
-- Supporting coverage: Al Jazeera, Dunya News
-- Keywords: fuel shipment, Dominican Republic, Cuba, United States, seizure | hashtags: #Cuba #DominicanRepublic #FuelShipment #US
-- Scheduled: Sun 27 Dec, 08:04 AM PKT
-- Caption:
-```
-With US assistance, the Dominican Republic has successfully seized a fuel shipment that was bound for Cuba.
-
-The Dominican Republic, with help from the United States, has seized a fuel shipment destined for Cuba. The interception highlights ongoing international enforcement actions affecting fuel supplies and trade routes linked to the island nation.
-
-امریکہ کی مدد سے ڈومینیکن ریپبلک نے کیوبا جانے والے ایندھن کے ایک جہاز کو قبضے میں لے لیا ہے۔ اس کارروائی سے کیوبا کو ملنے والی ایندھن کی سپلائی اور بین الاقوامی تجارتی راستے متاثر ہوئے ہیں۔
-
-First reported by Dunya News
-
-#Cuba #DominicanRepublic #FuelShipment #US
-```
-
-### Prime Minister lauds Benazir Bhutto's invaluable services for democracy  [NORMAL]
-- Poster: وزیر اعظم کا جمہوریت کے لیے بے نظیر بھٹو کی خدمات کو خراج تحسین / PM lauds Benazir's democratic services | category politics
-- Alternative headline: PM pays tribute to Benazir Bhutto for her democratic struggles
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVpEam9FUDlJUmIyU05sdDBfOC1NOEdvM2Z1SEUwc3pNajhpZUtLbFBsZEMxYTJaZF8xRm5SNzdNdjRscWZlOEFSVDh1dUhGQ190Nkk1ZHdSRjRFLVFPWmExS3QwTFFONnpsQkhJY0d4SjE4MUNXYzc5ZmZRTnowQ3o5Q1ZJNVlYcm05Ty1MZkd2d9IBmgFBVV95cUxQQ1NoZndqSlQyMXRxZ0lsRklrUnZqTk9uQl9Wazk5b0V5c3B3bE42X1Z2Sl9DWmxNZVE2Q2pNN2ItNEhuaXJ4ZldIMWRtci1odEtmbE8xRGkzUFZhWTdsNFdBRmUySHBrV1dZVWNUZHZOcFNtWi1tVDhhTFNLTXZEZzRCYjNROFEzNnY3bkVRVmNFTVc0dHBWb3hR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVpEam9FUDlJUmIyU05sdDBfOC1NOEdvM2Z1SEUwc3pNajhpZUtLbFBsZEMxYTJaZF8xRm5SNzdNdjRscWZlOEFSVDh1dUhGQ190Nkk1ZHdSRjRFLVFPWmExS3QwTFFONnpsQkhJY0d4SjE4MUNXYzc5ZmZRTnowQ3o5Q1ZJNVlYcm05Ty1MZkd2d9IBmgFBVV95cUxQQ1NoZndqSlQyMXRxZ0lsRklrUnZqTk9uQl9Wazk5b0V5c3B3bE42X1Z2Sl9DWmxNZVE2Q2pNN2ItNEhuaXJ4ZldIMWRtci1odEtmbE8xRGkzUFZhWTdsNFdBRmUySHBrV1dZVWNUZHZOcFNtWi1tVDhhTFNLTXZEZzRCYjNROFEzNnY3bkVRVmNFTVc0dHBWb3hR?oc=5
-- Supporting coverage: The Express Tribune, Dawn
-- Keywords: Benazir Bhutto, Prime Minister, democracy, tribute, Pakistan politics | hashtags: #BenazirBhutto #PrimeMinister #Democracy #Pakistan
-- Scheduled: Sun 27 Dec, 08:14 AM PKT
-- Caption:
-```
-Prime Minister has paid rich tribute to former prime minister Benazir Bhutto for her remarkable services for democracy.
-
-The Prime Minister has lauded the invaluable services rendered by former prime minister Benazir Bhutto for the promotion and protection of democracy in Pakistan. Leaders often recall her political struggle and sacrifices during remembrance anniversaries.
-
-وزیر اعظم نے پاکستان میں جمہوریت کے فروغ اور استحکام کے لیے سابق وزیراعظم بے نظیر بھٹو کی گراں قدر خدمات کو شاندار خراج تحسین پیش کیا ہے۔
-
-First reported by The Express Tribune
-
-#BenazirBhutto #PrimeMinister #Democracy #Pakistan
-```
-
-### Pakistan facilitated US-Taliban talks over missing American, report says  [NORMAL]
-- Poster: پاکستان نے گمشدہ امریکی شہری پر امریکہ طالبان مذاکرات میں سہولت کاری کی / Pakistan facilitated US-Taliban talks | category politics
-- Alternative headline: ‘Pakistan facilitated US-Taliban talks over missing American’
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmFFLUZ4Rk16RDhVdVJ5UEM4Z01HTzczVE8xUmNKWU10R0NHZXRHa3BCMUJZendhU2xCQnVwSXJBUTJUQ05BSEUzQ0t3d3hRQkhETG9Qd2N3UzdCUWdnQ0NPY0JFalY0Zk5xZW9uUE1rSEhTM285QV9Td3VMWEhjblI1MFV4bmZzVi1SN1NjTzRMZmM2cy1Ycg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmFFLUZ4Rk16RDhVdVJ5UEM4Z01HTzczVE8xUmNKWU10R0NHZXRHa3BCMUJZendhU2xCQnVwSXJBUTJUQ05BSEUzQ0t3d3hRQkhETG9Qd2N3UzdCUWdnQ0NPY0JFalY0Zk5xZW9uUE1rSEhTM285QV9Td3VMWEhjblI1MFV4bmZzVi1SN1NjTzRMZmM2cy1Ycg?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: US-Taliban talks, Pakistan, missing American, Afghanistan, diplomacy | hashtags: #Pakistan #USTaliban #Afghanistan #Diplomacy
-- Scheduled: Sun 27 Dec, 08:24 AM PKT
-- Caption:
-```
-Reports indicate that Pakistan played a facilitative role in US-Taliban discussions concerning a missing American.
-
-Pakistan reportedly facilitated talks between the United States and the Afghan Taliban regarding the case of a missing American citizen. Diplomatic efforts and backchannel communications have frequently involved regional mediators to resolve high-profile detention and missing person cases.
-
-رپورٹس کے مطابق پاکستان نے ایک گمشدہ امریکی شہری کے معاملے پر امریکہ اور افغان طالبان کے درمیان مذاکرات میں سہولت کاری فراہم کی ہے۔
-
-First reported by Dawn
-
-#Pakistan #USTaliban #Afghanistan #Diplomacy
-```
-
-### Met Office technical glitch recording 0°C leaves Karachiites stunned  [NORMAL]
-- Poster: محکمہ موسمیات کی تکنیکی غلطی، کراچی میں درجہ حرارت صفر ظاہر / Met Office glitch shows 0°C in Karachi | category weather
-- Alternative headline: Karachi weather glitch shows 0°C temperature, PMD clarifies
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjVxMDlfc09sWnR2amQzZm5YOHhTdjdOMDZVTXpXaFhGcEFwZHpqd1NGN29obDFpeDNmMDVPT05tMHZIcHNPNVZNVkRTOXdEUXJjeGVNUlNWRFA1UGE4OHpnNnQ5WVZLR1p4OTdWMDN5Y25zY1JrX0RwejlwQVFpMmZGSjQ3X3Q4dEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjVxMDlfc09sWnR2amQzZm5YOHhTdjdOMDZVTXpXaFhGcEFwZHpqd1NGN29obDFpeDNmMDVPT05tMHZIcHNPNVZNVkRTOXdEUXJjeGVNUlNWRFA1UGE4OHpnNnQ5WVZLR1p4OTdWMDN5Y25zY1JrX0RwejlwQVFpMmZGSjQ3X3Q4dEE?oc=5
-- Supporting coverage: Dawn
-- Keywords: Karachi weather glitch, Met Office, 0°C, PMD, Karachi temperature | hashtags: #Karachi #Weather #MetOffice #Pakistan
-- Scheduled: Sun 27 Dec, 08:34 AM PKT
-- Caption:
-```
-A technical glitch by the Met Office showing a freezing 0°C temperature briefly stunned residents in Karachi.
-
-Residents of Karachi were left stunned after a technical glitch by the Pakistan Meteorological Department (PMD) indicated a freezing temperature of 0°C. The weather office later clarified the error, assuring the public that the port city did not experience actual freezing weather.
-
-محکمہ موسمیات کی تکنیکی غلطی کی وجہ سے کراچی میں درجہ حرارت صفر ڈگری سینٹی گریڈ ظاہر ہونے پر شہری دنگ رہ گئے۔ بعد ازاں محکمہ موسمیات نے اس غلطی کی وضاحت کرتے ہوئے واضح کیا کہ شہر میں اتنی سردی نہیں پڑی تھی۔
-
-First reported by Dawn
-
-#Karachi #Weather #MetOffice #Pakistan
-```
-
-- Indian outlets blocked this run: 4 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -356,20 +211,31 @@ First reported by Dawn
 - [queued] promo | [YouTube] ROYAL WEDDING VS AAM AADMI! LAHORE KA SAFAR, PUNJAB KI TABDE | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Pakistan strongly condemns deadly Houthi missile attack on Riyadh | Sun 27 Dec, 07:44 AM PKT
-- [queued] normal | Mexico announces massive seizure of 1.2 tonnes of cocaine | Sun 27 Dec, 07:54 AM PKT
-- [queued] normal | US assists Dominican Republic in seizing Cuba-bound fuel shipment | Sun 27 Dec, 08:04 AM PKT
-- [queued] normal | Prime Minister lauds Benazir Bhutto's invaluable services for democrac | Sun 27 Dec, 08:14 AM PKT
-- [queued] normal | Pakistan facilitated US-Taliban talks over missing American, report sa | Sun 27 Dec, 08:24 AM PKT
-- [queued] normal | Met Office technical glitch recording 0°C leaves Karachiites stunned | Sun 27 Dec, 08:34 AM PKT
+- [published] normal | Met Office technical glitch recording 0°C leaves Karachiites stunned | Sun 27 Dec, 08:34 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan strongly condemns deadly Houthi missile attack on Riyadh'.
+- Published 'Met Office technical glitch recording 0°C leaves Karachiites stunned'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 6615 | output tokens: 3020
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 4 | prompt tokens: 0 | output tokens: 0
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message"

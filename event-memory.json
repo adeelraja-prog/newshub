@@ -327729,7 +327729,1473 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f21937b7944de58f995898c",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:19:33+00:00",
+      "last_update": "2026-12-27T08:24:07+00:00",
+      "event": "Helicopter crash kills 4 in eastern Nepal: police",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crash",
+        "dawn",
+        "eastern",
+        "helicopter",
+        "kills",
+        "nepal",
+        "police"
+      ],
+      "source_excerpt": "Helicopter crash kills 4 in eastern Nepal: police Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVhCZ3dYYmNtU2E1Tl9PdjYxV0lIZXVDc2FFWmJQdnNSMENucktrUzh6WlhieE0xdzQtQlBneWN5cGhYamZhYXcxR0U0QWpWM2F6RGJBUFo2YWNORlU5TTFiSnVKLVRrQ29wUVZ1MUJEd2F4V0JIU2l0YlRrdGt3REVlZzF4cTRlOXc?oc=5",
+          "published_at": "2026-12-27T08:19:33+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054137/helicopter-crash-kills-4-in-eastern-nepal-police",
+          "published_at": "2026-12-27T08:24:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVhCZ3dYYmNtU2E1Tl9PdjYxV0lIZXVDc2FFWmJQdnNSMENucktrUzh6WlhieE0xdzQtQlBneWN5cGhYamZhYXcxR0U0QWpWM2F6RGJBUFo2YWNORlU5TTFiSnVKLVRrQ29wUVZ1MUJEd2F4V0JIU2l0YlRrdGt3REVlZzF4cTRlOXc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c4f02e98da3c583453498c49",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T06:57:57+00:00",
+      "last_update": "2026-12-27T08:10:15+00:00",
+      "event": "Israeli forces kill 11 in Gaza, including top Hamas official",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "forces",
+        "gaza",
+        "hamas",
+        "including",
+        "israeli",
+        "kill",
+        "official",
+        "top"
+      ],
+      "source_excerpt": "Israeli forces kill 11 in Gaza, including top Hamas official",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/israeli-forces-kill-11-gaza-top-hamas-official",
+          "published_at": "2026-12-27T06:57:57+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzZFTGItbnpfTTVHNHVfLXBueGlkMnJFMVN4enVLa01wRWFBWFcxV2J1RUM2bkw2aHByQXhqSGljNnBONWloNlpxVXN4U0pwNjFoN1psSXpteEU5UTJjRngxek1haWRoSGp0cG5MUWhhY081YncyaTl1SVUtUzFwX0hzR0pRT0NJMURoQkV4ZTF2dzdTM25xZldLY08tQjVqNmNKc3pBaklYaFhhQ0RTSjFRNNIBuwFBVV95cUxOZ3F6Tmt6bDFPaFJQTVptZFhJV0dOMTZQcTRhS09yVjZRSWNsVWd5T0FCVWtWRjM3aWVScHRaVHBlclFETkJocHVxVjFqakpEYnVLOFlGZHNZakMwT2VkM2o0aGJkWkUyNWROWXdaR3JSclFkZnpsWDdCRHBCb3lCdjgzUTRZclhxYXp1OW1TQW9jSk9jbU5hdjVQT1lJWl8yVTA2MEFLQV9VOVNXTDVnT21NSmRQM05PWGxN?oc=5",
+          "published_at": "2026-12-27T08:10:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/israeli-forces-kill-11-gaza-top-hamas-official",
+        "publisher_url": "https://arynews.tv/israeli-forces-kill-11-gaza-top-hamas-official",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6bc6020dab44dbc7f5615e02",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:11:31+00:00",
+      "last_update": "2026-12-27T08:11:31+00:00",
+      "event": "14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ajk",
+        "and",
+        "army",
+        "azad",
+        "broadcaster",
+        "coordination",
+        "due",
+        "evacuate",
+        "heavy",
+        "jammu",
+        "kashmir",
+        "leepa",
+        "locations",
+        "media",
+        "pakistan",
+        "personnel",
+        "radio",
+        "reported",
+        "rescued",
+        "safe",
+        "snowfall",
+        "state",
+        "stranded",
+        "sunday",
+        "that",
+        "the",
+        "tirelessly",
+        "tourists",
+        "transport",
+        "travellers",
+        "valley",
+        "worked"
+      ],
+      "source_excerpt": "The Pakistan Army rescued 14 travellers stranded in Azad Jammu and Kashmir’s Leepa Valley due to heavy snowfall, state media reported on Sunday. State broadcaster Radio Pakistan reported that army personnel worked “tirelessly” to evacuate and transport the tourists to safe locations in coordination",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media",
+          "published_at": "2026-12-27T08:11:31+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmlYQkZHazBWTDR5MXhUaEZjdjFpdHRObGMxNTFKVVkyLUZIUEp5Y1lrRlNHOG5YaHpVYnk1M0k1VW8weVg4aEZDR016Q21mQmhPOWNBdnFYdmk2bXlaSVdGV2hBUGtSNVlRR2ptaWlRWTlOc19SX1NGX0pwdmpqRGZNTHpWQUszdHNycm9xUUo5aUo2QUJOQ3ljXzVfaExGQTlPODNRR21hb0ZvTWZQeFl4Y09ZNFBHa09RcVZHeEdhOF93Q082T25YSDlXem5wd2c?oc=5",
+          "published_at": "2026-12-27T08:11:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media",
+        "publisher_url": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b89c1591c8599a3bbe7c696",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:52:00+00:00",
+      "last_update": "2026-12-27T08:12:50+00:00",
+      "event": "Ousted PM Hasina to be 'arrested immediately' if she returns: Bangladesh prosecutor",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2024",
+        "afpdelhi",
+        "and",
+        "anti",
+        "arrested",
+        "bangladesh",
+        "during",
+        "extradition",
+        "handout",
+        "hasina",
+        "immediately",
+        "july",
+        "metro",
+        "minister",
+        "mirpur",
+        "office",
+        "ousted",
+        "photograph",
+        "prime",
+        "prosecutor",
+        "protests",
+        "quota",
+        "released",
+        "request",
+        "returns",
+        "says",
+        "she",
+        "sheikh",
+        "station",
+        "students",
+        "taken",
+        "the",
+        "this",
+        "vandalized",
+        "visits",
+        "weeps",
+        "while"
+      ],
+      "source_excerpt": "In this handout photograph taken and released on July 25, 2024 by Bangladesh Prime Minister´s Office, Prime Minister Sheikh Hasina weeps while she visits a metro station in Mirpur vandalized by students during the anti-quota protests. — AFPDelhi says Bangladesh's extradition request...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696668-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor",
+          "published_at": "2026-12-27T07:52:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor",
+          "published_at": "2026-12-27T08:12:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696668-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor",
+        "publisher_url": "https://www.geo.tv/latest/696668-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1da445dba298b944796c5ed9",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:24:10+00:00",
+      "last_update": "2026-12-27T09:24:10+00:00",
+      "event": "Petroleum minister urges national unity for Pakistan's economic progress",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "economic",
+        "for",
+        "minister",
+        "national",
+        "pakistan",
+        "petroleum",
+        "progress",
+        "samaa",
+        "unity",
+        "urges"
+      ],
+      "source_excerpt": "Petroleum minister urges national unity for Pakistan's economic progress samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkFSWDE0endlUXl0dW9yQ1I3NHFiSG00eXBmeXBadWU3M2dMWHVjeEFPbk1qZUEzemwxRVdkeGRKWUo4QVhLS3FOTy1CS3pZSnp0MTZESUx6ZXN5UzFSX25saUtEUTNRTFI3ZjJkbXk2NjVSdkZvUDVZZjhia0hjRE1pNGdpclNzanhXeUkxcHFSQ3UzNXpBbS1sWE1IYk0zTlJrU2FhWQ?oc=5",
+          "published_at": "2026-12-27T09:24:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkFSWDE0endlUXl0dW9yQ1I3NHFiSG00eXBmeXBadWU3M2dMWHVjeEFPbk1qZUEzemwxRVdkeGRKWUo4QVhLS3FOTy1CS3pZSnp0MTZESUx6ZXN5UzFSX25saUtEUTNRTFI3ZjJkbXk2NjVSdkZvUDVZZjhia0hjRE1pNGdpclNzanhXeUkxcHFSQ3UzNXpBbS1sWE1IYk0zTlJrU2FhWQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa82bc684264fa4cc35045a7",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:59:04+00:00",
+      "last_update": "2026-12-27T08:59:04+00:00",
+      "event": "Fog disrupts travel in Punjab, restricts visibility on roads",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disrupts",
+        "fog",
+        "punjab",
+        "restricts",
+        "roads",
+        "travel",
+        "visibility"
+      ],
+      "source_excerpt": "Fog disrupts travel in Punjab, restricts visibility on roads",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/fog-disrupts-travel-punjab-restricts-visibility-roads",
+          "published_at": "2026-12-27T08:59:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/fog-disrupts-travel-punjab-restricts-visibility-roads",
+        "publisher_url": "https://arynews.tv/fog-disrupts-travel-punjab-restricts-visibility-roads",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "393157b8d3d14d2c0b590bb2",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:59:00+00:00",
+      "last_update": "2026-12-27T08:59:00+00:00",
+      "event": "Fog-related flight delays cause traffic congestion at Karachi airport",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "cause",
+        "congestion",
+        "delays",
+        "flight",
+        "fog",
+        "karachi",
+        "related",
+        "traffic"
+      ],
+      "source_excerpt": "Fog-related flight delays cause traffic congestion at Karachi airport",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/fog-related-flight-delays-cause-traffic-congestion-at-karachi-airport",
+          "published_at": "2026-12-27T08:59:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/fog-related-flight-delays-cause-traffic-congestion-at-karachi-airport",
+        "publisher_url": "https://arynews.tv/fog-related-flight-delays-cause-traffic-congestion-at-karachi-airport",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f95ad5346616d70787d837b1",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:38:18+00:00",
+      "last_update": "2026-12-27T07:38:18+00:00",
+      "event": "Mercury drops to 11°C in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "drops",
+        "karachi",
+        "mercury"
+      ],
+      "source_excerpt": "Mercury drops to 11°C in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/mercury-drops-to-11c-in-karachi",
+          "published_at": "2026-12-27T07:38:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/mercury-drops-to-11c-in-karachi",
+        "publisher_url": "https://arynews.tv/mercury-drops-to-11c-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "be02899f27dfcdce9eb8a10c",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:43:31+00:00",
+      "last_update": "2026-12-27T08:43:31+00:00",
+      "event": "Pakistan settle for Asian snooker bronze",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asian",
+        "bronze",
+        "express",
+        "for",
+        "pakistan",
+        "settle",
+        "snooker",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan settle for Asian snooker bronze The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMlVfRHcxUFlWY1p2RzVObWU3eDlkSFRXZkZ1MnE3cmJ3RUlqbWdWc0hVdnFad3N6Ny1iTGtWVzQzOGNDLXR0VmZQR0s5aktOcEI2b1hIbWswUktaVHNnSFh5OERUN0hRRkREbXM0d252QXR3eGZMbFg4RnNuTHYyeV9Fd9IBiwFBVV95cUxNa1JMaDJMby11dUxJTndOa2ktbEktci1EYWRCQ2ViM0p1c2RSWnpPZUdxeVlETXJkdFpwd3J4WHFmR1U0RDhqTVFhd0x3SEFrdW9TeDU2c1o2VEthbl9DckJMcEdWbjFmNTBDWVNTYUdYa3lxZ1J1NVF1MDZ1WjNMMXNpRTJtTGRMTFZz?oc=5",
+          "published_at": "2026-12-27T08:43:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMlVfRHcxUFlWY1p2RzVObWU3eDlkSFRXZkZ1MnE3cmJ3RUlqbWdWc0hVdnFad3N6Ny1iTGtWVzQzOGNDLXR0VmZQR0s5aktOcEI2b1hIbWswUktaVHNnSFh5OERUN0hRRkREbXM0d252QXR3eGZMbFg4RnNuTHYyeV9Fd9IBiwFBVV95cUxNa1JMaDJMby11dUxJTndOa2ktbEktci1EYWRCQ2ViM0p1c2RSWnpPZUdxeVlETXJkdFpwd3J4WHFmR1U0RDhqTVFhd0x3SEFrdW9TeDU2c1o2VEthbl9DckJMcEdWbjFmNTBDWVNTYUdYa3lxZ1J1NVF1MDZ1WjNMMXNpRTJtTGRMTFZz?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "99c105e349f02fe0ed9ab95c",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T06:59:48+00:00",
+      "last_update": "2026-12-27T06:59:48+00:00",
+      "event": "Lahore's air quality expected to improve by up to 22%: Marriyum",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "expected",
+        "improve",
+        "lahore",
+        "marriyum",
+        "quality",
+        "samaa"
+      ],
+      "source_excerpt": "Lahore's air quality expected to improve by up to 22%: Marriyum samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHhLVXdLWklaXzBuaXFKWk1xeDZndmc0XzJCbVRjR042U3lmZzhXbGVkdzZOUzRKNGxPMGdLTXlhN0VUWjJKVW9yWFJIcGdPenRSWTBPazlXUWJINzNSUUF3cGp4NjJERy1fYThlWm1pZG1vZ2hjRzd0d2E4cTRUaGZYNERaNjJrMmF2NUFOQUxCSTR6QlVSWVlaY0prUDd0TEJjdFdHdGpmb28?oc=5",
+          "published_at": "2026-12-27T06:59:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHhLVXdLWklaXzBuaXFKWk1xeDZndmc0XzJCbVRjR042U3lmZzhXbGVkdzZOUzRKNGxPMGdLTXlhN0VUWjJKVW9yWFJIcGdPenRSWTBPazlXUWJINzNSUUF3cGp4NjJERy1fYThlWm1pZG1vZ2hjRzd0d2E4cTRUaGZYNERaNjJrMmF2NUFOQUxCSTR6QlVSWVlaY0prUDd0TEJjdFdHdGpmb28?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ac62e2eaf063bcfae14c833",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T06:59:24+00:00",
+      "last_update": "2026-12-27T06:59:24+00:00",
+      "event": "Record-breaking snowfall brings Azad Kashmir, Gilgit-Baltistan to a standstill",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azad",
+        "baltistan",
+        "breaking",
+        "brings",
+        "gilgit",
+        "kashmir",
+        "record",
+        "snowfall",
+        "standstill"
+      ],
+      "source_excerpt": "Record-breaking snowfall brings Azad Kashmir, Gilgit-Baltistan to a standstill",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/record-breaking-snowfall-brings-azad-kashmir-gilgit-baltistan-to-a-standstill",
+          "published_at": "2026-12-27T06:59:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/record-breaking-snowfall-brings-azad-kashmir-gilgit-baltistan-to-a-standstill",
+        "publisher_url": "https://arynews.tv/record-breaking-snowfall-brings-azad-kashmir-gilgit-baltistan-to-a-standstill",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d628277fb693e7d9f4ce94a7",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T06:20:28+00:00",
+      "last_update": "2026-12-27T06:20:28+00:00",
+      "event": "Pakistan Army continues road restoration operation after landslide in AJK",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ajk",
+        "army",
+        "continues",
+        "landslide",
+        "operation",
+        "pakistan",
+        "restoration",
+        "road",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan Army continues road restoration operation after landslide in AJK samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFp1YjJXUUtJdnJBM0dWVXltVnNGdGJqOGJzTnd6M2JOSDVuOVZoeFBwYVVKOVI0UGRFN29BczltRGZuSFpZZTdqQXdQT1ZTVDVTZUxadzFaRVFhTnVQclgxZUVCSFh6MkhrNVlIajg1UERydV9zRU50WUJJWTUxQ1ZWYk9wU0RQUTU4NlhydzlkOXpaRXBGSkNJOXRFRUVBMmROWUJTWTBfS2wzYkR6OEZaa014bFdmM2xV?oc=5",
+          "published_at": "2026-12-27T06:20:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFp1YjJXUUtJdnJBM0dWVXltVnNGdGJqOGJzTnd6M2JOSDVuOVZoeFBwYVVKOVI0UGRFN29BczltRGZuSFpZZTdqQXdQT1ZTVDVTZUxadzFaRVFhTnVQclgxZUVCSFh6MkhrNVlIajg1UERydV9zRU50WUJJWTUxQ1ZWYk9wU0RQUTU4NlhydzlkOXpaRXBGSkNJOXRFRUVBMmROWUJTWTBfS2wzYkR6OEZaa014bFdmM2xV?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da7fd8b6db753b11bac47ac7",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:19:00+00:00",
+      "last_update": "2026-12-27T09:19:00+00:00",
+      "event": "Princess Andre defends Christmas celebrations after grandmother's death",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "andre",
+        "celebrations",
+        "christmas",
+        "death",
+        "defends",
+        "geo",
+        "grandmother",
+        "news",
+        "princess"
+      ],
+      "source_excerpt": "Princess Andre defends Christmas celebrations after grandmother's death Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52RDFPYkJwWFdqM2pQbmpJc2hTb2M1V1lpaVVyXzdVcmZFaFdBM2JVLWF4MEJVa2pVUEZZRndQOUV2Yjcwa0VZZVNR?oc=5",
+          "published_at": "2026-12-27T09:19:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696677-m",
+          "published_at": "2026-12-27T09:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52RDFPYkJwWFdqM2pQbmpJc2hTb2M1V1lpaVVyXzdVcmZFaFdBM2JVLWF4MEJVa2pVUEZZRndQOUV2Yjcwa0VZZVNR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "411947977c906d4a9cfa91c5",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:27:00+00:00",
+      "last_update": "2026-12-27T08:27:00+00:00",
+      "event": "Meghan finally 'surrenders' to Harry's demand for Archie, Lilibet sake",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "archie",
+        "demand",
+        "finally",
+        "for",
+        "geo",
+        "harry",
+        "lilibet",
+        "meghan",
+        "news",
+        "sake",
+        "surrenders"
+      ],
+      "source_excerpt": "Meghan finally 'surrenders' to Harry's demand for Archie, Lilibet sake Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGhZSUNjM2pIQWlPcXJLa2tZdjk3VUFtdkNlVG8yUElEUDl0eElwZGc3NEJKTnFLWjJjajROWS1qS3U2eTNmckZucFVrUUpFX0kzZHQ3VXg0Z0NhX3B3blc3c1BnaFVaTDd2Ulh6WWxhem8zWVpqbHNZNHR0Um1iR3BqaW9hYmlzOEVWUlVKS0JyeXdGZXYyWjFwUUJ0QUFh?oc=5",
+          "published_at": "2026-12-27T08:27:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696679-meghan-finally-surrenders-to-harrys-demand-for-archie-lilibet-sake",
+          "published_at": "2026-12-27T08:27:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGhZSUNjM2pIQWlPcXJLa2tZdjk3VUFtdkNlVG8yUElEUDl0eElwZGc3NEJKTnFLWjJjajROWS1qS3U2eTNmckZucFVrUUpFX0kzZHQ3VXg0Z0NhX3B3blc3c1BnaFVaTDd2Ulh6WWxhem8zWVpqbHNZNHR0Um1iR3BqaW9hYmlzOEVWUlVKS0JyeXdGZXYyWjFwUUJ0QUFh?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e79a0a09331f55a5a48747b7",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:49:03+00:00",
+      "last_update": "2026-12-27T08:49:03+00:00",
+      "event": "Geo Headlines 12PM | 27 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "12pm",
+        "2026",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo Headlines 12PM | 27 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3hoRWhtbjNPZXFwWTlnd2RqdDltVWI2YmlDQ0dPdFNTdWpMQ0NaV0c0T2NFNEJJdmxpTlZ5Q2JBaTRlQk83bXFWaU95TEpxc1VBWEFwTkl1WUNFbEhmNGFqWk85YkZYQlhMRW5ZLV82SFIxQTEzcm5PZ1YwZkFOcjk4aHJvUUxO?oc=5",
+          "published_at": "2026-12-27T08:49:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3hoRWhtbjNPZXFwWTlnd2RqdDltVWI2YmlDQ0dPdFNTdWpMQ0NaV0c0T2NFNEJJdmxpTlZ5Q2JBaTRlQk83bXFWaU95TEpxc1VBWEFwTkl1WUNFbEhmNGFqWk85YkZYQlhMRW5ZLV82SFIxQTEzcm5PZ1YwZkFOcjk4aHJvUUxO?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "640a01ef8590c3d3eb3443c4",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:11:59+00:00",
+      "last_update": "2026-12-27T08:11:59+00:00",
+      "event": "Iran targets round-the-clock missile, drone production",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "clock",
+        "drone",
+        "iran",
+        "missile",
+        "production",
+        "round",
+        "samaa",
+        "targets",
+        "the"
+      ],
+      "source_excerpt": "Iran targets round-the-clock missile, drone production samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ085bkZqWmtxQ1VweTEwVGZVc0xHYTJRSk5DTWxTNmlDUS1BTGo3QUpubnV5ZzFqaG56ZW0wbmliai1nTHFHRElFcXo5c3A0aFItSWw5YzBUSF9sem1XYlluVmwwUHFRYkdCTkZCZjJLT0N2TnBZMFhoLTlvVnlzYVZTUlk0bTE1UUtPc1Jn?oc=5",
+          "published_at": "2026-12-27T08:11:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ085bkZqWmtxQ1VweTEwVGZVc0xHYTJRSk5DTWxTNmlDUS1BTGo3QUpubnV5ZzFqaG56ZW0wbmliai1nTHFHRElFcXo5c3A0aFItSWw5YzBUSF9sem1XYlluVmwwUHFRYkdCTkZCZjJLT0N2TnBZMFhoLTlvVnlzYVZTUlk0bTE1UUtPc1Jn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "457dbd13139d4fc9417a8d59",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:14:51+00:00",
+      "last_update": "2026-12-27T09:14:51+00:00",
+      "event": "What people around the world eat for Christmas dinner",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "around",
+        "christmas",
+        "dinner",
+        "eat",
+        "for",
+        "people",
+        "samaa",
+        "the",
+        "what",
+        "world"
+      ],
+      "source_excerpt": "What people around the world eat for Christmas dinner samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFM0OEliaEp2dkZuVVhKemtWbjN4WjJFMVlGVkY2R1JPN1FreXp3a0o5RmRpZ3B2Q0Etb2pnS2FGVWo4ZnBmcWVuREdLX1JydnMxTk42TmlXN1c5dzd1ZDZ1UmlGRU9rVGM2MnRMSXhoX1B3Mi1GU0t5NGtMdElSeUVvdzlkWGxENjBySmlB?oc=5",
+          "published_at": "2026-12-27T09:14:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFM0OEliaEp2dkZuVVhKemtWbjN4WjJFMVlGVkY2R1JPN1FreXp3a0o5RmRpZ3B2Q0Etb2pnS2FGVWo4ZnBmcWVuREdLX1JydnMxTk42TmlXN1c5dzd1ZDZ1UmlGRU9rVGM2MnRMSXhoX1B3Mi1GU0t5NGtMdElSeUVvdzlkWGxENjBySmlB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b1b386d9695c3208ac04102a",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:41:41+00:00",
+      "last_update": "2026-12-27T07:41:41+00:00",
+      "event": "Can listening to music help reduce physical pain?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "can",
+        "help",
+        "listening",
+        "music",
+        "pain",
+        "physical",
+        "reduce",
+        "samaa"
+      ],
+      "source_excerpt": "Can listening to music help reduce physical pain? samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJnV2xDQWZ4Sk9WbHFjUjI2VW80bTdQVmZvQ2lYTGhyeU01TTlYSWhmaF83ckZKM0l0Ri10MFNGVXZRRkw5LW1aX0x3WC0yWFhkb01PYV9UM1gwMWtJQmZSOUtyZDFTa2JaaVhZOTJ4b1IwakRRc1l0cE1CeWItbzl1UGFUNGM?oc=5",
+          "published_at": "2026-12-27T07:41:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJnV2xDQWZ4Sk9WbHFjUjI2VW80bTdQVmZvQ2lYTGhyeU01TTlYSWhmaF83ckZKM0l0Ri10MFNGVXZRRkw5LW1aX0x3WC0yWFhkb01PYV9UM1gwMWtJQmZSOUtyZDFTa2JaaVhZOTJ4b1IwakRRc1l0cE1CeWItbzl1UGFUNGM?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "042294e17d04a9506b903219",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:30:44+00:00",
+      "last_update": "2026-12-27T08:30:44+00:00",
+      "event": "Strike hits east Lebanon after Israeli military warning: state media",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "dawn",
+        "east",
+        "hits",
+        "israeli",
+        "lebanon",
+        "media",
+        "military",
+        "state",
+        "strike",
+        "warning"
+      ],
+      "source_excerpt": "Strike hits east Lebanon after Israeli military warning: state media Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFNRml5ajJtMHdMY29PYzdlSFRTaFJhdE9uZzh1OTd5ZTJwaF9ZNXJzMkNYVXk2WldlTzEzTk1vUWd5Q3YzZDlUWmxXX240YXR5NEk5eXNWMzZDRjJYRjJ6bjNBV0drdWF2dURLZVVDMU4zTDR5U3h5N0pVMV9rZEtjYnNXZnR3SHZWVXh3R2h2Q0lsWUFmN29pSmR3MG84UG9n?oc=5",
+          "published_at": "2026-12-27T08:30:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFNRml5ajJtMHdMY29PYzdlSFRTaFJhdE9uZzh1OTd5ZTJwaF9ZNXJzMkNYVXk2WldlTzEzTk1vUWd5Q3YzZDlUWmxXX240YXR5NEk5eXNWMzZDRjJYRjJ6bjNBV0drdWF2dURLZVVDMU4zTDR5U3h5N0pVMV9rZEtjYnNXZnR3SHZWVXh3R2h2Q0lsWUFmN29pSmR3MG84UG9n?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ebf0d114796cfed567d7415",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:52:04+00:00",
+      "last_update": "2026-12-27T07:52:04+00:00",
+      "event": "Tanker struck by unknown projectile off Saudi Arabia: UKMTO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "dawn",
+        "off",
+        "projectile",
+        "saudi",
+        "struck",
+        "tanker",
+        "ukmto",
+        "unknown"
+      ],
+      "source_excerpt": "Tanker struck by unknown projectile off Saudi Arabia: UKMTO Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUFReFRoRklxOFk1RE1EY0o0YUlhMTZld0Q3QTJUaWtzUTFmb0RQVmVvdzdEblpaek0zb0hrclFobi1Jd0x0VTJJWmx4bXJPVlFDXzQyZy1TMGx4XzlJOWI2aDlSaTlNbWg5eVoxVXF4X25ZR3NmQnNBYlg3YW8tWFlyTExYUDZtVm9FN0ItNTUwWTNNTk9r?oc=5",
+          "published_at": "2026-12-27T07:52:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUFReFRoRklxOFk1RE1EY0o0YUlhMTZld0Q3QTJUaWtzUTFmb0RQVmVvdzdEblpaek0zb0hrclFobi1Jd0x0VTJJWmx4bXJPVlFDXzQyZy1TMGx4XzlJOWI2aDlSaTlNbWg5eVoxVXF4X25ZR3NmQnNBYlg3YW8tWFlyTExYUDZtVm9FN0ItNTUwWTNNTk9r?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41b549c870f68bdba0cb6083",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:58:00+00:00",
+      "last_update": "2026-12-27T08:58:00+00:00",
+      "event": "Monica Barbaro reveals holiday plans after working with Andrew Garfield in ‘Artificial’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "andrew",
+        "artificial",
+        "barbaro",
+        "garfield",
+        "holiday",
+        "international",
+        "monica",
+        "news",
+        "plans",
+        "reveals",
+        "the",
+        "with",
+        "working"
+      ],
+      "source_excerpt": "Monica Barbaro reveals holiday plans after working with Andrew Garfield in ‘Artificial’ The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjFldzJqZTNkalU2eGRTU0w3RHpfVGhyX1VocFJFdTJXY1hzUzZqZUxkcTV2Q1FzX0ZSZ2llWm43STBPX3FCdk5qMDluYjhzc052dmNEWHhVUWFzaGFwQVR2VnI4aTl6Y1lhRjItMHZ2ZFFXVTQ3ekk5Y3JJS0k5cEVualREaGNrZ1NBWFlmeWhaTVY4YVZUTWRFcEt4T1loMGpBUTZZQnZzQTRBV3o3SjNmYWZCNFN1RzNOVXpXczBwUdIBwgFBVV95cUxPVjFldzJqZTNkalU2eGRTU0w3RHpfVGhyX1VocFJFdTJXY1hzUzZqZUxkcTV2Q1FzX0ZSZ2llWm43STBPX3FCdk5qMDluYjhzc052dmNEWHhVUWFzaGFwQVR2VnI4aTl6Y1lhRjItMHZ2ZFFXVTQ3ekk5Y3JJS0k5cEVualREaGNrZ1NBWFlmeWhaTVY4YVZUTWRFcEt4T1loMGpBUTZZQnZzQTRBV3o3SjNmYWZCNFN1RzNOVXpXczBwUQ?oc=5",
+          "published_at": "2026-12-27T08:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjFldzJqZTNkalU2eGRTU0w3RHpfVGhyX1VocFJFdTJXY1hzUzZqZUxkcTV2Q1FzX0ZSZ2llWm43STBPX3FCdk5qMDluYjhzc052dmNEWHhVUWFzaGFwQVR2VnI4aTl6Y1lhRjItMHZ2ZFFXVTQ3ekk5Y3JJS0k5cEVualREaGNrZ1NBWFlmeWhaTVY4YVZUTWRFcEt4T1loMGpBUTZZQnZzQTRBV3o3SjNmYWZCNFN1RzNOVXpXczBwUdIBwgFBVV95cUxPVjFldzJqZTNkalU2eGRTU0w3RHpfVGhyX1VocFJFdTJXY1hzUzZqZUxkcTV2Q1FzX0ZSZ2llWm43STBPX3FCdk5qMDluYjhzc052dmNEWHhVUWFzaGFwQVR2VnI4aTl6Y1lhRjItMHZ2ZFFXVTQ3ekk5Y3JJS0k5cEVualREaGNrZ1NBWFlmeWhaTVY4YVZUTWRFcEt4T1loMGpBUTZZQnZzQTRBV3o3SjNmYWZCNFN1RzNOVXpXczBwUQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "233870f9615cd662432d170f",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:44:05+00:00",
+      "last_update": "2026-12-27T08:44:05+00:00",
+      "event": "'Harry Potter' star Nick Frost shares sentimental keepsake he hides inside Hagrid costume",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "costume",
+        "frost",
+        "hagrid",
+        "harry",
+        "hides",
+        "inside",
+        "international",
+        "keepsake",
+        "news",
+        "nick",
+        "potter",
+        "sentimental",
+        "shares",
+        "star",
+        "the"
+      ],
+      "source_excerpt": "'Harry Potter' star Nick Frost shares sentimental keepsake he hides inside Hagrid costume The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0ViaWgwQXJiUU5aYlBRTHZtTE0ybWcwZGozQWJFbW8yRnlzNU55aG9wU2dxMnBxWjgyZk5yZ0QtU2xPMHNITFd3bWFqY0NKdnltLVEzNHJWVDl3WHNDd2xFellkQ2k1NWJaOVJvM3EyVlBSMjZSX1dxVm9pQUduRm1DQUVJS2RLcWJLb2JCZXAwREd0QUFSdmhfdHp1SnlyZ2VBVzBMaDA5c1EzSUstZGYyMExrZ0NtSEpvNkUzY0ZDdHkw0gHEAUFVX3lxTE1rRWJpaDBBcmJRTlpiUFFMdm1MTTJtZzBkajNBYkVtbzJGeXM1Tnlob3BTZ3EycHFaODJmTnJnRC1TbE8wc0hMV3dtYWpjQ0p2eW0tUTM0clZUOXdYc0N3bEV6WWRDaTU1Ylo5Um8zcTJWUFIyNlJfV3FWb2lBR25GbUNBRUlLZEtxYktvYkJlcDBER3RBQVJ2aF90enVKeXJnZUFXMExoMDlzUTNJSy1kZjIwTGtnQ21ISm82RTNjRkN0eTA?oc=5",
+          "published_at": "2026-12-27T08:44:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0ViaWgwQXJiUU5aYlBRTHZtTE0ybWcwZGozQWJFbW8yRnlzNU55aG9wU2dxMnBxWjgyZk5yZ0QtU2xPMHNITFd3bWFqY0NKdnltLVEzNHJWVDl3WHNDd2xFellkQ2k1NWJaOVJvM3EyVlBSMjZSX1dxVm9pQUduRm1DQUVJS2RLcWJLb2JCZXAwREd0QUFSdmhfdHp1SnlyZ2VBVzBMaDA5c1EzSUstZGYyMExrZ0NtSEpvNkUzY0ZDdHkw0gHEAUFVX3lxTE1rRWJpaDBBcmJRTlpiUFFMdm1MTTJtZzBkajNBYkVtbzJGeXM1Tnlob3BTZ3EycHFaODJmTnJnRC1TbE8wc0hMV3dtYWpjQ0p2eW0tUTM0clZUOXdYc0N3bEV6WWRDaTU1Ylo5Um8zcTJWUFIyNlJfV3FWb2lBR25GbUNBRUlLZEtxYktvYkJlcDBER3RBQVJ2aF90enVKeXJnZUFXMExoMDlzUTNJSy1kZjIwTGtnQ21ISm82RTNjRkN0eTA?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3009c98a98d5553e15b65707",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:13:29+00:00",
+      "last_update": "2026-12-27T09:13:29+00:00",
+      "event": "Benazir Bhutto's Vision Is Still Alive! President Asif Ali Zardari Important Statement | Dunya News",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ali",
+        "alive",
+        "asif",
+        "benazir",
+        "bhutto",
+        "dunya",
+        "important",
+        "news",
+        "president",
+        "statement",
+        "still",
+        "vision",
+        "zardari"
+      ],
+      "source_excerpt": "Benazir Bhutto's Vision Is Still Alive! President Asif Ali Zardari Important Statement | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYV9WWGczUlprZ3d1d2NhTjVld2hPNkZkZ1Y5bFhhMHQ0NzhBTFduZ2tiZnF0bll1X25iMndyVVpzcEJnQnYtdUVfWjFrTnlodnQtd2otaGtKODFwTlptZk93UmtFTktfUWNzQU5WcF93R2o2QllSc3NUaUk0QnU3UXZIVEdmYXVvU1phb001NFI1QW9mOG9Vc3Zsb2JmMmRmVDZjUGpTd1U4OW1USGJrUGM5V1ZPR1lTWkc1anVWT3VWYjlkVkJQd2pfMXpyZnVpSmFPTlFoQ1NJekpvVmpNc1l1aGg1Snlza2c?oc=5",
+          "published_at": "2026-12-27T09:13:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYV9WWGczUlprZ3d1d2NhTjVld2hPNkZkZ1Y5bFhhMHQ0NzhBTFduZ2tiZnF0bll1X25iMndyVVpzcEJnQnYtdUVfWjFrTnlodnQtd2otaGtKODFwTlptZk93UmtFTktfUWNzQU5WcF93R2o2QllSc3NUaUk0QnU3UXZIVEdmYXVvU1phb001NFI1QW9mOG9Vc3Zsb2JmMmRmVDZjUGpTd1U4OW1USGJrUGM5V1ZPR1lTWkc1anVWT3VWYjlkVkJQd2pfMXpyZnVpSmFPTlFoQ1NJekpvVmpNc1l1aGg1Snlza2c?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "30ed5280a5745dd6570e0861",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:27:00+00:00",
+      "last_update": "2026-12-27T09:27:00+00:00",
+      "event": "Prince William looks back at favourite moments of 2026 in new post",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "back",
+        "comes",
+        "december",
+        "earthshot",
+        "end",
+        "fans",
+        "favourite",
+        "few",
+        "instagram",
+        "let",
+        "look",
+        "looks",
+        "milestones",
+        "moments",
+        "new",
+        "official",
+        "page",
+        "post",
+        "priceless",
+        "prince",
+        "prize",
+        "shared",
+        "special",
+        "team",
+        "the",
+        "william",
+        "year"
+      ],
+      "source_excerpt": "Prince William looks back at favourite moments of 2026 in new post Prince William's team shared a few special moments as the year 2026 comes to an end. On December 27, The Earthshot Prize's official Instagram page let fans look back at priceless milestones in a new post. The...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696683-prince-william-looks-back-at-favourite-moments-of-2026-in-new-post",
+          "published_at": "2026-12-27T09:27:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696683-prince-william-looks-back-at-favourite-moments-of-2026-in-new-post",
+        "publisher_url": "https://www.geo.tv/latest/696683-prince-william-looks-back-at-favourite-moments-of-2026-in-new-post",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7b1f8db17fc9e5b7a11eac6f",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:11:31+00:00",
+      "last_update": "2026-12-27T08:11:31+00:00",
+      "event": "A promise paid in sacrifice",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2007",
+        "about",
+        "afp",
+        "and",
+        "assassinated",
+        "before",
+        "benazir",
+        "bhutto",
+        "clock",
+        "day",
+        "december",
+        "every",
+        "first",
+        "heard",
+        "her",
+        "kill",
+        "minister",
+        "morning",
+        "one",
+        "out",
+        "paid",
+        "pakistan",
+        "prime",
+        "promise",
+        "sacrifice",
+        "she",
+        "someone",
+        "that",
+        "the",
+        "told",
+        "try",
+        "warning",
+        "was",
+        "woman",
+        "would"
+      ],
+      "source_excerpt": "Pakistan’s first woman prime minister Benazir Bhutto was assassinated on December, 27 2007. — AFP At about one o’clock on the morning of December 27, 2007, Benazir Bhutto was told that someone would try to kill her before the day was out. She heard every warning, and she...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696678-a-promise-paid-in-sacrifice",
+          "published_at": "2026-12-27T08:11:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696678-a-promise-paid-in-sacrifice",
+        "publisher_url": "https://www.geo.tv/latest/696678-a-promise-paid-in-sacrifice",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2a077aa7ea37a1c00e97a4cf",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:05:00+00:00",
+      "last_update": "2026-12-27T08:05:00+00:00",
+      "event": "Bilawal calls for constitutional supremacy on Benazir Bhutto's 19th death anniversary",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "19th",
+        "2026",
+        "addresses",
+        "anniversary",
+        "assembly",
+        "benazir",
+        "bhutto",
+        "bilawal",
+        "bilawalhousebilawal",
+        "budget",
+        "calls",
+        "chairman",
+        "constitutional",
+        "death",
+        "democracy",
+        "describes",
+        "everlasting",
+        "facebook",
+        "for",
+        "hails",
+        "june",
+        "national",
+        "pakistan",
+        "party",
+        "peoples",
+        "promotion",
+        "services",
+        "session",
+        "shehbaz",
+        "supremacy",
+        "symbol",
+        "the",
+        "zardari"
+      ],
+      "source_excerpt": "Pakistan Peoples Party Chairman Bilawal Bhutto Zardari addresses the National Assembly's budget session on June 18, 2026. — Facebook/@BilawalhouseBilawal describes Benazir as everlasting symbol of democracy.PM Shehbaz hails ex-PM's services for promotion of democracy.Benazir Bhutto...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary",
+          "published_at": "2026-12-27T08:05:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0hfMXZVZ3FiMTV3eWJlS1hnR2tTVEpqUFduMUpRUUlhU1oxTkxBMG1iU05QZ0JreVlwckVzeUxkUk9iVWx5MDFSTkhYSlVKcmt2UndNZDJqZ2d4aS01Nk5reWxOQy11YUxBWjYyMUdTVEtWdXNlLXhMSXhpT0xTVlJnSWcyamJfLVp6YzBCcTc5dXhGcjUzaW1FMWJSYWozZ1I3MmRKdzRjQ1VPOFhHLWNHazhOUkJE?oc=5",
+          "published_at": "2026-12-27T08:05:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary",
+        "publisher_url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "822c1aa3c13ec36eaa3646d0",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:55:00+00:00",
+      "last_update": "2026-12-27T07:55:00+00:00",
+      "event": "Meghan Markle mission to 'overshadow royals' suffers blow: 'Too late'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "again",
+        "blow",
+        "christmas",
+        "critics",
+        "duchess",
+        "family",
+        "for",
+        "headlines",
+        "her",
+        "late",
+        "made",
+        "markle",
+        "meghan",
+        "mission",
+        "once",
+        "overshadow",
+        "post",
+        "proved",
+        "related",
+        "returned",
+        "right",
+        "royal",
+        "royals",
+        "sandringham",
+        "soon",
+        "suffers",
+        "sussex",
+        "the",
+        "too",
+        "walkabout",
+        "with"
+      ],
+      "source_excerpt": "Meghan Markle mission to 'overshadow royals' suffers blow: 'Too late' Meghan Markle once again proved her critics right with a Christmas-related post soon after the royal family made it to the headlines for the Sandringham walkabout. The Duchess of Sussex returned to the headlines...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696674-meghan-markle-mission-to-overshadow-royals-suffers-blow-too-late",
+          "published_at": "2026-12-27T07:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696674-meghan-markle-mission-to-overshadow-royals-suffers-blow-too-late",
+        "publisher_url": "https://www.geo.tv/latest/696674-meghan-markle-mission-to-overshadow-royals-suffers-blow-too-late",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f7c21ea158e2e2251aa599e",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T07:54:00+00:00",
+      "last_update": "2026-12-27T07:54:00+00:00",
+      "event": "Molly Mae Hague bids farewell to Christmas 2026 with adorable family snaps",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "adorable",
+        "bids",
+        "celebrations",
+        "christmas",
+        "enjoyed",
+        "family",
+        "farewell",
+        "festive",
+        "founder",
+        "glimpse",
+        "hague",
+        "her",
+        "instagram",
+        "into",
+        "mae",
+        "maebe",
+        "molly",
+        "rare",
+        "season",
+        "series",
+        "share",
+        "shared",
+        "she",
+        "snaps",
+        "the",
+        "took",
+        "with"
+      ],
+      "source_excerpt": "Molly Mae Hague bids farewell to Christmas 2026 with adorable family snaps Molly-Mae Hague shared a rare glimpse into her Christmas celebrations as she enjoyed the festive season with her family. The Maebe founder took to Instagram to share a series of snaps...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696672-m",
+          "published_at": "2026-12-27T07:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696672-m",
+        "publisher_url": "https://www.geo.tv/latest/696672-m",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e1272e8cfebb9d0fbfeb9dc",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T09:12:24+00:00",
+      "last_update": "2026-12-27T09:12:24+00:00",
+      "event": "Nadeem Nani Wala booked by NCCIA after ‘attack’ on probe team",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "attack",
+        "booked",
+        "nadeem",
+        "nani",
+        "nccia",
+        "probe",
+        "team",
+        "wala"
+      ],
+      "source_excerpt": "Nadeem Nani Wala booked by NCCIA after ‘attack’ on probe team",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nadeem-nani-wala-booked-by-nccia-after-attack-on-probe-team",
+          "published_at": "2026-12-27T09:12:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nadeem-nani-wala-booked-by-nccia-after-attack-on-probe-team",
+        "publisher_url": "https://arynews.tv/nadeem-nani-wala-booked-by-nccia-after-attack-on-probe-team",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85e1cfdf35aa16a61b9da931",
+      "remembered_at": "2026-12-27T09:30:50.075352+00:00",
+      "event_date": "2026-12-27T08:10:43+00:00",
+      "last_update": "2026-12-27T08:10:43+00:00",
+      "event": "Apple CEO John Ternus shares where his best ideas come from",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "apple",
+        "best",
+        "ceo",
+        "come",
+        "from",
+        "his",
+        "ideas",
+        "john",
+        "shares",
+        "ternus",
+        "where"
+      ],
+      "source_excerpt": "Apple CEO John Ternus shares where his best ideas come from",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/apple-ceo-john-ternus-shares-where-his-best-ideas-come-from",
+          "published_at": "2026-12-27T08:10:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/apple-ceo-john-ternus-shares-where-his-best-ideas-come-from",
+        "publisher_url": "https://arynews.tv/apple-ceo-john-ternus-shares-where-his-best-ideas-come-from",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-27T02:44:10.784724+00:00"
+  "updated_at": "2026-12-27T09:30:50.075352+00:00"
 }
