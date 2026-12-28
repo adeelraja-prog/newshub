@@ -333366,7 +333366,1421 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1cd0c3a48f57f814a0a3a007",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T00:31:02+00:00",
+      "last_update": "2026-12-28T06:00:58+00:00",
+      "event": "TODAY’S PAPER | December 28, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 28, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW5wZHJaYk1SR0p3TG1HcDdsQUZqcWprVVlLV3dzMDlESDI1ZjBOdDBNRG1RQmlXYlFRVXlGVXlKWjNiWm02NEpXdE5zYmhoQ3B1ZUlERi1fUUhOZkJ1ZTJ6VkNCcENaS0kxTjZXZ09qTzluQUdTUXdVcWwxQTFDQW5lNTZfcjNBRXA5N3g3bmJtUDFseDljdnF4Rld2Z1BkM0h0S096dDBaaHhNbnZB?oc=5",
+          "published_at": "2026-12-28T00:31:02+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkJWVjM1UlVSRUhzMzBFS3hyZklQZURsWVZ6TDkwYkppM2dNUXdoRWZadmFpZXdpYllHUndSbTkyTzNmUGQ0cV9yVllrV3k3c1hFSzhDN3dDbE5mYm5iVkprcHVOby00QzItN1FieGVQajRORzdjYkxwXzQtc21WYnF3VF9GY2VuQnZVdEFOemlLaVJNR2F1d3BJdmNUaW8?oc=5",
+          "published_at": "2026-12-28T04:10:59+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnQzRmk2Nkl4N19qQmZjRnRuNkF1SXEwOVAwNGtURTgxdEZYNW9vM2lJbU5SU01vZld3Zl9VSDRjMkd1cG40Y0g4b3pxbl9pS2x2V3IxOURGNV85UzFmbXl4cWNSS25WLUtGbktmWUFCZ3FsMDRjSmdCUTBwSmV4alBWUXYtb0ZBdEdMRzZoY08zbzJlVTVqeHl2YS0?oc=5",
+          "published_at": "2026-12-28T04:38:35+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/gold-silver-price-update-for-today-28-dec-2026/",
+          "published_at": "2026-12-28T05:29:20+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DTUM1UmFETHNickU1WnBIYi1BV3dTUTl4Vzh2VUVJYmdGc2xBS3RJRldSV05ZT2pTajI4d2xQVmEwSlFVVUlzZzdXeklXdlViSTY4TUprNlZCZ1gwQnhkOGljRHBoR01nM0hXWXhR?oc=5",
+          "published_at": "2026-12-28T06:00:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW5wZHJaYk1SR0p3TG1HcDdsQUZqcWprVVlLV3dzMDlESDI1ZjBOdDBNRG1RQmlXYlFRVXlGVXlKWjNiWm02NEpXdE5zYmhoQ3B1ZUlERi1fUUhOZkJ1ZTJ6VkNCcENaS0kxTjZXZ09qTzluQUdTUXdVcWwxQTFDQW5lNTZfcjNBRXA5N3g3bmJtUDFseDljdnF4Rld2Z1BkM0h0S096dDBaaHhNbnZB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "18cc9f1aae4ba45f7f7643bc",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:16:19+00:00",
+      "last_update": "2026-12-28T06:29:53+00:00",
+      "event": "US asked Iran for direct talks through 'secret letter'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asked",
+        "direct",
+        "for",
+        "iran",
+        "letter",
+        "samaa",
+        "secret",
+        "talks",
+        "through"
+      ],
+      "source_excerpt": "US asked Iran for direct talks through 'secret letter' samaa tv",
+      "sources": [
+        {
+          "name": "www.thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGwzYVBERTRBeGZFaHBvMzBnajRTMWN3NEJGU3dhc0RZZ2drOE1ONlJFUEVwemsxYW1RaXpUNWgtcVBKLVNjZTV3dXFPRTVuRGFvTXNmdWxDb3BXV01nT1RaZld0VkpNQkN6WTVJZmMzQXJwSHh2WFUxY0ExYnd3UnBkS1hsYVBGdDgxN2NWVVdPQ2ZjZnc4XzVNenAyYXg2LW1hVWNXWGE3RzNTQ0gzS2JnWXdTV3lTUmk2NUtILTVoVDM2WWZPcHJVU3U4ZUZSX0w5bzAtMHE?oc=5",
+          "published_at": "2026-12-28T05:16:19+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnVJeHNHdjRvT1kzWmJIbk1rTktWTkY4T1F1UkV5YVlOcEFkY3lWTGF3eUlwYmpteHFFR0ZGcFZjdzlEaE8tUmkyMUlwR2F5ZVR0aGxPZ1hTbGVVNUdtcEJQM1R4Tnd0eW9KY2RONi1BbWMySUM4WTFKZnlqOFdQZ2Q2S1B6WHI4SFpmdg?oc=5",
+          "published_at": "2026-12-28T06:29:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnVJeHNHdjRvT1kzWmJIbk1rTktWTkY4T1F1UkV5YVlOcEFkY3lWTGF3eUlwYmpteHFFR0ZGcFZjdzlEaE8tUmkyMUlwR2F5ZVR0aGxPZ1hTbGVVNUdtcEJQM1R4Tnd0eW9KY2RONi1BbWMySUM4WTFKZnlqOFdQZ2Q2S1B6WHI4SFpmdg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f0fd207cf836195995f2f18",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:43:18+00:00",
+      "last_update": "2026-12-28T04:52:59+00:00",
+      "event": "Cancer patient dies by suicide in Liaquatabad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cancer",
+        "dawn",
+        "dies",
+        "liaquatabad",
+        "patient",
+        "suicide"
+      ],
+      "source_excerpt": "Cancer patient dies by suicide in Liaquatabad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2FVSm1CZFNiSnVGUWtLYmdwRmFKUWsweXdOUW4wTGpXODVjdXZSd1dUeXpSNjdNRDJLcGpGZHNpOTlvM0Q0Z2paN2xnT0xhLWNyVGY1Q1ZDMTRYRFRLWW00SnlRLU5aV21hLXYxM0dVLXVxTzJkcGkxVmVXWkotaDFnWGk3dw?oc=5",
+          "published_at": "2026-12-27T23:43:18+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054222/cancer-patient-dies-by-suicide-in-karachis-liaquatabad",
+          "published_at": "2026-12-28T04:52:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2FVSm1CZFNiSnVGUWtLYmdwRmFKUWsweXdOUW4wTGpXODVjdXZSd1dUeXpSNjdNRDJLcGpGZHNpOTlvM0Q0Z2paN2xnT0xhLWNyVGY1Q1ZDMTRYRFRLWW00SnlRLU5aV21hLXYxM0dVLXVxTzJkcGkxVmVXWkotaDFnWGk3dw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b313db2ce781a614d4a2e48a",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T07:17:45+00:00",
+      "last_update": "2026-12-28T07:21:59+00:00",
+      "event": "Trump says US military launched precision strike against Cuba",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "abraham",
+        "against",
+        "aircraft",
+        "attack",
+        "carrier",
+        "class",
+        "cuba",
+        "deck",
+        "donald",
+        "epic",
+        "flight",
+        "from",
+        "fury",
+        "hornets",
+        "iran",
+        "launch",
+        "launched",
+        "lincoln",
+        "location",
+        "march",
+        "military",
+        "monday",
+        "navy",
+        "nimitz",
+        "operation",
+        "precision",
+        "president",
+        "reuters",
+        "said",
+        "says",
+        "strike",
+        "super",
+        "support",
+        "that",
+        "the",
+        "trump",
+        "two",
+        "undisclosed",
+        "uss"
+      ],
+      "source_excerpt": "Two F/A-18 Super Hornets launch from the flight deck of the US. Navy Nimitz-class aircraft carrier USS Abraham Lincoln in support of the Operation Epic Fury attack on Iran from an undisclosed location March 3, 2026. — Reuters US President Donald Trump said on Monday that the US military...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696755-trump-says-us-military-launched-precision-strike-against-cuba",
+          "published_at": "2026-12-28T07:17:45+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2LXA0ajZ6R29vWUFWQ3o2aUhpTmUxNFE0THhmaWk1SDFLbkh2TExVWFZhZGxTV21mS0NvbFg4aXhORjlRRzhsLUZTMl80V3lBMHJiczZHS0h1S0h0LVZmUzBFVU9FYlVITUt6RGFXdDNKNi1CQmdF?oc=5",
+          "published_at": "2026-12-28T07:18:16+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba",
+          "published_at": "2026-12-28T07:21:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696755-trump-says-us-military-launched-precision-strike-against-cuba",
+        "publisher_url": "https://www.geo.tv/latest/696755-trump-says-us-military-launched-precision-strike-against-cuba",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8eef63e5a549a4c176532773",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:59:29+00:00",
+      "last_update": "2026-12-28T06:00:52+00:00",
+      "event": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alarm",
+        "border",
+        "countries",
+        "dawn",
+        "escalation",
+        "ethiopian",
+        "military",
+        "near",
+        "other",
+        "pakistan",
+        "raise",
+        "sudan"
+      ],
+      "source_excerpt": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHRjR1loSGRVZFEzd09NMHdKNFVkQ0dQckMyVU9fbU1HYWRzMHR4V1FFanQ0XzJET1JrT0wyeUV1aTVlT0JZc3o0OG8xSkpjU1o1NnVZQ014SHVGU29aVjU2Njl6N0pud2U0OXdZTzQ5a2UxclNsZXRZTEpXdEhrNWFuSV9NNWF2WE0yVEhDMTFfTXNHcHdtLXRQMGVWMnJNSXNiMmhkdFN3SlFHRkRYTUJPYlhMOUdwaFBqYVNZczdVUE9f?oc=5",
+          "published_at": "2026-12-28T05:59:29+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border",
+          "published_at": "2026-12-28T06:00:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHRjR1loSGRVZFEzd09NMHdKNFVkQ0dQckMyVU9fbU1HYWRzMHR4V1FFanQ0XzJET1JrT0wyeUV1aTVlT0JZc3o0OG8xSkpjU1o1NnVZQ014SHVGU29aVjU2Njl6N0pud2U0OXdZTzQ5a2UxclNsZXRZTEpXdEhrNWFuSV9NNWF2WE0yVEhDMTFfTXNHcHdtLXRQMGVWMnJNSXNiMmhkdFN3SlFHRkRYTUJPYlhMOUdwaFBqYVNZczdVUE9f?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e8f51cfa9e17b97120dfc071",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:43:05+00:00",
+      "last_update": "2026-12-28T05:12:40+00:00",
+      "event": "Govt expected to notify newly-formed cotton board in first week of Jan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "board",
+        "cotton",
+        "dawn",
+        "expected",
+        "first",
+        "formed",
+        "govt",
+        "jan",
+        "newly",
+        "notify",
+        "week"
+      ],
+      "source_excerpt": "Govt expected to notify newly-formed cotton board in first week of Jan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkg5czlFV3NTSHRTWXd0a2NPcjREUzVHZWJtSkJnc3JmekpJWl85b3p5cllKdGY3SUJyUHFZQ1BGcnBJUU9kUWhoSy1CUTZyN2sxS3FwQlpIY1lKdFNkeFBnaXoxbFN5UUR6c05jSFFfWVVsWEVhZGpSRXlMZGNSYzkyS3liSkVhU1hiLWxsdlFVUldabzlTQTlJNGJpVHBhcWlYV3RjTQ?oc=5",
+          "published_at": "2026-12-27T23:43:05+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan",
+          "published_at": "2026-12-28T05:12:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkg5czlFV3NTSHRTWXd0a2NPcjREUzVHZWJtSkJnc3JmekpJWl85b3p5cllKdGY3SUJyUHFZQ1BGcnBJUU9kUWhoSy1CUTZyN2sxS3FwQlpIY1lKdFNkeFBnaXoxbFN5UUR6c05jSFFfWVVsWEVhZGpSRXlMZGNSYzkyS3liSkVhU1hiLWxsdlFVUldabzlTQTlJNGJpVHBhcWlYV3RjTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ee38c348de10ac0f4321e15",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T06:52:52+00:00",
+      "last_update": "2026-12-28T06:52:52+00:00",
+      "event": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "brent",
+        "dawn",
+        "edge",
+        "futures",
+        "hopes",
+        "iran",
+        "lower",
+        "offset",
+        "talks",
+        "tanker"
+      ],
+      "source_excerpt": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnB1LU96bmNIRTlENmxFakh2YUFSVER0eVMwU1ZrRGo0RS1Wal9JRTBnUVg4dnR4VGZjSTZsNTlJdGR2ZWtkTmFBbGs0OUJWWEdDRGh0SlRWX1ZtY2QzWEkzYk85UTBTZTFpT19qVXphZEdhTHIxVG9kSDRhMUo1dkNTQ1VjUU45R3c3S0ZHS1JBWGRGeGVreWhLYjFaUUoxdjJzUGd2aWpKQQ?oc=5",
+          "published_at": "2026-12-28T06:52:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnB1LU96bmNIRTlENmxFakh2YUFSVER0eVMwU1ZrRGo0RS1Wal9JRTBnUVg4dnR4VGZjSTZsNTlJdGR2ZWtkTmFBbGs0OUJWWEdDRGh0SlRWX1ZtY2QzWEkzYk85UTBTZTFpT19qVXphZEdhTHIxVG9kSDRhMUo1dkNTQ1VjUU45R3c3S0ZHS1JBWGRGeGVreWhLYjFaUUoxdjJzUGd2aWpKQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ac682162ae1b9c901c7c96ae",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-28T04:42:41+00:00",
+      "event": "Police foil robbery bid, kill suspect",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bid",
+        "dawn",
+        "foil",
+        "kill",
+        "police",
+        "robbery",
+        "suspect"
+      ],
+      "source_excerpt": "Police foil robbery bid, kill suspect Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXY0daMl9xQ2pkbXJmVDRjVU9FUXgyTnhmRzZxME9iVU9XZnY4Y0R4OFhHMVB2ZWt6M044Mk04ZjdxUEhBdExteU9NZmFxODRpUWZPbTBwOV9YaHp0ekFFbjR2Y0FnQXQ1TDIxdHhLdHV4c2lsTU1sbzhB?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054263/police-foil-robbery-bid-kill-suspect-in-nasirabad",
+          "published_at": "2026-12-28T04:42:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXY0daMl9xQ2pkbXJmVDRjVU9FUXgyTnhmRzZxME9iVU9XZnY4Y0R4OFhHMVB2ZWt6M044Mk04ZjdxUEhBdExteU9NZmFxODRpUWZPbTBwOV9YaHp0ekFFbjR2Y0FnQXQ1TDIxdHhLdHV4c2lsTU1sbzhB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3abd0660d5b08c0e5a87a89a",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-28T04:40:01+00:00",
+      "event": "PPP leaders invoke Benazir’s vision",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "benazir",
+        "dawn",
+        "invoke",
+        "leaders",
+        "ppp",
+        "vision"
+      ],
+      "source_excerpt": "PPP leaders invoke Benazir’s vision Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lZlZ3SkZZN0VfSGc0ZzJtSHBpXzlIemlSYUtRY3JOUnR3U09zSzlBT3ZIZFhZMTNTQzF1cnI1V2RaLWQ4N1FEZ0hnVWVsVnZDNnJxbzVrZzlJbEMwbXhCNUJ0T2t3SkF2NXFQa1NJbHBCMDZHTUxV?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054329/ppp-leaders-invoke-benazirs-vision-on-her-19th-death-anniversary",
+          "published_at": "2026-12-28T04:40:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lZlZ3SkZZN0VfSGc0ZzJtSHBpXzlIemlSYUtRY3JOUnR3U09zSzlBT3ZIZFhZMTNTQzF1cnI1V2RaLWQ4N1FEZ0hnVWVsVnZDNnJxbzVrZzlJbEMwbXhCNUJ0T2t3SkF2NXFQa1NJbHBCMDZHTUxV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "344924e0e26015d4fb868f9b",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-28T04:35:10+00:00",
+      "event": "Judicial body to probe KP placer gold contracts, says Kundi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "body",
+        "contracts",
+        "dawn",
+        "gold",
+        "judicial",
+        "kundi",
+        "placer",
+        "probe",
+        "says"
+      ],
+      "source_excerpt": "Judicial body to probe KP placer gold contracts, says Kundi Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLWtqU1B0Q3ZaYkhmNVdWejdBWVh2RWhramV0OUVjRVhtUUsza0p2OGpranlySTBhVDB0eVhKbzlSVkFXQTdCUDNDMHBpSFFZTkpRdHRYbnJwbmx3dzZQUE9OWlZSNzB3OXJNV3pnUVBDbTcwVmVKZUswTUN0Z2ZBcXI0QlJNNDhpOWp3RUk3ekVVMVVaOE00?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054283/judicial-body-to-probe-kp-placer-gold-contracts-says-kundi",
+          "published_at": "2026-12-28T04:35:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLWtqU1B0Q3ZaYkhmNVdWejdBWVh2RWhramV0OUVjRVhtUUsza0p2OGpranlySTBhVDB0eVhKbzlSVkFXQTdCUDNDMHBpSFFZTkpRdHRYbnJwbmx3dzZQUE9OWlZSNzB3OXJNV3pnUVBDbTcwVmVKZUswTUN0Z2ZBcXI0QlJNNDhpOWp3RUk3ekVVMVVaOE00?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2bc07681d04240771926f24",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:54:51+00:00",
+      "last_update": "2026-12-28T04:54:51+00:00",
+      "event": "Iran’s military chief calls for ‘strategic unity’ after Israel’s assassination of Hezbollah commander",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "assassination",
+        "calls",
+        "chief",
+        "commander",
+        "dawn",
+        "for",
+        "hezbollah",
+        "iran",
+        "israel",
+        "military",
+        "strategic",
+        "unity"
+      ],
+      "source_excerpt": "Iran’s military chief calls for ‘strategic unity’ after Israel’s assassination of Hezbollah commander Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGcwMHR3aXhuNVV5R2RTWmRTR3h6SmNMOVFRMFR5b3hBRE83blhuRDVuVzVTdXRUU1BneDZzMjkxYk9DOEpVck55N1VmTERqcGZNMFZqX2E4cEN1c20xZW05YUZRcktBRzB0XzNrVWdoQ2h2X2todEtEMS1mUU1Dakd2dDA4eUV4T09KTERKQWJSSlMzbHEya01TaFNXR29HU19US1NVejA4Qk9LOWxQOVBPOWZfTnlzVU1iT1hxck1WcGxaeVJ2aUhsMA?oc=5",
+          "published_at": "2026-12-28T04:54:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGcwMHR3aXhuNVV5R2RTWmRTR3h6SmNMOVFRMFR5b3hBRE83blhuRDVuVzVTdXRUU1BneDZzMjkxYk9DOEpVck55N1VmTERqcGZNMFZqX2E4cEN1c20xZW05YUZRcktBRzB0XzNrVWdoQ2h2X2todEtEMS1mUU1Dakd2dDA4eUV4T09KTERKQWJSSlMzbHEya01TaFNXR29HU19US1NVejA4Qk9LOWxQOVBPOWZfTnlzVU1iT1hxck1WcGxaeVJ2aUhsMA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a697424c97daed5fd8b07d7",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:53:24+00:00",
+      "last_update": "2026-12-28T04:53:24+00:00",
+      "event": "Iran’s navy claims 3 tankers have caught fire in the Strait of Hormuz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "caught",
+        "claims",
+        "dawn",
+        "fire",
+        "have",
+        "hormuz",
+        "iran",
+        "navy",
+        "strait",
+        "tankers",
+        "the"
+      ],
+      "source_excerpt": "Iran’s navy claims 3 tankers have caught fire in the Strait of Hormuz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnJBOEY0WDFmODRRUm82WWtDa2l1VDl2X0NOMXRQNE9uek5EYUU5NWdORVBmTDk3V0RHdzlqaEhBdHFRSk9ZeWJpei16azJnTGhDU1Q3ajQ3Z0tqSC1qTFMzUzY5ZU5CMkJwZW5kYnlad0V6N3FRRTJHQ2VZRzJxaC1CcnNBd01jeXJZYnhTSnpmc1RidzlKTjNsYW9tYTh1ZFI3Mg?oc=5",
+          "published_at": "2026-12-28T04:53:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnJBOEY0WDFmODRRUm82WWtDa2l1VDl2X0NOMXRQNE9uek5EYUU5NWdORVBmTDk3V0RHdzlqaEhBdHFRSk9ZeWJpei16azJnTGhDU1Q3ajQ3Z0tqSC1qTFMzUzY5ZU5CMkJwZW5kYnlad0V6N3FRRTJHQ2VZRzJxaC1CcnNBd01jeXJZYnhTSnpmc1RidzlKTjNsYW9tYTh1ZFI3Mg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ede1bd1ccae33802ac31cef7",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-28T04:21:24+00:00",
+      "event": "JUI-F condemns hike in flour prices",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "condemns",
+        "dawn",
+        "flour",
+        "hike",
+        "jui",
+        "prices"
+      ],
+      "source_excerpt": "JUI-F condemns hike in flour prices Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rcUU2Zjl1QTVUazIwRnBhMTBfSEtSaEhoeW5uU013SlpmakFmMG04ZUsyM1ZfMGpFODNHNUU1Vnk0eUkzVElNTjZhYzJxNUpUVnowbG5pWjZKMVRmQzhjT01MdFBEbHVNZm9RekNpLUJOV2h2Y1BXOQ?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054276/jui-f-condemns-hike-in-flour-prices",
+          "published_at": "2026-12-28T04:21:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rcUU2Zjl1QTVUazIwRnBhMTBfSEtSaEhoeW5uU013SlpmakFmMG04ZUsyM1ZfMGpFODNHNUU1Vnk0eUkzVElNTjZhYzJxNUpUVnowbG5pWjZKMVRmQzhjT01MdFBEbHVNZm9RekNpLUJOV2h2Y1BXOQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f764303b5d7214b17523fc9",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-28T04:10:39+00:00",
+      "event": "Govt eyes vaccine self-reliance amid supply concerns",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "concerns",
+        "dawn",
+        "eyes",
+        "govt",
+        "reliance",
+        "self",
+        "supply",
+        "vaccine"
+      ],
+      "source_excerpt": "Govt eyes vaccine self-reliance amid supply concerns Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWZZQmtzTVdPRUR6Ui15RUxnLWNCcUtVZmN3c0dtZmdDSVA5WjlpUGpyOXJZNXB2alktaDRVbEpRYXh1d2FCRlZkSDduUHVOcnpVWG9tQlgzcjZSQnQ5eUlJejY1cmNYcXFNb2huZm1nbEw3elpCTzZYNWV3WDFuM3Z2ZWhpeGZ0WVhxNWpOTQ?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054285/govt-eyes-vaccine-self-reliance-amid-supply-concerns",
+          "published_at": "2026-12-28T04:10:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWZZQmtzTVdPRUR6Ui15RUxnLWNCcUtVZmN3c0dtZmdDSVA5WjlpUGpyOXJZNXB2alktaDRVbEpRYXh1d2FCRlZkSDduUHVOcnpVWG9tQlgzcjZSQnQ5eUlJejY1cmNYcXFNb2huZm1nbEw3elpCTzZYNWV3WDFuM3Z2ZWhpeGZ0WVhxNWpOTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "208109a96a0d14a07c8934dc",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T06:22:41+00:00",
+      "last_update": "2026-12-28T06:22:41+00:00",
+      "event": "Sophie Cunningham lands major modeling offers amid WNBA backlash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "arynews",
+        "backlash",
+        "cunningham",
+        "lands",
+        "major",
+        "modeling",
+        "offers",
+        "sophie",
+        "wnba"
+      ],
+      "source_excerpt": "Sophie Cunningham lands major modeling offers amid WNBA backlash ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTEFHcjlNNU0za1VzQTNVNVlUbXRRXzh4T0xWREEzRHlzZERnQmExcDRBZm55NTZKdDVLcWNqa2FjNkpmc2ZTcGdTWVoxaUp5LWpwSW9PU0dWQ0Z1MmYtRmV6YnlmWlhKN09tM0hlSjVkVElPZkJEVl81LWo5TnhZOEV6bG9wTVk4a3Uw?oc=5",
+          "published_at": "2026-12-28T06:22:41+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sophie-cunningham-lands-major-modeling-offers-amid-wnba-backlash",
+          "published_at": "2026-12-28T06:22:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTEFHcjlNNU0za1VzQTNVNVlUbXRRXzh4T0xWREEzRHlzZERnQmExcDRBZm55NTZKdDVLcWNqa2FjNkpmc2ZTcGdTWVoxaUp5LWpwSW9PU0dWQ0Z1MmYtRmV6YnlmWlhKN09tM0hlSjVkVElPZkJEVl81LWo5TnhZOEV6bG9wTVk4a3Uw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e12967f3f79d0fb88cf2ebbd",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:41:37+00:00",
+      "last_update": "2026-12-28T07:04:36+00:00",
+      "event": "Sarah Khan shares glimpses of Falak Shabir’s birthday brunch",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "birthday",
+        "brunch",
+        "falak",
+        "glimpses",
+        "khan",
+        "sarah",
+        "shabir",
+        "shares"
+      ],
+      "source_excerpt": "Sarah Khan shares glimpses of Falak Shabir’s birthday brunch",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sarah-khan-shares-glimpses-of-falak-shabirs-birthday-brunch",
+          "published_at": "2026-12-28T04:41:37+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzM4T2E2Y0plNW4wd1RJTnJVY3FCOFA2eUU4VXEyMmJNWUo1LUVSdTRmeWRibEg1OTh6YWVfck5nRDhRaWNwbmlLT2oxcm00Z3JENzdKRWpoMmZJS180eWFtZlRKaC1IM3ZuWi0zUjBrUFNJZzZwaW9adkw1MlpBdEdjZw?oc=5",
+          "published_at": "2026-12-28T07:04:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sarah-khan-shares-glimpses-of-falak-shabirs-birthday-brunch",
+        "publisher_url": "https://arynews.tv/sarah-khan-shares-glimpses-of-falak-shabirs-birthday-brunch",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c18707b7a9d21f8edd603a4",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:51:27+00:00",
+      "last_update": "2026-12-28T05:51:27+00:00",
+      "event": "Trump will not sign China AI chip bill but will let it become law",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "become",
+        "bill",
+        "but",
+        "china",
+        "chip",
+        "dawn",
+        "law",
+        "let",
+        "not",
+        "sign",
+        "trump",
+        "will"
+      ],
+      "source_excerpt": "Trump will not sign China AI chip bill but will let it become law Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmpBN0Jld2NNdkxiNmpBdG11NEYwdVdSYXlRZkQ4anNvbGVtLTBDUExGblhBNnlWOWZwMS1PazBFMVNIUHoxMngxZE1DcGwtMmt0NVI5eDlSQ2Z1V3VuWWFsNFpoSkVYTmo5NzdGNTN2ZlhZUXpCaUlHYVVQd1I0VVBrMnZ2bm1ETm1ua19ObTZDZG5VUGhDWEpka3hzWDVr?oc=5",
+          "published_at": "2026-12-28T05:51:27+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054339/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+          "published_at": "2026-12-28T05:51:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmpBN0Jld2NNdkxiNmpBdG11NEYwdVdSYXlRZkQ4anNvbGVtLTBDUExGblhBNnlWOWZwMS1PazBFMVNIUHoxMngxZE1DcGwtMmt0NVI5eDlSQ2Z1V3VuWWFsNFpoSkVYTmo5NzdGNTN2ZlhZUXpCaUlHYVVQd1I0VVBrMnZ2bm1ETm1ua19ObTZDZG5VUGhDWEpka3hzWDVr?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7a5737b6686558759936b3db",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T06:33:23+00:00",
+      "last_update": "2026-12-28T06:36:11+00:00",
+      "event": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "case",
+        "charge",
+        "chips",
+        "dawn",
+        "linked",
+        "megaspeed",
+        "nvidia",
+        "prosecutors",
+        "singapore"
+      ],
+      "source_excerpt": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjIxN1pjMFBkZGh3OUpqOEdLcGVzYlhvcUlMRHBsVlhWdUlyTVY1NkIwcnVOU21ERjRkdE0zZnl0a29YemhGdDZ0ajZXaHhmYXI5SlNPQTlJM2RsN1NMSlBvNVlRUlg0c2lpRUJKcVprMHlSMTdtNzVpdEZiUmdMc3NmcXZTNnNuakVleHNKeXM4eF9EN0lMOWpuaW5HVldSOHU4cjRn?oc=5",
+          "published_at": "2026-12-28T06:33:23+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054340/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips",
+          "published_at": "2026-12-28T06:36:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjIxN1pjMFBkZGh3OUpqOEdLcGVzYlhvcUlMRHBsVlhWdUlyTVY1NkIwcnVOU21ERjRkdE0zZnl0a29YemhGdDZ0ajZXaHhmYXI5SlNPQTlJM2RsN1NMSlBvNVlRUlg0c2lpRUJKcVprMHlSMTdtNzVpdEZiUmdMc3NmcXZTNnNuakVleHNKeXM4eF9EN0lMOWpuaW5HVldSOHU4cjRn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5260c86cadb3cf1a095c765c",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:06:10+00:00",
+      "last_update": "2026-12-28T07:06:50+00:00",
+      "event": "Over 11,000 out-of-school children in KP enrolled in non-formal education centres",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "039",
+        "and",
+        "are",
+        "being",
+        "break",
+        "centres",
+        "children",
+        "classes",
+        "education",
+        "elementary",
+        "enrolled",
+        "esef",
+        "established",
+        "for",
+        "formal",
+        "foundation",
+        "has",
+        "having",
+        "level",
+        "long",
+        "middle",
+        "non",
+        "out",
+        "over",
+        "peshawar",
+        "primary",
+        "run",
+        "school",
+        "secondary",
+        "students",
+        "studies",
+        "the",
+        "their"
+      ],
+      "source_excerpt": "PESHAWAR: The Elementary and Secondary Education Foundation (ESEF) has enrolled 11,039 out-of-school children in non-formal education centres at the primary and middle-level classes established for students having a long break in their studies. The non-formal education centres are being run by the E",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054216/over-11000-out-of-school-children-in-kp-enrolled-in-non-formal-education-centres",
+          "published_at": "2026-12-28T05:06:10+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/kp-enrols-11039-out-of-school-children-in-learning-centres/",
+          "published_at": "2026-12-28T07:06:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054216/over-11000-out-of-school-children-in-kp-enrolled-in-non-formal-education-centres",
+        "publisher_url": "https://www.dawn.com/news/2054216/over-11000-out-of-school-children-in-kp-enrolled-in-non-formal-education-centres",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "85e797ff0e653945fff4d84b",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T06:58:17+00:00",
+      "last_update": "2026-12-28T06:58:17+00:00",
+      "event": "Karachi braces for intensifying cold wave as temperatures drop to 10°C",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "braces",
+        "cold",
+        "drop",
+        "for",
+        "intensifying",
+        "karachi",
+        "temperatures",
+        "wave"
+      ],
+      "source_excerpt": "Karachi braces for intensifying cold wave as temperatures drop to 10°C",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-braces-for-cold-weather-as-temperatures-drop-to-10c",
+          "published_at": "2026-12-28T06:58:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-braces-for-cold-weather-as-temperatures-drop-to-10c",
+        "publisher_url": "https://arynews.tv/karachi-braces-for-cold-weather-as-temperatures-drop-to-10c",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c32abaafeb6cf81e47a03aa4",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:48:57+00:00",
+      "last_update": "2026-12-28T05:48:57+00:00",
+      "event": "Naya Pakistan | 27 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "geo",
+        "naya",
+        "news",
+        "pakistan"
+      ],
+      "source_excerpt": "Naya Pakistan | 27 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnFRUnp3UjlnUktqWWJ0cGtNakplczcxWVo4cTFnNmMzTEhaZnJic0Jjcm9oRUFPLWNFTTN0eU83U2cwUjZhb3VrMFNWZTRyeW41TkNwc0JNUU8tWWRIN2Jsa3FsMm12OWItUEFPZDFpUWZ6UWxteXJKeGhEcDVMN0ZB?oc=5",
+          "published_at": "2026-12-28T05:48:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnFRUnp3UjlnUktqWWJ0cGtNakplczcxWVo4cTFnNmMzTEhaZnJic0Jjcm9oRUFPLWNFTTN0eU83U2cwUjZhb3VrMFNWZTRyeW41TkNwc0JNUU8tWWRIN2Jsa3FsMm12OWItUEFPZDFpUWZ6UWxteXJKeGhEcDVMN0ZB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b2f6524918037aa26f3fdef",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:20:55+00:00",
+      "last_update": "2026-12-28T05:20:55+00:00",
+      "event": "Ban on flying drones extended for 10th time in Punjab",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "10th",
+        "144",
+        "1898",
+        "across",
+        "another",
+        "ban",
+        "citing",
+        "code",
+        "consecutive",
+        "criminal",
+        "days",
+        "department",
+        "drone",
+        "drones",
+        "extended",
+        "flights",
+        "flying",
+        "for",
+        "has",
+        "home",
+        "issued",
+        "jan",
+        "lahore",
+        "operational",
+        "order",
+        "outdoor",
+        "procedure",
+        "province",
+        "public",
+        "punjab",
+        "remain",
+        "risk",
+        "safety",
+        "section",
+        "the",
+        "till",
+        "time",
+        "under",
+        "will"
+      ],
+      "source_excerpt": "LAHORE: Citing risk to public safety, the Punjab home department has, for the 10th consecutive time, extended the ban on outdoor drone flights for another 30 days across the province. The order issued under Section 144(6) of the Code of Criminal Procedure, 1898, will remain operational till Jan 25,",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054248/ban-on-flying-drones-extended-for-10th-time-in-punjab",
+          "published_at": "2026-12-28T05:20:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054248/ban-on-flying-drones-extended-for-10th-time-in-punjab",
+        "publisher_url": "https://www.dawn.com/news/2054248/ban-on-flying-drones-extended-for-10th-time-in-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cd19310543941e604dd2df69",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T05:18:22+00:00",
+      "last_update": "2026-12-28T05:18:22+00:00",
+      "event": "Performance report: Punjab assembly passes 62 bills in 2026 amid members’ absenteeism",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "absenteeism",
+        "amid",
+        "assembly",
+        "bills",
+        "members",
+        "passes",
+        "performance",
+        "punjab",
+        "report"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054336/performance-report-punjab-assembly-passes-62-bills-in-2026-amid-members-absenteeism",
+          "published_at": "2026-12-28T05:18:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054336/performance-report-punjab-assembly-passes-62-bills-in-2026-amid-members-absenteeism",
+        "publisher_url": "https://www.dawn.com/news/2054336/performance-report-punjab-assembly-passes-62-bills-in-2026-amid-members-absenteeism",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d5bc9659390c7754a5a36ab3",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:57:35+00:00",
+      "last_update": "2026-12-28T04:57:35+00:00",
+      "event": "Whenever Karachi demands rights, it is threatened with bloodshed, says JI chief",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "and",
+        "are",
+        "bloodshed",
+        "came",
+        "chief",
+        "demand",
+        "demands",
+        "grip",
+        "hafiz",
+        "has",
+        "islami",
+        "its",
+        "jamaat",
+        "karachi",
+        "maintain",
+        "naeemur",
+        "pakistan",
+        "party",
+        "peoples",
+        "powers",
+        "ppp",
+        "provincial",
+        "rehman",
+        "remarks",
+        "residents",
+        "resources",
+        "rights",
+        "said",
+        "says",
+        "seeking",
+        "that",
+        "the",
+        "their",
+        "they",
+        "threatened",
+        "whenever",
+        "with"
+      ],
+      "source_excerpt": "KARACHI: Jamaat-i-Islami (JI) chief Hafiz Naeemur Rehman has said that the Pakistan Peoples Party (PPP) is seeking to maintain its grip on provincial resources and whenever Karachi’s residents demand their rights and powers, they are threatened with bloodshed. The JI chief’s remarks came against the",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054214/whenever-karachi-demands-rights-it-is-threatened-with-bloodshed-says-ji-chief",
+          "published_at": "2026-12-28T04:57:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054214/whenever-karachi-demands-rights-it-is-threatened-with-bloodshed-says-ji-chief",
+        "publisher_url": "https://www.dawn.com/news/2054214/whenever-karachi-demands-rights-it-is-threatened-with-bloodshed-says-ji-chief",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5c151444bb70c36d113b10cb",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:54:53+00:00",
+      "last_update": "2026-12-28T04:54:53+00:00",
+      "event": "Sindh High Court lifts stay order against development projects of Karachi Metropolitan Corporation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "challenged",
+        "city",
+        "contractors",
+        "corporation",
+        "court",
+        "development",
+        "disposing",
+        "earlier",
+        "four",
+        "had",
+        "has",
+        "high",
+        "identical",
+        "interim",
+        "issued",
+        "its",
+        "karachi",
+        "lifts",
+        "many",
+        "metropolitan",
+        "noted",
+        "ongoing",
+        "order",
+        "petitions",
+        "process",
+        "projects",
+        "shc",
+        "sindh",
+        "stay",
+        "tendering",
+        "that",
+        "the",
+        "under",
+        "uplift",
+        "vacated",
+        "various",
+        "while"
+      ],
+      "source_excerpt": "KARACHI: The Sindh High Court has vacated its earlier interim stay order issued against many ongoing uplift projects of the Karachi Metropolitan Corporation in the city as various contractors had challenged the tendering process. While disposing of four identical petitions, the SHC noted that under",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054215/sindh-high-court-lifts-stay-order-against-development-projects-of-karachi-metropolitan-corporation",
+          "published_at": "2026-12-28T04:54:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054215/sindh-high-court-lifts-stay-order-against-development-projects-of-karachi-metropolitan-corporation",
+        "publisher_url": "https://www.dawn.com/news/2054215/sindh-high-court-lifts-stay-order-against-development-projects-of-karachi-metropolitan-corporation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "73d1f792d0f3d5b3a32917e0",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:49:15+00:00",
+      "last_update": "2026-12-28T04:49:15+00:00",
+      "event": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "back",
+        "cooking",
+        "everyday",
+        "fahim",
+        "fired",
+        "firewood",
+        "for",
+        "forced",
+        "gas",
+        "have",
+        "households",
+        "income",
+        "karachi",
+        "liquefied",
+        "loadshedding",
+        "low",
+        "lpg",
+        "make",
+        "many",
+        "parts",
+        "petroleum",
+        "prices",
+        "push",
+        "rate",
+        "return",
+        "rising",
+        "scale",
+        "shop",
+        "shopkeeper",
+        "siddiqi",
+        "soaring",
+        "star",
+        "stoves",
+        "takin",
+        "time",
+        "traditional",
+        "uses",
+        "weigh",
+        "weighing",
+        "white",
+        "with",
+        "wood"
+      ],
+      "source_excerpt": "A shopkeeper uses a weighing scale to weigh firewood at a shop — Fahim Siddiqi/White Star KARACHI: Gas loadshedding and soaring prices of liquefied petroleum gas (LPG) have forced low-income households in many parts of Karachi to make do with traditional wood-fired stoves for everyday cooking, takin",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+          "published_at": "2026-12-28T04:49:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+        "publisher_url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67e7e5ee038749dd9659ca65",
+      "remembered_at": "2026-12-28T07:22:30.768238+00:00",
+      "event_date": "2026-12-28T04:43:20+00:00",
+      "last_update": "2026-12-28T04:43:20+00:00",
+      "event": "Classical music finds new hope with launch of Pakhtunkhwa Music Academy in Peshawar",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "academy",
+        "classical",
+        "finds",
+        "hope",
+        "launch",
+        "music",
+        "new",
+        "pakhtunkhwa",
+        "peshawar",
+        "with"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054330/classical-music-finds-new-hope-with-launch-of-pakhtunkhwa-music-academy-in-peshawar",
+          "published_at": "2026-12-28T04:43:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054330/classical-music-finds-new-hope-with-launch-of-pakhtunkhwa-music-academy-in-peshawar",
+        "publisher_url": "https://www.dawn.com/news/2054330/classical-music-finds-new-hope-with-launch-of-pakhtunkhwa-music-academy-in-peshawar",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-28T00:36:43.595557+00:00"
+  "updated_at": "2026-12-28T07:22:30.768238+00:00"
 }

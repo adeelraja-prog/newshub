@@ -1,14 +1,17 @@
-# News Hub report - Mon 28 Dec, 05:36 AM PKT
+# News Hub report - Mon 28 Dec, 12:22 PM PKT
 
 ## Collection
-- New items this run: 126 | items in rolling pool: 244
-- Unique story clusters: 219 (duplicates merged: 25)
-- Clusters dropped as already published/queued: 7; unchanged since last analysis: 0
-- Items per outlet: Dawn 73, The Express Tribune 9, Engadget 9, Al Jazeera 7, Geo News 4, The News International 3, TechCrunch 2, Pakistan Today 2, Dunya News 1, Jang Urdu 1, X 1, BBC Technology 1
+- New items this run: 136 | items in rolling pool: 223
+- Unique story clusters: 190 (duplicates merged: 33)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
+- Items per outlet: Dawn Pakistan 20, ARY News 14, TechJuice 11, Geo News 10, Dawn Latest 10, Profit by Pakistan Today 10, Dawn 8, The Express Tribune 7, samaa tv 6, Al Jazeera 5, Investify 5, PhoneWorld 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +36,10 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI protests sugarcane cess and weight deductions hurting local farmers  [NORMAL]
-- Poster: گنے کے سیس اور وزن میں کٹوتی کیخلاف پی ٹی آئی کا احتجاج / PTI protests sugarcane cess and weight cuts | category politics
-- Alternative headline: PTI stages protest against sugarcane cess and illegal weight cuts
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5
-- Supporting coverage: Dawn
-- Keywords: PTI protest, sugarcane cess, weight deductions, farmers rights, sugar mills | hashtags: #PTI #Sugarcane #FarmersProtest #Agriculture #Pakistan
-- Scheduled: Mon 28 Dec, 05:36 AM PKT
-- Caption:
-```
-PTI has launched protests against the sugarcane cess and alleged weight deductions, demanding protection for growers.
-
-Pakistan Tehreek-e-Insaf has staged protests opposing the sugarcane cess and ongoing weight deductions imposed on growers. The party voiced serious concern over unfair deductions by sugar mills, urging authorities to intervene and protect farmers from financial losses.
-
-پاکستان تحریک انصاف نے گنے پر عائد سیس اور وزن میں کٹوتیوں کے خلاف احتجاج کیا ہے۔ پی ٹی آئی نے شوگر ملز کی مبینہ ناانصافیوں پر تشویش کا اظہار کرتے ہوئے کسانوں کے حقوق اور مالی تحفظ کا مطالبہ کیا ہے۔
-
-First reported by Dawn
-
-#PTI #Sugarcane #FarmersProtest #Agriculture #Pakistan
-```
-
-### Helicopter crash kills four people in eastern Nepal, authorities confirm  [NORMAL]
-- Poster: نیپال میں ہیلی کاپٹر حادثہ، 4 افراد جاں بحق / Nepal chopper crash leaves four dead | category disaster
-- Alternative headline: Tragic chopper crash in Nepal leaves four passengers and crew dead
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5
-- Supporting coverage: Al Jazeera, Dawn
-- Keywords: Nepal helicopter crash, chopper crash, aviation disaster, Nepal news, casualties | hashtags: #Nepal #HelicopterCrash #Aviation #NewsUpdate
-- Scheduled: Mon 28 Dec, 05:46 AM PKT
-- Caption:
-```
-A tragic helicopter crash in Nepal has claimed the lives of all four people on board, officials reported.
-
-A helicopter crash in Nepal has killed all four people on board, according to reports. The incident occurred in the country's eastern region, prompting immediate search and recovery operations by local police and aviation authorities.
-
-نیپال کے مشرقی علاقے میں ہیلی کاپٹر گر کر تباہ ہو گیا جس کے نتیجے میں سوار تمام چار افراد جاں بحق ہو گئے۔ مقامی حکام اور پولیس نے جائے حادثہ پر امدادی کارروائیاں شروع کر دی ہیں۔
-
-Reported by Dawn and Al Jazeera
-
-#Nepal #HelicopterCrash #Aviation #NewsUpdate
-```
-
-### Editorial cartoon highlights daily social and political commentary for December 28  [NORMAL]
-- Poster: روزنامہ ڈان کا 28 دسمبر کا کارٹون / Editorial cartoon for December 28 | category other
-- Alternative headline: Daily cartoon edition provides sharp perspective on contemporary affairs
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5
-- Supporting coverage: Pakistan Today, Dawn, The Express Tribune
-- Keywords: editorial cartoon, Dawn cartoon, political satire, epaper, Lahore news | hashtags: #Cartoon #Dawn #Editorial #Satire
-- Scheduled: Mon 28 Dec, 05:56 AM PKT
-- Caption:
-```
-Dawn has released its editorial cartoon for December 28, offering an illustrated take on ongoing social and political events.
-
-The editorial section of Dawn published its daily cartoon for December 28, 2026. Editorial cartoons serve as visual commentary on national and international issues, capturing political and economic realities through satire.
-
-روزنامہ ڈان نے 28 دسمبر 2026 کے اخبار میں اپنا روایتی کارٹون شائع کیا ہے۔ اخباری کارٹون ملکی و بین الاقوامی حالات اور سیاسی مسائل پر طنزیہ اور بصری تبصرہ پیش کرتے ہیں۔
-
-First reported by Dawn
-
-#Cartoon #Dawn #Editorial #Satire
-```
-
-### Bangladesh warns Sheikh Hasina of immediate arrest upon planned return  [NORMAL]
-- Poster: بنگلہ دیش کی شیخ حسینہ کو واپسی پر فوری گرفتاری کی تنبیہ / Bangladesh warns Hasina of immediate arrest | category world
-- Alternative headline: Hasina faces immediate detention if she returns, Bangladesh authorities warn
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5
-- Supporting coverage: Pakistan Today, Dawn
-- Keywords: Sheikh Hasina, Bangladesh arrest, Hasina return, Dhaka politics, interim government | hashtags: #Bangladesh #SheikhHasina #Dhaka #WorldNews
-- Scheduled: Mon 28 Dec, 06:06 AM PKT
-- Caption:
-```
-Authorities in Bangladesh have warned former Prime Minister Sheikh Hasina that she faces immediate arrest if she returns home.
-
-Bangladesh authorities have issued a stark warning to former prime minister Sheikh Hasina, stating she will be arrested immediately upon arrival. Hasina, who has indicated plans to return, faces multiple legal charges following her government's collapse earlier this year.
-
-بنگلہ دیشی حکام نے سابق وزیر اعظم شیخ حسینہ واجد کو خبردار کیا ہے کہ وطن واپسی پر انہیں فوری گرفتار کیا جائے گا۔ حکومت گرنے کے بعد ملک سے باہر موجود حسینہ واجد پر متعدد مقدمات درج ہیں۔
-
-Reported by Dawn; also reported by Pakistan Today
-
-#Bangladesh #SheikhHasina #Dhaka #WorldNews
-```
-
-### US lawmakers warn Trump against unauthorized military strike on Cuba  [NORMAL]
-- Poster: ٹرمپ کی کیوبا پر ممکنہ حملے کیخلاف امریکی ارکانِ پارلیمنٹ کا انتباہ / US lawmakers warn Trump against attacking Cuba | category us_politics
-- Alternative headline: Democrats and Republicans voice alarm over potential Trump action against Cuba
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba
-- Supporting coverage: ARY News, Dunya News
-- Keywords: Trump Cuba strike, US warship Cuba, Congressional approval, Marco Rubio, Caribbean drills | hashtags: #USPolitics #Trump #Cuba #WarPowers #WorldNews
-- Scheduled: Mon 28 Dec, 06:16 AM PKT
-- Caption:
-```
-US lawmakers have voiced sharp alarm over potential military action against Cuba, warning an attack without Congress would be illegal.
-
-Democratic and Republican lawmakers have warned President Donald Trump against launching military action against Cuba. The alarms followed the presence of a US Navy warship near the Cuban coast and military drills, with lawmakers emphasizing that unapproved strikes would be unconstitutional.
-
-امریکی ڈیموکریٹس اور ریپبلکن اراکین نے صدر ڈونلڈ ٹرمپ کو کیوبا کے خلاف ممکنہ فوجی کارروائی سے خبردار کیا ہے۔ اراکین کا کہنا ہے کہ کانگریس کی منظوری کے بغیر حملہ غیر قانونی ہوگا اور نیا بحران جنم لے سکتا ہے۔
-
-Reported by ARY News via Reuters
-
-#USPolitics #Trump #Cuba #WarPowers #WorldNews
-```
-
-### Sindh boasts stronger local government system than other provinces, claims Sharjeel  [NORMAL]
-- Poster: سندھ کا بلدیاتی نظام دیگر صوبوں سے مضبوط تر ہے، شرجیل میمن / Sindh local government system stronger than others: Sharjeel | category politics
-- Alternative headline: Sharjeel Memon defends Sindh local body system as superior across Pakistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5
-- Supporting coverage: Dawn
-- Keywords: Sharjeel Memon, Sindh local government, LG system, Sindh politics, PPP governance | hashtags: #Sindh #SharjeelMemon #LocalGovernment #PakistanPolitics
-- Scheduled: Mon 28 Dec, 06:26 AM PKT
-- Caption:
-```
-Sindh Senior Minister Sharjeel Inam Memon claimed that Sindh maintains a far stronger local government system than any other province.
-
-Sindh Senior Minister Sharjeel Inam Memon asserted that Sindh possesses a much stronger and more empowered local government setup compared to other provinces. He defended the provincial administration's governance framework against political critics questioning municipal authority.
-
-صوبائی وزیر شرجیل انعام میمن نے دعویٰ کیا ہے کہ سندھ کا بلدیاتی نظام دیگر تمام صوبوں کے مقابلے میں زیادہ مضبوط اور بااختیار ہے۔ انہوں نے صوبائی حکومت کے اقدامات کا دفاع کرتے ہوئے ناقدین کے الزامات کو مسترد کیا۔
-
-First reported by Dawn
-
-#Sindh #SharjeelMemon #LocalGovernment #PakistanPolitics
-```
-
-- Indian outlets blocked this run: 5 items
+- Indian outlets blocked this run: 15 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -358,21 +217,31 @@ First reported by Dawn
 - [published] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
 - [queued] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
-- [queued] normal | Kalat Records -12°C and Quetta -5°C as Severe Cold Wave Grips Balochis | Mon 28 Dec, 02:04 AM PKT
-- [queued] normal | Frank Ocean Returns With Surprise New Song After Years Away | Mon 28 Dec, 02:14 AM PKT
-- [queued] normal | Frank Ocean Surprises Fans With First New Track in Years | Mon 28 Dec, 02:24 AM PKT
-- [queued] normal | Motorway Closed Between Islamabad and Kot Momin Due to Dense Fog | Mon 28 Dec, 02:34 AM PKT
-- [queued] normal | Emma Watson Faces Fan Backlash After New Hermione's Revelation | Mon 28 Dec, 02:44 AM PKT
-- [queued] normal | PTI protests sugarcane cess and weight deductions hurting local farmer | Mon 28 Dec, 05:36 AM PKT
-- [queued] normal | Helicopter crash kills four people in eastern Nepal, authorities confi | Mon 28 Dec, 05:46 AM PKT
-- [queued] normal | Editorial cartoon highlights daily social and political commentary for | Mon 28 Dec, 05:56 AM PKT
-- [queued] normal | Bangladesh warns Sheikh Hasina of immediate arrest upon planned return | Mon 28 Dec, 06:06 AM PKT
-- [queued] normal | US lawmakers warn Trump against unauthorized military strike on Cuba | Mon 28 Dec, 06:16 AM PKT
-- [queued] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
+- [published] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
 
 ## Publishing this run
-- Published 'Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province'.
+- Published 'Sindh boasts stronger local government system than other provinces, claims Sharjeel'.
 
 ## Gemini usage
-- Calls: 1 | prompt tokens: 7061 | output tokens: 3443
-- Errors: 0
+- Calls: 4 | prompt tokens: 0 | output tokens: 0
+- Errors: 5
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message"
