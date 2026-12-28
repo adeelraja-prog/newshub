@@ -1,15 +1,14 @@
-# News Hub report - Mon 28 Dec, 01:54 AM PKT
+# News Hub report - Mon 28 Dec, 05:36 AM PKT
 
 ## Collection
-- New items this run: 118 | items in rolling pool: 226
-- Unique story clusters: 200 (duplicates merged: 26)
+- New items this run: 126 | items in rolling pool: 244
+- Unique story clusters: 219 (duplicates merged: 25)
 - Clusters dropped as already published/queued: 7; unchanged since last analysis: 0
-- Items per outlet: Pakistan Today 17, Engadget 13, Geo News 11, Al Jazeera 11, ARY News 10, Jang Urdu 6, Dawn 5, samaa tv 4, Dawn Pakistan 4, The Express Tribune 3, Anadolu Ajansı 3, capitaltv.pk 2
+- Items per outlet: Dawn 73, The Express Tribune 9, Engadget 9, Al Jazeera 7, Geo News 4, The News International 3, TechCrunch 2, Pakistan Today 2, Dunya News 1, Jang Urdu 1, X 1, BBC Technology 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | BENAZIR BHUTTO DEATH: THE UNTOLD STORY | https://www.youtube.com/watch?v=_cO9lo2c1Uc
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -25,165 +24,163 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 114/120 | empty: 4 | failed: 2 | malformed/partial: 3
+- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: The News International | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PhoneWorld | HTTP/status=200 | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province  [NORMAL]
-- Poster: کراچی کی تقسیم کے معاملے پر مسلم لیگ ن کی پیپلز پارٹی پر تنقید / Asif and Tarar hit out at PPP over Karachi province speeches | category politics
-- Alternative headline: PML-N Leaders Criticize PPP Over Karachi Division Remarks
+### PTI protests sugarcane cess and weight deductions hurting local farmers  [NORMAL]
+- Poster: گنے کے سیس اور وزن میں کٹوتی کیخلاف پی ٹی آئی کا احتجاج / PTI protests sugarcane cess and weight cuts | category politics
+- Alternative headline: PTI stages protest against sugarcane cess and illegal weight cuts
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province
-- Supporting coverage: Dawn Pakistan
-- Keywords: Karachi province, Khawaja Asif, Attaullah Tarar, Bilawal Bhutto, Asif Ali Zardari, PPP | hashtags: #Karachi #Sindh #PPP #PMLN #Pakistan
-- Scheduled: Mon 28 Dec, 01:54 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5
+- Supporting coverage: Dawn
+- Keywords: PTI protest, sugarcane cess, weight deductions, farmers rights, sugar mills | hashtags: #PTI #Sugarcane #FarmersProtest #Agriculture #Pakistan
+- Scheduled: Mon 28 Dec, 05:36 AM PKT
 - Caption:
 ```
-Defence Minister Khawaja Asif and Information Minister Attaullah Tarar have strongly criticized PPP leaders for emotional speeches regarding a potential separate Karachi province.
+PTI has launched protests against the sugarcane cess and alleged weight deductions, demanding protection for growers.
 
-Defence Minister Khawaja Asif and Information Minister Attaullah Tarar criticized PPP leaders for delivering emotional speeches following remarks made at Garhi Khuda Bakhsh. President Asif Ali Zardari and Bilawal Bhutto-Zardari had reiterated their firm opposition to separating Karachi from Sindh, prompting the PML-N ministers to state that the occasion should honour Benazir Bhutto rather than focus on political rhetoric.
+Pakistan Tehreek-e-Insaf has staged protests opposing the sugarcane cess and ongoing weight deductions imposed on growers. The party voiced serious concern over unfair deductions by sugar mills, urging authorities to intervene and protect farmers from financial losses.
 
-وزیر دفاع خواجہ آصف اور اطلاعات کے وزیر عطااللہ تارڑ نے گڑھی خدا بخش میں پیپلز پارٹی کے رہنماؤں کے جذباتی بیانات پر تنقید کی ہے۔ صدر آصف علی زرداری اور چیئرمین بلاول بھٹو زرداری نے سندھ سے کراچی کی علیحدگی کی شدید مخالفت کی تھی، جس پر مسلم لیگ ن کے رہنماؤں کا کہنا تھا کہ اس دن کا مقصد سیاسی تقاریر کے بجائے بے نظیر بھutto کی خدمات کو خراج تحسین پیش کرنا تھا۔
-
-First reported by Dawn Pakistan
-
-#Karachi #Sindh #PPP #PMLN #Pakistan
-```
-
-### Kalat Records -12°C and Quetta -5°C as Severe Cold Wave Grips Balochistan  [NORMAL]
-- Poster: بلوچستان میں سردی کی لہر، قلات میں درجہ حرارت منفی 12 اور کوئٹہ میں منفی 5 ریکارڈ / Kalat drops to -12°C as intense cold wave sweeps Balochistan | category weather
-- Alternative headline: Mercury Plummets to -12°C in Kalat Amid Freezing Winds in Balochistan
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPeE1QNlJEYXd3U3hBSDVLSGRONjlnbGZ5anhHUkVOeHk1Y05hclIzaWhseE4zdG1GSG94anVtdmFIcGt0bHFVZlJ2NjhRVmh1WXhsejVQLUdDYkhwOXhVRzlJRm1SWlV3ZUt1YnJtRXRPQ0pKWU1ZbllWWXdFOGFLUUtkc2ctaG5NckZ0ODVVOG53eDdUd3E1MmVaSnNXTGRJam9uTw?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Balochistan weather, Kalat, Quetta, cold wave, temperature, winter | hashtags: #Balochistan #Kalat #Quetta #Weather #Pakistan
-- Scheduled: Mon 28 Dec, 02:04 AM PKT
-- Caption:
-```
-Intense cold winds have swept across Balochistan, with Kalat recording a freezing -12°C and Quetta dropping to -5°C.
-
-A severe cold wave has gripped Balochistan, with Kalat recording a freezing temperature of -12°C and Quetta dropping to -5°C. Cold winds continue to sweep through the region, intensifying winter conditions for local residents.
-
-بلوچستان میں شدید سردی کی لہر دوڑ گئی ہے جہاں قلات میں درجہ حرارت منفی 12 ڈگری سینٹی گریڈ اور کوئٹہ میں منفی 5 ڈگری سینٹی گریڈ ریکارڈ کیا گیا۔ سرد ہواؤں کے باعث علاقے میں سردی کی شدت میں نمایاں اضافہ ہو گیا ہے۔
+پاکستان تحریک انصاف نے گنے پر عائد سیس اور وزن میں کٹوتیوں کے خلاف احتجاج کیا ہے۔ پی ٹی آئی نے شوگر ملز کی مبینہ ناانصافیوں پر تشویش کا اظہار کرتے ہوئے کسانوں کے حقوق اور مالی تحفظ کا مطالبہ کیا ہے۔
 
 First reported by Dawn
 
-#Balochistan #Kalat #Quetta #Weather #Pakistan
+#PTI #Sugarcane #FarmersProtest #Agriculture #Pakistan
 ```
 
-### Frank Ocean Returns With Surprise New Song After Years Away  [NORMAL]
-- Poster: فرینک اوشن نے کئی سال بعد نیا گانا جاری کر کے مداحوں کو حیران کر دیا / Frank Ocean surprises fans with first new song in years | category other
-- Alternative headline: Grammy Winner Frank Ocean Drops Surprise Track Featuring Taylor Russell
+### Helicopter crash kills four people in eastern Nepal, authorities confirm  [NORMAL]
+- Poster: نیپال میں ہیلی کاپٹر حادثہ، 4 افراد جاں بحق / Nepal chopper crash leaves four dead | category disaster
+- Alternative headline: Tragic chopper crash in Nepal leaves four passengers and crew dead
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696724-frank-ocean-returns-with-new-song-after-years-away-from-spotlight
-- Supporting coverage: Geo News
-- Keywords: Frank Ocean, new song, Taylor Russell, Instagram, music, comeback | hashtags: #FrankOcean #NewMusic #TaylorRussell #MusicNews
-- Scheduled: Mon 28 Dec, 02:14 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5
+- Supporting coverage: Al Jazeera, Dawn
+- Keywords: Nepal helicopter crash, chopper crash, aviation disaster, Nepal news, casualties | hashtags: #Nepal #HelicopterCrash #Aviation #NewsUpdate
+- Scheduled: Mon 28 Dec, 05:46 AM PKT
 - Caption:
 ```
-Grammy-winning singer Frank Ocean has surprised fans by releasing his first new song in nearly a decade, featuring actress Taylor Russell.
+A tragic helicopter crash in Nepal has claimed the lives of all four people on board, officials reported.
 
-Grammy-winning singer Frank Ocean dropped a surprise untitled track on Instagram after nearly a decade away from the spotlight. The acoustic track features an opening voicemail from actress Taylor Russell, alongside grainy footage of Ocean driving.
+A helicopter crash in Nepal has killed all four people on board, according to reports. The incident occurred in the country's eastern region, prompting immediate search and recovery operations by local police and aviation authorities.
 
-گریمی ایوارڈ یافتہ گلوکار فرینک اوشن نے تقریباً ایک دہائی کے بعد انسٹاگرام پر ایک نیا گانا جاری کر کے مداحوں کو حیران کر دیا۔ اس صوتی گانے کے آغاز میں اداکارہ ٹیلر رسل کی وائس میل شامل ہے۔
+نیپال کے مشرقی علاقے میں ہیلی کاپٹر گر کر تباہ ہو گیا جس کے نتیجے میں سوار تمام چار افراد جاں بحق ہو گئے۔ مقامی حکام اور پولیس نے جائے حادثہ پر امدادی کارروائیاں شروع کر دی ہیں۔
 
-First reported by Geo News
+Reported by Dawn and Al Jazeera
 
-#FrankOcean #NewMusic #TaylorRussell #MusicNews
+#Nepal #HelicopterCrash #Aviation #NewsUpdate
 ```
 
-### Frank Ocean Surprises Fans With First New Track in Years  [NORMAL]
-- Poster: فرینک اوشن کا برسوں بعد نیا گانا جاری، مداح حیران / Frank Ocean drops surprise new song after years | category other
-- Alternative headline: Singer Frank Ocean Shares Untitled Acoustic Song on Instagram
+### Editorial cartoon highlights daily social and political commentary for December 28  [NORMAL]
+- Poster: روزنامہ ڈان کا 28 دسمبر کا کارٹون / Editorial cartoon for December 28 | category other
+- Alternative headline: Daily cartoon edition provides sharp perspective on contemporary affairs
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/frank-ocean-surprises-fans-with-first-new-song-in-years
-- Supporting coverage: ARY News
-- Keywords: Frank Ocean, Instagram, new song, Taylor Russell, music, acoustic | hashtags: #FrankOcean #Instagram #NewSong #Music
-- Scheduled: Mon 28 Dec, 02:24 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5
+- Supporting coverage: Pakistan Today, Dawn, The Express Tribune
+- Keywords: editorial cartoon, Dawn cartoon, political satire, epaper, Lahore news | hashtags: #Cartoon #Dawn #Editorial #Satire
+- Scheduled: Mon 28 Dec, 05:56 AM PKT
 - Caption:
 ```
-Fans were taken aback as singer Frank Ocean posted a brand-new, untitled six-minute acoustic song on Instagram.
+Dawn has released its editorial cartoon for December 28, offering an illustrated take on ongoing social and political events.
 
-Frank Ocean surprised fans by releasing an untitled, six-minute acoustic track on Instagram. The song features a sparse arrangement of guitar and piano, and includes an opening voicemail from actress Taylor Russell apologizing for being late.
+The editorial section of Dawn published its daily cartoon for December 28, 2026. Editorial cartoons serve as visual commentary on national and international issues, capturing political and economic realities through satire.
 
-فرینک اوشن نے انسٹاگرام پر ایک نیا چھ منٹ کا گانا جاری کر کے مداحوں کو دنگ کر دیا۔ گانے میں گٹار اور پیانو کا استعمال کیا گیا ہے جبکہ اس کے آغاز میں اداکارہ ٹیلر رسل کی وائس میل بھی شامل ہے۔
+روزنامہ ڈان نے 28 دسمبر 2026 کے اخبار میں اپنا روایتی کارٹون شائع کیا ہے۔ اخباری کارٹون ملکی و بین الاقوامی حالات اور سیاسی مسائل پر طنزیہ اور بصری تبصرہ پیش کرتے ہیں۔
 
-First reported by ARY News
+First reported by Dawn
 
-#FrankOcean #Instagram #NewSong #Music
+#Cartoon #Dawn #Editorial #Satire
 ```
 
-### Motorway Closed Between Islamabad and Kot Momin Due to Dense Fog  [NORMAL]
-- Poster: شدید دھند کے باعث موٹروے اسلام آباد سے کوٹ مومن تک بند / Motorway shut between Islamabad and Kot Momin due to fog | category weather
-- Alternative headline: Dense Fog Forces Motorway Closure From Islamabad to Kot Momin
+### Bangladesh warns Sheikh Hasina of immediate arrest upon planned return  [NORMAL]
+- Poster: بنگلہ دیش کی شیخ حسینہ کو واپسی پر فوری گرفتاری کی تنبیہ / Bangladesh warns Hasina of immediate arrest | category world
+- Alternative headline: Hasina faces immediate detention if she returns, Bangladesh authorities warn
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20tWnJaN2JNdXdicjRtZ1RuZWhFdHVaT2ZiQUdrNmg0ZnBxU3Zrd2t2Ti1SbkxQQV81a3BzMWJaZXp5UktMOFduYjk4ek01MVNIbXliNTlWcElPc1lWX1d1aFpZdndqdFhPQ3BjbXpUQVQ4aDVMTlpkZWhKekNVTS1GeUM0bWx5VDFIa2lnNUx6aXpT?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Motorway closure, Islamabad, Kot Momin, dense fog, traffic, weather | hashtags: #Motorway #Fog #Islamabad #KotMomin #Weather
-- Scheduled: Mon 28 Dec, 02:34 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5
+- Supporting coverage: Pakistan Today, Dawn
+- Keywords: Sheikh Hasina, Bangladesh arrest, Hasina return, Dhaka politics, interim government | hashtags: #Bangladesh #SheikhHasina #Dhaka #WorldNews
+- Scheduled: Mon 28 Dec, 06:06 AM PKT
 - Caption:
 ```
-The motorway has been closed for traffic between Islamabad and Kot Momin due to dense fog reducing visibility.
+Authorities in Bangladesh have warned former Prime Minister Sheikh Hasina that she faces immediate arrest if she returns home.
 
-Authorities have shut down the motorway between Islamabad and Kot Momin as dense fog sweeps across the region, severely reducing visibility and posing risks to motorists.
+Bangladesh authorities have issued a stark warning to former prime minister Sheikh Hasina, stating she will be arrested immediately upon arrival. Hasina, who has indicated plans to return, faces multiple legal charges following her government's collapse earlier this year.
 
-شدید دھند اور حد نگاہ کم ہونے کے باعث اسلام آباد اور کوٹ مومن کے درمیان موٹروے کو ٹریفک کے لیے بند کر دیا گیا ہے۔
+بنگلہ دیشی حکام نے سابق وزیر اعظم شیخ حسینہ واجد کو خبردار کیا ہے کہ وطن واپسی پر انہیں فوری گرفتار کیا جائے گا۔ حکومت گرنے کے بعد ملک سے باہر موجود حسینہ واجد پر متعدد مقدمات درج ہیں۔
 
-First reported by samaa tv
+Reported by Dawn; also reported by Pakistan Today
 
-#Motorway #Fog #Islamabad #KotMomin #Weather
+#Bangladesh #SheikhHasina #Dhaka #WorldNews
 ```
 
-### Emma Watson Faces Fan Backlash After New Hermione's Revelation  [NORMAL]
-- Poster: نئی ہرمنی کے بیان کے بعد ایما واٹسن کو مداحوں کی تنقید کا سامنا / Emma Watson faces backlash after new Hermione comments | category other
-- Alternative headline: Harry Potter Fans Criticize Emma Watson Over New Hermione Comments
+### US lawmakers warn Trump against unauthorized military strike on Cuba  [NORMAL]
+- Poster: ٹرمپ کی کیوبا پر ممکنہ حملے کیخلاف امریکی ارکانِ پارلیمنٹ کا انتباہ / US lawmakers warn Trump against attacking Cuba | category us_politics
+- Alternative headline: Democrats and Republicans voice alarm over potential Trump action against Cuba
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEx6c09PNW1ka1RCTFpVajQ5V0JMNVdnRWh4WWRUMlZYdGJmMGRGQ0R6eDhfWXJ3UGNXa3dzMUZ0VHZ1bjNJdEowRTZvZmhfaWNacWFPV1BVVnY2M0lnN3F4dlAwZEp0b1lNZXozMUw2RFREdWNLUi1PV09MZE1PdERCbDBMbWpQNXQtN1V0ZVdYLV9sMDYzSlg5bWtGS2ZYeWc?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Emma Watson, Hermione, HBO, Harry Potter, fan backlash, actress | hashtags: #EmmaWatson #Hermione #HBOMax #HarryPotter #Backlash
-- Scheduled: Mon 28 Dec, 02:44 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/us-democrats-some-republicans-warn-against-trump-attack-on-cuba
+- Supporting coverage: ARY News, Dunya News
+- Keywords: Trump Cuba strike, US warship Cuba, Congressional approval, Marco Rubio, Caribbean drills | hashtags: #USPolitics #Trump #Cuba #WarPowers #WorldNews
+- Scheduled: Mon 28 Dec, 06:16 AM PKT
 - Caption:
 ```
-Emma Watson is facing backlash from Harry Potter fans after HBO's new Hermione actress revealed they have never spoken.
+US lawmakers have voiced sharp alarm over potential military action against Cuba, warning an attack without Congress would be illegal.
 
-Emma Watson faces criticism from Harry Potter fans after the newly cast actress for HBO's adaptation of Hermione revealed that the two have never spoken to each other.
+Democratic and Republican lawmakers have warned President Donald Trump against launching military action against Cuba. The alarms followed the presence of a US Navy warship near the Cuban coast and military drills, with lawmakers emphasizing that unapproved strikes would be unconstitutional.
 
-ایچ بی او کی نئی ہیری پوٹر سیریز میں ہرمنی کا کردار ادا کرنے والی اداکارہ کے انکشاف کے بعد کہ دونوں نے کبھی بات نہیں کی، ایما واٹسن کو مداحوں کی سخت تنقید کا سامنا ہے۔
+امریکی ڈیموکریٹس اور ریپبلکن اراکین نے صدر ڈونلڈ ٹرمپ کو کیوبا کے خلاف ممکنہ فوجی کارروائی سے خبردار کیا ہے۔ اراکین کا کہنا ہے کہ کانگریس کی منظوری کے بغیر حملہ غیر قانونی ہوگا اور نیا بحران جنم لے سکتا ہے۔
 
-First reported by ARYnews.tv
+Reported by ARY News via Reuters
 
-#EmmaWatson #Hermione #HBOMax #HarryPotter #Backlash
+#USPolitics #Trump #Cuba #WarPowers #WorldNews
 ```
 
-- Indian outlets blocked this run: 1 items
+### Sindh boasts stronger local government system than other provinces, claims Sharjeel  [NORMAL]
+- Poster: سندھ کا بلدیاتی نظام دیگر صوبوں سے مضبوط تر ہے، شرجیل میمن / Sindh local government system stronger than others: Sharjeel | category politics
+- Alternative headline: Sharjeel Memon defends Sindh local body system as superior across Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5
+- Supporting coverage: Dawn
+- Keywords: Sharjeel Memon, Sindh local government, LG system, Sindh politics, PPP governance | hashtags: #Sindh #SharjeelMemon #LocalGovernment #PakistanPolitics
+- Scheduled: Mon 28 Dec, 06:26 AM PKT
+- Caption:
+```
+Sindh Senior Minister Sharjeel Inam Memon claimed that Sindh maintains a far stronger local government system than any other province.
+
+Sindh Senior Minister Sharjeel Inam Memon asserted that Sindh possesses a much stronger and more empowered local government setup compared to other provinces. He defended the provincial administration's governance framework against political critics questioning municipal authority.
+
+صوبائی وزیر شرجیل انعام میمن نے دعویٰ کیا ہے کہ سندھ کا بلدیاتی نظام دیگر تمام صوبوں کے مقابلے میں زیادہ مضبوط اور بااختیار ہے۔ انہوں نے صوبائی حکومت کے اقدامات کا دفاع کرتے ہوئے ناقدین کے الزامات کو مسترد کیا۔
+
+First reported by Dawn
+
+#Sindh #SharjeelMemon #LocalGovernment #PakistanPolitics
+```
+
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -359,25 +356,23 @@ First reported by ARYnews.tv
 - [queued] promo | [YouTube] UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS | Sun 27 Dec, 09:30 PM PKT
 - [published] normal | President Zardari vows Karachi cannot be separated from Sindh | Sun 27 Dec, 09:30 PM PKT
 - [published] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
-- [queued] normal | President Zardari opposes separate Karachi province demand | Sun 27 Dec, 09:50 PM PKT
-- [queued] normal | Commission proposes reforms to fix power distribution issues | Sun 27 Dec, 10:00 PM PKT
-- [queued] normal | Iran vows to continue nuclear activities stronger than before | Sun 27 Dec, 10:10 PM PKT
-- [queued] normal | Iran increases military budget allocation amid financial strain | Sun 27 Dec, 10:20 PM PKT
 - [queued] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
-- [queued] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
+- [published] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
 - [queued] normal | Kalat Records -12°C and Quetta -5°C as Severe Cold Wave Grips Balochis | Mon 28 Dec, 02:04 AM PKT
 - [queued] normal | Frank Ocean Returns With Surprise New Song After Years Away | Mon 28 Dec, 02:14 AM PKT
 - [queued] normal | Frank Ocean Surprises Fans With First New Track in Years | Mon 28 Dec, 02:24 AM PKT
 - [queued] normal | Motorway Closed Between Islamabad and Kot Momin Due to Dense Fog | Mon 28 Dec, 02:34 AM PKT
 - [queued] normal | Emma Watson Faces Fan Backlash After New Hermione's Revelation | Mon 28 Dec, 02:44 AM PKT
+- [queued] normal | PTI protests sugarcane cess and weight deductions hurting local farmer | Mon 28 Dec, 05:36 AM PKT
+- [queued] normal | Helicopter crash kills four people in eastern Nepal, authorities confi | Mon 28 Dec, 05:46 AM PKT
+- [queued] normal | Editorial cartoon highlights daily social and political commentary for | Mon 28 Dec, 05:56 AM PKT
+- [queued] normal | Bangladesh warns Sheikh Hasina of immediate arrest upon planned return | Mon 28 Dec, 06:06 AM PKT
+- [queued] normal | US lawmakers warn Trump against unauthorized military strike on Cuba | Mon 28 Dec, 06:16 AM PKT
+- [queued] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan needs urgent fixes for Test cricket woes'.
+- Published 'Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 6508 | output tokens: 3585
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 1 | prompt tokens: 7061 | output tokens: 3443
+- Errors: 0

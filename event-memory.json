@@ -332186,7 +332186,1187 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1a6676652dfe486f1989426f",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T17:59:10+00:00",
+      "last_update": "2026-12-27T23:42:19+00:00",
+      "event": "Chopper crash kills four in Nepal",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chopper",
+        "crash",
+        "dawn",
+        "four",
+        "kills",
+        "nepal"
+      ],
+      "source_excerpt": "Chopper crash kills four in Nepal Dawn",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+          "published_at": "2026-12-27T17:59:10+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5",
+          "published_at": "2026-12-27T23:42:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNGlSWEdSeW9WVG0xTkltYklrUEtsY0Z1RDhlMUxaZGpCU1JRcThucEgzS3hSak5NR2dpc01oVThyT1Q0RVJlakp0dDRNNE5RMmk3N1d5bGYxMzZJV1RFS0JEQWNHU3ctaGZUMzBabXJPZExUdlE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "063099b7c02a9fa20078bc16",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T21:31:57+00:00",
+      "last_update": "2026-12-28T00:31:02+00:00",
+      "event": "Cartoon: 28 December, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "cartoon",
+        "dawn",
+        "december"
+      ],
+      "source_excerpt": "Cartoon: 28 December, 2026 Dawn",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2UEt5WEJabFNWYmlTVnVidTlCM3dWZ1p0WG1NRC0yOVhlOXNOZkR1SFhOVUhsaTdZWm9xTkxwdDZzYk85RUhEc0JBNTZvMVdYdldoNHVBQWRlVEFHbkhKSTF2bGRVOWFSR1ZPNk9aVGpESXBv?oc=5",
+          "published_at": "2026-12-27T21:31:57+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5",
+          "published_at": "2026-12-27T23:04:50+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW5wZHJaYk1SR0p3TG1HcDdsQUZqcWprVVlLV3dzMDlESDI1ZjBOdDBNRG1RQmlXYlFRVXlGVXlKWjNiWm02NEpXdE5zYmhoQ3B1ZUlERi1fUUhOZkJ1ZTJ6VkNCcENaS0kxTjZXZ09qTzluQUdTUXdVcWwxQTFDQW5lNTZfcjNBRXA5N3g3bmJtUDFseDljdnF4Rld2Z1BkM0h0S096dDBaaHhNbnZB?oc=5",
+          "published_at": "2026-12-28T00:31:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3d05PR25sZ2dudkc5aDB3aks5d0ppRnNLWWpua2pPYzNKa3RkMm5LR2dWZDgxaEN0VG9tdy1EWllzNkRkVC1KMkdiOE9rcVY4MFRSQWRpaUJtZjZMRmpXVkk5V2hWZ2ZseWc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a0bae6ffb4fd0f857191a249",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T18:31:54+00:00",
+      "last_update": "2026-12-27T23:42:19+00:00",
+      "event": "Bangladesh warns Hasina of immediate arrest on return",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "bangladesh",
+        "dawn",
+        "hasina",
+        "immediate",
+        "return",
+        "warns"
+      ],
+      "source_excerpt": "Bangladesh warns Hasina of immediate arrest on return Dawn",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmxOTWlNa1ZmQ1NSSk9VQktzU2lKNkRnVk4tZEJxTjRVNFEyWURVQTJRc0pzc0d1NnVZTTRVQ0dZYnV5WEpZc1paWlo2c0FYZVdqcl9XQ1FJNm1zRHVZTnMtazFLZjdwUkx6dUhRUnlZekYwQUo2cElwMFRXQkZVTkd0cWVpampFcDRZZG9vM3I1aWVhT3hYSExEdFFrQ1VZQmpPZEMtRmpnMHVBTW9qeElEaEwwRHdqQ3c?oc=5",
+          "published_at": "2026-12-27T18:31:54+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5",
+          "published_at": "2026-12-27T23:42:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2wxZFVfSjRRS0Fqd0F1dU05ZEJ1bjhxLXZXeUtsWmJYV3NzRTlBb0ZnWUJ4U1F0NC15dG81Z2JQVUd1R2Nia2VFaHdudXZYOUtpd1ZEbzAzb0c5VUluSHlsanRDbTNiN3d3Wjg0eFc5NHY2WjBTMjlHODZqTEhiMjN3UjRORmFQMEFCc0lZZG4?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fa462b56a8ac42ba630cacd4",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:18+00:00",
+      "last_update": "2026-12-27T23:43:18+00:00",
+      "event": "Sindh has ‘stronger’ LG system than other provinces, says Sharjeel",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "has",
+        "other",
+        "provinces",
+        "says",
+        "sharjeel",
+        "sindh",
+        "stronger",
+        "system",
+        "than"
+      ],
+      "source_excerpt": "Sindh has ‘stronger’ LG system than other provinces, says Sharjeel Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5",
+          "published_at": "2026-12-27T23:43:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2twdXQ4Y1FaZ1F3LXBYT2I3R25GMEJUeTZ3Vm1qYlJpb1BsbV9iRGlsRnVNOW5Wanh4Uk51T1dvN0dqamRHMnFYMkU4NHh3ZE1kTVFVUU1Edk8tUTlMcTlZYWJxWllKdGw2OVlLWXI3TDBJSkJPblRMRG5SeTY0X2E2TW8wMGd2NWRGMVVvVWtLaTlSb04zdjgxemkzdw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "87921e619c6fbe3448fee5e5",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:29+00:00",
+      "last_update": "2026-12-27T23:43:29+00:00",
+      "event": "Khyber admin deports 21 undocumented Afghans",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admin",
+        "afghans",
+        "dawn",
+        "deports",
+        "khyber",
+        "undocumented"
+      ],
+      "source_excerpt": "Khyber admin deports 21 undocumented Afghans Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTJKZjVMM1JlYkRkR2FMbG1sZUtJd2NxUEptTDBhVlBMMTNhbXpHaEpyZW9xWnFMMDZFRXBxTXJvODJJZDFYUGlfM0Z0ZElBRTgzb3pXMGFUWHU3bVluMFZJQXoxbk1rd3ZyVktaSTVHMFFBTnFPQjhoWGJmN3RGQlFnRjA?oc=5",
+          "published_at": "2026-12-27T23:43:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTJKZjVMM1JlYkRkR2FMbG1sZUtJd2NxUEptTDBhVlBMMTNhbXpHaEpyZW9xWnFMMDZFRXBxTXJvODJJZDFYUGlfM0Z0ZElBRTgzb3pXMGFUWHU3bVluMFZJQXoxbk1rd3ZyVktaSTVHMFFBTnFPQjhoWGJmN3RGQlFnRjA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4931355ec8cd25ca0ae6d3ca",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-27T23:41:58+00:00",
+      "event": "PTI protests sugarcane cess, weight deductions",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cess",
+        "dawn",
+        "deductions",
+        "protests",
+        "pti",
+        "sugarcane",
+        "weight"
+      ],
+      "source_excerpt": "PTI protests sugarcane cess, weight deductions Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd195eUprZHlqNXUxWGlEVVpLY184YzVTUHRCMmV5RnJncG5idDc1eU16Z1gtY2Y3dlZpdFZTMDNORVcwNFB1V2ZFeWxjS2k4YVNWbEVsZXZRZ3lYVUltWWZnazVPbGtkTEZTOU1rd1VDT3FkS24wX0RJXzkzMXEwaGlTLWJqQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e7eee27c1780f03116959e6",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:58+00:00",
+      "last_update": "2026-12-27T23:41:58+00:00",
+      "event": "Cold wave disrupts life in Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "cold",
+        "dawn",
+        "disrupts",
+        "life",
+        "wave"
+      ],
+      "source_excerpt": "Cold wave disrupts life in Balochistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uZHNQX2NrajJ4MGstYzFyVWJReW15MFdTNms0WE5vemtBWEVYMWZLSURDb0p5Uk1QRDNUYnZaY01oSHRQeDVVZzh1ZkZCWDlEV2dBdWJLcVpsc0hDRXJrSzVQMWhlV21LRXpCSmMtRGc2M1YtcEFZWTdRa2c?oc=5",
+          "published_at": "2026-12-27T23:41:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uZHNQX2NrajJ4MGstYzFyVWJReW15MFdTNms0WE5vemtBWEVYMWZLSURDb0p5Uk1QRDNUYnZaY01oSHRQeDVVZzh1ZkZCWDlEV2dBdWJLcVpsc0hDRXJrSzVQMWhlV21LRXpCSmMtRGc2M1YtcEFZWTdRa2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1bcae914966b246e0a387a68",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "US squeeze on Iran puts Pakistan in a bind",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bind",
+        "dawn",
+        "iran",
+        "pakistan",
+        "puts",
+        "squeeze"
+      ],
+      "source_excerpt": "US squeeze on Iran puts Pakistan in a bind Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk0xZUluOHlOY0FBQ2dOWVBVeW5RVHQ2RHZJd3NzaVVrUVQzaXhyRGJJR0JDM0JlblhKOUcySXJqY1ZXcTIzalN2aWNvSG5NNjJNeFlvM2JJY1VoeUxkQnZFUzNxZmZmVFMzRWVmcnlsYnRmazZzM3Q2SnNsaFhXMzdR?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk0xZUluOHlOY0FBQ2dOWVBVeW5RVHQ2RHZJd3NzaVVrUVQzaXhyRGJJR0JDM0JlblhKOUcySXJqY1ZXcTIzalN2aWNvSG5NNjJNeFlvM2JJY1VoeUxkQnZFUzNxZmZmVFMzRWVmcnlsYnRmazZzM3Q2SnNsaFhXMzdR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8dc78d1a89d85d1600d2c48e",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Strong reserves, weak exports: Pakistan’s paradox in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dawn",
+        "exports",
+        "pakistan",
+        "paradox",
+        "reserves",
+        "strong",
+        "weak"
+      ],
+      "source_excerpt": "Strong reserves, weak exports: Pakistan’s paradox in 2026 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHJoNEtuRHhyVW44dFZ3UU96Vjl2YnZBTXNSQnJhcExHY0ppblBUTnQ1ZGU2NmxJclBVUE1sa1VMWDdJMzA4Zk9HN0YyOG9BUHY2c3B2ZXR4b3lvYkEwbGZxaHMtSjhoSTNiLWdfdkYtZFhCczA1X2lnTjgtX2xja0NaMkR2OENHRFpsTW4zSVoyZw?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHJoNEtuRHhyVW44dFZ3UU96Vjl2YnZBTXNSQnJhcExHY0ppblBUTnQ1ZGU2NmxJclBVUE1sa1VMWDdJMzA4Zk9HN0YyOG9BUHY2c3B2ZXR4b3lvYkEwbGZxaHMtSjhoSTNiLWdfdkYtZFhCczA1X2lnTjgtX2xja0NaMkR2OENHRFpsTW4zSVoyZw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4923ea75637eb5df72bc252a",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Pakistan’s $18bn textile gamble",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "18bn",
+        "dawn",
+        "gamble",
+        "pakistan",
+        "textile"
+      ],
+      "source_excerpt": "Pakistan’s $18bn textile gamble Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScDhyQ0RVUDV1T3UxT0NPU251cU1mb3JDWmxmTjVVemZTcUhTOUk3MmpIdlA2dFRxTXI2NkNwaU8tTVBQYUFOOWt4Mlk0bDhJQUxxMWdxRWNySnR5V2F4MHpKejVlZkE5b04yeUs3TDk?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScDhyQ0RVUDV1T3UxT0NPU251cU1mb3JDWmxmTjVVemZTcUhTOUk3MmpIdlA2dFRxTXI2NkNwaU8tTVBQYUFOOWt4Mlk0bDhJQUxxMWdxRWNySnR5V2F4MHpKejVlZkE5b04yeUs3TDk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b13d853d9994b72d972e7b9f",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:12:52+00:00",
+      "last_update": "2026-12-27T23:12:52+00:00",
+      "event": "Pakistan proposes direct maritime service to Malé",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "direct",
+        "express",
+        "mal",
+        "maritime",
+        "pakistan",
+        "proposes",
+        "service",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan proposes direct maritime service to Malé The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGVSdkswYk9obXE3QVY4TXBic0Q1cjZtam9pQ1BjTy01YzlfWkYxRVBHUThRQ2pzVDNyMWdWT0RaTUMzV3ZSSlR1RjQwLTMzbmVQQ2lGV0VjenZJRkJjdUlMZDRKVXdVRXdseXM0S3ZpYkdwT2xTcmc5TFF0bXpxR1NhWTNXRG5GclhOY3A5QdIBlwFBVV95cUxNc2pVVmsyemtaQkdxUm1RaGdtYzZUcWZZRk1WQzRBY1NvNHFyZkRfaElRQ0JKUXRoaFR1WmlKNlNRM2NaYk1fVHFqdE5TclNLRVptMzdYRXV0bXJFMENUcUxyWFNLdEJnV29jUUVzR3NQZDVta1hCMTc1MU15VjR5dnZYaVFIYkdYdFZtY293d0c2dlVBODlz?oc=5",
+          "published_at": "2026-12-27T23:12:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGVSdkswYk9obXE3QVY4TXBic0Q1cjZtam9pQ1BjTy01YzlfWkYxRVBHUThRQ2pzVDNyMWdWT0RaTUMzV3ZSSlR1RjQwLTMzbmVQQ2lGV0VjenZJRkJjdUlMZDRKVXdVRXdseXM0S3ZpYkdwT2xTcmc5TFF0bXpxR1NhWTNXRG5GclhOY3A5QdIBlwFBVV95cUxNc2pVVmsyemtaQkdxUm1RaGdtYzZUcWZZRk1WQzRBY1NvNHFyZkRfaElRQ0JKUXRoaFR1WmlKNlNRM2NaYk1fVHFqdE5TclNLRVptMzdYRXV0bXJFMENUcUxyWFNLdEJnV29jUUVzR3NQZDVta1hCMTc1MU15VjR5dnZYaVFIYkdYdFZtY293d0c2dlVBODlz?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6605525d2f58ce6af1b0824d",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:36:02+00:00",
+      "last_update": "2026-12-27T23:36:02+00:00",
+      "event": "Naqvi meets Shehbaz amid provinces rift",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "express",
+        "meets",
+        "naqvi",
+        "provinces",
+        "rift",
+        "shehbaz",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Naqvi meets Shehbaz amid provinces rift The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT1haSEtPSmQzWDdOUzZIc0Y1MXl5eEdZR2R1cm5aVjh1YThRYzd3WDhLcHROcHYyMndaQmM0bnZxaG9MRTI2NnpYTDhpOVFLSGl0Wnlid2pEMlBMVFdiRnJ3Z2Y2djhNRzhmdFJ2QmxWeFktbTV3cWpNX2l6OWNRMEJ30gGKAUFVX3lxTE5NdTlrWmxPSnhmTUUtbzJpNjRndElLYk1pUlNtLTFPMk9KVWdFaFU3Y0F6eUs1a2Z0OGpWR2NjMExEVG5uTmVTNnd3bWJqcXZKVHp6NFJCMXZRTXhLSER2MkJDaVQxZ0NsWHp5WVNHRHYtVTZxNmx2R3k2V0ZuUTBkYkFGUVBOcDY3Zw?oc=5",
+          "published_at": "2026-12-27T23:36:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT1haSEtPSmQzWDdOUzZIc0Y1MXl5eEdZR2R1cm5aVjh1YThRYzd3WDhLcHROcHYyMndaQmM0bnZxaG9MRTI2NnpYTDhpOVFLSGl0Wnlid2pEMlBMVFdiRnJ3Z2Y2djhNRzhmdFJ2QmxWeFktbTV3cWpNX2l6OWNRMEJ30gGKAUFVX3lxTE5NdTlrWmxPSnhmTUUtbzJpNjRndElLYk1pUlNtLTFPMk9KVWdFaFU3Y0F6eUs1a2Z0OGpWR2NjMExEVG5uTmVTNnd3bWJqcXZKVHp6NFJCMXZRTXhLSER2MkJDaVQxZ0NsWHp5WVNHRHYtVTZxNmx2R3k2V0ZuUTBkYkFGUVBOcDY3Zw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4150555d6a1c5143078a89a7",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T22:18:32+00:00",
+      "last_update": "2026-12-27T22:18:32+00:00",
+      "event": "Eight Pakistani sailors return home, two still missing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "eight",
+        "express",
+        "home",
+        "missing",
+        "pakistani",
+        "return",
+        "sailors",
+        "still",
+        "the",
+        "tribune",
+        "two"
+      ],
+      "source_excerpt": "Eight Pakistani sailors return home, two still missing The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX01uN3lmY3NxR3RzRDJGRGZ0VHBIa0dZMm1zUXhNVjA1OHFSWEFZZ0Z5RkYzLWpXX1RWODNQNklWdm5xYnI1Q3pnUnQ3TU4zODRmVEVNeXpNRC1JVWpDMGhaU1V6MDVYWmJLNnBBZmdLYXFBQkxlck5NWmp1Yy1sOUdRLUNHSXVtd2g1azhqVmxMWFds0gGcAUFVX3lxTE5kei01RHJ2eGVkbFNWUXJ0RDdCRUlqU25Ja0ViZDRyTXBmYWExUk5oT0w3VTJaaWJHODlBd3FyMUtnWTVSeVlxdkQ3WUF1WHpsazdwOV9Wd3NNNnoxbmNycllqWTB2QXEya3ZKYW1CS1BiVV92WENLUEI2TnIxRHRjS3RQVTMwNkNra3ZpaXFwVlpzVnAtZHFuMXZlZg?oc=5",
+          "published_at": "2026-12-27T22:18:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX01uN3lmY3NxR3RzRDJGRGZ0VHBIa0dZMm1zUXhNVjA1OHFSWEFZZ0Z5RkYzLWpXX1RWODNQNklWdm5xYnI1Q3pnUnQ3TU4zODRmVEVNeXpNRC1JVWpDMGhaU1V6MDVYWmJLNnBBZmdLYXFBQkxlck5NWmp1Yy1sOUdRLUNHSXVtd2g1azhqVmxMWFds0gGcAUFVX3lxTE5kei01RHJ2eGVkbFNWUXJ0RDdCRUlqU25Ja0ViZDRyTXBmYWExUk5oT0w3VTJaaWJHODlBd3FyMUtnWTVSeVlxdkQ3WUF1WHpsazdwOV9Wd3NNNnoxbmNycllqWTB2QXEya3ZKYW1CS1BiVV92WENLUEI2TnIxRHRjS3RQVTMwNkNra3ZpaXFwVlpzVnAtZHFuMXZlZg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "db146c264bf843c268059a33",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T22:41:00+00:00",
+      "last_update": "2026-12-27T22:41:00+00:00",
+      "event": "Ariana Grande gives sneak peek into her romantic life with Ricky Alvarez",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alvarez",
+        "ariana",
+        "geo",
+        "gives",
+        "grande",
+        "her",
+        "into",
+        "life",
+        "news",
+        "peek",
+        "ricky",
+        "romantic",
+        "sneak",
+        "with"
+      ],
+      "source_excerpt": "Ariana Grande gives sneak peek into her romantic life with Ricky Alvarez Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0gzZkxJT0JiRFBIX1pqZmQ5WW9hLWZGM1gtTE1TM0NkV3IzVGVvVmp3TXhWTGlVN3BpZlhMVnlCV2x6SFYwS0JneFhOdmZETWdHQzYtRFpISkZyQmJMZkdKVnVpWVdOZXBEMEI4Y1B5dFpoNmxQanhjdmgwV0d2SVk1eWZDUlg5Vl9wWjlsaFNRQjVDbnpNWHJBclhUOGIzRGRaMGpQSUc?oc=5",
+          "published_at": "2026-12-27T22:41:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696736-ariana-grande-gives-sneak-peek-into-her-romantic-life-with-ricky-alvarez",
+          "published_at": "2026-12-27T22:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0gzZkxJT0JiRFBIX1pqZmQ5WW9hLWZGM1gtTE1TM0NkV3IzVGVvVmp3TXhWTGlVN3BpZlhMVnlCV2x6SFYwS0JneFhOdmZETWdHQzYtRFpISkZyQmJMZkdKVnVpWVdOZXBEMEI4Y1B5dFpoNmxQanhjdmgwV0d2SVk1eWZDUlg5Vl9wWjlsaFNRQjVDbnpNWHJBclhUOGIzRGRaMGpQSUc?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e014f179fe4c5052bbac5c94",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:37+00:00",
+      "last_update": "2026-12-27T23:41:37+00:00",
+      "event": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Pilgrims saved",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1976",
+        "ago",
+        "dawn",
+        "fifty",
+        "from",
+        "pages",
+        "past",
+        "pilgrims",
+        "saved",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1976: Fifty Years Ago: Pilgrims saved Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2U4bnNoa01FN2lSbi1xQjQtX2dJWE1JMm1mUG5DRVRFMkhQY2RHRGdiR1pyUGRJdWc4eFI3OUhQZy12eS1OUjJ2cVNNREcyWUVJa2Y4Vk1UWGdqeEhtSjBjNjRzM3pLaEdhMWhCTE1HNG81YkdxLS1DMGJCR2xRNFJKaWgyZjh2cGIzejlNeV9hRm9BV2JFNmYtR1dBQQ?oc=5",
+          "published_at": "2026-12-27T23:41:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2U4bnNoa01FN2lSbi1xQjQtX2dJWE1JMm1mUG5DRVRFMkhQY2RHRGdiR1pyUGRJdWc4eFI3OUhQZy12eS1OUjJ2cVNNREcyWUVJa2Y4Vk1UWGdqeEhtSjBjNjRzM3pLaEdhMWhCTE1HNG81YkdxLS1DMGJCR2xRNFJKaWgyZjh2cGIzejlNeV9hRm9BV2JFNmYtR1dBQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f9834014f749f840b8e949ea",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:37+00:00",
+      "last_update": "2026-12-27T23:41:37+00:00",
+      "event": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: Steps against inflation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "1951",
+        "against",
+        "ago",
+        "dawn",
+        "five",
+        "from",
+        "inflation",
+        "pages",
+        "past",
+        "seventy",
+        "steps",
+        "the",
+        "years"
+      ],
+      "source_excerpt": "From The Past Pages Of Dawn: 1951: Seventy-five years ago: Steps against inflation Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVTRoczVpdkEyaDFrc2Q2S3VBR2ZBM1JXZ2JuMFYyakJsMGRmbVZKYWV5d3B3QzFvUWFkWFhHMHI0dlMxSUZ4bUlKY2pFNW1zY3Fud2tiWVc0VklLZ3ZRRlpBalJYbzBISWVhVElRVld3Z0VFRkJ2b0M0QkxDTFpaMzktUlZqcC1vOVJ5UXFQUVV0UnN0Tk9EbnZGWmVzQTJrT21OWHllSE1ZcGluY2NaUXM0cw?oc=5",
+          "published_at": "2026-12-27T23:41:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVTRoczVpdkEyaDFrc2Q2S3VBR2ZBM1JXZ2JuMFYyakJsMGRmbVZKYWV5d3B3QzFvUWFkWFhHMHI0dlMxSUZ4bUlKY2pFNW1zY3Fud2tiWVc0VklLZ3ZRRlpBalJYbzBISWVhVElRVld3Z0VFRkJ2b0M0QkxDTFpaMzktUlZqcC1vOVJ5UXFQUVV0UnN0Tk9EbnZGWmVzQTJrT21OWHllSE1ZcGluY2NaUXM0cw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "18749981c0796cd3b7792aa1",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Fortunes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fortunes"
+      ],
+      "source_excerpt": "Fortunes Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4TmptUzVVckhkZVNfSDdMRTA3WUdpNWlqQzNZZVREZTZuUXNWVkc0MWpUR3g5a0ZtUjJyamY0M0lVLTZ4emVPdzJ4S3FNVjNNU3RkQQ?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4TmptUzVVckhkZVNfSDdMRTA3WUdpNWlqQzNZZVREZTZuUXNWVkc0MWpUR3g5a0ZtUjJyamY0M0lVLTZ4emVPdzJ4S3FNVjNNU3RkQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9ae1a22779e9bc56ac51e8ec",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:28+00:00",
+      "last_update": "2026-12-27T23:43:28+00:00",
+      "event": "Growers face losses as Dera sugar mills remain closed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "closed",
+        "dawn",
+        "dera",
+        "face",
+        "growers",
+        "losses",
+        "mills",
+        "remain",
+        "sugar"
+      ],
+      "source_excerpt": "Growers face losses as Dera sugar mills remain closed Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbU4yMW9fUnBUN3BIOWZRVjFic2liLTVFTU9RanZrc0E5aEVHS1FfNy1ZVjVpdHp1ekFUTFBUTlpVcGhHeTFNVXF2SlFNN193MlRRZFdYQ2lLSWNwZjliX1lUT2o4d1VDT2hkLU1LMnZ1NXpWY1J4TDQyUWVSeWgxcjN0OHg4RjNzWEtMQkxCMVI?oc=5",
+          "published_at": "2026-12-27T23:43:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbU4yMW9fUnBUN3BIOWZRVjFic2liLTVFTU9RanZrc0E5aEVHS1FfNy1ZVjVpdHp1ekFUTFBUTlpVcGhHeTFNVXF2SlFNN193MlRRZFdYQ2lLSWNwZjliX1lUT2o4d1VDT2hkLU1LMnZ1NXpWY1J4TDQyUWVSeWgxcjN0OHg4RjNzWEtMQkxCMVI?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "112e868bf12a7db76f0ad45f",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:28+00:00",
+      "last_update": "2026-12-27T23:43:28+00:00",
+      "event": "Bajaur residents demand increase in subsidised wheat flour quota",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bajaur",
+        "dawn",
+        "demand",
+        "flour",
+        "increase",
+        "quota",
+        "residents",
+        "subsidised",
+        "wheat"
+      ],
+      "source_excerpt": "Bajaur residents demand increase in subsidised wheat flour quota Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkhOYWxIR3VqUzRtd3cxTU5hMktYdC02VE0yWkt3MF9zVUhwaVJ1cjU0RE1iX1huVHBBQlJNYVNGTHNXNzNkdWZVXzBSR0ZjTmR5azlDSlFIVEJkWUtJQ2FxZ1YzalhILWJ4amJ1ajlteDBqWmxGMTNLVHQ4c2RBWlNuX1ZybGVkMkdqanVjM2JXaC10WWt5RkljY1hiMjQ?oc=5",
+          "published_at": "2026-12-27T23:43:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkhOYWxIR3VqUzRtd3cxTU5hMktYdC02VE0yWkt3MF9zVUhwaVJ1cjU0RE1iX1huVHBBQlJNYVNGTHNXNzNkdWZVXzBSR0ZjTmR5azlDSlFIVEJkWUtJQ2FxZ1YzalhILWJ4amJ1ajlteDBqWmxGMTNLVHQ4c2RBWlNuX1ZybGVkMkdqanVjM2JXaC10WWt5RkljY1hiMjQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b24c5b41bd158ac7144baae",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Fine",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fine"
+      ],
+      "source_excerpt": "Fine Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQnlXX1RFTUpfcXc1WlctbEtrNzZ4T2tiTUx5M0lpWVdJd2VDMVlidnBNLXFqRC1LbEJsS1JDT0w5QUxCdkQyTTNFLXgtYlk?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQnlXX1RFTUpfcXc1WlctbEtrNzZ4T2tiTUx5M0lpWVdJd2VDMVlidnBNLXFqRC1LbEJsS1JDT0w5QUxCdkQyTTNFLXgtYlk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "82a6120d4d02a5478d27f120",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Settlement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "settlement"
+      ],
+      "source_excerpt": "Settlement Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hWmpmLVhEN0FobVNqb0dMVkxfUmRlTkxoUHNsR3AwTFJzZmRQMGhrT2ZwTzEwcHR5Y3FuR3BlcWF1R2RZbzJZbFBNancyR3dwUDdvc01jTQ?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hWmpmLVhEN0FobVNqb0dMVkxfUmRlTkxoUHNsR3AwTFJzZmRQMGhrT2ZwTzEwcHR5Y3FuR3BlcWF1R2RZbzJZbFBNancyR3dwUDdvc01jTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "72bad62341e39b5cb02d94fa",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:28+00:00",
+      "last_update": "2026-12-27T23:43:28+00:00",
+      "event": "JI protests rising flour prices, power outages",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "flour",
+        "outages",
+        "power",
+        "prices",
+        "protests",
+        "rising"
+      ],
+      "source_excerpt": "JI protests rising flour prices, power outages Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSngtWVhNbmxuZzZzMnUzaGtlVXVBSi1uWmVnN25ZbVd1cmotUDQxS2VRZTNYeU0zb3JDcGZOSzlWMUFtVkZoZVZvU18zbkIzZ3llZ2xTcFRFbHlJREVNUDBrRWU2b3pseVpZUVNOTFRwOXhybmFlb3ppTlYtZ2lVZi1sMy04UQ?oc=5",
+          "published_at": "2026-12-27T23:43:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSngtWVhNbmxuZzZzMnUzaGtlVXVBSi1uWmVnN25ZbVd1cmotUDQxS2VRZTNYeU0zb3JDcGZOSzlWMUFtVkZoZVZvU18zbkIzZ3llZ2xTcFRFbHlJREVNUDBrRWU2b3pseVpZUVNOTFRwOXhybmFlb3ppTlYtZ2lVZi1sMy04UQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "302c1f417ce7500e17907d4c",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:28+00:00",
+      "last_update": "2026-12-27T23:43:28+00:00",
+      "event": "50 couples tie the knot at Parachinar mass wedding",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "couples",
+        "dawn",
+        "knot",
+        "mass",
+        "parachinar",
+        "the",
+        "tie",
+        "wedding"
+      ],
+      "source_excerpt": "50 couples tie the knot at Parachinar mass wedding Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlBDLXhld0JhbmxFTl9yVmdaVzhzam5oYjBQUWMxWjRyWnhITWJiNG42RVNsX2RtYzhCNlJXaVhxMTZmWWp0d2xIUmRWdVFzYms2RTh6bm9WR2dhdWRoNElPOXlsY1d0MHFJZGFPbmduYTVicl9MT0pCZGw3SE1LM2ZRbW1qcFhNWHFUUA?oc=5",
+          "published_at": "2026-12-27T23:43:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlBDLXhld0JhbmxFTl9yVmdaVzhzam5oYjBQUWMxWjRyWnhITWJiNG42RVNsX2RtYzhCNlJXaVhxMTZmWWp0d2xIUmRWdVFzYms2RTh6bm9WR2dhdWRoNElPOXlsY1d0MHFJZGFPbmduYTVicl9MT0pCZGw3SE1LM2ZRbW1qcFhNWHFUUA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c77cdea9f46ed3879d4acd4d",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Collection",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "collection",
+        "dawn"
+      ],
+      "source_excerpt": "Collection Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84cmJVUFNhTVZlekh5U0pTRDBjZ3BzcjZPc1ptdDBhdmFmNzg5ejVCZ1FZY2d0Nzl3ZVBVWjI2dlE5N2duSmExNzctRGVidzBQd1RGTEJMOA?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84cmJVUFNhTVZlekh5U0pTRDBjZ3BzcjZPc1ptdDBhdmFmNzg5ejVCZ1FZY2d0Nzl3ZVBVWjI2dlE5N2duSmExNzctRGVidzBQd1RGTEJMOA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23faaeebd7d113096f6ad8c9",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:37+00:00",
+      "last_update": "2026-12-27T23:41:37+00:00",
+      "event": "Saving heritage?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "heritage",
+        "saving"
+      ],
+      "source_excerpt": "Saving heritage? Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUWmhRRHpONXhtT2pfbm1tWE90RjNOdlpEQkd6YXM1NTlCbjNTT2lMYVpMUDd6Y2FQRjJiaGF5M1pLdDA1NW9yMWNTWVdzQ1FwdWN4b2ZKd2NpWVo3Q2c?oc=5",
+          "published_at": "2026-12-27T23:41:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUWmhRRHpONXhtT2pfbm1tWE90RjNOdlpEQkd6YXM1NTlCbjNTT2lMYVpMUDd6Y2FQRjJiaGF5M1pLdDA1NW9yMWNTWVdzQ1FwdWN4b2ZKd2NpWVo3Q2c?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "10aa9605b0ad4e6631a14e5a",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "KSE 100-share index fluctuations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "dawn",
+        "fluctuations",
+        "index",
+        "kse",
+        "share"
+      ],
+      "source_excerpt": "KSE 100-share index fluctuations Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZGtBT1hnUVFYaXZteWhKY2ppM0ZZVUJnc1lEU0F4amh4eGkzVlA5M1VWTmtoVGoxd1duZ0l1MGhmZ2g0SkxnWktGMGpoUklRNW0wblJkMVNKdEpRRGl2U1Roa3pnb2pYQTFReFFCMDdWRFRS?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZGtBT1hnUVFYaXZteWhKY2ppM0ZZVUJnc1lEU0F4amh4eGkzVlA5M1VWTmtoVGoxd1duZ0l1MGhmZ2g0SkxnWktGMGpoUklRNW0wblJkMVNKdEpRRGl2U1Roa3pnb2pYQTFReFFCMDdWRFRS?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64c6d77f50687bb5ad1f8b45",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:42:30+00:00",
+      "last_update": "2026-12-27T23:42:30+00:00",
+      "event": "Rupee report: Weekly rupee-dollar parity",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "dollar",
+        "parity",
+        "report",
+        "rupee",
+        "weekly"
+      ],
+      "source_excerpt": "Rupee report: Weekly rupee-dollar parity Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15cnN4dVJVak9iUW40Mk5RZlAzZkgxVkdBcHhwZFBZYkhrV3prdzkwOUpIX0g3ZkVDbXYzRmNGS3NlNjFLTGxrd0xCb3c0SWlOemFybHU3YnVxMFZueWZuZWdPTzI4bDdZOEJ2Mi1HYWRtWTA0MldPLURCWFhVUQ?oc=5",
+          "published_at": "2026-12-27T23:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15cnN4dVJVak9iUW40Mk5RZlAzZkgxVkdBcHhwZFBZYkhrV3prdzkwOUpIX0g3ZkVDbXYzRmNGS3NlNjFLTGxrd0xCb3c0SWlOemFybHU3YnVxMFZueWZuZWdPTzI4bDdZOEJ2Mi1HYWRtWTA0MldPLURCWFhVUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef4752834bba78cd79b29bfb",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:43:05+00:00",
+      "last_update": "2026-12-27T23:43:05+00:00",
+      "event": "Trader shoots self over financial issues",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "financial",
+        "issues",
+        "over",
+        "self",
+        "shoots",
+        "trader"
+      ],
+      "source_excerpt": "Trader shoots self over financial issues Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zWmU5TTB4S20xNHdMQ19SeUlGYVB1a1RqeW5adkp3NUo5N0NJUGhhclVqdFZxcGZWOHowUF9mNWVqWjYxR2VBaVZSWDB4QTVKcU8xZjB3V3ZBeTY5WnU0UU9FbGFWbmNwSHE2djl1WkRiRHFkVlEzaVZqbjh4ZjA?oc=5",
+          "published_at": "2026-12-27T23:43:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zWmU5TTB4S20xNHdMQ19SeUlGYVB1a1RqeW5adkp3NUo5N0NJUGhhclVqdFZxcGZWOHowUF9mNWVqWjYxR2VBaVZSWDB4QTVKcU8xZjB3V3ZBeTY5WnU0UU9FbGFWbmNwSHE2djl1WkRiRHFkVlEzaVZqbjh4ZjA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9e293139f83ec51f73f3011",
+      "remembered_at": "2026-12-28T00:36:43.595557+00:00",
+      "event_date": "2026-12-27T23:41:37+00:00",
+      "last_update": "2026-12-27T23:41:37+00:00",
+      "event": "Poor IT skills",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "poor",
+        "skills"
+      ],
+      "source_excerpt": "Poor IT skills Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DMUhEdjNNWEhrN2NLR2tFTHZacWNtLTlKX0lxS0laWmhNbnBMcXVqYVlOOV83LXZmZUpuVl93bm0zMy1JLTVEYzI0b1NBN3BPX0x2d3V1Zm9OWl94?oc=5",
+          "published_at": "2026-12-27T23:41:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DMUhEdjNNWEhrN2NLR2tFTHZacWNtLTlKX0lxS0laWmhNbnBMcXVqYVlOOV83LXZmZUpuVl93bm0zMy1JLTVEYzI0b1NBN3BPX0x2d3V1Zm9OWl94?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-27T20:54:17.355325+00:00"
+  "updated_at": "2026-12-28T00:36:43.595557+00:00"
 }
