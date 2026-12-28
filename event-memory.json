@@ -334780,7 +334780,1502 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ade993bd6773cccc8ca0fcfc",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:00:06+00:00",
+      "last_update": "2026-12-28T17:43:03+00:00",
+      "event": "Govt keeps petrol, diesel rates unchanged",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "diesel",
+        "govt",
+        "keeps",
+        "petrol",
+        "rates",
+        "unchanged"
+      ],
+      "source_excerpt": "Govt keeps petrol, diesel rates unchanged Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEWmtGSGVzRkFBY0dtR3kweDdmVHBnZTdtWnFQRXkwc0JVdlZWbjIzamZhYXlUWmp1RHFzVS1manhjYlBnRF9tYkxUR292bW9LbnIwNTBBc1V2R2tJc2RqYXcyaktOVmgxY3lTUGdWbUkwalpoNUs0U3pONTFiOEE?oc=5",
+          "published_at": "2026-12-28T17:00:06+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged",
+          "published_at": "2026-12-28T17:00:06+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGxhQ0NwdnM1SnNTS2hlTzBzZlFCQVdURXRGb0tXSWhsVlpjM2JVRlZrSjU2SkEwcUE3MmpIZWFSeUVuTkxTQjNqNHYwX2NOZGc3N0RiQmZfZ21MVkFTcjQwRFcyLUFsX1Nyd05WakUxVnVpQ08tX1BGU0I2Qmc3TkZ0UE5PNnM?oc=5",
+          "published_at": "2026-12-28T17:18:33+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjBWVUlJZm5SUHctZGU5RWtBdnBRVXhaOE1oWHBRRWxBUklUOU15S2UyWlRMLTBpa0hSTkhRVXItVWJSMTJ3M0RNN21Ub1A1cnBtNHRVbWJoSU9aTWdHcmpVb2hFLTlxWVRqblFfdy1lMS1HTTN3NmVyOW1YVnB5c09iSkgxdDlDd3otYVBHM2YyZW5xOWMtWjZPbEFpbnRzZDZQaGhn?oc=5",
+          "published_at": "2026-12-28T17:43:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEWmtGSGVzRkFBY0dtR3kweDdmVHBnZTdtWnFQRXkwc0JVdlZWbjIzamZhYXlUWmp1RHFzVS1manhjYlBnRF9tYkxUR292bW9LbnIwNTBBc1V2R2tJc2RqYXcyaktOVmgxY3lTUGdWbUkwalpoNUs0U3pONTFiOEE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "818fe9260627b1f31b40bdf2",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:03:00+00:00",
+      "last_update": "2026-12-28T17:58:30+00:00",
+      "event": "World condemns Trump's strikes on Cuba",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "after",
+        "and",
+        "capital",
+        "casablanca",
+        "communist",
+        "condemns",
+        "cuba",
+        "damage",
+        "december",
+        "destroyed",
+        "donald",
+        "drones",
+        "facilities",
+        "had",
+        "havana",
+        "inspect",
+        "its",
+        "leadership",
+        "long",
+        "military",
+        "offensive",
+        "personnel",
+        "president",
+        "said",
+        "shipyard",
+        "strikes",
+        "struck",
+        "that",
+        "the",
+        "threatening",
+        "trump",
+        "world"
+      ],
+      "source_excerpt": "Military personnel inspect the damage at a military shipyard after US President Donald Trump said that the US had struck military facilities and destroyed offensive drones in Cuba's capital after long threatening its communist leadership, in Casablanca, Havana, Cuba, December 28, 2026....",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696811-world-condemns-trumps-strikes-on-cuba",
+          "published_at": "2026-12-28T15:03:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Pa1NZY3ZOb0F4WFdQLWtOaG1heXl2SHRYV2lOUHhwWVZRanduaEY3YUIwS1NoeXNSVDZBTnpFSEVXMGstUU5SVg?oc=5",
+          "published_at": "2026-12-28T16:13:18+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696823-can-trump-be-removed-from-office-over-cuba-strikes-democrat-calls-for-impeachment",
+          "published_at": "2026-12-28T16:21:00+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+          "published_at": "2026-12-28T17:58:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696811-world-condemns-trumps-strikes-on-cuba",
+        "publisher_url": "https://www.geo.tv/latest/696811-world-condemns-trumps-strikes-on-cuba",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d743aa4bad6b7550f9cb4aeb",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:18:00+00:00",
+      "last_update": "2026-12-28T17:03:45+00:00",
+      "event": "Pakistan links ‘meaningful talks' with Taliban regime to verifiable action against terrorists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "affairs",
+        "afp",
+        "against",
+        "compromise",
+        "effective",
+        "faith",
+        "filepakistan",
+        "foreign",
+        "further",
+        "good",
+        "ground",
+        "guards",
+        "image",
+        "islamabad",
+        "kabul",
+        "links",
+        "meaningful",
+        "ministry",
+        "national",
+        "negotiated",
+        "outside",
+        "pakistan",
+        "promises",
+        "rather",
+        "regime",
+        "says",
+        "security",
+        "seeks",
+        "stand",
+        "taliban",
+        "talks",
+        "terrorists",
+        "than",
+        "the",
+        "this",
+        "undated",
+        "verifiable",
+        "with",
+        "won"
+      ],
+      "source_excerpt": "Security guards stand outside the Ministry of Foreign Affairs in Islamabad in this undated image. — AFP/FilePakistan negotiated with Kabul in good faith, says FO.FO seeks effective action on ground rather than further promises.Says Pakistan won’t compromise on national security.<p...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696816-meaningful-progress-in-talks-requires-verifiable-action-against-terrorists-islamabad-tells-taliban-regime",
+          "published_at": "2026-12-28T15:18:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMng5dGdVQzN1bWRmVjRET1pUQUo5TEhpUDYybHRGQzFleUdZM3lWUU0yTF9ZUUZPMjc2TXQ5eE9DeS04N29MamtqMEZDN3dBdGJSdm13OGN5dmZpN3RPT25qNy1uZUc5STdaSmNTT3VBWHJ3RWh1RXdRaHptNzZjUmtFOG1RQkxRalI4ZVEtZkZRbGNENE9uWTQ0blhLYXFtNFozNlVGNFRZeUFXMnNUWV92eVBzaHRSQldRNVppRHU5Mm5NbHl0YXZFVFZ2YW9QWkJrdg?oc=5",
+          "published_at": "2026-12-28T15:18:00+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUVrLXc1dndwMEhCTkJfVHpvcE42U19yWTJCdS0wM0dBVnZ4OGt2Ym9GS0xLeWhMeXNvSFlLLW9ySC1mbjFiYzZjWGE0NVRtUmFLWFo0NWZ2cXQzRWJHLWhCWWVaeWk2T0M1Q3VuT3FRbV9NbEFBWlVKWm92czNYWTZEclNJM1pVWk1UQXpkUHRoTDFIN1JGUnQ1QkdZdzFjT2E5TTl4QTlhVmZlQlBr0gFWQVVfeXFMTWdjVGxVdEswVTNwazdiS3dfLXU3NmxwRTA1MDNjOXdRS2YwQ1E5eFVlQk5qVEQ5Njh5Q2lrWmdkaEcyRUNGc0paclIxSDJOMTdRX1MxZ2c?oc=5",
+          "published_at": "2026-12-28T17:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696816-meaningful-progress-in-talks-requires-verifiable-action-against-terrorists-islamabad-tells-taliban-regime",
+        "publisher_url": "https://www.geo.tv/latest/696816-meaningful-progress-in-talks-requires-verifiable-action-against-terrorists-islamabad-tells-taliban-regime",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b06568cdb1957009af76f610",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:41:21+00:00",
+      "last_update": "2026-12-28T17:41:21+00:00",
+      "event": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "ali",
+        "are",
+        "asif",
+        "chairman",
+        "country",
+        "creation",
+        "debate",
+        "first",
+        "for",
+        "his",
+        "intensifies",
+        "khalid",
+        "maqbool",
+        "monday",
+        "movement",
+        "mqm",
+        "muttahida",
+        "new",
+        "not",
+        "ongoing",
+        "opposing",
+        "over",
+        "pakistan",
+        "president",
+        "provinces",
+        "public",
+        "qaumi",
+        "rebukes",
+        "remarks",
+        "row",
+        "siddiqui",
+        "slammed",
+        "slaves",
+        "sunday",
+        "the",
+        "threats",
+        "units",
+        "your",
+        "zardari"
+      ],
+      "source_excerpt": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units, President Zardari vo",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+          "published_at": "2026-12-28T17:41:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+        "publisher_url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "30b9a7be26d01aa252055663",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:45:55+00:00",
+      "last_update": "2026-12-28T17:32:51+00:00",
+      "event": "NCCIA summons comedian over 'offensive, derogatory' remark on deceased women",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "comedian",
+        "dawn",
+        "deceased",
+        "derogatory",
+        "nccia",
+        "offensive",
+        "over",
+        "remark",
+        "summons",
+        "women"
+      ],
+      "source_excerpt": "NCCIA summons comedian over 'offensive, derogatory' remark on deceased women Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzZ1Rmx2NHdTZHlJdEhYMldia2xMeG9EX0Ixc2VFR0hpRURjeFV5S1MxbktTT0g0SGlVbzFQYlZQbWMtZUZ2SG5zQW9UUHVjUmxCcmM0SDhaU0M2VE1oa3ZmZUFmR0VZcUE0NDNwZlJOcTEybU5DelBwQ3FPQ3ZsZ2R3SjJQNGQzOXc0RGUwRDFtVUpjSHpPU2YwQmVJUjFXY21ZaWY1Um5RQnM?oc=5",
+          "published_at": "2026-12-28T16:45:55+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054372/nccia-summons-comedian-over-offensive-derogatory-remark-on-deceased-women",
+          "published_at": "2026-12-28T17:32:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzZ1Rmx2NHdTZHlJdEhYMldia2xMeG9EX0Ixc2VFR0hpRURjeFV5S1MxbktTT0g0SGlVbzFQYlZQbWMtZUZ2SG5zQW9UUHVjUmxCcmM0SDhaU0M2VE1oa3ZmZUFmR0VZcUE0NDNwZlJOcTEybU5DelBwQ3FPQ3ZsZ2R3SjJQNGQzOXc0RGUwRDFtVUpjSHpPU2YwQmVJUjFXY21ZaWY1Um5RQnM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2ab97802b6204359cb094be",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:56:26+00:00",
+      "last_update": "2026-12-28T17:56:26+00:00",
+      "event": "What next after US strikes cross 'Rubicon' in Cuba pressure?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cross",
+        "cuba",
+        "dawn",
+        "next",
+        "pressure",
+        "rubicon",
+        "strikes",
+        "what"
+      ],
+      "source_excerpt": "What next after US strikes cross 'Rubicon' in Cuba pressure? Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHZ5bXNFTlZsSU1OSk5KbjEyNFpxYVRkczlaQ0hUai1HRmpPdzdnOWE3a0VvaW9WTzhlbFM0Z0JmQVdXUjhmNUtLbHEzUDU3TXJoOElzWVVteVJUdGgxZHQtbGptRHp4MkdBVnRuR2t2THJCUWtpT1VLTFBObnB1RjlGVXVObWpDcm5qYUJvZHk4WkRhMFE?oc=5",
+          "published_at": "2026-12-28T17:56:26+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054380/what-next-after-us-strikes-cross-rubicon-in-cuba-pressure",
+          "published_at": "2026-12-28T17:56:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHZ5bXNFTlZsSU1OSk5KbjEyNFpxYVRkczlaQ0hUai1HRmpPdzdnOWE3a0VvaW9WTzhlbFM0Z0JmQVdXUjhmNUtLbHEzUDU3TXJoOElzWVVteVJUdGgxZHQtbGptRHp4MkdBVnRuR2t2THJCUWtpT1VLTFBObnB1RjlGVXVObWpDcm5qYUJvZHk4WkRhMFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f7f10b1a7766dd1ccd8e9c94",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:46:53+00:00",
+      "last_update": "2026-12-28T16:46:53+00:00",
+      "event": "Pakistan, Bangladesh agree on five-year plan to boost trade",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agree",
+        "bangladesh",
+        "boost",
+        "five",
+        "pakistan",
+        "plan",
+        "samaa",
+        "trade",
+        "year"
+      ],
+      "source_excerpt": "Pakistan, Bangladesh agree on five-year plan to boost trade samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWFoWGw1ZlJ4RFRfNFZSR0pza1YzaGo4dS1fWGw5bTVHOW5rU1BwWDFzRndmdlFjODFnZ1liSGFILXMyX01LSE5QZ3NnUllHczRWY01IYW14a0doTjAzMnNpRVBYOWM3SjY0SXVaa0p0WTlKSHJjR1RuUlN3TkFLTnpYTFJlS3g1cXFwRTllN0tvSDJv?oc=5",
+          "published_at": "2026-12-28T16:46:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWFoWGw1ZlJ4RFRfNFZSR0pza1YzaGo4dS1fWGw5bTVHOW5rU1BwWDFzRndmdlFjODFnZ1liSGFILXMyX01LSE5QZ3NnUllHczRWY01IYW14a0doTjAzMnNpRVBYOWM3SjY0SXVaa0p0WTlKSHJjR1RuUlN3TkFLTnpYTFJlS3g1cXFwRTllN0tvSDJv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "52c9f400b669320b9e003dee",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:30:00+00:00",
+      "last_update": "2026-12-28T16:30:00+00:00",
+      "event": "Creating provinces won’t divide Pakistan: Sanaullah",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "creating",
+        "divide",
+        "pakistan",
+        "provinces",
+        "samaa",
+        "sanaullah",
+        "won"
+      ],
+      "source_excerpt": "Creating provinces won’t divide Pakistan: Sanaullah samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHJ1SkhRX0R4QlVNSTZQc1ZMNWxhR1RZZWF6MDJNT1VudFVMZW1MMlRFRXFIWG5FbFRPMW5rbTNjTW9jaTJ0V3NvMjdNLWxHSnlLNm5yZ3kyQzVqbjlQcHVYa1JHUDFKNFAxQkxNNmtZNk04bzV0Q3g4YTM5WVV4ak9JM3JQV192S1E?oc=5",
+          "published_at": "2026-12-28T16:30:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHJ1SkhRX0R4QlVNSTZQc1ZMNWxhR1RZZWF6MDJNT1VudFVMZW1MMlRFRXFIWG5FbFRPMW5rbTNjTW9jaTJ0V3NvMjdNLWxHSnlLNm5yZ3kyQzVqbjlQcHVYa1JHUDFKNFAxQkxNNmtZNk04bzV0Q3g4YTM5WVV4ak9JM3JQV192S1E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d11c182bed7329d2bfca3436",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:41:14+00:00",
+      "last_update": "2026-12-28T17:41:14+00:00",
+      "event": "Helmet storage gap adds to Lahore motorcyclists' woes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "adds",
+        "express",
+        "gap",
+        "helmet",
+        "lahore",
+        "motorcyclists",
+        "storage",
+        "the",
+        "tribune",
+        "woes"
+      ],
+      "source_excerpt": "Helmet storage gap adds to Lahore motorcyclists' woes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejlVS01Jcy00SnpQVVhZeG9KQlgyUUtkck02MUxxNnRmX1d0MFdoRTZwaDc1TlgwLVoyb21hYlliMElSd3NJZ1RQOWpjUFRWQk84SDVwcmh5TnNlMElwS1AxRGhKVUVReEhrWGNzcmxYYXhDT2c4b2xYak1jVnA0Nm9WbGt3UDlQSm1WMll2SkNVUGvSAZsBQVVfeXFMTkZkOThGMklIM2lBcHNBWEc1cmJqazd6RHVZa3o5WjN0cktXSDhydDU2WGZUYjB2S1R6TkFRYU5lN0tfU2xhNmZ3QW16VWF5b2pieTV6RmF1R0x1OHVsN01scGdlRXV6M2RqWWZWZFNuWjdCRU1fS2Q4X2pjdkRJN1lZY185V3o0NVVkdV9CVUhrNWgwdHRrYjJrMGs?oc=5",
+          "published_at": "2026-12-28T17:41:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejlVS01Jcy00SnpQVVhZeG9KQlgyUUtkck02MUxxNnRmX1d0MFdoRTZwaDc1TlgwLVoyb21hYlliMElSd3NJZ1RQOWpjUFRWQk84SDVwcmh5TnNlMElwS1AxRGhKVUVReEhrWGNzcmxYYXhDT2c4b2xYak1jVnA0Nm9WbGt3UDlQSm1WMll2SkNVUGvSAZsBQVVfeXFMTkZkOThGMklIM2lBcHNBWEc1cmJqazd6RHVZa3o5WjN0cktXSDhydDU2WGZUYjB2S1R6TkFRYU5lN0tfU2xhNmZ3QW16VWF5b2pieTV6RmF1R0x1OHVsN01scGdlRXV6M2RqWWZWZFNuWjdCRU1fS2Q4X2pjdkRJN1lZY185V3o0NVVkdV9CVUhrNWgwdHRrYjJrMGs?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "818b7c9e480b60c2f93b2e75",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:46:57+00:00",
+      "last_update": "2026-12-28T17:46:57+00:00",
+      "event": "Punjab police’s special protection unit opens recruitment for 49 Posts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "for",
+        "opens",
+        "police",
+        "posts",
+        "protection",
+        "punjab",
+        "recruitment",
+        "special",
+        "unit"
+      ],
+      "source_excerpt": "Punjab police’s special protection unit opens recruitment for 49 Posts",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-polices-special-protection-unit-opens-recruitment-for-49-posts",
+          "published_at": "2026-12-28T17:46:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-polices-special-protection-unit-opens-recruitment-for-49-posts",
+        "publisher_url": "https://arynews.tv/punjab-polices-special-protection-unit-opens-recruitment-for-49-posts",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a6f0aa0ab405f28a92de65e",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:50:29+00:00",
+      "last_update": "2026-12-28T16:50:29+00:00",
+      "event": "Pakistan reiterates demand for Afghan Taliban action against militant groups",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "afghan",
+        "against",
+        "demand",
+        "for",
+        "groups",
+        "militant",
+        "pakistan",
+        "reiterates",
+        "taliban"
+      ],
+      "source_excerpt": "Pakistan reiterates demand for Afghan Taliban action against militant groups",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-reiterates-demand-for-afghan-taliban-action-against-militant-groups",
+          "published_at": "2026-12-28T16:50:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-reiterates-demand-for-afghan-taliban-action-against-militant-groups",
+        "publisher_url": "https://arynews.tv/pakistan-reiterates-demand-for-afghan-taliban-action-against-militant-groups",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df042d73de82ef7efffadaa5",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:23:23+00:00",
+      "last_update": "2026-12-28T16:23:23+00:00",
+      "event": "CM Sindh vows timely completion of 600-bed Larkana Civil Hospital",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "600",
+        "bed",
+        "civil",
+        "completion",
+        "hospital",
+        "larkana",
+        "sindh",
+        "timely",
+        "vows"
+      ],
+      "source_excerpt": "CM Sindh vows timely completion of 600-bed Larkana Civil Hospital",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/cm-sindh-vows-timely-completion-of-600-bed-larkana-civil-hospital",
+          "published_at": "2026-12-28T16:23:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/cm-sindh-vows-timely-completion-of-600-bed-larkana-civil-hospital",
+        "publisher_url": "https://arynews.tv/cm-sindh-vows-timely-completion-of-600-bed-larkana-civil-hospital",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "89bdbfde023f2d4241e8e371",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:10:42+00:00",
+      "last_update": "2026-12-28T15:15:26+00:00",
+      "event": "Anti-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "anti",
+        "assurances",
+        "concrete",
+        "dawn",
+        "into",
+        "minister",
+        "must",
+        "remarks",
+        "says",
+        "steps",
+        "terrorism",
+        "translate"
+      ],
+      "source_excerpt": "Anti-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUUNLWllMU05KVEtsOEtwWE9DTW1HZGdYZFhPNkVRSHNHMnNlRFN4OHhIUXV5WFFrMndkTUpTX3BLZzIwNW1DaGJTaGR3VjJvRnNydXg1Z0lNQ2NfNzhTTktOUFFqQlMtUFpVZUszeV9WVG8zcGRjR0U3OTlWWGtCdTdSTG1XOGxFUnE2S2NZTXdlQi1uZ1Fac0phMVp1S0VSQkRJckZOcEhieFZxUWE3V2hHU0lJdjhza0FnVVYyZ19HZzZEdktnY0Z1WklFTUZmWUhOTA?oc=5",
+          "published_at": "2026-12-28T15:10:42+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054373/counter-terrorism-assurances-must-translate-into-concrete-steps-fo-says-on-afghan-ministers-remarks",
+          "published_at": "2026-12-28T15:15:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUUNLWllMU05KVEtsOEtwWE9DTW1HZGdYZFhPNkVRSHNHMnNlRFN4OHhIUXV5WFFrMndkTUpTX3BLZzIwNW1DaGJTaGR3VjJvRnNydXg1Z0lNQ2NfNzhTTktOUFFqQlMtUFpVZUszeV9WVG8zcGRjR0U3OTlWWGtCdTdSTG1XOGxFUnE2S2NZTXdlQi1uZ1Fac0phMVp1S0VSQkRJckZOcEhieFZxUWE3V2hHU0lJdjhza0FnVVYyZ19HZzZEdktnY0Z1WklFTUZmWUhOTA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d15ce20d8070653cd91efcb2",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:39:42+00:00",
+      "last_update": "2026-12-28T15:39:42+00:00",
+      "event": "Zardari, PM Shehbaz express grief over deaths in AJK, GB",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "deaths",
+        "express",
+        "grief",
+        "over",
+        "samaa",
+        "shehbaz",
+        "zardari"
+      ],
+      "source_excerpt": "Zardari, PM Shehbaz express grief over deaths in AJK, GB samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0g1cFR1ZTl1akFPN3JhV0c5RkJjWHVPcm9WcVh1bndaRTVoRzlrVV9MVkt4QXlQa09jRDl0aFE2dHhHdjVHalZmcUl6d2pBaGo0ZEJQY2RoYkpCUC1ybDctVmQyUXBMenRBMnFFbm9uWjVpTm5pTlpIVDZ3blJEeTR2Z1B6dUFTYnVoMEROaw?oc=5",
+          "published_at": "2026-12-28T15:39:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0g1cFR1ZTl1akFPN3JhV0c5RkJjWHVPcm9WcVh1bndaRTVoRzlrVV9MVkt4QXlQa09jRDl0aFE2dHhHdjVHalZmcUl6d2pBaGo0ZEJQY2RoYkpCUC1ybDctVmQyUXBMenRBMnFFbm9uWjVpTm5pTlpIVDZ3blJEeTR2Z1B6dUFTYnVoMEROaw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1abb491ad8e8206352c319f7",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:18:50+00:00",
+      "last_update": "2026-12-28T15:18:50+00:00",
+      "event": "Pakistan committed to dialogue but will not compromise on security, FO says in response to Afghan FM",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "but",
+        "committed",
+        "compromise",
+        "dialogue",
+        "express",
+        "not",
+        "pakistan",
+        "response",
+        "says",
+        "security",
+        "the",
+        "tribune",
+        "will"
+      ],
+      "source_excerpt": "Pakistan committed to dialogue but will not compromise on security, FO says in response to Afghan FM The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQU04MEItZzlRcmk4c0U3b2hwRElMeVZhQmE0UjFkTG1GV19jLU5aNE52aUxnWEpnX0lKV3NUa2NVWlQ2OVczXzl5ZXAxaXVhdUlxelJDSmlPR0xNTGl1QkhrTUQ4UFFEeDQ4Xzk3cWp3QVNMTTBTYVk2MV81UWNvZmdPOUd6MWpweEM2Z2w0M05zMlRRQXp5VlJEcG44LVdsc0lyalpmam82MmNvN2doTWYzOTQtQnpkLU9USTZOcDJSWUFvVERtcFIzNHdOa0NSM3c?oc=5",
+          "published_at": "2026-12-28T15:18:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQU04MEItZzlRcmk4c0U3b2hwRElMeVZhQmE0UjFkTG1GV19jLU5aNE52aUxnWEpnX0lKV3NUa2NVWlQ2OVczXzl5ZXAxaXVhdUlxelJDSmlPR0xNTGl1QkhrTUQ4UFFEeDQ4Xzk3cWp3QVNMTTBTYVk2MV81UWNvZmdPOUd6MWpweEM2Z2w0M05zMlRRQXp5VlJEcG44LVdsc0lyalpmam82MmNvN2doTWYzOTQtQnpkLU9USTZOcDJSWUFvVERtcFIzNHdOa0NSM3c?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "669612fc24305ab3e2e21474",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:12:57+00:00",
+      "last_update": "2026-12-28T15:12:57+00:00",
+      "event": "Rising flour costs spark public anger across Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "anger",
+        "costs",
+        "flour",
+        "pakistan",
+        "public",
+        "rising",
+        "spark"
+      ],
+      "source_excerpt": "Rising flour costs spark public anger across Pakistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rising-flour-costs-spark-public-anger-across-pakistan",
+          "published_at": "2026-12-28T15:12:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/rising-flour-costs-spark-public-anger-across-pakistan",
+        "publisher_url": "https://arynews.tv/rising-flour-costs-spark-public-anger-across-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a6b9d68d8b47a6011e8c2d2f",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T15:10:51+00:00",
+      "last_update": "2026-12-28T15:10:51+00:00",
+      "event": "Pakistan tells Afghan Taliban to take concrete action against terrorists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "afghan",
+        "against",
+        "concrete",
+        "pakistan",
+        "samaa",
+        "take",
+        "taliban",
+        "tells",
+        "terrorists"
+      ],
+      "source_excerpt": "Pakistan tells Afghan Taliban to take concrete action against terrorists samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSy1uM2draUZNRTF5LUZFRV9BaWE3UlJZUFdXOC1vb3d0bjUzRktLZzRhSC14bjl0V1c0aWpMWGUxdTZXYktmdkV6U19hck5DMXl5bDhaX1JLYnp5eU1GOW9vamRzSVpraEt3d2NLdExiSTlVMnF2akJNOE0wckpDZi1haS1WX08tUzVEQk1kRVZwc0haMzNZS0U5dmgyeXlha1VCUVdmNA?oc=5",
+          "published_at": "2026-12-28T15:10:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSy1uM2draUZNRTF5LUZFRV9BaWE3UlJZUFdXOC1vb3d0bjUzRktLZzRhSC14bjl0V1c0aWpMWGUxdTZXYktmdkV6U19hck5DMXl5bDhaX1JLYnp5eU1GOW9vamRzSVpraEt3d2NLdExiSTlVMnF2akJNOE0wckpDZi1haS1WX08tUzVEQk1kRVZwc0haMzNZS0U5dmgyeXlha1VCUVdmNA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "06cc4eef014f9e5bdba04b29",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T14:56:44+00:00",
+      "last_update": "2026-12-28T14:56:44+00:00",
+      "event": "Bilawal Bhutto accuses federal government of withholding powers from Sindh",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accuses",
+        "bhutto",
+        "bilawal",
+        "federal",
+        "from",
+        "government",
+        "powers",
+        "sindh",
+        "withholding"
+      ],
+      "source_excerpt": "Bilawal Bhutto accuses federal government of withholding powers from Sindh",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/bilawal-bhutto-accuses-federal-government-of-withholding-powers-from-sindh",
+          "published_at": "2026-12-28T14:56:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/bilawal-bhutto-accuses-federal-government-of-withholding-powers-from-sindh",
+        "publisher_url": "https://arynews.tv/bilawal-bhutto-accuses-federal-government-of-withholding-powers-from-sindh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da4288bc0f5c6d49615605c8",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:21:00+00:00",
+      "last_update": "2026-12-28T16:21:00+00:00",
+      "event": "'Yellowstone' actor Marlin 'Boots' Southerland dead at 80",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "boots",
+        "dead",
+        "geo",
+        "marlin",
+        "news",
+        "southerland",
+        "yellowstone"
+      ],
+      "source_excerpt": "'Yellowstone' actor Marlin 'Boots' Southerland dead at 80 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalpCUGtSbTFuS2FLSUw1Q25lM004RjcwbGl4REVfZ1NvYXRmMjZyUmRUcG16WVVMT0FlN1pjdU1BRjktTnV4cXhDeDBQX2ptVHZkS0lkQnM2eDM2azlzbTlmVjhId3RlRFhMMnV3ZGJJQXhXdkkzaDBOcUYyLUtscmNrNjJvYXBMM0oxTFpaaw?oc=5",
+          "published_at": "2026-12-28T16:21:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696822-yellowstone-actor-marlin-boots-southerland-dead-at-80",
+          "published_at": "2026-12-28T16:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalpCUGtSbTFuS2FLSUw1Q25lM004RjcwbGl4REVfZ1NvYXRmMjZyUmRUcG16WVVMT0FlN1pjdU1BRjktTnV4cXhDeDBQX2ptVHZkS0lkQnM2eDM2azlzbTlmVjhId3RlRFhMMnV3ZGJJQXhXdkkzaDBOcUYyLUtscmNrNjJvYXBMM0oxTFpaaw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e8f2d064fdd8715d326e75a7",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:03:45+00:00",
+      "last_update": "2026-12-28T17:03:45+00:00",
+      "event": "US to file new case against Maduro in Miami: Trump",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "case",
+        "file",
+        "maduro",
+        "miami",
+        "new",
+        "samaa",
+        "trump"
+      ],
+      "source_excerpt": "US to file new case against Maduro in Miami: Trump samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWNlVG9TajM0dmFTbVBNZV9VYnF3cGJ0OFpWdklhU3RNVFV4SnBjalYyZ1JEUS1kMEdkX2NESEJydF9UVUwzZTNoOFlmOHlrcGpKTjdPTXZzOHJoZGhFMDVmSURyRGtLVjhaR0Fac2ZQQ1dYYTF6S0h1SXV1TVhSSGdQZTN6a2tG?oc=5",
+          "published_at": "2026-12-28T17:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWNlVG9TajM0dmFTbVBNZV9VYnF3cGJ0OFpWdklhU3RNVFV4SnBjalYyZ1JEUS1kMEdkX2NESEJydF9UVUwzZTNoOFlmOHlrcGpKTjdPTXZzOHJoZGhFMDVmSURyRGtLVjhaR0Fac2ZQQ1dYYTF6S0h1SXV1TVhSSGdQZTN6a2tG?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "40471da166e8470c2e29bb3f",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:02:52+00:00",
+      "last_update": "2026-12-28T17:02:52+00:00",
+      "event": "Hira Mani faces trolling over gym video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "faces",
+        "gym",
+        "hira",
+        "mani",
+        "over",
+        "samaa",
+        "trolling",
+        "video"
+      ],
+      "source_excerpt": "Hira Mani faces trolling over gym video samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2QnVrY05VWnZqTTFKbDFFMi1EQnViQ3dGVE56eU80VlJuQ0VVWEQ0UmFjdVhpNk1ENnVnU0c3THRLOG9oazB4NU9lQnRaa2dkdHFNdHpLMlU2a0sxcXJNTGFWSWpDLXZhS0ltU1N4NS1rVElrNmFYUERnRQ?oc=5",
+          "published_at": "2026-12-28T17:02:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2QnVrY05VWnZqTTFKbDFFMi1EQnViQ3dGVE56eU80VlJuQ0VVWEQ0UmFjdVhpNk1ENnVnU0c3THRLOG9oazB4NU9lQnRaa2dkdHFNdHpLMlU2a0sxcXJNTGFWSWpDLXZhS0ltU1N4NS1rVElrNmFYUERnRQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b208699870ae42d25d38645",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:34:12+00:00",
+      "last_update": "2026-12-28T16:34:12+00:00",
+      "event": "Iran a shell of itself as a country: Trump",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "country",
+        "dawn",
+        "iran",
+        "itself",
+        "shell",
+        "trump"
+      ],
+      "source_excerpt": "Iran a shell of itself as a country: Trump Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFd6M3M1a1ZyNXllRTRsdFRSYjBCS25jOVgyandjNDJxc0w2YXM3TllUaGZReWYtRFc3WmRyYTdPR2pITFhJdkpmRExPV0QzalpkRUxrY2E3T0hGU2FESjNsMkZZT1VjU3ZybkZsd2Z3LThSVDNNSGpUMFdyVEN1UA?oc=5",
+          "published_at": "2026-12-28T16:34:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFd6M3M1a1ZyNXllRTRsdFRSYjBCS25jOVgyandjNDJxc0w2YXM3TllUaGZReWYtRFc3WmRyYTdPR2pITFhJdkpmRExPV0QzalpkRUxrY2E3T0hGU2FESjNsMkZZT1VjU3ZybkZsd2Z3LThSVDNNSGpUMFdyVEN1UA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5894791d79a25492411e20a9",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:54:00+00:00",
+      "last_update": "2026-12-28T16:54:00+00:00",
+      "event": "Kit Harington disappointed over James Bond casting: Here's why",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "casting",
+        "disappointed",
+        "harington",
+        "here",
+        "international",
+        "james",
+        "kit",
+        "news",
+        "over",
+        "the",
+        "why"
+      ],
+      "source_excerpt": "Kit Harington disappointed over James Bond casting: Here's why The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWVXd0hBYmhFb1FJX3VWTjhKbTVyS015TWl6QTJ6UXNSWnE4UEtJTHpqRVFuX0ZrcFdOeHhDRGZqSWhqNVBMVWp0OXQ0a08yU1h0U3VrMlJKSWo1NGhzc3dReTBXTnpFY2V5anltNE9sZmtHT2JzTGdUUndMUFpxa1JvNTE3TG9PcnhOUmN2cG9lZkFmSG5aTXdLR3pmZmhl0gGgAUFVX3lxTE9NZVd3SEFiaEVvUUlfdVZOOEptNXJLTXlNaXpBMnpRc1JacThQS0lMempFUW5fRmtwV054eENEZmpJaGo1UExVanQ5dDRrTzJTWHRTdWsyUkpJajU0aHNzd1F5MFdOekVjZXlqeW00T2xma0dPYnNMZ1RSd0xQWnFrUm81MTdMb09yeE5SY3Zwb2VmQWZIblpNd0tHemZmaGU?oc=5",
+          "published_at": "2026-12-28T16:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWVXd0hBYmhFb1FJX3VWTjhKbTVyS015TWl6QTJ6UXNSWnE4UEtJTHpqRVFuX0ZrcFdOeHhDRGZqSWhqNVBMVWp0OXQ0a08yU1h0U3VrMlJKSWo1NGhzc3dReTBXTnpFY2V5anltNE9sZmtHT2JzTGdUUndMUFpxa1JvNTE3TG9PcnhOUmN2cG9lZkFmSG5aTXdLR3pmZmhl0gGgAUFVX3lxTE9NZVd3SEFiaEVvUUlfdVZOOEptNXJLTXlNaXpBMnpRc1JacThQS0lMempFUW5fRmtwV054eENEZmpJaGo1UExVanQ5dDRrTzJTWHRTdWsyUkpJajU0aHNzd1F5MFdOekVjZXlqeW00T2xma0dPYnNMZ1RSd0xQWnFrUm81MTdMb09yeE5SY3Zwb2VmQWZIblpNd0tHemZmaGU?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eb8e60e92d841c761fd65287",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:20:00+00:00",
+      "last_update": "2026-12-28T16:20:00+00:00",
+      "event": "Tiakola cancels Africa tour after stampede at Cameroon concert kills over 20",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "africa",
+        "after",
+        "cameroon",
+        "cancels",
+        "concert",
+        "international",
+        "kills",
+        "news",
+        "over",
+        "stampede",
+        "the",
+        "tiakola",
+        "tour"
+      ],
+      "source_excerpt": "Tiakola cancels Africa tour after stampede at Cameroon concert kills over 20 The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUVudS1iTEZva0V6Z3JKcjFrX3NOU1JZbHA2eEdRdERZZTF6em05UVl6U0RRbHZFa25hemJkOFZDdDgzZi1scEZOZ2t0Uk9rQjBVd282M3hra0NscVFNVXlmWk5ubGFZTTdUSmw2M05RUHFXY3RnUXZCdzhySDNuUWxWZjRuOUUxQTdWcWpOdC02LWRzS3VBa2lUaUNEUFJXVFQwNmRGc1hkQy02Vm5tbWpUdHFtNFZoSWtDM2NR0gG-AUFVX3lxTE0xRW51LWJMRm9rRXpnckpyMWtfc05TUllscDZ4R1F0RFllMXp6bTlRWXpTRFFsdkVrbmF6YmQ4VkN0ODNmLWxwRk5na3RST2tCMFV3bzYzeGtrQ2xxUU1VeWZaTm5sYVlNN1RKbDYzTlFQcVdjdGdRdkJ3OHJIM25RbFZmNG45RTFBN1Zxak50LTYtZHNLdUFraVRpQ0RQUldUVDA2ZEZzWGRDLTZWbm1talR0cW00VmhJa0MzY1E?oc=5",
+          "published_at": "2026-12-28T16:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUVudS1iTEZva0V6Z3JKcjFrX3NOU1JZbHA2eEdRdERZZTF6em05UVl6U0RRbHZFa25hemJkOFZDdDgzZi1scEZOZ2t0Uk9rQjBVd282M3hra0NscVFNVXlmWk5ubGFZTTdUSmw2M05RUHFXY3RnUXZCdzhySDNuUWxWZjRuOUUxQTdWcWpOdC02LWRzS3VBa2lUaUNEUFJXVFQwNmRGc1hkQy02Vm5tbWpUdHFtNFZoSWtDM2NR0gG-AUFVX3lxTE0xRW51LWJMRm9rRXpnckpyMWtfc05TUllscDZ4R1F0RFllMXp6bTlRWXpTRFFsdkVrbmF6YmQ4VkN0ODNmLWxwRk5na3RST2tCMFV3bzYzeGtrQ2xxUU1VeWZaTm5sYVlNN1RKbDYzTlFQcVdjdGdRdkJ3OHJIM25RbFZmNG45RTFBN1Zxak50LTYtZHNLdUFraVRpQ0RQUldUVDA2ZEZzWGRDLTZWbm1talR0cW00VmhJa0MzY1E?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f55c01d9448952c70493a8e1",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:34:00+00:00",
+      "last_update": "2026-12-28T17:34:00+00:00",
+      "event": "Why include dinosaurs in 'Avengers: Doomsday'? Joe Russo explains",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avengers",
+        "dinosaurs",
+        "doomsday",
+        "explains",
+        "include",
+        "international",
+        "joe",
+        "news",
+        "russo",
+        "the",
+        "why"
+      ],
+      "source_excerpt": "Why include dinosaurs in 'Avengers: Doomsday'? Joe Russo explains The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnl2VURmR3NibUtWUW5JNXN3SGJ0MXlNU2NOaUZ2TjFVUUllWXFOQVdrZkgtblVZX2ZzcmxfTFdHenkwLVZvVXMzdW9LOXBjMXBKbkpnSDZMLU42UnNsYmlIV3NJX2VzaUpSdzJPN3N6SHZEWkdERm0tZC1ob09tR1dXZzRZaTBVNC1hbGJkTElpZm9qR0ZhdnBOdWd6cDVrY2fSAaIBQVVfeXFMTmZ5dlVEZkdzYm1LVlFuSTVzd0hidDF5TVNjTmlGdk4xVVFJZVlxTkFXa2ZILW5VWV9mc3JsX0xXR3p5MC1Wb1VzM3VvSzlwYzFwSm5KZ0g2TC1ONlJzbGJpSFdzSV9lc2lKUncyTzdzekh2RFpHREZtLWQtaG9PbUdXV2c0WWkwVTQtYWxiZExJaWZvakdGYXZwTnVnenA1a2Nn?oc=5",
+          "published_at": "2026-12-28T17:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnl2VURmR3NibUtWUW5JNXN3SGJ0MXlNU2NOaUZ2TjFVUUllWXFOQVdrZkgtblVZX2ZzcmxfTFdHenkwLVZvVXMzdW9LOXBjMXBKbkpnSDZMLU42UnNsYmlIV3NJX2VzaUpSdzJPN3N6SHZEWkdERm0tZC1ob09tR1dXZzRZaTBVNC1hbGJkTElpZm9qR0ZhdnBOdWd6cDVrY2fSAaIBQVVfeXFMTmZ5dlVEZkdzYm1LVlFuSTVzd0hidDF5TVNjTmlGdk4xVVFJZVlxTkFXa2ZILW5VWV9mc3JsX0xXR3p5MC1Wb1VzM3VvSzlwYzFwSm5KZ0g2TC1ONlJzbGJpSFdzSV9lc2lKUncyTzdzekh2RFpHREZtLWQtaG9PbUdXV2c0WWkwVTQtYWxiZExJaWZvakdGYXZwTnVnenA1a2Nn?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c5b02c41e4f59de42fd637f4",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:19:00+00:00",
+      "last_update": "2026-12-28T16:19:00+00:00",
+      "event": "Poundstretcher nears collapse as 3,000 jobs hang in balance",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "balance",
+        "collapse",
+        "hang",
+        "international",
+        "jobs",
+        "nears",
+        "news",
+        "poundstretcher",
+        "the"
+      ],
+      "source_excerpt": "Poundstretcher nears collapse as 3,000 jobs hang in balance The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmFYamRiTnpWTDVzaGkyUXo4ZGE5WEZDVWJuMUEyOVl0Q1dsa3haUTNFVE1oa0JOY3B0XzFxcVl0MTVsbXprTGxLYzU3cVpJbmZXdFVrMkl5TFFvQktOMkFDNTJLZVhvaVZTSDNJRF9UZWh2V1JJbHZITG52cU90bEc3M1h3OC0yUmU1TXhOeFNGcEtxS3hvcGNxTFI5Tm5NM2fSAZ4BQVVfeXFMTnRIcnZsbS1XY05nckMtZU5OMzhJMGZNMDk1blM3bWs2aTNVanktWHRNZHZELURyTmU5ZFgzYjMxSHRHaE82aC1EcnZSZnhYUl9Jc0Z4OWViR3VXSWY2ZEVCWGV5RHY5N0hOOE5sVjZhVWxuRUJHaGNmWlFUb0Q0MTRiWml4bl9YMGFzd0djQ0pzZGN1MG5BY1J1RXdTWEE?oc=5",
+          "published_at": "2026-12-28T16:19:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmFYamRiTnpWTDVzaGkyUXo4ZGE5WEZDVWJuMUEyOVl0Q1dsa3haUTNFVE1oa0JOY3B0XzFxcVl0MTVsbXprTGxLYzU3cVpJbmZXdFVrMkl5TFFvQktOMkFDNTJLZVhvaVZTSDNJRF9UZWh2V1JJbHZITG52cU90bEc3M1h3OC0yUmU1TXhOeFNGcEtxS3hvcGNxTFI5Tm5NM2fSAZ4BQVVfeXFMTnRIcnZsbS1XY05nckMtZU5OMzhJMGZNMDk1blM3bWs2aTNVanktWHRNZHZELURyTmU5ZFgzYjMxSHRHaE82aC1EcnZSZnhYUl9Jc0Z4OWViR3VXSWY2ZEVCWGV5RHY5N0hOOE5sVjZhVWxuRUJHaGNmWlFUb0Q0MTRiWml4bl9YMGFzd0djQ0pzZGN1MG5BY1J1RXdTWEE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e4dbb40713e469cca4f0f31e",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:06:46+00:00",
+      "last_update": "2026-12-28T17:06:46+00:00",
+      "event": "Petrol, diesel prices to remain unchanged for December 29",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "december",
+        "diesel",
+        "express",
+        "for",
+        "petrol",
+        "prices",
+        "remain",
+        "the",
+        "tribune",
+        "unchanged"
+      ],
+      "source_excerpt": "Petrol, diesel prices to remain unchanged for December 29 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjVHZThNaEFkUy11RWsyZi0wRW5ZbkdOT0RReTJuTkFWeENNaDhyVFZxa2UyaTNkd0lIWU5OYS1mdFpUS1duQ1JQZ0R4aXAwMmVsaXV2ZzdZWUxoSlpWZUo5d0Q2SEl6aGtPWG1FU0liY1ozdzhDTzQ5VEIzM2d1Z2s3dVpDZmJlT2xNbUxuOFI0VFQxUjM3ONIBoAFBVV95cUxPRU1WUVRma1pTTElid1lvYnhHbmx1dnhFUGRnOHR4NWtMTkRhNHh1cFI3Q25MaXJUa3FnQncxR21tVzRIM1BtTUJsQ3k3MWNCazZpYzFoaDF5LWdOanVibWNBODExNGlFaDVFWTNKSjhzLVFuQnlNTkJVMmhEajZIUHNKLWd5NWZHS3VtbkJHTXFrUUhMY19XRjE1cWlPSXhL?oc=5",
+          "published_at": "2026-12-28T17:06:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjVHZThNaEFkUy11RWsyZi0wRW5ZbkdOT0RReTJuTkFWeENNaDhyVFZxa2UyaTNkd0lIWU5OYS1mdFpUS1duQ1JQZ0R4aXAwMmVsaXV2ZzdZWUxoSlpWZUo5d0Q2SEl6aGtPWG1FU0liY1ozdzhDTzQ5VEIzM2d1Z2s3dVpDZmJlT2xNbUxuOFI0VFQxUjM3ONIBoAFBVV95cUxPRU1WUVRma1pTTElid1lvYnhHbmx1dnhFUGRnOHR4NWtMTkRhNHh1cFI3Q25MaXJUa3FnQncxR21tVzRIM1BtTUJsQ3k3MWNCazZpYzFoaDF5LWdOanVibWNBODExNGlFaDVFWTNKSjhzLVFuQnlNTkJVMmhEajZIUHNKLWd5NWZHS3VtbkJHTXFrUUhMY19XRjE1cWlPSXhL?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfc3ac58e59d8eb8cfac5d19",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:13:40+00:00",
+      "last_update": "2026-12-28T17:13:40+00:00",
+      "event": "'Entirely unprovoked, threat to peace': World outraged by US strikes on Cuban capital",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "all",
+        "and",
+        "been",
+        "capital",
+        "communist",
+        "completely",
+        "confirmed",
+        "cuba",
+        "cuban",
+        "donald",
+        "eliminated",
+        "entirely",
+        "facilities",
+        "had",
+        "havana",
+        "have",
+        "its",
+        "leadership",
+        "long",
+        "many",
+        "military",
+        "monday",
+        "offensive",
+        "our",
+        "outraged",
+        "peace",
+        "president",
+        "states",
+        "strike",
+        "strikes",
+        "struck",
+        "successful",
+        "that",
+        "the",
+        "there",
+        "threat",
+        "threatening",
+        "trump",
+        "united",
+        "unprovoked",
+        "was",
+        "weapons",
+        "were",
+        "which",
+        "world"
+      ],
+      "source_excerpt": "After long threatening its communist leadership, United States President Donald Trump confirmed on Monday that the US had struck military facilities in Cuba’s capital, Havana. “Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054364/entirely-unprovoked-threat-to-peace-world-outraged-by-us-strikes-on-cuban-capital",
+          "published_at": "2026-12-28T17:13:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054364/entirely-unprovoked-threat-to-peace-world-outraged-by-us-strikes-on-cuban-capital",
+        "publisher_url": "https://www.dawn.com/news/2054364/entirely-unprovoked-threat-to-peace-world-outraged-by-us-strikes-on-cuban-capital",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e80be4186d7eeec9bc2a37c2",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T17:42:00+00:00",
+      "last_update": "2026-12-28T17:42:00+00:00",
+      "event": "Trump calls Taiwan part of China: Is US policy changing?",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "almost",
+        "are",
+        "calls",
+        "changing",
+        "china",
+        "chinese",
+        "chips",
+        "donald",
+        "government",
+        "has",
+        "island",
+        "made",
+        "never",
+        "part",
+        "policy",
+        "president",
+        "prompting",
+        "referred",
+        "remember",
+        "remind",
+        "ruled",
+        "sunday",
+        "taipei",
+        "taiwan",
+        "that",
+        "the",
+        "trump",
+        "washington"
+      ],
+      "source_excerpt": "Trump calls Taiwan part of China: Is US policy changing? US President Donald Trump referred to Taiwan as part of China on Sunday, prompting Taipei to remind Washington that the Chinese government has never ruled the island. “Remember, almost all Chips are made in China...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696826-trump-calls-taiwan-part-of-china-is-us-policy-changing",
+          "published_at": "2026-12-28T17:42:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696826-trump-calls-taiwan-part-of-china-is-us-policy-changing",
+        "publisher_url": "https://www.geo.tv/latest/696826-trump-calls-taiwan-part-of-china-is-us-policy-changing",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cdf26eab3fe56a0b0e5396f6",
+      "remembered_at": "2026-12-28T17:59:16.153381+00:00",
+      "event_date": "2026-12-28T16:45:00+00:00",
+      "last_update": "2026-12-28T16:45:00+00:00",
+      "event": "What is a nor'easter? See full details as bomb cyclone threatens 70 million",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "bomb",
+        "coast",
+        "coastal",
+        "cyclone",
+        "details",
+        "east",
+        "easter",
+        "flooding",
+        "full",
+        "heavy",
+        "high",
+        "into",
+        "million",
+        "mountains",
+        "nor",
+        "powerful",
+        "pummels",
+        "rains",
+        "region",
+        "see",
+        "slamming",
+        "snow",
+        "the",
+        "threatens",
+        "turning",
+        "what",
+        "winds",
+        "with"
+      ],
+      "source_excerpt": "What is a nor’easter? See full details as bomb cyclone threatens 70 million A powerful nor’easter is slamming the East Coast, turning into a bomb cyclone as it pummels the region with high winds, heavy rains, coastal flooding, and heavy snow in the mountains. A nor’easter is a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696824-what-is-a-noreaster-see-full-details-as-bomb-cyclone-threatens-70-million",
+          "published_at": "2026-12-28T16:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696824-what-is-a-noreaster-see-full-details-as-bomb-cyclone-threatens-70-million",
+        "publisher_url": "https://www.geo.tv/latest/696824-what-is-a-noreaster-see-full-details-as-bomb-cyclone-threatens-70-million",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-28T07:22:30.768238+00:00"
+  "updated_at": "2026-12-28T17:59:16.153381+00:00"
 }

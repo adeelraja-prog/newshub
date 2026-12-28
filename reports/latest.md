@@ -1,17 +1,16 @@
-# News Hub report - Mon 28 Dec, 12:22 PM PKT
+# News Hub report - Mon 28 Dec, 10:59 PM PKT
 
 ## Collection
-- New items this run: 136 | items in rolling pool: 223
-- Unique story clusters: 190 (duplicates merged: 33)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
-- Items per outlet: Dawn Pakistan 20, ARY News 14, TechJuice 11, Geo News 10, Dawn Latest 10, Profit by Pakistan Today 10, Dawn 8, The Express Tribune 7, samaa tv 6, Al Jazeera 5, Investify 5, PhoneWorld 4
+- New items this run: 167 | items in rolling pool: 167
+- Unique story clusters: 144 (duplicates merged: 23)
+- Clusters dropped as already published/queued: 0; unchanged since last analysis: 0
+- Items per outlet: Geo News 17, ARY News 15, Al Jazeera 14, TechJuice 11, ProPakistani 10, samaa tv 8, Dawn 7, Profit by Pakistan Today 7, Engadget 6, Pakistan Today 6, The Express Tribune 5, Jang Urdu 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE GREAT? | https://www.youtube.com/watch?v=bId58PAe-3s
+- Adeel Raja Shorts: NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITICAL GAME! | https://www.youtube.com/watch?v=F2GPwwxPOO8
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -36,10 +35,10 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 15 items
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -212,19 +211,21 @@
 - [published] normal | Gilgit-Baltistan declares emergency as heavy snowfall blocks roads and | Sun 27 Dec, 12:56 AM PKT
 - [published] normal | Pakistan strongly condemns deadly Houthi missile attack on Riyadh | Sun 27 Dec, 07:44 AM PKT
 - [published] normal | Met Office technical glitch recording 0°C leaves Karachiites stunned | Sun 27 Dec, 08:34 AM PKT
-- [queued] promo | [YouTube] UMAR CHEEMA EXPOSED! JOURNALISM OR DALALI? | POLITICAL DEALS | Sun 27 Dec, 09:30 PM PKT
 - [published] normal | President Zardari vows Karachi cannot be separated from Sindh | Sun 27 Dec, 09:30 PM PKT
 - [published] normal | Pakistan needs urgent fixes for Test cricket woes | Sun 27 Dec, 09:40 PM PKT
-- [queued] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
+- [published] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
+- [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
 
 ## Publishing this run
-- Published 'Sindh boasts stronger local government system than other provinces, claims Sharjeel'.
+- Published '[YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | BENAZIR BHUTTO DEATH: THE UNTOLD STORY'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 0 | output tokens: 0
-- Errors: 5
+- Calls: 7 | prompt tokens: 16794 | output tokens: 6802
+- Errors: 7
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -233,15 +234,6 @@
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message"
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 213 column 7 (char 9205)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 190 column 7 (char 8324)
