@@ -336275,7 +336275,1286 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dd6e3b082eda7e9259eae661",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T22:52:58+00:00",
+      "last_update": "2026-12-29T01:15:59+00:00",
+      "event": "Gaza war death toll reaches 75,000",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "death",
+        "express",
+        "gaza",
+        "reaches",
+        "the",
+        "toll",
+        "tribune",
+        "war"
+      ],
+      "source_excerpt": "Gaza war death toll reaches 75,000 The Express Tribune",
+      "sources": [
+        {
+          "name": "Enidnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ1lmOTZEN0hQMjdzSjNjTURMRkpoQkZmeElWbUxRZUFmNmJnbUZkdURTUUxzRkQ2WUlQWS1WN3dOVkxTenRaWVlPaThrcXdUbkoxS1NaVGowX25wNGROQVdlU2pFdHhQTlV1UFZrTXBwSG5pZUV5eklOVF9PM1BLS2liY0VmSGJVSUlYbEhNczlocFY1TTFKMkVQSklzY3poWHowUzQzc2p6S0hFMFJXSmZHa0FSNWhHRFFjM0dlYVZJMjVRNFQ3d1hiQjVIbmN0eW9XSk9zZk44QlRaTFU5YW5SeG51SmxRellvTU9oT2Fpc3czMUE?oc=5",
+          "published_at": "2026-12-28T22:52:58+00:00"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm9oWWtQbm5vTGlzYTVKdnlKQkk4aUQ1Z3E0NzV0bG9TZm1VS2JZMGN3N0E1c0F4V3QzVG1jNkNneHBlMDdSODZXcHFaV1lBWDgxU3JPZkYxMHVDZ0R6Qm1CQkZHdXUtVGpub19qU0VPa2ZmSTNHQlgwajNFVE1oN3J4cHhCaFkyTmR6OA?oc=5",
+          "published_at": "2026-12-28T23:11:56+00:00"
+        },
+        {
+          "name": "InDaily South Australia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdndWSWljY0c1VnNpS25nano1WGYtejF6UDdqdjNjcGp1QzJCeFNzVmd3OE1SUnVrbUl6QllGNGZnOTA4OUVsbnh3cWRJMDB6WlJVeVRid0RtdTBacTRPdi10NXF0RVV4aWNFdnFIclV2ZjYtLTM3Y2NaNXY4Wjg5ZzVhSUpPMkUwQXZxTWRmTHlJZHdfSi1UdElyRzVyTXF0NmIzOWNKZw?oc=5",
+          "published_at": "2026-12-28T23:43:49+00:00"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVVTY0FlZGliYkdHZzh6dHVEMUF5S3pDbHI4SjNNNGh5cURnMU5NS19BNWpVcl9TS2J0UjhjaUltcHFWWERCYkJRd3ZEY0c3Y0VrZkR6azNITHJnYl9JcjJEbmNuYnVfSVFIc2JDRnNBRjRHS1RBdm5NZ3UzQlJoQ0MzWQ?oc=5",
+          "published_at": "2026-12-29T00:25:00+00:00"
+        },
+        {
+          "name": "Indiana Gazette Online",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ29kNVpCNElxWnhRQUVQT1A3NTdPVFJKRlZ4RGJwem9rRFNfczhZNXZ1YTRmT1FpX1RiQnh2U2NNdXhGYW1uZjFyaVZZeEhINWtESTA4a1hIZ2dnaGl5SjNISGtmNFAwUU15Y0dIT0JLclNNWXc3b0xfV1AtR2lCVDgzS2s3THI3NmVhZ1pHcE1hSW9ua05YRkRpWVpzVi1LckRNQTBoUnFnMkZTNDJzR3dRLTQ0R2F3OHlWelNzY1VWaThvNGV4OHhvcXdiczlOcV9oaDdlMERKRHBMUlJFUHJyYlJOekxxUWZGMnB0X3dvOXVsYWxwWGthUQ?oc=5",
+          "published_at": "2026-12-29T00:34:14+00:00"
+        },
+        {
+          "name": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3FlYlNlcDBhVkFHR0g1LUtRbzlsNjd2Um1saW44Y0VLbjNTMnlMZjZqUTQ2akFFZ0RTUmMwSGRDV0N3elhFUXp5eXdKMG9uNW93YnJ0Rks1WWQxNUNoNnpYOHJJakJMLXpuZ3Z1Q2NQeEtWWEYwcERYX3NobGRUaExtbHhKN1poMXN1bFl1VVdmZ2xiUllIR3dkbkNUaVplaEx1emU3bmhVR2dzY2c?oc=5",
+          "published_at": "2026-12-29T00:47:40+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEMHBTNXNQT1pPZExxMVF5Y1JTc1RaQlZGeXFXbFBydXVHXzZZNWJJOGRNQ0hOdC1tZDQwVTZnQUFVTlVJNFZrMkJxbFRtNW82TjFPdnhDUUVWdDhnTGlpMzQ1Z1FSRzhPZ2JPdElNQlpmY0lWb05reVp30gGCAUFVX3lxTE5JdndNNlliZjBpMkpuQlp6WHYtZTQ4OWp2c3NidTE4aWJtTXpaM3dWeUcyZ0lqS2hBWUYwT3RHM2JnNVJ4TjhSdzBqRzVyS0d5U0RQQzhpRFVtbW1LMUZMLS1ySU9yRUVQQUlsaW94cXdQTDdJSjZuUnJaSG1BWjFubVE?oc=5",
+          "published_at": "2026-12-29T01:15:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEMHBTNXNQT1pPZExxMVF5Y1JTc1RaQlZGeXFXbFBydXVHXzZZNWJJOGRNQ0hOdC1tZDQwVTZnQUFVTlVJNFZrMkJxbFRtNW82TjFPdnhDUUVWdDhnTGlpMzQ1Z1FSRzhPZ2JPdElNQlpmY0lWb05reVp30gGCAUFVX3lxTE5JdndNNlliZjBpMkpuQlp6WHYtZTQ4OWp2c3NidTE4aWJtTXpaM3dWeUcyZ0lqS2hBWUYwT3RHM2JnNVJ4TjhSdzBqRzVyS0d5U0RQQzhpRFVtbW1LMUZMLS1ySU9yRUVQQUlsaW94cXdQTDdJSjZuUnJaSG1BWjFubVE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7d8603e579f3550ddb1c210",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T17:36:56+00:00",
+      "last_update": "2026-12-29T00:09:28+00:00",
+      "event": "Trump warns Cuba of ‘crippling’ attack if it responds to US strikes on Havana",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "against",
+        "and",
+        "announced",
+        "attack",
+        "capital",
+        "crippling",
+        "cuba",
+        "cuban",
+        "devastating",
+        "donald",
+        "earlier",
+        "facilities",
+        "had",
+        "havana",
+        "long",
+        "military",
+        "monday",
+        "overwhelming",
+        "president",
+        "responds",
+        "retaliating",
+        "should",
+        "states",
+        "strikes",
+        "struck",
+        "that",
+        "the",
+        "threatening",
+        "today",
+        "trump",
+        "united",
+        "warned",
+        "warns",
+        "washington"
+      ],
+      "source_excerpt": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities in the Cuban capital after long",
+      "sources": [
+        {
+          "name": "Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmJOLUtRMkhNTExNWm9hcE9IYXhiVVdEaFZCRmRSVU5XQnpNU3hhZnpBNDU0OGlSR1d0YmFZazZjclJCT0NsMEUwdEtrako5RXN3cFNwclBzS2R4LUZLcmc5amxMNHlwUG1QMjJwRnlFLXhJLXY3TU1jMUpXTGtCUS1CNWxYTVhoVjJTY3o0YURnZ0RJWjRTME1pYjZIelduaGc?oc=5",
+          "published_at": "2026-12-28T17:36:56+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+          "published_at": "2026-12-28T17:58:30+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "published_at": "2026-12-28T22:34:25+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+          "published_at": "2026-12-29T00:09:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+        "publisher_url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c5fc8c327955e352636077b",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T01:04:00+00:00",
+      "last_update": "2026-12-29T01:15:59+00:00",
+      "event": "Putin admits 'responsibility' for missile entering Finland",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admits",
+        "entering",
+        "express",
+        "finland",
+        "for",
+        "missile",
+        "putin",
+        "responsibility",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Putin admits 'responsibility' for missile entering Finland The Express Tribune",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
+          "published_at": "2026-12-29T01:04:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkFYNnFNV1h0Z3N4dDd1TnpZS1Nlb3Y1emZlTWYxY0lvYjRsRTczcjR4S3ZSOFF4MlVBNmJyMXNIQkJnanBib2xaUGJVd0NHbDBnbm5ocTB3TVJfN1hiS2Rtd2RvQXJqcnB2LUR6UlNWMTFKR3FnWFZDeVY0QU5tYmpneUstc0hnbDVOWVJuSmI5aldmSmlEN9IBoAFBVV95cUxPeFF2UkhCcjJiSWZUcldzQ2hQRmlsc1NVclpITVVScVdEOXZUVkRLR3lpT0RMeUt3QUh4bWZEcy16aFRMWlptZzFNMDZzUlhQdzNHREQ1a1luel9Kc0U0LUx0Sl9WU0FDdjFxSXN3WVg4RUdNOUsySVJ1cjluZHJqdGdHY2I5aUJrOGxqOUJ2aVBkbWRVSU5iaW04WHRXS1d1?oc=5",
+          "published_at": "2026-12-29T01:15:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkFYNnFNV1h0Z3N4dDd1TnpZS1Nlb3Y1emZlTWYxY0lvYjRsRTczcjR4S3ZSOFF4MlVBNmJyMXNIQkJnanBib2xaUGJVd0NHbDBnbm5ocTB3TVJfN1hiS2Rtd2RvQXJqcnB2LUR6UlNWMTFKR3FnWFZDeVY0QU5tYmpneUstc0hnbDVOWVJuSmI5aldmSmlEN9IBoAFBVV95cUxPeFF2UkhCcjJiSWZUcldzQ2hQRmlsc1NVclpITVVScVdEOXZUVkRLR3lpT0RMeUt3QUh4bWZEcy16aFRMWlptZzFNMDZzUlhQdzNHREQ1a1luel9Kc0U0LUx0Sl9WU0FDdjFxSXN3WVg4RUdNOUsySVJ1cjluZHJqdGdHY2I5aUJrOGxqOUJ2aVBkbWRVSU5iaW04WHRXS1d1?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4797c0e15e6cb212e508d402",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T00:00:00+00:00",
+      "last_update": "2026-12-29T00:00:00+00:00",
+      "event": "Sindh govt to welcome New Year at Ranikot Fort",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "fort",
+        "govt",
+        "new",
+        "ranikot",
+        "sindh",
+        "the",
+        "tribune",
+        "welcome",
+        "year"
+      ],
+      "source_excerpt": "Sindh govt to welcome New Year at Ranikot Fort The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLW5FRkZXRmFfbkZ5M1RmYlhsR2NCTWZjYWh3a3pudUU0ZlQzTmxmeEd1bUtFTk03NGZKSmlGQ0RGdHpXblVkVURYTnByUHlydU1hTEhwNzQ4N2FMdWFCZUdNSDI5UG1NQXNBSG9uQ01nQ3ozdld5a0VBNWhsNk42V19KWEFTZXI4Z3pJ0gGTAUFVX3lxTFBTUDVVZ3ZTUmxEUnBEMHVFN0stUVVYbnBNUXRhOURuaHVqWXdvTVhsU0plOWhFY25faXFudzNhTE1MRFRDWEJHV3NSMkQxcFFrRWVrc1lFNlBLb0xvdVRaZGRtMEE3VlpDYTJubllnVTktQm14bTA1UFlEc0ROUDhxWnJhQXNEOUVRaGN3TGFLTkZiVQ?oc=5",
+          "published_at": "2026-12-29T00:00:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLW5FRkZXRmFfbkZ5M1RmYlhsR2NCTWZjYWh3a3pudUU0ZlQzTmxmeEd1bUtFTk03NGZKSmlGQ0RGdHpXblVkVURYTnByUHlydU1hTEhwNzQ4N2FMdWFCZUdNSDI5UG1NQXNBSG9uQ01nQ3ozdld5a0VBNWhsNk42V19KWEFTZXI4Z3pJ0gGTAUFVX3lxTFBTUDVVZ3ZTUmxEUnBEMHVFN0stUVVYbnBNUXRhOURuaHVqWXdvTVhsU0plOWhFY25faXFudzNhTE1MRFRDWEJHV3NSMkQxcFFrRWVrc1lFNlBLb0xvdVRaZGRtMEE3VlpDYTJubllnVTktQm14bTA1UFlEc0ROUDhxWnJhQXNEOUVRaGN3TGFLTkZiVQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9231014b383bdb08c555d82d",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:37:12+00:00",
+      "last_update": "2026-12-28T23:37:12+00:00",
+      "event": "Aimal urges PTI clarity on provinces",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aimal",
+        "clarity",
+        "express",
+        "provinces",
+        "pti",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "Aimal urges PTI clarity on provinces The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVUGwxT2x5VTFpUkpRYVlBZTh0UlJrQm9Xd1kzYVYxMXgyT3NxNnM3TWs3OVVhSnN3U2FyY2NoRmMyWFJ4TFJtR29rX2h4dFQxMXdyb19wSFF4NlNMRW5RTjBoNVJ6a05PZXJxLTBJVmVsYlUtUEcyQjdvNmxFZ9IBhgFBVV95cUxOXzlyMFh5QWZlZVFrRk80VXlRR3lDYVNVb1g1NTdGUlNrazZhbUhpR1dyeFVhOEFNeVMxSGJ5LURYM0VKdE5LekxvNlhPeHBTOFhlNDhONFFIWHFTSjl6SGhXeGwxbUt0U0l6UG5jcTNOTG9VZ0lkSXJrWXZzRnJZNTN4SzN5UQ?oc=5",
+          "published_at": "2026-12-28T23:37:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVUGwxT2x5VTFpUkpRYVlBZTh0UlJrQm9Xd1kzYVYxMXgyT3NxNnM3TWs3OVVhSnN3U2FyY2NoRmMyWFJ4TFJtR29rX2h4dFQxMXdyb19wSFF4NlNMRW5RTjBoNVJ6a05PZXJxLTBJVmVsYlUtUEcyQjdvNmxFZ9IBhgFBVV95cUxOXzlyMFh5QWZlZVFrRk80VXlRR3lDYVNVb1g1NTdGUlNrazZhbUhpR1dyeFVhOEFNeVMxSGJ5LURYM0VKdE5LekxvNlhPeHBTOFhlNDhONFFIWHFTSjl6SGhXeGwxbUt0U0l6UG5jcTNOTG9VZ0lkSXJrWXZzRnJZNTN4SzN5UQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8bdd51027de72849df79d970",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:02:10+00:00",
+      "last_update": "2026-12-28T23:02:10+00:00",
+      "event": "Pakistan wants Taliban action against terrorists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "express",
+        "pakistan",
+        "taliban",
+        "terrorists",
+        "the",
+        "tribune",
+        "wants"
+      ],
+      "source_excerpt": "Pakistan wants Taliban action against terrorists The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaktkQWt1SjlJWkNpVzRmYTY5QkN2ZGp3YjEwVERmRkNDejE5X3g0N29oNENFS29ObkV1bHdQWnRhVGFBRXRmZVZXUlA3d3NaemFmdVRBNWdrbmQxMmc2RHJnaVpPcVhwNnhmLUc2MnhjQ0wtcms3LXV3TElOdzRvdnFOaDNQM1dCWTZhX3RB0gGWAUFVX3lxTE1vOFMzTnBJU2R2NG1ocld6RE50UVczMjBNcGJzMjRhckMtV1BsQ250UTJvMVBSQzFsWWdKQW5XQjR6dXNUbEo4LTR5UU1ZYTFIcDZaWnN4TEZRZEJ0NXBpekVYZWpYalB5aFRNb1RHYXI2WE91S3dvMDZMMGNUYzVkdFdkd1FUeVk4R21ad014R01HcVgwdw?oc=5",
+          "published_at": "2026-12-28T23:02:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaktkQWt1SjlJWkNpVzRmYTY5QkN2ZGp3YjEwVERmRkNDejE5X3g0N29oNENFS29ObkV1bHdQWnRhVGFBRXRmZVZXUlA3d3NaemFmdVRBNWdrbmQxMmc2RHJnaVpPcVhwNnhmLUc2MnhjQ0wtcms3LXV3TElOdzRvdnFOaDNQM1dCWTZhX3RB0gGWAUFVX3lxTE1vOFMzTnBJU2R2NG1ocld6RE50UVczMjBNcGJzMjRhckMtV1BsQ250UTJvMVBSQzFsWWdKQW5XQjR6dXNUbEo4LTR5UU1ZYTFIcDZaWnN4TEZRZEJ0NXBpekVYZWpYalB5aFRNb1RHYXI2WE91S3dvMDZMMGNUYzVkdFdkd1FUeVk4R21ad014R01HcVgwdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d816eb5a64235d574713a35a",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:53:40+00:00",
+      "last_update": "2026-12-28T23:53:40+00:00",
+      "event": "TODAY’S PAPER | December 29, 2026 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "epaper",
+        "express",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | December 29, 2026 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHVxNVN0YkREeW00TW4zelc3c3hQTU1MTlVsZlhqX1hZZUIwZE95aEM0Qi1raXh1M2MyUHZSU2p3b3VucUF4VnJOenB0dkNhaEpLbVl6SkFKUDZzcDUwWDh5a2ZCNlRHYl9wdUZJdUo0SndyMTFfaTNzMVBYZnphSkV1QWdid0p0NUt5eW4xUUstRlpwaHhxOXNKcFY0Mm90QTVoRkc4UQ?oc=5",
+          "published_at": "2026-12-28T23:53:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHVxNVN0YkREeW00TW4zelc3c3hQTU1MTlVsZlhqX1hZZUIwZE95aEM0Qi1raXh1M2MyUHZSU2p3b3VucUF4VnJOenB0dkNhaEpLbVl6SkFKUDZzcDUwWDh5a2ZCNlRHYl9wdUZJdUo0SndyMTFfaTNzMVBYZnphSkV1QWdid0p0NUt5eW4xUUstRlpwaHhxOXNKcFY0Mm90QTVoRkc4UQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ea45e758cbdc5657d294b22",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:37:12+00:00",
+      "last_update": "2026-12-28T23:37:12+00:00",
+      "event": "PM assures support after deadly snowfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "assures",
+        "deadly",
+        "express",
+        "snowfall",
+        "support",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM assures support after deadly snowfall The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0kzbm0zdzhsc0ItTEY0aTFJWllQQXV1dXg4cDk1ck9tSGlKakoxRDlkZGVucXFmVXZydlZSU1loUHMwZVViVGlHejhKOS15ZUNBbFl3RWdSenZHWWxRR1dFeXM1TzlwbE9mS2RsVTdTTXd5Yy1ZVXM0VzZTbTU1NzQxMNIBiwFBVV95cUxQdUhYaVQxWVYyQ2JVZ2ZmWDJpYm5WWkNscy1SbFRKMTV4U09LekJSX2Z0VDZlc3BHeS1IZFJOejRxMHU4Q19TZVVuS1R2VG1CRklMRllsYXozc3M4alpQSWlYZExFTlduOXFhSzE4cVFHVERxOHJDeldOeURnZE1CcFIyY1h3LU00UFhj?oc=5",
+          "published_at": "2026-12-28T23:37:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0kzbm0zdzhsc0ItTEY0aTFJWllQQXV1dXg4cDk1ck9tSGlKakoxRDlkZGVucXFmVXZydlZSU1loUHMwZVViVGlHejhKOS15ZUNBbFl3RWdSenZHWWxRR1dFeXM1TzlwbE9mS2RsVTdTTXd5Yy1ZVXM0VzZTbTU1NzQxMNIBiwFBVV95cUxQdUhYaVQxWVYyQ2JVZ2ZmWDJpYm5WWkNscy1SbFRKMTV4U09LekJSX2Z0VDZlc3BHeS1IZFJOejRxMHU4Q19TZVVuS1R2VG1CRklMRllsYXozc3M4alpQSWlYZExFTlduOXFhSzE4cVFHVERxOHJDeldOeURnZE1CcFIyY1h3LU00UFhj?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "280078fea6530670795c5ea6",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T00:54:38+00:00",
+      "last_update": "2026-12-29T00:54:38+00:00",
+      "event": "Hasina's homecoming dream ends in deadly violence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deadly",
+        "dream",
+        "ends",
+        "express",
+        "hasina",
+        "homecoming",
+        "the",
+        "tribune",
+        "violence"
+      ],
+      "source_excerpt": "Hasina's homecoming dream ends in deadly violence The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0xadDhoc3JsRlpvMDJwQnhVTWxUUjIyREFfYXRNTlhlTnVIRkV2Rkk4alVDcnczSXJBZUdOaTJlSXJTaU5rUnNVOUx4ZzJ4VG1QX2dldVJZUVAxUFlRbUF3c3NTYUVqNjZidmxLWnI3RHhmZHc1RS00azVvcnBuZ1dQcWJWWVpWUHdYSkJ30gGWAUFVX3lxTFA2Z0lydUxlZmpqVXlMdTVkU1h4LVh0eVNLUVB4T1ZMSjhRWXFJdjV4elh6SVhrVjU1ZTFmdGdHU3lWRTVjSVotQmI1SWRGTGUxLTB4aWpqVEE3R0hrU1Z1blpSVjJ6NDhGQlg0aTBoSE84aGZ5SmRDNldUQW8zdWZyc2xkNUNZT0hEYmNzUkN5dkMwX2RNZw?oc=5",
+          "published_at": "2026-12-29T00:54:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0xadDhoc3JsRlpvMDJwQnhVTWxUUjIyREFfYXRNTlhlTnVIRkV2Rkk4alVDcnczSXJBZUdOaTJlSXJTaU5rUnNVOUx4ZzJ4VG1QX2dldVJZUVAxUFlRbUF3c3NTYUVqNjZidmxLWnI3RHhmZHc1RS00azVvcnBuZ1dQcWJWWVpWUHdYSkJ30gGWAUFVX3lxTFA2Z0lydUxlZmpqVXlMdTVkU1h4LVh0eVNLUVB4T1ZMSjhRWXFJdjV4elh6SVhrVjU1ZTFmdGdHU3lWRTVjSVotQmI1SWRGTGUxLTB4aWpqVEE3R0hrU1Z1blpSVjJ6NDhGQlg0aTBoSE84aGZ5SmRDNldUQW8zdWZyc2xkNUNZT0hEYmNzUkN5dkMwX2RNZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2e4fd11660652872305d6b95",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T01:15:59+00:00",
+      "last_update": "2026-12-29T01:15:59+00:00",
+      "event": "China says US trade policies hurt allies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allies",
+        "china",
+        "express",
+        "hurt",
+        "policies",
+        "says",
+        "the",
+        "trade",
+        "tribune"
+      ],
+      "source_excerpt": "China says US trade policies hurt allies The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckt5bDVNdndxZnR0UHc2RF9kMGJaTmZsdU9JbHBVbEtGRERFY0VqMEdCUGNTcVkteF9rOWVQQVVNTGJxWXo1enVETFNnWmFGc09RSU90cjFaclNzcUNxVXhabTNxMVo3eVV0eWdYRzJ5NE1fMDhaOU01M0NoN3VscDRzb9IBiwFBVV95cUxPMXFYWGVKLUw3dHJSTUdsZXVJbmtWOWlzTndQX2ZRY0xCRmZlb24wd3FjSUYtNVA1VzZ0b2FlV1JLN08zN2toQ0tnT1FrOXVvR2F6S19Vb1B0LXdMeGJfVHg3dkJyMlVlNWg2TGlPRjBXQ1FMMWtsTTlGZmFkUHhUWVF4NTQ1NHNpSFE4?oc=5",
+          "published_at": "2026-12-29T01:15:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckt5bDVNdndxZnR0UHc2RF9kMGJaTmZsdU9JbHBVbEtGRERFY0VqMEdCUGNTcVkteF9rOWVQQVVNTGJxWXo1enVETFNnWmFGc09RSU90cjFaclNzcUNxVXhabTNxMVo3eVV0eWdYRzJ5NE1fMDhaOU01M0NoN3VscDRzb9IBiwFBVV95cUxPMXFYWGVKLUw3dHJSTUdsZXVJbmtWOWlzTndQX2ZRY0xCRmZlb24wd3FjSUYtNVA1VzZ0b2FlV1JLN08zN2toQ0tnT1FrOXVvR2F6S19Vb1B0LXdMeGJfVHg3dkJyMlVlNWg2TGlPRjBXQ1FMMWtsTTlGZmFkUHhUWVF4NTQ1NHNpSFE4?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dfd68e1af2f8d17867b569b5",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T01:01:57+00:00",
+      "last_update": "2026-12-29T01:01:57+00:00",
+      "event": "PM pledges support to business community",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "business",
+        "community",
+        "express",
+        "pledges",
+        "support",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM pledges support to business community The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVQ2d3ZNYVU3QkdNVW1ZR3hVOVFuVUZ2REtfaVRtZmgyWklUUlpVd1hKN2VvZmtNZTBLX2R3Y0JOaXVnZzIzMHRtRFpTM2tOYUZVaVBkT2gxN0tTeVdhQzR4TThNT0NIR3E1Vjk4SkhuQmI2YWdDMXExWVRmMTV6NTZ3QdIBiwFBVV95cUxPN21zcVJsU2ZaaGw1bzhfWWV0NXB4U0ZYQUd6MFkySDBtMVEtQ3J1enhWbnJRMV9uUGFna01XUTN2Q24yczBvWDc1LXBSZFpqYU03b3M5Mk5xN1djNDNwU3o1eUpHSDYxV3R3U1FsOEItd3BDUWZsNlFxbTBWSnZ0Zk9hcVg4VjA4TnJJ?oc=5",
+          "published_at": "2026-12-29T01:01:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVQ2d3ZNYVU3QkdNVW1ZR3hVOVFuVUZ2REtfaVRtZmgyWklUUlpVd1hKN2VvZmtNZTBLX2R3Y0JOaXVnZzIzMHRtRFpTM2tOYUZVaVBkT2gxN0tTeVdhQzR4TThNT0NIR3E1Vjk4SkhuQmI2YWdDMXExWVRmMTV6NTZ3QdIBiwFBVV95cUxPN21zcVJsU2ZaaGw1bzhfWWV0NXB4U0ZYQUd6MFkySDBtMVEtQ3J1enhWbnJRMV9uUGFna01XUTN2Q24yczBvWDc1LXBSZFpqYU03b3M5Mk5xN1djNDNwU3o1eUpHSDYxV3R3U1FsOEItd3BDUWZsNlFxbTBWSnZ0Zk9hcVg4VjA4TnJJ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "800634f70cd2f268f21f3b1a",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T00:12:02+00:00",
+      "last_update": "2026-12-29T00:12:02+00:00",
+      "event": "'Mehfil' attracts 5,000 Lahoris for musical celebration",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "attracts",
+        "celebration",
+        "express",
+        "for",
+        "lahoris",
+        "mehfil",
+        "musical",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "'Mehfil' attracts 5,000 Lahoris for musical celebration The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXpSeF9JMWliamJfU3h6Y1pUMHhVbW93X3ZZMzl5YzBrZ2RmbjUzb2RHSlZYVW1VcXBabjd0Mlp4MGJYTklDQmxwT2h5U1R3NWR4aUg5TmRSdDVqaUowWUU1QWFWQW9mUjF5NWx0LU5oM1gyb3JtX0FiLTlOMmh6LXZhOHI3YlF6SWsxSk1NTkliVFnSAZsBQVVfeXFMTUpDTFhFMkZ3eHk4dXByNkdxWFRsM1NCT0F2ZEdCaDdtMGNiamtfb3FmQXNSX1VCLTZsVlNPb21yYzUtSC1EcWdBN21xc0lmVGlsT1RRUHliVFNIQUMzNEhsT05sSUFRQ1BOOUU5TWZqeWdVWGJfYUpwRE9hLW1lVWo3UHhuTnhsT0dSMnlDSUg0NHV5dGlMaW9jcWs?oc=5",
+          "published_at": "2026-12-29T00:12:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXpSeF9JMWliamJfU3h6Y1pUMHhVbW93X3ZZMzl5YzBrZ2RmbjUzb2RHSlZYVW1VcXBabjd0Mlp4MGJYTklDQmxwT2h5U1R3NWR4aUg5TmRSdDVqaUowWUU1QWFWQW9mUjF5NWx0LU5oM1gyb3JtX0FiLTlOMmh6LXZhOHI3YlF6SWsxSk1NTkliVFnSAZsBQVVfeXFMTUpDTFhFMkZ3eHk4dXByNkdxWFRsM1NCT0F2ZEdCaDdtMGNiamtfb3FmQXNSX1VCLTZsVlNPb21yYzUtSC1EcWdBN21xc0lmVGlsT1RRUHliVFNIQUMzNEhsT05sSUFRQ1BOOUU5TWZqeWdVWGJfYUpwRE9hLW1lVWo3UHhuTnhsT0dSMnlDSUg0NHV5dGlMaW9jcWs?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b479a82963512c500f8600fe",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:41:35+00:00",
+      "last_update": "2026-12-28T23:41:35+00:00",
+      "event": "Ronaldo calls on world leaders to end wars, says people should not live in fear",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "and",
+        "award",
+        "awards",
+        "beyond",
+        "calls",
+        "cristiano",
+        "december",
+        "developments",
+        "dubai",
+        "end",
+        "fear",
+        "football",
+        "globe",
+        "globe_soccer",
+        "has",
+        "leaders",
+        "legend",
+        "live",
+        "not",
+        "peace",
+        "people",
+        "portuguese",
+        "presents",
+        "restore",
+        "ronaldo",
+        "says",
+        "should",
+        "soccer",
+        "szl",
+        "the",
+        "urged",
+        "wars",
+        "with",
+        "world"
+      ],
+      "source_excerpt": "László Bölöni presents Cristiano Ronaldo with an award at the 2026 BEYOND Developments Globe Soccer Awards in Dubai on December 28.—X/@Globe_Soccer DUBAI: Portuguese football legend Cristiano Ronaldo has urged world leaders to end wars and restore peace,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696857-cristiano-ronaldo-calls-on-world-leaders-to-end-wars-says-people-should-not-live-in-fear",
+          "published_at": "2026-12-28T23:41:35+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR1FDSE0wOExqd3VRb3lMMjk1V2JES09BUTN3RDJCNzY1QjhJbjE5cHZHcWVzNHE3Rm5qUTd4VXVLYy1TTllMejNvcFRPNkxadkNKMkhxSWhjUV9MV1NUVzgyekJoMkk2WEg3UnI5WXd0MlZSRWxMcm1HYWJCUVhJYzlMUGZaTFN6MktWTUJWUVBaZl9lUDFmak9oQ1BzcUtiSVFYV1BXOXRqM3hjdWhnX1pnN2hZLUl0bHcwVnBB?oc=5",
+          "published_at": "2026-12-28T23:41:35+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVm9xc1ZvUUxLQjQ1SzJPeTNWY1ZtOUhyaWZuS2xNa3hZb0llWmVtS2gtRDhUeC1mQWVYeFVNbUZwcFhHMVNmTTJJamRHVmNXNDJ1T09pR3MyUTRuRGEzaklCdmVzcUZ5MEFRRGtfdy1YMGxvemJpNDY2ZHk0ejh4OTUzSzJGOTJJUURENG5TR1RseUV2ZU9QRkRsLWRhU2FwYmh2dmtaR0xtdE1RRm1uWA?oc=5",
+          "published_at": "2026-12-28T23:41:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696857-cristiano-ronaldo-calls-on-world-leaders-to-end-wars-says-people-should-not-live-in-fear",
+        "publisher_url": "https://www.geo.tv/latest/696857-cristiano-ronaldo-calls-on-world-leaders-to-end-wars-says-people-should-not-live-in-fear",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f1e67c002078af84d0955909",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:31:48+00:00",
+      "last_update": "2026-12-28T23:31:48+00:00",
+      "event": "UN Security Council to meet today as US strikes on Cuba draw outrage from across the world",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "across",
+        "action",
+        "and",
+        "attend",
+        "backs",
+        "brazil",
+        "calls",
+        "charter",
+        "china",
+        "city",
+        "colombia",
+        "condemn",
+        "council",
+        "cuba",
+        "draw",
+        "france",
+        "from",
+        "guterres",
+        "headquarters",
+        "international",
+        "law",
+        "march",
+        "meet",
+        "meeting",
+        "mexico",
+        "military",
+        "nations",
+        "new",
+        "outrage",
+        "people",
+        "reuters",
+        "russia",
+        "security",
+        "strikes",
+        "the",
+        "today",
+        "united",
+        "violation",
+        "world",
+        "york"
+      ],
+      "source_excerpt": "People attend a Security Council meeting at the United Nations headquarters in New York City, U.S., March 18, 2025.— Reuters Guterres calls US strikes a violation of international law, UN Charter.Russia, China, Brazil, Mexico and France condemn military action.Colombia backs US,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696856-un-security-council-to-meet-today-over-us-strikes-on-cuba-as-global-condemnation-mounts",
+          "published_at": "2026-12-28T23:31:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696856-un-security-council-to-meet-today-over-us-strikes-on-cuba-as-global-condemnation-mounts",
+        "publisher_url": "https://www.geo.tv/latest/696856-un-security-council-to-meet-today-over-us-strikes-on-cuba-as-global-condemnation-mounts",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c09921fb89e030014f4c18de",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T00:33:45+00:00",
+      "last_update": "2026-12-29T00:33:45+00:00",
+      "event": "PPP's 'divisive' rhetoric echoes 'udhar tum, idhar hum': Asif",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "asif",
+        "divisive",
+        "echoes",
+        "express",
+        "hum",
+        "idhar",
+        "ppp",
+        "rhetoric",
+        "the",
+        "tribune",
+        "tum",
+        "udhar"
+      ],
+      "source_excerpt": "PPP's 'divisive' rhetoric echoes 'udhar tum, idhar hum': Asif The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjE0VFFQaE1FNXNRclVpdUhiZlJhdkpNS3F1eTY1SUdVdHZMTW45dThTRHRibWtVSkszUHM3NFJBa3BLSWthYWVJLVNDVTR0SFo1RmtSQ2VCS0NjQWYzeXNIQk45Qno4bDNMNDNDcHZBOWF1dHE2b3lXY0ZiaDVTYUc3STJvTHUxd05IaUZQX1JEdUZNZkHSAZ4BQVVfeXFMTnlzYTlwVkw4M3d6X256ME5aeDF1Z0lBR1pVd2N5WjRPb1ZGa0Y5Y0F0RDU4cFNaQ0V4ZUgwWWF3OGVCQnFGZ2tYRHd4dVhOWUE2emV1VVBOTDNuSXhNRTI3UkNwMVZpMGp2aEp3cmdVZUdCYWRVeGh5SGtyMlVna3cxQ2hDbGN0QTEyTTlUc09ZT0djRjhUZ2pTUVNaeGc?oc=5",
+          "published_at": "2026-12-29T00:33:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjE0VFFQaE1FNXNRclVpdUhiZlJhdkpNS3F1eTY1SUdVdHZMTW45dThTRHRibWtVSkszUHM3NFJBa3BLSWthYWVJLVNDVTR0SFo1RmtSQ2VCS0NjQWYzeXNIQk45Qno4bDNMNDNDcHZBOWF1dHE2b3lXY0ZiaDVTYUc3STJvTHUxd05IaUZQX1JEdUZNZkHSAZ4BQVVfeXFMTnlzYTlwVkw4M3d6X256ME5aeDF1Z0lBR1pVd2N5WjRPb1ZGa0Y5Y0F0RDU4cFNaQ0V4ZUgwWWF3OGVCQnFGZ2tYRHd4dVhOWUE2emV1VVBOTDNuSXhNRTI3UkNwMVZpMGp2aEp3cmdVZUdCYWRVeGh5SGtyMlVna3cxQ2hDbGN0QTEyTTlUc09ZT0djRjhUZ2pTUVNaeGc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d2eab276b00027ec8594e5a5",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-29T00:45:00+00:00",
+      "last_update": "2026-12-29T00:45:00+00:00",
+      "event": "Ahsan Iqbal calls for strong development partnership with Bangladesh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "bangladesh",
+        "calls",
+        "development",
+        "dunya",
+        "for",
+        "iqbal",
+        "news",
+        "partnership",
+        "strong",
+        "with"
+      ],
+      "source_excerpt": "Ahsan Iqbal calls for strong development partnership with Bangladesh Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYU42Q253Uk1kTUVkYWtTMnVXVmpuUlNDdHhrNW1jaGFmWmtoVmtaZDlXT0pabG5VcG50UFJZUmdKLThDSWRyeGVVSWM3TVlNb2tXZlQ4S1pLNms3MUxwS2VYU1J6eFRqM2tiX0hhSWZBVnk4NUU4bE9aWHhGWG1lVlBjWVZPMktPanBaZjcydnFodTNOaDNJREI0YkRqRmxpS21vYTV6QUpJc1BIamfSAVZBVV95cUxNZXRGLXNzbmZJWHMxMWFRcUdCZlloNE9iblhyT2prdDF4bjdIMk5JcVM0dE15VWdBZUx0cURtQmRReWN4eF8wQUtHRklIMWNZbHg1aG1SQQ?oc=5",
+          "published_at": "2026-12-29T00:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYU42Q253Uk1kTUVkYWtTMnVXVmpuUlNDdHhrNW1jaGFmWmtoVmtaZDlXT0pabG5VcG50UFJZUmdKLThDSWRyeGVVSWM3TVlNb2tXZlQ4S1pLNms3MUxwS2VYU1J6eFRqM2tiX0hhSWZBVnk4NUU4bE9aWHhGWG1lVlBjWVZPMktPanBaZjcydnFodTNOaDNJREI0YkRqRmxpS21vYTV6QUpJc1BIamfSAVZBVV95cUxNZXRGLXNzbmZJWHMxMWFRcUdCZlloNE9iblhyT2prdDF4bjdIMk5JcVM0dE15VWdBZUx0cURtQmRReWN4eF8wQUtHRklIMWNZbHg1aG1SQQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df7fc8b54f0fafbdf04c89b3",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:27:52+00:00",
+      "last_update": "2026-12-28T23:27:52+00:00",
+      "event": "Musadik asks HC to clear air on UK visit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "air",
+        "asks",
+        "clear",
+        "express",
+        "musadik",
+        "the",
+        "tribune",
+        "visit"
+      ],
+      "source_excerpt": "Musadik asks HC to clear air on UK visit The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGdINVo2a0FfX2tfZ1AzNkdYMDRoNDdneXE3cTl4ckZGdW5TNXptQnpBdEVOOTFlTWVtTzZHTXlnMms5d0FtQTdsSE41VzZXM19hZmpzR1ZEQXItM3BaVkJaOWt6VzlCR1JHSUpHblN5SE53MFN3b1Nwb0I0cHRlQTVrUdIBiwFBVV95cUxQSmZHTjVPUUhvZ2VHLV9fRkRMczJNaGNUMVBoM1JJRVh6cUxvbHR1UF9ubk5iQjJPTFVJUU5NZ0dnR3AyNEJPd3kyay1JUlAxbmRiYVBsUGZGSXcyeVNPR3R0dDV0ZGxST2ZLaXI1TW4tekJIQ0s4MjdEMTZjMzQ1ajdLLXFmaUYzZEpN?oc=5",
+          "published_at": "2026-12-28T23:27:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGdINVo2a0FfX2tfZ1AzNkdYMDRoNDdneXE3cTl4ckZGdW5TNXptQnpBdEVOOTFlTWVtTzZHTXlnMms5d0FtQTdsSE41VzZXM19hZmpzR1ZEQXItM3BaVkJaOWt6VzlCR1JHSUpHblN5SE53MFN3b1Nwb0I0cHRlQTVrUdIBiwFBVV95cUxQSmZHTjVPUUhvZ2VHLV9fRkRMczJNaGNUMVBoM1JJRVh6cUxvbHR1UF9ubk5iQjJPTFVJUU5NZ0dnR3AyNEJPd3kyay1JUlAxbmRiYVBsUGZGSXcyeVNPR3R0dDV0ZGxST2ZLaXI1TW4tekJIQ0s4MjdEMTZjMzQ1ajdLLXFmaUYzZEpN?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df4f22907541405590ae4e07",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:23:27+00:00",
+      "last_update": "2026-12-28T23:23:27+00:00",
+      "event": "Thousands rally across Europe against US military strikes on Cuba",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "across",
+        "against",
+        "and",
+        "anthem",
+        "caribbean",
+        "cuba",
+        "december",
+        "demonstration",
+        "demonstrator",
+        "during",
+        "europe",
+        "fist",
+        "hand",
+        "heart",
+        "her",
+        "intervention",
+        "juan",
+        "military",
+        "over",
+        "places",
+        "puerto",
+        "raises",
+        "rally",
+        "revolutionary",
+        "rico",
+        "san",
+        "solidarity",
+        "strikes",
+        "sung",
+        "the",
+        "thousands",
+        "version",
+        "with"
+      ],
+      "source_excerpt": "A demonstrator raises her fist and places her hand over her heart as the revolutionary version of Puerto Rico's anthem is sung during a demonstration in solidarity with Cuba and against US military intervention in the Caribbean, in San Juan, Puerto Rico, December 28, 2026. —...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696855-thousands-rally-across-europe-against-us-military-strikes-on-cuba",
+          "published_at": "2026-12-28T23:23:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696855-thousands-rally-across-europe-against-us-military-strikes-on-cuba",
+        "publisher_url": "https://www.geo.tv/latest/696855-thousands-rally-across-europe-against-us-military-strikes-on-cuba",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "762b7d817d5c5cde67c7a0c5",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:21:29+00:00",
+      "last_update": "2026-12-28T23:21:29+00:00",
+      "event": "Security forces kill three terrorists in Hangu",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "forces",
+        "hangu",
+        "kill",
+        "security",
+        "terrorists",
+        "the",
+        "three",
+        "tribune"
+      ],
+      "source_excerpt": "Security forces kill three terrorists in Hangu The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFhUSVdWOEJJLTQyZnprcDFEYnFBQmY4YWlJZlJzVmJBRWx5RGViN0FmQ2JWRzFzNGlacWFGemlEUHRZSWdXcVYzeFhkWXR6dHRWeGh3TncxVExMMjRWbFFNWjNULTM2S185UjlnQlVUSEdoaHhKVzFLTlc5ZkhQMm9ObHMxd1o4TmZJ0gGTAUFVX3lxTFBHMTNNWFVlTHBSaXFUbUVUNnNaME1ZbEVZNnVoNDA2VWNtYV9vanRwRmpRN3h5NjNNek9lTmFBYm5wQndkdmVTbzB2VTBRNFNsWFVKeUloRV9SOFptcHpHYkRxM1NxdzNhbHpFSGhNMkc1bFpNVXBNTzJLWnV2ZVZHamlJNjF5UjZiUW43OENDbzBXRQ?oc=5",
+          "published_at": "2026-12-28T23:21:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFhUSVdWOEJJLTQyZnprcDFEYnFBQmY4YWlJZlJzVmJBRWx5RGViN0FmQ2JWRzFzNGlacWFGemlEUHRZSWdXcVYzeFhkWXR6dHRWeGh3TncxVExMMjRWbFFNWjNULTM2S185UjlnQlVUSEdoaHhKVzFLTlc5ZkhQMm9ObHMxd1o4TmZJ0gGTAUFVX3lxTFBHMTNNWFVlTHBSaXFUbUVUNnNaME1ZbEVZNnVoNDA2VWNtYV9vanRwRmpRN3h5NjNNek9lTmFBYm5wQndkdmVTbzB2VTBRNFNsWFVKeUloRV9SOFptcHpHYkRxM1NxdzNhbHpFSGhNMkc1bFpNVXBNTzJLWnV2ZVZHamlJNjF5UjZiUW43OENDbzBXRQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "156f3b9fb328c87edfc3caa4",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:21:29+00:00",
+      "last_update": "2026-12-28T23:21:29+00:00",
+      "event": "CSS exam to start from January 27",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "css",
+        "exam",
+        "express",
+        "from",
+        "january",
+        "start",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "CSS exam to start from January 27 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2OEZKakdiay1yZWhwLXB4QjU0N0hsZnBWeFF5a1YtSkpRVVppZ0V5WHFzQ19qNGR6aS1JZWtabU5nS29kWl9rdUhfWXVUUWgwdXBNZ2N1VHJNbmRRU2FPeFExUzdRVklXQlE3djhsdGNJR3lrVUVxWjZn0gGCAUFVX3lxTE0xYlV5VlRDemRCYTBwSC1OSzhVQmEyTEFnVVdiT3NfZ2NNZ01OMzd2Y241MkE5NlFtVWZFY2VxYXFWeFZfSkR6bmFEQzBocGc5LTlrcUg2SzhuN1ZNTmVKNzhCdVR3X0RPNmRaRzZqcXd6NjktLXdldTRwcHBITHJYT1E?oc=5",
+          "published_at": "2026-12-28T23:21:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2OEZKakdiay1yZWhwLXB4QjU0N0hsZnBWeFF5a1YtSkpRVVppZ0V5WHFzQ19qNGR6aS1JZWtabU5nS29kWl9rdUhfWXVUUWgwdXBNZ2N1VHJNbmRRU2FPeFExUzdRVklXQlE3djhsdGNJR3lrVUVxWjZn0gGCAUFVX3lxTE0xYlV5VlRDemRCYTBwSC1OSzhVQmEyTEFnVVdiT3NfZ2NNZ01OMzd2Y241MkE5NlFtVWZFY2VxYXFWeFZfSkR6bmFEQzBocGc5LTlrcUg2SzhuN1ZNTmVKNzhCdVR3X0RPNmRaRzZqcXd6NjktLXdldTRwcHBITHJYT1E?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "45875c7fc21cdcd435757bae",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:19:37+00:00",
+      "last_update": "2026-12-28T23:19:37+00:00",
+      "event": "Actress Eve Brenner passes away after nearly eight decades career",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actress",
+        "after",
+        "away",
+        "brenner",
+        "career",
+        "decades",
+        "eight",
+        "eve",
+        "international",
+        "nearly",
+        "news",
+        "passes",
+        "the"
+      ],
+      "source_excerpt": "Actress Eve Brenner passes away after nearly eight decades career The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjVjdTJFM01zWWxUd0U3ZXdhblpseFJfSXpsdHdmOURnOFp5dGF5V1ZiclVHQm1TYUFReGRoRkc0TWlkTGF2UkpjZnRCb1NkU294TF9tUXpYQXJJUGhqaDhYTEJEQTlnejBqSzVRZUxfdS1WVWIwMVVYWHphQVAxa1ROdW81T2Y3ZWdDQUgyMmhRRmo3dkQ4bzBjQWd1MzdCd2ZuQ2YwONIBpwFBVV95cUxQTjVjdTJFM01zWWxUd0U3ZXdhblpseFJfSXpsdHdmOURnOFp5dGF5V1ZiclVHQm1TYUFReGRoRkc0TWlkTGF2UkpjZnRCb1NkU294TF9tUXpYQXJJUGhqaDhYTEJEQTlnejBqSzVRZUxfdS1WVWIwMVVYWHphQVAxa1ROdW81T2Y3ZWdDQUgyMmhRRmo3dkQ4bzBjQWd1MzdCd2ZuQ2YwOA?oc=5",
+          "published_at": "2026-12-28T23:19:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjVjdTJFM01zWWxUd0U3ZXdhblpseFJfSXpsdHdmOURnOFp5dGF5V1ZiclVHQm1TYUFReGRoRkc0TWlkTGF2UkpjZnRCb1NkU294TF9tUXpYQXJJUGhqaDhYTEJEQTlnejBqSzVRZUxfdS1WVWIwMVVYWHphQVAxa1ROdW81T2Y3ZWdDQUgyMmhRRmo3dkQ4bzBjQWd1MzdCd2ZuQ2YwONIBpwFBVV95cUxQTjVjdTJFM01zWWxUd0U3ZXdhblpseFJfSXpsdHdmOURnOFp5dGF5V1ZiclVHQm1TYUFReGRoRkc0TWlkTGF2UkpjZnRCb1NkU294TF9tUXpYQXJJUGhqaDhYTEJEQTlnejBqSzVRZUxfdS1WVWIwMVVYWHphQVAxa1ROdW81T2Y3ZWdDQUgyMmhRRmo3dkQ4bzBjQWd1MzdCd2ZuQ2YwOA?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9079bbcd6fcbc801f4d4a948",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:18:36+00:00",
+      "last_update": "2026-12-28T23:18:36+00:00",
+      "event": "US strikes on Cuba draw global condemnation, Argentina, Colombia back Trump",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "argentina",
+        "back",
+        "colombia",
+        "condemnation",
+        "cuba",
+        "draw",
+        "geo",
+        "global",
+        "news",
+        "strikes",
+        "trump"
+      ],
+      "source_excerpt": "US strikes on Cuba draw global condemnation, Argentina, Colombia back Trump Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXluaGdXQS1FcDg4RU9pSldSenpFeVRkNmx6SG84VFVXdl9GRkpjLVFsTENsSWdaTVVUVU5iUmlUemJCSk9WRXN3bU5tS19fVVNxWnFOM1VLQjBtM2VDbTVqcW5zMF90bWFrZVhLTE4yM1NaQllnOXNjZkVua0RMbEZ0N1FONEFSLWpKQWFUUlhKUVlreGZLMFY5OHMyMi1jNUN0MjZodGhZQW96WVBz?oc=5",
+          "published_at": "2026-12-28T23:18:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXluaGdXQS1FcDg4RU9pSldSenpFeVRkNmx6SG84VFVXdl9GRkpjLVFsTENsSWdaTVVUVU5iUmlUemJCSk9WRXN3bU5tS19fVVNxWnFOM1VLQjBtM2VDbTVqcW5zMF90bWFrZVhLTE4yM1NaQllnOXNjZkVua0RMbEZ0N1FONEFSLWpKQWFUUlhKUVlreGZLMFY5OHMyMi1jNUN0MjZodGhZQW96WVBz?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e85e178d33174fb6a4c49a8f",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:08:46+00:00",
+      "last_update": "2026-12-28T23:08:46+00:00",
+      "event": "Six dead as coach falls into ravine in Lower Chitral",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chitral",
+        "coach",
+        "dead",
+        "express",
+        "falls",
+        "into",
+        "lower",
+        "ravine",
+        "six",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Six dead as coach falls into ravine in Lower Chitral The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdURQSl9sRmdNM05ReVl4NXNMWHMwNXFWa0xGZHFkMXNZUFRGTFJFbjYwYmZ6RUIwWEFaaWx4M0ZPOG5kSzltUDV2ZFM0R0V2b21ZQkdsbC1vZEZVc2FsSnE3Y045MjRKdmxUbHI2ajdSTmhvX3RpMXdfU1NHNjdwQ3J4RUlBRGNzTUdjYW94R1dERTTSAZsBQVVfeXFMUDlSYTBIaUF1ekJ3aHBDc0ctRHZRUWFHcUZnZFNNUGxLSGRWN2daRVd4NWdCSjVjcXY0X01LMjVpRmtRZW1SWFFOdWVtSGJQempyTWdJNjQwZlJ5WnVOU3QyVVhJSzRVbUxzanNoVklwSHR0OHBIbk56UlkxTllvWGdrZnZMSm9ad3habU1kNmxoX05wU2lodmZ3QU0?oc=5",
+          "published_at": "2026-12-28T23:08:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdURQSl9sRmdNM05ReVl4NXNMWHMwNXFWa0xGZHFkMXNZUFRGTFJFbjYwYmZ6RUIwWEFaaWx4M0ZPOG5kSzltUDV2ZFM0R0V2b21ZQkdsbC1vZEZVc2FsSnE3Y045MjRKdmxUbHI2ajdSTmhvX3RpMXdfU1NHNjdwQ3J4RUlBRGNzTUdjYW94R1dERTTSAZsBQVVfeXFMUDlSYTBIaUF1ekJ3aHBDc0ctRHZRUWFHcUZnZFNNUGxLSGRWN2daRVd4NWdCSjVjcXY0X01LMjVpRmtRZW1SWFFOdWVtSGJQempyTWdJNjQwZlJ5WnVOU3QyVVhJSzRVbUxzanNoVklwSHR0OHBIbk56UlkxTllvWGdrZnZMSm9ad3habU1kNmxoX05wU2lodmZ3QU0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "046867c960b2c12f75824021",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T23:01:22+00:00",
+      "last_update": "2026-12-28T23:01:22+00:00",
+      "event": "Ahsan urges Pak-BD partnership for progress",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahsan",
+        "express",
+        "for",
+        "pak",
+        "partnership",
+        "progress",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "Ahsan urges Pak-BD partnership for progress The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVQxendlZndjZUpMc0N3ZXpVbWxFbjJFZ1g5T21MMzV4alZod0xNNDNoVDRYNnpYWTVaRGFaU2RTSlc1OGI0NTNodEE2b2M1Vkw5a2llblZlZWFUMmQ4UWpOS2h5YzQxVWlvSS1oWmt5UUx6OEQ4TkcyZ29sMjlHanVsVVhyNTjSAY8BQVVfeXFMUDhlNWdLTG9YWlNXQ1lmQ0NnbXJZWVQySmFqaEJJdkFWN1JBdFRLNjUwZ2ZuSlVYem1SaFB2dXVJOU5hdnN1MUFObFJLNklZckh1NHNfUWIyMExxRGhicUNGcFhHVExhbGhSZDBrTXl6SU4tWmhLUGJJbzBySWV3TGdhdnhHblJlWVhFYmVhZE0?oc=5",
+          "published_at": "2026-12-28T23:01:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVQxendlZndjZUpMc0N3ZXpVbWxFbjJFZ1g5T21MMzV4alZod0xNNDNoVDRYNnpYWTVaRGFaU2RTSlc1OGI0NTNodEE2b2M1Vkw5a2llblZlZWFUMmQ4UWpOS2h5YzQxVWlvSS1oWmt5UUx6OEQ4TkcyZ29sMjlHanVsVVhyNTjSAY8BQVVfeXFMUDhlNWdLTG9YWlNXQ1lmQ0NnbXJZWVQySmFqaEJJdkFWN1JBdFRLNjUwZ2ZuSlVYem1SaFB2dXVJOU5hdnN1MUFObFJLNklZckh1NHNfUWIyMExxRGhicUNGcFhHVExhbGhSZDBrTXl6SU4tWmhLUGJJbzBySWV3TGdhdnhHblJlWVhFYmVhZE0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88579b59a97d78a3ed0cee36",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T22:57:00+00:00",
+      "last_update": "2026-12-28T22:57:00+00:00",
+      "event": "Frankie Valli was 'really suffering' before death, his brother Bobby reveals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "before",
+        "bobby",
+        "brother",
+        "death",
+        "frankie",
+        "geo",
+        "his",
+        "news",
+        "really",
+        "reveals",
+        "suffering",
+        "valli",
+        "was"
+      ],
+      "source_excerpt": "Frankie Valli was 'really suffering' before death, his brother Bobby reveals Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1FnQW80OEozQUwtd0VMMWpwLXlxeTdoRlRiZm92eTFCd1VseF8xLVAxSEhSaHpVaVV3ckFGMk84Z2JNOGUzXzdEWFhSdGo2N25hcnVOY2dtNF8zU3VoYXR5b3ROb2JwLWFWV0g1OW16R3UwYmIxSzBTZ2NuYTBNenZGNk5WdjlXZmltRGQ0X0ZXeHlTeWFEbGExOTBlR0o2RHNST2VUeGxUZw?oc=5",
+          "published_at": "2026-12-28T22:57:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696853-frankie-valli-was-really-suffering-before-death-his-brother-bobby-reveals",
+          "published_at": "2026-12-28T22:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1FnQW80OEozQUwtd0VMMWpwLXlxeTdoRlRiZm92eTFCd1VseF8xLVAxSEhSaHpVaVV3ckFGMk84Z2JNOGUzXzdEWFhSdGo2N25hcnVOY2dtNF8zU3VoYXR5b3ROb2JwLWFWV0g1OW16R3UwYmIxSzBTZ2NuYTBNenZGNk5WdjlXZmltRGQ0X0ZXeHlTeWFEbGExOTBlR0o2RHNST2VUeGxUZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2205517598045865573c3f79",
+      "remembered_at": "2026-12-29T01:30:23.805416+00:00",
+      "event_date": "2026-12-28T22:26:12+00:00",
+      "last_update": "2026-12-28T22:26:12+00:00",
+      "event": "PSX sheds 487 points on lack of triggers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "487",
+        "express",
+        "lack",
+        "points",
+        "psx",
+        "sheds",
+        "the",
+        "tribune",
+        "triggers"
+      ],
+      "source_excerpt": "PSX sheds 487 points on lack of triggers The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWR5ZUdzNXpCRDd1QjBsc2psX1NHaWtxNTZXci1xWVpiMGFBMjY5cld1cGI5Njc1NjhXNGFkRmdCcUk0NFlZOWw4dUdFZVZRZl8tWVF0dXVuVC1PcjhTYklZbmJXX29BZlJOQ2RvMld4SVA3bzhPQU5CYmVoS0NOM01JQdIBiwFBVV95cUxPb0FPN3BNanVDWXRmWXBMZmdselB2cnlRRFVOWmYwYkxtVWlLU0RuNlBLcFFLRnRiYUEwUWtqVDNYZjhva09UN0JUTVZSRk5wZnJXZHd1MDZ6RVJmd1dSQ0xRbERSQW1nT185SmVyU0NTVDd3ckpvXzZWZVctZWtfY2RPdTZGN3N6NzRr?oc=5",
+          "published_at": "2026-12-28T22:26:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWR5ZUdzNXpCRDd1QjBsc2psX1NHaWtxNTZXci1xWVpiMGFBMjY5cld1cGI5Njc1NjhXNGFkRmdCcUk0NFlZOWw4dUdFZVZRZl8tWVF0dXVuVC1PcjhTYklZbmJXX29BZlJOQ2RvMld4SVA3bzhPQU5CYmVoS0NOM01JQdIBiwFBVV95cUxPb0FPN3BNanVDWXRmWXBMZmdselB2cnlRRFVOWmYwYkxtVWlLU0RuNlBLcFFLRnRiYUEwUWtqVDNYZjhva09UN0JUTVZSRk5wZnJXZHd1MDZ6RVJmd1dSQ0xRbERSQW1nT185SmVyU0NTVDd3ckpvXzZWZVctZWtfY2RPdTZGN3N6NzRr?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-28T17:59:16.153381+00:00"
+  "updated_at": "2026-12-29T01:30:23.805416+00:00"
 }
