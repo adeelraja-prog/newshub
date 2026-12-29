@@ -1,16 +1,16 @@
-# News Hub report - Tue 29 Dec, 09:49 PM PKT
+# News Hub report - Wed 30 Dec, 03:27 AM PKT
 
 ## Collection
-- New items this run: 181 | items in rolling pool: 181
-- Unique story clusters: 160 (duplicates merged: 21)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 2
-- Items per outlet: Geo News 30, Al Jazeera 14, ARY News 12, TechJuice 12, ProPakistani 10, samaa tv 9, The Express Tribune 9, Engadget 8, Dawn 6, UNITED24 Media 6, The Verge 5, TechCrunch 5
+- New items this run: 89 | items in rolling pool: 235
+- Unique story clusters: 202 (duplicates merged: 33)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 2
+- Items per outlet: The Express Tribune 13, Geo News 12, Al Jazeera 10, Pakistan Today 10, ARY News 5, ProPakistani 3, ARYnews.tv 2, Dawn 2, The News International 2, TechCrunch 2, GSMArena 2, BBC World 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER PRESSURE | JOURNALISM IN PAKISTAN | https://www.youtube.com/watch?v=YXL7zLwz7UY
-- Adeel Raja Shorts: NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES THE NARRATIVE? | https://www.youtube.com/watch?v=VaNoXxVwmYk
+- Adeel Raja: FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPPY | SHEHBAZ SHARIF, IMRAN KHAN & BILAWAL | https://www.youtube.com/watch?v=f5NhV-GPeDs
+- Pakistan Inside Adeel Raja: IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BILLION PACKAGE & BILAWAL DOUBLE STANDARDS | https://www.youtube.com/watch?v=B4ND5bSQs4Y
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -35,10 +35,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 6 items
+### Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes on Cuba  [NORMAL]
+- Poster: کیوبا پر امریکی حملے: پاکستان کا سلامتی کونسل میں تحمل کا مطالبہ / Pakistan Urges Restraint at UNSC Over US Strikes on Cuba | category world
+- Alternative headline: UNSC Meets Over US Strikes on Cuba as Pakistan Pleads for De-escalation
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba
+- Supporting coverage: Dawn Latest, Dawn
+- Keywords: Pakistan UNSC Cuba, US strikes Cuba, UN Security Council, Donald Trump, Syed Haider Shah | hashtags: #Pakistan #UNSC #Cuba #USStrikes #WorldNews
+- Scheduled: Wed 30 Dec, 03:27 AM PKT
+- Caption:
+```
+Pakistan has called for utmost restraint at an emergency UN Security Council meeting following unprecedented US air strikes on a Cuban naval shipyard.
+
+At an emergency UN Security Council meeting convened after US strikes targeted a Havana naval shipyard, Pakistan urged utmost restraint. The strikes prompted Cuba to sever diplomatic ties with Washington, while Russia and China strongly condemned the US military action.
+
+کیوبا کے دارالحکومت میں بحری جہاز سازی کے مرکز پر امریکی حملوں کے بعد اقوام متحدہ کی سلامتی کونسل کے ہنگامی اجلاس میں پاکستان نے انتہائی تحمل برتنے کا مطالبہ کیا۔ کیوبا نے واشنگٹن سے سفارتی تعلقات منقطع کر لیے ہیں جبکہ روس اور چین نے حملوں کی مذمت کی۔
+
+First reported by Dawn Latest
+
+#Pakistan #UNSC #Cuba #USStrikes #WorldNews
+```
+
+### PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industries  [NORMAL]
+- Poster: صنعتوں کے لیے بجلی کا یکساں ٹیرف 25.20 روپے فی یونٹ مقرر / Govt Sets Uniform Industrial Power Tariff at Rs25.20 per Unit | category economy
+- Alternative headline: Pakistan Sets Flat Industrial Electricity Tariff at Rs25.20 per Unit
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5
+- Supporting coverage: Geo News, Investify, Pakistan Today
+- Keywords: industrial electricity tariff, Shehbaz Sharif, power tariff, Pakistan economy, industrial relief | hashtags: #PakistanEconomy #ElectricityTariff #ShehbazSharif #Industry #BusinessNews
+- Scheduled: Wed 30 Dec, 03:37 AM PKT
+- Caption:
+```
+Prime Minister Shehbaz Sharif has announced a uniform electricity tariff of Rs25.20 per unit for industries across Pakistan.
+
+Prime Minister Shehbaz Sharif announced a uniform electricity tariff of Rs25.20 per unit for industrial consumers across the country. The move aims to streamline industrial power costs and support domestic manufacturing sectors.
+
+وزیراعظم شہباز شریف نے ملک بھر کی صنعتوں کے لیے بجلی کا یکساں ٹیرف 25 روپے 20 پیسے فی یونٹ مقرر کرنے کا اعلان کیا ہے۔ اس اقدام کا مقصد پیداواری لاگت کم کر کے صنعتی شعبے کو ریلیف فراہم کرنا ہے۔
+
+First reported by Geo News
+
+#PakistanEconomy #ElectricityTariff #ShehbazSharif #Industry #BusinessNews
+```
+
+### Saudi Cabinet Authorises Signing of Draft Free Trade Agreement With Pakistan  [NORMAL]
+- Poster: سعودی کابینہ کی پاکستان جی سی سی آزاد تجارتی معاہدے کی منظوری / Saudi Cabinet Approves Draft Pakistan-GCC Trade Pact | category economy
+- Alternative headline: Saudi Arabia Approves Free Trade Agreement Signing Between Pakistan and GCC
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5
+- Supporting coverage: The Express Tribune, ProPakistani
+- Keywords: Pakistan GCC free trade agreement, Saudi cabinet, trade pact, Gulf Cooperation Council, Pakistan economy | hashtags: #Pakistan #SaudiArabia #GCC #FreeTrade #Economy
+- Scheduled: Wed 30 Dec, 03:47 AM PKT
+- Caption:
+```
+The Saudi cabinet has officially approved the signing of the draft free trade agreement between Pakistan and the Gulf Cooperation Council.
+
+The Saudi Arabian cabinet has officially authorised the signing of a draft free trade agreement between Pakistan and the Gulf Cooperation Council (GCC). The milestone agreement is expected to bolster trade, investment, and bilateral economic relations.
+
+سعودی عرب کی کابینہ نے پاکستان اور خلیج تعاون کونسل (جی سی سی) کے درمیان آزادانہ تجارت کے مسودہ معاہدے پر دستخط کی باضابطہ منظوری دے دی ہے، جس سے باہمی تجارت اور سرمایہ کاری کو فروغ ملے گا۔
+
+First reported by The Express Tribune
+
+#Pakistan #SaudiArabia #GCC #FreeTrade #Economy
+```
+
+### Banking Services Disrupted Across Pakistan Following Attempted Cyberattacks  [NORMAL]
+- Poster: سائبر حملوں کی کوشش: پاکستان میں بینکنگ سروسز متاثر / Banking Services Across Pakistan Disrupted by Cyberattack Attempts | category security
+- Alternative headline: Attempted Cyberattacks Cause Disruption in Banking Operations Across Pakistan
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: banking cyberattack Pakistan, banking services disrupted, cyber security, digital banking, ARY News | hashtags: #CyberAttack #PakistanBanks #BankingDisruption #DigitalPakistan #Security
+- Scheduled: Wed 30 Dec, 03:57 AM PKT
+- Caption:
+```
+Digital banking channels across Pakistan experienced disruptions following attempted cyberattacks on financial infrastructure, according to broadcaster reports.
+
+Banking operations across Pakistan encountered widespread disruptions following attempted cyberattacks against financial institutions. Key online and digital services faced outages as security protocols and precautionary measures were activated to safeguard systems.
+
+پاکستان میں مالیاتی اداروں پر سائبر حملوں کی کوشش کے بعد بینکنگ سروسز میں تعطل پیدا ہو گیا۔ ممکنہ خطرات کے پیش نظر آن لائن اور ڈیجیٹل سروسز عارضی طور پر متاثر ہوئیں۔
+
+First reported by ARYnews.tv
+
+#CyberAttack #PakistanBanks #BankingDisruption #DigitalPakistan #Security
+```
+
+### Bank Deposits Completely Secure Despite Cyberattacks, Minister Assures Public  [NORMAL]
+- Poster: سائبر حملوں کی اطلاعات کے باوجود بینک ڈیپازٹس محفوظ ہیں: وزیر مملکت / Bank Deposits Fully Safe Amid Cyberattacks: Minister | category economy
+- Alternative headline: Minister Reassures Public on Bank Deposits Amid Widespread Cyber Disruption
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: bank deposits secure, cyberattack reports, digital wallet disruption, state minister, Pakistan banking | hashtags: #PakistanBanking #CyberSecurity #DigitalWallets #Economy #BreakingNews
+- Scheduled: Wed 30 Dec, 04:07 AM PKT
+- Caption:
+```
+A minister of state has reassured citizens that bank deposits are entirely safe following attempted cyberattacks and temporary digital wallet disruptions.
+
+A state minister assured the public that bank deposits remain secure despite reports of cyberattacks and disruptions affecting digital wallet platforms. Authorities moved to calm consumer concerns as technical teams worked to address system vulnerabilities and outages.
+
+وزیر مملکت نے عوام کو یقین دہانی کرائی ہے کہ سائبر حملوں کی اطلاعات اور ڈیجیٹل والیٹ میں تعطل کے باوجود تمام بینک ڈیپازٹس مکمل طور پر محفوظ ہیں اور صارفین کو پریشان ہونے کی ضرورت نہیں۔
+
+First reported by Dawn
+
+#PakistanBanking #CyberSecurity #DigitalWallets #Economy #BreakingNews
+```
+
+### Third and Largest Shaukat Khanum Cancer Hospital Inaugurated in Karachi  [NORMAL]
+- Poster: کراچی میں تیسرے اور سب سے بڑے شوکت خانم کینسر اسپتال کا افتتاح / Karachi Inaugurates Largest Shaukat Khanum Cancer Hospital | category health
+- Alternative headline: Young Cancer Survivor Inaugurates Karachi's Massive Shaukat Khanum Hospital
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi
+- Supporting coverage: Dawn Pakistan
+- Keywords: Shaukat Khanum Karachi, SKMCH Karachi, Imran Khan, cancer hospital inauguration, DHA City | hashtags: #ShaukatKhanum #Karachi #CancerCare #ImranKhan #Healthcare
+- Scheduled: Wed 30 Dec, 04:17 AM PKT
+- Caption:
+```
+A young cancer survivor inaugurated the third and largest Shaukat Khanum Memorial Cancer Hospital in Karachi's DHA City on Tuesday.
+
+The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated in Karachi by a young cancer survivor. Founded by former prime minister Imran Khan, the DHA City facility expands free cancer care alongside existing hospitals in Lahore and Peshawar.
+
+کراچی کے علاقے ڈی ایچ اے سٹی میں تیسرے اور سب سے بڑے شوکت خانم میموریل کینسر ہسپتال کا باضابطہ افتتاح ایک کینسر سروائیور بچے نے کیا۔ بانی عمران خان کی علامتی خالی کرسی اسٹیج پر رکھی گئی تھی جبکہ ان کی بہنوں اور معروف شخصیات نے تقریب میں شرکت کی۔
+
+First reported by Dawn Pakistan
+
+#ShaukatKhanum #Karachi #CancerCare #ImranKhan #Healthcare
+```
+
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -222,31 +366,24 @@
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
 - [queued] promo | [YouTube] HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER P | Tue 29 Dec, 09:49 PM PKT
 - [queued] promo | [YouTube] NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES | Tue 29 Dec, 09:49 PM PKT
+- [queued] promo | [YouTube] FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPP | Wed 30 Dec, 03:27 AM PKT
+- [queued] promo | [YouTube] IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BIL | Wed 30 Dec, 03:27 AM PKT
+- [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
+- [queued] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
+- [queued] normal | Saudi Cabinet Authorises Signing of Draft Free Trade Agreement With Pa | Wed 30 Dec, 03:47 AM PKT
+- [queued] normal | Banking Services Disrupted Across Pakistan Following Attempted Cyberat | Wed 30 Dec, 03:57 AM PKT
+- [queued] normal | Bank Deposits Completely Secure Despite Cyberattacks, Minister Assures | Wed 30 Dec, 04:07 AM PKT
+- [queued] normal | Third and Largest Shaukat Khanum Cancer Hospital Inaugurated in Karach | Wed 30 Dec, 04:17 AM PKT
 
 ## Publishing this run
-- Published '[YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITICAL GAME!'.
+- Published 'Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes on Cuba'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 335 | output tokens: 154
-- Errors: 7
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 5 | prompt tokens: 8635 | output tokens: 4153
+- Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

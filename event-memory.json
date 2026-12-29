@@ -340361,7 +340361,1259 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eae4ad6b1b298c7927440154",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T19:16:12+00:00",
+      "last_update": "2026-12-29T19:51:48+00:00",
+      "event": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agreement",
+        "authorises",
+        "cabinet",
+        "draft",
+        "express",
+        "free",
+        "gcc",
+        "pakistan",
+        "saudi",
+        "signing",
+        "the",
+        "trade",
+        "tribune"
+      ],
+      "source_excerpt": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5",
+          "published_at": "2026-12-29T19:16:12+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/saudi-cabinet-approves-signing-of-draft-pakistan-gcc-free-trade-agreement/",
+          "published_at": "2026-12-29T19:51:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b25a60fcc76e75fdfde7f578",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T19:27:16+00:00",
+      "last_update": "2026-12-29T19:27:16+00:00",
+      "event": "Banking services in Pakistan disrupted following attempted cyberattacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "attempted",
+        "banking",
+        "cyberattacks",
+        "disrupted",
+        "following",
+        "pakistan",
+        "services"
+      ],
+      "source_excerpt": "Banking services in Pakistan disrupted following attempted cyberattacks ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5",
+          "published_at": "2026-12-29T19:27:16+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/banking-services-in-pakistan-disrupted-following-attempted-cyberattacks",
+          "published_at": "2026-12-29T19:27:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "021373ac16f27e16b7eac78e",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:36:12+00:00",
+      "last_update": "2026-12-29T20:58:15+00:00",
+      "event": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "assures",
+        "bank",
+        "cyberattack",
+        "dawn",
+        "deposits",
+        "digital",
+        "disruptions",
+        "minister",
+        "reports",
+        "secure",
+        "state",
+        "wallet"
+      ],
+      "source_excerpt": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5",
+          "published_at": "2026-12-29T20:36:12+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+          "published_at": "2026-12-29T20:58:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "248eefbff8667f0586a897f4",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T21:28:11+00:00",
+      "last_update": "2026-12-29T21:28:11+00:00",
+      "event": "Shaukat Khanum hospital inaugurated in Karachi",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "already",
+        "and",
+        "cancer",
+        "centre",
+        "facilities",
+        "formally",
+        "former",
+        "founded",
+        "has",
+        "hospital",
+        "imran",
+        "inaugurated",
+        "karachi",
+        "khan",
+        "khanum",
+        "lahore",
+        "largest",
+        "memorial",
+        "minister",
+        "peshawar",
+        "prime",
+        "research",
+        "ribbon",
+        "shaukat",
+        "shaukatkhanumkarachi",
+        "skmch",
+        "the",
+        "third",
+        "tuesday",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. #ShaukatKhanumKarachi , was formally inaugurated with a ribbon",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+          "published_at": "2026-12-29T21:28:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+        "publisher_url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65227c4500b2007e2548c9a2",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T19:30:43+00:00",
+      "last_update": "2026-12-29T22:11:26+00:00",
+      "event": "Pakistan bolsters its core cyber defences as Kiani assures bank deposits safe amid AI threats",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "232",
+        "addresses",
+        "amid",
+        "assures",
+        "azhar",
+        "bank",
+        "banks",
+        "bilal",
+        "bolsters",
+        "conference",
+        "constitutes",
+        "core",
+        "critical",
+        "cyber",
+        "cyberattacks",
+        "cybersecurity",
+        "defences",
+        "deposits",
+        "file",
+        "finance",
+        "financial",
+        "for",
+        "force",
+        "incidents",
+        "infrastructure",
+        "involving",
+        "its",
+        "kiani",
+        "led",
+        "minister",
+        "monitoring",
+        "pakistan",
+        "pid",
+        "press",
+        "protect",
+        "records",
+        "rise",
+        "safe",
+        "says",
+        "socradar",
+        "state",
+        "task",
+        "threats",
+        "worldwide"
+      ],
+      "source_excerpt": "Minister of State for Finance Bilal Azhar Kiani addresses a press conference. — PID/File Kiani says banks monitoring threats as AI-led cyberattacks rise worldwide.PM constitutes cybersecurity task force to protect critical infrastructure.SOCRadar records 232 incidents involving financial...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696982-pakistan-steps-up-cyber-defences-as-kiani-assures-bank-deposits-safe-amid-ai-threats",
+          "published_at": "2026-12-29T19:30:43+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdGJvV3dGdzFjbG9yOXB6MENMZlpGY2dicVBOeHRMT0R2RTBXWjVINkFWTnJDYUt1Z1g4eWd5WHhEdWNzRE9oVVBleEJpVnVNSU1KSm9YQlVfMTFubUZZdHluRkV2SW5MTk9Bbkw0QXZ1QTRBeHNYTUQ0TGxTSmdGSEtESm9GSzc5TWVZM0kyYkJFRlZjRGpCaUlGaDlDMlN0ZXRwNml2ZjktNGZRbk9ZSVExbTZVVVJF?oc=5",
+          "published_at": "2026-12-29T22:11:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696982-pakistan-steps-up-cyber-defences-as-kiani-assures-bank-deposits-safe-amid-ai-threats",
+        "publisher_url": "https://www.geo.tv/latest/696982-pakistan-steps-up-cyber-defences-as-kiani-assures-bank-deposits-safe-amid-ai-threats",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "667e42704c15ee8476a9bf0b",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T19:17:34+00:00",
+      "last_update": "2026-12-29T19:17:34+00:00",
+      "event": "Flames force evacuations in Kailua-Kona as 140acre brush fire burns on Hawaii's big island",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "140acre",
+        "arynews",
+        "big",
+        "brush",
+        "burns",
+        "evacuations",
+        "fire",
+        "flames",
+        "force",
+        "hawaii",
+        "island",
+        "kailua",
+        "kona"
+      ],
+      "source_excerpt": "Flames force evacuations in Kailua-Kona as 140acre brush fire burns on Hawaii's big island ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0RRcG1ydzVaX0o0MEFvbG53YndiQW12YTRjOEVxSzR1ckwtRnJyYzRFYUZsNmZWYml4QWl0dHVKM0J0aEhkazBXblJRd3RnZ0FNQWFOVGloWjB4SmxGUmIzQjdYMmxWSGYtS25tdWxsTDlqUmRtOTAyeVFXSHk4dDF1MkJ1NEQteVJxeFBDMTJyQzZsRjlfR0drVnNvYV91WEM4ZUFqekN4akZY?oc=5",
+          "published_at": "2026-12-29T19:17:34+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/flames-force-evacuations-in-kailua-kona-as-140acre-brush-fire-burns-on-hawaiis-big-island",
+          "published_at": "2026-12-29T19:17:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0RRcG1ydzVaX0o0MEFvbG53YndiQW12YTRjOEVxSzR1ckwtRnJyYzRFYUZsNmZWYml4QWl0dHVKM0J0aEhkazBXblJRd3RnZ0FNQWFOVGloWjB4SmxGUmIzQjdYMmxWSGYtS25tdWxsTDlqUmRtOTAyeVFXSHk4dDF1MkJ1NEQteVJxeFBDMTJyQzZsRjlfR0drVnNvYV91WEM4ZUFqekN4akZY?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "96ef11b34ce6b4471f2e1264",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:52:44+00:00",
+      "last_update": "2026-12-29T20:52:44+00:00",
+      "event": "GEO HEADLINES - 29th December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "29th",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "GEO HEADLINES - 29th December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnYxakdtMXdIelRoYmY1cDJYemZVckhnalBRS0RIb3BXeC1rODFPYlZsSTlTX1pyRmlHeUlvVktQNDVUbFh3Y2t1OXgxYVpQMGdsOUl2U2hBU09abzVKVmJ6b3BYWVJ1Z09tVkJyNGJqdzVaRWF2ZDBibC1pR0t4TXo0Rlo?oc=5",
+          "published_at": "2026-12-29T20:52:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnYxakdtMXdIelRoYmY1cDJYemZVckhnalBRS0RIb3BXeC1rODFPYlZsSTlTX1pyRmlHeUlvVktQNDVUbFh3Y2t1OXgxYVpQMGdsOUl2U2hBU09abzVKVmJ6b3BYWVJ1Z09tVkJyNGJqdzVaRWF2ZDBibC1pR0t4TXo0Rlo?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7750f332813abcaaaff0f111",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:58:00+00:00",
+      "last_update": "2026-12-29T20:58:00+00:00",
+      "event": "Unseen snaps from Kanye West and Bianca Censori's wedding go public",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "bianca",
+        "censori",
+        "from",
+        "international",
+        "kanye",
+        "news",
+        "public",
+        "snaps",
+        "the",
+        "unseen",
+        "wedding",
+        "west"
+      ],
+      "source_excerpt": "Unseen snaps from Kanye West and Bianca Censori's wedding go public The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOHJfYWpOeFM0WWtZYmRZamtrWVNQekM3TVctTHhFNEFTMWtjZ2NTTWt5aGdzWWVvM2laRG1TWXNfZE1VSDkzVzdOXzBwanJNckttYTlIeDE0cjFTN0tfdENERS1YYUY0ZFlfTG9yeGszdFBKSm1EZFM5bVZDSmctQTBLOVQ5TGNILWVUYklNTEVXU2lBWHNSNE1WcTBjSzhTXzh6ZFFncXnSAagBQVVfeXFMUDhyX2FqTnhTNFlrWWJkWWpra1lTUHpDN01XLUx4RTRBUzFrY2djU01reWhnc1llbzNpWkRtU1lzX2RNVUg5M1c3Tl8wcGpyTXJLbWE5SHgxNHIxUzdLX3RDREUtWGFGNGRZX0xvcnhrM3RQSkptRGRTOW1WQ0pnLUEwSzlUOUxjSC1lVGJJTUxFV1NpQVhzUjRNVnEwY0s4U184emRRZ3F5?oc=5",
+          "published_at": "2026-12-29T20:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOHJfYWpOeFM0WWtZYmRZamtrWVNQekM3TVctTHhFNEFTMWtjZ2NTTWt5aGdzWWVvM2laRG1TWXNfZE1VSDkzVzdOXzBwanJNckttYTlIeDE0cjFTN0tfdENERS1YYUY0ZFlfTG9yeGszdFBKSm1EZFM5bVZDSmctQTBLOVQ5TGNILWVUYklNTEVXU2lBWHNSNE1WcTBjSzhTXzh6ZFFncXnSAagBQVVfeXFMUDhyX2FqTnhTNFlrWWJkWWpra1lTUHpDN01XLUx4RTRBUzFrY2djU01reWhnc1llbzNpWkRtU1lzX2RNVUg5M1c3Tl8wcGpyTXJLbWE5SHgxNHIxUzdLX3RDREUtWGFGNGRZX0xvcnhrM3RQSkptRGRTOW1WQ0pnLUEwSzlUOUxjSC1lVGJJTUxFV1NpQVhzUjRNVnEwY0s4U184emRRZ3F5?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e29addf702ad759061fdd31",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:50:33+00:00",
+      "last_update": "2026-12-29T20:50:33+00:00",
+      "event": "Blood shortage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blood",
+        "express",
+        "shortage",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Blood shortage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pN3MtTkhjQ3JIYWJmVmhzSFI0ZmZULTRNSDY0OGtMdjNHVk4ySG5qS3ZvQ3FHN18zQjQzYlV1Y1F2MjlfNUx4M2tfSnJ0ZjFDU3lpWG5ERXctQ3FqZ1gzWnFR?oc=5",
+          "published_at": "2026-12-29T20:50:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pN3MtTkhjQ3JIYWJmVmhzSFI0ZmZULTRNSDY0OGtMdjNHVk4ySG5qS3ZvQ3FHN18zQjQzYlV1Y1F2MjlfNUx4M2tfSnJ0ZjFDU3lpWG5ERXctQ3FqZ1gzWnFR?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0f3e4f25d885d9c929589086",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:50:33+00:00",
+      "last_update": "2026-12-29T20:50:33+00:00",
+      "event": "Neglected heritage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "heritage",
+        "neglected",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Neglected heritage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSnBOOGdkaEpQbm5nYzBlaFJUOVhpeVpmYUVneVNYVmRNTmh5UE1lVEVWZy03U1psTUNUQnJtaUN2Y0t0NlV2enFrOVZ3RGZMeDRvdFJiUHdyLXRLcnc5UlBpLUo0MW8?oc=5",
+          "published_at": "2026-12-29T20:50:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSnBOOGdkaEpQbm5nYzBlaFJUOVhpeVpmYUVneVNYVmRNTmh5UE1lVEVWZy03U1psTUNUQnJtaUN2Y0t0NlV2enFrOVZ3RGZMeDRvdFJiUHdyLXRLcnc5UlBpLUo0MW8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a5c072a3d8c189133fc8d5c1",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:50:33+00:00",
+      "last_update": "2026-12-29T20:50:33+00:00",
+      "event": "Road disruptions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "disruptions",
+        "express",
+        "road",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Road disruptions The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWEk2azBFQmJHelZ5MUttSjZ2bmRwQVZjTXFBcnZpeGo0TVRxbHJveHg3M1VXU041bDctMFlSWXdDY2JLWGxZNHZsa1B3VVZKYzEwMm40YUF4eWRfRFJQM0U4aFc?oc=5",
+          "published_at": "2026-12-29T20:50:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWEk2azBFQmJHelZ5MUttSjZ2bmRwQVZjTXFBcnZpeGo0TVRxbHJveHg3M1VXU041bDctMFlSWXdDY2JLWGxZNHZsa1B3VVZKYzEwMm40YUF4eWRfRFJQM0U4aFc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7b960dede15d158b9fd3d41",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:59:16+00:00",
+      "last_update": "2026-12-29T20:59:16+00:00",
+      "event": "Terror spike",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "spike",
+        "terror",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Terror spike The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fTW8ycnZZS3BCRzJtRzNuQjE0WFBvQUpDM2RMTHZwVGw0RGktUEF5elRiLWJMUU1NVG12N1JqdXRmSWdHS29yektJd3dGY3Y1QTlVeW5GNXJtSWxfcGfSAWZBVV95cUxNYUY0V2RFalMxNzM2M0RySzEtdE0xMTJUcjZDUTE3Wm85TWFFR25YNU90Sy1sNEk1TVJZd241VkFhZzZZVXVVenZtNHMtdnNDWkJVdEN3cnhTMDNNaUFkTzhxd3VMUVE?oc=5",
+          "published_at": "2026-12-29T20:59:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fTW8ycnZZS3BCRzJtRzNuQjE0WFBvQUpDM2RMTHZwVGw0RGktUEF5elRiLWJMUU1NVG12N1JqdXRmSWdHS29yektJd3dGY3Y1QTlVeW5GNXJtSWxfcGfSAWZBVV95cUxNYUY0V2RFalMxNzM2M0RySzEtdE0xMTJUcjZDUTE3Wm85TWFFR25YNU90Sy1sNEk1TVJZd241VkFhZzZZVXVVenZtNHMtdnNDWkJVdEN3cnhTMDNNaUFkTzhxd3VMUVE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eae5670603a2209829dbe3c5",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T21:14:08+00:00",
+      "last_update": "2026-12-29T21:14:08+00:00",
+      "event": "TCP mulls sugar sale to Bangladesh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bangladesh",
+        "express",
+        "mulls",
+        "sale",
+        "sugar",
+        "tcp",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "TCP mulls sugar sale to Bangladesh The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tZjhaa2libWxOMmJxRV83T2FQWEx2VnJRNWdCMkJlS0hPQjE0ZzBpSGVoVTNxNURjNkwtTld5aXlkRUlPOEVpRGVTcG9Va3VORU5vWDgtYnE4VlR6M0RXZWhHSEFwTVhhcFFGOUJvN2FabmVtNFdkcDVyY9IBgwFBVV95cUxOUV9hZkxIZ2Q2bVl0RXQ2WHlsVzh0WUNoa093NE1fR05Gel9jTktMVFFKRGZMMmFKcjJoUDhhek11cjBJSnFZRVphWGkzTllYUUNtMWhuczR4SzJ6cE5HUnVTWC1GdEFydTlzT19FUkJwQVZVZmU5QVotVEJzTkFvcnBoZw?oc=5",
+          "published_at": "2026-12-29T21:14:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tZjhaa2libWxOMmJxRV83T2FQWEx2VnJRNWdCMkJlS0hPQjE0ZzBpSGVoVTNxNURjNkwtTld5aXlkRUlPOEVpRGVTcG9Va3VORU5vWDgtYnE4VlR6M0RXZWhHSEFwTVhhcFFGOUJvN2FabmVtNFdkcDVyY9IBgwFBVV95cUxOUV9hZkxIZ2Q2bVl0RXQ2WHlsVzh0WUNoa093NE1fR05Gel9jTktMVFFKRGZMMmFKcjJoUDhhek11cjBJSnFZRVphWGkzTllYUUNtMWhuczR4SzJ6cE5HUnVTWC1GdEFydTlzT19FUkJwQVZVZmU5QVotVEJzTkFvcnBoZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "78ec578deee733612b756ad6",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:38:56+00:00",
+      "last_update": "2026-12-29T20:38:56+00:00",
+      "event": "The price children pay",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "children",
+        "express",
+        "pay",
+        "price",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "The price children pay The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wUS1qRWpFekszSnV3YTZBcXFUUE81MVRabVhMU2NIdnlQSUxJUlVZb0NpX2Y2TEplWmQwNWxoOWpRTGRxLTFqREZUcXdnRERzajlxR2k1dmhSRDNtcHphX05yM3phdHRiYUZv0gFzQVVfeXFMTUd3QnpYYlRwVjZuUnBvQXM0NThPNW5YTGtlZDZnZXhsOWV6QThtNkdfbWZUaVFuZnk2WktmVG9SSjFTMzFBaURVczNUcFlfVk13NEU1b2hTaXdwbWJBRFhtR3VHSHh2TEZnMEZjY3Znc2hvZw?oc=5",
+          "published_at": "2026-12-29T20:38:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wUS1qRWpFekszSnV3YTZBcXFUUE81MVRabVhMU2NIdnlQSUxJUlVZb0NpX2Y2TEplWmQwNWxoOWpRTGRxLTFqREZUcXdnRERzajlxR2k1dmhSRDNtcHphX05yM3phdHRiYUZv0gFzQVVfeXFMTUd3QnpYYlRwVjZuUnBvQXM0NThPNW5YTGtlZDZnZXhsOWV6QThtNkdfbWZUaVFuZnk2WktmVG9SSjFTMzFBaURVczNUcFlfVk13NEU1b2hTaXdwbWJBRFhtR3VHSHh2TEZnMEZjY3Znc2hvZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ba5797a5ee8287ada48aa32",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T21:54:19+00:00",
+      "last_update": "2026-12-29T21:54:19+00:00",
+      "event": "Turkmenistan seeks to fund TAPI pipeline",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "fund",
+        "pipeline",
+        "seeks",
+        "tapi",
+        "the",
+        "tribune",
+        "turkmenistan"
+      ],
+      "source_excerpt": "Turkmenistan seeks to fund TAPI pipeline The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanFsRlNhbl9TR1BaUWxFb19rb0JZSHAtX2YxRWN4YVFWOGlBZ2F4Mkl6aFVwSE54OEhYWE1zVDh6QTM3MEtsMFFLZ3dhRHFzRDVGTE1yN3FRN25oRjhmXzBKNGtJY3pxeXBfc1NkUnZmYmhQdlZWS29fd0tNQnJiR0lONNIBiwFBVV95cUxQX1ZSc3ZlOXByUUUwcTNYd0REaFNDZXppTXdXWExHa3J6UE9LSlQ2OHM5Q3NvaElNbzl0OVJtTkdNNjZhX1E4dGc2MW9IN0YwUmw5akdWbnBhTmNlR3l6QmtSLUdrMDBEZmlNUFhpc0ZCbGRDTTcxb1doQmVNRDVrVWJQWWJpdUhrTXBB?oc=5",
+          "published_at": "2026-12-29T21:54:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanFsRlNhbl9TR1BaUWxFb19rb0JZSHAtX2YxRWN4YVFWOGlBZ2F4Mkl6aFVwSE54OEhYWE1zVDh6QTM3MEtsMFFLZ3dhRHFzRDVGTE1yN3FRN25oRjhmXzBKNGtJY3pxeXBfc1NkUnZmYmhQdlZWS29fd0tNQnJiR0lONNIBiwFBVV95cUxQX1ZSc3ZlOXByUUUwcTNYd0REaFNDZXppTXdXWExHa3J6UE9LSlQ2OHM5Q3NvaElNbzl0OVJtTkdNNjZhX1E4dGc2MW9IN0YwUmw5akdWbnBhTmNlR3l6QmtSLUdrMDBEZmlNUFhpc0ZCbGRDTTcxb1doQmVNRDVrVWJQWWJpdUhrTXBB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d6472bb01000bd4e6b21d6c",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T22:23:00+00:00",
+      "last_update": "2026-12-29T22:23:00+00:00",
+      "event": "Amanda Seyfried's divorce from Thomas Sadoski takes new turn",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amanda",
+        "and",
+        "announced",
+        "appear",
+        "awaiting",
+        "chapter",
+        "couple",
+        "divorce",
+        "final",
+        "former",
+        "from",
+        "heading",
+        "judge",
+        "just",
+        "marriage",
+        "new",
+        "reportedly",
+        "sadoski",
+        "separation",
+        "seyfried",
+        "signature",
+        "takes",
+        "the",
+        "their",
+        "thomas",
+        "toward",
+        "turn",
+        "who",
+        "with"
+      ],
+      "source_excerpt": "Amanda Seyfried's divorce from Thomas Sadoski takes new turn Amanda Seyfried and Thomas Sadoski appear to be heading toward the final chapter of their marriage, with their divorce reportedly just awaiting a judge's signature. The former couple, who announced their separation in...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696996-amanda-seyfrieds-divorce-from-thomas-sadoski-takes-new-turn",
+          "published_at": "2026-12-29T22:23:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696996-amanda-seyfrieds-divorce-from-thomas-sadoski-takes-new-turn",
+        "publisher_url": "https://www.geo.tv/latest/696996-amanda-seyfrieds-divorce-from-thomas-sadoski-takes-new-turn",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dc001b956f6ab3c2b6a2d380",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T21:39:00+00:00",
+      "last_update": "2026-12-29T21:39:00+00:00",
+      "event": "Timothée Chalamet's birthday celebration with Kylie Jenner sents proposal hint",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "and",
+        "big",
+        "birthday",
+        "celebrate",
+        "celebration",
+        "chalamet",
+        "december",
+        "dune",
+        "for",
+        "had",
+        "hint",
+        "his",
+        "jenner",
+        "kylie",
+        "made",
+        "marked",
+        "night",
+        "part",
+        "plenty",
+        "proposal",
+        "right",
+        "sents",
+        "she",
+        "sunday",
+        "sure",
+        "the",
+        "there",
+        "three",
+        "timoth",
+        "turned",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "Timothée Chalamet's birthday celebration with Kylie Jenner sents proposal hint Timothée Chalamet had plenty to celebrate as he turned 31 — and Kylie Jenner made sure she was right there for the big night. The Dune: Part Three actor marked his birthday on Sunday, December 27,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696994-timothe-chalamets-birthday-celebration-with-kylie-jenner-sents-proposal-hint",
+          "published_at": "2026-12-29T21:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696994-timothe-chalamets-birthday-celebration-with-kylie-jenner-sents-proposal-hint",
+        "publisher_url": "https://www.geo.tv/latest/696994-timothe-chalamets-birthday-celebration-with-kylie-jenner-sents-proposal-hint",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "896803a2fe0e51094f81673a",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:43:00+00:00",
+      "last_update": "2026-12-29T20:43:00+00:00",
+      "event": "UN Security Council meets over Cuba strikes as allies and rivals condemn US",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "against",
+        "allies",
+        "amongst",
+        "and",
+        "attack",
+        "condemn",
+        "council",
+        "cuba",
+        "december",
+        "discuss",
+        "emergency",
+        "held",
+        "major",
+        "meeting",
+        "meets",
+        "military",
+        "nations",
+        "over",
+        "powers",
+        "rivals",
+        "security",
+        "split",
+        "strikes",
+        "the",
+        "there",
+        "tuesday",
+        "united",
+        "world"
+      ],
+      "source_excerpt": "UN Security Council meets over Cuba strikes as allies and rivals condemn US The United Nations Security Council held an emergency meeting to discuss the US military strikes against Cuba on Tuesday, December 29. There is a major split amongst the world’s powers about the attack. US...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696989-un-security-council-meets-over-cuba-strikes-as-allies-and-rivals-condemn-us",
+          "published_at": "2026-12-29T20:43:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696989-un-security-council-meets-over-cuba-strikes-as-allies-and-rivals-condemn-us",
+        "publisher_url": "https://www.geo.tv/latest/696989-un-security-council-meets-over-cuba-strikes-as-allies-and-rivals-condemn-us",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4835c5f9740576f782a856b0",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:29:00+00:00",
+      "last_update": "2026-12-29T20:29:00+00:00",
+      "event": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "4th",
+        "coming",
+        "first",
+        "forecast",
+        "from",
+        "have",
+        "hemisphere",
+        "hours",
+        "how",
+        "january",
+        "meteor",
+        "monday",
+        "northern",
+        "peak",
+        "peaks",
+        "quadrantid",
+        "shower",
+        "skywatchers",
+        "small",
+        "the",
+        "time",
+        "treat",
+        "visible",
+        "watch",
+        "will",
+        "year"
+      ],
+      "source_excerpt": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year Skywatchers in the Northern Hemisphere have a treat coming up as the Quadrantid meteor shower, the first of 2027, peaks in the small hours of Monday 4th January. The shower will be visible from...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696988-quadrantid-meteor-shower-peak-time-forecast-how-to-watch-first-meteor-shower-of-year",
+          "published_at": "2026-12-29T20:29:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696988-quadrantid-meteor-shower-peak-time-forecast-how-to-watch-first-meteor-shower-of-year",
+        "publisher_url": "https://www.geo.tv/latest/696988-quadrantid-meteor-shower-peak-time-forecast-how-to-watch-first-meteor-shower-of-year",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8eed5f110b6020c17d22421e",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:39:31+00:00",
+      "last_update": "2026-12-29T20:39:31+00:00",
+      "event": "Musadik Malik continues fire at HC Tipu Usman for alleged mishandling of UK trip",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "continues",
+        "express",
+        "fire",
+        "for",
+        "malik",
+        "mishandling",
+        "musadik",
+        "the",
+        "tipu",
+        "tribune",
+        "trip",
+        "usman"
+      ],
+      "source_excerpt": "Musadik Malik continues fire at HC Tipu Usman for alleged mishandling of UK trip The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV24wMUlYbTlaUF82eEMzRjQtUDB1NGE5TERZMmdaYXFuQWNLVlRHNVpuU0txeG81aldRS2tuN2R6MElGbVZ1RS0xZlRiX2loeHVMUU02QmwyVjZueDZmSWZxa1ltVndPYmhXb2trSmNQNWRrUWpYaE9jUFdOemVYQTFTVGhqaDhiTHl5OFgzUW9SNGN6enBhMmlWanhvd2VPYkh2eFhNQUdOZlA0VDkzaDNKZEEwYXlj0gHAAUFVX3lxTE82OV9FT2tEMEtLUUZzQ1FWYWd5bkE2OFJiY2lkcWVheUJuQy1aeU9RdU1XaEJTWGl2bHBqXzdPcXNON3pObTVSVUMyS0c2b2dMYzhSbGctSnZDNWxTLWl4RUZ3d0xFOUM4Nk1XM24zVm50UDlZN1VNMHpNVG9OOVNnSjliWjA0ODQzQ0Fac1NLR3ZOeWxNSm53UUJjZlVocWxFOUpUeGZMRURnSWNISm9MT3ZJTkIyV0hhQzZjai1pXw?oc=5",
+          "published_at": "2026-12-29T20:39:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV24wMUlYbTlaUF82eEMzRjQtUDB1NGE5TERZMmdaYXFuQWNLVlRHNVpuU0txeG81aldRS2tuN2R6MElGbVZ1RS0xZlRiX2loeHVMUU02QmwyVjZueDZmSWZxa1ltVndPYmhXb2trSmNQNWRrUWpYaE9jUFdOemVYQTFTVGhqaDhiTHl5OFgzUW9SNGN6enBhMmlWanhvd2VPYkh2eFhNQUdOZlA0VDkzaDNKZEEwYXlj0gHAAUFVX3lxTE82OV9FT2tEMEtLUUZzQ1FWYWd5bkE2OFJiY2lkcWVheUJuQy1aeU9RdU1XaEJTWGl2bHBqXzdPcXNON3pObTVSVUMyS0c2b2dMYzhSbGctSnZDNWxTLWl4RUZ3d0xFOUM4Nk1XM24zVm50UDlZN1VNMHpNVG9OOVNnSjliWjA0ODQzQ0Fac1NLR3ZOeWxNSm53UUJjZlVocWxFOUpUeGZMRURnSWNISm9MT3ZJTkIyV0hhQzZjai1pXw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bb800c6beb5d59bcdbc784c2",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T22:00:33+00:00",
+      "last_update": "2026-12-29T22:00:33+00:00",
+      "event": "Factory floors emerge as data source",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "data",
+        "emerge",
+        "express",
+        "factory",
+        "floors",
+        "source",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Factory floors emerge as data source The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qVktSUTVTZjhpUFNCX053clppbmxQZWN5NDlFcWpKb2Fnclg1ZmFncWVMdVY4R2R4OGVIZjdYQlk4STlfTnhhc0NxanFjaFFBNHA3bXZ5NXU2SDllQThiV2ZrSzN5djN6VnpHNU54SkZSUDJYNGhhQzZ2U25nd9IBhgFBVV95cUxQX2gtYlktNlp0UUJQM1pVN2hSdkp0cFpmMmJYWTZBc2lWZWt5eE03LVhNUjFHeHphR192RGlUSHFlckdDb1VUNW9zSEtJazBPd05wcjZocDdDeUw4QVR3b0JJNVl4bzJKUXJERkdlZW5aeEJIMUR2RVIzSkpXVDBiSGFOTmZldw?oc=5",
+          "published_at": "2026-12-29T22:00:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qVktSUTVTZjhpUFNCX053clppbmxQZWN5NDlFcWpKb2Fnclg1ZmFncWVMdVY4R2R4OGVIZjdYQlk4STlfTnhhc0NxanFjaFFBNHA3bXZ5NXU2SDllQThiV2ZrSzN5djN6VnpHNU54SkZSUDJYNGhhQzZ2U25nd9IBhgFBVV95cUxQX2gtYlktNlp0UUJQM1pVN2hSdkp0cFpmMmJYWTZBc2lWZWt5eE03LVhNUjFHeHphR192RGlUSHFlckdDb1VUNW9zSEtJazBPd05wcjZocDdDeUw4QVR3b0JJNVl4bzJKUXJERkdlZW5aeEJIMUR2RVIzSkpXVDBiSGFOTmZldw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "82fdfff97bea590c8b8553d2",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T21:54:19+00:00",
+      "last_update": "2026-12-29T21:54:19+00:00",
+      "event": "Mobile users cross 213m",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "213m",
+        "cross",
+        "express",
+        "mobile",
+        "the",
+        "tribune",
+        "users"
+      ],
+      "source_excerpt": "Mobile users cross 213m The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT3ZnenJhZlI5NlVzLU1ObVZjTHNwMTItVUxXYjdqQm1ZZ2E0U1E5NkhTVExkUnZmOHhBQzNYQzVvTmZfWXllbU5aNldmbHRoWlo3MkVrU2RVNzBxTl9QLXkxNHJDWFRYVmpYNdIBdEFVX3lxTE9OV3J2bGJYV0VlSjRIbFBSVTMzX0VEMUpiU2ZScDdXdlZuV0Vjc2VnazZGRkxuSFlYWGFMMmFGR2lNRmVzdXF5M2NrTU1KT1VnQUtCV3BtMzRNVXkzSDBRQ0RxdkFwMnZqUm9FYU1NVEZ3SGIt?oc=5",
+          "published_at": "2026-12-29T21:54:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT3ZnenJhZlI5NlVzLU1ObVZjTHNwMTItVUxXYjdqQm1ZZ2E0U1E5NkhTVExkUnZmOHhBQzNYQzVvTmZfWXllbU5aNldmbHRoWlo3MkVrU2RVNzBxTl9QLXkxNHJDWFRYVmpYNdIBdEFVX3lxTE9OV3J2bGJYV0VlSjRIbFBSVTMzX0VEMUpiU2ZScDdXdlZuV0Vjc2VnazZGRkxuSFlYWGFMMmFGR2lNRmVzdXF5M2NrTU1KT1VnQUtCV3BtMzRNVXkzSDBRQ0RxdkFwMnZqUm9FYU1NVEZ3SGIt?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d6c8c84ab83b151c3fcfaab3",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:37:30+00:00",
+      "last_update": "2026-12-29T20:37:30+00:00",
+      "event": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bangladesh",
+        "cricketer",
+        "deaths",
+        "from",
+        "hasina",
+        "held",
+        "over",
+        "rise",
+        "samaa",
+        "unrest"
+      ],
+      "source_excerpt": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0hhV05GQ2lBMmxRZ1VEOG1KczhCbVdPeTVZS1VWaVBMRko4NFJNeWMzZ01lQkRYeG5pazFLcldYSHRNM3RRcUQ5M3BXclY1YkRvWnlHYkJkNFk2bmhpNGZsMEFRWUhKUXR3U1dTOGNpc2FSSkxRLWtKWXpaNkFLdk1sSHR3cG9zLTRRc1Y2WG1CZ09mZWxrYnFJMnVvTEVCYWlNZA?oc=5",
+          "published_at": "2026-12-29T20:37:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0hhV05GQ2lBMmxRZ1VEOG1KczhCbVdPeTVZS1VWaVBMRko4NFJNeWMzZ01lQkRYeG5pazFLcldYSHRNM3RRcUQ5M3BXclY1YkRvWnlHYkJkNFk2bmhpNGZsMEFRWUhKUXR3U1dTOGNpc2FSSkxRLWtKWXpaNkFLdk1sSHR3cG9zLTRRc1Y2WG1CZ09mZWxrYnFJMnVvTEVCYWlNZA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f09e39e9ffa760a24a8e2b9",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:22:04+00:00",
+      "last_update": "2026-12-29T20:22:04+00:00",
+      "event": "Why Avengers: Doomsday ended with dinosaurs, and what it means for Secret Wars",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "avengers",
+        "dinosaurs",
+        "doomsday",
+        "ended",
+        "for",
+        "means",
+        "secret",
+        "wars",
+        "what",
+        "why",
+        "with"
+      ],
+      "source_excerpt": "Why Avengers: Doomsday ended with dinosaurs, and what it means for Secret Wars",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/why-avengers-doomsday-ended-with-dinosaurs-and-what-it-means-for-secret-wars",
+          "published_at": "2026-12-29T20:22:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/why-avengers-doomsday-ended-with-dinosaurs-and-what-it-means-for-secret-wars",
+        "publisher_url": "https://arynews.tv/why-avengers-doomsday-ended-with-dinosaurs-and-what-it-means-for-secret-wars",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2e7b8b4687b82fc51918c96",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:20:31+00:00",
+      "last_update": "2026-12-29T20:20:31+00:00",
+      "event": "GTA VI actor sues Rockstar over Boobie Ike character",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "actor",
+        "boobie",
+        "character",
+        "gta",
+        "ike",
+        "over",
+        "rockstar",
+        "sues"
+      ],
+      "source_excerpt": "GTA VI actor sues Rockstar over Boobie Ike character",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gta-vi-actor-sues-rockstar-over-boobie-ike-character",
+          "published_at": "2026-12-29T20:20:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gta-vi-actor-sues-rockstar-over-boobie-ike-character",
+        "publisher_url": "https://arynews.tv/gta-vi-actor-sues-rockstar-over-boobie-ike-character",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ea3a3494aab80ba53bee154c",
+      "remembered_at": "2026-12-29T22:27:58.589335+00:00",
+      "event_date": "2026-12-29T20:19:01+00:00",
+      "last_update": "2026-12-29T20:19:01+00:00",
+      "event": "‘Days of Our Lives’ star, Barry Cutler, dies at 79",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "barry",
+        "cutler",
+        "days",
+        "dies",
+        "international",
+        "lives",
+        "news",
+        "our",
+        "star",
+        "the"
+      ],
+      "source_excerpt": "‘Days of Our Lives’ star, Barry Cutler, dies at 79 The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlZBRmoxVmNQemFCaGtSVVp3dENEV19HY051QzhNSGdKaU0zNHQ5bjR0clFfczlYVVB0VnVzTC15YnFLNHdEOWk3QThDcmNYRVlsLTMtb0Y1Vl9sY0F6azk4MVBrMk9LM3hmelRtaWsyV3VCeU9SWE1jVjNVd25jNFVCSWQzRHpVeG8tUmJn0gGOAUFVX3lxTFBmVkFGajFWY1B6YUJoa1JVWnd0Q0RXX0djTnVDOE1IZ0ppTTM0dDluNHRyUV9zOVhVUHRWdXNMLXlicUs0d0Q5aTdBOENyY1hFWWwtMy1vRjVWX2xjQXprOTgxUGsyT0szeGZ6VG1pazJXdUJ5T1JYTWNWM1V3bmM0VUJJZDNEelV4by1SYmc?oc=5",
+          "published_at": "2026-12-29T20:19:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlZBRmoxVmNQemFCaGtSVVp3dENEV19HY051QzhNSGdKaU0zNHQ5bjR0clFfczlYVVB0VnVzTC15YnFLNHdEOWk3QThDcmNYRVlsLTMtb0Y1Vl9sY0F6azk4MVBrMk9LM3hmelRtaWsyV3VCeU9SWE1jVjNVd25jNFVCSWQzRHpVeG8tUmJn0gGOAUFVX3lxTFBmVkFGajFWY1B6YUJoa1JVWnd0Q0RXX0djTnVDOE1IZ0ppTTM0dDluNHRyUV9zOVhVUHRWdXNMLXlicUs0d0Q5aTdBOENyY1hFWWwtMy1vRjVWX2xjQXprOTgxUGsyT0szeGZ6VG1pazJXdUJ5T1JYTWNWM1V3bmM0VUJJZDNEelV4by1SYmc?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-29T16:49:15.302985+00:00"
+  "updated_at": "2026-12-29T22:27:58.589335+00:00"
 }
