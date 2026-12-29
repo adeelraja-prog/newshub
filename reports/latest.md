@@ -1,15 +1,14 @@
-# News Hub report - Tue 29 Dec, 06:30 AM PKT
+# News Hub report - Tue 29 Dec, 01:44 PM PKT
 
 ## Collection
-- New items this run: 73 | items in rolling pool: 93
-- Unique story clusters: 76 (duplicates merged: 17)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 0
-- Items per outlet: The Express Tribune 18, Al Jazeera 10, Geo News 8, Business Recorder 7, Engadget 3, GSMArena 2, BBC World 2, The News International 1, Dunya News 1, Pretoria News 1, Reuters 1, AP News 1
+- New items this run: 161 | items in rolling pool: 173
+- Unique story clusters: 146 (duplicates merged: 27)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 2
+- Items per outlet: ARY News 15, TechJuice 15, samaa tv 12, Geo News 11, ProPakistani 10, Al Jazeera 9, Profit by Pakistan Today 9, The Express Tribune 8, The Current 8, Bol News 6, PhoneWorld 5, Dawn 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: Shameless Shehzad Ghias! Shaukat Khanum Inauguration Without Imran Khan, Raid on Nadeem Nani Wala | https://www.youtube.com/watch?v=1jPwNdAMx7k
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +33,10 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Trump warns Cuba of crippling attack amid escalating tensions  [NORMAL]
-- Poster: امریکہ کیوبا پر حملے کے بعد شدید نتائج کی دھمکی / Trump warns Cuba of crippling attack after US strikes | category us_politics
-- Alternative headline: US warplanes bomb Havana military facilities as Trump issues strict warning
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana
-- Supporting coverage: Al-Monitor, Dawn Latest, Al Jazeera, Al Jazeera
-- Keywords: Trump Cuba attack, Havana airstrikes, US Cuba relations, Miguel Diaz-Canel, UNSC, military facility | hashtags: #USCuba #Havana #DonaldTrump #Geopolitics #BreakingNews
-- Scheduled: Tue 29 Dec, 06:30 AM PKT
-- Caption:
-```
-US President Donald Trump has warned Cuba of a crippling attack if it responds to recent US airstrikes on military facilities in Havana.
-
-US warplanes bombed military facilities and a naval shipyard in Havana. President Trump asserted that Cuba posed a direct threat, citing covert weapons programmes and ties to US enemies. Cuba denied developing offensive weapons, severed ties with Washington, and sought an emergency UN Security Council meeting.
-
-امریکہ نے ہووانا میں فوجی تنصیبات پر بمباری کی ہے، جس کے بعد صدر ٹرمپ نے کیوبا کو شدید نتائج کی دھمکی دی ہے۔ کیوبا نے تمام الزامات کی تردید کرتے ہوئے واشنگتن سے تعلقات توڑ لیے ہیں اور سلامتی کونسل کا ہنگامی اجلاس طلب کرنے کا مطالبہ کیا ہے۔
-
-First reported by Dawn Latest; also reported by Al-Monitor.
-
-#USCuba #Havana #DonaldTrump #Geopolitics #BreakingNews
-```
-
-### Gaza war death toll reaches grim milestone of 75,000  [NORMAL]
-- Poster: غزہ میں اسرائیلی بمباری سے ہلاکتوں کی تعداد 75 ہزار ہو گئی / Gaza death toll from Israel-Hamas war reaches 75,000 | category disaster
-- Alternative headline: Palestinian death toll from Israel-Hamas conflict hits 75,000
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBEMHBTNXNQT1pPZExxMVF5Y1JTc1RaQlZGeXFXbFBydXVHXzZZNWJJOGRNQ0hOdC1tZDQwVTZnQUFVTlVJNFZrMkJxbFRtNW82TjFPdnhDUUVWdDhnTGlpMzQ1Z1FSRzhPZ2JPdElNQlpmY0lWb05reVp30gGCAUFVX3lxTE5JdndNNlliZjBpMkpuQlp6WHYtZTQ4OWp2c3NidTE4aWJtTXpaM3dWeUcyZ0lqS2hBWUYwT3RHM2JnNVJ4TjhSdzBqRzVyS0d5U0RQQzhpRFVtbW1LMUZMLS1ySU9yRUVQQUlsaW94cXdQTDdJSjZuUnJaSG1BWjFubVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBEMHBTNXNQT1pPZExxMVF5Y1JTc1RaQlZGeXFXbFBydXVHXzZZNWJJOGRNQ0hOdC1tZDQwVTZnQUFVTlVJNFZrMkJxbFRtNW82TjFPdnhDUUVWdDhnTGlpMzQ1Z1FSRzhPZ2JPdElNQlpmY0lWb05reVp30gGCAUFVX3lxTE5JdndNNlliZjBpMkpuQlp6WHYtZTQ4OWp2c3NidTE4aWJtTXpaM3dWeUcyZ0lqS2hBWUYwT3RHM2JnNVJ4TjhSdzBqRzVyS0d5U0RQQzhpRFVtbW1LMUZMLS1ySU9yRUVQQUlsaW94cXdQTDdJSjZuUnJaSG1BWjFubVE?oc=5
-- Supporting coverage: Enidnews.com, Yahoo, InDaily South Australia, The Japan Times, Indiana Gazette Online, France 24
-- Keywords: Gaza death toll, Israel Hamas war, Gaza Health Ministry, Palestinian casualties, conflict | hashtags: #Gaza #Palestine #GazaDeathToll #IsraelHamasWar #HumanitarianCrisis
-- Scheduled: Tue 29 Dec, 06:40 AM PKT
-- Caption:
-```
-The Palestinian death toll resulting from the ongoing Israel-Hamas war has officially reached 75,000, according to Gaza's Health Ministry.
-
-The Palestinian death toll from the Israel-Hamas war has officially reached 75,000, according to an announcement by Gaza’s Health Ministry. The grim milestone highlights the ongoing humanitarian catastrophe and continuous casualties resulting from the prolonged conflict in the region.
-
-غزہ کی وزارت صحت کے مطابق اسرائیل اور حماس کے درمیان جاری جنگ میں فلسطینی شہداء کی تعداد 75 ہزار تک پہنچ گئی ہے۔ یہ سنگین انسانی بحران اور مسلسل جاری جانی نقصان کی عکاسی کرتا ہے۔
-
-First reported by The Express Tribune.
-
-#Gaza #Palestine #GazaDeathToll #IsraelHamasWar #HumanitarianCrisis
-```
-
-### Putin admits responsibility for Russian missile entering Finland  [NORMAL]
-- Poster: پوتن کا فن لینڈ میں روسی میزائل گرنے کا اعتراف / Putin admits responsibility for missile entering Finland | category world
-- Alternative headline: Russian President acknowledges missile incident in Finland as unintentional
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkFYNnFNV1h0Z3N4dDd1TnpZS1Nlb3Y1emZlTWYxY0lvYjRsRTczcjR4S3ZSOFF4MlVBNmJyMXNIQkJnanBib2xaUGJVd0NHbDBnbm5ocTB3TVJfN1hiS2Rtd2RvQXJqcnB2LUR6UlNWMTFKR3FnWFZDeVY0QU5tYmpneUstc0hnbDVOWVJuSmI5aldmSmlEN9IBoAFBVV95cUxPeFF2UkhCcjJiSWZUcldzQ2hQRmlsc1NVclpITVVScVdEOXZUVkRLR3lpT0RMeUt3QUh4bWZEcy16aFRMWlptZzFNMDZzUlhQdzNHREQ1a1luel9Kc0U0LUx0Sl9WU0FDdjFxSXN3WVg4RUdNOUsySVJ1cjluZHJqdGdHY2I5aUJrOGxqOUJ2aVBkbWRVSU5iaW04WHRXS1d1?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkFYNnFNV1h0Z3N4dDd1TnpZS1Nlb3Y1emZlTWYxY0lvYjRsRTczcjR4S3ZSOFF4MlVBNmJyMXNIQkJnanBib2xaUGJVd0NHbDBnbm5ocTB3TVJfN1hiS2Rtd2RvQXJqcnB2LUR6UlNWMTFKR3FnWFZDeVY0QU5tYmpneUstc0hnbDVOWVJuSmI5aldmSmlEN9IBoAFBVV95cUxPeFF2UkhCcjJiSWZUcldzQ2hQRmlsc1NVclpITVVScVdEOXZUVkRLR3lpT0RMeUt3QUh4bWZEcy16aFRMWlptZzFNMDZzUlhQdzNHREQ1a1luel9Kc0U0LUx0Sl9WU0FDdjFxSXN3WVg4RUdNOUsySVJ1cjluZHJqdGdHY2I5aUJrOGxqOUJ2aVBkbWRVSU5iaW04WHRXS1d1?oc=5
-- Supporting coverage: The Guardian, The Express Tribune
-- Keywords: Putin Finland missile, Russian missile, Finland airspace, Vladimir Putin, Ukraine war | hashtags: #Putin #Finland #Russia #UkraineWar #BreakingNews
-- Scheduled: Tue 29 Dec, 06:50 AM PKT
-- Caption:
-```
-Russian President Vladimir Putin has acknowledged responsibility for a Russian missile entering Finland, describing it as an unintentional incident.
-
-Russian President Vladimir Putin has admitted responsibility after a Russian missile crossed into Finnish territory. Described as an unintentional incident, the event has drawn international attention amidst ongoing tensions surrounding the war in Ukraine.
-
-روسی صدر ولادیمیر پوتن نے فن لینڈ کی حدود میں روسی میزائل کے داخل ہونے کی ذمہ داری قبول کرتے ہوئے اسے ایک غیر ارادی واقعہ قرار دیا ہے۔
-
-First reported by The Express Tribune; also reported by The Guardian.
-
-#Putin #Finland #Russia #UkraineWar #BreakingNews
-```
-
-### Sindh government plans to welcome New Year at Ranikot Fort  [NORMAL]
-- Poster: سندھ حکومت کا نئے سال کا استقبال رانی کوٹ قلعے پر کرنے کا فیصلہ / Sindh government to welcome New Year at Ranikot Fort | category lifestyle
-- Alternative headline: New Year celebrations to be hosted at historical Ranikot Fort by Sindh govt
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLW5FRkZXRmFfbkZ5M1RmYlhsR2NCTWZjYWh3a3pudUU0ZlQzTmxmeEd1bUtFTk03NGZKSmlGQ0RGdHpXblVkVURYTnByUHlydU1hTEhwNzQ4N2FMdWFCZUdNSDI5UG1NQXNBSG9uQ01nQ3ozdld5a0VBNWhsNk42V19KWEFTZXI4Z3pJ0gGTAUFVX3lxTFBTUDVVZ3ZTUmxEUnBEMHVFN0stUVVYbnBNUXRhOURuaHVqWXdvTVhsU0plOWhFY25faXFudzNhTE1MRFRDWEJHV3NSMkQxcFFrRWVrc1lFNlBLb0xvdVRaZGRtMEE3VlpDYTJubllnVTktQm14bTA1UFlEc0ROUDhxWnJhQXNEOUVRaGN3TGFLTkZiVQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLW5FRkZXRmFfbkZ5M1RmYlhsR2NCTWZjYWh3a3pudUU0ZlQzTmxmeEd1bUtFTk03NGZKSmlGQ0RGdHpXblVkVURYTnByUHlydU1hTEhwNzQ4N2FMdWFCZUdNSDI5UG1NQXNBSG9uQ01nQ3ozdld5a0VBNWhsNk42V19KWEFTZXI4Z3pJ0gGTAUFVX3lxTFBTUDVVZ3ZTUmxEUnBEMHVFN0stUVVYbnBNUXRhOURuaHVqWXdvTVhsU0plOWhFY25faXFudzNhTE1MRFRDWEJHV3NSMkQxcFFrRWVrc1lFNlBLb0xvdVRaZGRtMEE3VlpDYTJubllnVTktQm14bTA1UFlEc0ROUDhxWnJhQXNEOUVRaGN3TGFLTkZiVQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Sindh New Year Ranikot, Ranikot Fort, Sindh government, New Year celebrations, tourism | hashtags: #Sindh #RanikotFort #NewYear #Tourism #PakistanHeritage
-- Scheduled: Tue 29 Dec, 07:00 AM PKT
-- Caption:
-```
-The Sindh government has announced plans to host New Year celebrations at the historical Ranikot Fort.
-
-In an effort to promote tourism and cultural heritage, the Sindh government has decided to welcome the New Year at the historic Ranikot Fort, known as the Great Wall of Sindh.
-
-سندھ حکومت نے سیاحت کو فروغ دینے کے لیے تاریخی رانی کوٹ قلعے پر نئے سال کا استقبال کرنے کا فیصلہ کیا ہے۔
-
-First reported by The Express Tribune.
-
-#Sindh #RanikotFort #NewYear #Tourism #PakistanHeritage
-```
-
-### Aimal Wali Khan urges PTI to clarify stance on new provinces  [NORMAL]
-- Poster: ایمل ولی خان کا پی ٹی آئی سے صوبوں سے متعلق مؤقف واضح کرنے کا مطالبہ / Aimal urges PTI clarity on provinces | category politics
-- Alternative headline: PTI's position on creation of new provinces questioned by Aimal
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMifkFVX3lxTFBVUGwxT2x5VTFpUkpRYVlBZTh0UlJrQm9Xd1kzYVYxMXgyT3NxNnM3TWs3OVVhSnN3U2FyY2NoRmMyWFJ4TFJtR29rX2h4dFQxMXdyb19wSFF4NlNMRW5RTjBoNVJ6a05PZXJxLTBJVmVsYlUtUEcyQjdvNmxFZ9IBhgFBVV95cUxOXzlyMFh5QWZlZVFrRk80VXlRR3lDYVNVb1g1NTdGUlNrazZhbUhpR1dyeFVhOEFNeVMxSGJ5LURYM0VKdE5LekxvNlhPeHBTOFhlNDhONFFIWHFTSjl6SGhXeGwxbUt0U0l6UG5jcTNOTG9VZ0lkSXJrWXZzRnJZNTN4SzN5UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMifkFVX3lxTFBVUGwxT2x5VTFpUkpRYVlBZTh0UlJrQm9Xd1kzYVYxMXgyT3NxNnM3TWs3OVVhSnN3U2FyY2NoRmMyWFJ4TFJtR29rX2h4dFQxMXdyb19wSFF4NlNMRW5RTjBoNVJ6a05PZXJxLTBJVmVsYlUtUEcyQjdvNmxFZ9IBhgFBVV95cUxOXzlyMFh5QWZlZVFrRk80VXlRR3lDYVNVb1g1NTdGUlNrazZhbUhpR1dyeFVhOEFNeVMxSGJ5LURYM0VKdE5LekxvNlhPeHBTOFhlNDhONFFIWHFTSjl6SGhXeGwxbUt0U0l6UG5jcTNOTG9VZ0lkSXJrWXZzRnJZNTN4SzN5UQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Aimal PTI provinces, Aimal Wali Khan, PTI, new provinces, Pakistan politics | hashtags: #AimalWaliKhan #PTI #PakistanPolitics #NewProvinces
-- Scheduled: Tue 29 Dec, 07:10 AM PKT
-- Caption:
-```
-ANP leader Aimal Wali Khan has called upon Pakistan Tehreek-e-Insaf to provide a clear stance regarding the creation of new provinces.
-
-Aimal Wali Khan has publicly urged Pakistan Tehreek-e-Insaf (PTI) to remove ambiguity and clarify its stance on the formation of new provinces in the country amid ongoing political discussions.
-
-ایمل ولی خان نے پاکستان تحریک انصاف سے مطالبہ کیا ہے کہ وہ نئے صوبوں کے قیام کے معاملے پر اپنا مؤقف واضح کرے۔
-
-First reported by The Express Tribune.
-
-#AimalWaliKhan #PTI #PakistanPolitics #NewProvinces
-```
-
-### Pakistan reiterates demand for Afghan Taliban action against terrorists  [NORMAL]
-- Poster: پاکستان کا افغان طالبان سے دہشت گردوں کیخلاف عملی اقدام کا مطالبہ / Pakistan wants Taliban action against terrorists | category security
-- Alternative headline: Islamabad asks Afghan Taliban to take concrete measures against militant groups
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMijgFBVV95cUxNaktkQWt1SjlJWkNpVzRmYTY5QkN2ZGp3YjEwVERmRkNDejE5X3g0N29oNENFS29ObkV1bHdQWnRhVGFBRXRmZVZXUlA3d3NaemFmdVRBNWdrbmQxMmc2RHJnaVpPcVhwNnhmLUc2MnhjQ0wtcms3LXV3TElOdzRvdnFOaDNQM1dCWTZhX3RB0gGWAUFVX3lxTE1vOFMzTnBJU2R2NG1ocld6RE50UVczMjBNcGJzMjRhckMtV1BsQ250UTJvMVBSQzFsWWdKQW5XQjR6dXNUbEo4LTR5UU1ZYTFIcDZaWnN4TEZRZEJ0NXBpekVYZWpYalB5aFRNb1RHYXI2WE91S3dvMDZMMGNUYzVkdFdkd1FUeVk4R21ad014R01HcVgwdw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMijgFBVV95cUxNaktkQWt1SjlJWkNpVzRmYTY5QkN2ZGp3YjEwVERmRkNDejE5X3g0N29oNENFS29ObkV1bHdQWnRhVGFBRXRmZVZXUlA3d3NaemFmdVRBNWdrbmQxMmc2RHJnaVpPcVhwNnhmLUc2MnhjQ0wtcms3LXV3TElOdzRvdnFOaDNQM1dCWTZhX3RB0gGWAUFVX3lxTE1vOFMzTnBJU2R2NG1ocld6RE50UVczMjBNcGJzMjRhckMtV1BsQ250UTJvMVBSQzFsWWdKQW5XQjR6dXNUbEo4LTR5UU1ZYTFIcDZaWnN4TEZRZEJ0NXBpekVYZWpYalB5aFRNb1RHYXI2WE91S3dvMDZMMGNUYzVkdFdkd1FUeVk4R21ad014R01HcVgwdw?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan Taliban terrorism, Afghan Taliban, cross-border terrorism, security, Islamabad | hashtags: #Pakistan #Afghanistan #Taliban #CounterTerrorism #Security
-- Scheduled: Tue 29 Dec, 07:20 AM PKT
-- Caption:
-```
-Pakistan has once again urged the Afghan Taliban administration to take concrete and verifiable action against terrorist groups operating from Afghan soil.
-
-Pakistan has reiterated its firm demand for the Afghan Taliban to take decisive action against militant groups using Afghanistan as a base for cross-border terrorism, emphasizing that security cooperation is vital for regional stability.
-
-پاکستان نے ایک بار پھر افغان طالبان سے مطالبہ کیا ہے کہ وہ اپنی سرزمین استعمال کرنے والے دہشت گردوں کے خلاف عملی اور واضح اقدامات کریں۔
-
-First reported by The Express Tribune; also reported by ARY News.
-
-#Pakistan #Afghanistan #Taliban #CounterTerrorism #Security
-```
-
-- Indian outlets blocked this run: 1 items
+- Indian outlets blocked this run: 9 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -359,26 +214,25 @@ First reported by The Express Tribune; also reported by ARY News.
 - [published] promo | [YouTube] BILAWAL EMOTIONAL SPEECH! ZARDARI CHALLENGES NEW PROVINCES | | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
+- [published] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
 - [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
 - [queued] promo | [YouTube] Shameless Shehzad Ghias! Shaukat Khanum Inauguration Without | Tue 29 Dec, 06:30 AM PKT
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
-- [queued] normal | Gaza war death toll reaches grim milestone of 75,000 | Tue 29 Dec, 06:40 AM PKT
-- [queued] normal | Putin admits responsibility for Russian missile entering Finland | Tue 29 Dec, 06:50 AM PKT
-- [queued] normal | Sindh government plans to welcome New Year at Ranikot Fort | Tue 29 Dec, 07:00 AM PKT
-- [queued] normal | Aimal Wali Khan urges PTI to clarify stance on new provinces | Tue 29 Dec, 07:10 AM PKT
-- [queued] normal | Pakistan reiterates demand for Afghan Taliban action against terrorist | Tue 29 Dec, 07:20 AM PKT
 
 ## Publishing this run
-- Published 'Trump warns Cuba of crippling attack amid escalating tensions'.
+- Published '[YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE GREAT?'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 8327 | output tokens: 3421
-- Errors: 4
+- Calls: 4 | prompt tokens: 16030 | output tokens: 6257
+- Errors: 5
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 116 column 7 (char 4680)
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 168 column 7 (char 7214)
+  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin

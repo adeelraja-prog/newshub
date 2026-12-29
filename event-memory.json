@@ -337554,7 +337554,1347 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "642fb15f75ebd76c798eb42c",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T05:57:23+00:00",
+      "last_update": "2026-12-29T08:27:40+00:00",
+      "event": "Geo Headlines 8AM | 29 December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "8am",
+        "december",
+        "geo",
+        "headlines",
+        "news"
+      ],
+      "source_excerpt": "Geo Headlines 8AM | 29 December 2026 Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcy1ab2VRMGRORmlmNng3cjJDWnRVM0ZGWXZsSE5obWJ2ZU16R3UxMTlVeDd5ZUVQQkZpajdvYkpTN1J3ck5aTUQxS1pkeXFQb3pGeDRjSjR3VUVkYm84ZTQ3cVYzdGJSNnFoOEpkS1Q0cTVRdEFMZlRGNi1fbWl1SWt5T0JSdjg?oc=5",
+          "published_at": "2026-12-29T05:57:23+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTJSSWZBN2Y4SXdiVXNoekhtTDk4RDFybWdQa0o2cDlTYjNVemphV09fZUpmUjRhaEgwTmJ5cEkwT1NRTkRMSEdSV2g1QmFBdjhXSlZpXzcxSXpEeDR4T2N6bURMV0V6dWRlNE9aMEFoZUFQdlhHV09temVsVl9FQmJUYnJMdk1nd1l0MXI0a0hHUVZKYlJEdjdtNHU?oc=5",
+          "published_at": "2026-12-29T06:44:58+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OVpWR0NiRFdLd1F6dVhLb196ZnE4NjlwSk8wU2NlQU02NmRTU2U4anpHS2I1aWFaRzRDQm5OWjFpLXZYWFY4MWhzWkhJNFdPZ2xEUUpBOE1NNnJuWU11VlhDd1M4R1NLMXBRZGtGZzdLWkp2bnBVNUYzTmxrTk0?oc=5",
+          "published_at": "2026-12-29T08:27:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcy1ab2VRMGRORmlmNng3cjJDWnRVM0ZGWXZsSE5obWJ2ZU16R3UxMTlVeDd5ZUVQQkZpajdvYkpTN1J3ck5aTUQxS1pkeXFQb3pGeDRjSjR3VUVkYm84ZTQ3cVYzdGJSNnFoOEpkS1Q0cTVRdEFMZlRGNi1fbWl1SWt5T0JSdjg?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5c17bdcc3fac0b9572306d3d",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:06:00+00:00",
+      "last_update": "2026-12-29T07:59:38+00:00",
+      "event": "'No threatening remarks': PPP backs Zardari, Bilawal's Larkana speeches amid backlash",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "backlash",
+        "backs",
+        "bilawal",
+        "geo",
+        "larkana",
+        "news",
+        "ppp",
+        "remarks",
+        "speeches",
+        "threatening",
+        "zardari"
+      ],
+      "source_excerpt": "'No threatening remarks': PPP backs Zardari, Bilawal's Larkana speeches amid backlash Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzZWUWdyZmE2SEhhU2tBX01uYW5iUEZicFRLZjI5RjBmbVE0NVBxYU1SS0JDMU5ST0FpVDJRZTROZzdjNzlTQW02VzZsZ2hpWk1SbTRUdWJpLUE0V2p4S3BOUkRUbEFTd0pfMkpXUjNETndYOG94bEZKbDRPOWZUUEJsSURTdWdTZkgtSVpVMllDVUNPbzNSSjhVMjRrZ0UxM0ZuNmVjZkEySDRlNmNtLWd1RQ?oc=5",
+          "published_at": "2026-12-29T07:06:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696869-no-threatening-remarks-ppp-backs-zardari-bilawals-larkana-speeches-amid-backlash",
+          "published_at": "2026-12-29T07:06:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMVh2WFIzbkRuZ3F0Y2QzU0FQbVJaSlZGQl9tVFBKSzVpVTNvUUs4V1FPRk00U0RmYlk3T3hzeWtpUnBzcTdoeVVISFN0Q3lDVHY2R1pQNkJVa2tiSExHOTM3TnA1QXA5MThGOElzQU9pV3c3ajFqWWY1MnVsb2tjclNOanBTaGM1eW9EaUZRb19Cb1ZJaEVkN1JXNS1PcVpRZjY3R0FoU09vYzRTTEthdDhvcWI5azRpYzdqU3NZYTA5djTSAcsBQVVfeXFMTnRtSlNRdmw2S1ZuTDNWU2pnOXNyMDNnVnRuaE9ZQVhBUUZXZno5RE1EcmlzS3Ezek5YOVBVdnQyTm9yTUhVUnJTS1l2TkJSdU13R1FpU01IMjc5N0tmUnM3OWwzT2IwY3hoYTREdjBpSFFYUzNuMDBFdTU1bWFnLXlPTVdRck9wcWpIVnVKcldzdTV2cjcwNHlBQ1V6djdXbDhralVxY0ZKZlpmRWlHQVRFMjdySGE4ZWtBMjQtbHVFU0IwZ0VFbFJHb28?oc=5",
+          "published_at": "2026-12-29T07:59:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzZWUWdyZmE2SEhhU2tBX01uYW5iUEZicFRLZjI5RjBmbVE0NVBxYU1SS0JDMU5ST0FpVDJRZTROZzdjNzlTQW02VzZsZ2hpWk1SbTRUdWJpLUE0V2p4S3BOUkRUbEFTd0pfMkpXUjNETndYOG94bEZKbDRPOWZUUEJsSURTdWdTZkgtSVpVMllDVUNPbzNSSjhVMjRrZ0UxM0ZuNmVjZkEySDRlNmNtLWd1RQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ab259168abcf9bc50a537831",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T05:40:33+00:00",
+      "last_update": "2026-12-29T07:09:17+00:00",
+      "event": "Cristiano Ronaldo calls on world leaders to stop wars",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "cristiano",
+        "leaders",
+        "ronaldo",
+        "samaa",
+        "stop",
+        "wars",
+        "world"
+      ],
+      "source_excerpt": "Cristiano Ronaldo calls on world leaders to stop wars samaa tv",
+      "sources": [
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/stop-the-wars-cristiano-ronaldo-urges-world-leaders-to-restore-peace/",
+          "published_at": "2026-12-29T05:40:33+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNi1IUUM4Y1dsUF9oRW1PdmJmNlJJVW11QnU2MXBJOUg2UVp5bTBPOGtScjc3dkFYUnhBd0J2MGJlMjRuV3hOLVFGWTNXNkoxOUpEdzZnR0VULVYxM1phUmZaR24xcUd1VGRlVDFiT2xuejdmN0RWNlRHTlI5VzBPQWFZTVhLMzU2S2I2cElR?oc=5",
+          "published_at": "2026-12-29T07:09:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNi1IUUM4Y1dsUF9oRW1PdmJmNlJJVW11QnU2MXBJOUg2UVp5bTBPOGtScjc3dkFYUnhBd0J2MGJlMjRuV3hOLVFGWTNXNkoxOUpEdzZnR0VULVYxM1phUmZaR24xcUd1VGRlVDFiT2xuejdmN0RWNlRHTlI5VzBPQWFZTVhLMzU2S2I2cElR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4eb6dc52be1319c943d2f87f",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:04:35+00:00",
+      "last_update": "2026-12-29T06:57:42+00:00",
+      "event": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "cuba",
+        "dawn",
+        "defiant",
+        "despite",
+        "developments",
+        "further",
+        "havana",
+        "monitors",
+        "pakistan",
+        "remains",
+        "threats"
+      ],
+      "source_excerpt": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1FRTHppcDdpTFptRVdiblZWMmd4S3I3ZHlQblppd283OTZqZ3MtQUxSSnpzdUZSTHlFS0djcnVXbnM0emtfX2pyRHA3T25RUExwSmprUE12YldMQmNnQmQ3NUdWbGRqRVRQSVRwY3dqampCeWh2SFd4Mi03akpVNzF1VkhEQUt6Ni1HNEcwckdlUmlqbWZRUzF4cWpETWlPaTRGcUNZekFVUDNBcVRLaTlDUzJmSjJ1M1YtZEZ2emFjZEhCZ1lNSE1qVEZibk9xRFE?oc=5",
+          "published_at": "2026-12-29T06:04:35+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks",
+          "published_at": "2026-12-29T06:57:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1FRTHppcDdpTFptRVdiblZWMmd4S3I3ZHlQblppd283OTZqZ3MtQUxSSnpzdUZSTHlFS0djcnVXbnM0emtfX2pyRHA3T25RUExwSmprUE12YldMQmNnQmQ3NUdWbGRqRVRQSVRwY3dqampCeWh2SFd4Mi03akpVNzF1VkhEQUt6Ni1HNEcwckdlUmlqbWZRUzF4cWpETWlPaTRGcUNZekFVUDNBcVRLaTlDUzJmSjJ1M1YtZEZ2emFjZEhCZ1lNSE1qVEZibk9xRFE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "25b4acd3e535819a7fda28a6",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:04:20+00:00",
+      "last_update": "2026-12-29T08:41:22+00:00",
+      "event": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dunya",
+        "houthi",
+        "killed",
+        "least",
+        "mocha",
+        "news",
+        "run",
+        "saba",
+        "saudi",
+        "says",
+        "strike",
+        "yemen"
+      ],
+      "source_excerpt": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGRyLXg4Tk16QmFRVmVQTVFqcTllSEE1TXV0WDBHRWQ5ZHRBYm92SUxfWWJyRVNMZm53SnBib1NFYXA3QW1MbzNHa3BGOTRKWHA5d2dFRTh2WDdyWkJvTEg3Yk9zdVJseDNrZXN3Uzg1bzVuMkVwLXR3elFGSUl4YUVYVGN0VWhMNGlSdHdvaVpNWXc4VWhxYVp4UXBaOWJzTFNaRGRyMkbSAVZBVV95cUxOVTR3VmNWZEVNZkJWbzBURkFFeW5ocFVoZDRiRVltQloweXEwU2NXTEpteHJwLWV6VWt6YjRWTy13ZDdRNVdmRFd0TnQtdDZ0VFZNMUVpdw?oc=5",
+          "published_at": "2026-12-29T06:04:20+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmtBc20zcF9LbWtNTktSNVduX2ZvS2N0emxfOHh3ZjFYU1dmNE13aUtLeXRBVEJuY0l1T1JVeTNxMkR5ZzJHSno4Z2tHWUpPeWd1Nkp5TTNZcUNiWjJCdGN5TTdxN2o1Ujh0VGFFWURHd1R2dVpsNmItZ1JNSElJbXlQSXhPdUYxNHJkZmk0QmZ1MnltTEE?oc=5",
+          "published_at": "2026-12-29T08:41:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGRyLXg4Tk16QmFRVmVQTVFqcTllSEE1TXV0WDBHRWQ5ZHRBYm92SUxfWWJyRVNMZm53SnBib1NFYXA3QW1MbzNHa3BGOTRKWHA5d2dFRTh2WDdyWkJvTEg3Yk9zdVJseDNrZXN3Uzg1bzVuMkVwLXR3elFGSUl4YUVYVGN0VWhMNGlSdHdvaVpNWXc4VWhxYVp4UXBaOWJzTFNaRGRyMkbSAVZBVV95cUxOVTR3VmNWZEVNZkJWbzBURkFFeW5ocFVoZDRiRVltQloweXEwU2NXTEpteHJwLWV6VWt6YjRWTy13ZDdRNVdmRFd0TnQtdDZ0VFZNMUVpdw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c58d8c0e0fb3bd51c6c2ab8",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:32:05+00:00",
+      "last_update": "2026-12-29T08:32:05+00:00",
+      "event": "Trump's remarks raise concerns in Taiwan over US policy shift",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "concerns",
+        "dawn",
+        "over",
+        "policy",
+        "raise",
+        "remarks",
+        "shift",
+        "taiwan",
+        "trump"
+      ],
+      "source_excerpt": "Trump's remarks raise concerns in Taiwan over US policy shift Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlNpLUo1aFVRNGpaWFJZNmVHazBCa0NlanBkT19DYm43cnVDRFpuRGxNU0FDUjZZbjJFTzFZTmtNdEctVmF0LVp4MjJZNlcxTXZyUmVfZWhVcjQ0aHNQRV8xRW1XaVU0MkRjNWxjNloxYU1xU3FXWUlqM0pDODIxQXlad2hKeFpuclhxajJwZHBrQWU3Q2tMeXpn?oc=5",
+          "published_at": "2026-12-29T08:32:05+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054546/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
+          "published_at": "2026-12-29T08:32:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlNpLUo1aFVRNGpaWFJZNmVHazBCa0NlanBkT19DYm43cnVDRFpuRGxNU0FDUjZZbjJFTzFZTmtNdEctVmF0LVp4MjJZNlcxTXZyUmVfZWhVcjQ0aHNQRV8xRW1XaVU0MkRjNWxjNloxYU1xU3FXWUlqM0pDODIxQXlad2hKeFpuclhxajJwZHBrQWU3Q2tMeXpn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c61e17190ac38ad901ea7bd0",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:38:59+00:00",
+      "last_update": "2026-12-29T07:41:11+00:00",
+      "event": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "hateful",
+        "leadership",
+        "maturity",
+        "new",
+        "not",
+        "political",
+        "ppp",
+        "provinces",
+        "reaction",
+        "remarks",
+        "slams",
+        "this"
+      ],
+      "source_excerpt": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTNpck9wZzJaLXJaZFAwSmowZG5HQjJjV0NRZ05oMmp4d2t4Y3VTQ05VSTlfdF9NMGN1clVaa0ktemhQUXd3TjhLSWZzTUFleEN0alJkcUlJRF9UaDlTdHpKMjZXRlg4d1k5SklabEpYVXhnU1ZITGdWNjdJd05rb0c4WG8xdDQ4Q2dFTDNKb25kZ094cTBsVG1wRDZ0bWRsbWs3LVJrM1NDMXp3OGw3ZURrSFlYVG1qcnZxb043NUNTQUU3SzlUNkJkUQ?oc=5",
+          "published_at": "2026-12-29T07:38:59+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
+          "published_at": "2026-12-29T07:41:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTNpck9wZzJaLXJaZFAwSmowZG5HQjJjV0NRZ05oMmp4d2t4Y3VTQ05VSTlfdF9NMGN1clVaa0ktemhQUXd3TjhLSWZzTUFleEN0alJkcUlJRF9UaDlTdHpKMjZXRlg4d1k5SklabEpYVXhnU1ZITGdWNjdJd05rb0c4WG8xdDQ4Q2dFTDNKb25kZ094cTBsVG1wRDZ0bWRsbWs3LVJrM1NDMXp3OGw3ZURrSFlYVG1qcnZxb043NUNTQUU3SzlUNkJkUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "88f4f57ab59a80e5ae4f9d2f",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:42:00+00:00",
+      "last_update": "2026-12-29T08:32:46+00:00",
+      "event": "‘Star Trek' Eve Brenner dies at 101: Cause of death revealed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "101",
+        "and",
+        "brenner",
+        "career",
+        "cause",
+        "death",
+        "decades",
+        "detective",
+        "dies",
+        "eight",
+        "enjoyed",
+        "eve",
+        "for",
+        "generation",
+        "great",
+        "her",
+        "impressive",
+        "known",
+        "mouse",
+        "next",
+        "performance",
+        "queen",
+        "revealed",
+        "screen",
+        "series",
+        "star",
+        "the",
+        "trek",
+        "voice"
+      ],
+      "source_excerpt": "‘Star Trek’ Eve Brenner dies at 101: Cause of death revealed Known for the voice of Mouse Queen in The Great Mouse Detective and her performance in the TV series Star Trek: The Next Generation, Eve Brenner enjoyed an impressive eight decades of career on screen and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696868-star-trek-eve-brenner-dies-at-101-cause-of-death-revealed",
+          "published_at": "2026-12-29T06:42:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/eve-brenner-cause-of-death-revealed-at-age-101",
+          "published_at": "2026-12-29T08:32:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696868-star-trek-eve-brenner-dies-at-101-cause-of-death-revealed",
+        "publisher_url": "https://www.geo.tv/latest/696868-star-trek-eve-brenner-dies-at-101-cause-of-death-revealed",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f15a6d833841dd2ba7fe5909",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T05:38:53+00:00",
+      "last_update": "2026-12-29T06:22:43+00:00",
+      "event": "Bangladesh former captain Mashrafe Mortaza arrested over alleged criminal links",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "arrested",
+        "bangladesh",
+        "captain",
+        "criminal",
+        "express",
+        "former",
+        "links",
+        "mashrafe",
+        "mortaza",
+        "over",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Bangladesh former captain Mashrafe Mortaza arrested over alleged criminal links The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlNVdUc1WkJOTVlOVTVOWWRRUzdzdjY2T3V1cEw3QlFfRDBveld0ZFV5TkJ6bUp4Y3lpWG1RNXJKQzZINlBGWFNjWDBHZm1abExaWGtJZ0xQdDBvT0lzX1lBTHd2MTRVbmFFWWxLTkNHcHZQT0o5a0JKYkFUbl9BMmdnUFV4aEZFT1Y0MnJ1OVRVYXktbUhjQ0xFX0p6SHU2dlZNSURrREZNUXlsT25DODRmUHRfTHfSAb8BQVVfeXFMTTA5ampyS0cyRl81VGxVUmZGbjRTSHZJR3pKTWs2U3V6WVJqdG82c1BBQ3gwRUFKZDhUNlJGRWFRMHlBU01oaW5HMXBYNXFBSk4xRmJnRU9qaVVZc1ZMUzk0WWZqZ2NCNjU3UnQtMHFOS1dQMU14aFFWY21GV1FnWGFDMmh0enhJcVJVSlF4djRsdGtscllGNW9mWmIwbzhlT2owaUZJdHJtYmZzQzJsdmRuT21sTjBqVG96aW5CVTg?oc=5",
+          "published_at": "2026-12-29T05:38:53+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/former-bangladesh-captain-mashrafe-mortaza-arrested-along-with-his-father/",
+          "published_at": "2026-12-29T06:22:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlNVdUc1WkJOTVlOVTVOWWRRUzdzdjY2T3V1cEw3QlFfRDBveld0ZFV5TkJ6bUp4Y3lpWG1RNXJKQzZINlBGWFNjWDBHZm1abExaWGtJZ0xQdDBvT0lzX1lBTHd2MTRVbmFFWWxLTkNHcHZQT0o5a0JKYkFUbl9BMmdnUFV4aEZFT1Y0MnJ1OVRVYXktbUhjQ0xFX0p6SHU2dlZNSURrREZNUXlsT25DODRmUHRfTHfSAb8BQVVfeXFMTTA5ampyS0cyRl81VGxVUmZGbjRTSHZJR3pKTWs2U3V6WVJqdG82c1BBQ3gwRUFKZDhUNlJGRWFRMHlBU01oaW5HMXBYNXFBSk4xRmJnRU9qaVVZc1ZMUzk0WWZqZ2NCNjU3UnQtMHFOS1dQMU14aFFWY21GV1FnWGFDMmh0enhJcVJVSlF4djRsdGtscllGNW9mWmIwbzhlT2owaUZJdHJtYmZzQzJsdmRuT21sTjBqVG96aW5CVTg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4ac77782a0181bd5bc2aa675",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:26:02+00:00",
+      "last_update": "2026-12-29T08:26:02+00:00",
+      "event": "Pakistan’s major diplomatic achievements of 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "achievements",
+        "diplomatic",
+        "major",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan’s major diplomatic achievements of 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX21EcFc4UGhMSElmdTVhdllCN3c1UzFTbHFTVkdfVXY3X0FXUEZRQzFWODRJb19vemYwUXp4amQwcVpDM3Bael9DaHlBSmRYREdtUjNOWUl6dmRudDBfaExGRWhGWkE4SThGeTBXdkZ4VkVsYnotQnhqY0Q2OVctbTFYeU42WTg?oc=5",
+          "published_at": "2026-12-29T08:26:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX21EcFc4UGhMSElmdTVhdllCN3c1UzFTbHFTVkdfVXY3X0FXUEZRQzFWODRJb19vemYwUXp4amQwcVpDM3Bael9DaHlBSmRYREdtUjNOWUl6dmRudDBfaExGRWhGWkE4SThGeTBXdkZ4VkVsYnotQnhqY0Q2OVctbTFYeU42WTg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e7b1ca1488c9048c3f71d7d8",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:27:03+00:00",
+      "last_update": "2026-12-29T08:27:03+00:00",
+      "event": "9 killed as severe snowfall wreaks havoc in occupied Kashmir",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "havoc",
+        "kashmir",
+        "killed",
+        "occupied",
+        "samaa",
+        "severe",
+        "snowfall",
+        "wreaks"
+      ],
+      "source_excerpt": "9 killed as severe snowfall wreaks havoc in occupied Kashmir samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmN2N0I4Ymg2cTVxQWk0am90dTVHbE5Dai1EQkxValRDaUNKNG1FT3FEa0dPZGY5VW44M1ByVlFXS3N5NVdIYjkwMVdSenkwZWh2OVRWQUNXUkl3ZHY2RFRCMEpSbDNQZ2drS0hIb0N6bGthYXB6eXhJdmpCU01EU1NSN3hJVkxZRUx5TGZIM3lCQVVwZTBB?oc=5",
+          "published_at": "2026-12-29T08:27:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmN2N0I4Ymg2cTVxQWk0am90dTVHbE5Dai1EQkxValRDaUNKNG1FT3FEa0dPZGY5VW44M1ByVlFXS3N5NVdIYjkwMVdSenkwZWh2OVRWQUNXUkl3ZHY2RFRCMEpSbDNQZ2drS0hIb0N6bGthYXB6eXhJdmpCU01EU1NSN3hJVkxZRUx5TGZIM3lCQVVwZTBB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d967024c2b4c3b2b20dfc546",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:31:30+00:00",
+      "last_update": "2026-12-29T08:31:30+00:00",
+      "event": "450-bed Shaukat Khanum Cancer Hospital inaugurated in Karachi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "450",
+        "bed",
+        "cancer",
+        "hospital",
+        "inaugurated",
+        "karachi",
+        "khanum",
+        "shaukat"
+      ],
+      "source_excerpt": "450-bed Shaukat Khanum Cancer Hospital inaugurated in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/shaukat-khanum-cancer-hospital-inaugurated-in-karachi",
+          "published_at": "2026-12-29T08:31:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/shaukat-khanum-cancer-hospital-inaugurated-in-karachi",
+        "publisher_url": "https://arynews.tv/shaukat-khanum-cancer-hospital-inaugurated-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f763ab98bdd264c070c3e0e1",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:05:23+00:00",
+      "last_update": "2026-12-29T07:05:23+00:00",
+      "event": "Karachi water pipeline rupture wastes thousands of gallons",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "gallons",
+        "karachi",
+        "pipeline",
+        "rupture",
+        "thousands",
+        "wastes",
+        "water"
+      ],
+      "source_excerpt": "Karachi water pipeline rupture wastes thousands of gallons",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/karachi-water-pipeline-rupture-wastes-thousands-of-gallons",
+          "published_at": "2026-12-29T07:05:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/karachi-water-pipeline-rupture-wastes-thousands-of-gallons",
+        "publisher_url": "https://arynews.tv/karachi-water-pipeline-rupture-wastes-thousands-of-gallons",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1fb1ef46cd0981c2196fce62",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:05:08+00:00",
+      "last_update": "2026-12-29T07:05:08+00:00",
+      "event": "Poor visibility causes road closures in Punjab",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "causes",
+        "closures",
+        "poor",
+        "punjab",
+        "road",
+        "visibility"
+      ],
+      "source_excerpt": "Poor visibility causes road closures in Punjab",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/poor-visibility-causes-road-closures-in-punjab",
+          "published_at": "2026-12-29T07:05:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/poor-visibility-causes-road-closures-in-punjab",
+        "publisher_url": "https://arynews.tv/poor-visibility-causes-road-closures-in-punjab",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f34a7c587d96825704379978",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:59:23+00:00",
+      "last_update": "2026-12-29T06:59:23+00:00",
+      "event": "Motherland: Sindh or Pakistan? A crucial question!",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crucial",
+        "geo",
+        "motherland",
+        "news",
+        "pakistan",
+        "question",
+        "sindh"
+      ],
+      "source_excerpt": "Motherland: Sindh or Pakistan? A crucial question! Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa09qQW5qRGpNX2Z5M0hKYTlfSTd5c0xpWHgySUFYaWctcTdWUWNFMk9tT2o0ZlRLUnpXRDJCemkwVnhHVTVPQzVMVFBBUEdiUUk3cXJMZ3VHeWZqemw1dVNNVkJVcklDQ3pUaHQ2cERnMjc2eFFTWmFINDF5d1JJX2U5OFpzWkFwSmRocG5fUkRta3FJYURR?oc=5",
+          "published_at": "2026-12-29T06:59:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa09qQW5qRGpNX2Z5M0hKYTlfSTd5c0xpWHgySUFYaWctcTdWUWNFMk9tT2o0ZlRLUnpXRDJCemkwVnhHVTVPQzVMVFBBUEdiUUk3cXJMZ3VHeWZqemw1dVNNVkJVcklDQ3pUaHQ2cERnMjc2eFFTWmFINDF5d1JJX2U5OFpzWkFwSmRocG5fUkRta3FJYURR?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fe913d7922146f94886c404c",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:04:21+00:00",
+      "last_update": "2026-12-29T07:04:21+00:00",
+      "event": "Google's top searches in Pakistan for 2026 revealed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dunya",
+        "for",
+        "google",
+        "news",
+        "pakistan",
+        "revealed",
+        "searches",
+        "top"
+      ],
+      "source_excerpt": "Google's top searches in Pakistan for 2026 revealed Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkdqUWJ0M3Jlck1qTzZ0TU81UkxiTUdRb0g2WlBEQnNJU041NnR6aWhtbXd2UWxJN1JmaFJGbVBRNTlDdHdGZFpvdGpkUHZ3T2FSRFFidDNUaXlKcDBGMUFVblFZOTlzVDJHNVhjYlI2eC02a0FidmtIanJxcDBNTTAxa3c0eEZPVlhNcjRLM291aUZQNWRF0gFWQVVfeXFMTjhhemY4VFlKYlQ3U3JiTE9zZWY1NHVBTzkzcVJvTzBQNE8zNktFT1FaWTlBdVBhVmE1V1J3SEJmUkJwdlJnaDN0ZWxZV1ZveFRfVHlwYnc?oc=5",
+          "published_at": "2026-12-29T07:04:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkdqUWJ0M3Jlck1qTzZ0TU81UkxiTUdRb0g2WlBEQnNJU041NnR6aWhtbXd2UWxJN1JmaFJGbVBRNTlDdHdGZFpvdGpkUHZ3T2FSRFFidDNUaXlKcDBGMUFVblFZOTlzVDJHNVhjYlI2eC02a0FidmtIanJxcDBNTTAxa3c0eEZPVlhNcjRLM291aUZQNWRF0gFWQVVfeXFMTjhhemY4VFlKYlQ3U3JiTE9zZWY1NHVBTzkzcVJvTzBQNE8zNktFT1FaWTlBdVBhVmE1V1J3SEJmUkJwdlJnaDN0ZWxZV1ZveFRfVHlwYnc?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "30d6da27fd036ce1653c15eb",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:09:19+00:00",
+      "last_update": "2026-12-29T06:09:19+00:00",
+      "event": "HBO’s Harry Potter stars share casting surprises on Jimmy Fallon's show",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "casting",
+        "fallon",
+        "harry",
+        "hbo",
+        "jimmy",
+        "potter",
+        "share",
+        "show",
+        "stars",
+        "surprises"
+      ],
+      "source_excerpt": "HBO’s Harry Potter stars share casting surprises on Jimmy Fallon's show ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWFDZmliMFNqb3dGR2R2UnhCZEZ4QkJKeXE2bEZEeUxuVFE4WEU0ZG1PUDVZNDY0bFdCaUZGUnhSNUNSZTZNLTR4Wm5KRllrTmNUczhwVldzcW5aX2VtYUxsT2FpWF9EWW9zdGZNTzgwNWstT0VqUUdORFpORFVWRUdKMlByMXZBaVY0MVZYRlIydw?oc=5",
+          "published_at": "2026-12-29T06:09:19+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/hbos-harry-potter-stars-share-casting-surprises-on-jimmy-fallons-show",
+          "published_at": "2026-12-29T06:09:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWFDZmliMFNqb3dGR2R2UnhCZEZ4QkJKeXE2bEZEeUxuVFE4WEU0ZG1PUDVZNDY0bFdCaUZGUnhSNUNSZTZNLTR4Wm5KRllrTmNUczhwVldzcW5aX2VtYUxsT2FpWF9EWW9zdGZNTzgwNWstT0VqUUdORFpORFVWRUdKMlByMXZBaVY0MVZYRlIydw?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02cda07230710f08e59aa220",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:11:16+00:00",
+      "last_update": "2026-12-29T06:11:16+00:00",
+      "event": "Shehryar Munawar calls out double standards for women in Pakistani dramas",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "double",
+        "dramas",
+        "for",
+        "munawar",
+        "out",
+        "pakistani",
+        "samaa",
+        "shehryar",
+        "standards",
+        "women"
+      ],
+      "source_excerpt": "Shehryar Munawar calls out double standards for women in Pakistani dramas samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnRxMTlxeURvY0RLU1FFeVJ6ZWFhc1ZURTktX1pWRjg1OWl3M3NjSTZPb1Z2TkhGd2JQNU1SRWZPdU1CQVE1YWxLYnBBYk0tOU1WZGVHU3hWZVdkeF9TSjk0UFNja1I1cmh6M2xuamRDZVp3bEFQdTViblpmN3BMdmV3OU9sV1VWalZfNXBMVUUtcDhvTUNULXhnZHZYZWpHZTVya1F6amE?oc=5",
+          "published_at": "2026-12-29T06:11:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnRxMTlxeURvY0RLU1FFeVJ6ZWFhc1ZURTktX1pWRjg1OWl3M3NjSTZPb1Z2TkhGd2JQNU1SRWZPdU1CQVE1YWxLYnBBYk0tOU1WZGVHU3hWZVdkeF9TSjk0UFNja1I1cmh6M2xuamRDZVp3bEFQdTViblpmN3BMdmV3OU9sV1VWalZfNXBMVUUtcDhvTUNULXhnZHZYZWpHZTVya1F6amE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dda261515c154b24f0fa081f",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T05:34:48+00:00",
+      "last_update": "2026-12-29T05:34:48+00:00",
+      "event": "From defence pacts to mediation: Pakistan’s key foreign policy milestones in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "agreements",
+        "and",
+        "brokering",
+        "defence",
+        "diplomatic",
+        "east",
+        "efforts",
+        "end",
+        "foreign",
+        "from",
+        "gains",
+        "international",
+        "israel",
+        "key",
+        "landmark",
+        "leadership",
+        "major",
+        "mediation",
+        "middle",
+        "milestones",
+        "organisations",
+        "pact",
+        "pacts",
+        "pakistan",
+        "peaceful",
+        "policy",
+        "powers",
+        "recorded",
+        "roles",
+        "secure",
+        "series",
+        "several",
+        "significant",
+        "taking",
+        "the",
+        "war",
+        "with",
+        "world"
+      ],
+      "source_excerpt": "Pakistan recorded a series of significant diplomatic gains in 2026, brokering landmark agreements with major world powers and taking on leadership roles in several international organisations. From a landmark defence pact in the Middle East to efforts to secure a peaceful end to the US-Israel war on",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2051176/from-defence-pacts-to-mediation-pakistans-key-foreign-policy-milestones-in-2026",
+          "published_at": "2026-12-29T05:34:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2051176/from-defence-pacts-to-mediation-pakistans-key-foreign-policy-milestones-in-2026",
+        "publisher_url": "https://www.dawn.com/news/2051176/from-defence-pacts-to-mediation-pakistans-key-foreign-policy-milestones-in-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fd64358d7ad9ea6efba40a2c",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:16:11+00:00",
+      "last_update": "2026-12-29T07:16:11+00:00",
+      "event": "Why do you forget what you came into a room for?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "came",
+        "for",
+        "forget",
+        "into",
+        "room",
+        "samaa",
+        "what",
+        "why",
+        "you"
+      ],
+      "source_excerpt": "Why do you forget what you came into a room for? samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmhtYXM1bS1kVFdoaXhsS3pEOFM4U3hKanBNcHVDeVB0T2RscVV4VkJTdW83U0c4cVZ2SlM5YnZTOVhIRGw1VDg3Z3RHVDQtR1lpeDhyRFhwbm16NmRfSkpXQTVTa0tVNE5GdmxESjRfcG5XYkxYdTVpNzhXWW81MHpQeWt4dw?oc=5",
+          "published_at": "2026-12-29T07:16:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmhtYXM1bS1kVFdoaXhsS3pEOFM4U3hKanBNcHVDeVB0T2RscVV4VkJTdW83U0c4cVZ2SlM5YnZTOVhIRGw1VDg3Z3RHVDQtR1lpeDhyRFhwbm16NmRfSkpXQTVTa0tVNE5GdmxESjRfcG5XYkxYdTVpNzhXWW81MHpQeWt4dw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "908469cf4f5a96ebd92cace3",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:16:11+00:00",
+      "last_update": "2026-12-29T07:16:11+00:00",
+      "event": "Industrial electricity tariff to be cut by over Rs5 per unit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cut",
+        "electricity",
+        "industrial",
+        "over",
+        "per",
+        "rs5",
+        "samaa",
+        "tariff",
+        "unit"
+      ],
+      "source_excerpt": "Industrial electricity tariff to be cut by over Rs5 per unit samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUViUFFxQkg4RlZxRnhacHBqZVViRTlnZC12cDFCWldQQ3hheE5CNm9Ma1BHckFfa1NOanlvMS11dmYwY1cwa0ZFQlB3bFFyOFE3M0lDQlJCUjE5UWozamM4el9XTDJ2VUljZ0pxNERJWG9RV2NXcklFNGRGckxsSnVKQ0tkS3NJcHlXd295eUo0RE5wY0RN?oc=5",
+          "published_at": "2026-12-29T07:16:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUViUFFxQkg4RlZxRnhacHBqZVViRTlnZC12cDFCWldQQ3hheE5CNm9Ma1BHckFfa1NOanlvMS11dmYwY1cwa0ZFQlB3bFFyOFE3M0lDQlJCUjE5UWozamM4el9XTDJ2VUljZ0pxNERJWG9RV2NXcklFNGRGckxsSnVKQ0tkS3NJcHlXd295eUo0RE5wY0RN?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5b68d6175e399bb1b9b7dbb1",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:31:21+00:00",
+      "last_update": "2026-12-29T08:31:21+00:00",
+      "event": "UN official condemns increasing attacks on LGBTIQ+ people",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "condemns",
+        "increasing",
+        "lgbtiq",
+        "official",
+        "people",
+        "samaa"
+      ],
+      "source_excerpt": "UN official condemns increasing attacks on LGBTIQ+ people samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmRMVjV6OGgwTGlIN1Npc01QaHI0bXluY2twSXg3azFxUi1tQ05oUkZtZG9nb2FBbzNIS0NLMGZQUGs4dXBwVzhUakZvWDA0d0VGM0dUcGFjMkpIVkx1M05xVmJpUi1uSWZIYmZGS1VqTWNrcUdZOTU1WGlSanJ0MUJDZEZzWXRVLUl1UlZWc0JYdw?oc=5",
+          "published_at": "2026-12-29T08:31:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmRMVjV6OGgwTGlIN1Npc01QaHI0bXluY2twSXg3azFxUi1tQ05oUkZtZG9nb2FBbzNIS0NLMGZQUGs4dXBwVzhUakZvWDA0d0VGM0dUcGFjMkpIVkx1M05xVmJpUi1uSWZIYmZGS1VqTWNrcUdZOTU1WGlSanJ0MUJDZEZzWXRVLUl1UlZWc0JYdw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15212468443ee6124c465f38",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T06:56:01+00:00",
+      "last_update": "2026-12-29T06:56:01+00:00",
+      "event": "Harassment, abusive debt recovery by microfinance companies banned",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abusive",
+        "banned",
+        "companies",
+        "debt",
+        "harassment",
+        "microfinance",
+        "recovery",
+        "samaa"
+      ],
+      "source_excerpt": "Harassment, abusive debt recovery by microfinance companies banned samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkhnbGF3OUw5T1k2TF9DczJBWHFXRUg0clBmbDZvOEpqVWdnYVRiOUhfUl83a21BZVJYU254T0x2Sy1pTXV3TVNHMzJmMHR5MWtqaF9WX1g3NGc2UjFYSExZdDZ6Q2E1M1ZvREx5YzFnTnF0Zkkxb2hHNUl3OGQ2RHNIckxDNm9FTy1BUXBiNTlIVS1fV2hVb3Jld2tSZw?oc=5",
+          "published_at": "2026-12-29T06:56:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkhnbGF3OUw5T1k2TF9DczJBWHFXRUg0clBmbDZvOEpqVWdnYVRiOUhfUl83a21BZVJYU254T0x2Sy1pTXV3TVNHMzJmMHR5MWtqaF9WX1g3NGc2UjFYSExZdDZ6Q2E1M1ZvREx5YzFnTnF0Zkkxb2hHNUl3OGQ2RHNIckxDNm9FTy1BUXBiNTlIVS1fV2hVb3Jld2tSZw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "133ff311b709d25131fb1b83",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:12:07+00:00",
+      "last_update": "2026-12-29T08:12:07+00:00",
+      "event": "Oil Rises on Hormuz Attacks as Dollar Holds Firm | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "dawn",
+        "dollar",
+        "english",
+        "firm",
+        "holds",
+        "hormuz",
+        "news",
+        "oil",
+        "rises"
+      ],
+      "source_excerpt": "Oil Rises on Hormuz Attacks as Dollar Holds Firm | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0NkODNpQ3ZqM0hnRThVX1U3eExkY0ZpblpabVBIWElHLUN1di1ubmFVYlpsV3pzRmwxMzFSY1p1eTZ4eG51MVFGVTBKMHRXeDVUSFBhekZkQWtxZTdwZlZaYUwtNkhhV19nTUxnMmZOV0V3dW5NUTJVZXpNM2NwUE8wc3JDeFBWVFZYb3M0dUd6MDl5Y0xicDNVWXVGQ0dPdGc?oc=5",
+          "published_at": "2026-12-29T08:12:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0NkODNpQ3ZqM0hnRThVX1U3eExkY0ZpblpabVBIWElHLUN1di1ubmFVYlpsV3pzRmwxMzFSY1p1eTZ4eG51MVFGVTBKMHRXeDVUSFBhekZkQWtxZTdwZlZaYUwtNkhhV19nTUxnMmZOV0V3dW5NUTJVZXpNM2NwUE8wc3JDeFBWVFZYb3M0dUd6MDl5Y0xicDNVWXVGQ0dPdGc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d7fb82e8b113dff017421981",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:04:00+00:00",
+      "last_update": "2026-12-29T07:04:00+00:00",
+      "event": "Zac Brown's ex Kelly Yazdi reacts to singer's split from Kendra Scott",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brown",
+        "from",
+        "international",
+        "kelly",
+        "kendra",
+        "news",
+        "reacts",
+        "scott",
+        "singer",
+        "split",
+        "the",
+        "yazdi",
+        "zac"
+      ],
+      "source_excerpt": "Zac Brown's ex Kelly Yazdi reacts to singer's split from Kendra Scott The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmc2UWpCR1JTS00xUEZmb3IwT2I1RkVSNnJZVk5jM3RmMHExT0x2Z0lkX0xUNHVZdWVka0FoRjR3REEwOXM3cTR2NFVTci1HOTNxdTdQQlhOQzNvTUx2SXNQTTREazl4OEJITl9uYmZMbVF3bzV6TkJ0OTVjdTgzaUI2elp0SVhnV1IybzR2b25sRnZ4MG5sdUZYbjY5NjhDbEJRSWVMSU11UdIBqgFBVV95cUxNYmc2UWpCR1JTS00xUEZmb3IwT2I1RkVSNnJZVk5jM3RmMHExT0x2Z0lkX0xUNHVZdWVka0FoRjR3REEwOXM3cTR2NFVTci1HOTNxdTdQQlhOQzNvTUx2SXNQTTREazl4OEJITl9uYmZMbVF3bzV6TkJ0OTVjdTgzaUI2elp0SVhnV1IybzR2b25sRnZ4MG5sdUZYbjY5NjhDbEJRSWVMSU11UQ?oc=5",
+          "published_at": "2026-12-29T07:04:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmc2UWpCR1JTS00xUEZmb3IwT2I1RkVSNnJZVk5jM3RmMHExT0x2Z0lkX0xUNHVZdWVka0FoRjR3REEwOXM3cTR2NFVTci1HOTNxdTdQQlhOQzNvTUx2SXNQTTREazl4OEJITl9uYmZMbVF3bzV6TkJ0OTVjdTgzaUI2elp0SVhnV1IybzR2b25sRnZ4MG5sdUZYbjY5NjhDbEJRSWVMSU11UdIBqgFBVV95cUxNYmc2UWpCR1JTS00xUEZmb3IwT2I1RkVSNnJZVk5jM3RmMHExT0x2Z0lkX0xUNHVZdWVka0FoRjR3REEwOXM3cTR2NFVTci1HOTNxdTdQQlhOQzNvTUx2SXNQTTREazl4OEJITl9uYmZMbVF3bzV6TkJ0OTVjdTgzaUI2elp0SVhnV1IybzR2b25sRnZ4MG5sdUZYbjY5NjhDbEJRSWVMSU11UQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3b3ec2feb2a9b379321cb510",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:00:12+00:00",
+      "last_update": "2026-12-29T07:00:12+00:00",
+      "event": "US senator calls for cuts to US military spending, end to overseas wars",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "cuts",
+        "end",
+        "express",
+        "for",
+        "military",
+        "overseas",
+        "senator",
+        "spending",
+        "the",
+        "tribune",
+        "wars"
+      ],
+      "source_excerpt": "US senator calls for cuts to US military spending, end to overseas wars The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2thQ2dYNkxSMW50T1RRdzdRUDRNa0NxMk5QTElHaU9RWDQyZHJCdUZHWVV5WUNlMktLS3M3MlJ0NTVFcnZOMHNKT0FNN01FbzZKVnZlcC1nUVJPT3ZpUVNrT2dESXBuRHItcUJhODRKcVFWOEwyM0kxMzdvbHdYWGNMYV80cEh6eWlib21OWjRKQlo4ckVSaTBua1J2X0RxRXJXR2hIbTg4cW8?oc=5",
+          "published_at": "2026-12-29T07:00:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2thQ2dYNkxSMW50T1RRdzdRUDRNa0NxMk5QTElHaU9RWDQyZHJCdUZHWVV5WUNlMktLS3M3MlJ0NTVFcnZOMHNKT0FNN01FbzZKVnZlcC1nUVJPT3ZpUVNrT2dESXBuRHItcUJhODRKcVFWOEwyM0kxMzdvbHdYWGNMYV80cEh6eWlib21OWjRKQlo4ckVSaTBua1J2X0RxRXJXR2hIbTg4cW8?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0662968a3953243d7dde9343",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:03:45+00:00",
+      "last_update": "2026-12-29T08:03:45+00:00",
+      "event": "Cuba's drone capabilities rudimentary, pose no serious threat to US: report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "capabilities",
+        "cuba",
+        "drone",
+        "express",
+        "pose",
+        "report",
+        "rudimentary",
+        "serious",
+        "the",
+        "threat",
+        "tribune"
+      ],
+      "source_excerpt": "Cuba's drone capabilities rudimentary, pose no serious threat to US: report The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXJKWG10UkpYbnk5YWZTajdiTko2TUJELTFoa296c3F6bnJ5QVJqOTZKNC1vV19uQmNWaTJxS3NmbDRQOHF0ZXV2S0Q5QmNNU25zSmx1UElLeWZpR1RaWTIwaVBoVzhGWUd1WGNXbTFwU2FhaXRMNXhPQnJ6bENZeGFCSWZhbi1wc0FTSzZSVEozRHpNNUMw?oc=5",
+          "published_at": "2026-12-29T08:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXJKWG10UkpYbnk5YWZTajdiTko2TUJELTFoa296c3F6bnJ5QVJqOTZKNC1vV19uQmNWaTJxS3NmbDRQOHF0ZXV2S0Q5QmNNU25zSmx1UElLeWZpR1RaWTIwaVBoVzhGWUd1WGNXbTFwU2FhaXRMNXhPQnJ6bENZeGFCSWZhbi1wc0FTSzZSVEozRHpNNUMw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8c91336a836f06aab47c79db",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T07:52:30+00:00",
+      "last_update": "2026-12-29T07:52:30+00:00",
+      "event": "Mahmudullah apologises after fiery outburst in D3 Trophy defeat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "apologises",
+        "defeat",
+        "express",
+        "fiery",
+        "mahmudullah",
+        "outburst",
+        "the",
+        "tribune",
+        "trophy"
+      ],
+      "source_excerpt": "Mahmudullah apologises after fiery outburst in D3 Trophy defeat The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVFkT2NDSVlacVZiRk1HUzQxb3VxRV8xUDFKYWYtcUg4clFHNklFemtsRGhmSVpMYXpxRi1WUEtYQjZ1UXFKOTVhOXNGMDdoV2I0dzBmYzdSWVNkYTZHVlduRDV5X1VFcWJMV2R6cXo2R0syYXFJcEhpbUhlTUgyeVV4X0VDb2V5b3dKUTB3TEJjLU1RTFpPaVI1VGxOaXdfTnfSAaoBQVVfeXFMTkEzbmhIUjV3NkNKOHNnR1BUb19SMkliT0FacEhHVnFySFFmY3Y3M3ZENEJfYzdiZFJvX0JZejQ3U1paVFA4Z1dIdnpFMVhLUm1CSjZ0RFJkeVk2RVpoSm9lZlVabHFaS1BkdjJBbk1acU82TnJualRCMkl6ZW9PbTU2VHhyMkV5ZTRJeXFNallHMFRoVEtPTDRkSExMX1RjWGJMZnFZbnZLQVE?oc=5",
+          "published_at": "2026-12-29T07:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVFkT2NDSVlacVZiRk1HUzQxb3VxRV8xUDFKYWYtcUg4clFHNklFemtsRGhmSVpMYXpxRi1WUEtYQjZ1UXFKOTVhOXNGMDdoV2I0dzBmYzdSWVNkYTZHVlduRDV5X1VFcWJMV2R6cXo2R0syYXFJcEhpbUhlTUgyeVV4X0VDb2V5b3dKUTB3TEJjLU1RTFpPaVI1VGxOaXdfTnfSAaoBQVVfeXFMTkEzbmhIUjV3NkNKOHNnR1BUb19SMkliT0FacEhHVnFySFFmY3Y3M3ZENEJfYzdiZFJvX0JZejQ3U1paVFA4Z1dIdnpFMVhLUm1CSjZ0RFJkeVk2RVpoSm9lZlVabHFaS1BkdjJBbk1acU82TnJualRCMkl6ZW9PbTU2VHhyMkV5ZTRJeXFNallHMFRoVEtPTDRkSExMX1RjWGJMZnFZbnZLQVE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f0a121f7c885d8f78fc3851e",
+      "remembered_at": "2026-12-29T08:44:42.602419+00:00",
+      "event_date": "2026-12-29T08:31:00+00:00",
+      "last_update": "2026-12-29T08:31:00+00:00",
+      "event": "Yes, blind people do have hindsight: a guide to hearing loss",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blind",
+        "guide",
+        "have",
+        "hearing",
+        "hindsight",
+        "loss",
+        "people",
+        "yes"
+      ],
+      "source_excerpt": "\"\" \"\"' \"\"' ' ← →",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054542/yes-blind-people-do-have-hindsight-a-guide-to-hearing-loss",
+          "published_at": "2026-12-29T08:31:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054542/yes-blind-people-do-have-hindsight-a-guide-to-hearing-loss",
+        "publisher_url": "https://www.dawn.com/news/2054542/yes-blind-people-do-have-hindsight-a-guide-to-hearing-loss",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-29T01:30:23.805416+00:00"
+  "updated_at": "2026-12-29T08:44:42.602419+00:00"
 }
