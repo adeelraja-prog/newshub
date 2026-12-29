@@ -1,14 +1,16 @@
-# News Hub report - Tue 29 Dec, 01:44 PM PKT
+# News Hub report - Tue 29 Dec, 09:49 PM PKT
 
 ## Collection
-- New items this run: 161 | items in rolling pool: 173
-- Unique story clusters: 146 (duplicates merged: 27)
+- New items this run: 181 | items in rolling pool: 181
+- Unique story clusters: 160 (duplicates merged: 21)
 - Clusters dropped as already published/queued: 1; unchanged since last analysis: 2
-- Items per outlet: ARY News 15, TechJuice 15, samaa tv 12, Geo News 11, ProPakistani 10, Al Jazeera 9, Profit by Pakistan Today 9, The Express Tribune 8, The Current 8, Bol News 6, PhoneWorld 5, Dawn 4
+- Items per outlet: Geo News 30, Al Jazeera 14, ARY News 12, TechJuice 12, ProPakistani 10, samaa tv 9, The Express Tribune 9, Engadget 8, Dawn 6, UNITED24 Media 6, The Verge 5, TechCrunch 5
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER PRESSURE | JOURNALISM IN PAKISTAN | https://www.youtube.com/watch?v=YXL7zLwz7UY
+- Adeel Raja Shorts: NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES THE NARRATIVE? | https://www.youtube.com/watch?v=VaNoXxVwmYk
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,10 +35,10 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-- Indian outlets blocked this run: 9 items
+- Indian outlets blocked this run: 6 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -215,16 +217,18 @@
 - [published] normal | Asif and Tarar Slam PPP's Emotional Speeches Over Karachi Province | Mon 28 Dec, 01:54 AM PKT
 - [published] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
 - [published] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
-- [queued] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
+- [published] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
 - [queued] promo | [YouTube] Shameless Shehzad Ghias! Shaukat Khanum Inauguration Without | Tue 29 Dec, 06:30 AM PKT
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
+- [queued] promo | [YouTube] HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER P | Tue 29 Dec, 09:49 PM PKT
+- [queued] promo | [YouTube] NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES | Tue 29 Dec, 09:49 PM PKT
 
 ## Publishing this run
-- Published '[YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE GREAT?'.
+- Published '[YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITICAL GAME!'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 16030 | output tokens: 6257
-- Errors: 5
+- Calls: 7 | prompt tokens: 335 | output tokens: 154
+- Errors: 7
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -233,6 +237,16 @@
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 116 column 7 (char 4680)
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 168 column 7 (char 7214)
-  - All configured AI providers failed or were unavailable: Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: lin
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

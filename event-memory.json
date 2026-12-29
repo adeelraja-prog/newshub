@@ -338894,7 +338894,1474 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "149c79bdcd6b97ba457992cf",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:25:37+00:00",
+      "last_update": "2026-12-29T16:26:14+00:00",
+      "event": "Trump says Russia, Ukraine to exchange 1,400 prisoners of war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "400",
+        "exchange",
+        "prisoners",
+        "russia",
+        "samaa",
+        "says",
+        "trump",
+        "ukraine",
+        "war"
+      ],
+      "source_excerpt": "Trump says Russia, Ukraine to exchange 1,400 prisoners of war samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0J0Tm56aDhjVlpVOGFoa3hEMGpLX3UxV3VGZE1Db0xfLUFQVE1TcE5uUkVRMG1nUWtyN3NQWU1iNFZVejlGclVZVzRvMWhMWE1CRi11OWhGVWdqWjJLWkRWQ3VBN0tlTVNaTl9SdEQzRk4xVmo0VFpHeTNwbUlhd2MwOEFmTFlGNEFEem43UmhENm9LcWtZ?oc=5",
+          "published_at": "2026-12-29T15:25:37+00:00"
+        },
+        {
+          "name": "Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVlfYk5TbHdDQll4SEZ4TENXRGYyazRrbFNaLXN4OFdGNDZFa01ZUElwS1NlNkMxSllyYTgxZnJrSG9PUGRZZ2UwWWFIbUFjdnJXT0xkMkpnSDhRekN2SWxhZjFDYjhxOWYxMUpfRUJKT0Eyb3kzZEN5X3FBdTNsUFlDZjdtbmRlT0RkOGFxRWxPaWtRcUpZZ1NB0gGfAUFVX3lxTE1aeEZ3c1VIcnlBZGNNVk5GWW1ZckJNTVFIajh0bThfQktPSTZGUWVNV3FUcThkem10SEVmX2d3UWpZdl9jNWxiU3FPWjFRVGNuVW9wN1pkQ3BpREpqaTFQc000bUpSMFV2QXowUXkwaDZ3M3ROZkZlaTAzb01IR05UZWFNME5XcTA1akV2SnM1SXUyYmpSOHBISlVjZ1BMaw?oc=5",
+          "published_at": "2026-12-29T15:33:00+00:00"
+        },
+        {
+          "name": "Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTgxT3FxRW9taXhaT0REbzV5N0NiVEdxekxJV0l0eTJlTEFfdHRHTE0wNXFDWl9FaFphSTZ5aC16YlJ3RXVDcU43QklJSEpHVkhhV1BDRUdUYXB5dHFTRktpaUNWVllwdE0tYjJjRTNGb1JkZC1GeVRvWjFEQmdDWmNYX19UVWV2V2JhS3hNTUFxTjRuNU14ekhjT0I2aGPSAaQBQVVfeXFMT29XSVpTbndIbzFNMHFONFZkM2lNcjZDSlBFcGZiMUxnZng1b1lfSGNOZ0VvOF80X01GakM0MVprQkNPVTEzX3lIVmF0WTg1RVZFTzJnX2xwRGlMVHJTRFFBcWM0UWRTVDNCUmFVNzJoRVMyNTVZZk1iSWdCZkpua1Q3d2hqSE8zNF9xZjlNb01kaDBaa3A3UEhsbTFIajlFU2o0N0Y?oc=5",
+          "published_at": "2026-12-29T15:33:00+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNEw5b1EwOGhVckJUVnJULUM5QmtRd1N0RWY5QUtnQmRpNXM5dFJvMmJlckFzZmZRNGNXX2RFblZfUWlSTmJxakhZSlRFV3RKV2ZVVmNreW1wamJVMGVVaUJXcWxOdE5IQV83WnBwdGZaektvZzE1TFU4NzlGay1sRUJQYzdMMTBLMFZuNG96VlhndEk4YUYwQ1lONHNfbGpHV1lKd25xbVdnZWdkMVBobFNxSXBUblhRdEl0d2U0UjAtNUdQbTVyUmJn?oc=5",
+          "published_at": "2026-12-29T15:40:02+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVVBVXpEVkY4Ym9EZldueFdpV0h1eVkzalNvejNud0VFSDBxTHJoQllCM1BDbklyTldXUjcyVlRMbEdabzZ3ZkRkckNtTHNfRUNzMUlqajZ6b19FMmNCSDBQX0hybVF1NWdPd1ctY0E0alprY0oxNHMtbDlnT2d3V1dXTXJFUTV4U0NHMWwwUkZiMGNwMFlxRnVZRVYyWlRfeGFRbl9kWDFpcHUwdEhmNUxPQkg?oc=5",
+          "published_at": "2026-12-29T16:26:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0J0Tm56aDhjVlpVOGFoa3hEMGpLX3UxV3VGZE1Db0xfLUFQVE1TcE5uUkVRMG1nUWtyN3NQWU1iNFZVejlGclVZVzRvMWhMWE1CRi11OWhGVWdqWjJLWkRWQ3VBN0tlTVNaTl9SdEQzRk4xVmo0VFpHeTNwbUlhd2MwOEFmTFlGNEFEem43UmhENm9LcWtZ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec56df29a0134882de0514a9",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:43:00+00:00",
+      "last_update": "2026-12-29T15:16:20+00:00",
+      "event": "Pakistan, ADB ink $165m loan agreements for Sindh infrastructure projects",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "165m",
+        "adb",
+        "agreements",
+        "for",
+        "geo",
+        "infrastructure",
+        "ink",
+        "loan",
+        "news",
+        "pakistan",
+        "projects",
+        "sindh"
+      ],
+      "source_excerpt": "Pakistan, ADB ink $165m loan agreements for Sindh infrastructure projects Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHk0Z2I4aEJvc2M3RktSendmanlORUJPSWlZcTFIc3lDNDJnMWZpMWFxRGE0SjNtODExOEVUYzJFQUN1b3J2b3dpdW5adFFyQ0xSV0thdTc5Y0MwQUlHdmxyaFpqSXhqbS1Sa0xWTDFYWXZlT1ZqejNoaDJUMndXbjdreDFxWS1KZDJJLWxDVDM3eHdmdG9HNWFVM094akw2VGRzbW5Lbw?oc=5",
+          "published_at": "2026-12-29T14:43:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696919-pakistan-adb-ink-165m-loan-agreements-for-sindh-infrastructure-projects",
+          "published_at": "2026-12-29T14:43:00+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOGhqMllzeDFhWkdLLS1OUjFlVXQwQnFmQ19MUnlIY2ZVa2Z4am9KZTBqNWFGQmdpLTlxM1U2clo1eHhLdk9IZ2t6dkZ4VUV2d2t0MHJTVk5KbkpzaHA1TnNKakg4Nlk5LU5zcGN0ZEpoTFNValEtck1tZHIwank0Ym44X0xKVHgxcVY4RXc2MTc?oc=5",
+          "published_at": "2026-12-29T15:16:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHk0Z2I4aEJvc2M3RktSendmanlORUJPSWlZcTFIc3lDNDJnMWZpMWFxRGE0SjNtODExOEVUYzJFQUN1b3J2b3dpdW5adFFyQ0xSV0thdTc5Y0MwQUlHdmxyaFpqSXhqbS1Sa0xWTDFYWXZlT1ZqejNoaDJUMndXbjdreDFxWS1KZDJJLWxDVDM3eHdmdG9HNWFVM094akw2VGRzbW5Lbw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2dc801a8c9fdfa12ee1ab92",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:02:50+00:00",
+      "last_update": "2026-12-29T14:03:45+00:00",
+      "event": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "check",
+        "express",
+        "fact",
+        "for",
+        "generated",
+        "hospital",
+        "imran",
+        "inauguration",
+        "jameel",
+        "karachi",
+        "khanum",
+        "praying",
+        "release",
+        "shaukat",
+        "tariq",
+        "the",
+        "tribune",
+        "video",
+        "viral"
+      ],
+      "source_excerpt": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated The Express Tribune",
+      "sources": [
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0ZBazZJWjE4WWlUYnY3LXFyeGlhMEhZa2xoVmZPMG9UU1doOGh5U0xUVDRQNW1WTS1kZGhSTXppZmpNUGRyMnhGYVk5NTZfemZVNExPeGlaM0JHWVkzS2I3UlRNcmNGcFpaQlpqMkVMRkdOeFI1emxubXpRellXWGdSMUVGdGpEM1ZoeVE4VGh6RUdteVEwUmFfVG1VMmNSOVFYcExKeUMxbXl0cHl0RWUzQ1BEZWp0Rlp5OVFKSzNuXzBudDlF?oc=5",
+          "published_at": "2026-12-29T14:02:50+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGk1LVhKMENacVhEb0NLd1ljQmVwWkRmaXlIUjFzemMxd2w5aHZaMnMyZGZldlJVLXdnc3o5LUVvZnVfb3pQOXdHbS1VUVRrcFZsd3VPWEJnWFI0Ry1Cbms4Z1JOWWcwdjJqREF3V3BDWHduUC14dUhPYmZXMjNBNFdGQmY3MHQtY3NpR1ZScWNOWWRxazVndEtUb3NNWmt6R3JaMGplRTB6Zkhxc1RfMHJtZ3d6azNMNURSZzUtZWZzMmZqem1ETHdodnpTSVFT0gHYAUFVX3lxTE5iNm1FWm93MUtzVWt5clFFUy1qdTRYX1czSVJOOU5aLVFMN1EyUElJc3lzS3RLX1J1cW9BbWpKMTFLcGY1Y1h1NlgwOWFialNDYmJHdkN6d2JKV3Nfck5tR0pZSkluanJyZVlUTENkMDdVa0RrWFJxUlk4ak9HdlRWU3A5QnY0QVdGS3lXVENBcHVQT0pmZTQyc0VtbGdfbTJUSW9iX0hNckFkWHg3NHl3UDRGUHBkbG5UU2ZCWVJFazlZVW9xa0NZRk5lWDdoZm9pekluQnRrMw?oc=5",
+          "published_at": "2026-12-29T14:03:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGk1LVhKMENacVhEb0NLd1ljQmVwWkRmaXlIUjFzemMxd2w5aHZaMnMyZGZldlJVLXdnc3o5LUVvZnVfb3pQOXdHbS1VUVRrcFZsd3VPWEJnWFI0Ry1Cbms4Z1JOWWcwdjJqREF3V3BDWHduUC14dUhPYmZXMjNBNFdGQmY3MHQtY3NpR1ZScWNOWWRxazVndEtUb3NNWmt6R3JaMGplRTB6Zkhxc1RfMHJtZ3d6azNMNURSZzUtZWZzMmZqem1ETHdodnpTSVFT0gHYAUFVX3lxTE5iNm1FWm93MUtzVWt5clFFUy1qdTRYX1czSVJOOU5aLVFMN1EyUElJc3lzS3RLX1J1cW9BbWpKMTFLcGY1Y1h1NlgwOWFialNDYmJHdkN6d2JKV3Nfck5tR0pZSkluanJyZVlUTENkMDdVa0RrWFJxUlk4ak9HdlRWU3A5QnY0QVdGS3lXVENBcHVQT0pmZTQyc0VtbGdfbTJUSW9iX0hNckFkWHg3NHl3UDRGUHBkbG5UU2ZCWVJFazlZVW9xa0NZRk5lWDdoZm9pekluQnRrMw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f1dc1dc82253d8fd731ad694",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:59:26+00:00",
+      "last_update": "2026-12-29T14:59:26+00:00",
+      "event": "Govt announces power relief package for industries in bid to boost exports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "bid",
+        "boost",
+        "dawn",
+        "exports",
+        "for",
+        "govt",
+        "industries",
+        "package",
+        "power",
+        "relief"
+      ],
+      "source_excerpt": "Govt announces power relief package for industries in bid to boost exports Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yN3h0bFVOZEt2X2hxVXc0SmFxbk5jbmRGS0lOZkJ0cGJ5WW1CM1JCOUo4Q2wzWTh0U0NtMTFqX1lyclNqLU13TA?oc=5",
+          "published_at": "2026-12-29T14:59:26+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
+          "published_at": "2026-12-29T14:59:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yN3h0bFVOZEt2X2hxVXc0SmFxbk5jbmRGS0lOZkJ0cGJ5WW1CM1JCOUo4Q2wzWTh0U0NtMTFqX1lyclNqLU13TA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6e193f3515b7542ada4babfd",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:36:58+00:00",
+      "last_update": "2026-12-29T16:10:24+00:00",
+      "event": "Google says attacker stole code of two Gemini AI models in data breach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacker",
+        "breach",
+        "code",
+        "data",
+        "express",
+        "gemini",
+        "google",
+        "models",
+        "says",
+        "stole",
+        "the",
+        "tribune",
+        "two"
+      ],
+      "source_excerpt": "Google says attacker stole code of two Gemini AI models in data breach The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQndSeU85aGVsajhVb1lQRnh2RFcwcDZ1b2lCTlgwX0c0OXQ0ZlN3ZkNzdFhnSDVyeGp0a2RBMV9KdDQ4dVBTYV9MdnE1V0pFanFyTGVwcEFmbUpMRGtQVHlHdUROaldVWG11V1BOMVZjcXd6YjRJX3FrenJGTGwzcXJsYzJTVEtvTXg4bmNBRjlLci1ZbTljb09xLUF1NU82TVUzWVFyYzhkN00?oc=5",
+          "published_at": "2026-12-29T15:36:58+00:00"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+          "published_at": "2026-12-29T16:10:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQndSeU85aGVsajhVb1lQRnh2RFcwcDZ1b2lCTlgwX0c0OXQ0ZlN3ZkNzdFhnSDVyeGp0a2RBMV9KdDQ4dVBTYV9MdnE1V0pFanFyTGVwcEFmbUpMRGtQVHlHdUROaldVWG11V1BOMVZjcXd6YjRJX3FrenJGTGwzcXJsYzJTVEtvTXg4bmNBRjlLci1ZbTljb09xLUF1NU82TVUzWVFyYzhkN00?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c5bd05342455c15c45569956",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:02:10+00:00",
+      "last_update": "2026-12-29T16:02:10+00:00",
+      "event": "IHC directs verification of Imran and Bushra's 13 powers of attorney",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "190",
+        "and",
+        "attorney",
+        "authorities",
+        "bibi",
+        "bushra",
+        "complete",
+        "counsel",
+        "couple",
+        "court",
+        "delay",
+        "directed",
+        "directs",
+        "for",
+        "founder",
+        "hand",
+        "has",
+        "high",
+        "his",
+        "ihc",
+        "imran",
+        "incarcerated",
+        "islamabad",
+        "jail",
+        "khan",
+        "mil",
+        "over",
+        "powers",
+        "prison",
+        "pti",
+        "sentences",
+        "serving",
+        "the",
+        "their",
+        "them",
+        "verification",
+        "wife",
+        "without"
+      ],
+      "source_excerpt": "ISLAMABAD: The Islamabad High Court (IHC) has directed the jail authorities to complete the verification of 13 powers of attorney for incarcerated PTI founder Imran Khan and his wife Bushra Bibi and hand them over to their counsel without delay. The couple is serving prison sentences in the £190 mil",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
+          "published_at": "2026-12-29T16:02:10+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkFNSG1jMXBONkNkbXRpc0lqWjMzX1haalFvNVRjUEVIUmZvcFdxaXlGVXFQcHR5bElSVFM1QzZaM0NRbGtGSjJxRnZ0VVdDLUwxeHZ5dFBkcnFsekwxU0lQbHpOaVpFSFg0S3FKSGpySDQtdVJxQWNtQW5lVE5RVXhRMjNfQU9jVFZkYmNfWV9qZWMxQ0ROc1ZlWExrNENXTUZV?oc=5",
+          "published_at": "2026-12-29T16:02:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
+        "publisher_url": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4143f88f13939dda6c0e97b9",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:43:30+00:00",
+      "last_update": "2026-12-29T15:43:30+00:00",
+      "event": "Breaking News from Pakistan & World",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "from",
+        "news",
+        "pakistan",
+        "samaa",
+        "world"
+      ],
+      "source_excerpt": "Breaking News from Pakistan & World samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbWNla0hmVjJlM0tzellnQ25hVVc1TzJYT2E5c2FpZ3dLSzJEYklrancwV2hTX1BRcUNvR2doNnRZNlA0RU9OYXloS2R4Q1JGY3ZTVmc0LUlZbzYwMURGZDJPUnBPVERnWER2VTJPeVpYT2NTczlYYzByLVdxLVBkMXRXYk01SVpjQ3ZMLXNGNFNYRGdEcXhUSHVMWFVmYXF0NFRn?oc=5",
+          "published_at": "2026-12-29T15:43:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbWNla0hmVjJlM0tzellnQ25hVVc1TzJYT2E5c2FpZ3dLSzJEYklrancwV2hTX1BRcUNvR2doNnRZNlA0RU9OYXloS2R4Q1JGY3ZTVmc0LUlZbzYwMURGZDJPUnBPVERnWER2VTJPeVpYT2NTczlYYzByLVdxLVBkMXRXYk01SVpjQ3ZMLXNGNFNYRGdEcXhUSHVMWFVmYXF0NFRn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b0ce8b9f01fc62964ee971fa",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:50:45+00:00",
+      "last_update": "2026-12-29T14:50:45+00:00",
+      "event": "Fresh plea in FCC seeks to declare Punjab Local Govt Act unconstitutional over devolution",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2025",
+        "act",
+        "adm",
+        "again",
+        "and",
+        "before",
+        "challenged",
+        "constitutional",
+        "court",
+        "declare",
+        "democratic",
+        "devolution",
+        "equality",
+        "fcc",
+        "federal",
+        "fresh",
+        "governance",
+        "government",
+        "govt",
+        "inconsistent",
+        "islamabad",
+        "local",
+        "meaningful",
+        "over",
+        "participation",
+        "plea",
+        "political",
+        "punjab",
+        "scheme",
+        "seeks",
+        "the",
+        "tuesday",
+        "unconstitutional",
+        "was",
+        "with"
+      ],
+      "source_excerpt": "ISLAMABAD: The Punjab Local Government Act 2025 was again challenged before the Federal Constitutional Court (FCC) on Tuesday, with a plea to declare it inconsistent with the constitutional scheme of democratic governance, political participation, equality and meaningful devolution of political, adm",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054575/fresh-plea-in-fcc-seeks-to-declare-punjab-local-govt-act-unconstitutional-over-devolution",
+          "published_at": "2026-12-29T14:50:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054575/fresh-plea-in-fcc-seeks-to-declare-punjab-local-govt-act-unconstitutional-over-devolution",
+        "publisher_url": "https://www.dawn.com/news/2054575/fresh-plea-in-fcc-seeks-to-declare-punjab-local-govt-act-unconstitutional-over-devolution",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f01769c8dd75de7fb7e19e6",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:37:09+00:00",
+      "last_update": "2026-12-29T16:37:09+00:00",
+      "event": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "after",
+        "aircraft",
+        "american",
+        "called",
+        "calls",
+        "council",
+        "cuba",
+        "deployed",
+        "donald",
+        "emergency",
+        "for",
+        "fresh",
+        "held",
+        "hung",
+        "meanwhile",
+        "meeting",
+        "meets",
+        "military",
+        "nations",
+        "nearby",
+        "over",
+        "pakistan",
+        "president",
+        "restraint",
+        "security",
+        "states",
+        "still",
+        "strikes",
+        "the",
+        "threat",
+        "trump",
+        "tuesday",
+        "united",
+        "unsc",
+        "utmost",
+        "with"
+      ],
+      "source_excerpt": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump wa",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+          "published_at": "2026-12-29T16:37:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+        "publisher_url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e286d4ead886fac212a81a5e",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:44:37+00:00",
+      "last_update": "2026-12-29T16:44:37+00:00",
+      "event": "Pakistan launches 24-hour ‘Mera Kisan helpline’ for sugarcane growers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "for",
+        "growers",
+        "helpline",
+        "hour",
+        "kisan",
+        "launches",
+        "mera",
+        "pakistan",
+        "sugarcane"
+      ],
+      "source_excerpt": "Pakistan launches 24-hour ‘Mera Kisan helpline’ for sugarcane growers",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-launches-24-hour-mera-kisan-helpline-for-sugarcane-growers",
+          "published_at": "2026-12-29T16:44:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-launches-24-hour-mera-kisan-helpline-for-sugarcane-growers",
+        "publisher_url": "https://arynews.tv/pakistan-launches-24-hour-mera-kisan-helpline-for-sugarcane-growers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "95e540e3c659c98e15972b3f",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:21:01+00:00",
+      "last_update": "2026-12-29T16:21:01+00:00",
+      "event": "Jinnah protected South Asian Muslims from Hindu nationalist rule, Says Pakistan’s Ambassador",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambassador",
+        "asian",
+        "from",
+        "hindu",
+        "jinnah",
+        "muslims",
+        "nationalist",
+        "pakistan",
+        "protected",
+        "rule",
+        "says",
+        "south"
+      ],
+      "source_excerpt": "Jinnah protected South Asian Muslims from Hindu nationalist rule, Says Pakistan’s Ambassador",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/jinnah-protected-south-asian-muslims-from-hindu-nationalist-rule-says-pakistans-ambassador",
+          "published_at": "2026-12-29T16:21:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/jinnah-protected-south-asian-muslims-from-hindu-nationalist-rule-says-pakistans-ambassador",
+        "publisher_url": "https://arynews.tv/jinnah-protected-south-asian-muslims-from-hindu-nationalist-rule-says-pakistans-ambassador",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2d9cb915863be66776127388",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:29:33+00:00",
+      "last_update": "2026-12-29T15:29:33+00:00",
+      "event": "Pakistan and ADB ink US$165 million projects for Water and sanitation in Sindh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "165",
+        "adb",
+        "and",
+        "for",
+        "ink",
+        "million",
+        "pakistan",
+        "projects",
+        "sanitation",
+        "sindh",
+        "water"
+      ],
+      "source_excerpt": "Pakistan and ADB ink US$165 million projects for Water and sanitation in Sindh",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-and-adb-ink-us165-million-projects-for-water-and-sanitation-in-sindh",
+          "published_at": "2026-12-29T15:29:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-and-adb-ink-us165-million-projects-for-water-and-sanitation-in-sindh",
+        "publisher_url": "https://arynews.tv/pakistan-and-adb-ink-us165-million-projects-for-water-and-sanitation-in-sindh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f3fa90f72ef1dde62b7460c9",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:09:43+00:00",
+      "last_update": "2026-12-29T15:09:43+00:00",
+      "event": "PM Shehbaz announces uniform Rs25.20 per unit electricity tariff for industries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "electricity",
+        "for",
+        "geo",
+        "industries",
+        "news",
+        "per",
+        "rs25",
+        "shehbaz",
+        "tariff",
+        "uniform",
+        "unit"
+      ],
+      "source_excerpt": "PM Shehbaz announces uniform Rs25.20 per unit electricity tariff for industries Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5",
+          "published_at": "2026-12-29T15:09:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae59d7a37b99af0537f2d345",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:05:29+00:00",
+      "last_update": "2026-12-29T16:05:29+00:00",
+      "event": "Pakistan records 3,801 fatalities in deadliest year since 2015: report",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2015",
+        "801",
+        "deadliest",
+        "express",
+        "fatalities",
+        "pakistan",
+        "records",
+        "report",
+        "since",
+        "the",
+        "tribune",
+        "year"
+      ],
+      "source_excerpt": "Pakistan records 3,801 fatalities in deadliest year since 2015: report The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjFXNGdfT2hfUHhhbmhjTkg1SlY4WXY3UUFzLTBSUmFsV3RIMDNkNWF1c0FCTUs5WUc0TXFmV0MybVBXbGZ1a1MxTHVRYU5EaUwwb1F4Y1FNaGVjc1B6S3FJWXhxNUQtbnBCSk5pRElqUVRIR2pNRHhnekkzeDd0T0x4UFQ5eW5KT2lQZnpjT0k2aF93bEZMR2Y1dmFZRDNwXzJRU24wSzU?oc=5",
+          "published_at": "2026-12-29T16:05:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjFXNGdfT2hfUHhhbmhjTkg1SlY4WXY3UUFzLTBSUmFsV3RIMDNkNWF1c0FCTUs5WUc0TXFmV0MybVBXbGZ1a1MxTHVRYU5EaUwwb1F4Y1FNaGVjc1B6S3FJWXhxNUQtbnBCSk5pRElqUVRIR2pNRHhnekkzeDd0T0x4UFQ5eW5KT2lQZnpjT0k2aF93bEZMR2Y1dmFZRDNwXzJRU24wSzU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b9ff25e51c9442c7a84fbf86",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:42:50+00:00",
+      "last_update": "2026-12-29T14:42:50+00:00",
+      "event": "Punjab Local Government Act again challenged before FCC",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "act",
+        "again",
+        "before",
+        "challenged",
+        "dawn",
+        "fcc",
+        "government",
+        "local",
+        "punjab"
+      ],
+      "source_excerpt": "Punjab Local Government Act again challenged before FCC Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWMtVVlUZW5yUXAzalg2SzRUaUVVWjQxWkdSb01uZW5RZmVLamp4T3Vnd1YzYWhRN2NYcTNvTVl4LXltNEEyck14NmxZTmNzOTM1M1hGMkFiMm9QNVl1aTkwOHhXQ2E0Si1vREpFaVdzQzA4WjdDTV9jeXFUc0tTaW1zaTdneW1IdGwtLWo2TDR5Ums?oc=5",
+          "published_at": "2026-12-29T14:42:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWMtVVlUZW5yUXAzalg2SzRUaUVVWjQxWkdSb01uZW5RZmVLamp4T3Vnd1YzYWhRN2NYcTNvTVl4LXltNEEyck14NmxZTmNzOTM1M1hGMkFiMm9QNVl1aTkwOHhXQ2E0Si1vREpFaVdzQzA4WjdDTV9jeXFUc0tTaW1zaTdneW1IdGwtLWo2TDR5Ums?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b23fdc52c61d74ce87fd9eee",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:37:09+00:00",
+      "last_update": "2026-12-29T14:37:09+00:00",
+      "event": "Saudi Cabinet approves energy agreements with Qatar and Mongolia, Pakistan trade pact",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agreements",
+        "and",
+        "approves",
+        "cabinet",
+        "energy",
+        "mongolia",
+        "pact",
+        "pakistan",
+        "qatar",
+        "samaa",
+        "saudi",
+        "trade",
+        "with"
+      ],
+      "source_excerpt": "Saudi Cabinet approves energy agreements with Qatar and Mongolia, Pakistan trade pact samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUURXNTdBRE4zS2ZMZHhaV2NwbzFIb2U1a0FaQ3dySlJQQktiVFJsc0ctTDRZcExKcjdGWnM0TV8wbkt2QXJxcmFyY3F6Z2U4aTJPalhzMDZNbThGaXRrOXVHemM4N0xKOUdhMVppczJKbVNNVE5mTXFIeVc4VDBwbGZ0Z0wweU1wVmJXUDMwT1JPbFRGNDgwSHFHMHhNS1hFMXNQNEgtTmMwN1R6X1M1X2Nfa2VaQUk?oc=5",
+          "published_at": "2026-12-29T14:37:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUURXNTdBRE4zS2ZMZHhaV2NwbzFIb2U1a0FaQ3dySlJQQktiVFJsc0ctTDRZcExKcjdGWnM0TV8wbkt2QXJxcmFyY3F6Z2U4aTJPalhzMDZNbThGaXRrOXVHemM4N0xKOUdhMVppczJKbVNNVE5mTXFIeVc4VDBwbGZ0Z0wweU1wVmJXUDMwT1JPbFRGNDgwSHFHMHhNS1hFMXNQNEgtTmMwN1R6X1M1X2Nfa2VaQUk?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d9fe6ca08fd29225d74945d5",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:24:53+00:00",
+      "last_update": "2026-12-29T14:24:53+00:00",
+      "event": "Punjab orders recall of two medicines",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "medicines",
+        "orders",
+        "punjab",
+        "recall",
+        "two"
+      ],
+      "source_excerpt": "Punjab orders recall of two medicines",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/punjab-orders-recall-of-two-medicines",
+          "published_at": "2026-12-29T14:24:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/punjab-orders-recall-of-two-medicines",
+        "publisher_url": "https://arynews.tv/punjab-orders-recall-of-two-medicines",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d2bbef0305698a0b4dc96932",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:20:47+00:00",
+      "last_update": "2026-12-29T14:20:47+00:00",
+      "event": "Death toll from avalanches in occupied Kashmir rises to 23",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avalanches",
+        "death",
+        "from",
+        "kashmir",
+        "occupied",
+        "rises",
+        "samaa",
+        "toll"
+      ],
+      "source_excerpt": "Death toll from avalanches in occupied Kashmir rises to 23 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzRHZ0dYTGNLTDhEbkEwMkVtWHd1MzNjSExna0E2TW1sc3NLNnNWME9LcHJQOXlFMWVLQTBKRllaQndQMl91Q2s5SXkwblBZMUc5Nmt0a2U4SmQ1WjVaZndIdTV6RWhaM0lMbVVIU25HTEgwWmRrbzFvcHl3YlZTQmRnaVp6dXh4WFl5b3J4cEJhazRZ?oc=5",
+          "published_at": "2026-12-29T14:20:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzRHZ0dYTGNLTDhEbkEwMkVtWHd1MzNjSExna0E2TW1sc3NLNnNWME9LcHJQOXlFMWVLQTBKRllaQndQMl91Q2s5SXkwblBZMUc5Nmt0a2U4SmQ1WjVaZndIdTV6RWhaM0lMbVVIU25HTEgwWmRrbzFvcHl3YlZTQmRnaVp6dXh4WFl5b3J4cEJhazRZ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "749ee83beb4969f4b31014d8",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:33:00+00:00",
+      "last_update": "2026-12-29T15:33:00+00:00",
+      "event": "Sarah Spain calls WNBA's Sophie Cunningham a ‘gigantic jacka**': Here's why",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "calls",
+        "cunningham",
+        "geo",
+        "gigantic",
+        "here",
+        "jacka",
+        "news",
+        "sarah",
+        "sophie",
+        "spain",
+        "why",
+        "wnba"
+      ],
+      "source_excerpt": "Sarah Spain calls WNBA's Sophie Cunningham a ‘gigantic jacka**': Here's why Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjdiOWFGWFdjMUk5QXFKWElJOUNRTUp6MFpBNEdvaGZxZEx2Yk1lZFBEMVZfdzNlWXZtcWlJMDdhd2Npenc0ZU41VE8teF9XUGVtM1BpQlc0Wk05aG5UQ3I4SnFidTAyLUd6aEg2TDhNTHVibVRDcm5BUXZvWTJYMV9MVzlqQjFPWDFyZ2hUOWhVR09NSW10REVnT3YybzBzY3Jn?oc=5",
+          "published_at": "2026-12-29T15:33:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696932-sarah-spain-calls-wnbas-sophie-cunningham-a-gigantic-jacka-heres-why",
+          "published_at": "2026-12-29T15:33:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjdiOWFGWFdjMUk5QXFKWElJOUNRTUp6MFpBNEdvaGZxZEx2Yk1lZFBEMVZfdzNlWXZtcWlJMDdhd2Npenc0ZU41VE8teF9XUGVtM1BpQlc0Wk05aG5UQ3I4SnFidTAyLUd6aEg2TDhNTHVibVRDcm5BUXZvWTJYMV9MVzlqQjFPWDFyZ2hUOWhVR09NSW10REVnT3YybzBzY3Jn?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7aa6a29dcadf0bc1a225b073",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:18:00+00:00",
+      "last_update": "2026-12-29T16:18:00+00:00",
+      "event": "Prince Harry, Meghan Markle refuse to give up royal titles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "geo",
+        "give",
+        "harry",
+        "markle",
+        "meghan",
+        "news",
+        "prince",
+        "refuse",
+        "royal",
+        "titles"
+      ],
+      "source_excerpt": "Prince Harry, Meghan Markle refuse to give up royal titles Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUxsdFBJdHF5T0Zuc01ENWR5UkUtNkhrZWRLZXJ1c0laUlRMR0hITlF4d0E1elhfNE9yUFhDQ2RWMUIzeWtSMl9XNkJPRUc5WWN6U2x6TmNoV3Rwa0RFZUhVcDZSQlBLYXpTZ19XUVVfdWpxYjBGR3FjdzhnSTF3bmZDenJoZm4tMWJWdmNTUnlVMTJm?oc=5",
+          "published_at": "2026-12-29T16:18:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696936-prince-harry-meghan-markle-refuse-to-give-up-royal-titles",
+          "published_at": "2026-12-29T16:18:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUxsdFBJdHF5T0Zuc01ENWR5UkUtNkhrZWRLZXJ1c0laUlRMR0hITlF4d0E1elhfNE9yUFhDQ2RWMUIzeWtSMl9XNkJPRUc5WWN6U2x6TmNoV3Rwa0RFZUhVcDZSQlBLYXpTZ19XUVVfdWpxYjBGR3FjdzhnSTF3bmZDenJoZm4tMWJWdmNTUnlVMTJm?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "02f303be998aee36c826f13b",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:54:02+00:00",
+      "last_update": "2026-12-29T15:55:00+00:00",
+      "event": "Katy Perry and Justin Trudeau 'could get engaged really soon'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "could",
+        "engaged",
+        "geo",
+        "get",
+        "justin",
+        "katy",
+        "news",
+        "perry",
+        "really",
+        "soon",
+        "trudeau"
+      ],
+      "source_excerpt": "Katy Perry and Justin Trudeau 'could get engaged really soon' Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW9FeGh2U2F5eE9leFUtZnlwVFhOTVdTeTdDRVVOQTRTTWxhcU91OVBUenFYRG9tVFBoSmVkUHBCVWxacFhQLXFsbkJLek1aV2djd2dLOHlLWDY0azFvVC02NndXRXQ5T2N1MHdxQ2NsSHlfemtUdEFTUHFZeHhGVDd1bFBKNEQ1ckhYWFFqTEU4UjJiYmRz?oc=5",
+          "published_at": "2026-12-29T15:54:02+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696925-katy-perry-and-justin-trudeau-could-get-engaged-really-soon",
+          "published_at": "2026-12-29T15:55:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW9FeGh2U2F5eE9leFUtZnlwVFhOTVdTeTdDRVVOQTRTTWxhcU91OVBUenFYRG9tVFBoSmVkUHBCVWxacFhQLXFsbkJLek1aV2djd2dLOHlLWDY0azFvVC02NndXRXQ5T2N1MHdxQ2NsSHlfemtUdEFTUHFZeHhGVDd1bFBKNEQ1ckhYWFFqTEU4UjJiYmRz?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5dcbb0fe42719cf7b663bbef",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:39:00+00:00",
+      "last_update": "2026-12-29T15:39:00+00:00",
+      "event": "Prince Harry team drops emotional video ahead of Sussexes' UK return",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "drops",
+        "emotional",
+        "geo",
+        "harry",
+        "news",
+        "prince",
+        "return",
+        "sussexes",
+        "team",
+        "video"
+      ],
+      "source_excerpt": "Prince Harry team drops emotional video ahead of Sussexes' UK return Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnBBcGwxNE9DdlZsT0RNX01VYWZWY3JsdzV0ZnVGb1ZxVmROcnpPU0JseUVCdk14NW1ISUNBSG5KZGZxQnh4VXhvSDZ2OU50bERKWHB6eW05d01xaGdPbW9xN0NCSzhJM0VXYWowSXBOSk9RdGNvTy0yaUNiNFVDZ1BtWFFMVnRFU1YydUFieGV5Rm1DR2pnYlNacTdSTEdDT0E?oc=5",
+          "published_at": "2026-12-29T15:39:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696930-prince-harry-team-drops-emotional-video-ahead-of-sussexes-uk-return",
+          "published_at": "2026-12-29T15:39:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnBBcGwxNE9DdlZsT0RNX01VYWZWY3JsdzV0ZnVGb1ZxVmROcnpPU0JseUVCdk14NW1ISUNBSG5KZGZxQnh4VXhvSDZ2OU50bERKWHB6eW05d01xaGdPbW9xN0NCSzhJM0VXYWowSXBOSk9RdGNvTy0yaUNiNFVDZ1BtWFFMVnRFU1YydUFieGV5Rm1DR2pnYlNacTdSTEdDT0E?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0a8be390bf96ce91def9589f",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:07:35+00:00",
+      "last_update": "2026-12-29T15:07:35+00:00",
+      "event": "Snow clearance, restoration work continues in snow-hit areas of AJK",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ajk",
+        "areas",
+        "clearance",
+        "continues",
+        "hit",
+        "restoration",
+        "samaa",
+        "snow",
+        "work"
+      ],
+      "source_excerpt": "Snow clearance, restoration work continues in snow-hit areas of AJK samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1laSGNmUlJwSU5YeGRINGk4VDVuLXNfZ19BbnBld05YM3lIazVBLWc5Zlc0QTNhQjNmekI2aGNYYjdMNVBQSGVZcUcza0hJdzZGWEp3OEExZXo3VUNzUDBEbVJYbFA1T09PZmlyVGF4cUc2djdWQzRZZUNNZjZpWU41b2lEbElYM1JrRm1BeGVFbzdxVGE0cmw5T18wcnE0SWRDcEhNZDFpdWVNM29pMEJR?oc=5",
+          "published_at": "2026-12-29T15:07:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1laSGNmUlJwSU5YeGRINGk4VDVuLXNfZ19BbnBld05YM3lIazVBLWc5Zlc0QTNhQjNmekI2aGNYYjdMNVBQSGVZcUcza0hJdzZGWEp3OEExZXo3VUNzUDBEbVJYbFA1T09PZmlyVGF4cUc2djdWQzRZZUNNZjZpWU41b2lEbElYM1JrRm1BeGVFbzdxVGE0cmw5T18wcnE0SWRDcEhNZDFpdWVNM29pMEJR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "58d734d1a2d73d279dce0bbc",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:24:28+00:00",
+      "last_update": "2026-12-29T16:24:28+00:00",
+      "event": "Yemeni government repels Houthi advances in southwest, eastern Taiz, spokesperson says",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advances",
+        "dawn",
+        "eastern",
+        "government",
+        "houthi",
+        "repels",
+        "says",
+        "southwest",
+        "spokesperson",
+        "taiz",
+        "yemeni"
+      ],
+      "source_excerpt": "Yemeni government repels Houthi advances in southwest, eastern Taiz, spokesperson says Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUxxTUJMSEtJaFRjbl9uX2hzSjczbEFhODV1SzVtWUI2N3lIb3diNldOWndmV2xwZVBrM09aX1F6NTdUakZhU3RxQ2tnZWYwdnhheXZGMDBOeTNWcXg2MzlBbWhkQnpyb1VwVG81RkV3eWRYUE1OQTR0YmtIOW5uRGcwOThHVGgzM0Qzd3gza19yc3pJZ1Y1Y01oejIyeGNyUmREanVvRzlDQWJCeXgwcUtuUjRnZDJrZUE?oc=5",
+          "published_at": "2026-12-29T16:24:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUxxTUJMSEtJaFRjbl9uX2hzSjczbEFhODV1SzVtWUI2N3lIb3diNldOWndmV2xwZVBrM09aX1F6NTdUakZhU3RxQ2tnZWYwdnhheXZGMDBOeTNWcXg2MzlBbWhkQnpyb1VwVG81RkV3eWRYUE1OQTR0YmtIOW5uRGcwOThHVGgzM0Qzd3gza19yc3pJZ1Y1Y01oejIyeGNyUmREanVvRzlDQWJCeXgwcUtuUjRnZDJrZUE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e43187ff30e20de1f28452ea",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:23:25+00:00",
+      "last_update": "2026-12-29T15:23:25+00:00",
+      "event": "Houthi media reports airstrikes in Yemen's Sanaa and Taiz",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airstrikes",
+        "and",
+        "dawn",
+        "houthi",
+        "media",
+        "reports",
+        "sanaa",
+        "taiz",
+        "yemen"
+      ],
+      "source_excerpt": "Houthi media reports airstrikes in Yemen's Sanaa and Taiz Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVdhVzhXd2FSV1lZLUppb1llV2hzT1ktaW1tRFl5R2pDb09tRVJOeTlwcDJEUlFnamJEcFA0dXhSdXU3MXltZ3A1Y1BrZ25wNkJXaEgwc0Itbkh0bTlEaXFEQXVMVlpSN25WUVF2ZU0zaXpVNG9aZEFfM0U1dnZ6ckxoMUdwN0xOSkhyYnNiSmFHY1RM?oc=5",
+          "published_at": "2026-12-29T15:23:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVdhVzhXd2FSV1lZLUppb1llV2hzT1ktaW1tRFl5R2pDb09tRVJOeTlwcDJEUlFnamJEcFA0dXhSdXU3MXltZ3A1Y1BrZ25wNkJXaEgwc0Itbkh0bTlEaXFEQXVMVlpSN25WUVF2ZU0zaXpVNG9aZEFfM0U1dnZ6ckxoMUdwN0xOSkhyYnNiSmFHY1RM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9b09d370709f12d11976252",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T14:58:00+00:00",
+      "last_update": "2026-12-29T14:58:00+00:00",
+      "event": "Meryl Streep, Martin Short romance in trouble?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "international",
+        "martin",
+        "meryl",
+        "news",
+        "romance",
+        "short",
+        "streep",
+        "the",
+        "trouble"
+      ],
+      "source_excerpt": "Meryl Streep, Martin Short romance in trouble? The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzF4Yk0yUDhMOUhyS2pYQ2JISm9lanZSWDQzM1puS3VVUi13SHo2SmtaVlJ6LXZ3cTV4OTl6VEdqUE5KWEhKX1B3OHlOVjZyWGc3RXQtdWFKaWFPYnFDbXN3LVlnWVhjU2JPLUZ0TERaUmU4dUxETUEydGhEYjlnaEZwREdFX0twY3Bz0gGLAUFVX3lxTFBvMXhiTTJQOEw5SHJLalhDYkhKb2VqdlJYNDMzWm5LdVVSLXdIejZKa1pWUnotdndxNXg5OXpUR2pQTkpYSEpfUHc4eU5WNnJYZzdFdC11YUppYU9icUNtc3ctWWdZWGNTYk8tRnRMRFpSZTh1TERNQTJ0aERiOWdoRnBER0VfS3BjcHM?oc=5",
+          "published_at": "2026-12-29T14:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzF4Yk0yUDhMOUhyS2pYQ2JISm9lanZSWDQzM1puS3VVUi13SHo2SmtaVlJ6LXZ3cTV4OTl6VEdqUE5KWEhKX1B3OHlOVjZyWGc3RXQtdWFKaWFPYnFDbXN3LVlnWVhjU2JPLUZ0TERaUmU4dUxETUEydGhEYjlnaEZwREdFX0twY3Bz0gGLAUFVX3lxTFBvMXhiTTJQOEw5SHJLalhDYkhKb2VqdlJYNDMzWm5LdVVSLXdIejZKa1pWUnotdndxNXg5OXpUR2pQTkpYSEpfUHc4eU5WNnJYZzdFdC11YUppYU9icUNtc3ctWWdZWGNTYk8tRnRMRFpSZTh1TERNQTJ0aERiOWdoRnBER0VfS3BjcHM?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c50a540c78af14b0dc8d9fc9",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:11:00+00:00",
+      "last_update": "2026-12-29T16:11:00+00:00",
+      "event": "'Harry Potter' TV series draws record audience, surpasses 'House of the Dragon'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "audience",
+        "dragon",
+        "draws",
+        "harry",
+        "house",
+        "international",
+        "news",
+        "potter",
+        "record",
+        "series",
+        "surpasses",
+        "the"
+      ],
+      "source_excerpt": "'Harry Potter' TV series draws record audience, surpasses 'House of the Dragon' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0JXRGJSYS03cmdnbWp6WldONGV0Uk1SVTZYQ1RFaGRIY1o5UTIweVJoSGtLcklUbWNlQzN6ZXhNLWY0M3hmNlhkdC1rcVFjSzV4RV9MdGZZVzY0am9IdlZSV3FpTHRoZzRQekJJTE1MUmVzTmI1SkwzSWU1b0NjSVVBWE1nbkp3Y1hjbWloYm1kMkxtdGcwdjhnb2lqY0dtSXFiWjREWmVnQ1c3a05VUW9uY9IBswFBVV95cUxNV0JXRGJSYS03cmdnbWp6WldONGV0Uk1SVTZYQ1RFaGRIY1o5UTIweVJoSGtLcklUbWNlQzN6ZXhNLWY0M3hmNlhkdC1rcVFjSzV4RV9MdGZZVzY0am9IdlZSV3FpTHRoZzRQekJJTE1MUmVzTmI1SkwzSWU1b0NjSVVBWE1nbkp3Y1hjbWloYm1kMkxtdGcwdjhnb2lqY0dtSXFiWjREWmVnQ1c3a05VUW9uYw?oc=5",
+          "published_at": "2026-12-29T16:11:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0JXRGJSYS03cmdnbWp6WldONGV0Uk1SVTZYQ1RFaGRIY1o5UTIweVJoSGtLcklUbWNlQzN6ZXhNLWY0M3hmNlhkdC1rcVFjSzV4RV9MdGZZVzY0am9IdlZSV3FpTHRoZzRQekJJTE1MUmVzTmI1SkwzSWU1b0NjSVVBWE1nbkp3Y1hjbWloYm1kMkxtdGcwdjhnb2lqY0dtSXFiWjREWmVnQ1c3a05VUW9uY9IBswFBVV95cUxNV0JXRGJSYS03cmdnbWp6WldONGV0Uk1SVTZYQ1RFaGRIY1o5UTIweVJoSGtLcklUbWNlQzN6ZXhNLWY0M3hmNlhkdC1rcVFjSzV4RV9MdGZZVzY0am9IdlZSV3FpTHRoZzRQekJJTE1MUmVzTmI1SkwzSWU1b0NjSVVBWE1nbkp3Y1hjbWloYm1kMkxtdGcwdjhnb2lqY0dtSXFiWjREWmVnQ1c3a05VUW9uYw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6b854c0d3612f2dce5baf421",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:34:00+00:00",
+      "last_update": "2026-12-29T15:34:00+00:00",
+      "event": "Dave Filoni addresses ‘Star Wars’ fans' criticism over character reuse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "addresses",
+        "character",
+        "criticism",
+        "dave",
+        "fans",
+        "filoni",
+        "international",
+        "news",
+        "over",
+        "reuse",
+        "star",
+        "the",
+        "wars"
+      ],
+      "source_excerpt": "Dave Filoni addresses ‘Star Wars’ fans' criticism over character reuse The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTB5XzZ2WXB1bW9sZjBqVVAwQzNqb29McEI2X0pDVk15dWxEcThFMFBtMXA3aDhVRUtIQ0FqWUMyNFBzTEg0dzlRb3RhUVJCZHlzOHlwdERlM25xT1FRLTJwSDZNV1BpWUIxMWZyZlNaczdzTkZvWEpJOXcyY0FqVlBaOHl5LWFsNnRj0gGLAUFVX3lxTE0tMHlfNnZZcHVtb2xmMGpVUDBDM2pvb0xwQjZfSkNWTXl1bERxOEUwUG0xcDdoOFVFS0hDQWpZQzI0UHNMSDR3OVFvdGFRUkJkeXM4eXB0RGUzbnFPUVEtMnBINk1XUGlZQjExZnJmU1pzN3NORm9YSkk5dzJjQWpWUFo4eXktYWw2dGM?oc=5",
+          "published_at": "2026-12-29T15:34:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTB5XzZ2WXB1bW9sZjBqVVAwQzNqb29McEI2X0pDVk15dWxEcThFMFBtMXA3aDhVRUtIQ0FqWUMyNFBzTEg0dzlRb3RhUVJCZHlzOHlwdERlM25xT1FRLTJwSDZNV1BpWUIxMWZyZlNaczdzTkZvWEpJOXcyY0FqVlBaOHl5LWFsNnRj0gGLAUFVX3lxTE0tMHlfNnZZcHVtb2xmMGpVUDBDM2pvb0xwQjZfSkNWTXl1bERxOEUwUG0xcDdoOFVFS0hDQWpZQzI0UHNMSDR3OVFvdGFRUkJkeXM4eXB0RGUzbnFPUVEtMnBINk1XUGlZQjExZnJmU1pzN3NORm9YSkk5dzJjQWpWUFo4eXktYWw2dGM?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa0528ee784c6a071835ced9",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T15:04:57+00:00",
+      "last_update": "2026-12-29T15:04:57+00:00",
+      "event": "Section 144 imposed in Murree ahead of New Year celebrations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "144",
+        "ahead",
+        "celebrations",
+        "express",
+        "imposed",
+        "murree",
+        "new",
+        "section",
+        "the",
+        "tribune",
+        "year"
+      ],
+      "source_excerpt": "Section 144 imposed in Murree ahead of New Year celebrations The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnJjbmYwRUUzY2hTTGdkV3lZM05GZGhOZXRrcVBNMU00bDNZV3NYU2JYa1NtTDhneV9SSWhIUVp3N1d0NlBlNDItNGpJckJVOXZOSlI0SklBVFpJN0tLQU0xaDZVWWFCTDhqMk52UVZtWmx1YXRCYW5sb1UtZ3VXZmx4bW1HZkdrNkNFYkhNVmRXcWVYLWJRc2F2TW5hZw?oc=5",
+          "published_at": "2026-12-29T15:04:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnJjbmYwRUUzY2hTTGdkV3lZM05GZGhOZXRrcVBNMU00bDNZV3NYU2JYa1NtTDhneV9SSWhIUVp3N1d0NlBlNDItNGpJckJVOXZOSlI0SklBVFpJN0tLQU0xaDZVWWFCTDhqMk52UVZtWmx1YXRCYW5sb1UtZ3VXZmx4bW1HZkdrNkNFYkhNVmRXcWVYLWJRc2F2TW5hZw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9e28da95ca59d80ffb10a30",
+      "remembered_at": "2026-12-29T16:49:15.302985+00:00",
+      "event_date": "2026-12-29T16:02:22+00:00",
+      "last_update": "2026-12-29T16:02:22+00:00",
+      "event": "Kit Harington calls James Bond contender list 'shockingly white' while praising Robert Pattinson",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bond",
+        "calls",
+        "contender",
+        "express",
+        "harington",
+        "james",
+        "kit",
+        "list",
+        "pattinson",
+        "praising",
+        "robert",
+        "shockingly",
+        "the",
+        "tribune",
+        "while",
+        "white"
+      ],
+      "source_excerpt": "Kit Harington calls James Bond contender list 'shockingly white' while praising Robert Pattinson The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDlZdDVocUp6d2dyQm01UklOaDdPQ3R3N0s1NkVXYVVGYTNScm91WXNRU0hYS25yWHhrekk2V2VWMkthZUFwSUxhalJnVHdmNHJFWEtCbHAwbFd3NVpzV1daUWI4bW1OTi1QdUx2bFFFcnVYdUtYWkpYSi1ybEdJMkVxSk9STU56bURSUlk5ejJUaTh2Wkh4YUROZUFRdXV6eUhDdmtNTVd5OW9wdVBjRERsdC1uTXVxX3A5MDlLeGNwNUlsQUd0LVM5UdIB0wFBVV95cUxPejRucEwxMTFVMmRvNFhLZGExSFJ6dmp4RVQ2aGlJeERmLWplcW93ajJIbUlGREhVX0FQX0Nud281WklRRGhaX0ZjYS1oTUtGSWdfcmVmR3N0WV9Qa2M4Vmx3UzJLdlBQQm1wUGRCUHQ5eXRXWGZ1endsZWZsZjlxU0VTaERPNGV6TGs4eWN2QnAwRElHZ3ZjYXhLTmdHakFGMDlseVBZQ0tMWGJBb3lMVHc0TTJKdkM3NnFPNVNLQWFrQmNUVDNXSGtrdU5SS0pVRVJF?oc=5",
+          "published_at": "2026-12-29T16:02:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDlZdDVocUp6d2dyQm01UklOaDdPQ3R3N0s1NkVXYVVGYTNScm91WXNRU0hYS25yWHhrekk2V2VWMkthZUFwSUxhalJnVHdmNHJFWEtCbHAwbFd3NVpzV1daUWI4bW1OTi1QdUx2bFFFcnVYdUtYWkpYSi1ybEdJMkVxSk9STU56bURSUlk5ejJUaTh2Wkh4YUROZUFRdXV6eUhDdmtNTVd5OW9wdVBjRERsdC1uTXVxX3A5MDlLeGNwNUlsQUd0LVM5UdIB0wFBVV95cUxPejRucEwxMTFVMmRvNFhLZGExSFJ6dmp4RVQ2aGlJeERmLWplcW93ajJIbUlGREhVX0FQX0Nud281WklRRGhaX0ZjYS1oTUtGSWdfcmVmR3N0WV9Qa2M4Vmx3UzJLdlBQQm1wUGRCUHQ5eXRXWGZ1endsZWZsZjlxU0VTaERPNGV6TGs4eWN2QnAwRElHZ3ZjYXhLTmdHakFGMDlseVBZQ0tMWGJBb3lMVHc0TTJKdkM3NnFPNVNLQWFrQmNUVDNXSGtrdU5SS0pVRVJF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-29T08:44:42.602419+00:00"
+  "updated_at": "2026-12-29T16:49:15.302985+00:00"
 }
