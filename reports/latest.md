@@ -1,16 +1,14 @@
-# News Hub report - Wed 30 Dec, 03:27 AM PKT
+# News Hub report - Wed 30 Dec, 07:54 AM PKT
 
 ## Collection
-- New items this run: 89 | items in rolling pool: 235
-- Unique story clusters: 202 (duplicates merged: 33)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 2
-- Items per outlet: The Express Tribune 13, Geo News 12, Al Jazeera 10, Pakistan Today 10, ARY News 5, ProPakistani 3, ARYnews.tv 2, Dawn 2, The News International 2, TechCrunch 2, GSMArena 2, BBC World 2
+- New items this run: 75 | items in rolling pool: 164
+- Unique story clusters: 149 (duplicates merged: 15)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
+- Items per outlet: The Express Tribune 14, Al Jazeera 11, Investify 7, BBC World 3, Profit by Pakistan Today 3, samaa tv 2, Dawn Latest 2, Geo News 2, Engadget 2, GSMArena 2, ProPakistani 2, Dawn 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPPY | SHEHBAZ SHARIF, IMRAN KHAN & BILAWAL | https://www.youtube.com/watch?v=f5NhV-GPeDs
-- Pakistan Inside Adeel Raja: IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BILLION PACKAGE & BILAWAL DOUBLE STANDARDS | https://www.youtube.com/watch?v=B4ND5bSQs4Y
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -35,154 +33,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes on Cuba  [NORMAL]
-- Poster: کیوبا پر امریکی حملے: پاکستان کا سلامتی کونسل میں تحمل کا مطالبہ / Pakistan Urges Restraint at UNSC Over US Strikes on Cuba | category world
-- Alternative headline: UNSC Meets Over US Strikes on Cuba as Pakistan Pleads for De-escalation
+### Bilawal Rules Out Conspiracy Against PM Shehbaz and Punjab  [NORMAL]
+- Poster: بلاول بھٹوزرداری کی وزیراعظم شہباز شریف کیخلاف کسی بھی سازش کی مخالفت / Bilawal rejects any conspiracy against PM Shehbaz | category politics
+- Alternative headline: PPP Chairman Bilawal Backs Prime Minister's Full Constitutional Term
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba
-- Supporting coverage: Dawn Latest, Dawn
-- Keywords: Pakistan UNSC Cuba, US strikes Cuba, UN Security Council, Donald Trump, Syed Haider Shah | hashtags: #Pakistan #UNSC #Cuba #USStrikes #WorldNews
-- Scheduled: Wed 30 Dec, 03:27 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Bilawal Bhutto Zardari, Shehbaz Sharif, PPP, Punjab, Government | hashtags: #BilawalBhutto #ShehbazSharif #PPP #PakistanPolitics
+- Scheduled: Wed 30 Dec, 07:54 AM PKT
 - Caption:
 ```
-Pakistan has called for utmost restraint at an emergency UN Security Council meeting following unprecedented US air strikes on a Cuban naval shipyard.
+Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has firmly ruled out joining any conspiracy against Prime Minister Shehbaz Sharif and Punjab.
 
-At an emergency UN Security Council meeting convened after US strikes targeted a Havana naval shipyard, Pakistan urged utmost restraint. The strikes prompted Cuba to sever diplomatic ties with Washington, while Russia and China strongly condemned the US military action.
+Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has stated that he will not be a part of any conspiracy against Prime Minister Shehbaz Sharif and the Punjab government. He expressed his support for the premier to complete his full constitutional term.
 
-کیوبا کے دارالحکومت میں بحری جہاز سازی کے مرکز پر امریکی حملوں کے بعد اقوام متحدہ کی سلامتی کونسل کے ہنگامی اجلاس میں پاکستان نے انتہائی تحمل برتنے کا مطالبہ کیا۔ کیوبا نے واشنگٹن سے سفارتی تعلقات منقطع کر لیے ہیں جبکہ روس اور چین نے حملوں کی مذمت کی۔
+پاکستان پیپلز پارٹی کے چیئرمین بلاول بھتو زرداری نے واضح کیا ہے کہ وہ وزیراعظم شہباز شریف اور پنجاب کے خلاف کسی سازش کا حصہ نہیں بنیں گے۔ انہوں نے وزیراعظم کی آئینی مدت کی تکمیل کی حمایت کا اعادہ کیا ہے۔
 
-First reported by Dawn Latest
+First reported by The Express Tribune.
 
-#Pakistan #UNSC #Cuba #USStrikes #WorldNews
+#BilawalBhutto #ShehbazSharif #PPP #PakistanPolitics
 ```
 
-### PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industries  [NORMAL]
-- Poster: صنعتوں کے لیے بجلی کا یکساں ٹیرف 25.20 روپے فی یونٹ مقرر / Govt Sets Uniform Industrial Power Tariff at Rs25.20 per Unit | category economy
-- Alternative headline: Pakistan Sets Flat Industrial Electricity Tariff at Rs25.20 per Unit
+### 11-Year-Old A. Altannar Enthroned as Mongolia's Top Buddhist Leader  [NORMAL]
+- Poster: منگولیا میں 11 سالہ بچے کو نیا روحانی پیشوا بنادیا گیا / 11-year-old boy enthroned as Mongolia's top spiritual leader | category other
+- Alternative headline: Mongolia Crowns American-Born 11-Year-Old Boy as Spiritual Leader
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkF6bUxyTjNXT0p6aUNoQUtCYjZzb1pqRVhETEpIVERkbVQ4U1BUb3NvMElyeUpORWFPS1dVTWdUdW5xeThhb0lJYndjSHpMamY5YTJLUDZ6TTJES1g4RlFub00zY3N6ckllOFoxenp4S0xVdUFvSW1LODFqX1pKaWF5UEpiTG1iRlhsUC1UdXZmd3JPSnJ0QkJKNWh3am9YRGpBcmNnaldtaTZ6QnBTSEFnblBja1FCdGRxanZrNA?oc=5
-- Supporting coverage: Geo News, Investify, Pakistan Today
-- Keywords: industrial electricity tariff, Shehbaz Sharif, power tariff, Pakistan economy, industrial relief | hashtags: #PakistanEconomy #ElectricityTariff #ShehbazSharif #Industry #BusinessNews
-- Scheduled: Wed 30 Dec, 03:37 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader
+- Supporting coverage: Geo News, BBC
+- Keywords: A. Altannar, Mongolia, Buddhist leader, Dalai Lama, Jebtsundamba Khutuktu | hashtags: #Mongolia #Buddhism #Altannar #DalaiLama
+- Scheduled: Wed 30 Dec, 08:04 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has announced a uniform electricity tariff of Rs25.20 per unit for industries across Pakistan.
+Mongolia has enthroned an 11-year-old boy as its highest-ranking Buddhist spiritual leader in a ceremony watched nationwide.
 
-Prime Minister Shehbaz Sharif announced a uniform electricity tariff of Rs25.20 per unit for industrial consumers across the country. The move aims to streamline industrial power costs and support domestic manufacturing sectors.
+Mongolia has enthroned 11-year-old A. Altannar as its highest-ranking Buddhist spiritual leader, the 10th incarnation of Jebtsundamba Khutuktu. Recognized by the Dalai Lama in 2016, the American-born boy's enthronement has drawn attention from neighboring China.
 
-وزیراعظم شہباز شریف نے ملک بھر کی صنعتوں کے لیے بجلی کا یکساں ٹیرف 25 روپے 20 پیسے فی یونٹ مقرر کرنے کا اعلان کیا ہے۔ اس اقدام کا مقصد پیداواری لاگت کم کر کے صنعتی شعبے کو ریلیف فراہم کرنا ہے۔
+منگولیا نے 11 سالہ اے التانار کو اپنا سب سے بڑا بدھ مت روحانی پیشوا مقرر کر دیا ہے۔ امریکہ میں پیدا ہونے والے اس بچے کو دلائی لامہ نے 2016 میں تسلیم کیا تھا، جس کی تقریب پر چین کی بھی نظر ہے۔
 
-First reported by Geo News
+First reported by Geo News; also reported by BBC.
 
-#PakistanEconomy #ElectricityTariff #ShehbazSharif #Industry #BusinessNews
+#Mongolia #Buddhism #Altannar #DalaiLama
 ```
 
-### Saudi Cabinet Authorises Signing of Draft Free Trade Agreement With Pakistan  [NORMAL]
-- Poster: سعودی کابینہ کی پاکستان جی سی سی آزاد تجارتی معاہدے کی منظوری / Saudi Cabinet Approves Draft Pakistan-GCC Trade Pact | category economy
-- Alternative headline: Saudi Arabia Approves Free Trade Agreement Signing Between Pakistan and GCC
+### Bilawal Vows Not to Be Part of Conspiracy Against Shehbaz  [NORMAL]
+- Poster: بلاول بھٹو کا وزیراعظم شہباز شریف کیخلاف سازش کا حصہ نہ بننے کا عزم / Bilawal vows not to join conspiracy against PM Shehbaz | category politics
+- Alternative headline: PPP Chairman Rejects Any Move Against Prime Minister Shehbaz Sharif
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZWbTdQZl9fY01oWnhMZmF0RlFpNjdVTmxMRkZ0LU5lVmREaFdoRHRyMnZaTGppdlp0elNnWTlQVF9SRG9OR2R1UURkLU5hU0ZDdDhtSE94dTFGTXZ5UU8tUHhENUlLQ2IzdFRMUzV4NUl0bC12cE1VVkhmSk1aN3habkRyNExXN3pnMmVSZzR1OEdjZzRiM2IweTR1SDRDaktuUklhaUVjUQ?oc=5
-- Supporting coverage: The Express Tribune, ProPakistani
-- Keywords: Pakistan GCC free trade agreement, Saudi cabinet, trade pact, Gulf Cooperation Council, Pakistan economy | hashtags: #Pakistan #SaudiArabia #GCC #FreeTrade #Economy
-- Scheduled: Wed 30 Dec, 03:47 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Bilawal Bhutto Zardari, Shehbaz Sharif, Conspiracy, PPP | hashtags: #BilawalBhutto #ShehbazSharif #PakistanPolitics
+- Scheduled: Wed 30 Dec, 08:14 AM PKT
 - Caption:
 ```
-The Saudi cabinet has officially approved the signing of the draft free trade agreement between Pakistan and the Gulf Cooperation Council.
+PPP Chairman Bilawal Bhutto Zardari has publicly vowed that he will not become part of any conspiracy against Prime Minister Shehbaz Sharif.
 
-The Saudi Arabian cabinet has officially authorised the signing of a draft free trade agreement between Pakistan and the Gulf Cooperation Council (GCC). The milestone agreement is expected to bolster trade, investment, and bilateral economic relations.
+Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has stated in reports that he will refuse to join or support any political conspiracies directed against Prime Minister Shehbaz Sharif, emphasizing stability.
 
-سعودی عرب کی کابینہ نے پاکستان اور خلیج تعاون کونسل (جی سی سی) کے درمیان آزادانہ تجارت کے مسودہ معاہدے پر دستخط کی باضابطہ منظوری دے دی ہے، جس سے باہمی تجارت اور سرمایہ کاری کو فروغ ملے گا۔
+پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے عزم ظاہر کیا ہے کہ وہ وزیراعظم شہباز شریف کے خلاف کسی بھی سازش کا حصہ نہیں بنیں گے۔
 
-First reported by The Express Tribune
+First reported by The Express Tribune.
 
-#Pakistan #SaudiArabia #GCC #FreeTrade #Economy
+#BilawalBhutto #ShehbazSharif #PakistanPolitics
 ```
 
-### Banking Services Disrupted Across Pakistan Following Attempted Cyberattacks  [NORMAL]
-- Poster: سائبر حملوں کی کوشش: پاکستان میں بینکنگ سروسز متاثر / Banking Services Across Pakistan Disrupted by Cyberattack Attempts | category security
-- Alternative headline: Attempted Cyberattacks Cause Disruption in Banking Operations Across Pakistan
+### Tarar Calls for Dialogue on Proposed New Administrative Units  [NORMAL]
+- Poster: تارڑ کا نئے انتظامی امور اور اکائیوں پر بات چیت پر زور / Tarar calls for dialogue on new administrative units | category other
+- Alternative headline: Government Official Urges Discussions Over New Administrative Units
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHp5UmJJajYwS2g5dVB4VnhuOVlZSzR1UVNxRmdybmlsZ1F1RkUwa3FMSHpQckZZTVJXU0toci1tUzlQc2RlUGVSclhNYTRmNGVQdnRHeGE5MzhwRVRFY3IzN1F4VlF6UzEtdTFOQVYtQ05QNnpINGQ4RzNVQmpnTmtGNVVCaVh6RDZiUG9WQnkyX0pG?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: banking cyberattack Pakistan, banking services disrupted, cyber security, digital banking, ARY News | hashtags: #CyberAttack #PakistanBanks #BankingDisruption #DigitalPakistan #Security
-- Scheduled: Wed 30 Dec, 03:57 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Tarar, Administrative units, Dialogue, Pakistan | hashtags: #AdministrativeUnits #PakistanNews #PoliticalDialogue
+- Scheduled: Wed 30 Dec, 08:24 AM PKT
 - Caption:
 ```
-Digital banking channels across Pakistan experienced disruptions following attempted cyberattacks on financial infrastructure, according to broadcaster reports.
+Calls for political dialogue have emerged regarding newly proposed administrative units.
 
-Banking operations across Pakistan encountered widespread disruptions following attempted cyberattacks against financial institutions. Key online and digital services faced outages as security protocols and precautionary measures were activated to safeguard systems.
+Tarar has emphasized the necessity of engaging in comprehensive dialogue regarding the proposals for new administrative units, amid growing discussions among various political stakeholders.
 
-پاکستان میں مالیاتی اداروں پر سائبر حملوں کی کوشش کے بعد بینکنگ سروسز میں تعطل پیدا ہو گیا۔ ممکنہ خطرات کے پیش نظر آن لائن اور ڈیجیٹل سروسز عارضی طور پر متاثر ہوئیں۔
+تارڑ نے نئی مجوزہ انتظامی اکائیوں سے متعلق معاملات پر بات چیت شروع کرنے پر زور دیا ہے تاکہ سیاسی و انتظامی امور پر اتفاق رائے پیدا کیا جا سکے۔
 
-First reported by ARYnews.tv
+First reported by samaa tv.
 
-#CyberAttack #PakistanBanks #BankingDisruption #DigitalPakistan #Security
+#AdministrativeUnits #PakistanNews #PoliticalDialogue
 ```
 
-### Bank Deposits Completely Secure Despite Cyberattacks, Minister Assures Public  [NORMAL]
-- Poster: سائبر حملوں کی اطلاعات کے باوجود بینک ڈیپازٹس محفوظ ہیں: وزیر مملکت / Bank Deposits Fully Safe Amid Cyberattacks: Minister | category economy
-- Alternative headline: Minister Reassures Public on Bank Deposits Amid Widespread Cyber Disruption
+### KP Governor Renews Call for Joint Fight Against Terrorism  [NORMAL]
+- Poster: کے پی گورنر کا دہشتگردی کیخلاف مشترکہ جنگ پر زور / KP Governor stresses joint fight against terrorism | category other
+- Alternative headline: Khyber Pakhtunkhwa Governor Stresses Collective Action to Eradicate Terror
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEl6ZVp1dTFzVDg5Wm9IaENaVGlwSGktekl6QXVvNTE1VzlwZl9PZmg3MExDTUt2akR6R1B2MExxM0xQTHNrX05zSVF6TFktbVFFcVkySEtOMWhOM2xoc3FTdERFR3I3Y3ByTzVLN1c3R2tsY21zQUdrX1ZmYWRqLXFsVG9vUlJaQmhHNXhSelE0SFo2TEFBLXNzT0t0WDJ5QW9rZEdvaFFmTnBBSGxzUHI0R09HSUtYSTVvZ21YU0JVd0xNS1RZOQ?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: bank deposits secure, cyberattack reports, digital wallet disruption, state minister, Pakistan banking | hashtags: #PakistanBanking #CyberSecurity #DigitalWallets #Economy #BreakingNews
-- Scheduled: Wed 30 Dec, 04:07 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5
+- Supporting coverage: samaa tv
+- Keywords: KP Governor, Terrorism, Security, Khyber Pakhtunkhwa | hashtags: #KPGovernor #CounterTerrorism #PakistanSecurity
+- Scheduled: Wed 30 Dec, 08:34 AM PKT
 - Caption:
 ```
-A minister of state has reassured citizens that bank deposits are entirely safe following attempted cyberattacks and temporary digital wallet disruptions.
+The Governor of Khyber Pakhtunkhwa has renewed calls for a united front to combat terrorism effectively across the region.
 
-A state minister assured the public that bank deposits remain secure despite reports of cyberattacks and disruptions affecting digital wallet platforms. Authorities moved to calm consumer concerns as technical teams worked to address system vulnerabilities and outages.
+The KP governor has stressed that a joint, collaborative approach is essential in defeating terrorism, highlighting that unity among all stakeholders remains the only option to secure peace.
 
-وزیر مملکت نے عوام کو یقین دہانی کرائی ہے کہ سائبر حملوں کی اطلاعات اور ڈیجیٹل والیٹ میں تعطل کے باوجود تمام بینک ڈیپازٹس مکمل طور پر محفوظ ہیں اور صارفین کو پریشان ہونے کی ضرورت نہیں۔
+گورنر خیبر پختونخوا نے دہشتگردی کے خلاف مشترکہ جنگ جاری رکھنے کی ضرورت پر زور دیتے ہوئے کہا ہے کہ اس ناسور کے خاتمے کے لیے سب کو مل کر کام کرنا ہوگا۔
 
-First reported by Dawn
+First reported by samaa tv.
 
-#PakistanBanking #CyberSecurity #DigitalWallets #Economy #BreakingNews
+#KPGovernor #CounterTerrorism #PakistanSecurity
 ```
 
-### Third and Largest Shaukat Khanum Cancer Hospital Inaugurated in Karachi  [NORMAL]
-- Poster: کراچی میں تیسرے اور سب سے بڑے شوکت خانم کینسر اسپتال کا افتتاح / Karachi Inaugurates Largest Shaukat Khanum Cancer Hospital | category health
-- Alternative headline: Young Cancer Survivor Inaugurates Karachi's Massive Shaukat Khanum Hospital
+### Dawn News Archives for Special Supplements Released  [NORMAL]
+- Poster: ڈان نیوز کی سپیشل سپلیمنٹس کی خبروں کا آرکائیو جاری / Dawn news archives for special supplements | category other
+- Alternative headline: Access Dawn's Special Supplements Archives
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi
-- Supporting coverage: Dawn Pakistan
-- Keywords: Shaukat Khanum Karachi, SKMCH Karachi, Imran Khan, cancer hospital inauguration, DHA City | hashtags: #ShaukatKhanum #Karachi #CancerCare #ImranKhan #Healthcare
-- Scheduled: Wed 30 Dec, 04:17 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5
+- Supporting coverage: Dawn
+- Keywords: News Archives, Dawn, Sp Supplements, Archives | hashtags: #DawnNews #NewsArchives #SpecialSupplements
+- Scheduled: Wed 30 Dec, 08:44 AM PKT
 - Caption:
 ```
-A young cancer survivor inaugurated the third and largest Shaukat Khanum Memorial Cancer Hospital in Karachi's DHA City on Tuesday.
+Dawn has made its historical news archives for special supplements available for readers.
 
-The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated in Karachi by a young cancer survivor. Founded by former prime minister Imran Khan, the DHA City facility expands free cancer care alongside existing hospitals in Lahore and Peshawar.
+Dawn has updated its publication records with the release of news archives dedicated to special supplements, providing access to historical reports and published articles.
 
-کراچی کے علاقے ڈی ایچ اے سٹی میں تیسرے اور سب سے بڑے شوکت خانم میموریل کینسر ہسپتال کا باضابطہ افتتاح ایک کینسر سروائیور بچے نے کیا۔ بانی عمران خان کی علامتی خالی کرسی اسٹیج پر رکھی گئی تھی جبکہ ان کی بہنوں اور معروف شخصیات نے تقریب میں شرکت کی۔
+ڈان نے سپیشل سپلیمنٹس کے لیے اپنے خبروں کے آرکائیوز جاری کر دیے ہیں، جس سے قاری پرانی رپورٹس تک رسائی حاصل کر سکتے ہیں۔
 
-First reported by Dawn Pakistan
+First reported by Dawn.
 
-#ShaukatKhanum #Karachi #CancerCare #ImranKhan #Healthcare
+#DawnNews #NewsArchives #SpecialSupplements
 ```
 
 - Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -362,28 +360,36 @@ First reported by Dawn Pakistan
 - [published] normal | Sindh boasts stronger local government system than other provinces, cl | Mon 28 Dec, 06:26 AM PKT
 - [published] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
 - [published] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
-- [queued] promo | [YouTube] Shameless Shehzad Ghias! Shaukat Khanum Inauguration Without | Tue 29 Dec, 06:30 AM PKT
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
 - [queued] promo | [YouTube] HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER P | Tue 29 Dec, 09:49 PM PKT
 - [queued] promo | [YouTube] NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES | Tue 29 Dec, 09:49 PM PKT
 - [queued] promo | [YouTube] FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPP | Wed 30 Dec, 03:27 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BIL | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
-- [queued] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
+- [published] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
 - [queued] normal | Saudi Cabinet Authorises Signing of Draft Free Trade Agreement With Pa | Wed 30 Dec, 03:47 AM PKT
 - [queued] normal | Banking Services Disrupted Across Pakistan Following Attempted Cyberat | Wed 30 Dec, 03:57 AM PKT
 - [queued] normal | Bank Deposits Completely Secure Despite Cyberattacks, Minister Assures | Wed 30 Dec, 04:07 AM PKT
 - [queued] normal | Third and Largest Shaukat Khanum Cancer Hospital Inaugurated in Karach | Wed 30 Dec, 04:17 AM PKT
+- [queued] normal | Bilawal Rules Out Conspiracy Against PM Shehbaz and Punjab | Wed 30 Dec, 07:54 AM PKT
+- [queued] normal | 11-Year-Old A. Altannar Enthroned as Mongolia's Top Buddhist Leader | Wed 30 Dec, 08:04 AM PKT
+- [queued] normal | Bilawal Vows Not to Be Part of Conspiracy Against Shehbaz | Wed 30 Dec, 08:14 AM PKT
+- [queued] normal | Tarar Calls for Dialogue on Proposed New Administrative Units | Wed 30 Dec, 08:24 AM PKT
+- [queued] normal | KP Governor Renews Call for Joint Fight Against Terrorism | Wed 30 Dec, 08:34 AM PKT
+- [queued] normal | Dawn News Archives for Special Supplements Released | Wed 30 Dec, 08:44 AM PKT
 
 ## Publishing this run
-- Published 'Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes on Cuba'.
+- Published 'PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industries'.
 
 ## Gemini usage
-- Calls: 5 | prompt tokens: 8635 | output tokens: 4153
+- Calls: 4 | prompt tokens: 8544 | output tokens: 2556
 - Errors: 3
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

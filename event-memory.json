@@ -341613,7 +341613,1016 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "920874b4b5b480712aa02260",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-29T20:16:00+00:00",
+      "last_update": "2026-12-30T02:07:07+00:00",
+      "event": "Who is A.Altannar? 11-year-old boy became Mongolia's top Buddhist leader",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "altannar",
+        "became",
+        "boy",
+        "buddhist",
+        "but",
+        "cause",
+        "diplomatically",
+        "enthroned",
+        "event",
+        "for",
+        "has",
+        "highest",
+        "history",
+        "its",
+        "leader",
+        "may",
+        "mongolia",
+        "mongolian",
+        "old",
+        "problems",
+        "ranking",
+        "religious",
+        "significant",
+        "some",
+        "spiritual",
+        "top",
+        "which",
+        "who",
+        "year"
+      ],
+      "source_excerpt": "Who is A.Altannar? 11-year-old boy became Mongolia’s top Buddhist leader Mongolia has enthroned an 11-year-old boy as its highest-ranking Buddhist spiritual leader, which is a significant event in Mongolian religious history but may cause some problems diplomatically for Mongolia...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader",
+          "published_at": "2026-12-29T20:16:00+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T02:07:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader",
+        "publisher_url": "https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "741626d438996619ae7a9d74",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:18:48+00:00",
+      "last_update": "2026-12-30T01:18:48+00:00",
+      "event": "Bilawal rules out joining 'any conspiracy' against PM and Punjab, backs premier's full constitutional term",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "and",
+        "any",
+        "backs",
+        "bilawal",
+        "conspiracy",
+        "constitutional",
+        "express",
+        "full",
+        "joining",
+        "out",
+        "premier",
+        "punjab",
+        "rules",
+        "term",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Bilawal rules out joining 'any conspiracy' against PM and Punjab, backs premier's full constitutional term The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5",
+          "published_at": "2026-12-30T01:18:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cffa4f76609b8df54b9e52ac",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:05:45+00:00",
+      "last_update": "2026-12-30T01:05:45+00:00",
+      "event": "Bilawal vows not to be part of 'conspiracy against Shehbaz'",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "bilawal",
+        "conspiracy",
+        "express",
+        "not",
+        "part",
+        "shehbaz",
+        "the",
+        "tribune",
+        "vows"
+      ],
+      "source_excerpt": "Bilawal vows not to be part of 'conspiracy against Shehbaz' The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5",
+          "published_at": "2026-12-30T01:05:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4732043d45a8ae09c92ccc69",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:02:41+00:00",
+      "last_update": "2026-12-30T01:02:41+00:00",
+      "event": "Tarar calls for dialogue on proposed new administrative units",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administrative",
+        "calls",
+        "dialogue",
+        "for",
+        "new",
+        "proposed",
+        "samaa",
+        "tarar",
+        "units"
+      ],
+      "source_excerpt": "Tarar calls for dialogue on proposed new administrative units samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5",
+          "published_at": "2026-12-30T01:02:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8ec5c855ccd428fdbc6fc7f4",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:02:41+00:00",
+      "last_update": "2026-12-30T01:02:41+00:00",
+      "event": "KP governor renews call for joint fight against terrorism",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "call",
+        "fight",
+        "for",
+        "governor",
+        "joint",
+        "renews",
+        "samaa",
+        "terrorism"
+      ],
+      "source_excerpt": "KP governor renews call for joint fight against terrorism samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5",
+          "published_at": "2026-12-30T01:02:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4fb0c6ddec564da003a29e4b",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:08:59+00:00",
+      "last_update": "2026-12-30T02:08:59+00:00",
+      "event": "News Archives for Sp Supplements - 2026-12-30",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "archives",
+        "dawn",
+        "for",
+        "news",
+        "supplements"
+      ],
+      "source_excerpt": "News Archives for Sp Supplements - 2026-12-30 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5",
+          "published_at": "2026-12-30T02:08:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "eae12f3d918ab4299497c3a0",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:59:42+00:00",
+      "last_update": "2026-12-30T01:59:42+00:00",
+      "event": "Jessica Biel wanted Justin Timberlake to stop drinking: 'Right thing'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "biel",
+        "drinking",
+        "international",
+        "jessica",
+        "justin",
+        "news",
+        "right",
+        "stop",
+        "the",
+        "thing",
+        "timberlake",
+        "wanted"
+      ],
+      "source_excerpt": "Jessica Biel wanted Justin Timberlake to stop drinking: 'Right thing' The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkdRbTdOWlRpU0I5WEx1TXFINFlyaWxVNlAwS1VYYjdQOFBOMndYNW5YWHhGbHUyeDQzMFNVc0JfbDJCSW55Mk5BZTlYVWdLT19pUGFTank1bWJsVGlLWmZNaUMzaHd0WnA2RVdBUm84Tk5iUDBLU2tQVzlOQ3NpTFRIRVhONXVTcHVXVjA3Qm83T2gxVjZVaWU4SFgtZUlJalV5TEVZNi3SAagBQVVfeXFMTk5HUW03TlpUaVNCOVhMdU1xSDRZcmlsVTZQMEtVWGI3UDhQTjJ3WDVuWFh4Rmx1Mng0MzBTVXNCX2wyQklueTJOQWU5WFVnS09faVBhU2p5NW1ibFRpS1pmTWlDM2h3dFpwNkVXQVJvOE5OYlAwS1NrUFc5TkNzaUxUSEVYTjV1U3B1V1YwN0JvN09oMVY2VWllOEhYLWVJSWpVeUxFWTYt?oc=5",
+          "published_at": "2026-12-30T01:59:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkdRbTdOWlRpU0I5WEx1TXFINFlyaWxVNlAwS1VYYjdQOFBOMndYNW5YWHhGbHUyeDQzMFNVc0JfbDJCSW55Mk5BZTlYVWdLT19pUGFTank1bWJsVGlLWmZNaUMzaHd0WnA2RVdBUm84Tk5iUDBLU2tQVzlOQ3NpTFRIRVhONXVTcHVXVjA3Qm83T2gxVjZVaWU4SFgtZUlJalV5TEVZNi3SAagBQVVfeXFMTk5HUW03TlpUaVNCOVhMdU1xSDRZcmlsVTZQMEtVWGI3UDhQTjJ3WDVuWFh4Rmx1Mng0MzBTVXNCX2wyQklueTJOQWU5WFVnS09faVBhU2p5NW1ibFRpS1pmTWlDM2h3dFpwNkVXQVJvOE5OYlAwS1NrUFc5TkNzaUxUSEVYTjV1U3B1V1YwN0JvN09oMVY2VWllOEhYLWVJSWpVeUxFWTYt?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a078d36521f61ea143beebaa",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:37:30+00:00",
+      "last_update": "2026-12-30T02:37:30+00:00",
+      "event": "Consumers claim subsidised flour unfit for consumption",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "claim",
+        "consumers",
+        "consumption",
+        "express",
+        "flour",
+        "for",
+        "subsidised",
+        "the",
+        "tribune",
+        "unfit"
+      ],
+      "source_excerpt": "Consumers claim subsidised flour unfit for consumption The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVZYQnljc3pWQWxIRlRaVFdDTUVfN2l1akstVEFWYzBIWE4xd2RvNUtiMEJXY2duN0RKaXhFS3NET2d6Wk5uOUY5aDNGM3B2ZWl1dTlnQTRNNlMxekVpTkdQcTlUZFJzcXhBdHJXVEJyczhBX09XMFdTdWN5TnFQMFo5amNvMUo1cTZ4X2Rja0E5U05LVFHSAZ4BQVVfeXFMTVlXYjl3aWpXdVdQTW1xdm5qcUZURHE4enFNS2lvaklHTXpudDNqblVlMzljYXhUdUNob1hNYXNlOHRyWFRkalVoUjlIS1BkSVJaWEtDQjZscl9BQlprOVdzdWJnN2k5M3BCMkl6SHZaQnIxUjFSUE5GbkdfbFJNTnlNQ3hmcmF1TTlEa3RfX0FwQlhZR1N0dWdnNldEaXc?oc=5",
+          "published_at": "2026-12-30T02:37:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVZYQnljc3pWQWxIRlRaVFdDTUVfN2l1akstVEFWYzBIWE4xd2RvNUtiMEJXY2duN0RKaXhFS3NET2d6Wk5uOUY5aDNGM3B2ZWl1dTlnQTRNNlMxekVpTkdQcTlUZFJzcXhBdHJXVEJyczhBX09XMFdTdWN5TnFQMFo5amNvMUo1cTZ4X2Rja0E5U05LVFHSAZ4BQVVfeXFMTVlXYjl3aWpXdVdQTW1xdm5qcUZURHE4enFNS2lvaklHTXpudDNqblVlMzljYXhUdUNob1hNYXNlOHRyWFRkalVoUjlIS1BkSVJaWEtDQjZscl9BQlprOVdzdWJnN2k5M3BCMkl6SHZaQnIxUjFSUE5GbkdfbFJNTnlNQ3hmcmF1TTlEa3RfX0FwQlhZR1N0dWdnNldEaXc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b324ebde5f4059aa1a648623",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:11:35+00:00",
+      "last_update": "2026-12-30T02:11:35+00:00",
+      "event": "Hina Javed family's plea triggers fresh probe",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "family",
+        "fresh",
+        "hina",
+        "javed",
+        "plea",
+        "probe",
+        "the",
+        "tribune",
+        "triggers"
+      ],
+      "source_excerpt": "Hina Javed family's plea triggers fresh probe The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmxFemlpMzk2bHdPVXRJLVBNNEpJZnJSbHBBdmc4ZVdQVlptQndnYnRYUVBwWS1keVdvUXN3V3JWelhJQ0IzRC1fY01faHNuLVJjZ3N3aFQ5bjZzaHVaaWk3RnhGbWhUajVsc1YyZENLcHFwS0JQMFJJcmNPemVjM0ZzdGZuTlpP0gGQAUFVX3lxTE1vWmhIakF6RFB0b3NNcDRiaGhQVUtFQXY1b09VWHg1a2paM1VNRXlZWlFZRzhmM2VYbk9nVklhd3FaVkcyNldkbTFWeWwxUFdqa3BtSzlqTktVMjRFVkNiSE9WQ2NjOFdCejY1aE1YOWt4dU1OMWFUZERqRmpBYlRhTkFDTGdjZWoxckFwQ19Cdg?oc=5",
+          "published_at": "2026-12-30T02:11:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmxFemlpMzk2bHdPVXRJLVBNNEpJZnJSbHBBdmc4ZVdQVlptQndnYnRYUVBwWS1keVdvUXN3V3JWelhJQ0IzRC1fY01faHNuLVJjZ3N3aFQ5bjZzaHVaaWk3RnhGbWhUajVsc1YyZENLcHFwS0JQMFJJcmNPemVjM0ZzdGZuTlpP0gGQAUFVX3lxTE1vWmhIakF6RFB0b3NNcDRiaGhQVUtFQXY1b09VWHg1a2paM1VNRXlZWlFZRzhmM2VYbk9nVklhd3FaVkcyNldkbTFWeWwxUFdqa3BtSzlqTktVMjRFVkNiSE9WQ2NjOFdCejY1aE1YOWt4dU1OMWFUZERqRmpBYlRhTkFDTGdjZWoxckFwQ19Cdg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0b528ae25218f514ca8c77d1",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:40:13+00:00",
+      "last_update": "2026-12-30T02:40:13+00:00",
+      "event": "Long-delayed Ring Road set for Jan inauguration",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "delayed",
+        "express",
+        "for",
+        "inauguration",
+        "jan",
+        "long",
+        "ring",
+        "road",
+        "set",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Long-delayed Ring Road set for Jan inauguration The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmVDZlAtdUJvOEN5Q1JiM3J1M2hfNnJHVXlBTm50cWx2bVh5aFA0VW5LT0luWmtZanpaaE44eVZueE1WazFaTE1uZWpPXzlPWTRWWGpNSF9ZMlZGd29KZWxET1hNbE5HcXptXzZpa1Q0ZjdzSTJBSGhyLWlXeXZua29neVpOOVlJRU54X9IBlAFBVV95cUxQdzltdkhLSmhDT3dYeThOTFJpTDFtVk82dXdJRWNzQUxncl9aTk5GcU5Kei0tQ2Q2YjBtNmk5NUw5eXNzRS1ydGhRVmNiZlZoV3BxYXc0NDlWcEV4c0N5enlwcUZBZjQxelR3YzdkcEd3ZDl1bXpLVW9obVFiWldxdnB2TTFpNjdvMnpLTWQ2bEJ6cEVy?oc=5",
+          "published_at": "2026-12-30T02:40:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmVDZlAtdUJvOEN5Q1JiM3J1M2hfNnJHVXlBTm50cWx2bVh5aFA0VW5LT0luWmtZanpaaE44eVZueE1WazFaTE1uZWpPXzlPWTRWWGpNSF9ZMlZGd29KZWxET1hNbE5HcXptXzZpa1Q0ZjdzSTJBSGhyLWlXeXZua29neVpOOVlJRU54X9IBlAFBVV95cUxQdzltdkhLSmhDT3dYeThOTFJpTDFtVk82dXdJRWNzQUxncl9aTk5GcU5Kei0tQ2Q2YjBtNmk5NUw5eXNzRS1ydGhRVmNiZlZoV3BxYXc0NDlWcEV4c0N5enlwcUZBZjQxelR3YzdkcEd3ZDl1bXpLVW9obVFiWldxdnB2TTFpNjdvMnpLTWQ2bEJ6cEVy?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2c46a2241a8456afbb0c2889",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:12:19+00:00",
+      "last_update": "2026-12-30T02:12:19+00:00",
+      "event": "IHC orders right-of-way demarcation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "demarcation",
+        "express",
+        "ihc",
+        "orders",
+        "right",
+        "the",
+        "tribune",
+        "way"
+      ],
+      "source_excerpt": "IHC orders right-of-way demarcation The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSRmRrRVRONUNRTGJOX2tVS3BrTjFMUkNyeHh4aDNYWlgzSkIzdmtBUWtQT1hJSWVvOWt5Y2dhaTdOS2JIaGhtYmdVYmtIREduTktfSHE4YWJMUFJBeWpSa1VBUzJrRzdPS1VpTlN2VFdUV3RFX2l6d1J6em0?oc=5",
+          "published_at": "2026-12-30T02:12:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSRmRrRVRONUNRTGJOX2tVS3BrTjFMUkNyeHh4aDNYWlgzSkIzdmtBUWtQT1hJSWVvOWt5Y2dhaTdOS2JIaGhtYmdVYmtIREduTktfSHE4YWJMUFJBeWpSa1VBUzJrRzdPS1VpTlN2VFdUV3RFX2l6d1J6em0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a32eddddca0435912350410",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:40:47+00:00",
+      "last_update": "2026-12-30T01:40:47+00:00",
+      "event": "Five killed in Russian strikes on Ukraine's Zaporizhzhia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "five",
+        "killed",
+        "russian",
+        "strikes",
+        "the",
+        "tribune",
+        "ukraine",
+        "zaporizhzhia"
+      ],
+      "source_excerpt": "Five killed in Russian strikes on Ukraine's Zaporizhzhia The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTJMN1IyQk5oT0ZWMXdjWmxJcXJFOE5NVWM2QVVrVHNQcU5ROTB2NDdPWWRvNmtod1BGZWtSVFBMdXpZN3dCdFQ4SGM1WFdmRWVSYXU0OGlraTFiMk1aUXZxRGtiQ1pSRFdWWUxBRlBkNF9LMkJBdzdiUlVEWHdQMzF3cDQzUGpiaUdLQnRBNk1SQkt5V1Zj0gGfAUFVX3lxTFBsRUVLb1B3b0Q2UWF5MEdWQnp0eU5TM25IdEFudnhHeEJNSFJYdTdaVEJqZzV2MnpzM1BzdDBBdmZQN1hlemh3RHZwU2NYVFBneWtNRnhENHVodVJ3cmNDS2t6aHFob1g5aEk1bHctRXVaOUxJN0x0N09hNUQyTjh0MV9TRWhzYTM1UVQtYnZ4aThhMWdiV1VURjVtUG45SQ?oc=5",
+          "published_at": "2026-12-30T01:40:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTJMN1IyQk5oT0ZWMXdjWmxJcXJFOE5NVWM2QVVrVHNQcU5ROTB2NDdPWWRvNmtod1BGZWtSVFBMdXpZN3dCdFQ4SGM1WFdmRWVSYXU0OGlraTFiMk1aUXZxRGtiQ1pSRFdWWUxBRlBkNF9LMkJBdzdiUlVEWHdQMzF3cDQzUGpiaUdLQnRBNk1SQkt5V1Zj0gGfAUFVX3lxTFBsRUVLb1B3b0Q2UWF5MEdWQnp0eU5TM25IdEFudnhHeEJNSFJYdTdaVEJqZzV2MnpzM1BzdDBBdmZQN1hlemh3RHZwU2NYVFBneWtNRnhENHVodVJ3cmNDS2t6aHFob1g5aEk1bHctRXVaOUxJN0x0N09hNUQyTjh0MV9TRWhzYTM1UVQtYnZ4aThhMWdiV1VURjVtUG45SQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54458c92331195e2dda12380",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:56:47+00:00",
+      "last_update": "2026-12-30T01:56:47+00:00",
+      "event": "Thousands protest copper mine pollution",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "copper",
+        "express",
+        "mine",
+        "pollution",
+        "protest",
+        "the",
+        "thousands",
+        "tribune"
+      ],
+      "source_excerpt": "Thousands protest copper mine pollution The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjcxUW9oRW9VYjVXSUJBV3lsWTE5eF9GQ3l1QjBEOVdveHFqQVhEZlp0RFllUGxFNEdKVTZuU1hWZnota2FxMzVGaFN2MUZoakFMSXpaVjFNUFd3WlAxZjJyQUpFRnlvZDhrazhvdkp2aFVmZUhXMWZIYmJDU2ZPZEF30gGKAUFVX3lxTE10UnZLcFN6RW1wdXRjUmkwaWtlVkZKTzB5OTBFUlJ5Tlo1RUhkRkFNN08zcTdodW1LdEs1RFUyVE4wbDlRc0o1VVkzeW5pN3RVSGI2a1RCY1hOR1hTSU4tbC12Q1JqTHBUVWhibm41Mm1IM253OTA3QWRma1k5OEx5ZmhzYW1uci1GUQ?oc=5",
+          "published_at": "2026-12-30T01:56:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjcxUW9oRW9VYjVXSUJBV3lsWTE5eF9GQ3l1QjBEOVdveHFqQVhEZlp0RFllUGxFNEdKVTZuU1hWZnota2FxMzVGaFN2MUZoakFMSXpaVjFNUFd3WlAxZjJyQUpFRnlvZDhrazhvdkp2aFVmZUhXMWZIYmJDU2ZPZEF30gGKAUFVX3lxTE10UnZLcFN6RW1wdXRjUmkwaWtlVkZKTzB5OTBFUlJ5Tlo1RUhkRkFNN08zcTdodW1LdEs1RFUyVE4wbDlRc0o1VVkzeW5pN3RVSGI2a1RCY1hOR1hTSU4tbC12Q1JqTHBUVWhibm41Mm1IM253OTA3QWRma1k5OEx5ZmhzYW1uci1GUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "62598f8ed85a7e5f23c3671a",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:52:30+00:00",
+      "last_update": "2026-12-30T01:52:30+00:00",
+      "event": "Houthis say Saudi airstrike kills 37 in Mocha",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airstrike",
+        "express",
+        "houthis",
+        "kills",
+        "mocha",
+        "saudi",
+        "say",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Houthis say Saudi airstrike kills 37 in Mocha The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHNPRGJ1NXNUa1lEMTVMelBHQ1h6ODc0WENCZFM4TS1nR0pKUXRMa3M4cjJLMi1jZU1NZ1dYTWhxWDRhQXM5TFZMRkJCRjF5MjlXc0J1TkNGeW5tZ2dNU2ZMaWxtZGNZRkFsandhX3ktSHRhaEVJQ203eTI2dHdIN1ZjcHJaY3l1MHfSAZIBQVVfeXFMTmhnTUVYOTNabzhqQ1FKVHVYTWJITmpkYXE5NS1WRi1aZGV0RmVuRGxodlRKRm9ua1pJQzFPXzRfV1NhYWdzU21iN1VYbmlPSzhNcnBWeE53aVJaYV9GdFkzU0FWdEV1S1JnUlpkLW9xYnphckstTlVTUVRVNkpoRHljaG0zRHRTQmpXeHR5b1ZpVFE?oc=5",
+          "published_at": "2026-12-30T01:52:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHNPRGJ1NXNUa1lEMTVMelBHQ1h6ODc0WENCZFM4TS1nR0pKUXRMa3M4cjJLMi1jZU1NZ1dYTWhxWDRhQXM5TFZMRkJCRjF5MjlXc0J1TkNGeW5tZ2dNU2ZMaWxtZGNZRkFsandhX3ktSHRhaEVJQ203eTI2dHdIN1ZjcHJaY3l1MHfSAZIBQVVfeXFMTmhnTUVYOTNabzhqQ1FKVHVYTWJITmpkYXE5NS1WRi1aZGV0RmVuRGxodlRKRm9ua1pJQzFPXzRfV1NhYWdzU21iN1VYbmlPSzhNcnBWeE53aVJaYV9GdFkzU0FWdEV1S1JnUlpkLW9xYnphckstTlVTUVRVNkpoRHljaG0zRHRTQmpXeHR5b1ZpVFE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0de6ba64b14540698d422a4",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T01:53:41+00:00",
+      "last_update": "2026-12-30T01:53:41+00:00",
+      "event": "Trump faces scrutiny over Cuba strikes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cuba",
+        "express",
+        "faces",
+        "over",
+        "scrutiny",
+        "strikes",
+        "the",
+        "tribune",
+        "trump"
+      ],
+      "source_excerpt": "Trump faces scrutiny over Cuba strikes The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1MyUjBISGRLMjZzYS01QUFuMlo2clBJWlN4TVRsVDRxaGIzR1VRSTN3TnBKNlU3cHdrb215anJNSjNRNUtFTEhlSThsMnlrc3hkQTBNSnp1WHowQWx0X1hpSEkyTHNObUQzbEkxeEtOMjBGTEV2TERFMlF1T1lsU9IBiAFBVV95cUxPNmNjSVZSZFpMdU5DSENpWVhsZlE2LVlGWENzZXhoSkFCR3dLM1Y3QjY1SEtaWUpiV0dSQmJfZFdoZERTOU9iOUE1YWtwQVg5TllLV3Ftd291TXFlTkstbmZGYlhmUi0tbGVlaE1McWt3ejJqZE1HV1JZNnBBMkNfVTFZbEk2Wlc0?oc=5",
+          "published_at": "2026-12-30T01:53:41+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1MyUjBISGRLMjZzYS01QUFuMlo2clBJWlN4TVRsVDRxaGIzR1VRSTN3TnBKNlU3cHdrb215anJNSjNRNUtFTEhlSThsMnlrc3hkQTBNSnp1WHowQWx0X1hpSEkyTHNObUQzbEkxeEtOMjBGTEV2TERFMlF1T1lsU9IBiAFBVV95cUxPNmNjSVZSZFpMdU5DSENpWVhsZlE2LVlGWENzZXhoSkFCR3dLM1Y3QjY1SEtaWUpiV0dSQmJfZFdoZERTOU9iOUE1YWtwQVg5TllLV3Ftd291TXFlTkstbmZGYlhmUi0tbGVlaE1McWt3ejJqZE1HV1JZNnBBMkNfVTFZbEk2Wlc0?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d9c60ba9658dff800544c045",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:34:33+00:00",
+      "last_update": "2026-12-30T02:34:33+00:00",
+      "event": "Industry to get power boost for ‘many years’, says PM as power relief package announced",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announced",
+        "boost",
+        "for",
+        "get",
+        "industry",
+        "many",
+        "package",
+        "power",
+        "relief",
+        "says",
+        "years"
+      ],
+      "source_excerpt": "",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054727/industry-to-get-power-boost-for-many-years-says-pm-as-power-relief-package-announced",
+          "published_at": "2026-12-30T02:34:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054727/industry-to-get-power-boost-for-many-years-says-pm-as-power-relief-package-announced",
+        "publisher_url": "https://www.dawn.com/news/2054727/industry-to-get-power-boost-for-many-years-says-pm-as-power-relief-package-announced",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d8d623cc681920cd1124593",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:52:14+00:00",
+      "last_update": "2026-12-30T02:52:14+00:00",
+      "event": "AJK PM assesses losses after bridge collapse",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "affected",
+        "after",
+        "ajk",
+        "and",
+        "assesses",
+        "azad",
+        "bridge",
+        "called",
+        "came",
+        "collapse",
+        "day",
+        "express",
+        "families",
+        "gillani",
+        "hbaz",
+        "iftikhar",
+        "incident",
+        "inspect",
+        "jammu",
+        "kashmir",
+        "losses",
+        "meet",
+        "minister",
+        "muzaffarabad",
+        "neelum",
+        "prime",
+        "sharda",
+        "sharif",
+        "she",
+        "site",
+        "snowbound",
+        "the",
+        "tuesday",
+        "valley",
+        "visit",
+        "visited"
+      ],
+      "source_excerpt": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Tuesday visited snowbound Sharda in Neelum Valley to inspect the site of a bridge collapse and meet families affected by the incident. The visit came a day after Prime Minister She­hbaz Sharif called Mr Gillani to express",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+          "published_at": "2026-12-30T02:52:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+        "publisher_url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9a7bce5c8c69db3a1b28a13c",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:28:53+00:00",
+      "last_update": "2026-12-30T02:28:53+00:00",
+      "event": "Trump touts 'extremely good' Cuba talks as UN warns US against further military action",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "action",
+        "against",
+        "and",
+        "canel",
+        "china",
+        "cuba",
+        "cuban",
+        "cubans",
+        "december",
+        "diaz",
+        "express",
+        "extremely",
+        "fear",
+        "further",
+        "good",
+        "guterres",
+        "halt",
+        "here",
+        "italy",
+        "military",
+        "nobody",
+        "people",
+        "protest",
+        "reuters",
+        "rome",
+        "russia",
+        "solidarity",
+        "streets",
+        "surrenders",
+        "take",
+        "talks",
+        "the",
+        "touts",
+        "trump",
+        "urge",
+        "vows",
+        "warns",
+        "with"
+      ],
+      "source_excerpt": "People take to the streets of Rome, Italy, on December 28, 2026, to protest against US military action in Cuba and express solidarity with the Cuban people.—Reuters Guterres, China and Russia urge US to halt military action.Diaz-Canel vows \"Nobody here surrenders\" as Cubans fear...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action",
+          "published_at": "2026-12-30T02:28:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action",
+        "publisher_url": "https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "276812da8743590b1efce45d",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T02:40:21+00:00",
+      "last_update": "2026-12-30T02:40:21+00:00",
+      "event": "AI haunts musicians with an uncertain future",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "future",
+        "haunts",
+        "musicians",
+        "the",
+        "tribune",
+        "uncertain",
+        "with"
+      ],
+      "source_excerpt": "AI haunts musicians with an uncertain future The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenktZlFjRXVKNTE5aVpIU2xPaUI5ekNpSGpPc3BmMlN6ZlNFeTRVSlhkS0Z3cUswRnNqUDBxaEl3NjRQbVY4ZmJQcE1SWE1XSjcxXzFQZlp1eWtKbFVQQktraVNRLUhEWV81dUFrSHBGenlWd0xncFJmcXFvMGw3WmhKRXprQmxo0gGQAUFVX3lxTE5TZFV5SXB4RmpYbnZBTWJvc3lJM2FUMDhJSXE5N1BfVGJoVlZHYVlvOXRqSmd2SUc2dXVlcXd1M2lUM09sRlZGNjh0U3hocDFXazAwRDUwVUhDTDRxQ3Z3Q1hzbTEzVnY5NXJfaFVMZXNzSlNmSXdsZlZRX0FGWnA5aE1BV21qR3VtcVJUMjFSSw?oc=5",
+          "published_at": "2026-12-30T02:40:21+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenktZlFjRXVKNTE5aVpIU2xPaUI5ekNpSGpPc3BmMlN6ZlNFeTRVSlhkS0Z3cUswRnNqUDBxaEl3NjRQbVY4ZmJQcE1SWE1XSjcxXzFQZlp1eWtKbFVQQktraVNRLUhEWV81dUFrSHBGenlWd0xncFJmcXFvMGw3WmhKRXprQmxo0gGQAUFVX3lxTE5TZFV5SXB4RmpYbnZBTWJvc3lJM2FUMDhJSXE5N1BfVGJoVlZHYVlvOXRqSmd2SUc2dXVlcXd1M2lUM09sRlZGNjh0U3hocDFXazAwRDUwVUhDTDRxQ3Z3Q1hzbTEzVnY5NXJfaFVMZXNzSlNmSXdsZlZRX0FGWnA5aE1BV21qR3VtcVJUMjFSSw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "766367973f97060d78f1796a",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-30T00:16:49+00:00",
+      "last_update": "2026-12-30T00:16:49+00:00",
+      "event": "CM Maryam inaugurates second phase of e-bike scheme today",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bike",
+        "dunya",
+        "inaugurates",
+        "maryam",
+        "news",
+        "phase",
+        "scheme",
+        "second",
+        "today"
+      ],
+      "source_excerpt": "CM Maryam inaugurates second phase of e-bike scheme today Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0NiTkdOOXBZUDFaRE4zT2syYlBGNUhvbTZiOXRabjQ0Y1JzV1Q3azhYZzNQNWhBNi1DaGs5cmc2NlN5SndsWGNDRzdsbjhWdkhLVlRta1ExbFZqWEQwbmJCMWdUbkljMTlKWXktQS1oeFZHVGpNNndGUGlLdmd3UG9RSEVTdzZGS1RFWi1neU9od2hXeEZ0VGlKQmjSAVZBVV95cUxQMzRPdUxiVkk5ZDFMS3lwTVRXc3NCYWM0V3hnWEc0dG5iVzU3Mi1CdDZ4WE5YeG9hUUkxVTBSV3o1bzRZT2ptVzJKZEZNM3IzZlJ6TXJMUQ?oc=5",
+          "published_at": "2026-12-30T00:16:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0NiTkdOOXBZUDFaRE4zT2syYlBGNUhvbTZiOXRabjQ0Y1JzV1Q3azhYZzNQNWhBNi1DaGs5cmc2NlN5SndsWGNDRzdsbjhWdkhLVlRta1ExbFZqWEQwbmJCMWdUbkljMTlKWXktQS1oeFZHVGpNNndGUGlLdmd3UG9RSEVTdzZGS1RFWi1neU9od2hXeEZ0VGlKQmjSAVZBVV95cUxQMzRPdUxiVkk5ZDFMS3lwTVRXc3NCYWM0V3hnWEc0dG5iVzU3Mi1CdDZ4WE5YeG9hUUkxVTBSV3o1bzRZT2ptVzJKZEZNM3IzZlJ6TXJMUQ?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8721fc16cfc80b2a21674227",
+      "remembered_at": "2026-12-30T02:54:12.168209+00:00",
+      "event_date": "2026-12-29T23:58:13+00:00",
+      "last_update": "2026-12-29T23:58:13+00:00",
+      "event": "Seven Saudi ports under Houthi threat after group claims strikes on energy facilities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "across",
+        "after",
+        "alert",
+        "carry",
+        "claims",
+        "danger",
+        "energy",
+        "evacuate",
+        "facilities",
+        "fighting",
+        "fronts",
+        "gather",
+        "group",
+        "houthi",
+        "ignoring",
+        "intensifies",
+        "issue",
+        "jazan",
+        "movement",
+        "october",
+        "officials",
+        "ports",
+        "reuters",
+        "sanaa",
+        "saudi",
+        "seven",
+        "several",
+        "solidarity",
+        "strikes",
+        "supporters",
+        "the",
+        "they",
+        "threat",
+        "threatens",
+        "under",
+        "vessels",
+        "warning",
+        "warns",
+        "weapons",
+        "with",
+        "yemen"
+      ],
+      "source_excerpt": "Houthi supporters carry weapons as they gather in solidarity with the movement as fighting intensifies across several fronts, in Sanaa, Yemen, October 7, 2026.— Reuters Group warns 7 Saudi ports to evacuate, threatens vessels ignoring warning.Saudi officials issue danger alert in Jazan...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities",
+          "published_at": "2026-12-29T23:58:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities",
+        "publisher_url": "https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-29T22:27:58.589335+00:00"
+  "updated_at": "2026-12-30T02:54:12.168209+00:00"
 }
