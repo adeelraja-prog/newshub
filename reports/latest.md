@@ -1,15 +1,15 @@
-# News Hub report - Wed 30 Dec, 03:20 PM PKT
+# News Hub report - Wed 30 Dec, 10:48 PM PKT
 
 ## Collection
-- New items this run: 186 | items in rolling pool: 206
-- Unique story clusters: 168 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
-- Items per outlet: ARY News 26, Geo News 18, samaa tv 17, Al Jazeera 17, The Express Tribune 12, TechJuice 11, ProPakistani 10, Dawn 8, Jang Urdu 5, PhoneWorld 5, Profit by Pakistan Today 5, Dunya News 4
+- New items this run: 177 | items in rolling pool: 207
+- Unique story clusters: 173 (duplicates merged: 34)
+- Clusters dropped as already published/queued: 3; unchanged since last analysis: 4
+- Items per outlet: Geo News 25, Al Jazeera 13, ARY News 11, Pakistan Today 11, ProPakistani 10, TechJuice 10, Dawn 8, Jang Urdu 8, The Express Tribune 6, TechCrunch 5, BBC World 5, samaa tv 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGRY SHOW & ISLAMABAD PROVINCE? | https://www.youtube.com/watch?v=CnI3oFDiR-c
+- Adeel Raja Shorts: PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DIGITAL FUTURE? | https://www.youtube.com/watch?v=cdgCXmCe3x8
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement  [NORMAL]
-- Poster: سچی خوشخبری! سعودی کابینہ نے پاکستان اور جی سی سی فری ٹریڈ معاہدے کی منظوری دے دی / Saudi cabinet authorises Pakistan-GCC free trade agreement | category politics
-- Alternative headline: Pakistan–GCC free trade agreement nears signing as Saudi cabinet authorises draft deal
+### Medical board declares Bushra Bibi fit, notes chronic eye complications  [NORMAL]
+- Poster: میڈیکل بورڈ نے بشریٰ بی بی کو فٹ قرار دیدیا، آنکھوں کا عارضہ ظاہر / Medical board declares Bushra Bibi fit, notes eye issues | category politics
+- Alternative headline: Bushra Bibi facing chronic eye issues, overall fitness confirmed by medical board
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5
-- Supporting coverage: Profit by Pakistan Today, Dawn, Dawn Pakistan, Geo News, Geo News
-- Keywords: Pakistan-GCC free trade agreement, Saudi cabinet, PM Shehbaz Sharif, Mohammed bin Salman, GCC, trade pact | hashtags: #Pakistan #SaudiArabia #GCC #FreeTrade #Economy
-- Scheduled: Wed 30 Dec, 03:20 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up
+- Supporting coverage: Dawn Pakistan, Pakistan Today
+- Keywords: Bushra Bibi, medical board, Islamabad High Court, Imran Khan, eye issues, health report | hashtags: #BushraBibi #ImranKhan #IslamabadHighCourt #Pakistan #MedicalBoard
+- Scheduled: Wed 30 Dec, 10:48 PM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has thanked Saudi Crown Prince Mohammed bin Salman after the Saudi cabinet authorised the signing of the Pakistan-GCC free trade agreement.
+A high-powered medical board has declared Bushra Bibi medically fit while noting chronic eye complications.
 
-Prime Minister Shehbaz Sharif expressed his gratitude to Saudi Crown Prince Mohammed bin Salman following the Saudi cabinet's decision to authorise the signing of the long-awaited free trade agreement between Pakistan and the Gulf Cooperation Council (GCC).
+A high-powered medical board constituted to evaluate the health of Bushra Bibi has declared her medically fit apart from having chronic ocular complications. The report regarding the December 16 examination was submitted to the Islamabad High Court, noting she was comfortable and free of pain.
 
-وزیر اعظم شہباز شریف نے سعودی کابینہ کی جانب سے پاکستان اور خلیج تعاون کونسل کے درمیان آزاد تجارت کے معاہدے پر دستخط کی منظوری دینے پر سعودی ولی عہد شہزادہ محمد بن سلمان کا شکریہ ادا کیا ہے۔
+بشریٰ بی بی کی صحت کا جائزہ لینے کے لیے تشکیل دیے گئے ہائی پاورڈ میڈیکل بورڈ نے انہیں آنکھوں کے دائمی عارضے کے علاوہ طبی طور پر فٹ قرار دے دیا۔ 16 دسمبر کے معائنے سے متعلق رپورٹ اسلام آباد ہائی کورٹ میں جمع کرائی گئی۔
 
-First reported by Dawn; also reported by Geo News.
+First reported by Dawn Pakistan
 
-#Pakistan #SaudiArabia #GCC #FreeTrade #Economy
+#BushraBibi #ImranKhan #IslamabadHighCourt #Pakistan #MedicalBoard
 ```
 
-### Turkiye removes Russian-made S-400 missile systems from the country  [NORMAL]
-- Poster: ترکی نے روسی ایس 400 میزائل دفاعی نظام ملک سے باہر منتقل کر دیئے / Turkey removes Russian S-400 missile systems from country | category other
-- Alternative headline: Turkey says its Russian S-400 defence systems have left the country
+### Snapchat owner agrees to pay up to $500m in US child safety settlement  [NORMAL]
+- Poster: اسنیپ چیت کا بچوں کے تحفظ کے مقدمے میں 500 ملین ڈالر دینے پر اتفاق / Snap to pay up to $500m in US teen safety settlement | category tech
+- Alternative headline: Snap to pay up to $500m, overhaul platform in US teen safety harm settlement
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5
-- Supporting coverage: Al Jazeera, The Express Tribune, Dawn, Dawn Latest, ARY News
-- Keywords: S-400 missile systems, Turkey, Russia, air defence, military | hashtags: #Turkey #Russia #S400 #Defense #WorldNews
-- Scheduled: Wed 30 Dec, 03:30 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697098-snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697098-snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement
+- Supporting coverage: BBC Technology, Geo News
+- Keywords: Snap, Snapchat, settlement, US states, child safety, social media | hashtags: #Snapchat #Snap #ChildSafety #TechNews #USStates
+- Scheduled: Wed 30 Dec, 10:58 PM PKT
 - Caption:
 ```
-Turkish authorities have confirmed that the Russian-made S-400 air defence systems have been removed from the country.
+Snap will pay up to $500 million to settle claims by US states that its platform harmed children.
 
-Turkey has officially stated that its Russian-made S-400 defence systems have left the country, marking a significant development regarding the controversial military equipment acquisition.
+Snap will pay up to $500 million to settle claims by a majority of US states that the Snapchat operator designed its platform to addict children and misled the public about safety. Snap also agreed to a broader overhaul of its platform for users aged 13 to 17 over the next 10 years.
 
-ترکی نے باضابطہ طور پر تصدیق کی ہے کہ اس کے پاس موجود روسی ساختہ ایس 400 دفاعی نظام ملک سے باہر منتقل کر دیئے گئے ہیں۔
+اسنیپ امریکی ریاستوں کے اس دعوے کو طے کرنے کے لیے 50- ملین ڈالر تک ادا کرے گا کہ اس کے پلیٹ فارم نے بچوں کو نقصان پہنچایا۔ اسنیپ نے اگلے 10 سالوں میں 13 سے 17 سال کی عمر کے صارفین کے لیے اپنے پلیٹ فارم میں بڑی تبدیلی پر بھی اتفاق کیا ہے۔
 
-First reported by The Express Tribune; also reported by Al Jazeera.
+First reported by Geo News
 
-#Turkey #Russia #S400 #Defense #WorldNews
+#Snapchat #Snap #ChildSafety #TechNews #USStates
 ```
 
-### SBP says customers’ funds, bank deposits remain safe amid global cyberattacks  [NORMAL]
-- Poster: بینکوں کے فنڈز اور ڈیپازٹس مکمل طور پر محفوظ ہیں: اسٹیٹ بینک کا اعلان / Bank deposits remain safe amid cyberattack concerns: SBP | category tech
-- Alternative headline: Central bank reassures public as global cyberattacks prompt precautionary digital service suspensions
+### Sahibzada Farhan tops ICC T20 batting rankings  [NORMAL]
+- Poster: صاحبزادہ فرحان آئی سی سی ٹی ٹوئنٹی رینکنگ میں سرفہرست آ گئے / Sahibzada Farhan tops ICC T20 batting rankings | category sports
+- Alternative headline: Farhan tops global T20I rankings after stellar performances
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks
-- Supporting coverage: Dawn Pakistan, Geo News, Geo News, The Current, TechJuice
-- Keywords: State Bank of Pakistan, bank deposits, cyberattacks, SBP, financial security, digital banking | hashtags: #SBP #Pakistan #CyberSecurity #Banking #Economy
-- Scheduled: Wed 30 Dec, 03:40 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5
+- Supporting coverage: samaa tv, The Express Tribune
+- Keywords: Sahibzada Farhan, ICC rankings, T20 batting, Pakistan cricket, sports | hashtags: #SahibzadaFarhan #ICCRankings #T20Cricket #PakistanCricket #Sports
+- Scheduled: Wed 30 Dec, 11:08 PM PKT
 - Caption:
 ```
-The State Bank of Pakistan has reassured the public that all customer funds and bank deposits remain completely safe.
+Pakistani batsman Sahibzada Farhan has claimed the top spot in the ICC T20 batting rankings.
 
-The State Bank of Pakistan reassured the public that customers’ funds and bank deposits are secure, noting that financial institutions are taking precautionary measures and upgrading systems amid a global surge in cyberattacks, which may cause temporary digital service disruptions.
+Sahibzada Farhan has claimed the number one position in the ICC T20 batting rankings, marking a significant milestone in his international cricket career and reflecting his strong recent form in the format.
 
-اسٹیٹ بینک آف پاکستان نے عوام کو یقین دلایا ہے کہ صارفین کے فنڈز اور بینک ڈپازٹس مکمل طور پر محفوظ ہیں، اور عالمی سطح پر سبر حملوں کے پیش نظر بینک احتیاطی تدابیر اور سسٹم اپ گریڈ کر رہے ہیں۔
+صاحبزادہ فرحان نے آئی سی سی ٹی ٹوئنٹی بیٹنگ رینکنگ میں پہلی پوزیشن حاصل کر لی ہے، جو ان کے بین الاقوامی کرکٹ کیریئر میں ایک اہم سنگ میل ہے۔
 
-First reported by Dawn Pakistan; also reported by Geo News.
+First reported by samaa tv
 
-#SBP #Pakistan #CyberSecurity #Banking #Economy
+#SahibzadaFarhan #ICCRankings #T20Cricket #PakistanCricket #Sports
 ```
 
-### Pakistan set to hire Australian fielding coach ahead of upcoming series  [NORMAL]
-- Poster: پاکستان کرکٹ ٹیم کے لیے آسٹریلوی فیلڈنگ کوچ کی تقرری کا امکان / Pakistan set to hire Australian fielding coach | category sports
-- Alternative headline: PCB likely to appoint Australian Alex Ross as new fielding coach
+### Pakistan win four Scottish squash titles  [NORMAL]
+- Poster: پاکستان نے اسکاٹش اسکواش چیمپئن شپ میں چار ٹائٹل جیت لیے / Pakistan win four Scottish squash titles | category sports
+- Alternative headline: Pakistani players secure four titles at Scottish squash championship
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5
-- Supporting coverage: The Express Tribune, samaa tv, ProPakistani, ARY News
-- Keywords: Australian fielding coach, PCB, Pakistan cricket, coaching staff, Alex Ross | hashtags: #PCB #PakistanCricket #Cricket #SportsNews
-- Scheduled: Wed 30 Dec, 03:50 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2VNWjVUTG1YcTBiek9fcUxscTVMR2VWNXEyNnFqWkhtT1NpTFpYWU1nSDJ0M2FFRGhjLU5YWTlMR010QkxjaDM4amtmZW1TRFdaeW50V2oxalY1UjRuMWFHaGFMUXExT083VVM1ZUprVjJlLU82TDhxbC1FME8zUHI1VdIBiwFBVV95cUxNRmV0SGxwbS1CVlJWRmZVQUpVRzNmazNnMzEzSzFjVWJxUTQ3VWlUZVoxVjVUMEVLSmhFUVlhS2ZqMklienVyY2VqcDNuSEN1N1pNY1JlUkhUVHZqcm9TbEpZVWR4QUdyUmJUVXRDNmJ4elNSUGFXOEpKSVN6NVlLV1NGLTZIcGoxb0Q0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2VNWjVUTG1YcTBiek9fcUxscTVMR2VWNXEyNnFqWkhtT1NpTFpYWU1nSDJ0M2FFRGhjLU5YWTlMR010QkxjaDM4amtmZW1TRFdaeW50V2oxalY1UjRuMWFHaGFMUXExT083VVM1ZUprVjJlLU82TDhxbC1FME8zUHI1VdIBiwFBVV95cUxNRmV0SGxwbS1CVlJWRmZVQUpVRzNmazNnMzEzSzFjVWJxUTQ3VWlUZVoxVjVUMEVLSmhFUVlhS2ZqMklienVyY2VqcDNuSEN1N1pNY1JlUkhUVHZqcm9TbEpZVWR4QUdyUmJUVXRDNmJ4elNSUGFXOEpKSVN6NVlLV1NGLTZIcGoxb0Q0?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Pakistan squash, Scottish squash titles, sports, championship, squash | hashtags: #PakistanSquash #ScottishOpen #Sports #Squash #Pakistan
+- Scheduled: Wed 30 Dec, 11:18 PM PKT
 - Caption:
 ```
-The Pakistan Cricket Board is reportedly set to hire an Australian fielding coach for the national team.
+Pakistan has delivered an impressive performance by winning four titles at the Scottish squash championship.
 
-Reports indicate that Pakistan is preparing to appoint an Australian fielding coach to strengthen the national cricket team's coaching staff ahead of upcoming international assignments.
+Pakistan's squash players showcased exceptional talent by securing four titles at the Scottish squash championship, bringing pride and global recognition to the country's sports fraternity.
 
-رپورٹس کے مطابق پاکستان کرکٹ ٹیم کے لیے ایک آسٹریلوی فیلڈنگ کوچ کی تقرری کی تیاریاں کی جا رہی ہیں تاکہ ٹیم کی کارکردگی کو مزید بہتر بنایا جا سکے۔
+پاکستان کے اسکواش کھلاڑیوں نے اسکاٹش اسکواش چیمپئن شپ میں چار ٹائٹل جیت کر شاندار کارکردگی کا مظاہرہ کیا ہے۔
 
-First reported by The Express Tribune; also reported by ProPakistani.
+First reported by The Express Tribune
 
-#PCB #PakistanCricket #Cricket #SportsNews
+#PakistanSquash #ScottishOpen #Sports #Squash #Pakistan
 ```
 
-### 6 terrorists killed in security operations across Balochistan and KP  [NORMAL]
-- Poster: سکیورٹی فورسز کا آپریشن، بلوچستان اور کے پی میں 6 دہشتگرد ہلاک / 6 terrorists killed in Balochistan and KP operations | category security
-- Alternative headline: Security forces eliminate six terrorists in separate intelligence-based operations
+### Proposed Islamabad administrative unit to devolve powers to assembly head  [NORMAL]
+- Poster: اسلام آباد کے مجوزہ انتظامی یونٹ میں اختیارات اسمبلی سربراہ کو منتقل ہوں گے / Islamabad administrative unit to devolve powers to assembly head | category politics
+- Alternative headline: Tariq Fazal outlines powers for head of proposed Islamabad assembly
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5
-- Supporting coverage: samaa tv, The Express Tribune, Dawn, Dawn Pakistan
-- Keywords: terrorists killed, security forces, Balochistan, Khyber Pakhtunkhwa, counter-terrorism | hashtags: #Pakistan #SecurityForces #Balochistan #KP #CounterTerrorism
-- Scheduled: Wed 30 Dec, 04:00 PM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal
+- Supporting coverage: Dawn Pakistan
+- Keywords: Islamabad administrative unit, Tariq Fazal Chaudhry, legislative assembly, public services, Parliamentary Affairs | hashtags: #Islamabad #TariqFazalChaudhry #PakistanPolitics #AdministrativeUnit #PMLN
+- Scheduled: Wed 30 Dec, 11:28 PM PKT
 - Caption:
 ```
-Security forces have successfully killed six terrorists in separate intelligence-based operations across Balochistan and Khyber Pakhtunkhwa.
+Parliamentary Affairs Minister Tariq Fazal Chaudhry said the proposed Islamabad administrative unit will devolve powers to its assembly head.
 
-State media reported that security forces neutralized six terrorists during separate counter-terrorism operations conducted in the provinces of Balochistan and Khyber Pakhtunkhwa.
+Parliamentary Affairs Minister Tariq Fazal Chaudhry announced that the proposed Islamabad administrative unit will feature its own legislative assembly, devolving powers to its head to manage public services and improve institutional coordination across the federal capital.
 
-سرکاری میڈیا کے مطابق سکیورٹی فورسز نے بلوچستان اور خیبر پختونخوا میں الگ الگ کارروائیوں کے دوران 6 دہشت گردوں کو ہلاک کر دیا ہے۔
+پارلیمانی امور کے وزیر طارق فضل چوہدری نے کہا ہے کہ اسلام آباد کے مجوزہ انتظامی یونٹ کی اپنی قانون ساز اسمبلی ہوگی، جس کے سربراہ کو عوامی خدمات کے انتظام کے لیے اختیارات منتقل کیے جائیں گے۔
 
-First reported by samaa tv; also reported by Dawn.
+First reported by Dawn Pakistan
 
-#Pakistan #SecurityForces #Balochistan #KP #CounterTerrorism
+#Islamabad #TariqFazalChaudhry #PakistanPolitics #AdministrativeUnit #PMLN
 ```
 
-### Gold price in Pakistan latest updates for December 30, 2026  [NORMAL]
-- Poster: پاکستان میں سونے کی فی تولہ تازہ ترین قیمتیں جاری / Latest gold prices in Pakistan | category economy
-- Alternative headline: Latest gold rates recorded across Pakistan markets today
+### Pakistan secures $468 million in ADB loans for water and agriculture  [NORMAL]
+- Poster: پاکستان نے اے ڈی بی سے زراعت اور سیلاب سے بچاؤ کے لیے 468 ملین ڈالر قرض لے لیا / Pakistan secures $468 million in ADB loans | category economy
+- Alternative headline: ADB inks $468 million loan agreements with Pakistan for Punjab and KP
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5
-- Supporting coverage: Investify, Investify, Investify, samaa tv
-- Keywords: gold price in Pakistan, gold rate, precious metals, market price, December 2026 | hashtags: #GoldPrice #Pakistan #Economy #GoldRate
-- Scheduled: Wed 30 Dec, 04:10 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistan-secures-468-million-in-adb-loans | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistan-secures-468-million-in-adb-loans
+- Supporting coverage: ARY News
+- Keywords: ADB loans, Pakistan economy, Asian Development Bank, Punjab, Khyber Pakhtunkhwa, agriculture | hashtags: #Pakistan #ADB #Economy #Agriculture #FloodProtection
+- Scheduled: Wed 30 Dec, 11:38 PM PKT
 - Caption:
 ```
-The latest gold prices in Pakistan for December 30, 2026, have been released by market monitors.
+Pakistan has signed two loan agreements totaling $468 million with the Asian Development Bank.
 
-Latest market data provides the updated gold prices across Pakistan for December 30, 2026, reflecting ongoing trends in the precious metals market.
+Pakistan has signed two concessional financing loan agreements amounting to $468 million with the Asian Development Bank to improve flood protection, irrigation infrastructure, and agricultural resilience in Punjab and Khyber Pakhtunkhwa.
 
-30 دسمبر 2026 کے لیے پاکستان میں سونے کی تازہ ترین قیمتوں کے اعداد و شمار جاری کر دیے گئے ہیں۔
+پاکستان نے پنجاب اور خیبر پختونخوا میں سیلاب سے بچاؤ، آبپاشی کے بنیادی ڈھانچے اور زراعت کو بہتر بنانے کے لیے ایشیائی ترقیاتی بینک کے ساتھ 468 ملین ڈالر کے دو قرض معاہدوں پر دستخط کیے ہیں۔
 
-First reported by samaa tv; also reported by Investify.
+First reported by ARY News
 
-#GoldPrice #Pakistan #Economy #GoldRate
+#Pakistan #ADB #Economy #Agriculture #FloodProtection
 ```
 
-- Indian outlets blocked this run: 12 items
+- Indian outlets blocked this run: 10 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -362,30 +362,27 @@ First reported by samaa tv; also reported by Investify.
 - [published] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
 - [published] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
-- [queued] promo | [YouTube] HAMID MIR BREAKS HIS SILENCE! | RAUF KLASRA’S FAMILY UNDER P | Tue 29 Dec, 09:49 PM PKT
-- [queued] promo | [YouTube] NADIM NANIWALA SURRENDERS! GOVERNMENT WINS THE BATTLE, LOSES | Tue 29 Dec, 09:49 PM PKT
 - [queued] promo | [YouTube] FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPP | Wed 30 Dec, 03:27 AM PKT
 - [queued] promo | [YouTube] IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BIL | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
 - [queued] promo | [YouTube] BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGR | Wed 30 Dec, 03:20 PM PKT
 - [published] normal | PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC f | Wed 30 Dec, 03:20 PM PKT
-- [queued] normal | Turkiye removes Russian-made S-400 missile systems from the country | Wed 30 Dec, 03:30 PM PKT
-- [queued] normal | SBP says customers’ funds, bank deposits remain safe amid global cyber | Wed 30 Dec, 03:40 PM PKT
-- [queued] normal | Pakistan set to hire Australian fielding coach ahead of upcoming serie | Wed 30 Dec, 03:50 PM PKT
-- [queued] normal | 6 terrorists killed in security operations across Balochistan and KP | Wed 30 Dec, 04:00 PM PKT
-- [queued] normal | Gold price in Pakistan latest updates for December 30, 2026 | Wed 30 Dec, 04:10 PM PKT
+- [queued] promo | [YouTube] PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DI | Wed 30 Dec, 10:48 PM PKT
+- [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
+- [queued] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
+- [queued] normal | Sahibzada Farhan tops ICC T20 batting rankings | Wed 30 Dec, 11:08 PM PKT
+- [queued] normal | Pakistan win four Scottish squash titles | Wed 30 Dec, 11:18 PM PKT
+- [queued] normal | Proposed Islamabad administrative unit to devolve powers to assembly h | Wed 30 Dec, 11:28 PM PKT
+- [queued] normal | Pakistan secures $468 million in ADB loans for water and agriculture | Wed 30 Dec, 11:38 PM PKT
 
 ## Publishing this run
-- Published 'PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement'.
+- Published 'Medical board declares Bushra Bibi fit, notes chronic eye complications'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 10617 | output tokens: 3374
+- Calls: 6 | prompt tokens: 7368 | output tokens: 3596
 - Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
