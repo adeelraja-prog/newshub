@@ -1,14 +1,15 @@
-# News Hub report - Wed 30 Dec, 07:54 AM PKT
+# News Hub report - Wed 30 Dec, 03:20 PM PKT
 
 ## Collection
-- New items this run: 75 | items in rolling pool: 164
-- Unique story clusters: 149 (duplicates merged: 15)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
-- Items per outlet: The Express Tribune 14, Al Jazeera 11, Investify 7, BBC World 3, Profit by Pakistan Today 3, samaa tv 2, Dawn Latest 2, Geo News 2, Engadget 2, GSMArena 2, ProPakistani 2, Dawn 1
+- New items this run: 186 | items in rolling pool: 206
+- Unique story clusters: 168 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 3
+- Items per outlet: ARY News 26, Geo News 18, samaa tv 17, Al Jazeera 17, The Express Tribune 12, TechJuice 11, ProPakistani 10, Dawn 8, Jang Urdu 5, PhoneWorld 5, Profit by Pakistan Today 5, Dunya News 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGRY SHOW & ISLAMABAD PROVINCE? | https://www.youtube.com/watch?v=CnI3oFDiR-c
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Bilawal Rules Out Conspiracy Against PM Shehbaz and Punjab  [NORMAL]
-- Poster: بلاول بھٹوزرداری کی وزیراعظم شہباز شریف کیخلاف کسی بھی سازش کی مخالفت / Bilawal rejects any conspiracy against PM Shehbaz | category politics
-- Alternative headline: PPP Chairman Bilawal Backs Prime Minister's Full Constitutional Term
+### PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement  [NORMAL]
+- Poster: سچی خوشخبری! سعودی کابینہ نے پاکستان اور جی سی سی فری ٹریڈ معاہدے کی منظوری دے دی / Saudi cabinet authorises Pakistan-GCC free trade agreement | category politics
+- Alternative headline: Pakistan–GCC free trade agreement nears signing as Saudi cabinet authorises draft deal
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1RVaHVOYjVFN0g0c1BuanNlQ2pGUFdLak5nT1cwZkhTRlY5YjFHVkNhRUQ3ZDlvYjlZTi05U2s1c2p5UUhCLWFUakVJSlpaS0xQVVg1RzNXYmpPTFZmZy1nSnd1c3ozV0w3MExYMEhmdHVQT1pWYlB3VXM2TnloLWtEZ0ttem1mTUc3Qmk3ZHNZZ0wyR3FCdkNDS0RQR0FId05BSWJESnN3d0QxOXZMZTFreW9TMUFySVBhX2FMc0ZtOXFHc21SRk9BaGY0UdIB1gFBVV95cUxOakJ1QTdWUFlXOU5HZEVpZ0hrOE5BZ29NY2Mxc3psOTNGbnhZN202SHdJdC1JU3IxMEJ4UDVpaDFsemFZX2k3Zm40eFQ3azFlSWJwSXF2TUpjZV83U2FxQW85VzJsV1VvSzhHcXFMUm80eWVkR1BQbmQ5emhHV01FRXdjM2lVRjM1X2ljYms2cFlMb2MzLXpfcEozckJCSVg5cUltZllhTlJmOEpIUUo1anNOeWpIZHdGVkxLVHljQ3ZnNmxCLW1NS29ZUkhBLUdqN3RKVm9n?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Bilawal Bhutto Zardari, Shehbaz Sharif, PPP, Punjab, Government | hashtags: #BilawalBhutto #ShehbazSharif #PPP #PakistanPolitics
-- Scheduled: Wed 30 Dec, 07:54 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5
+- Supporting coverage: Profit by Pakistan Today, Dawn, Dawn Pakistan, Geo News, Geo News
+- Keywords: Pakistan-GCC free trade agreement, Saudi cabinet, PM Shehbaz Sharif, Mohammed bin Salman, GCC, trade pact | hashtags: #Pakistan #SaudiArabia #GCC #FreeTrade #Economy
+- Scheduled: Wed 30 Dec, 03:20 PM PKT
 - Caption:
 ```
-Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has firmly ruled out joining any conspiracy against Prime Minister Shehbaz Sharif and Punjab.
+Prime Minister Shehbaz Sharif has thanked Saudi Crown Prince Mohammed bin Salman after the Saudi cabinet authorised the signing of the Pakistan-GCC free trade agreement.
 
-Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has stated that he will not be a part of any conspiracy against Prime Minister Shehbaz Sharif and the Punjab government. He expressed his support for the premier to complete his full constitutional term.
+Prime Minister Shehbaz Sharif expressed his gratitude to Saudi Crown Prince Mohammed bin Salman following the Saudi cabinet's decision to authorise the signing of the long-awaited free trade agreement between Pakistan and the Gulf Cooperation Council (GCC).
 
-پاکستان پیپلز پارٹی کے چیئرمین بلاول بھتو زرداری نے واضح کیا ہے کہ وہ وزیراعظم شہباز شریف اور پنجاب کے خلاف کسی سازش کا حصہ نہیں بنیں گے۔ انہوں نے وزیراعظم کی آئینی مدت کی تکمیل کی حمایت کا اعادہ کیا ہے۔
+وزیر اعظم شہباز شریف نے سعودی کابینہ کی جانب سے پاکستان اور خلیج تعاون کونسل کے درمیان آزاد تجارت کے معاہدے پر دستخط کی منظوری دینے پر سعودی ولی عہد شہزادہ محمد بن سلمان کا شکریہ ادا کیا ہے۔
 
-First reported by The Express Tribune.
+First reported by Dawn; also reported by Geo News.
 
-#BilawalBhutto #ShehbazSharif #PPP #PakistanPolitics
+#Pakistan #SaudiArabia #GCC #FreeTrade #Economy
 ```
 
-### 11-Year-Old A. Altannar Enthroned as Mongolia's Top Buddhist Leader  [NORMAL]
-- Poster: منگولیا میں 11 سالہ بچے کو نیا روحانی پیشوا بنادیا گیا / 11-year-old boy enthroned as Mongolia's top spiritual leader | category other
-- Alternative headline: Mongolia Crowns American-Born 11-Year-Old Boy as Spiritual Leader
+### Turkiye removes Russian-made S-400 missile systems from the country  [NORMAL]
+- Poster: ترکی نے روسی ایس 400 میزائل دفاعی نظام ملک سے باہر منتقل کر دیئے / Turkey removes Russian S-400 missile systems from country | category other
+- Alternative headline: Turkey says its Russian S-400 defence systems have left the country
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/696987-who-is-aaltannar-11-year-old-boy-became-mongolias-top-buddhist-leader
-- Supporting coverage: Geo News, BBC
-- Keywords: A. Altannar, Mongolia, Buddhist leader, Dalai Lama, Jebtsundamba Khutuktu | hashtags: #Mongolia #Buddhism #Altannar #DalaiLama
-- Scheduled: Wed 30 Dec, 08:04 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5
+- Supporting coverage: Al Jazeera, The Express Tribune, Dawn, Dawn Latest, ARY News
+- Keywords: S-400 missile systems, Turkey, Russia, air defence, military | hashtags: #Turkey #Russia #S400 #Defense #WorldNews
+- Scheduled: Wed 30 Dec, 03:30 PM PKT
 - Caption:
 ```
-Mongolia has enthroned an 11-year-old boy as its highest-ranking Buddhist spiritual leader in a ceremony watched nationwide.
+Turkish authorities have confirmed that the Russian-made S-400 air defence systems have been removed from the country.
 
-Mongolia has enthroned 11-year-old A. Altannar as its highest-ranking Buddhist spiritual leader, the 10th incarnation of Jebtsundamba Khutuktu. Recognized by the Dalai Lama in 2016, the American-born boy's enthronement has drawn attention from neighboring China.
+Turkey has officially stated that its Russian-made S-400 defence systems have left the country, marking a significant development regarding the controversial military equipment acquisition.
 
-منگولیا نے 11 سالہ اے التانار کو اپنا سب سے بڑا بدھ مت روحانی پیشوا مقرر کر دیا ہے۔ امریکہ میں پیدا ہونے والے اس بچے کو دلائی لامہ نے 2016 میں تسلیم کیا تھا، جس کی تقریب پر چین کی بھی نظر ہے۔
+ترکی نے باضابطہ طور پر تصدیق کی ہے کہ اس کے پاس موجود روسی ساختہ ایس 400 دفاعی نظام ملک سے باہر منتقل کر دیئے گئے ہیں۔
 
-First reported by Geo News; also reported by BBC.
+First reported by The Express Tribune; also reported by Al Jazeera.
 
-#Mongolia #Buddhism #Altannar #DalaiLama
+#Turkey #Russia #S400 #Defense #WorldNews
 ```
 
-### Bilawal Vows Not to Be Part of Conspiracy Against Shehbaz  [NORMAL]
-- Poster: بلاول بھٹو کا وزیراعظم شہباز شریف کیخلاف سازش کا حصہ نہ بننے کا عزم / Bilawal vows not to join conspiracy against PM Shehbaz | category politics
-- Alternative headline: PPP Chairman Rejects Any Move Against Prime Minister Shehbaz Sharif
+### SBP says customers’ funds, bank deposits remain safe amid global cyberattacks  [NORMAL]
+- Poster: بینکوں کے فنڈز اور ڈیپازٹس مکمل طور پر محفوظ ہیں: اسٹیٹ بینک کا اعلان / Bank deposits remain safe amid cyberattack concerns: SBP | category tech
+- Alternative headline: Central bank reassures public as global cyberattacks prompt precautionary digital service suspensions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMimgFBVV95cUxQRl9xNkJ4eFhmbVlfYVF6NzlIUmh5a04xQUF5STh5RWpCT0l2Q2dHUGNIaENBWFVXbzJ5dmJCZW15bkVHRDZmQk01LVlnWUVYYXoyX1lVRC1jRF9zNVgyRWRMVjgyTXhwRlR4Vkd5U3VydXVHSWFNVkxvWkYwSm9lMWhsYVp3ZWJjQjVwQUdmalJ2ZUN6Um1wYmxB0gGiAUFVX3lxTE5QbjAxWFJXdG56Tkk4c0w2N1lUSXpJOEFUNzE3WE5raTV1NExOa2poN3ExU2ktNmJwRFp4b21IamxtSnY2OUFRU0l2S0xlcFNQbGllRzVaUHpON0NTck5CTHNZV283cVJ6WTk0WUlTa2p6RUtSNkdKcEdiQ09hTnhIWjA2Ty1sVU9wenNjVzBNUndLZXJFNk9tNFM4M011YXNZUQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Bilawal Bhutto Zardari, Shehbaz Sharif, Conspiracy, PPP | hashtags: #BilawalBhutto #ShehbazSharif #PakistanPolitics
-- Scheduled: Wed 30 Dec, 08:14 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks
+- Supporting coverage: Dawn Pakistan, Geo News, Geo News, The Current, TechJuice
+- Keywords: State Bank of Pakistan, bank deposits, cyberattacks, SBP, financial security, digital banking | hashtags: #SBP #Pakistan #CyberSecurity #Banking #Economy
+- Scheduled: Wed 30 Dec, 03:40 PM PKT
 - Caption:
 ```
-PPP Chairman Bilawal Bhutto Zardari has publicly vowed that he will not become part of any conspiracy against Prime Minister Shehbaz Sharif.
+The State Bank of Pakistan has reassured the public that all customer funds and bank deposits remain completely safe.
 
-Pakistan Peoples Party Chairman Bilawal Bhutto Zardari has stated in reports that he will refuse to join or support any political conspiracies directed against Prime Minister Shehbaz Sharif, emphasizing stability.
+The State Bank of Pakistan reassured the public that customers’ funds and bank deposits are secure, noting that financial institutions are taking precautionary measures and upgrading systems amid a global surge in cyberattacks, which may cause temporary digital service disruptions.
 
-پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے عزم ظاہر کیا ہے کہ وہ وزیراعظم شہباز شریف کے خلاف کسی بھی سازش کا حصہ نہیں بنیں گے۔
+اسٹیٹ بینک آف پاکستان نے عوام کو یقین دلایا ہے کہ صارفین کے فنڈز اور بینک ڈپازٹس مکمل طور پر محفوظ ہیں، اور عالمی سطح پر سبر حملوں کے پیش نظر بینک احتیاطی تدابیر اور سسٹم اپ گریڈ کر رہے ہیں۔
 
-First reported by The Express Tribune.
+First reported by Dawn Pakistan; also reported by Geo News.
 
-#BilawalBhutto #ShehbazSharif #PakistanPolitics
+#SBP #Pakistan #CyberSecurity #Banking #Economy
 ```
 
-### Tarar Calls for Dialogue on Proposed New Administrative Units  [NORMAL]
-- Poster: تارڑ کا نئے انتظامی امور اور اکائیوں پر بات چیت پر زور / Tarar calls for dialogue on new administrative units | category other
-- Alternative headline: Government Official Urges Discussions Over New Administrative Units
+### Pakistan set to hire Australian fielding coach ahead of upcoming series  [NORMAL]
+- Poster: پاکستان کرکٹ ٹیم کے لیے آسٹریلوی فیلڈنگ کوچ کی تقرری کا امکان / Pakistan set to hire Australian fielding coach | category sports
+- Alternative headline: PCB likely to appoint Australian Alex Ross as new fielding coach
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzB5MDNRdkNDM01WdjVfX3VnYnJqTTlzU0xPMjhPMDkwdVJqdFgwRWhKbFRvMGd1VUVseXhiWFd4dkNENkdrbndERWk1MExqN0FwT1lRdngwaGVWU1M2UkxEQmJEUldxamlPdG1Rak0yMTJOY0dWUTk2Ty1sWl9MYnNXX1hQUlJ1SVA4aXpvbllOM0t2eFJoX2VPSFV3RnJFSXdiR1lIVEk0Qzg?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Tarar, Administrative units, Dialogue, Pakistan | hashtags: #AdministrativeUnits #PakistanNews #PoliticalDialogue
-- Scheduled: Wed 30 Dec, 08:24 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5
+- Supporting coverage: The Express Tribune, samaa tv, ProPakistani, ARY News
+- Keywords: Australian fielding coach, PCB, Pakistan cricket, coaching staff, Alex Ross | hashtags: #PCB #PakistanCricket #Cricket #SportsNews
+- Scheduled: Wed 30 Dec, 03:50 PM PKT
 - Caption:
 ```
-Calls for political dialogue have emerged regarding newly proposed administrative units.
+The Pakistan Cricket Board is reportedly set to hire an Australian fielding coach for the national team.
 
-Tarar has emphasized the necessity of engaging in comprehensive dialogue regarding the proposals for new administrative units, amid growing discussions among various political stakeholders.
+Reports indicate that Pakistan is preparing to appoint an Australian fielding coach to strengthen the national cricket team's coaching staff ahead of upcoming international assignments.
 
-تارڑ نے نئی مجوزہ انتظامی اکائیوں سے متعلق معاملات پر بات چیت شروع کرنے پر زور دیا ہے تاکہ سیاسی و انتظامی امور پر اتفاق رائے پیدا کیا جا سکے۔
+رپورٹس کے مطابق پاکستان کرکٹ ٹیم کے لیے ایک آسٹریلوی فیلڈنگ کوچ کی تقرری کی تیاریاں کی جا رہی ہیں تاکہ ٹیم کی کارکردگی کو مزید بہتر بنایا جا سکے۔
 
-First reported by samaa tv.
+First reported by The Express Tribune; also reported by ProPakistani.
 
-#AdministrativeUnits #PakistanNews #PoliticalDialogue
+#PCB #PakistanCricket #Cricket #SportsNews
 ```
 
-### KP Governor Renews Call for Joint Fight Against Terrorism  [NORMAL]
-- Poster: کے پی گورنر کا دہشتگردی کیخلاف مشترکہ جنگ پر زور / KP Governor stresses joint fight against terrorism | category other
-- Alternative headline: Khyber Pakhtunkhwa Governor Stresses Collective Action to Eradicate Terror
+### 6 terrorists killed in security operations across Balochistan and KP  [NORMAL]
+- Poster: سکیورٹی فورسز کا آپریشن، بلوچستان اور کے پی میں 6 دہشتگرد ہلاک / 6 terrorists killed in Balochistan and KP operations | category security
+- Alternative headline: Security forces eliminate six terrorists in separate intelligence-based operations
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFCN2hkU3hqSXIzWk0yOEN3cmJEWkVjNXpGa1VFck5sdl9Lb1M0bmduVE54bjU1bHV0Y1JmTjRMZXhxQzVGbVRFUVNmeDlNNzhTYVRYU256QTlBM0xpSVRILVVwbDNuSFJHSVNkTVF4VE1vaHRGUlNUUGpFZ05WYUp3eVpNSlZkYUI5ZDZjUVpzenFzNkJDRHlZX0lMVkJxN08xbFZ3?oc=5
-- Supporting coverage: samaa tv
-- Keywords: KP Governor, Terrorism, Security, Khyber Pakhtunkhwa | hashtags: #KPGovernor #CounterTerrorism #PakistanSecurity
-- Scheduled: Wed 30 Dec, 08:34 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5
+- Supporting coverage: samaa tv, The Express Tribune, Dawn, Dawn Pakistan
+- Keywords: terrorists killed, security forces, Balochistan, Khyber Pakhtunkhwa, counter-terrorism | hashtags: #Pakistan #SecurityForces #Balochistan #KP #CounterTerrorism
+- Scheduled: Wed 30 Dec, 04:00 PM PKT
 - Caption:
 ```
-The Governor of Khyber Pakhtunkhwa has renewed calls for a united front to combat terrorism effectively across the region.
+Security forces have successfully killed six terrorists in separate intelligence-based operations across Balochistan and Khyber Pakhtunkhwa.
 
-The KP governor has stressed that a joint, collaborative approach is essential in defeating terrorism, highlighting that unity among all stakeholders remains the only option to secure peace.
+State media reported that security forces neutralized six terrorists during separate counter-terrorism operations conducted in the provinces of Balochistan and Khyber Pakhtunkhwa.
 
-گورنر خیبر پختونخوا نے دہشتگردی کے خلاف مشترکہ جنگ جاری رکھنے کی ضرورت پر زور دیتے ہوئے کہا ہے کہ اس ناسور کے خاتمے کے لیے سب کو مل کر کام کرنا ہوگا۔
+سرکاری میڈیا کے مطابق سکیورٹی فورسز نے بلوچستان اور خیبر پختونخوا میں الگ الگ کارروائیوں کے دوران 6 دہشت گردوں کو ہلاک کر دیا ہے۔
 
-First reported by samaa tv.
+First reported by samaa tv; also reported by Dawn.
 
-#KPGovernor #CounterTerrorism #PakistanSecurity
+#Pakistan #SecurityForces #Balochistan #KP #CounterTerrorism
 ```
 
-### Dawn News Archives for Special Supplements Released  [NORMAL]
-- Poster: ڈان نیوز کی سپیشل سپلیمنٹس کی خبروں کا آرکائیو جاری / Dawn news archives for special supplements | category other
-- Alternative headline: Access Dawn's Special Supplements Archives
+### Gold price in Pakistan latest updates for December 30, 2026  [NORMAL]
+- Poster: پاکستان میں سونے کی فی تولہ تازہ ترین قیمتیں جاری / Latest gold prices in Pakistan | category economy
+- Alternative headline: Latest gold rates recorded across Pakistan markets today
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M250dHRFakdXMjFfTVJhRGpmUGpxQm8wWmtOSThIQWl0VjBfUktJaUVCRjR2bTFheFJyZmJrdDZTc1FjdnB1b0pLd3RLNWFLdDJOVW9OZUxlOWtpNWFRckFsLUtUSVE?oc=5
-- Supporting coverage: Dawn
-- Keywords: News Archives, Dawn, Sp Supplements, Archives | hashtags: #DawnNews #NewsArchives #SpecialSupplements
-- Scheduled: Wed 30 Dec, 08:44 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5
+- Supporting coverage: Investify, Investify, Investify, samaa tv
+- Keywords: gold price in Pakistan, gold rate, precious metals, market price, December 2026 | hashtags: #GoldPrice #Pakistan #Economy #GoldRate
+- Scheduled: Wed 30 Dec, 04:10 PM PKT
 - Caption:
 ```
-Dawn has made its historical news archives for special supplements available for readers.
+The latest gold prices in Pakistan for December 30, 2026, have been released by market monitors.
 
-Dawn has updated its publication records with the release of news archives dedicated to special supplements, providing access to historical reports and published articles.
+Latest market data provides the updated gold prices across Pakistan for December 30, 2026, reflecting ongoing trends in the precious metals market.
 
-ڈان نے سپیشل سپلیمنٹس کے لیے اپنے خبروں کے آرکائیوز جاری کر دیے ہیں، جس سے قاری پرانی رپورٹس تک رسائی حاصل کر سکتے ہیں۔
+30 دسمبر 2026 کے لیے پاکستان میں سونے کی تازہ ترین قیمتوں کے اعداد و شمار جاری کر دیے گئے ہیں۔
 
-First reported by Dawn.
+First reported by samaa tv; also reported by Investify.
 
-#DawnNews #NewsArchives #SpecialSupplements
+#GoldPrice #Pakistan #Economy #GoldRate
 ```
 
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 12 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -367,29 +368,24 @@ First reported by Dawn.
 - [queued] promo | [YouTube] IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BIL | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
-- [queued] normal | Saudi Cabinet Authorises Signing of Draft Free Trade Agreement With Pa | Wed 30 Dec, 03:47 AM PKT
-- [queued] normal | Banking Services Disrupted Across Pakistan Following Attempted Cyberat | Wed 30 Dec, 03:57 AM PKT
-- [queued] normal | Bank Deposits Completely Secure Despite Cyberattacks, Minister Assures | Wed 30 Dec, 04:07 AM PKT
-- [queued] normal | Third and Largest Shaukat Khanum Cancer Hospital Inaugurated in Karach | Wed 30 Dec, 04:17 AM PKT
-- [queued] normal | Bilawal Rules Out Conspiracy Against PM Shehbaz and Punjab | Wed 30 Dec, 07:54 AM PKT
-- [queued] normal | 11-Year-Old A. Altannar Enthroned as Mongolia's Top Buddhist Leader | Wed 30 Dec, 08:04 AM PKT
-- [queued] normal | Bilawal Vows Not to Be Part of Conspiracy Against Shehbaz | Wed 30 Dec, 08:14 AM PKT
-- [queued] normal | Tarar Calls for Dialogue on Proposed New Administrative Units | Wed 30 Dec, 08:24 AM PKT
-- [queued] normal | KP Governor Renews Call for Joint Fight Against Terrorism | Wed 30 Dec, 08:34 AM PKT
-- [queued] normal | Dawn News Archives for Special Supplements Released | Wed 30 Dec, 08:44 AM PKT
+- [queued] promo | [YouTube] BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGR | Wed 30 Dec, 03:20 PM PKT
+- [published] normal | PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC f | Wed 30 Dec, 03:20 PM PKT
+- [queued] normal | Turkiye removes Russian-made S-400 missile systems from the country | Wed 30 Dec, 03:30 PM PKT
+- [queued] normal | SBP says customers’ funds, bank deposits remain safe amid global cyber | Wed 30 Dec, 03:40 PM PKT
+- [queued] normal | Pakistan set to hire Australian fielding coach ahead of upcoming serie | Wed 30 Dec, 03:50 PM PKT
+- [queued] normal | 6 terrorists killed in security operations across Balochistan and KP | Wed 30 Dec, 04:00 PM PKT
+- [queued] normal | Gold price in Pakistan latest updates for December 30, 2026 | Wed 30 Dec, 04:10 PM PKT
 
 ## Publishing this run
-- Published 'PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industries'.
+- Published 'PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 8544 | output tokens: 2556
-- Errors: 3
+- Calls: 6 | prompt tokens: 10617 | output tokens: 3374
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.5-flash-lite: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)

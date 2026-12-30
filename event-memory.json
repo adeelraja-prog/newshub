@@ -342622,7 +342622,1470 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8c85c20cdc9af120d7e0680d",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:06:36+00:00",
+      "last_update": "2026-12-30T10:02:26+00:00",
+      "event": "Turkey says its Russian S-400 defence systems have left the country",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "400",
+        "country",
+        "defence",
+        "express",
+        "have",
+        "its",
+        "left",
+        "russian",
+        "says",
+        "systems",
+        "the",
+        "tribune",
+        "turkey"
+      ],
+      "source_excerpt": "Turkey says its Russian S-400 defence systems have left the country The Express Tribune",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+          "published_at": "2026-12-30T08:06:36+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5",
+          "published_at": "2026-12-30T09:07:31+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWE1VW85ektjdVN6Ui0tWTVpVGd5RVpqQTBNNTlRMXN4Yk5JckZ0YXNNNXpVWW13RmR3Tnk1UlRxQzlJQmVXX2twT2NmbllZYUlVY0l4eXREYW9vZTNwTHFTeTlRekpueTZhTDUxY2FadVdfYk04dHJXRnJ5Ync1SE1LdC1HS3RzQjhNLUFNY1dtS2JY?oc=5",
+          "published_at": "2026-12-30T09:52:28+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054766/turkiye-removes-russian-air-defence-systems-from-country",
+          "published_at": "2026-12-30T09:52:28+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/turkey-removes-russian-air-defence-systems-country",
+          "published_at": "2026-12-30T10:02:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0FBeGlQUUo0aFBHZGFwUlhJbVBXRXNBWEMzSndXSlNyUGVmRW5JZ2FfRHpMVW5LaVRLS1dHUFJHS3dpM0duTVcwMy1RRXBVcWNZNHF0MmpiWmh4WnZsZmtCMGowODllR2x4MWJuR0FFNjJRT0VLZk5fREdlbXB0eWVxT282TXRYLUFlVmFpY3VmOUswMnQ3QlBIVTFTTmQ0ZVZJTDc1RdIBrwFBVV95cUxPM0NNRWc2YnVHYzRyczlEdVBoY1BnLW1hOGpMeFNzVE1IaGlvbnhPdWNoM28yUnY0S2toQ1V1UFV4dVlYZHhjM0VuNm55R1IxekUyZnJlbXlSWlpobFNsRExrLVc1a1lkUmFfZGNSVzBqSEpHR012eWYzeFJZWWl2cS0yTHFYTmZZLURYbFgweDlFZlg0Ym1VcF9YVklkUnhiOHR3VVdsOVdtb0VUaU9N?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "061e57f40b9e35d80896581e",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:47:30+00:00",
+      "last_update": "2026-12-30T09:58:00+00:00",
+      "event": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "agreement",
+        "authorises",
+        "cabinet",
+        "dawn",
+        "free",
+        "gcc",
+        "mbs",
+        "pakistan",
+        "saudi",
+        "signing",
+        "thanks",
+        "trade"
+      ],
+      "source_excerpt": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement Dawn",
+      "sources": [
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFR4c185OVRma3ZIRkpMQWJ3ZjYtbG9RYmF3dGhIRllfWDNRckhRZW4tQlBYS09CZDY3bzRwTldqU2pGMlg3b1BwNXBnYUl0ZzhxOFZsUll0WHBVRkN2a0M0cEpMY212TGNXcnJDZkFMS3RDWGZDVzdaZG1ScTBRZk42NjNsLXVPaHp6R3k5Y0NzV2c2cGdhakxjRzN3R2Q2RjB6eGp2WXcxdlMtU2FlR3JvbDhpX0c0UjBFWHp5MTYxa1kydlNoRjJ2dHJIZw?oc=5",
+          "published_at": "2026-12-30T07:47:30+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5",
+          "published_at": "2026-12-30T09:25:46+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+          "published_at": "2026-12-30T09:31:24+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmtBR1ZfLTV3SGhWdkNEUVNRMUNNRjE3QVRrQ0J2TzlIajNaU1ZxcW1GeHlhaG0xMkpxdmw2WUZDckZvYlhjWUYwVzlWWHpXS0xzY2hCSEtra2RhV1N4UkpqbDd2R3RaZ3JDN0h1MUJrNzQycUoyUkdvWWU1MEJnXzhaMV9aYm1Od2xaWmRNQjRKN1dJYUJBbE1oWnhxWEJZdTFzMmdHRlpjaTI0cUE?oc=5",
+          "published_at": "2026-12-30T09:58:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697028-pm-shehbaz-welcomes-saudi-cabinets-nod-for-pakistan-gcc-free-trade-agreement",
+          "published_at": "2026-12-30T09:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pGbWxhSmVYdWpSMFBnbzE1QWpUY1ByeWdScUhiWEprVjIxRDFjVlNPdUNWbWF5dlFFeXZTT0pDTlFkUEFNd0FTdHJLLUhVUnNDc0g3OGxUWWRMa0lJR2hTcjEtNUxqaloxNWR4dUVIaC1nNHFleTFTTlhZcDR4b1BuMUdvTl9Ycmh6cFREZEtOUDRRUEpfYy1rSnFvSC1sTHpKc3pGTVlxa1RPLTZvaGFySVFncmg2MWlXbTFLY0g?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9db2eee799942e3e41848440",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:20:38+00:00",
+      "last_update": "2026-12-30T08:54:15+00:00",
+      "event": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "and",
+        "bank",
+        "banks",
+        "central",
+        "customers",
+        "cyberattacks",
+        "deposits",
+        "funds",
+        "global",
+        "measures",
+        "pakistan",
+        "payment",
+        "precautionary",
+        "providers",
+        "psps",
+        "public",
+        "reassured",
+        "remain",
+        "remained",
+        "reports",
+        "safe",
+        "said",
+        "saying",
+        "says",
+        "sbp",
+        "security",
+        "service",
+        "state",
+        "strengthen",
+        "surge",
+        "systems",
+        "taking",
+        "that",
+        "the",
+        "their",
+        "wednesday",
+        "were"
+      ],
+      "source_excerpt": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on W",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
+          "published_at": "2026-12-30T07:20:38+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697016-sbp-says-customers-funds-bank-deposits-remain-safe-amid-surge-in-global-cyberattacks",
+          "published_at": "2026-12-30T07:57:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGVtQlJPTmlwR0JnUnZrM1FJVWgxMUR2LTVFRUtveVVJeG9FV3B2VGZFanpYazN4blN2UzlqTWlab3ZEdjJvc2xpTzdubEpTeXc0SjQ0ajJTLWllM05hX00tVzFCNGxhandObGFVWEFIZkw2OGNVTjVYZkk1MlpMMDFvY2d2TFhBTzJqR1pveXliTFdYYzcxYk9oMXdXZHVfZ1diX005cVJ3SkZHdVFYZlhPZ0dvTkNL?oc=5",
+          "published_at": "2026-12-30T07:57:00+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/state-bank-of-pakistan-assures-customers-their-funds-and-deposits-remain-safe-amid-cyberattack-concerns/",
+          "published_at": "2026-12-30T08:29:46+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/cyberattack-fears-sbp-assures-public-of-safe-bank-deposits/",
+          "published_at": "2026-12-30T08:54:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
+        "publisher_url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2dfc0d2f5901654c65aaa6e6",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:11:48+00:00",
+      "last_update": "2026-12-30T09:07:49+00:00",
+      "event": "Pakistan set to hire Australian fielding coach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "australian",
+        "coach",
+        "express",
+        "fielding",
+        "hire",
+        "pakistan",
+        "set",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan set to hire Australian fielding coach The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5",
+          "published_at": "2026-12-30T08:11:48+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY2dkcjU1T25hc084QkZ5UWJ3M2x3WVZQOURQUGY2cnJZbEN2MGc1ZE03SkJ4U2h4b0xaMTVxR25wQWliWjVHZnd6S2lib1UzSm5wd0x0SmVlbXhVcGZHR2xSZzhkU2hjSm45azAyY2JBVXFHMUtoQUh5ejVPUlhISS1YS1NUMzFkVFdGamE0ejJvdVNvRUpxUjJudTFKUQ?oc=5",
+          "published_at": "2026-12-30T08:17:43+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/pakistan-set-to-appoint-australian-fielding-coach/",
+          "published_at": "2026-12-30T08:56:56+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pcb-to-appoint-new-fielding-coach-for-ireland-series-report",
+          "published_at": "2026-12-30T09:07:49+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUUwY3R5V0hZY3dvSVBxMWhpcGViLU50STNvS29tUHBpMUsyelczeHdFV201SnhtUmVhbjFaa2hHM2hMVng1VXFIbnVfUi1zbGc5MmhrOEl0dWUzRzRsRFE3SlNoV2xtYWcxU21KeG9MUUlYYkgyMV9ZUnd0dHlNQXFJWS1ZWlozbjdv?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "60531458e492e2c96b8cadb5",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:06:20+00:00",
+      "last_update": "2026-12-30T08:54:28+00:00",
+      "event": "6 terrorists killed in security operations across Balochistan, KP",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "balochistan",
+        "killed",
+        "operations",
+        "samaa",
+        "security",
+        "terrorists"
+      ],
+      "source_excerpt": "6 terrorists killed in security operations across Balochistan, KP samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5",
+          "published_at": "2026-12-30T08:06:20+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTR0Q0F1VU9CTTR2U05QWmpwVnFaQWtkZGg2Qi1tMFhRVmZnOXdUSHNfTUpVRXVhTi1mblZOU2VQTTV0QzM5bzAxTnRqbXJ3WXlEUWkxS2xTX3VOSFV4YjVYSW1tUUFnSjNxTXJJVEdfTkVtR1pRX1BIR21rR0F5SUlhalRPT2cxbG1ZVmxzS2hNZXcyRGFDVHB2cWctNzJKMF9lSm5ieEhpdkpoSGVLSjhTVFhJeDNrN2h1bjRWMGlia0VvdXdsSkNZcw?oc=5",
+          "published_at": "2026-12-30T08:23:03+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQODIwTVdPcjVjOUowUHVMNVNsRVBWRGdiSGJ1cVBrb2FCSnpTbkRjeWVRQU1WWHRDbUNlalBsVWdBN1gyLXFGVzJwX0tkN1lCc3kyZGpfb280ajdTUEdjSV8tWFpWQ3FCT2NwekdhUHJsMjVJTEtnQ3AxZVo5OFg2NERKT1B1Njh3Z3gtbTlaWXZKWDdKSk9TZ1hmVER2T3g3UmEtSmVDYWxLNENuUjVVRWRsT0VXMklNTXNLSA?oc=5",
+          "published_at": "2026-12-30T08:42:41+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054760/security-forces-kill-6-terrorists-in-separate-operations-in-kp-balochistan-state-media",
+          "published_at": "2026-12-30T08:54:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVg4X19yYXFfWklZV0xGOFl1SlZyLUt2UUFLYWs5RHppbGJ4RmVHXzJPYzRQSWdYdEtVTFlzalFYQzhKNVBYdHNWREtSWmliSlVtS1RqTW13cTMzS2x0YWlHVDVOMlNpYjRKNU5yUU9JR29pLWhUblpiaFpxWnZJY0xzR29MVGw4djBhUC1KQWkyRTRCQzF4Q19OdGc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "79eb5a995a93d001266ee8fe",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T02:26:47+00:00",
+      "last_update": "2026-12-30T09:53:35+00:00",
+      "event": "Gold price in Pakistan latest - December 30, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "gold",
+        "latest",
+        "pakistan",
+        "price",
+        "samaa"
+      ],
+      "source_excerpt": "Gold price in Pakistan latest - December 30, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzJHZko2SGlrX1IxMFV2a3lPNUNITUVhZmhzY3ZOMldsc09seWJwLVpWY01Gd3R6Smx2NzJ0cE1fdUJPMU1naWZFTnZDQVJ5akNHZk5PZUhHVVpHdDM1UGtaWVQ1UVpUU3VqSUJHb2s4NV83WVFweEU0Ulo2TkV0QmJmN25iOFRmX1Z1TmJKcXBpZFIxSjlvcERIZmhicWdnVW5aTjFNeklITHRsZTdn?oc=5",
+          "published_at": "2026-12-30T02:26:47+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0Z0OG5ab0tMbFRsdnZMaWpaSXNPeGFid0stdUw0aWNyMV9QWC1pbDZUalMwdXEtYjZUdXU1Y1VLa3ZFdHNpNlZaNFRIOGZFV2FscGlRRllNTWg5ZEdhbjEtblFXUXlVUXZhazFuQm43aDdEVkJCSHBMMUJTMDVEYlFEYUxJWDU5bVhyRXZKaHlJYk9TVXRkMmJITFFQbDhoa3N0eG40MUlrUQ?oc=5",
+          "published_at": "2026-12-30T02:30:00+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmZtMUlxNWpra3BESkwteTVNanhmOU10MUVQSWtNa1U4aWFZR0JSVFVGYW5Nbmp5aFFieDd5dmViSjhPQ3hRaTJiY2RyRm54b2NFNmtBMUluNDI4NTlINHZ2cmtIOHVFdnlQd0NxSE44VnVoSV9SVzdxeG96ckx0aWMtRjRtUnJMZzBZbTFQT1ItblY4NnFDWlE1Wll2RXUyVFplRWJHMWpHSlRMQ0lfaA?oc=5",
+          "published_at": "2026-12-30T09:00:00+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5",
+          "published_at": "2026-12-30T09:53:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2FuLWxYQlJGNTgzMUNrMUxqdmpUV1YxSmhmQ05PcHJLbjFlTnRQS1F2YXVvWXY2djJOeHlla183MGFaNk5mU1NHR3QzaVFoMEpKdVY1ZFFfd0VGNS1lWmpDZkpHZ19hd3NzRG5MdzZBZEdQT0xfT29STnVXcGlfTzczS0pZNFk?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e760e1f0b37af6c787840726",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:02:06+00:00",
+      "last_update": "2026-12-30T08:02:06+00:00",
+      "event": "Pakistan Banks Face Cybersecurity Concerns as Digital Wallets Go Down | Dawn News English",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "banks",
+        "concerns",
+        "cybersecurity",
+        "dawn",
+        "digital",
+        "down",
+        "english",
+        "face",
+        "news",
+        "pakistan",
+        "wallets"
+      ],
+      "source_excerpt": "Pakistan Banks Face Cybersecurity Concerns as Digital Wallets Go Down | Dawn News English Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHAyeDFpUVcza0czVURPWGhybjJGWnFSTEthN3M1aEtyTGtCcVpSRFJLZ3ptckM5aE1ZQ0U4aDNpc3o1QVNzcWZLSkJRb1BjNzVESzY1NmJfR3VrdWh1QUluWkw3S0dWN1B6YjBnODU0RnNtdGpnUWtfTU5OZmtwUXMwZUU0cldzeDRGSjhZNkdLMHBGWVB4dHRsVTIzbGp3WTJOa0paSWYzYjdjRmxkdWYxWnVzSTFvdmlqX3BR?oc=5",
+          "published_at": "2026-12-30T08:02:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHAyeDFpUVcza0czVURPWGhybjJGWnFSTEthN3M1aEtyTGtCcVpSRFJLZ3ptckM5aE1ZQ0U4aDNpc3o1QVNzcWZLSkJRb1BjNzVESzY1NmJfR3VrdWh1QUluWkw3S0dWN1B6YjBnODU0RnNtdGpnUWtfTU5OZmtwUXMwZUU0cldzeDRGSjhZNkdLMHBGWVB4dHRsVTIzbGp3WTJOa0paSWYzYjdjRmxkdWYxWnVzSTFvdmlqX3BR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aa98215709c71db61640f389",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:43:33+00:00",
+      "last_update": "2026-12-30T08:43:10+00:00",
+      "event": "Two US F-16 jets collide at Arizona airport, pilots safe",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "arizona",
+        "collide",
+        "jets",
+        "pilots",
+        "safe",
+        "samaa",
+        "two"
+      ],
+      "source_excerpt": "Two US F-16 jets collide at Arizona airport, pilots safe samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU9HSnpOU0ZCdm11ZHBQUGYteWQzVG9IZXNmRDdHMUpuN2N0R1VjOEk0VlRxSXlEYXNtdDZ6Vm9uLWZiQzRwTDBTUk4yWmxlV1d0RVYtX3BSOFlXdEd6VUp2VjllMTFMRXE2S3ZVMFZqdFhVN2pPcC11SnhENnljQUpBNkdBdjFqSkt1a0p0TTE?oc=5",
+          "published_at": "2026-12-30T07:43:33+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+          "published_at": "2026-12-30T08:43:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU9HSnpOU0ZCdm11ZHBQUGYteWQzVG9IZXNmRDdHMUpuN2N0R1VjOEk0VlRxSXlEYXNtdDZ6Vm9uLWZiQzRwTDBTUk4yWmxlV1d0RVYtX3BSOFlXdEd6VUp2VjllMTFMRXE2S3ZVMFZqdFhVN2pPcC11SnhENnljQUpBNkdBdjFqSkt1a0p0TTE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "961ec28d949c92408627e69f",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:50:41+00:00",
+      "last_update": "2026-12-30T09:11:48+00:00",
+      "event": "Sheikhupura Workshop Roof Collapse! 5 De@d | 14 Injured | Breaking News | Dunya News.",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "breaking",
+        "collapse",
+        "dunya",
+        "injured",
+        "news",
+        "roof",
+        "sheikhupura",
+        "workshop"
+      ],
+      "source_excerpt": "Sheikhupura Workshop Roof Collapse! 5 De@d | 14 Injured | Breaking News | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Pajhwok Afghan News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFVaRWdWQUtnTG40NlVCakliQXZXdE1DbHo1SkhKdGkxUm9NWUpYWURCc1ZTMzRvR191THF1emlTcVh1czA5RVZEZVVhOFd5S010cjFzaE5LOXpFdmg4N0NEelpSS2s0OUhjMXgtRXJYRlpJLWtKbmhjQnowT192N2w4MTB5clk?oc=5",
+          "published_at": "2026-12-30T07:50:41+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTlNmSGQ4SGZ6c1dMQXNvdmtJUDFKbGRWbHNpUHVZUHl6UDQtRUdWTEVjWXdxZGlkWE5DMmFiYTZWRVlBcFgtc1ljNHRPMVZDeU44bFFfRjg1V241cXU0Y0pvdVM5V1NIZEwyLWcwNXNMSDJpMmhXeEtjcG83WGkyNExmZmJONTVRR2xpa3ZjRzBnZ0dCSW93RXd2TXlmcER0VGRETjRacnpLQXVoeUdxTnJLMmt1am00X21PbVRSYl8yNkJKLWg5YVZ3cS12dW5jakJn?oc=5",
+          "published_at": "2026-12-30T09:11:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTlNmSGQ4SGZ6c1dMQXNvdmtJUDFKbGRWbHNpUHVZUHl6UDQtRUdWTEVjWXdxZGlkWE5DMmFiYTZWRVlBcFgtc1ljNHRPMVZDeU44bFFfRjg1V241cXU0Y0pvdVM5V1NIZEwyLWcwNXNMSDJpMmhXeEtjcG83WGkyNExmZmJONTVRR2xpa3ZjRzBnZ0dCSW93RXd2TXlmcER0VGRETjRacnpLQXVoeUdxTnJLMmt1am00X21PbVRSYl8yNkJKLWg5YVZ3cS12dW5jakJn?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d84a0be80c4c45ef5313d43b",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T10:03:09+00:00",
+      "last_update": "2026-12-30T10:03:09+00:00",
+      "event": "Death toll from Sheikhupura roof collapse rise to 6",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "collapse",
+        "dawn",
+        "death",
+        "from",
+        "rise",
+        "roof",
+        "sheikhupura",
+        "toll"
+      ],
+      "source_excerpt": "Death toll from Sheikhupura roof collapse rise to 6 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZENsZXVnN192LXJaN0JOTXJMZ2poTWVLOWJ2RDQ1RWR4TTRQUHF5TndqM0J3eUxmMU15U3V0WTA1Nk8wNWx4Ym1VQ1lMXzZjYlFfZ1JfZXVMYzgtc183c2pUMFhCd25OT3Fyb20zWWo2R0ZnT2I3V2pkcTBTZ2JOVEp2QmlYcm4zZTBaUllB?oc=5",
+          "published_at": "2026-12-30T10:03:09+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rise-to-6",
+          "published_at": "2026-12-30T10:03:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZENsZXVnN192LXJaN0JOTXJMZ2poTWVLOWJ2RDQ1RWR4TTRQUHF5TndqM0J3eUxmMU15U3V0WTA1Nk8wNWx4Ym1VQ1lMXzZjYlFfZ1JfZXVMYzgtc183c2pUMFhCd25OT3Fyb20zWWo2R0ZnT2I3V2pkcTBTZ2JOVEp2QmlYcm4zZTBaUllB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "260ea9b2968c1a837d2a2f4f",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:20:24+00:00",
+      "last_update": "2026-12-30T09:29:44+00:00",
+      "event": "SBP assures customers their deposits remain safe amid rising cyber threat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "assures",
+        "customers",
+        "cyber",
+        "deposits",
+        "remain",
+        "rising",
+        "safe",
+        "sbp",
+        "their",
+        "threat"
+      ],
+      "source_excerpt": "SBP assures customers their deposits remain safe amid rising cyber threat",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sbp-assures-customers-their-deposits-remain-safe-amid-rising-cyber-threat",
+          "published_at": "2026-12-30T07:20:24+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWxrNTFFRGJRSFRwdmowcGFkQUxlckZEcFVXTnQyUmVjeHN4VHVKTTBTTmVwc3VFLU1yMG8zVmZwWEtkeGpJT2hOdXNteVQ2Zi1rbmdYbF9yMXh6YkxNeTZiRXNvckRKZG9tdGRTMWxtMkJNYTJrdXVjQ3dqQXhXMkZVeExVV0EzWFQtU1lPLU5hUUJkSkdDZ1pFQ3lyZHRFSENYR0U2YkJIbGtsTU0tOEJsWU45UQ?oc=5",
+          "published_at": "2026-12-30T09:29:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sbp-assures-customers-their-deposits-remain-safe-amid-rising-cyber-threat",
+        "publisher_url": "https://arynews.tv/sbp-assures-customers-their-deposits-remain-safe-amid-rising-cyber-threat",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1f76331eb6ee1e8fe3469c4f",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:25:29+00:00",
+      "last_update": "2026-12-30T08:21:45+00:00",
+      "event": "KP deploys female police officers for traffic management for the first time",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "deploys",
+        "female",
+        "first",
+        "for",
+        "management",
+        "officers",
+        "police",
+        "the",
+        "time",
+        "traffic"
+      ],
+      "source_excerpt": "KP deploys female police officers for traffic management for the first time",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kp-deploys-female-police-officers-for-traffic-management-for1st-time",
+          "published_at": "2026-12-30T07:25:29+00:00"
+        },
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM25IX21EcFYxOWZrbVpydVRjd2lFeFB4Q0VvWnl4RVVJZTh3ZmVUbUNSeUxYOVBFVnNFaEVKTm9zMzlkdS1VanNHb0NLNGtVUkFFcTNXZzctbFFraUVJNFdORDdUVmVSR082aDVkQ2RqQVA2anhRdjJQWmRuRE9EN2syRk55OUhfRXZFZ3ZXNW5IMHN2Tkt1S1h4S2FCS3dtdVd5RXN6aFhibEwweEp2cnFPSElJRDdxT0J4dm4ySmM1Tk5LMXM0ZVFlWlNyN0hUaEQtTEJNREpscmpHWFc3a1BGTW5obERJ?oc=5",
+          "published_at": "2026-12-30T08:21:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kp-deploys-female-police-officers-for-traffic-management-for1st-time",
+        "publisher_url": "https://arynews.tv/kp-deploys-female-police-officers-for-traffic-management-for1st-time",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e84c2a2ba738d022136a255d",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:08:33+00:00",
+      "last_update": "2026-12-30T08:09:02+00:00",
+      "event": "Oil falls more than 1% as investors shrug off recent attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "express",
+        "falls",
+        "investors",
+        "more",
+        "off",
+        "oil",
+        "recent",
+        "shrug",
+        "than",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Oil falls more than 1% as investors shrug off recent attacks The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUZXSkdtcUJNM1pUZDV5OFJBYTdOc2xpeUpfaUFwSk56MmJVUzUxaXB6VExaLXpQYXMtd3BVb2stSF93TFRiN3pwRjl2ODQ3RzJLNVk4aVhrNDluMnplWk04bHhKdTd4QzNKSklTek5GR2gtUk11djBsQUJ2dV9Pejlnc1J4clNUTEozOWh4NWFJMDVQdGZ3WVZEZWjSAaQBQVVfeXFMT3FvaTdfWWljUnVxdmE3d1RCZi1lZDBYQk1na2xraWMtdnZhOF9WWkN4cnV1ZGMxd1hGM0NmdV8yMlZHY25pZGZYRHk5OEk3Z0JiMExVTFdIRi00SHJIYmJPM2NnMVhfU0JrVW9ZdXJ3eTdfeWpDOE00dTFHOG15TGNkRTVaUUVRWWhhSG02QWpYcXNGVGIzajZxaHM2WTZLcXNCMHk?oc=5",
+          "published_at": "2026-12-30T08:08:33+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnVZbkQxZXVrdVFxRGRBUHdQUU5YbmdUNnJrZm5SYmFlZkxCMllJNlZEU0lqR1VSaV9JMXJ6Rkx0VVRBcko5cl9obTlxMFNlRFZrSi1zVnB4VjUzbHdXXzVjWFdfT0ZSNF9CQUwwelB1MXhoVjk3Tjl4VTI5R1ZaYW0ycUYzdXNVaG1GWjc1RHhIWWoyN05YLU1HWQ?oc=5",
+          "published_at": "2026-12-30T08:09:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUZXSkdtcUJNM1pUZDV5OFJBYTdOc2xpeUpfaUFwSk56MmJVUzUxaXB6VExaLXpQYXMtd3BVb2stSF93TFRiN3pwRjl2ODQ3RzJLNVk4aVhrNDluMnplWk04bHhKdTd4QzNKSklTek5GR2gtUk11djBsQUJ2dV9Pejlnc1J4clNUTEozOWh4NWFJMDVQdGZ3WVZEZWjSAaQBQVVfeXFMT3FvaTdfWWljUnVxdmE3d1RCZi1lZDBYQk1na2xraWMtdnZhOF9WWkN4cnV1ZGMxd1hGM0NmdV8yMlZHY25pZGZYRHk5OEk3Z0JiMExVTFdIRi00SHJIYmJPM2NnMVhfU0JrVW9ZdXJ3eTdfeWpDOE00dTFHOG15TGNkRTVaUUVRWWhhSG02QWpYcXNGVGIzajZxaHM2WTZLcXNCMHk?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8a700491ddb72b947fa2d418",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T09:48:51+00:00",
+      "last_update": "2026-12-30T09:48:51+00:00",
+      "event": "How Lahore, Karachi, Islamabad are preparing to welcome 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "are",
+        "how",
+        "islamabad",
+        "karachi",
+        "lahore",
+        "preparing",
+        "samaa",
+        "welcome"
+      ],
+      "source_excerpt": "How Lahore, Karachi, Islamabad are preparing to welcome 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXlqN0k1dXhQU0FpaEpzWkZ1YlBzVXNYSkNONnpKRWJRakJIemg4VjJIc3JPam9nWktrY0pnR2dBWHFnUmVZa19iNkJoaGRZb2lEdGoxTUVmSGM0N2lxMzdCR2lBZEhlcHBpaUVNZUFsS3NTVGR4RG1JMDFOX1M2ZzNsRDhuSE1WbnZzbk9OSGl2aHlz?oc=5",
+          "published_at": "2026-12-30T09:48:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXlqN0k1dXhQU0FpaEpzWkZ1YlBzVXNYSkNONnpKRWJRakJIemg4VjJIc3JPam9nWktrY0pnR2dBWHFnUmVZa19iNkJoaGRZb2lEdGoxTUVmSGM0N2lxMzdCR2lBZEhlcHBpaUVNZUFsS3NTVGR4RG1JMDFOX1M2ZzNsRDhuSE1WbnZzbk9OSGl2aHlz?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2f8d93201a50a021594c34f",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T10:11:37+00:00",
+      "last_update": "2026-12-30T10:11:37+00:00",
+      "event": "Sindh cabinet approves demolition of 31 dangerous heritage buildings in Karachi",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approves",
+        "buildings",
+        "cabinet",
+        "dangerous",
+        "demolition",
+        "heritage",
+        "karachi",
+        "sindh"
+      ],
+      "source_excerpt": "Sindh cabinet approves demolition of 31 dangerous heritage buildings in Karachi",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sindh-cabinet-approves-demolition-of-31-dangerous-heritage-buildings-in-karachi",
+          "published_at": "2026-12-30T10:11:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sindh-cabinet-approves-demolition-of-31-dangerous-heritage-buildings-in-karachi",
+        "publisher_url": "https://arynews.tv/sindh-cabinet-approves-demolition-of-31-dangerous-heritage-buildings-in-karachi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ec0ddadd4338f09ad60e868b",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T09:56:10+00:00",
+      "last_update": "2026-12-30T09:56:10+00:00",
+      "event": "22,000 Pakistanis deported in 2026, FIA offloaded 7,000",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "000",
+        "2026",
+        "deported",
+        "fia",
+        "offloaded",
+        "pakistanis"
+      ],
+      "source_excerpt": "22,000 Pakistanis deported in 2026, FIA offloaded 7,000",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/22000-pakistanis-deported-in-2026-fia-offloaded-7000",
+          "published_at": "2026-12-30T09:56:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/22000-pakistanis-deported-in-2026-fia-offloaded-7000",
+        "publisher_url": "https://arynews.tv/22000-pakistanis-deported-in-2026-fia-offloaded-7000",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0acd8919e0ba986802541702",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:49:38+00:00",
+      "last_update": "2026-12-30T08:49:38+00:00",
+      "event": "Textile sector could pay back Pakistan’s debt, says APTMA chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aptma",
+        "back",
+        "chief",
+        "could",
+        "debt",
+        "pakistan",
+        "pay",
+        "says",
+        "sector",
+        "textile"
+      ],
+      "source_excerpt": "Textile sector could pay back Pakistan’s debt, says APTMA chief",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/textile-sector-could-pay-back-pakistans-debt-says-aptma-chief",
+          "published_at": "2026-12-30T08:49:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/textile-sector-could-pay-back-pakistans-debt-says-aptma-chief",
+        "publisher_url": "https://arynews.tv/textile-sector-could-pay-back-pakistans-debt-says-aptma-chief",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3661bb766a745654048ae2d9",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T09:17:03+00:00",
+      "last_update": "2026-12-30T09:17:03+00:00",
+      "event": "Pakistan football’s contrasting year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "contrasting",
+        "express",
+        "football",
+        "pakistan",
+        "the",
+        "tribune",
+        "year"
+      ],
+      "source_excerpt": "Pakistan football’s contrasting year The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fczc0aFlfYVZZdFprWUVIaHBBTzVKS1V2eGNWc3dBS3g3N0ZCc0o4S1RLOTFLQklrM1J6U09RSElCcWFUMTN2UVhGQ2tPQUxlNERZWjBSNkxaeHBjRzktSGhhTEYtRENPS19ZUHMyenU1RHMtaDlHcE1FU1PSAYQBQVVfeXFMTTNzOHd2VF9XQ1AxMW5IMnVKaXRJbVlvVkRUT3Q5ZFpVZ0pQVTVXcmxJNUNCeTUzTVZ2LVdZTXhwTTNLZm9GWWM2T0t4bHo3aFlaOUg4d0Z1SDE0Vm03Z2NzS1h4QmotR1kzaUpSUjJhajlabmo3a3BzTlU1azVXdEZvNjVa?oc=5",
+          "published_at": "2026-12-30T09:17:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fczc0aFlfYVZZdFprWUVIaHBBTzVKS1V2eGNWc3dBS3g3N0ZCc0o4S1RLOTFLQklrM1J6U09RSElCcWFUMTN2UVhGQ2tPQUxlNERZWjBSNkxaeHBjRzktSGhhTEYtRENPS19ZUHMyenU1RHMtaDlHcE1FU1PSAYQBQVVfeXFMTTNzOHd2VF9XQ1AxMW5IMnVKaXRJbVlvVkRUT3Q5ZFpVZ0pQVTVXcmxJNUNCeTUzTVZ2LVdZTXhwTTNLZm9GWWM2T0t4bHo3aFlaOUg4d0Z1SDE0Vm03Z2NzS1h4QmotR1kzaUpSUjJhajlabmo3a3BzTlU1azVXdEZvNjVa?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "57580c31e06e30883bcefb8c",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:12:59+00:00",
+      "last_update": "2026-12-30T08:12:59+00:00",
+      "event": "The Pakistani drama characters audiences loved to hate in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "audiences",
+        "characters",
+        "drama",
+        "hate",
+        "loved",
+        "pakistani",
+        "samaa",
+        "the"
+      ],
+      "source_excerpt": "The Pakistani drama characters audiences loved to hate in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDY5N3I1bzB1Z0lBUl9UZnhJemE4OUNYem00cFkxN3BGeHpoRmNhMkR0TFgwZ0haRU5QakxmYWgxem5EZERTZHlxdHBDNWJCaEc5UUxVNEtqaFBydnU4V0o4aDZvVUtKVGZ0ODJxdnVaOWZRTkhEUmdOQU1Wcjkxd01oeFB4RkpIcXptU0tfbWVCNi1iUk01TWt3?oc=5",
+          "published_at": "2026-12-30T08:12:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDY5N3I1bzB1Z0lBUl9UZnhJemE4OUNYem00cFkxN3BGeHpoRmNhMkR0TFgwZ0haRU5QakxmYWgxem5EZERTZHlxdHBDNWJCaEc5UUxVNEtqaFBydnU4V0o4aDZvVUtKVGZ0ODJxdnVaOWZRTkhEUmdOQU1Wcjkxd01oeFB4RkpIcXptU0tfbWVCNi1iUk01TWt3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e5127d61a1af9b5167fac82a",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:54:10+00:00",
+      "last_update": "2026-12-30T07:54:10+00:00",
+      "event": "State Bank assures safety and stability of Pakistan's banking system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "assures",
+        "bank",
+        "banking",
+        "dunya",
+        "news",
+        "pakistan",
+        "safety",
+        "stability",
+        "state",
+        "system"
+      ],
+      "source_excerpt": "State Bank assures safety and stability of Pakistan's banking system Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEFQU3dIeVQzWDdkY2RjSnpfN2o3OG8xMmRpNW9jQklZQm9OUDh4NW5JZUQzQ3ktbnlZUWF6d1NlQlp6Y0xZU3pjTFM5NzUxdktWZkp2ZkRMYzZoVFVYOU1DcUl0Z204QWtscHdqaWNTNldmUkZmbG93aFlhYW1uYnRDa2lIU09JSmxkbUFQcktXbFJVU1JleTlGdGlKSTJ5di15ckFObW54cnPSAVZBVV95cUxPelB2Q3hxdUo3T0dZTGdiWXVXTXppX3JiWnFuN0UxQ1VFWHFqeW1pWXJaSWZlblFZcENwal9yS1ozMjZIaVFCZmhWb3BVTk9uZjJfTGE1dw?oc=5",
+          "published_at": "2026-12-30T07:54:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEFQU3dIeVQzWDdkY2RjSnpfN2o3OG8xMmRpNW9jQklZQm9OUDh4NW5JZUQzQ3ktbnlZUWF6d1NlQlp6Y0xZU3pjTFM5NzUxdktWZkp2ZkRMYzZoVFVYOU1DcUl0Z204QWtscHdqaWNTNldmUkZmbG93aFlhYW1uYnRDa2lIU09JSmxkbUFQcktXbFJVU1JleTlGdGlKSTJ5di15ckFObW54cnPSAVZBVV95cUxPelB2Q3hxdUo3T0dZTGdiWXVXTXppX3JiWnFuN0UxQ1VFWHFqeW1pWXJaSWZlblFZcENwal9yS1ozMjZIaVFCZmhWb3BVTk9uZjJfTGE1dw?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "13d14b83735631708e7dc875",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:43:15+00:00",
+      "last_update": "2026-12-30T07:43:15+00:00",
+      "event": "Pakistan shine at Scottish Junior Open Squash Championship",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "championship",
+        "express",
+        "junior",
+        "open",
+        "pakistan",
+        "scottish",
+        "shine",
+        "squash",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan shine at Scottish Junior Open Squash Championship The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnVLRGVfZTNPZE44d2ZXb3kxQTRBZ2thbENBVWpHbTRxX2lGb1lZeUhxOC1UX2NTSTgyZkxqcG90SUc1VjJpSC1HS3N4dHZTMkcxVmpzX3o0R0t4NU9uSnpzQm5tUk1NZ0hRUHhiVlBYTTBwZ01GSXVkU2NHOWRRQXd3QVZKdS1fNHpvSEJTajA2UGYxdmVYdDN3QdIBowFBVV95cUxPRzVHMDhJUnV5YUVBNWcwNHJaVWh5OEpZTVIweDJ3ekxwUjlvVHBmVnpnMUxoRWl0YUoxNnMxeUFSWXJJTnNDeXhFdUNLRDFLQlpkS3VsRG9ta0c5bDhvV1RDZTItdXhTeHNNaGxuQmx0WmRSZVRId0pWZHRlX1VVRUxDUlVNSC1wM01XdUFFUTJzbnlLS1BMcVhMUFhZQk9uejMw?oc=5",
+          "published_at": "2026-12-30T07:43:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnVLRGVfZTNPZE44d2ZXb3kxQTRBZ2thbENBVWpHbTRxX2lGb1lZeUhxOC1UX2NTSTgyZkxqcG90SUc1VjJpSC1HS3N4dHZTMkcxVmpzX3o0R0t4NU9uSnpzQm5tUk1NZ0hRUHhiVlBYTTBwZ01GSXVkU2NHOWRRQXd3QVZKdS1fNHpvSEJTajA2UGYxdmVYdDN3QdIBowFBVV95cUxPRzVHMDhJUnV5YUVBNWcwNHJaVWh5OEpZTVIweDJ3ekxwUjlvVHBmVnpnMUxoRWl0YUoxNnMxeUFSWXJJTnNDeXhFdUNLRDFLQlpkS3VsRG9ta0c5bDhvV1RDZTItdXhTeHNNaGxuQmx0WmRSZVRId0pWZHRlX1VVRUxDUlVNSC1wM01XdUFFUTJzbnlLS1BMcVhMUFhZQk9uejMw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c7e80e6289b744fea3c92cdf",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:15:58+00:00",
+      "last_update": "2026-12-30T07:15:58+00:00",
+      "event": "Pakistan banks on high alert; internet banking services suspended",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "banking",
+        "banks",
+        "high",
+        "internet",
+        "pakistan",
+        "samaa",
+        "services",
+        "suspended"
+      ],
+      "source_excerpt": "Pakistan banks on high alert; internet banking services suspended samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxLSkNrQXlpTWptdWlqYTBqZGNfRXpoX180bDdkNk4wemlUTkZJWG5LemhCcTgzUU9MdlhPSTFPTWNjdUo1LTRiWXRNY3puQnZBWXpYLXQ2eWtfbklhSkNqZVJoZ3V0QzByd3ZMUDN3eG85WTItUmliQVVzclBuQ0g1b1BOSUJiRnRvNXFrdXlHbExHY0V3WHJFZ2Q?oc=5",
+          "published_at": "2026-12-30T07:15:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxLSkNrQXlpTWptdWlqYTBqZGNfRXpoX180bDdkNk4wemlUTkZJWG5LemhCcTgzUU9MdlhPSTFPTWNjdUo1LTRiWXRNY3puQnZBWXpYLXQ2eWtfbklhSkNqZVJoZ3V0QzByd3ZMUDN3eG85WTItUmliQVVzclBuQ0g1b1BOSUJiRnRvNXFrdXlHbExHY0V3WHJFZ2Q?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7d46da604e8d0d6c94255d8a",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T07:11:40+00:00",
+      "last_update": "2026-12-30T07:11:40+00:00",
+      "event": "Atif Aslam shows off bhangra moves with Quick Style at Lahore Fort",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aslam",
+        "atif",
+        "bhangra",
+        "fort",
+        "lahore",
+        "moves",
+        "off",
+        "quick",
+        "shows",
+        "style",
+        "with"
+      ],
+      "source_excerpt": "Atif Aslam shows off bhangra moves with Quick Style at Lahore Fort",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/atif-aslam-shows-off-bhangra-moves-with-quick-style-at-lahore-fort",
+          "published_at": "2026-12-30T07:11:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/atif-aslam-shows-off-bhangra-moves-with-quick-style-at-lahore-fort",
+        "publisher_url": "https://arynews.tv/atif-aslam-shows-off-bhangra-moves-with-quick-style-at-lahore-fort",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "644269c52430691595e83127",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T09:13:00+00:00",
+      "last_update": "2026-12-30T09:13:00+00:00",
+      "event": "Princess Beatrice fears split after husband's latest major move?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "beatrice",
+        "fears",
+        "geo",
+        "husband",
+        "latest",
+        "major",
+        "move",
+        "news",
+        "princess",
+        "split"
+      ],
+      "source_excerpt": "Princess Beatrice fears split after husband's latest major move? Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXpjQkRhZVc2UnRSMTNSTE0yRk5jOTd4MGJ6ODZfTGRQTHF5V19WQUF5MWtna3M4Q1BITFN1cm02eURQOWMyTU9lTUVCOUVxaHlERmNTdWNzWE53ZUNXa2Q2WURtSlVIa1UzQ2xvd1pTbk1sNU51N3NBcUt0TG1jVjNyTV9WLXVMbjdCZHhXY05na09wY2xkYVA1QQ?oc=5",
+          "published_at": "2026-12-30T09:13:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697026-princess-beatrice-fears-split-after-husbands-latest-major-move",
+          "published_at": "2026-12-30T09:13:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXpjQkRhZVc2UnRSMTNSTE0yRk5jOTd4MGJ6ODZfTGRQTHF5V19WQUF5MWtna3M4Q1BITFN1cm02eURQOWMyTU9lTUVCOUVxaHlERmNTdWNzWE53ZUNXa2Q2WURtSlVIa1UzQ2xvd1pTbk1sNU51N3NBcUt0TG1jVjNyTV9WLXVMbjdCZHhXY05na09wY2xkYVA1QQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6756ab01d107ebe751ff5150",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:48:00+00:00",
+      "last_update": "2026-12-30T08:49:33+00:00",
+      "event": "King Charles reclaims key honour entering 2027 amid abdication prediction",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "2027",
+        "abdication",
+        "amid",
+        "been",
+        "benchmark",
+        "but",
+        "cancer",
+        "charles",
+        "comes",
+        "duty",
+        "entering",
+        "for",
+        "generations",
+        "given",
+        "had",
+        "has",
+        "honour",
+        "key",
+        "king",
+        "may",
+        "next",
+        "onslaught",
+        "prediction",
+        "reclaims",
+        "royals",
+        "set",
+        "the",
+        "treatment",
+        "tumultuous",
+        "undergoing",
+        "when",
+        "year"
+      ],
+      "source_excerpt": "King Charles reclaims key honour entering 2027 amid abdication prediction King Charles may be undergoing cancer treatment, but he has set a benchmark for the next generations of royals when it comes to duty. 2026 had been a tumultuous year for the royals, given the onslaught of the...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697025-king-charles-reclaims-key-honour-entering-2027-amid-abdication-prediction",
+          "published_at": "2026-12-30T08:48:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVk5xNm1La0lhWmU5eUN6S0p1RXFudzQ0dE1aYklyNnBiTGVfVzVXcTJLWUNCMmFveDJOUE0yUVRFNzU0NzlvUDhzVTMtYUx6ZTRDM2ZSemIxNEUxSjIxV2o4cmI2a01remEtYXltOTdOd3dXaTNIOXBLak04YUZtTHN6ajFXWm1PT0N6UEw4Zmw1VGdvU3pYUnFrYUNrNHppWHV5S0JJdjNOZw?oc=5",
+          "published_at": "2026-12-30T08:49:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697025-king-charles-reclaims-key-honour-entering-2027-amid-abdication-prediction",
+        "publisher_url": "https://www.geo.tv/latest/697025-king-charles-reclaims-key-honour-entering-2027-amid-abdication-prediction",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "75c4a838895c368ddf2dc354",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T09:43:25+00:00",
+      "last_update": "2026-12-30T09:43:25+00:00",
+      "event": "Terms of Service",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "service",
+        "terms"
+      ],
+      "source_excerpt": "Terms of Service ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoUDJ4X1lCU1l6aEFpX2p5MWhiT0lmWFdQUXp3T1gtWFVGRGNUaUFNM2Nob1QxTlNzcU9sbUE4al83M0Q4a0pXZVdlQQ?oc=5",
+          "published_at": "2026-12-30T09:43:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoUDJ4X1lCU1l6aEFpX2p5MWhiT0lmWFdQUXp3T1gtWFVGRGNUaUFNM2Nob1QxTlNzcU9sbUE4al83M0Q4a0pXZVdlQQ?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "833816f8d1026ab68257818c",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T10:08:44+00:00",
+      "last_update": "2026-12-30T10:08:44+00:00",
+      "event": "Sahibzada Farhan tops ICC T20 batting rankings",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "batting",
+        "farhan",
+        "icc",
+        "rankings",
+        "sahibzada",
+        "samaa",
+        "t20",
+        "tops"
+      ],
+      "source_excerpt": "Sahibzada Farhan tops ICC T20 batting rankings samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5",
+          "published_at": "2026-12-30T10:08:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c9130eb44b1c3590eab1e64b",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:38:44+00:00",
+      "last_update": "2026-12-30T08:38:44+00:00",
+      "event": "Over 5,700 migrants die trying to reach Spain in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "700",
+        "die",
+        "migrants",
+        "over",
+        "reach",
+        "samaa",
+        "spain",
+        "trying"
+      ],
+      "source_excerpt": "Over 5,700 migrants die trying to reach Spain in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzVESjNaS3lab19BOHdyZW1KbEtMZmtsS3RwMV9JSmpVcVZqZXBCYXpLaGlUcHlNd2U0a25iNHVXX2Y1a2hBaTJDV3c0QXB4N21Gc19EOUEyWEt5cjhHOU0yUG93WkRIVWhtejgzMHBkQjJYSW1MaF9QdXFGcDFpOWhZaTZSWW9WRkhHR1Vn?oc=5",
+          "published_at": "2026-12-30T08:38:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzVESjNaS3lab19BOHdyZW1KbEtMZmtsS3RwMV9JSmpVcVZqZXBCYXpLaGlUcHlNd2U0a25iNHVXX2Y1a2hBaTJDV3c0QXB4N21Gc19EOUEyWEt5cjhHOU0yUG93WkRIVWhtejgzMHBkQjJYSW1MaF9QdXFGcDFpOWhZaTZSWW9WRkhHR1Vn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a7b74079d0d1f8bb8717d454",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:46:11+00:00",
+      "last_update": "2026-12-30T08:46:11+00:00",
+      "event": "SBP assures banking security, orders cyber defences",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assures",
+        "banking",
+        "cyber",
+        "defences",
+        "orders",
+        "samaa",
+        "sbp",
+        "security"
+      ],
+      "source_excerpt": "SBP assures banking security, orders cyber defences samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc3BoVlpJTjBkZVRDR3Rkak1BaWhUSnp6X1E4dDZZS2huZHF1ZmdBaFlVVExoSWJGd1RVY0pEUGVGejRiSzZ2RDBBcXQxTEVKdzY2U3JJOUhrVzc3b1FITEJpakw4emhrN3R2Z183OTIzYkJLX2JQZWlwNXp2cHZiaURfWmhpemJndjBBWFd2aEJlNHFGZ2MxdzRmZVVSVXlJWEE?oc=5",
+          "published_at": "2026-12-30T08:46:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc3BoVlpJTjBkZVRDR3Rkak1BaWhUSnp6X1E4dDZZS2huZHF1ZmdBaFlVVExoSWJGd1RVY0pEUGVGejRiSzZ2RDBBcXQxTEVKdzY2U3JJOUhrVzc3b1FITEJpakw4emhrN3R2Z183OTIzYkJLX2JQZWlwNXp2cHZiaURfWmhpemJndjBBWFd2aEJlNHFGZ2MxdzRmZVVSVXlJWEE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7e931aaff69803846465918b",
+      "remembered_at": "2026-12-30T10:20:40.520888+00:00",
+      "event_date": "2026-12-30T08:56:34+00:00",
+      "last_update": "2026-12-30T08:56:34+00:00",
+      "event": "Bushra Bibi’s latest medical report reveals limited vision in one eye",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bibi",
+        "bushra",
+        "eye",
+        "latest",
+        "limited",
+        "medical",
+        "one",
+        "report",
+        "reveals",
+        "samaa",
+        "vision"
+      ],
+      "source_excerpt": "Bushra Bibi’s latest medical report reveals limited vision in one eye samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkJ1LVYtckxQTTZQV1U3ZTM5THpQbnVXR0hHWWR2LUxkQkNRUHpjV3FXSklwNjlFT0RkRnhoUFNXWlNHYUpOaHRVcU1pWnN0OU5zNDNiZV9HeU12dGpVdUlJcm9GSHIwcjlmaHdMWkkwaTZrTEl6S2JRM3c0SlU3LWFsTTJTWHU1ZmpoOFJwdjAtODRPNTE4ZXZCZXNQRU9YZTlF?oc=5",
+          "published_at": "2026-12-30T08:56:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkJ1LVYtckxQTTZQV1U3ZTM5THpQbnVXR0hHWWR2LUxkQkNRUHpjV3FXSklwNjlFT0RkRnhoUFNXWlNHYUpOaHRVcU1pWnN0OU5zNDNiZV9HeU12dGpVdUlJcm9GSHIwcjlmaHdMWkkwaTZrTEl6S2JRM3c0SlU3LWFsTTJTWHU1ZmpoOFJwdjAtODRPNTE4ZXZCZXNQRU9YZTlF?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-30T02:54:12.168209+00:00"
+  "updated_at": "2026-12-30T10:20:40.520888+00:00"
 }
