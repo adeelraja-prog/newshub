@@ -1,15 +1,15 @@
-# News Hub report - Wed 30 Dec, 10:48 PM PKT
+# News Hub report - Thu 31 Dec, 03:59 AM PKT
 
 ## Collection
-- New items this run: 177 | items in rolling pool: 207
-- Unique story clusters: 173 (duplicates merged: 34)
-- Clusters dropped as already published/queued: 3; unchanged since last analysis: 4
-- Items per outlet: Geo News 25, Al Jazeera 13, ARY News 11, Pakistan Today 11, ProPakistani 10, TechJuice 10, Dawn 8, Jang Urdu 8, The Express Tribune 6, TechCrunch 5, BBC World 5, samaa tv 4
+- New items this run: 100 | items in rolling pool: 261
+- Unique story clusters: 223 (duplicates merged: 38)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 3
+- Items per outlet: The Express Tribune 24, Geo News 14, Pakistan Today 14, Al Jazeera 10, Jang Urdu 5, Anadolu Ajansı 3, samaa tv 2, ARY News 2, Engadget 2, Ars Technica 2, GSMArena 2, BBC World 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja Shorts: PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DIGITAL FUTURE? | https://www.youtube.com/watch?v=cdgCXmCe3x8
+- Adeel Raja: WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & PAKISTAN’S NEXT BATTLE! | https://www.youtube.com/watch?v=7nYDQaXq2PI
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Medical board declares Bushra Bibi fit, notes chronic eye complications  [NORMAL]
-- Poster: میڈیکل بورڈ نے بشریٰ بی بی کو فٹ قرار دیدیا، آنکھوں کا عارضہ ظاہر / Medical board declares Bushra Bibi fit, notes eye issues | category politics
-- Alternative headline: Bushra Bibi facing chronic eye issues, overall fitness confirmed by medical board
+### US intelligence sees no sign of Cuba's government collapsing under Trump's pressure  [NORMAL]
+- Poster: امریکی دباؤ کے باوجود کیوبا کی حکومت گرنے کے کوئی آثار نہیں / No sign of Cuba government collapse under US pressure | category us_politics
+- Alternative headline: Cuba believes it can outlast Washington's campaign despite US strikes
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up
-- Supporting coverage: Dawn Pakistan, Pakistan Today
-- Keywords: Bushra Bibi, medical board, Islamabad High Court, Imran Khan, eye issues, health report | hashtags: #BushraBibi #ImranKhan #IslamabadHighCourt #Pakistan #MedicalBoard
-- Scheduled: Wed 30 Dec, 10:48 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697127-us-intelligence-sees-no-sign-of-cubas-government-collapsing-under-trumps-pressure-report | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697127-us-intelligence-sees-no-sign-of-cubas-government-collapsing-under-trumps-pressure-report
+- Supporting coverage: Geo News
+- Keywords: Cuba government collapse, US intelligence, Donald Trump, Marco Rubio, Havana strikes, Cuba pressure | hashtags: #Cuba #USPolitics #DonaldTrump #Intelligence #Havana
+- Scheduled: Thu 31 Dec, 03:59 AM PKT
 - Caption:
 ```
-A high-powered medical board has declared Bushra Bibi medically fit while noting chronic eye complications.
+US intelligence agencies report no indication that Cuba's government is nearing collapse despite over a year of intense economic and military pressure.
 
-A high-powered medical board constituted to evaluate the health of Bushra Bibi has declared her medically fit apart from having chronic ocular complications. The report regarding the December 16 examination was submitted to the Islamabad High Court, noting she was comfortable and free of pain.
+US intelligence agencies report no sign that Cuba’s government is close to collapse after more than a year of economic and military pressure from President Donald Trump. Sources indicate that recent US strikes on a Havana naval facility are unlikely to prompt a change in government.
 
-بشریٰ بی بی کی صحت کا جائزہ لینے کے لیے تشکیل دیے گئے ہائی پاورڈ میڈیکل بورڈ نے انہیں آنکھوں کے دائمی عارضے کے علاوہ طبی طور پر فٹ قرار دے دیا۔ 16 دسمبر کے معائنے سے متعلق رپورٹ اسلام آباد ہائی کورٹ میں جمع کرائی گئی۔
+امریکی انٹیلی جنس ایجنسیوں کا کہنا ہے کہ صدر ڈونلڈ ٹرمپ کے ایک سال سے زائد عرصے کے معاشی اور فوجی دباؤ کے باوجود کیوبا کی حکومت کے خاتمے کے کوئی آثار نظر نہیں آتے۔ ذرائع کے مطابق ہوانا میں امریکی فضائی حملوں سے بھی حکومت کی تبدیلی کا امکان کم ہے۔
 
-First reported by Dawn Pakistan
+According to a CNN report cited by Geo News
 
-#BushraBibi #ImranKhan #IslamabadHighCourt #Pakistan #MedicalBoard
+#Cuba #USPolitics #DonaldTrump #Intelligence #Havana
 ```
 
-### Snapchat owner agrees to pay up to $500m in US child safety settlement  [NORMAL]
-- Poster: اسنیپ چیت کا بچوں کے تحفظ کے مقدمے میں 500 ملین ڈالر دینے پر اتفاق / Snap to pay up to $500m in US teen safety settlement | category tech
-- Alternative headline: Snap to pay up to $500m, overhaul platform in US teen safety harm settlement
+### Pakistani banks strengthen cybersecurity following emerging hacking threats  [NORMAL]
+- Poster: سائبر خطرات کے پیش نظر پاکستانی بینکوں کی سکیورٹی سخت / Pakistani banks strengthen cybersecurity amid threats | category tech
+- Alternative headline: Cybersecurity task force holds inaugural meeting to address global threats
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697098-snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697098-snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement
-- Supporting coverage: BBC Technology, Geo News
-- Keywords: Snap, Snapchat, settlement, US states, child safety, social media | hashtags: #Snapchat #Snap #ChildSafety #TechNews #USStates
-- Scheduled: Wed 30 Dec, 10:58 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFA4RHROVk80LVpXbmdFaVNaa2JkX0hqTmVlSU1tRHZJdHRQOENzSEVlTnJGbEswZ1VQeFFBWlVFT3NWX0JRZ3M1S2tLanRWVjg4UTY2cXdKVEx6MU9JX0FERnRtVE5xM053WXk5YTZKNWNCNENXNTl5dWhnUdIBgwFBVV95cUxPdFplODg2Qk9Ycm5OVTB4SnlzZGM4cUo2M2xPOFRvQXlxekhCQ2VHZFFHb3JWTEJuNEd2VE45cnQtNl9GVFd4cDFDX3dOY2NDRVBQT2FtZ29sZUMxVVRHcm5uV2EwdE91ZnlhSVoya1VQRlJrdTJ0cWFpYjFXV2RxY0dQSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFA4RHROVk80LVpXbmdFaVNaa2JkX0hqTmVlSU1tRHZJdHRQOENzSEVlTnJGbEswZ1VQeFFBWlVFT3NWX0JRZ3M1S2tLanRWVjg4UTY2cXdKVEx6MU9JX0FERnRtVE5xM053WXk5YTZKNWNCNENXNTl5dWhnUdIBgwFBVV95cUxPdFplODg2Qk9Ycm5OVTB4SnlzZGM4cUo2M2xPOFRvQXlxekhCQ2VHZFFHb3JWTEJuNEd2VE45cnQtNl9GVFd4cDFDX3dOY2NDRVBQT2FtZ29sZUMxVVRHcm5uV2EwdE91ZnlhSVoya1VQRlJrdTJ0cWFpYjFXV2RxY0dQSQ?oc=5
+- Supporting coverage: TechJuice, TechJuice, The Express Tribune
+- Keywords: cybersecurity, Pakistani banks, cyber threats, task force, hacking, national response | hashtags: #CyberSecurity #Pakistan #Banking #TechNews #Hacking
+- Scheduled: Thu 31 Dec, 04:09 AM PKT
 - Caption:
 ```
-Snap will pay up to $500 million to settle claims by US states that its platform harmed children.
+A newly formed cybersecurity task force has held its inaugural meeting to bolster Pakistan's national response to global cyber threats and protect banking systems.
 
-Snap will pay up to $500 million to settle claims by a majority of US states that the Snapchat operator designed its platform to addict children and misled the public about safety. Snap also agreed to a broader overhaul of its platform for users aged 13 to 17 over the next 10 years.
+Pakistani banks are actively strengthening their cybersecurity measures following recent hacking threats. A dedicated cybersecurity task force has held its inaugural meeting to establish a robust national response mechanism against evolving global cyber challenges.
 
-اسنیپ امریکی ریاستوں کے اس دعوے کو طے کرنے کے لیے 50- ملین ڈالر تک ادا کرے گا کہ اس کے پلیٹ فارم نے بچوں کو نقصان پہنچایا۔ اسنیپ نے اگلے 10 سالوں میں 13 سے 17 سال کی عمر کے صارفین کے لیے اپنے پلیٹ فارم میں بڑی تبدیلی پر بھی اتفاق کیا ہے۔
-
-First reported by Geo News
-
-#Snapchat #Snap #ChildSafety #TechNews #USStates
-```
-
-### Sahibzada Farhan tops ICC T20 batting rankings  [NORMAL]
-- Poster: صاحبزادہ فرحان آئی سی سی ٹی ٹوئنٹی رینکنگ میں سرفہرست آ گئے / Sahibzada Farhan tops ICC T20 batting rankings | category sports
-- Alternative headline: Farhan tops global T20I rankings after stellar performances
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJIWVhjS05PWHRyQ053MldsSTZEdkg4UXJ4TTMtZW9EekdUWDhvMnRIUkYzaXdCVnlQcG9Ha0pGSEdXalc3OEJHcnNGY0JVR0NpcHBMQjVCWEM2RklIRmg0bElwdnBHTW93X0xaMG1YQWQ2X2prLVpGUkdOLVZKZ0dWdEhfZ04wNFhzTHNWX2pWekE?oc=5
-- Supporting coverage: samaa tv, The Express Tribune
-- Keywords: Sahibzada Farhan, ICC rankings, T20 batting, Pakistan cricket, sports | hashtags: #SahibzadaFarhan #ICCRankings #T20Cricket #PakistanCricket #Sports
-- Scheduled: Wed 30 Dec, 11:08 PM PKT
-- Caption:
-```
-Pakistani batsman Sahibzada Farhan has claimed the top spot in the ICC T20 batting rankings.
-
-Sahibzada Farhan has claimed the number one position in the ICC T20 batting rankings, marking a significant milestone in his international cricket career and reflecting his strong recent form in the format.
-
-صاحبزادہ فرحان نے آئی سی سی ٹی ٹوئنٹی بیٹنگ رینکنگ میں پہلی پوزیشن حاصل کر لی ہے، جو ان کے بین الاقوامی کرکٹ کیریئر میں ایک اہم سنگ میل ہے۔
-
-First reported by samaa tv
-
-#SahibzadaFarhan #ICCRankings #T20Cricket #PakistanCricket #Sports
-```
-
-### Pakistan win four Scottish squash titles  [NORMAL]
-- Poster: پاکستان نے اسکاٹش اسکواش چیمپئن شپ میں چار ٹائٹل جیت لیے / Pakistan win four Scottish squash titles | category sports
-- Alternative headline: Pakistani players secure four titles at Scottish squash championship
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2VNWjVUTG1YcTBiek9fcUxscTVMR2VWNXEyNnFqWkhtT1NpTFpYWU1nSDJ0M2FFRGhjLU5YWTlMR010QkxjaDM4amtmZW1TRFdaeW50V2oxalY1UjRuMWFHaGFMUXExT083VVM1ZUprVjJlLU82TDhxbC1FME8zUHI1VdIBiwFBVV95cUxNRmV0SGxwbS1CVlJWRmZVQUpVRzNmazNnMzEzSzFjVWJxUTQ3VWlUZVoxVjVUMEVLSmhFUVlhS2ZqMklienVyY2VqcDNuSEN1N1pNY1JlUkhUVHZqcm9TbEpZVWR4QUdyUmJUVXRDNmJ4elNSUGFXOEpKSVN6NVlLV1NGLTZIcGoxb0Q0?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2VNWjVUTG1YcTBiek9fcUxscTVMR2VWNXEyNnFqWkhtT1NpTFpYWU1nSDJ0M2FFRGhjLU5YWTlMR010QkxjaDM4amtmZW1TRFdaeW50V2oxalY1UjRuMWFHaGFMUXExT083VVM1ZUprVjJlLU82TDhxbC1FME8zUHI1VdIBiwFBVV95cUxNRmV0SGxwbS1CVlJWRmZVQUpVRzNmazNnMzEzSzFjVWJxUTQ3VWlUZVoxVjVUMEVLSmhFUVlhS2ZqMklienVyY2VqcDNuSEN1N1pNY1JlUkhUVHZqcm9TbEpZVWR4QUdyUmJUVXRDNmJ4elNSUGFXOEpKSVN6NVlLV1NGLTZIcGoxb0Q0?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan squash, Scottish squash titles, sports, championship, squash | hashtags: #PakistanSquash #ScottishOpen #Sports #Squash #Pakistan
-- Scheduled: Wed 30 Dec, 11:18 PM PKT
-- Caption:
-```
-Pakistan has delivered an impressive performance by winning four titles at the Scottish squash championship.
-
-Pakistan's squash players showcased exceptional talent by securing four titles at the Scottish squash championship, bringing pride and global recognition to the country's sports fraternity.
-
-پاکستان کے اسکواش کھلاڑیوں نے اسکاٹش اسکواش چیمپئن شپ میں چار ٹائٹل جیت کر شاندار کارکردگی کا مظاہرہ کیا ہے۔
+حالیہ ہیکنگ کے خطرات کے بعد پاکستانی بینکوں نے اپنی سائبر سکیورٹی کو مزید سخت کرنا شروع کر دیا ہے۔ سائبر سکیورٹی ٹاسک فورس نے عالمی سائبر خطرات سے نمٹنے کے لیے اپنے پہلے اجلاس کا انعقاد کیا ہے۔
 
 First reported by The Express Tribune
 
-#PakistanSquash #ScottishOpen #Sports #Squash #Pakistan
+#CyberSecurity #Pakistan #Banking #TechNews #Hacking
 ```
 
-### Proposed Islamabad administrative unit to devolve powers to assembly head  [NORMAL]
-- Poster: اسلام آباد کے مجوزہ انتظامی یونٹ میں اختیارات اسمبلی سربراہ کو منتقل ہوں گے / Islamabad administrative unit to devolve powers to assembly head | category politics
-- Alternative headline: Tariq Fazal outlines powers for head of proposed Islamabad assembly
+### Daily editorial cartoon highlights key national issues on December 31  [NORMAL]
+- Poster: روزنامہ ایکسپریس ٹریبیون کا کارٹون: ۳۱ دسمبر ۲۰۲۶ / Daily cartoon highlights national issues | category other
+- Alternative headline: Islamabad news highlights featured in daily epaper cartoon
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal
-- Supporting coverage: Dawn Pakistan
-- Keywords: Islamabad administrative unit, Tariq Fazal Chaudhry, legislative assembly, public services, Parliamentary Affairs | hashtags: #Islamabad #TariqFazalChaudhry #PakistanPolitics #AdministrativeUnit #PMLN
-- Scheduled: Wed 30 Dec, 11:28 PM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTE56d0kyWDRpMHFrRmtzU1p1NHFUTnBrazA4MlNFQ1o2RUNHZ05BNWZicXdTcGE2X3VHNEd6S21icjRiRjJtekJMNDhCU25kZThXYlhzZERFdUJ3VG0xZ0g2OA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTE56d0kyWDRpMHFrRmtzU1p1NHFUTnBrazA4MlNFQ1o2RUNHZ05BNWZicXdTcGE2X3VHNEd6S21icjRiRjJtekJMNDhCU25kZThXYlhzZERFdUJ3VG0xZ0g2OA?oc=5
+- Supporting coverage: Pakistan Today, The Express Tribune, The Express Tribune
+- Keywords: editorial cartoon, epaper, Islamabad news, daily cartoon, Express Tribune, Pakistan Today | hashtags: #Cartoon #Editorial #PakistanNews #Epaper #DailyUpdate
+- Scheduled: Thu 31 Dec, 04:19 AM PKT
 - Caption:
 ```
-Parliamentary Affairs Minister Tariq Fazal Chaudhry said the proposed Islamabad administrative unit will devolve powers to its assembly head.
+The Express Tribune and Pakistan Today feature their daily editorial cartoons capturing political and social highlights on December 31, 2026.
 
-Parliamentary Affairs Minister Tariq Fazal Chaudhry announced that the proposed Islamabad administrative unit will feature its own legislative assembly, devolving powers to its head to manage public services and improve institutional coordination across the federal capital.
+The Express Tribune and Pakistan Today published their daily editorial cartoons for December 31, 2026, offering satirical commentary on current national highlights and political developments as the year comes to a close.
 
-پارلیمانی امور کے وزیر طارق فضل چوہدری نے کہا ہے کہ اسلام آباد کے مجوزہ انتظامی یونٹ کی اپنی قانون ساز اسمبلی ہوگی، جس کے سربراہ کو عوامی خدمات کے انتظام کے لیے اختیارات منتقل کیے جائیں گے۔
+دی ایکسپریس ٹریبیون اور پاکستان ٹوڈے نے ۳۱ دسمبر ۲۰۲۶ کے لیے اپنا روزانہ کا ادارتی کارٹون شائع کیا ہے، جس میں سال کے اختتام پر ملکی سیاسی اور سماجی صورتحال پر طنزیہ تبصرہ کیا گیا ہے۔
 
-First reported by Dawn Pakistan
+First reported by The Express Tribune
 
-#Islamabad #TariqFazalChaudhry #PakistanPolitics #AdministrativeUnit #PMLN
+#Cartoon #Editorial #PakistanNews #Epaper #DailyUpdate
 ```
 
-### Pakistan secures $468 million in ADB loans for water and agriculture  [NORMAL]
-- Poster: پاکستان نے اے ڈی بی سے زراعت اور سیلاب سے بچاؤ کے لیے 468 ملین ڈالر قرض لے لیا / Pakistan secures $468 million in ADB loans | category economy
-- Alternative headline: ADB inks $468 million loan agreements with Pakistan for Punjab and KP
+### Pakistan security forces eliminate 4,813 militants in over 77,000 operations during 2026  [NORMAL]
+- Poster: ۲۰۲۶ میں سکیورٹی فورسز کے آپریشنز، ۴۸۱۳ عسکریت پسند ہلاک / 4813 militants killed in security operations during 2026 | category security
+- Alternative headline: Counter-terrorism operations in 2026 mark 85 percent increase in militant casualties
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-secures-468-million-in-adb-loans | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-secures-468-million-in-adb-loans
-- Supporting coverage: ARY News
-- Keywords: ADB loans, Pakistan economy, Asian Development Bank, Punjab, Khyber Pakhtunkhwa, agriculture | hashtags: #Pakistan #ADB #Economy #Agriculture #FloodProtection
-- Scheduled: Wed 30 Dec, 11:38 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/pakistans-security-forces-eliminated-4813-militants-in-operations-in-2026 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pakistans-security-forces-eliminated-4813-militants-in-operations-in-2026
+- Supporting coverage: ARY News, Pakistan Today
+- Keywords: militants killed, security forces, counter-terrorism, Pakistan operations, 2026 casualties, intelligence-based operations | hashtags: #PakistanArmy #CounterTerrorism #SecurityForces #Pakistan #2026
+- Scheduled: Thu 31 Dec, 04:29 AM PKT
 - Caption:
 ```
-Pakistan has signed two loan agreements totaling $468 million with the Asian Development Bank.
+Pakistan's security forces killed 4,813 militants across 77,610 counter-terrorism operations in 2026, marking a record single-year increase driven by improved intelligence.
 
-Pakistan has signed two concessional financing loan agreements amounting to $468 million with the Asian Development Bank to improve flood protection, irrigation infrastructure, and agricultural resilience in Punjab and Khyber Pakhtunkhwa.
+The government of Pakistan announced that security forces eliminated 4,813 militants in 77,610 counter-terrorism operations across the country throughout 2026. Officials attributed the 85 percent increase in casualties to better intelligence gathering, technological integration, and targeted cross-border strikes.
 
-پاکستان نے پنجاب اور خیبر پختونخوا میں سیلاب سے بچاؤ، آبپاشی کے بنیادی ڈھانچے اور زراعت کو بہتر بنانے کے لیے ایشیائی ترقیاتی بینک کے ساتھ 468 ملین ڈالر کے دو قرض معاہدوں پر دستخط کیے ہیں۔
+حکومتِ پاکستان کے مطابق سال ۲۰۲۶ء میں ملک بھر میں ۷۷,۶۱۰ انسدادِ دہشت گردی کے آپریشنز کے دوران ۴,۸۱۳ عسکریت پسندوں کو ہلاک کیا گیا۔ حکام کا کہنا ہے کہ بہتر انٹیلی جنس اور ٹیکنالوجی کے استعمال کی وجہ سے ہلاکتوں میں ۸۵ فیصد اضافہ ریکارڈ کیا گیا۔
 
 First reported by ARY News
 
-#Pakistan #ADB #Economy #Agriculture #FloodProtection
+#PakistanArmy #CounterTerrorism #SecurityForces #Pakistan #2026
 ```
 
-- Indian outlets blocked this run: 10 items
+### The Express Tribune explores diplomatic discourse surrounding Pakistan and BRICS  [NORMAL]
+- Poster: پاکستان اور برکس کے تعلقات پر اہم سفارتی بحث جاری / Pakistan and BRICS diplomatic engagement discussed | category politics
+- Alternative headline: Pakistan's diplomatic engagement with BRICS analyzed in recent report
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zM1hnVXNyUF9MVHpjYU5seW5MRFZKeEkweUFIamgxMnpWdUxMdE00SWlXRG5PX0t1aXhkVUk4aU83bkU4WGdQbnc3Rm85V3kxYmlRSUswbXgzQ1hiUUZ6QmVzdVdXd9IBbkFVX3lxTFBiR2FQX0YxSTBFVGVDaGFHXzJpc1l4bzgwUXRENWZlRW8xeE1BTi1SRkVLUG9KNjFPbEhXclo0SVVJcFVhcDBhYWtvTFYtVmw4Qk1MXzV5MWpYakZzMXYwem9DbWZTSmxhUEZCRFlB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zM1hnVXNyUF9MVHpjYU5seW5MRFZKeEkweUFIamgxMnpWdUxMdE00SWlXRG5PX0t1aXhkVUk4aU83bkU4WGdQbnc3Rm85V3kxYmlRSUswbXgzQ1hiUUZ6QmVzdVdXd9IBbkFVX3lxTFBiR2FQX0YxSTBFVGVDaGFHXzJpc1l4bzgwUXRENWZlRW8xeE1BTi1SRkVLUG9KNjFPbEhXclo0SVVJcFVhcDBhYWtvTFYtVmw4Qk1MXzV5MWpYakZzMXYwem9DbWZTSmxhUEZCRFlB?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Pakistan and BRICS, BRICS bloc, diplomatic engagement, foreign policy, economic cooperation, Express Tribune | hashtags: #Pakistan #BRICS #ForeignPolicy #Diplomacy #Economy
+- Scheduled: Thu 31 Dec, 04:39 AM PKT
+- Caption:
+```
+Recent reports examine Pakistan's evolving diplomatic stance and potential engagement with the BRICS economic bloc.
+
+Recent media reports examine Pakistan's diplomatic position regarding the BRICS bloc, exploring potential avenues for economic cooperation and international alignment in a changing geopolitical landscape.
+
+حالیہ میڈیا رپورٹس میں برکس بلاک کے حوالے سے پاکستان کے سفارتی مؤقف اور اقتصادی تعاون کے امکانات کا جائزہ لیا گیا ہے۔
+
+First reported by The Express Tribune
+
+#Pakistan #BRICS #ForeignPolicy #Diplomacy #Economy
+```
+
+### Pakistan and Iran explore bilateral water resource collaboration opportunities  [NORMAL]
+- Poster: پاکستان اور ایران کا پانی کے شعبے میں تعاون بڑھانے پر غور / Pakistan and Iran seek water collaboration | category other
+- Alternative headline: Neighboring nations discuss cooperative measures for water management
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjZodGloNWVWZENuYk8wLUNUdlhVb0dtUU9xSEZBYjJQMjFELXVaZEp1N2lKdHJzbHE1ZXVHQk9IZFV4anJ6aUlfaF9YSDdOY2s3MUY3VllnRHlsbXp6QUpUMHBIckJSNnpDOUJYWjZLOWFoWWRUSWsyWGw4VWJyWNIBiAFBVV95cUxPVkFGSUI2YXBFMnJYV0N1Y1piODJucUJxaVhZblBtUVF3Qy15eGxQLVdiNzhJRVEzb25BLXBDY1pOdWh4S1hOczY5ZGluM1FBV29vWlVSVFNpNTZSeTlqdlMtcGVXNlR1QUJ5b0ppZDVuVEFqNHJxZ2I2Wnp1Um1KSjNCT0VnWEti?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjZodGloNWVWZENuYk8wLUNUdlhVb0dtUU9xSEZBYjJQMjFELXVaZEp1N2lKdHJzbHE1ZXVHQk9IZFV4anJ6aUlfaF9YSDdOY2s3MUY3VllnRHlsbXp6QUpUMHBIckJSNnpDOUJYWjZLOWFoWWRUSWsyWGw4VWJyWNIBiAFBVV95cUxPVkFGSUI2YXBFMnJYV0N1Y1piODJucUJxaVhZblBtUVF3Qy15eGxQLVdiNzhJRVEzb25BLXBDY1pOdWh4S1hOczY5ZGluM1FBV29vWlVSVFNpNTZSeTlqdlMtcGVXNlR1QUJ5b0ppZDVuVEFqNHJxZ2I2Wnp1Um1KSjNCT0VnWEti?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: water collaboration, Pakistan and Iran, water resources, bilateral cooperation, neighboring nations, Express Tribune | hashtags: #Pakistan #Iran #WaterResources #BilateralRelations #Environment
+- Scheduled: Thu 31 Dec, 04:49 AM PKT
+- Caption:
+```
+Pakistan and Iran have engaged in discussions to explore bilateral cooperation in water resource management and related sectors.
+
+Pakistan and Iran are actively seeking enhanced collaboration in water resource management, discussing potential bilateral frameworks to address shared environmental and developmental challenges between the neighboring countries.
+
+پاکستان اور ایران نے پانی کے وسائل کے انتظام میں تعاون کو بڑھانے کے لیے بات چیت کی ہے تاکہ دونوں ہمسایہ ممالک کے درمیان مشترکہ ماحولیاتی چیلنجز سے نمٹا جا سکے۔
+
+First reported by The Express Tribune
+
+#Pakistan #Iran #WaterResources #BilateralRelations #Environment
+```
+
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -362,27 +362,41 @@ First reported by ARY News
 - [published] promo | [YouTube] IMRAN KHAN IS THE KINGMAKER! ZARDARI, MQM & MARYAM NAWAZ THE | Mon 28 Dec, 10:59 PM PKT
 - [published] promo | [YouTube] NEW PROVINCES IN PAKISTAN: THE REAL AGENDA BEHIND THE POLITI | Mon 28 Dec, 10:59 PM PKT
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
-- [queued] promo | [YouTube] FEDERAL MINISTER IS ABOUT TO BE FIRED? POWERFULFIGURE UNHAPP | Wed 30 Dec, 03:27 AM PKT
-- [queued] promo | [YouTube] IMRAN KHAN BAT WORTH RS180 MILLION? SHEHBAZ SHARIF RS250 BIL | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
 - [queued] promo | [YouTube] BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGR | Wed 30 Dec, 03:20 PM PKT
 - [published] normal | PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC f | Wed 30 Dec, 03:20 PM PKT
 - [queued] promo | [YouTube] PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DI | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
-- [queued] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
+- [published] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
 - [queued] normal | Sahibzada Farhan tops ICC T20 batting rankings | Wed 30 Dec, 11:08 PM PKT
 - [queued] normal | Pakistan win four Scottish squash titles | Wed 30 Dec, 11:18 PM PKT
 - [queued] normal | Proposed Islamabad administrative unit to devolve powers to assembly h | Wed 30 Dec, 11:28 PM PKT
 - [queued] normal | Pakistan secures $468 million in ADB loans for water and agriculture | Wed 30 Dec, 11:38 PM PKT
+- [queued] promo | [YouTube] WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & P | Thu 31 Dec, 03:59 AM PKT
+- [queued] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
+- [queued] normal | Pakistani banks strengthen cybersecurity following emerging hacking th | Thu 31 Dec, 04:09 AM PKT
+- [queued] normal | Daily editorial cartoon highlights key national issues on December 31 | Thu 31 Dec, 04:19 AM PKT
+- [queued] normal | Pakistan security forces eliminate 4,813 militants in over 77,000 oper | Thu 31 Dec, 04:29 AM PKT
+- [queued] normal | The Express Tribune explores diplomatic discourse surrounding Pakistan | Thu 31 Dec, 04:39 AM PKT
+- [queued] normal | Pakistan and Iran explore bilateral water resource collaboration oppor | Thu 31 Dec, 04:49 AM PKT
 
 ## Publishing this run
-- Published 'Medical board declares Bushra Bibi fit, notes chronic eye complications'.
+- Published 'Snapchat owner agrees to pay up to $500m in US child safety settlement'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 7368 | output tokens: 3596
+- Calls: 6 | prompt tokens: 6878 | output tokens: 3530
 - Errors: 4
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
