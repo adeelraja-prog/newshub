@@ -349823,7 +349823,1468 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb0f85c76ceb52af5645e14f",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T15:58:06+00:00",
+      "last_update": "2026-12-31T17:08:37+00:00",
+      "event": "18 security personnel martyred; 23 militants killed in Noshki operation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "killed",
+        "martyred",
+        "militants",
+        "noshki",
+        "operation",
+        "personnel",
+        "samaa",
+        "security"
+      ],
+      "source_excerpt": "18 security personnel martyred; 23 militants killed in Noshki operation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h2OVp0dEozcDBpV2NEMU9jZEVpdnV3eVMzZThVZHpkSzlTSXJqLUNON3Bxbm52OFV5c21KOU9faGQwMmVzbkJhTW1MV2pQWTRIcGFISjR2eXdEUFJ6Szc1S2FzaGdGd2xIYmppaTJIRmVjZzFJRFRnY0tudzR5cGdoV2dKZW1aWHZHNFVHZ3E1elRuQUNYdEVLX3ZxRXUtSEtOOXJQRVlaMFdrSGp6cC1ramNwZnM?oc=5",
+          "published_at": "2026-12-31T15:58:06+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697217-18-soldiers-martyred-23-terrorists-killed-in-balochistans-noshki-ispr",
+          "published_at": "2026-12-31T16:04:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmZQSGJKcHp4WEM0b29qWlRjTFhLdVFpQlE4akpoVlBjZllfeTdEanFUbHFIODZUVVZNMnlfZUozTDBuRUdfTkJ1ZkNabzcwcl9OM0RXOTRMVTFNVEZlNmtMeGRmMUZPeDEtTmpBQmhfRlRwa0RyeDkxZmx0NEotWVdJVjRLZEdpMlpCYXFGZ0Z0WE9WbE8ySkJIeHdBbjBXdGRjSQ?oc=5",
+          "published_at": "2026-12-31T16:04:00+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2xwQU9zT2lGcUNYQlF6aFFzdnRzSXU3MzhRR3lidkJieVBPTUtBQTdBbXZraDZSTnlzVWtMOU1ycF9fX0dJTmgtS0pYa0lBVlZoTUNjRlNVZmNuakViWjlVT0RUWTRJNkFJb3pORkFla1AyRGxmRlNPNXJyWllwNjVRT094M1hvenA5NkxmdlhYSWxseWpCSTVfNjY3R1R5U1ctN2lHZFd0akY1Q0E?oc=5",
+          "published_at": "2026-12-31T16:04:13+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+          "published_at": "2026-12-31T17:08:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h2OVp0dEozcDBpV2NEMU9jZEVpdnV3eVMzZThVZHpkSzlTSXJqLUNON3Bxbm52OFV5c21KOU9faGQwMmVzbkJhTW1MV2pQWTRIcGFISjR2eXdEUFJ6Szc1S2FzaGdGd2xIYmppaTJIRmVjZzFJRFRnY0tudzR5cGdoV2dKZW1aWHZHNFVHZ3E1elRuQUNYdEVLX3ZxRXUtSEtOOXJQRVlaMFdrSGp6cC1ramNwZnM?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "de47ace27400031bc1d902cc",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T15:51:53+00:00",
+      "last_update": "2026-12-31T15:55:58+00:00",
+      "event": "US seizes $475m in Iranian cryptocurrency: Centcom",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "475m",
+        "centcom",
+        "cryptocurrency",
+        "dawn",
+        "iranian",
+        "seizes"
+      ],
+      "source_excerpt": "US seizes $475m in Iranian cryptocurrency: Centcom Dawn",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaC1WemZIcHNCcjZpa2R3ZklQcFJDZGsyVTVXZ1d0TmVHZVJrY1ktWmxnTXVpYWJtZ09WRmRPUUtHV002UnNnNzFRbUd2TlFxWDhDVklnMjVTa002Ym1zVFNJSGZjS2lxOW5UYXRjNURaUjNsbENDeklidmVsVGE2TWxsUWRSV0M0emhEM1pCNmN1YUlUVEJTS2h5Nm9Vb20tWlM4MDU3TmdKX19HMXRLWUoxWEw3dkpHeXQyUUNORGhqcVZt?oc=5",
+          "published_at": "2026-12-31T15:51:53+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVBqWFVOVHNlZWppTFN2VTNsQmt4UHVQaF9CZEM3aGFuWVc2c2NneU5vV05LU3k2bElEQ0JuSkY4Qnd3c1FkN2k4aUZmQWFLaHNrTUpKcU5PUXM5RnYwQVNZLXBtcWM3UmxmWHpXbjJsWUZBSnBvNm9qTXBtYnpoQldRNWtFSlRMVnc?oc=5",
+          "published_at": "2026-12-31T15:55:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVBqWFVOVHNlZWppTFN2VTNsQmt4UHVQaF9CZEM3aGFuWVc2c2NneU5vV05LU3k2bElEQ0JuSkY4Qnd3c1FkN2k4aUZmQWFLaHNrTUpKcU5PUXM5RnYwQVNZLXBtcWM3UmxmWHpXbjJsWUZBSnBvNm9qTXBtYnpoQldRNWtFSlRMVnc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "bebf20933bb496ea127b418b",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:22:30+00:00",
+      "last_update": "2026-12-31T18:22:30+00:00",
+      "event": "Pakistan exhibition opens in Iran's Kashan to highlight historic ties",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exhibition",
+        "highlight",
+        "historic",
+        "iran",
+        "kashan",
+        "opens",
+        "pakistan",
+        "samaa",
+        "ties"
+      ],
+      "source_excerpt": "Pakistan exhibition opens in Iran's Kashan to highlight historic ties samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVWbWpqTHhQX3ByX1BDOUxGMG9kaG5hdFNyaDlWcjVGMEc3NHhRMGlFektweWZ2SnNMZkhST2pzaDFKVkdYNWVKWEpMbmxBYld1aEVsMjlsd2hBSlJfVjdXZVk2eF9wbk1TdnB4NHZ2a1BTdmx0cTl2NnNBZElaYU9ST1dxelNfcWRYSmNRRG4xUW5NUndtQjhzMnVKYS1PaG9XYXRFQkZDQlNhdWh5eGlIcDdOQQ?oc=5",
+          "published_at": "2026-12-31T18:22:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVWbWpqTHhQX3ByX1BDOUxGMG9kaG5hdFNyaDlWcjVGMEc3NHhRMGlFektweWZ2SnNMZkhST2pzaDFKVkdYNWVKWEpMbmxBYld1aEVsMjlsd2hBSlJfVjdXZVk2eF9wbk1TdnB4NHZ2a1BTdmx0cTl2NnNBZElaYU9ST1dxelNfcWRYSmNRRG4xUW5NUndtQjhzMnVKYS1PaG9XYXRFQkZDQlNhdWh5eGlIcDdOQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0aa2c6769eb65df88c4e963e",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:36:28+00:00",
+      "last_update": "2026-12-31T18:36:28+00:00",
+      "event": "Pakistan has sufficient fertilizer stocks, says Rana Tanveer Hussain",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fertilizer",
+        "has",
+        "hussain",
+        "pakistan",
+        "rana",
+        "says",
+        "stocks",
+        "sufficient",
+        "tanveer"
+      ],
+      "source_excerpt": "Pakistan has sufficient fertilizer stocks, says Rana Tanveer Hussain",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-has-sufficient-fertilizer-stocks-says-rana-tanveer-hussain",
+          "published_at": "2026-12-31T18:36:28+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-has-sufficient-fertilizer-stocks-says-rana-tanveer-hussain",
+        "publisher_url": "https://arynews.tv/pakistan-has-sufficient-fertilizer-stocks-says-rana-tanveer-hussain",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8299d45f869810bec885e8d3",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:39:47+00:00",
+      "last_update": "2026-12-31T16:39:47+00:00",
+      "event": "PM Shehbaz announces Rs50b education fund for talented students in next budget",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announces",
+        "budget",
+        "education",
+        "express",
+        "for",
+        "fund",
+        "next",
+        "rs50b",
+        "shehbaz",
+        "students",
+        "talented",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM Shehbaz announces Rs50b education fund for talented students in next budget The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW9uMEdpaG90WkV2bWdwNkpXLUtTMUh6aXdGMHBHUnFlN2dvWmJ2a0dqQkNzSFZXU2xodDdiTEwwVmxqUWs1MXEybHUtcFBqNlFCencwZGhSaUpsaXVsS0ZGMWpQRU0wQ2d1NzZYSlBxbmR6T0YzQ2t1ZnZRVVlPWHpXNjBhcWNfdkJEV2FiT0FtNzJ0ZWN5QlBnck4tWHFNOElJcURWSUlsdVlRWGJ0b2FWWGpRQQ?oc=5",
+          "published_at": "2026-12-31T16:39:47+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW9uMEdpaG90WkV2bWdwNkpXLUtTMUh6aXdGMHBHUnFlN2dvWmJ2a0dqQkNzSFZXU2xodDdiTEwwVmxqUWs1MXEybHUtcFBqNlFCencwZGhSaUpsaXVsS0ZGMWpQRU0wQ2d1NzZYSlBxbmR6T0YzQ2t1ZnZRVVlPWHpXNjBhcWNfdkJEV2FiT0FtNzJ0ZWN5QlBnck4tWHFNOElJcURWSUlsdVlRWGJ0b2FWWGpRQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ae096f8df24e7b24a90c6bcc",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:07:49+00:00",
+      "last_update": "2026-12-31T16:09:25+00:00",
+      "event": "Drap cancels registrations of all 109 conventional disposable syringes to prevent reuse",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "109",
+        "all",
+        "cancels",
+        "conventional",
+        "dawn",
+        "disposable",
+        "drap",
+        "prevent",
+        "registrations",
+        "reuse",
+        "syringes"
+      ],
+      "source_excerpt": "Drap cancels registrations of all 109 conventional disposable syringes to prevent reuse Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnpGVGhTV01JRTROT0lLbDJUV3ltaGlEdm4wMHpvWEc4TDhBQk1QX2NYblc2NjBTSzh3Y0dtTlltU0FHTndCR1JteEV3ZFJSNXNJR2VCaWlzLWd1V3R3ZTh3aV8zelVvODdrT0JBcmhmcE1mb2JtVzBNU29ON3ZFT0k2LXJNMXZNdlFrX2dOaU1xbkYyYi1DWllib3o4VEpNZE05RzlMX3hHU2F1bFZQNzVRcXRDeTRqX0NscFBn?oc=5",
+          "published_at": "2026-12-31T16:07:49+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055009/drap-cancels-registrations-of-all-109-conventional-disposable-syringes-to-prevent-reuse",
+          "published_at": "2026-12-31T16:09:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnpGVGhTV01JRTROT0lLbDJUV3ltaGlEdm4wMHpvWEc4TDhBQk1QX2NYblc2NjBTSzh3Y0dtTlltU0FHTndCR1JteEV3ZFJSNXNJR2VCaWlzLWd1V3R3ZTh3aV8zelVvODdrT0JBcmhmcE1mb2JtVzBNU29ON3ZFT0k2LXJNMXZNdlFrX2dOaU1xbkYyYi1DWllib3o4VEpNZE05RzlMX3hHU2F1bFZQNzVRcXRDeTRqX0NscFBn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a3da626d1af77620238afde2",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:37:18+00:00",
+      "last_update": "2026-12-31T16:37:18+00:00",
+      "event": "PM Shehbaz vows technology-led institution rooted in merit",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "institution",
+        "led",
+        "merit",
+        "rooted",
+        "samaa",
+        "shehbaz",
+        "technology",
+        "vows"
+      ],
+      "source_excerpt": "PM Shehbaz vows technology-led institution rooted in merit samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck9RWGEtWm1TNmhVeVFaUVBTenFCZkRvUFpjYWtfd2ZGMnNmWDlGYmIteXBvXy1zal9IRTFDb0JrY3o0Z004dlJQdUF5T19GMVFFdmtuOXZqZThNOWk0MHRPOEh2ZnJEaGFkb3paQ2pVbFZJS2kzSzN0ZGVOUWVKMGdOWlRJaDNPOXd3V2pSQzhEdzNya2FyNnRvRGFQLWZTcXhrLWV4RQ?oc=5",
+          "published_at": "2026-12-31T16:37:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck9RWGEtWm1TNmhVeVFaUVBTenFCZkRvUFpjYWtfd2ZGMnNmWDlGYmIteXBvXy1zal9IRTFDb0JrY3o0Z004dlJQdUF5T19GMVFFdmtuOXZqZThNOWk0MHRPOEh2ZnJEaGFkb3paQ2pVbFZJS2kzSzN0ZGVOUWVKMGdOWlRJaDNPOXd3V2pSQzhEdzNya2FyNnRvRGFQLWZTcXhrLWV4RQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3368a93da14876bd370e7ceb",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:28:08+00:00",
+      "last_update": "2026-12-31T16:28:08+00:00",
+      "event": "Pakistan face LA28 qualifying route",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "face",
+        "la28",
+        "pakistan",
+        "qualifying",
+        "route",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Pakistan face LA28 qualifying route The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NjJfUmNMNzJsazIycGJuTmYtQWNxU2hRZWRZb3FQS0tBaUt1WF9uX0dfcW4zb1drX3ZFLTQ3azlQQVI2bzBWTmVKM1duczQ5RlVGc3NzcnNuNUtxY0Nhd0daekM2ei1iM1BOdktFMDFRNWI0TGZZ0gF_QVVfeXFMUFpBVThPZjNvX2c0VzNNOF9lMXZNY0ZXaDd6LVVabUNfVE9lTElGdkZqWHVDakdjRmtUVWpZVHN2MWo3b1Q3cGdMS21lSFJrZ0lXbC1naFdVRHhrWkUzTUtDTHpUVVk0VkRSdHdYZUg2eDBFSFVlQUd4Zl8wc0x5QQ?oc=5",
+          "published_at": "2026-12-31T16:28:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NjJfUmNMNzJsazIycGJuTmYtQWNxU2hRZWRZb3FQS0tBaUt1WF9uX0dfcW4zb1drX3ZFLTQ3azlQQVI2bzBWTmVKM1duczQ5RlVGc3NzcnNuNUtxY0Nhd0daekM2ei1iM1BOdktFMDFRNWI0TGZZ0gF_QVVfeXFMUFpBVThPZjNvX2c0VzNNOF9lMXZNY0ZXaDd6LVVabUNfVE9lTElGdkZqWHVDakdjRmtUVWpZVHN2MWo3b1Q3cGdMS21lSFJrZ0lXbC1naFdVRHhrWkUzTUtDTHpUVVk0VkRSdHdYZUg2eDBFSFVlQUd4Zl8wc0x5QQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "15a866059ed4bf934f0f4071",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:26:42+00:00",
+      "last_update": "2026-12-31T16:26:42+00:00",
+      "event": "Section 144 imposed in Karachi for two days",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "144",
+        "days",
+        "for",
+        "imposed",
+        "karachi",
+        "section",
+        "two"
+      ],
+      "source_excerpt": "Section 144 imposed in Karachi for two days",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/section-144-imposed-in-karachi-for-two-days",
+          "published_at": "2026-12-31T16:26:42+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/section-144-imposed-in-karachi-for-two-days",
+        "publisher_url": "https://arynews.tv/section-144-imposed-in-karachi-for-two-days",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "17914545e1ebf2e0ef773177",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:19:22+00:00",
+      "last_update": "2026-12-31T16:19:22+00:00",
+      "event": "Security forces neutralize 23 terrorist,18 soldiers martyred in Balochistan: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "balochistan",
+        "forces",
+        "ispr",
+        "martyred",
+        "neutralize",
+        "security",
+        "soldiers",
+        "terrorist"
+      ],
+      "source_excerpt": "Security forces neutralize 23 terrorist,18 soldiers martyred in Balochistan: ISPR",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/security-forces-neutralize-23-terrorist18-soldiers-martyred-in-balochistan-ispr",
+          "published_at": "2026-12-31T16:19:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/security-forces-neutralize-23-terrorist18-soldiers-martyred-in-balochistan-ispr",
+        "publisher_url": "https://arynews.tv/security-forces-neutralize-23-terrorist18-soldiers-martyred-in-balochistan-ispr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "df914d7a364cea33275450bb",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:10:32+00:00",
+      "last_update": "2026-12-31T16:10:32+00:00",
+      "event": "China pledges stronger trade, industry, agriculture ties with Sindh, Balochistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "agriculture",
+        "balochistan",
+        "china",
+        "industry",
+        "pledges",
+        "sindh",
+        "stronger",
+        "ties",
+        "trade",
+        "with"
+      ],
+      "source_excerpt": "China pledges stronger trade, industry, agriculture ties with Sindh, Balochistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/china-pledges-stronger-trade-industry-agriculture-ties-with-sindh-balochistan",
+          "published_at": "2026-12-31T16:10:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/china-pledges-stronger-trade-industry-agriculture-ties-with-sindh-balochistan",
+        "publisher_url": "https://arynews.tv/china-pledges-stronger-trade-industry-agriculture-ties-with-sindh-balochistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "23b505ffc137c2712c1da4a3",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T16:07:12+00:00",
+      "last_update": "2026-12-31T16:07:12+00:00",
+      "event": "Pakistan performs six minimally invasive heart valve procedures in a single day",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "day",
+        "heart",
+        "invasive",
+        "minimally",
+        "pakistan",
+        "performs",
+        "procedures",
+        "single",
+        "six",
+        "valve"
+      ],
+      "source_excerpt": "Pakistan performs six minimally invasive heart valve procedures in a single day",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-performs-six-minimally-invasive-heart-valve-procedures-in-a-single-day",
+          "published_at": "2026-12-31T16:07:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-performs-six-minimally-invasive-heart-valve-procedures-in-a-single-day",
+        "publisher_url": "https://arynews.tv/pakistan-performs-six-minimally-invasive-heart-valve-procedures-in-a-single-day",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af19f3c739de7d93e706d164",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:10:00+00:00",
+      "last_update": "2026-12-31T18:10:00+00:00",
+      "event": "California storm: Evacuation orders, flooding and record rain as New Year approaches",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "approaches",
+        "california",
+        "evacuation",
+        "flooding",
+        "geo",
+        "new",
+        "news",
+        "orders",
+        "rain",
+        "record",
+        "storm",
+        "year"
+      ],
+      "source_excerpt": "California storm: Evacuation orders, flooding and record rain as New Year approaches Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTFHMUVWRkFrSE1Wdnk0UExxaXpBOTRtN29ieHBtb29OSWZQM0xjakpCeDhaMWp4QzZkcWpZNDBzWk8tRDJvOG5HNmJfMzl4bnYtU0RUZUs1dUNCXy10U1FZOENRQnREUHZocmlNVkNxMHVLdXpramdLbE9DZ2ZwMDZrN0VFZF80MkxMRFVzQXFOeWNJT1hILTBqN2JqZHFqWU9oMFBsckk3Y05keTZ5TXpJckhCZw?oc=5",
+          "published_at": "2026-12-31T18:10:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697244-california-storm-evacuation-orders-flooding-and-record-rain-as-new-year-approaches",
+          "published_at": "2026-12-31T18:10:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTFHMUVWRkFrSE1Wdnk0UExxaXpBOTRtN29ieHBtb29OSWZQM0xjakpCeDhaMWp4QzZkcWpZNDBzWk8tRDJvOG5HNmJfMzl4bnYtU0RUZUs1dUNCXy10U1FZOENRQnREUHZocmlNVkNxMHVLdXpramdLbE9DZ2ZwMDZrN0VFZF80MkxMRFVzQXFOeWNJT1hILTBqN2JqZHFqWU9oMFBsckk3Y05keTZ5TXpJckhCZw?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c395069a8af68c73ceff6e66",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T17:44:37+00:00",
+      "last_update": "2026-12-31T17:44:37+00:00",
+      "event": "Pezeshkian says Tehran showed flexibility in negotiations",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "flexibility",
+        "negotiations",
+        "pezeshkian",
+        "samaa",
+        "says",
+        "showed",
+        "tehran"
+      ],
+      "source_excerpt": "Pezeshkian says Tehran showed flexibility in negotiations samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1lDdlZLRGxfNkl0bFNJY0praUpDZ1lISDgwOVpPX0JUTUVPNUtqN2UwR0NackZteEQwbjdKOVBNUmdnRjJkOUl0UTJhdTNzd0QxMFlKR0JmdDN2M1pDaVZVclU2aXBMNVlFVE0xSjc0aXVpNzhwcEdIanBMTTktdXdBVC1TM1BkQ2YzOGEzbW5PRWs?oc=5",
+          "published_at": "2026-12-31T17:44:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1lDdlZLRGxfNkl0bFNJY0praUpDZ1lISDgwOVpPX0JUTUVPNUtqN2UwR0NackZteEQwbjdKOVBNUmdnRjJkOUl0UTJhdTNzd0QxMFlKR0JmdDN2M1pDaVZVclU2aXBMNVlFVE0xSjc0aXVpNzhwcEdIanBMTTktdXdBVC1TM1BkQ2YzOGEzbW5PRWs?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e9b9cf89ab1f8368374376b6",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T17:33:02+00:00",
+      "last_update": "2026-12-31T17:33:02+00:00",
+      "event": "US claims seizure of $475m in Iran-linked cryptocurrency assets",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "475m",
+        "assets",
+        "claims",
+        "cryptocurrency",
+        "iran",
+        "linked",
+        "samaa",
+        "seizure"
+      ],
+      "source_excerpt": "US claims seizure of $475m in Iran-linked cryptocurrency assets samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHhlUkR3amtLOHNWS2RBSUFybnFHc2pFYzIxcFozUEhhV3V0VnJUbHY3UDhqV0wtckJjamFibTcxSG93bGdWSEZKVGdSS3YyeTM0eFZ2ZUhzeF9VblBJWmFYS09hQWFQZFNfNXpmUzIzamc2ZWNHMS1RNG9qekdSRHhiS3FsZmVHUnRTZmZHZmFlUUZ6SjZ0SXZn?oc=5",
+          "published_at": "2026-12-31T17:33:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHhlUkR3amtLOHNWS2RBSUFybnFHc2pFYzIxcFozUEhhV3V0VnJUbHY3UDhqV0wtckJjamFibTcxSG93bGdWSEZKVGdSS3YyeTM0eFZ2ZUhzeF9VblBJWmFYS09hQWFQZFNfNXpmUzIzamc2ZWNHMS1RNG9qekdSRHhiS3FsZmVHUnRTZmZHZmFlUUZ6SjZ0SXZn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e1c8b4f0fa11dc7008bdef0",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:10:11+00:00",
+      "last_update": "2026-12-31T18:10:11+00:00",
+      "event": "NHA revenue rises to Rs127bn in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "nha",
+        "revenue",
+        "rises",
+        "rs127bn",
+        "samaa"
+      ],
+      "source_excerpt": "NHA revenue rises to Rs127bn in 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZcDZhc2xXYzF5SlpPaGxDNUtMeU1wbHpDY1QtT3pZem9GeHN3WlZmR2piUG9BVk5vRkZOeURpd2JwTU5TZ0lHbGx0YkVXYW1uanc1akt1SENaWlVsZlZIdkp6QWJWcXlsTTJLVmRZckxKcVA1MWhz?oc=5",
+          "published_at": "2026-12-31T18:10:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZcDZhc2xXYzF5SlpPaGxDNUtMeU1wbHpDY1QtT3pZem9GeHN3WlZmR2piUG9BVk5vRkZOeURpd2JwTU5TZ0lHbGx0YkVXYW1uanc1akt1SENaWlVsZlZIdkp6QWJWcXlsTTJLVmRZckxKcVA1MWhz?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5520e48fd0550b3bfc62d8c0",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T17:33:35+00:00",
+      "last_update": "2026-12-31T17:33:35+00:00",
+      "event": "Saving energy is Iran’s most pressing need: Pezeshkian",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "energy",
+        "iran",
+        "most",
+        "need",
+        "pezeshkian",
+        "pressing",
+        "saving"
+      ],
+      "source_excerpt": "Saving energy is Iran’s most pressing need: Pezeshkian Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONUlxS0Q5XzdLZUEtZGNwYVhpTVN5NWd3VEloMldoak5LX1hia0IzMTRyUDB4U1h5aUlvdi1tZG9TdWc2QWtNclMyc2xvZGNYd1V1ZkxLQzI3a3dPaWdIYjBtY1BwQWJsazFlV2tKZDdGaGVULTNvaHdlQlE1ZlpKeHRScmUzS0liYklsUmZJWQ?oc=5",
+          "published_at": "2026-12-31T17:33:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONUlxS0Q5XzdLZUEtZGNwYVhpTVN5NWd3VEloMldoak5LX1hia0IzMTRyUDB4U1h5aUlvdi1tZG9TdWc2QWtNclMyc2xvZGNYd1V1ZkxLQzI3a3dPaWdIYjBtY1BwQWJsazFlV2tKZDdGaGVULTNvaHdlQlE1ZlpKeHRScmUzS0liYklsUmZJWQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1bc6d0641e537e299a38e94a",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:03:14+00:00",
+      "last_update": "2026-12-31T18:03:14+00:00",
+      "event": "Iran warns of ‘immediate and unlimited response’ to any aggression",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aggression",
+        "and",
+        "any",
+        "dawn",
+        "immediate",
+        "iran",
+        "response",
+        "unlimited",
+        "warns"
+      ],
+      "source_excerpt": "Iran warns of ‘immediate and unlimited response’ to any aggression Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTNnRXA0Q29raG9YTVdTMTVyUy1VQ3RUWFMyaUtueFBhZGlGNlhfTzRtNmFQekNoZHp4eUJxS0s3c04xOUZ1ZHBwSEJ1UXEwdDhSZVIwRXZubXZsVnJiZldHU0xnTDJwcVpmNWxhNXN4WmR3emp3QUtpVnZlVGE2YUdyUlBBQ0plOWNaclVrclpCWlROajVVd2lfOG1aY1E?oc=5",
+          "published_at": "2026-12-31T18:03:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTNnRXA0Q29raG9YTVdTMTVyUy1VQ3RUWFMyaUtueFBhZGlGNlhfTzRtNmFQekNoZHp4eUJxS0s3c04xOUZ1ZHBwSEJ1UXEwdDhSZVIwRXZubXZsVnJiZldHU0xnTDJwcVpmNWxhNXN4WmR3emp3QUtpVnZlVGE2YUdyUlBBQ0plOWNaclVrclpCWlROajVVd2lfOG1aY1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "006480f129060bdb56beccf2",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:38:00+00:00",
+      "last_update": "2026-12-31T18:38:00+00:00",
+      "event": "Kaitlyn Bristowe has refreshing plan for year ahead",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ahead",
+        "bristowe",
+        "for",
+        "has",
+        "international",
+        "kaitlyn",
+        "news",
+        "plan",
+        "refreshing",
+        "the",
+        "year"
+      ],
+      "source_excerpt": "Kaitlyn Bristowe has refreshing plan for year ahead The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFlCZ0RjSnRsNnYtcmJlLW1CajJKbUstb2Y5THZ6cmJubUMyMFhxbThtT296bV8tS1g2ZC1jQUNXekg3WFBpWV9uOW1XV05aZWs1eGNid2J6ejhKX0NKUi1Pay1YUGl3aW9xQnN5UjVqMzdvMUVYUFBybElDMmJpaGFpcWYxUzhtZk9Vb1hkTWFTNURU0gGUAUFVX3lxTE5sWUJnRGNKdGw2di1yYmUtbUJqMkptSy1vZjlMdnpyYm5tQzIwWHFtOG1Pb3ptXy1LWDZkLWNBQ1d6SDdYUGlZX245bVdXTlplazV4Y2J3Ynp6OEpfQ0pSLU9rLVhQaXdpb3FCc3lSNWozN28xRVhQUHJsSUMyYmloYWlxZjFTOG1mT1VvWGRNYVM1RFQ?oc=5",
+          "published_at": "2026-12-31T18:38:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFlCZ0RjSnRsNnYtcmJlLW1CajJKbUstb2Y5THZ6cmJubUMyMFhxbThtT296bV8tS1g2ZC1jQUNXekg3WFBpWV9uOW1XV05aZWs1eGNid2J6ejhKX0NKUi1Pay1YUGl3aW9xQnN5UjVqMzdvMUVYUFBybElDMmJpaGFpcWYxUzhtZk9Vb1hkTWFTNURU0gGUAUFVX3lxTE5sWUJnRGNKdGw2di1yYmUtbUJqMkptSy1vZjlMdnpyYm5tQzIwWHFtOG1Pb3ptXy1LWDZkLWNBQ1d6SDdYUGlZX245bVdXTlplazV4Y2J3Ynp6OEpfQ0pSLU9rLVhQaXdpb3FCc3lSNWozN28xRVhQUHJsSUMyYmloYWlxZjFTOG1mT1VvWGRNYVM1RFQ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1d196de5724903929ad9f6d8",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T17:36:00+00:00",
+      "last_update": "2026-12-31T17:36:00+00:00",
+      "event": "Shakira welcomes 2027 with special message",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "international",
+        "message",
+        "news",
+        "shakira",
+        "special",
+        "the",
+        "welcomes",
+        "with"
+      ],
+      "source_excerpt": "Shakira welcomes 2027 with special message The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWpHcHdfcFRidUFJOWNPMFBOSEhFRl9SMndld1JWOXFYYnlxUWU3R2xnLS1wLW0wYkUxZmEtd0dhejBkOVhLMU9mWW9vemZzdEZBdUxKWm1rVElUYjU3ckFCcGpvS0lMaUw2YWs3Y29paXFBbXI4ejZGeHdTeHdnY2hqa0xWMFFW0gGIAUFVX3lxTE1Fakdwd19wVGJ1QUk5Y08wUE5ISEVGX1Iyd2V3UlY5cVhieXFRZTdHbGctLXAtbTBiRTFmYS13R2F6MGQ5WEsxT2ZZb296ZnN0RkF1TEpabWtUSVRiNTdyQUJwam9LSUxpTDZhazdjb2lpcUFtcjh6NkZ4d1N4d2djaGprTFYwUVY?oc=5",
+          "published_at": "2026-12-31T17:36:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWpHcHdfcFRidUFJOWNPMFBOSEhFRl9SMndld1JWOXFYYnlxUWU3R2xnLS1wLW0wYkUxZmEtd0dhejBkOVhLMU9mWW9vemZzdEZBdUxKWm1rVElUYjU3ckFCcGpvS0lMaUw2YWs3Y29paXFBbXI4ejZGeHdTeHdnY2hqa0xWMFFW0gGIAUFVX3lxTE1Fakdwd19wVGJ1QUk5Y08wUE5ISEVGX1Iyd2V3UlY5cVhieXFRZTdHbGctLXAtbTBiRTFmYS13R2F6MGQ5WEsxT2ZZb296ZnN0RkF1TEpabWtUSVRiNTdyQUJwam9LSUxpTDZhazdjb2lpcUFtcjh6NkZ4d1N4d2djaGprTFYwUVY?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5758b04f707e3c19e3b04195",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:26:00+00:00",
+      "last_update": "2026-12-31T18:26:00+00:00",
+      "event": "Hilary Duff gets candid while looking back on 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "back",
+        "candid",
+        "duff",
+        "gets",
+        "hilary",
+        "international",
+        "looking",
+        "news",
+        "the",
+        "while"
+      ],
+      "source_excerpt": "Hilary Duff gets candid while looking back on 2026 The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGc2dzZEZ3ROUno2YW9OeWswZTF2ckluanE4YmJtcXRyV3Z4YkEyd3ZUbXJ2WTE0bGljMXdCcUlua1hsUmdHdTNHRU05c1ByaTktQnh2VGVOZ0U4aFpndU9CS2E5emJfdS1GX0RrZWdGSktQcE1BUlhlSVd3MjRvQXFlUkFobXpCbnJvQmE0VmxaM1nSAZMBQVVfeXFMUGxnNnc2RGd0TlJ6NmFvTnlrMGUxdnJJbmpxOGJibXF0cld2eGJBMnd2VG1ydlkxNGxpYzF3QnFJbmtYbFJnR3UzR0VNOXNQcmk5LUJ4dlRlTmdFOGhaZ3VPQkthOXpiX3UtRl9Ea2VnRkpLUHBNQVJYZUlXdzI0b0FxZVJBaG16Qm5yb0JhNFZsWjNZ?oc=5",
+          "published_at": "2026-12-31T18:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGc2dzZEZ3ROUno2YW9OeWswZTF2ckluanE4YmJtcXRyV3Z4YkEyd3ZUbXJ2WTE0bGljMXdCcUlua1hsUmdHdTNHRU05c1ByaTktQnh2VGVOZ0U4aFpndU9CS2E5emJfdS1GX0RrZWdGSktQcE1BUlhlSVd3MjRvQXFlUkFobXpCbnJvQmE0VmxaM1nSAZMBQVVfeXFMUGxnNnc2RGd0TlJ6NmFvTnlrMGUxdnJJbmpxOGJibXF0cld2eGJBMnd2VG1ydlkxNGxpYzF3QnFJbmtYbFJnR3UzR0VNOXNQcmk5LUJ4dlRlTmdFOGhaZ3VPQkthOXpiX3UtRl9Ea2VnRkpLUHBNQVJYZUlXdzI0b0FxZVJBaG16Qm5yb0JhNFZsWjNZ?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4f72a75ba8b6633925c12713",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:08:13+00:00",
+      "last_update": "2026-12-31T18:08:13+00:00",
+      "event": "New provinces debate: Sanaullah says PM has devised 'formula' for 'win-win situation' for all",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "acceptable",
+        "administrative",
+        "akin",
+        "all",
+        "and",
+        "creation",
+        "debate",
+        "devised",
+        "for",
+        "formula",
+        "governance",
+        "has",
+        "latest",
+        "leader",
+        "middle",
+        "minister",
+        "new",
+        "pml",
+        "political",
+        "possible",
+        "prime",
+        "provinces",
+        "rana",
+        "restructuring",
+        "said",
+        "sanaullah",
+        "says",
+        "senator",
+        "sharif",
+        "shehbaz",
+        "situation",
+        "solution",
+        "stakeholders",
+        "statement",
+        "that",
+        "the",
+        "thursday",
+        "uni",
+        "win",
+        "would"
+      ],
+      "source_excerpt": "Senator Rana Sanaullah on Thursday said Prime Minister Shehbaz Sharif has devised a “formula” for restructuring governance that is akin to a “middle solution” and would be acceptable to all political stakeholders. The PML-N leader’s latest statement on the possible creation of new administrative uni",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all",
+          "published_at": "2026-12-31T18:08:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all",
+        "publisher_url": "https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5ec3ec22795a2cfd976a137d",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T17:13:23+00:00",
+      "last_update": "2026-12-31T17:13:23+00:00",
+      "event": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "and",
+        "attack",
+        "dead",
+        "described",
+        "for",
+        "front",
+        "girl",
+        "her",
+        "hungarians",
+        "hungary",
+        "incomprehensible",
+        "investigated",
+        "magyar",
+        "man",
+        "minister",
+        "motives",
+        "must",
+        "nation",
+        "old",
+        "parents",
+        "peter",
+        "police",
+        "potential",
+        "prime",
+        "racist",
+        "roma",
+        "said",
+        "shocking",
+        "shoots",
+        "shot",
+        "the",
+        "thursday",
+        "tragedy",
+        "village",
+        "western",
+        "year"
+      ],
+      "source_excerpt": "A man shot dead a 9-year-old Roma girl in front of her parents in a village in western Hungary, police said on Thursday, an attack Prime Minister Peter Magyar described as “incomprehensible” and a tragedy for all Hungarians. Magyar said potential racist motives for the attack must be investigated, c",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+          "published_at": "2026-12-31T17:13:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+        "publisher_url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "af21c4020e878abf7f65a4e4",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:56:00+00:00",
+      "last_update": "2026-12-31T18:56:00+00:00",
+      "event": "Hackers race to weaponize recently discovered iOS flaws, researchers say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "affect",
+        "and",
+        "are",
+        "browser",
+        "could",
+        "developing",
+        "discovered",
+        "exploit",
+        "findings",
+        "firm",
+        "flaws",
+        "hackers",
+        "hundreds",
+        "ios",
+        "iphones",
+        "iverify",
+        "millions",
+        "mobile",
+        "race",
+        "rapidly",
+        "recently",
+        "report",
+        "researchers",
+        "reuters",
+        "say",
+        "security",
+        "shared",
+        "that",
+        "their",
+        "uri",
+        "weaponize",
+        "which",
+        "with"
+      ],
+      "source_excerpt": "Hackers race to weaponize recently discovered iOS flaws, researchers say Hackers are rapidly developing an exploit that could affect hundreds of millions of iPhones, according to mobile security firm iVerify and browser security firm Report URI, which shared their findings with Reuters on...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697250-hackers-race-to-weaponize-recently-discovered-ios-flaws-researchers-say",
+          "published_at": "2026-12-31T18:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697250-hackers-race-to-weaponize-recently-discovered-ios-flaws-researchers-say",
+        "publisher_url": "https://www.geo.tv/latest/697250-hackers-race-to-weaponize-recently-discovered-ios-flaws-researchers-say",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9cf2cbd07fcbf25dd9ea1298",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:52:00+00:00",
+      "last_update": "2026-12-31T18:52:00+00:00",
+      "event": "How 37 flights can take off in 2027 and land in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "2027",
+        "according",
+        "airnav",
+        "and",
+        "another",
+        "are",
+        "can",
+        "cargo",
+        "could",
+        "december",
+        "flight",
+        "flights",
+        "how",
+        "january",
+        "land",
+        "leave",
+        "new",
+        "off",
+        "passengers",
+        "planes",
+        "radar",
+        "ring",
+        "scheduled",
+        "service",
+        "take",
+        "the",
+        "their",
+        "tracking",
+        "twice",
+        "year"
+      ],
+      "source_excerpt": "How 37 flights can take off in 2027 and land in 2026 Passengers on 18 flights could ring in the New Year twice as their planes are scheduled to leave on January 1, 2027, and land on December 31, 2026, according to flight tracking service AirNav Radar. Another 19 cargo flights are...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697249-how-37-flights-can-take-off-in-2027-and-land-in-2026",
+          "published_at": "2026-12-31T18:52:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697249-how-37-flights-can-take-off-in-2027-and-land-in-2026",
+        "publisher_url": "https://www.geo.tv/latest/697249-how-37-flights-can-take-off-in-2027-and-land-in-2026",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b61f3ca2d0343a24e2f92734",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:41:00+00:00",
+      "last_update": "2026-12-31T18:41:00+00:00",
+      "event": "Trump bans Chinese cars from US for 15 years: why was Mercedes-Benz spared?",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "and",
+        "ban",
+        "bans",
+        "barring",
+        "benz",
+        "carmakers",
+        "cars",
+        "chinese",
+        "donald",
+        "effect",
+        "for",
+        "from",
+        "january",
+        "law",
+        "manufacturing",
+        "mercedes",
+        "passenger",
+        "president",
+        "selling",
+        "signed",
+        "spared",
+        "states",
+        "takes",
+        "the",
+        "trump",
+        "united",
+        "was",
+        "wednesday",
+        "why",
+        "years"
+      ],
+      "source_excerpt": "Trump bans Chinese cars from US for 15 years: why was Mercedes-Benz spared? US President Donald Trump signed a law on Wednesday barring Chinese carmakers from manufacturing or selling passenger cars in the United States for 15 years. The ban takes effect on January 1, 2027, and...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697248-trump-bans-chinese-cars-from-us-for-15-years-why-was-mercedes-benz-spared",
+          "published_at": "2026-12-31T18:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697248-trump-bans-chinese-cars-from-us-for-15-years-why-was-mercedes-benz-spared",
+        "publisher_url": "https://www.geo.tv/latest/697248-trump-bans-chinese-cars-from-us-for-15-years-why-was-mercedes-benz-spared",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "52938ab64fd29eef3a26338d",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:40:00+00:00",
+      "last_update": "2026-12-31T18:40:00+00:00",
+      "event": "MERA cases in China: Contact of first patient tests positive for antibodies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "antibodies",
+        "cases",
+        "china",
+        "confirmed",
+        "contact",
+        "december",
+        "east",
+        "first",
+        "for",
+        "has",
+        "have",
+        "health",
+        "household",
+        "mera",
+        "middle",
+        "one",
+        "organization",
+        "patient",
+        "people",
+        "positive",
+        "region",
+        "respiratory",
+        "said",
+        "syndrome",
+        "tested",
+        "tests",
+        "the",
+        "three",
+        "thursday",
+        "virus",
+        "world",
+        "xinjiang"
+      ],
+      "source_excerpt": "MERA cases in China: Contact of first patient tests positive for antibodies A household contact of one of three people confirmed to have Middle East respiratory syndrome in China’s Xinjiang region has tested positive for the virus, the World Health Organization said Thursday, December...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697247-mera-cases-in-china-contact-of-first-patient-tests-positive-for-antibodies",
+          "published_at": "2026-12-31T18:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697247-mera-cases-in-china-contact-of-first-patient-tests-positive-for-antibodies",
+        "publisher_url": "https://www.geo.tv/latest/697247-mera-cases-in-china-contact-of-first-patient-tests-positive-for-antibodies",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "81e4c5d92401392ef7391e10",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:40:00+00:00",
+      "last_update": "2026-12-31T18:40:00+00:00",
+      "event": "Ashley Park shares emotional farewell she gives to Mindy Chen",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "ashley",
+        "behind",
+        "best",
+        "book",
+        "but",
+        "chen",
+        "closing",
+        "cooper",
+        "emily",
+        "emotional",
+        "ending",
+        "family",
+        "farewell",
+        "fiercely",
+        "found",
+        "friend",
+        "gives",
+        "happy",
+        "have",
+        "her",
+        "isn",
+        "leave",
+        "loyal",
+        "may",
+        "mindy",
+        "paris",
+        "park",
+        "playing",
+        "quite",
+        "ready",
+        "seasons",
+        "shares",
+        "she",
+        "six",
+        "the"
+      ],
+      "source_excerpt": "Ashley Park shares emotional farewell she gives to Mindy Chen Mindy Chen may have found her happy ending, but Ashley Park isn't quite ready to leave her Emily in Paris family behind. After six seasons of playing Emily Cooper's fiercely loyal best friend, Park is closing the book...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697246-ashley-park-shares-emotional-farewell-she-gives-to-mindy-chen",
+          "published_at": "2026-12-31T18:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697246-ashley-park-shares-emotional-farewell-she-gives-to-mindy-chen",
+        "publisher_url": "https://www.geo.tv/latest/697246-ashley-park-shares-emotional-farewell-she-gives-to-mindy-chen",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d83b94abe1d7731d18870268",
+      "remembered_at": "2026-12-31T18:56:31.412000+00:00",
+      "event_date": "2026-12-31T18:03:00+00:00",
+      "last_update": "2026-12-31T18:03:00+00:00",
+      "event": "William, Kate's son Prince George drops big 2026 surprise: Watch",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "alongside",
+        "and",
+        "big",
+        "charles",
+        "december",
+        "drops",
+        "during",
+        "family",
+        "fans",
+        "for",
+        "future",
+        "george",
+        "his",
+        "joined",
+        "kate",
+        "king",
+        "left",
+        "made",
+        "monarch",
+        "move",
+        "other",
+        "outing",
+        "prince",
+        "princess",
+        "royals",
+        "sandringham",
+        "siblings",
+        "son",
+        "surprise",
+        "surprised",
+        "that",
+        "the",
+        "three",
+        "unexpected",
+        "walkabout",
+        "watch",
+        "william",
+        "with"
+      ],
+      "source_excerpt": "Prince George made an unexpected move during an outing with his family that left fans surprised. On December 25, the future monarch joined King Charles, Prince William, Princess Kate, his three siblings and other royals for a Sandringham walkabout. George, alongside Princess...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697243-william-kates-son-prince-george-drops-big-2026-surprise-watch",
+          "published_at": "2026-12-31T18:03:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697243-william-kates-son-prince-george-drops-big-2026-surprise-watch",
+        "publisher_url": "https://www.geo.tv/latest/697243-william-kates-son-prince-george-drops-big-2026-surprise-watch",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-31T11:26:17.920620+00:00"
+  "updated_at": "2026-12-31T18:56:31.412000+00:00"
 }
