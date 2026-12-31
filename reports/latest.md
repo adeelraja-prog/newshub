@@ -1,15 +1,17 @@
-# News Hub report - Thu 31 Dec, 03:59 AM PKT
+# News Hub report - Thu 31 Dec, 08:28 AM PKT
 
 ## Collection
-- New items this run: 100 | items in rolling pool: 261
-- Unique story clusters: 223 (duplicates merged: 38)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 3
-- Items per outlet: The Express Tribune 24, Geo News 14, Pakistan Today 14, Al Jazeera 10, Jang Urdu 5, Anadolu Ajansı 3, samaa tv 2, ARY News 2, Engadget 2, Ars Technica 2, GSMArena 2, BBC World 2
+- New items this run: 141 | items in rolling pool: 241
+- Unique story clusters: 215 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 11; unchanged since last analysis: 2
+- Items per outlet: Dawn 68, The Express Tribune 13, Al Jazeera 11, Dawn Pakistan 5, Profit by Pakistan Today 5, Investify 5, Dawn Latest 3, The News International 2, BBC 2, Dunya News 2, BBC Health 2, ProPakistani 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & PAKISTAN’S NEXT BATTLE! | https://www.youtube.com/watch?v=7nYDQaXq2PI
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +36,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US intelligence sees no sign of Cuba's government collapsing under Trump's pressure  [NORMAL]
-- Poster: امریکی دباؤ کے باوجود کیوبا کی حکومت گرنے کے کوئی آثار نہیں / No sign of Cuba government collapse under US pressure | category us_politics
-- Alternative headline: Cuba believes it can outlast Washington's campaign despite US strikes
+### PTI accuses ruling allies of engaging in shadow-boxing  [NORMAL]
+- Poster: تحریک انصاف کا حکومتی اتحاد پر شیڈو باکسنگ کا الزام / PTI accuses ruling allies of shadow-boxing | category politics
+- Alternative headline: PTI claims coalition partners playing political shadow-boxing
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697127-us-intelligence-sees-no-sign-of-cubas-government-collapsing-under-trumps-pressure-report | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697127-us-intelligence-sees-no-sign-of-cubas-government-collapsing-under-trumps-pressure-report
-- Supporting coverage: Geo News
-- Keywords: Cuba government collapse, US intelligence, Donald Trump, Marco Rubio, Havana strikes, Cuba pressure | hashtags: #Cuba #USPolitics #DonaldTrump #Intelligence #Havana
-- Scheduled: Thu 31 Dec, 03:59 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hfamlmWUVCT2gyX1VnVmUzTmVkU3Fzc3hxYndoWXY5WW1ZUEowdkNOTEkySmc1RHg5eWYxWHNOYW5NVTFpdFliZ3Vyd0oyVzIzajI2NUVja19qMm03czgta2dnZS1NMlhpX0pSUmltaXpSWV95am5ZU0w5UFlNZlJ3dlRfeTMt?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hfamlmWUVCT2gyX1VnVmUzTmVkU3Fzc3hxYndoWXY5WW1ZUEowdkNOTEkySmc1RHg5eWYxWHNOYW5NVTFpdFliZ3Vyd0oyVzIzajI2NUVja19qMm03czgta2dnZS1NMlhpX0pSUmltaXpSWV95am5ZU0w5UFlNZlJ3dlRfeTMt?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: PTI, ruling allies, shadow-boxing, politics, Pakistan | hashtags: #PTI #PakistanPolitics #DawnNews
+- Scheduled: Thu 31 Dec, 08:28 AM PKT
 - Caption:
 ```
-US intelligence agencies report no indication that Cuba's government is nearing collapse despite over a year of intense economic and military pressure.
+Pakistan Tehreek-e-Insaf has alleged that the ruling political allies are engaging in shadow-boxing amidst ongoing political tensions.
 
-US intelligence agencies report no sign that Cuba’s government is close to collapse after more than a year of economic and military pressure from President Donald Trump. Sources indicate that recent US strikes on a Havana naval facility are unlikely to prompt a change in government.
+Pakistan Tehreek-e-Insaf (PTI) has stated that the ruling coalition partners are engaging in shadow-boxing, pointing to political posturing amidst the country's ongoing political developments. The remarks highlight the persistent friction between the government and the opposition.
 
-امریکی انٹیلی جنس ایجنسیوں کا کہنا ہے کہ صدر ڈونلڈ ٹرمپ کے ایک سال سے زائد عرصے کے معاشی اور فوجی دباؤ کے باوجود کیوبا کی حکومت کے خاتمے کے کوئی آثار نظر نہیں آتے۔ ذرائع کے مطابق ہوانا میں امریکی فضائی حملوں سے بھی حکومت کی تبدیلی کا امکان کم ہے۔
+پاکستان تحریک انصاف (پی ٹی آئی) کا کہنا ہے کہ حکومتی اتحادی آپس میں شیڈو باکسنگ کر رہے ہیں۔ یہ بیان ملک کی موجودہ سیاسی صورتحال اور حکومت و اپوزیشن کے درمیان جاری کشیدگی کے پس منظر میں سامنے آیا ہے۔
 
-According to a CNN report cited by Geo News
+First reported by Dawn
 
-#Cuba #USPolitics #DonaldTrump #Intelligence #Havana
+#PTI #PakistanPolitics #DawnNews
 ```
 
-### Pakistani banks strengthen cybersecurity following emerging hacking threats  [NORMAL]
-- Poster: سائبر خطرات کے پیش نظر پاکستانی بینکوں کی سکیورٹی سخت / Pakistani banks strengthen cybersecurity amid threats | category tech
-- Alternative headline: Cybersecurity task force holds inaugural meeting to address global threats
+### Russia and Ukraine exchange deadly strikes hours before truce  [NORMAL]
+- Poster: روس اور یوکرین کے درمیان جنگ بندی سے قبل حملے / Russia and Ukraine exchange strikes before truce | category war
+- Alternative headline: New Year ceasefire begins after heavy strikes between Russia and Ukraine
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFA4RHROVk80LVpXbmdFaVNaa2JkX0hqTmVlSU1tRHZJdHRQOENzSEVlTnJGbEswZ1VQeFFBWlVFT3NWX0JRZ3M1S2tLanRWVjg4UTY2cXdKVEx6MU9JX0FERnRtVE5xM053WXk5YTZKNWNCNENXNTl5dWhnUdIBgwFBVV95cUxPdFplODg2Qk9Ycm5OVTB4SnlzZGM4cUo2M2xPOFRvQXlxekhCQ2VHZFFHb3JWTEJuNEd2VE45cnQtNl9GVFd4cDFDX3dOY2NDRVBQT2FtZ29sZUMxVVRHcm5uV2EwdE91ZnlhSVoya1VQRlJrdTJ0cWFpYjFXV2RxY0dQSQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMie0FVX3lxTFA4RHROVk80LVpXbmdFaVNaa2JkX0hqTmVlSU1tRHZJdHRQOENzSEVlTnJGbEswZ1VQeFFBWlVFT3NWX0JRZ3M1S2tLanRWVjg4UTY2cXdKVEx6MU9JX0FERnRtVE5xM053WXk5YTZKNWNCNENXNTl5dWhnUdIBgwFBVV95cUxPdFplODg2Qk9Ycm5OVTB4SnlzZGM4cUo2M2xPOFRvQXlxekhCQ2VHZFFHb3JWTEJuNEd2VE45cnQtNl9GVFd4cDFDX3dOY2NDRVBQT2FtZ29sZUMxVVRHcm5uV2EwdE91ZnlhSVoya1VQRlJrdTJ0cWFpYjFXV2RxY0dQSQ?oc=5
-- Supporting coverage: TechJuice, TechJuice, The Express Tribune
-- Keywords: cybersecurity, Pakistani banks, cyber threats, task force, hacking, national response | hashtags: #CyberSecurity #Pakistan #Banking #TechNews #Hacking
-- Scheduled: Thu 31 Dec, 04:09 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGItUHJBenB2UVJxbFFSS296ZlNFOXRIX0RjN0lwZFJYVzNIQ0xjODBId1dKNmY5SjZVcjcxa2Y2WHpRT3UtSmFCc0g2akNLR21OcFNJZnltNGdTNHN4QzJNOXA3MXRtT2t1VDdTMGhoYzNnbnJFUXJ3bWNwYjNwM3lyX2NpeGV6REFpdVlYeVB3MFVHZlE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGItUHJBenB2UVJxbFFSS296ZlNFOXRIX0RjN0lwZFJYVzNIQ0xjODBId1dKNmY5SjZVcjcxa2Y2WHpRT3UtSmFCc0g2akNLR21OcFNJZnltNGdTNHN4QzJNOXA3MXRtT2t1VDdTMGhoYzNnbnJFUXJ3bWNwYjNwM3lyX2NpeGV6REFpdVlYeVB3MFVHZlE?oc=5
+- Supporting coverage: DW.com, BBC World, BBC, Anadolu Ajansı, Around Prague, The Guardian
+- Keywords: Russia-Ukraine war, ceasefire, deadly strikes, truce, conflict | hashtags: #RussiaUkraineWar #Ceasefire #WorldNews
+- Scheduled: Thu 31 Dec, 08:38 AM PKT
 - Caption:
 ```
-A newly formed cybersecurity task force has held its inaugural meeting to bolster Pakistan's national response to global cyber threats and protect banking systems.
+Russia and Ukraine exchanged deadly strikes just hours before a newly announced ceasefire went into effect.
 
-Pakistani banks are actively strengthening their cybersecurity measures following recent hacking threats. A dedicated cybersecurity task force has held its inaugural meeting to establish a robust national response mechanism against evolving global cyber challenges.
+Russia and Ukraine exchanged deadly military strikes hours before a scheduled ceasefire came into effect. The latest violence underscores the deep hostility and fragile nature of truce agreements between the warring nations as new diplomatic efforts unfold.
 
-حالیہ ہیکنگ کے خطرات کے بعد پاکستانی بینکوں نے اپنی سائبر سکیورٹی کو مزید سخت کرنا شروع کر دیا ہے۔ سائبر سکیورٹی ٹاسک فورس نے عالمی سائبر خطرات سے نمٹنے کے لیے اپنے پہلے اجلاس کا انعقاد کیا ہے۔
+روس اور یوکرین نے جنگ بندی کے نفاذ سے چند گھنٹے قبل ایک دوسرے پر شدید حملے کیے۔ اس تازہ تشدد سے دونوں ملکوں کے درمیان جاری تنازعہ اور جنگ بندی کے معاہدوں کی نزاکت کا اندازہ ہوتا ہے۔
 
-First reported by The Express Tribune
+First reported by Dawn; also reported by BBC and Al Jazeera
 
-#CyberSecurity #Pakistan #Banking #TechNews #Hacking
+#RussiaUkraineWar #Ceasefire #WorldNews
 ```
 
-### Daily editorial cartoon highlights key national issues on December 31  [NORMAL]
-- Poster: روزنامہ ایکسپریس ٹریبیون کا کارٹون: ۳۱ دسمبر ۲۰۲۶ / Daily cartoon highlights national issues | category other
-- Alternative headline: Islamabad news highlights featured in daily epaper cartoon
+### US deported about 770 Pakistanis under Trump administration  [NORMAL]
+- Poster: امریکی دور حکومت میں تقریباً 770 پاکستانی ملک بدر / US deports around 770 Pakistanis | category world
+- Alternative headline: Reports indicate US deported 770 Pakistani nationals
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTE56d0kyWDRpMHFrRmtzU1p1NHFUTnBrazA4MlNFQ1o2RUNHZ05BNWZicXdTcGE2X3VHNEd6S21icjRiRjJtekJMNDhCU25kZThXYlhzZERFdUJ3VG0xZ0g2OA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiYEFVX3lxTE56d0kyWDRpMHFrRmtzU1p1NHFUTnBrazA4MlNFQ1o2RUNHZ05BNWZicXdTcGE2X3VHNEd6S21icjRiRjJtekJMNDhCU25kZThXYlhzZERFdUJ3VG0xZ0g2OA?oc=5
-- Supporting coverage: Pakistan Today, The Express Tribune, The Express Tribune
-- Keywords: editorial cartoon, epaper, Islamabad news, daily cartoon, Express Tribune, Pakistan Today | hashtags: #Cartoon #Editorial #PakistanNews #Epaper #DailyUpdate
-- Scheduled: Thu 31 Dec, 04:19 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3F0QTkzZTFMTk5RQi1aam9OckFPWmVYdVdxMnRaUmlTX256Y3hYNV9uNFZjXzFXUWxKTjNsREJoRC1NaWlvRWU4WHZfeWZBOEVlbXpNMHFXX2lVNm1oaUxjVDJ5S0ozQU1OdTlJaS1sQ3hMNGVfaEY4YTBFTHJCamxZZU9xX1pXVURlVTc2NUhjcmRBQjdaSUxpTmNULXdYaDVRYmJ3bzN0NWdRQnZF?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3F0QTkzZTFMTk5RQi1aam9OckFPWmVYdVdxMnRaUmlTX256Y3hYNV9uNFZjXzFXUWxKTjNsREJoRC1NaWlvRWU4WHZfeWZBOEVlbXpNMHFXX2lVNm1oaUxjVDJ5S0ozQU1OdTlJaS1sQ3hMNGVfaEY4YTBFTHJCamxZZU9xX1pXVURlVTc2NUhjcmRBQjdaSUxpTmNULXdYaDVRYmJ3bzN0NWdRQnZF?oc=5
+- Supporting coverage: Dawn, Dawn Latest
+- Keywords: US deportations, Pakistani nationals, Trump administration, immigration, US | hashtags: #USDeportations #Pakistan #Immigration
+- Scheduled: Thu 31 Dec, 08:48 AM PKT
 - Caption:
 ```
-The Express Tribune and Pakistan Today feature their daily editorial cartoons capturing political and social highlights on December 31, 2026.
+Sources indicate that the United States has deported approximately 770 Pakistani nationals under the Trump administration.
 
-The Express Tribune and Pakistan Today published their daily editorial cartoons for December 31, 2026, offering satirical commentary on current national highlights and political developments as the year comes to a close.
+According to reports citing sources, the United States has deported approximately 770 Pakistani nationals during the Trump administration. The figures highlight immigration enforcement actions affecting Pakistani citizens abroad.
 
-دی ایکسپریس ٹریبیون اور پاکستان ٹوڈے نے ۳۱ دسمبر ۲۰۲۶ کے لیے اپنا روزانہ کا ادارتی کارٹون شائع کیا ہے، جس میں سال کے اختتام پر ملکی سیاسی اور سماجی صورتحال پر طنزیہ تبصرہ کیا گیا ہے۔
+ذرائع کے مطابق ٹرمپ انتظامیہ کے دور میں امریکہ سے تقریباً 770 پاکستانی شہریوں کو ملک بدر کیا گیا ہے۔ یہ اعداد و شمار تارکین وطن کے خلاف سخت امریکی امیگریشن پالیسیوں کی عکاسی کرتے ہیں۔
 
-First reported by The Express Tribune
+First reported by Dawn
 
-#Cartoon #Editorial #PakistanNews #Epaper #DailyUpdate
+#USDeportations #Pakistan #Immigration
 ```
 
-### Pakistan security forces eliminate 4,813 militants in over 77,000 operations during 2026  [NORMAL]
-- Poster: ۲۰۲۶ میں سکیورٹی فورسز کے آپریشنز، ۴۸۱۳ عسکریت پسند ہلاک / 4813 militants killed in security operations during 2026 | category security
-- Alternative headline: Counter-terrorism operations in 2026 mark 85 percent increase in militant casualties
+### Sindh rebuilds one million homes amid new provinces debate  [NORMAL]
+- Poster: نئے صوبوں کی بحث کے دوران سندھ میں 1 ملین گھروں کی تعمیر / Sindh rebuilds 1m homes amid debate | category other
+- Alternative headline: Sindh progresses on 1 million homes amid political debate
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistans-security-forces-eliminated-4813-militants-in-operations-in-2026 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistans-security-forces-eliminated-4813-militants-in-operations-in-2026
-- Supporting coverage: ARY News, Pakistan Today
-- Keywords: militants killed, security forces, counter-terrorism, Pakistan operations, 2026 casualties, intelligence-based operations | hashtags: #PakistanArmy #CounterTerrorism #SecurityForces #Pakistan #2026
-- Scheduled: Thu 31 Dec, 04:29 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQY19PdFotOFpCNjBBZnF4ZFBGUjZXdFd2R0pwQzl3d2NMMEplU3E0eG9fT0ZYbjR0NmREREhFTzg0RXRCalZDV2dhNU81cDg2N05WQ21CRjNldXF6VmN4MGpUNVBwLU93RjBuWnRuSEU5S04tNzgyWVllOGk0U2VBMVlwclNSUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQY19PdFotOFpCNjBBZnF4ZFBGUjZXdFd2R0pwQzl3d2NMMEplU3E0eG9fT0ZYbjR0NmREREhFTzg0RXRCalZDV2dhNU81cDg2N05WQ21CRjNldXF6VmN4MGpUNVBwLU93RjBuWnRuSEU5S04tNzgyWVllOGk0U2VBMVlwclNSUQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: Sindh housing, rebuilding homes, new provinces, political debate, Sindh | hashtags: #Sindh #HousingReconstruction #PakistanPolitics
+- Scheduled: Thu 31 Dec, 08:58 AM PKT
 - Caption:
 ```
-Pakistan's security forces killed 4,813 militants across 77,610 counter-terrorism operations in 2026, marking a record single-year increase driven by improved intelligence.
+Sindh is moving forward with rebuilding one million homes amid an ongoing political debate regarding the creation of new provinces.
 
-The government of Pakistan announced that security forces eliminated 4,813 militants in 77,610 counter-terrorism operations across the country throughout 2026. Officials attributed the 85 percent increase in casualties to better intelligence gathering, technological integration, and targeted cross-border strikes.
+The Sindh government is actively rebuilding one million homes for affected populations while a broader political debate regarding the creation of new provinces continues across the political landscape.
 
-حکومتِ پاکستان کے مطابق سال ۲۰۲۶ء میں ملک بھر میں ۷۷,۶۱۰ انسدادِ دہشت گردی کے آپریشنز کے دوران ۴,۸۱۳ عسکریت پسندوں کو ہلاک کیا گیا۔ حکام کا کہنا ہے کہ بہتر انٹیلی جنس اور ٹیکنالوجی کے استعمال کی وجہ سے ہلاکتوں میں ۸۵ فیصد اضافہ ریکارڈ کیا گیا۔
+نئے صوبوں کی تشکیل پر جاری سیاسی بحث کے درمیان سندھ میں ایک ملین گھروں کی تعمیر کا کام جاری ہے۔ یہ منصوبہ متاثرہ خاندانوں کی بحالی کے لیے انتہائی اہمیت کا حامل ہے۔
 
-First reported by ARY News
+First reported by Dawn
 
-#PakistanArmy #CounterTerrorism #SecurityForces #Pakistan #2026
+#Sindh #HousingReconstruction #PakistanPolitics
 ```
 
-### The Express Tribune explores diplomatic discourse surrounding Pakistan and BRICS  [NORMAL]
-- Poster: پاکستان اور برکس کے تعلقات پر اہم سفارتی بحث جاری / Pakistan and BRICS diplomatic engagement discussed | category politics
-- Alternative headline: Pakistan's diplomatic engagement with BRICS analyzed in recent report
+### ISPR reports record number of terrorists killed in 2026  [NORMAL]
+- Poster: 2026 میں سیکیورٹی آپریشنز کے دوران ریکارڈ دہشت گرد ہلاک: آئی ایس پی آر / Record terrorists killed in 2026: ISPR | category security
+- Alternative headline: Record number of terrorists neutralized in 2026 operations: ISPR
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zM1hnVXNyUF9MVHpjYU5seW5MRFZKeEkweUFIamgxMnpWdUxMdE00SWlXRG5PX0t1aXhkVUk4aU83bkU4WGdQbnc3Rm85V3kxYmlRSUswbXgzQ1hiUUZ6QmVzdVdXd9IBbkFVX3lxTFBiR2FQX0YxSTBFVGVDaGFHXzJpc1l4bzgwUXRENWZlRW8xeE1BTi1SRkVLUG9KNjFPbEhXclo0SVVJcFVhcDBhYWtvTFYtVmw4Qk1MXzV5MWpYakZzMXYwem9DbWZTSmxhUEZCRFlB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zM1hnVXNyUF9MVHpjYU5seW5MRFZKeEkweUFIamgxMnpWdUxMdE00SWlXRG5PX0t1aXhkVUk4aU83bkU4WGdQbnc3Rm85V3kxYmlRSUswbXgzQ1hiUUZ6QmVzdVdXd9IBbkFVX3lxTFBiR2FQX0YxSTBFVGVDaGFHXzJpc1l4bzgwUXRENWZlRW8xeE1BTi1SRkVLUG9KNjFPbEhXclo0SVVJcFVhcDBhYWtvTFYtVmw4Qk1MXzV5MWpYakZzMXYwem9DbWZTSmxhUEZCRFlB?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan and BRICS, BRICS bloc, diplomatic engagement, foreign policy, economic cooperation, Express Tribune | hashtags: #Pakistan #BRICS #ForeignPolicy #Diplomacy #Economy
-- Scheduled: Thu 31 Dec, 04:39 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQdk5sdVNPbjlxdjlsSTF1NDFoSXdkVVZGRjdWdEMyZ2htdktpbU02Q3hPaGpHNHZFZ3NjS3hWcHhGSTVTQ2g3NXVGaHBQbjd1SjhjcU5JVno4X3c3SktvS2hITC1DQ1hlT0dVWkRTdWViZ2Y5QjBjeGFoeGVtY3RNRU02alZPdzA1dTluTmNmV1ZxN0tObU9vWGxub1Z0UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQdk5sdVNPbjlxdjlsSTF1NDFoSXdkVVZGRjdWdEMyZ2htdktpbU02Q3hPaGpHNHZFZ3NjS3hWcHhGSTVTQ2g3NXVGaHBQbjd1SjhjcU5JVno4X3c3SktvS2hITC1DQ1hlT0dVWkRTdWViZ2Y5QjBjeGFoeGVtY3RNRU02alZPdzA1dTluTmNmV1ZxN0tObU9vWGxub1Z0UQ?oc=5
+- Supporting coverage: Dawn, Dawn Pakistan
+- Keywords: ISPR, terrorists killed, security operations, 2026, Pakistan military | hashtags: #ISPR #SecurityForces #PakistanArmy
+- Scheduled: Thu 31 Dec, 09:08 AM PKT
 - Caption:
 ```
-Recent reports examine Pakistan's evolving diplomatic stance and potential engagement with the BRICS economic bloc.
+The military's media wing reports that a record number of terrorists were killed in security operations throughout 2026.
 
-Recent media reports examine Pakistan's diplomatic position regarding the BRICS bloc, exploring potential avenues for economic cooperation and international alignment in a changing geopolitical landscape.
+According to the Inter-Services Public Relations (ISPR), security forces killed a record number of terrorists during operations conducted in 2026, marking a significant milestone in anti-militancy efforts across the country.
 
-حالیہ میڈیا رپورٹس میں برکس بلاک کے حوالے سے پاکستان کے سفارتی مؤقف اور اقتصادی تعاون کے امکانات کا جائزہ لیا گیا ہے۔
+پاک فوج کے شعبہ تعلقات عامہ (آئی ایس پی آر) کے مطابق سال 2026 کے دوران سیکیورٹی آپریشنز میں ریکارڈ تعداد میں دہشت گردوں کو ہلاک کیا گیا ہے، جو ملک میں انسداد دہشت گردی کی کوششوں میں ایک اہم پیش رفت ہے۔
 
-First reported by The Express Tribune
+First reported by Dawn
 
-#Pakistan #BRICS #ForeignPolicy #Diplomacy #Economy
+#ISPR #SecurityForces #PakistanArmy
 ```
 
-### Pakistan and Iran explore bilateral water resource collaboration opportunities  [NORMAL]
-- Poster: پاکستان اور ایران کا پانی کے شعبے میں تعاون بڑھانے پر غور / Pakistan and Iran seek water collaboration | category other
-- Alternative headline: Neighboring nations discuss cooperative measures for water management
+### Meta AI chief apologises after using offensive term for humans  [NORMAL]
+- Poster: میٹا کے اے آئی چیف نے انسانوں سے متعلق نازیبا الفاظ پر معذرت کر لی / Meta AI chief apologises for remarks | category tech_ai
+- Alternative headline: Meta AI executive issues apology for derogatory remarks about humans
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjZodGloNWVWZENuYk8wLUNUdlhVb0dtUU9xSEZBYjJQMjFELXVaZEp1N2lKdHJzbHE1ZXVHQk9IZFV4anJ6aUlfaF9YSDdOY2s3MUY3VllnRHlsbXp6QUpUMHBIckJSNnpDOUJYWjZLOWFoWWRUSWsyWGw4VWJyWNIBiAFBVV95cUxPVkFGSUI2YXBFMnJYV0N1Y1piODJucUJxaVhZblBtUVF3Qy15eGxQLVdiNzhJRVEzb25BLXBDY1pOdWh4S1hOczY5ZGluM1FBV29vWlVSVFNpNTZSeTlqdlMtcGVXNlR1QUJ5b0ppZDVuVEFqNHJxZ2I2Wnp1Um1KSjNCT0VnWEti?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjZodGloNWVWZENuYk8wLUNUdlhVb0dtUU9xSEZBYjJQMjFELXVaZEp1N2lKdHJzbHE1ZXVHQk9IZFV4anJ6aUlfaF9YSDdOY2s3MUY3VllnRHlsbXp6QUpUMHBIckJSNnpDOUJYWjZLOWFoWWRUSWsyWGw4VWJyWNIBiAFBVV95cUxPVkFGSUI2YXBFMnJYV0N1Y1piODJucUJxaVhZblBtUVF3Qy15eGxQLVdiNzhJRVEzb25BLXBDY1pOdWh4S1hOczY5ZGluM1FBV29vWlVSVFNpNTZSeTlqdlMtcGVXNlR1QUJ5b0ppZDVuVEFqNHJxZ2I2Wnp1Um1KSjNCT0VnWEti?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: water collaboration, Pakistan and Iran, water resources, bilateral cooperation, neighboring nations, Express Tribune | hashtags: #Pakistan #Iran #WaterResources #BilateralRelations #Environment
-- Scheduled: Thu 31 Dec, 04:49 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlZYc1pqOUY5VTVra3g2aGZFamZocEFDdVpuYjBxRENoTHZuZEJ0WXpoNUxOQS1yM3QwSzhEVnk4OEFLMGI0bmJhanVXczB1ekdvOVhHMjB4eGE5NmtyR0Z0bGRPZlppUjhueTFCUTBiYUNhNTNhRjBlQ01PYWVLa0ctWGhaZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlZYc1pqOUY5VTVra3g2aGZFamZocEFDdVpuYjBxRENoTHZuZEJ0WXpoNUxOQS1yM3QwSzhEVnk4OEFLMGI0bmJhanVXczB1ekdvOVhHMjB4eGE5NmtyR0Z0bGRPZlppUjhueTFCUTBiYUNhNTNhRjBlQ01PYWVLa0ctWGhaZw?oc=5
+- Supporting coverage: Dawn
+- Keywords: Meta AI, AI chief, apology, offensive remarks, Meta | hashtags: #Meta #ArtificialIntelligence #TechNews
+- Scheduled: Thu 31 Dec, 09:18 AM PKT
 - Caption:
 ```
-Pakistan and Iran have engaged in discussions to explore bilateral cooperation in water resource management and related sectors.
+The chief of Meta AI has issued an apology after using an offensive term to describe humans.
 
-Pakistan and Iran are actively seeking enhanced collaboration in water resource management, discussing potential bilateral frameworks to address shared environmental and developmental challenges between the neighboring countries.
+Meta's artificial intelligence chief has issued a formal apology after referring to humans using an offensive slur, sparking widespread discussion regarding corporate conduct and AI leadership ethics.
 
-پاکستان اور ایران نے پانی کے وسائل کے انتظام میں تعاون کو بڑھانے کے لیے بات چیت کی ہے تاکہ دونوں ہمسایہ ممالک کے درمیان مشترکہ ماحولیاتی چیلنجز سے نمٹا جا سکے۔
+میٹا کے مصنوعی ذہانت کے سربراہ نے انسانوں کے لیے ایک نازیبا لفظ استعمال کرنے پر باضابطہ معذرت کر لی ہے، جس پر تکنیکی حلقوں میں کافی بحث چھڑ گئی ہے۔
 
-First reported by The Express Tribune
+First reported by Dawn
 
-#Pakistan #Iran #WaterResources #BilateralRelations #Environment
+#Meta #ArtificialIntelligence #TechNews
 ```
 
-- Indian outlets blocked this run: 3 items
+- Indian outlets blocked this run: 9 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -369,34 +371,25 @@ First reported by The Express Tribune
 - [queued] promo | [YouTube] PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DI | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
-- [queued] normal | Sahibzada Farhan tops ICC T20 batting rankings | Wed 30 Dec, 11:08 PM PKT
-- [queued] normal | Pakistan win four Scottish squash titles | Wed 30 Dec, 11:18 PM PKT
-- [queued] normal | Proposed Islamabad administrative unit to devolve powers to assembly h | Wed 30 Dec, 11:28 PM PKT
-- [queued] normal | Pakistan secures $468 million in ADB loans for water and agriculture | Wed 30 Dec, 11:38 PM PKT
 - [queued] promo | [YouTube] WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & P | Thu 31 Dec, 03:59 AM PKT
-- [queued] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
+- [published] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
 - [queued] normal | Pakistani banks strengthen cybersecurity following emerging hacking th | Thu 31 Dec, 04:09 AM PKT
 - [queued] normal | Daily editorial cartoon highlights key national issues on December 31 | Thu 31 Dec, 04:19 AM PKT
 - [queued] normal | Pakistan security forces eliminate 4,813 militants in over 77,000 oper | Thu 31 Dec, 04:29 AM PKT
 - [queued] normal | The Express Tribune explores diplomatic discourse surrounding Pakistan | Thu 31 Dec, 04:39 AM PKT
 - [queued] normal | Pakistan and Iran explore bilateral water resource collaboration oppor | Thu 31 Dec, 04:49 AM PKT
+- [queued] normal | PTI accuses ruling allies of engaging in shadow-boxing | Thu 31 Dec, 08:28 AM PKT
+- [queued] normal | Russia and Ukraine exchange deadly strikes hours before truce | Thu 31 Dec, 08:38 AM PKT
+- [queued] normal | US deported about 770 Pakistanis under Trump administration | Thu 31 Dec, 08:48 AM PKT
+- [queued] normal | Sindh rebuilds one million homes amid new provinces debate | Thu 31 Dec, 08:58 AM PKT
+- [queued] normal | ISPR reports record number of terrorists killed in 2026 | Thu 31 Dec, 09:08 AM PKT
+- [queued] normal | Meta AI chief apologises after using offensive term for humans | Thu 31 Dec, 09:18 AM PKT
 
 ## Publishing this run
-- Published 'Snapchat owner agrees to pay up to $500m in US child safety settlement'.
+- Published 'US intelligence sees no sign of Cuba's government collapsing under Trump's pressure'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 6878 | output tokens: 3530
-- Errors: 4
+- Calls: 3 | prompt tokens: 7360 | output tokens: 3085
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
