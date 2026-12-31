@@ -348357,7 +348357,1473 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77c46c3e799ef04dbe5f1301",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:00:42+00:00",
+      "last_update": "2026-12-31T11:26:10+00:00",
+      "event": "22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "affairs",
+        "based",
+        "conducted",
+        "effor",
+        "five",
+        "forces",
+        "ibos",
+        "intelligence",
+        "inter",
+        "ispr",
+        "khyber",
+        "killed",
+        "martyred",
+        "media",
+        "military",
+        "ongoing",
+        "operations",
+        "pakhtunkhwa",
+        "public",
+        "pursuance",
+        "relations",
+        "said",
+        "security",
+        "services",
+        "soldiers",
+        "statement",
+        "terrorists",
+        "that",
+        "the",
+        "thursday",
+        "were",
+        "while",
+        "wing"
+      ],
+      "source_excerpt": "The military’s media affairs wing said on Thursday that 22 terrorists were killed while five soldiers were martyred as security forces conducted intelligence-based operations (IBOs) across Khyber Pakhtunkhwa. In a statement, Inter-Services Public Relations (ISPR) said: “In pursuance of ongoing effor",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr",
+          "published_at": "2026-12-31T09:00:42+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pZRG5MWkJObzdCYUREV0VhZ0hQVGZVNnd6eHJRYjRsQmpVbFlva1Fnb1AwQnZvMEdnVEtoZmtnVW0xdmtKV094VmZvYmtBNVo0WExnTmpkNFBtR2F2bVZ0bVpwYmNMQzkxRWxBczJZMmZwZ1dWazZQOVJ4TmQ5bjFmVFFzZmZkRlBfQWNDeW9jdFpGNzNOUzZ2NVA3YmNUTDZTbldvUGxobGpUWVVUM3NsLVM1aFNvc3pEa1NRVC1vTXdjcE51MkV3?oc=5",
+          "published_at": "2026-12-31T09:07:11+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/five-soldiers-martyred-22-terrorists-killed-in-kp-operations-ispr",
+          "published_at": "2026-12-31T09:14:13+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFAweFVQOWVBOUcydF9aVGNZd1Y3Yi1nYnZrWG42Vy1QZ3YtSlFfUVczRml2UVJic21EYlZuZUx5YTdGdTR4SlJXLXUydkNYYVlUanEySVVHQ1V2d1pMbC1MY045ZjF2aFUtVW45WW9WdlEzYV8tOG93MmVVdjRNLWdpbUJIX0RwWkZnTlBoeldYZw?oc=5",
+          "published_at": "2026-12-31T09:44:44+00:00"
+        },
+        {
+          "name": "The Current",
+          "url": "https://thecurrent.pk/security-forces-kill-22-terrorists-in-kp-five-soldiers-martyred/",
+          "published_at": "2026-12-31T11:26:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr",
+        "publisher_url": "https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "716a2b4e1e4d70c4f59a9073",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:15:52+00:00",
+      "last_update": "2026-12-31T10:59:26+00:00",
+      "event": "Pak ID to offer online passport, NADRA and visa services from January 1",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "from",
+        "january",
+        "nadra",
+        "offer",
+        "online",
+        "pak",
+        "passport",
+        "services",
+        "visa"
+      ],
+      "source_excerpt": "Pak ID to offer online passport, NADRA and visa services from January 1",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1",
+          "published_at": "2026-12-31T09:15:52+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697169-pakistanis-to-access-passport-visa-nadra-services-online-through-pakid-app-from-jan-1",
+          "published_at": "2026-12-31T10:49:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaG9IVmJwU242UmJWb3VXZ1dseXZtMkVvZG9ITmQ0ZlJjQ19ZZDBMZHVQSHBEX1pLOGM0MDVaVEhpZnF0bG9iajVsYWR2Ym5fTThhbVRfNGJOYmYtcEFQMnR5U0JodFpNWHpod005Mi1CTGZPRm5yaFladEpqR3BkUmN0SWZNRE91QXQ3Y3pMc3hTR055UnVHM3Y2cTdvcmRTd2RndjVGVkQzd05MdU01WjdtNjRRUk1jcnc?oc=5",
+          "published_at": "2026-12-31T10:49:00+00:00"
+        },
+        {
+          "name": "PhoneWorld",
+          "url": "https://www.phoneworld.com.pk/passport-nadra-visa-services-online-pakid-january-1-2027/",
+          "published_at": "2026-12-31T10:59:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1",
+        "publisher_url": "https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cb58848cd33b7d69b217a2d6",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T08:34:27+00:00",
+      "last_update": "2026-12-31T10:20:45+00:00",
+      "event": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cited",
+        "cuba",
+        "developing",
+        "found",
+        "has",
+        "intelligence",
+        "missiles",
+        "not",
+        "say",
+        "sources",
+        "that",
+        "trump"
+      ],
+      "source_excerpt": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "published_at": "2026-12-31T08:34:27+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+          "published_at": "2026-12-31T10:20:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+        "publisher_url": "https://arynews.tv/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c3f7232bdd9bbbb9c257d068",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:59:55+00:00",
+      "last_update": "2026-12-31T10:24:17+00:00",
+      "event": "Gold price in Pakistan latest - December 31, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "december",
+        "gold",
+        "latest",
+        "pakistan",
+        "price",
+        "samaa"
+      ],
+      "source_excerpt": "Gold price in Pakistan latest - December 31, 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVHUzWVJYdXJValdibGgzdFhiU2ZuUU5VbHR5aFgyOFFleTRZTzljcjRjRFhBM3lPTlJoRnVGcFVNRVo4bVQ2YkZxWWZJdGVxNkQyTjZvNGU2Q2c4TGZpbGkyUmlHVkRPaDZUdThoWGZjRVRoRVVjSTZudEt4UQ?oc=5",
+          "published_at": "2026-12-31T09:59:55+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uZ0JwYUs0S2hpZk90X1R0SjNKbWJZckpHcWpLbW1lQTRpb0tKcjNRUzRHdk1OOE5OSEVDNEFhLXV4aE9xRFJmUGlxZjJLTXNLeEpWZzRqeE1JN3JTcUZ6TXJhZ2s1OW9fTzl3N0FIM1hseEc5UnZkS1pMSHRqR3c?oc=5",
+          "published_at": "2026-12-31T10:24:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVHUzWVJYdXJValdibGgzdFhiU2ZuUU5VbHR5aFgyOFFleTRZTzljcjRjRFhBM3lPTlJoRnVGcFVNRVo4bVQ2YkZxWWZJdGVxNkQyTjZvNGU2Q2c4TGZpbGkyUmlHVkRPaDZUdThoWGZjRVRoRVVjSTZudEt4UQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "05268611cf65fd2afe1dba78",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:35:45+00:00",
+      "last_update": "2026-12-31T09:46:32+00:00",
+      "event": "Rangers arrest high-value terrorist in Lyari operation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "high",
+        "lyari",
+        "operation",
+        "rangers",
+        "samaa",
+        "terrorist",
+        "value"
+      ],
+      "source_excerpt": "Rangers arrest high-value terrorist in Lyari operation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMU9UcE9uOGNpQWlTN3dMeWpaam85NFRpVnVVNFNzLVVtTjNsUXVCQURDWk1vdk1MVE9ma040TTJyV2xhSjVULWJ1cThqUGNCR1RkT1c2Q0FTODhMLWU0aFlTc3B4TFdHamk4dUwtdk1RNDN6TVB4LXZMOXR4cE8wcm8zcnROd2VMSElSVGdjYw?oc=5",
+          "published_at": "2026-12-31T09:35:45+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054974/rangers-claim-high-value-terrorist-arrested-in-ibo-in-karachis-lyari",
+          "published_at": "2026-12-31T09:46:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMU9UcE9uOGNpQWlTN3dMeWpaam85NFRpVnVVNFNzLVVtTjNsUXVCQURDWk1vdk1MVE9ma040TTJyV2xhSjVULWJ1cThqUGNCR1RkT1c2Q0FTODhMLWU0aFlTc3B4TFdHamk4dUwtdk1RNDN6TVB4LXZMOXR4cE8wcm8zcnROd2VMSElSVGdjYw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "38feda8ab60bb63e63dcb877",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:40:01+00:00",
+      "last_update": "2026-12-31T10:40:01+00:00",
+      "event": "Matthew Spoors’ all-round performance helps Stars thrash Hurricanes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "helps",
+        "hurricanes",
+        "matthew",
+        "performance",
+        "round",
+        "spoors",
+        "stars",
+        "thrash"
+      ],
+      "source_excerpt": "Matthew Spoors’ all-round performance helps Stars thrash Hurricanes",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/matthew-spoors-all-round-performance-helps-stars-thrash-hurricanes",
+          "published_at": "2026-12-31T10:40:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/matthew-spoors-all-round-performance-helps-stars-thrash-hurricanes",
+        "publisher_url": "https://arynews.tv/matthew-spoors-all-round-performance-helps-stars-thrash-hurricanes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e909a5c071d6ed0d91b98b18",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T08:43:31+00:00",
+      "last_update": "2026-12-31T08:43:31+00:00",
+      "event": "Islamabad airport becomes Pakistan's busiest airport in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "airport",
+        "arynews",
+        "becomes",
+        "busiest",
+        "islamabad",
+        "pakistan"
+      ],
+      "source_excerpt": "Islamabad airport becomes Pakistan's busiest airport in 2026 ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSjlVa3lqRS12RDdBbW01VEJSRTdNUVh2YlNCSDdkZHBnYnFVZEZnZjBGb1NjU29PdkktUFpSZmFuU2JjQWtEXzRJYm5SbHJVRUNYcHZaUkd2Mlk2Zk1RczRFZHlVTmp0em1GbTBfSklmVjZ5ZWJkWkZGWUdHY3J5REZ4MWE?oc=5",
+          "published_at": "2026-12-31T08:43:31+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-airport-becomes-pakistans-busiest-airport-in-2026",
+          "published_at": "2026-12-31T08:43:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSjlVa3lqRS12RDdBbW01VEJSRTdNUVh2YlNCSDdkZHBnYnFVZEZnZjBGb1NjU29PdkktUFpSZmFuU2JjQWtEXzRJYm5SbHJVRUNYcHZaUkd2Mlk2Zk1RczRFZHlVTmp0em1GbTBfSklmVjZ5ZWJkWkZGWUdHY3J5REZ4MWE?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9b8b51f6ad227fc56a67ac6d",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:10:32+00:00",
+      "last_update": "2026-12-31T10:10:32+00:00",
+      "event": "xAI preps Grok Bot for Grok 4.8 with new tone rules",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "bot",
+        "for",
+        "grok",
+        "new",
+        "preps",
+        "rules",
+        "tone",
+        "with",
+        "xai"
+      ],
+      "source_excerpt": "xAI preps Grok Bot for Grok 4.8 with new tone rules ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fVzFQT0ExeEFPbzZsVXRkUHBldDhrNHc4VW1zWHhBWXVQTGlFQXptdzFmZkl4eWpCTFl4Zm5CUFBSUFNiM2Q1dnpWZ3gzVTE3b0VRcVJfYjZwVUN6Nm9JNEpvdXZPUS1JRk1oZXdkRVI5VmY5dkRyWkhn?oc=5",
+          "published_at": "2026-12-31T10:10:32+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/xai-preps-grok-bot-for-grok-4-8-with-new-tone-rules",
+          "published_at": "2026-12-31T10:10:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fVzFQT0ExeEFPbzZsVXRkUHBldDhrNHc4VW1zWHhBWXVQTGlFQXptdzFmZkl4eWpCTFl4Zm5CUFBSUFNiM2Q1dnpWZ3gzVTE3b0VRcVJfYjZwVUN6Nm9JNEpvdXZPUS1JRk1oZXdkRVI5VmY5dkRyWkhn?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7c8529626827e80634fbdbf1",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:04:39+00:00",
+      "last_update": "2026-12-31T10:25:02+00:00",
+      "event": "Iran says new US attack would threaten the whole region",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attack",
+        "dawn",
+        "iran",
+        "new",
+        "region",
+        "says",
+        "the",
+        "threaten",
+        "whole",
+        "would"
+      ],
+      "source_excerpt": "Iran says new US attack would threaten the whole region Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcm1PVXVBdjdFX2piSjkwT3VUb1U4TER5YXVSUV9aNy01X2VkUlotQWNHUlJ4Q3NzMDJKX2JuTTZTblNEaGt3dW90WDhVZG00YlVQZTZrUHVlcTExOFdaUWdFUHdzR0hDQ1ZjampYSHF4ejAtNlJRdWxRVzZaUmtVWUczZjFYNFJHb2tBcWdSRkotQ1E?oc=5",
+          "published_at": "2026-12-31T09:04:39+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY29WOWl0UUdialJFLUZDWkdkcnRQOGVaazR6aE84ZGhUc0xsWlFPa01jYkwyM0o2akJnbXprMGNxaFoyQlMxclFPWFVUSFh6NWl1WGhvdzB2V0U2X0NxRWk0WFZNN0p0REVlbEZZT0wyd2l1b0c2d3hBQWJrdnJyRWk1ckRxenNWeDM4c25kZw?oc=5",
+          "published_at": "2026-12-31T10:25:02+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcm1PVXVBdjdFX2piSjkwT3VUb1U4TER5YXVSUV9aNy01X2VkUlotQWNHUlJ4Q3NzMDJKX2JuTTZTblNEaGt3dW90WDhVZG00YlVQZTZrUHVlcTExOFdaUWdFUHdzR0hDQ1ZjampYSHF4ejAtNlJRdWxRVzZaUmtVWUczZjFYNFJHb2tBcWdSRkotQ1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "69dc19230c36d15e960dbdf7",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:18:58+00:00",
+      "last_update": "2026-12-31T10:18:58+00:00",
+      "event": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "400",
+        "after",
+        "dawn",
+        "lift",
+        "made",
+        "must",
+        "removal",
+        "restrictions",
+        "russian",
+        "sanctions",
+        "says",
+        "systems",
+        "turkiye"
+      ],
+      "source_excerpt": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOck0zWktOT1RFQ2IyMWJiV2FiTl9GVHNxcVAyUGc2eGk3bDBQLVpYRTRzMm1kNG1mUURKZWVJR3ZPd3cwSzJieUdHSFNOM3VJdE9ZZ3NXMWNmWFJIM0kxdWlLbDFvMURwYlFkdzM1X2p6eHBpWlQ4S1dpQnplZG1ocm9lNWpRMWpYWHZmdHJVaVZOY2xJcXNZUllmYXhxbU53MzN3WTZfOWc2d2szOEFoeE9WcjRQYmhRWmFPWEctVC04aWhW?oc=5",
+          "published_at": "2026-12-31T10:18:58+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054979/turkiye-says-us-must-lift-sanctions-restrictions-after-removal-of-russian-made-s-400-systems",
+          "published_at": "2026-12-31T10:18:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOck0zWktOT1RFQ2IyMWJiV2FiTl9GVHNxcVAyUGc2eGk3bDBQLVpYRTRzMm1kNG1mUURKZWVJR3ZPd3cwSzJieUdHSFNOM3VJdE9ZZ3NXMWNmWFJIM0kxdWlLbDFvMURwYlFkdzM1X2p6eHBpWlQ4S1dpQnplZG1ocm9lNWpRMWpYWHZmdHJVaVZOY2xJcXNZUllmYXhxbU53MzN3WTZfOWc2d2szOEFoeE9WcjRQYmhRWmFPWEctVC04aWhW?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "54ae657bb173e50ec769a0ab",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:42:14+00:00",
+      "last_update": "2026-12-31T09:42:14+00:00",
+      "event": "2026 in review: Top 10 stories that Dawn readers locked in on",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dawn",
+        "locked",
+        "readers",
+        "review",
+        "stories",
+        "that",
+        "top"
+      ],
+      "source_excerpt": "2026 in review: Top 10 stories that Dawn readers locked in on Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmtSM3hScHBZT21oXzhlM19PbF85TEdDZWItOTN0R0g3Y2dyRm9laGNEVTJhZFB4VWY1VkpDREtoUHozOWFWRXlHUTdSM1k2UV9ycnRRLVRhbFZrcjRKOXRJQ2tib2d1cC0tRFBFM2YtMjRDS2w0aEdfZk1FT3lSOEgtU0Eta1FHWEJpYXJkOHBNWTR6c3VCNzVn?oc=5",
+          "published_at": "2026-12-31T09:42:14+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
+          "published_at": "2026-12-31T09:42:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmtSM3hScHBZT21oXzhlM19PbF85TEdDZWItOTN0R0g3Y2dyRm9laGNEVTJhZFB4VWY1VkpDREtoUHozOWFWRXlHUTdSM1k2UV9ycnRRLVRhbFZrcjRKOXRJQ2tib2d1cC0tRFBFM2YtMjRDS2w0aEdfZk1FT3lSOEgtU0Eta1FHWEJpYXJkOHBNWTR6c3VCNzVn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "077926d14c552cfd50a0433d",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:29:02+00:00",
+      "last_update": "2026-12-31T10:29:34+00:00",
+      "event": "Iran says 'loaded, locked' against threat of renewed US attacks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "attacks",
+        "dawn",
+        "iran",
+        "loaded",
+        "locked",
+        "renewed",
+        "says",
+        "threat"
+      ],
+      "source_excerpt": "Iran says 'loaded, locked' against threat of renewed US attacks Dawn",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamJ4Yy13UEdWTlVhR3FpM244dHhJYjRMdmNJNE9xbV8wRGdEVzNuRWNNeGg1aXotZ2ZfbGl6RG5xOUJqZk1WS3RLdU5ta0xUcFBObWJ0YW1VWFlvSWNfTVNJbnVTOEF0QVh0LWVmWFl5dDhmdHJWNkVqZDJFUlExVnJmYjFwS2dXRlNzZ2NqTXJHNlFqaEpyMkNIX1U0bEJy0gGgAUFVX3lxTE9CbkZxVHA5X2hVWWEwamRvUzBjTWJDRXlOakxvMmpfWElTM0pMRnVmSDltWjBFel8xdlJFRGI5bXI0VGVYSTJza3NXcEhvTkMtRXVkTjA4WllYanpWUDFWNXFsM2w4b0tKT1lqMndnSGNPTmw3dFJ0b2ZYUy1WMmFfcHJpUkNWUnFxWG9QdlBYZDBISnh6ZS14U3RJTVF5Q1E?oc=5",
+          "published_at": "2026-12-31T10:29:02+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGR5NGFQX09vRWdDSWVXSjBNT184eFhaVFhGQ1BXb1ZUaElQeWw4dTF1QWV0RWR4Wm5xYXdKWmZhSDVGekZoWDZfUk1UVUU0aWN1aHkxYkxKQlVsTXJRc3BmRjFaWjl2eUR5S2s1MUNfVzlVTU1lX1g4UUVFaTRaVWR5SExOQndQTGhOYUhRcE4yclRJZlhCM2Fn?oc=5",
+          "published_at": "2026-12-31T10:29:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGR5NGFQX09vRWdDSWVXSjBNT184eFhaVFhGQ1BXb1ZUaElQeWw4dTF1QWV0RWR4Wm5xYXdKWmZhSDVGekZoWDZfUk1UVUU0aWN1aHkxYkxKQlVsTXJRc3BmRjFaWjl2eUR5S2s1MUNfVzlVTU1lX1g4UUVFaTRaVWR5SExOQndQTGhOYUhRcE4yclRJZlhCM2Fn?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "04d1f120ea0345bb09eb1f5d",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T08:50:48+00:00",
+      "last_update": "2026-12-31T09:25:24+00:00",
+      "event": "Nauman Ijaz’s son Zaviyar all smiles at his pastel-themed wedding event",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "event",
+        "his",
+        "ijaz",
+        "nauman",
+        "pastel",
+        "smiles",
+        "son",
+        "themed",
+        "wedding",
+        "zaviyar"
+      ],
+      "source_excerpt": "Nauman Ijaz’s son Zaviyar all smiles at his pastel-themed wedding event",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/nauman-ijazs-son-zaviyar-all-smiles-at-his-pastel-themed-wedding-event",
+          "published_at": "2026-12-31T08:50:48+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVnFYbTdGS1NWVzVHOHN6SWFkbUFWeVhzZHdfR3k5Y25FQjZCeVJ6UmRUR1M4OHNwNUtSS3B2ekRGLW5TTHo3ZExtMktKUHBFR2dzX3hfdGVaRXd5ZnlCb2Vjdy1PODdjRlFicmVBbXZIamxQbVJvU3BveW45dnlfeFg2MFJJYVE?oc=5",
+          "published_at": "2026-12-31T09:25:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/nauman-ijazs-son-zaviyar-all-smiles-at-his-pastel-themed-wedding-event",
+        "publisher_url": "https://arynews.tv/nauman-ijazs-son-zaviyar-all-smiles-at-his-pastel-themed-wedding-event",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c5b3c4dc00c2613a8533715c",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:12:00+00:00",
+      "last_update": "2026-12-31T09:12:00+00:00",
+      "event": "Rashford leads Man Utd charge clear of relegation trouble",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arynews",
+        "charge",
+        "clear",
+        "leads",
+        "man",
+        "rashford",
+        "relegation",
+        "trouble",
+        "utd"
+      ],
+      "source_excerpt": "Rashford leads Man Utd charge clear of relegation trouble ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDNMVlJXX21MOG9HVGRoLXFNRGUxQkVVNnNSQkFRUW1zbHBUMmM1TFBIVUdJMW1yTm5lZXBmRTdpa3dRZFkyNFRmTWl5V2xSZE5KV2lQZVlHM3Z5Zi1DQUpwd2VNYmRmZjJSaExBWG9zam5jRGVsTUZkQTRJVnZ0LUln?oc=5",
+          "published_at": "2026-12-31T09:12:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/rashford-leads-man-utd-charge-clear-of-relegation-trouble",
+          "published_at": "2026-12-31T09:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDNMVlJXX21MOG9HVGRoLXFNRGUxQkVVNnNSQkFRUW1zbHBUMmM1TFBIVUdJMW1yTm5lZXBmRTdpa3dRZFkyNFRmTWl5V2xSZE5KV2lQZVlHM3Z5Zi1DQUpwd2VNYmRmZjJSaExBWG9zam5jRGVsTUZkQTRJVnZ0LUln?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "93c901c33cfe80b2c45ac0ea",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:09:56+00:00",
+      "last_update": "2026-12-31T09:09:56+00:00",
+      "event": "Harry Potter reboot craze sends all 8 original movies into HBO Max top 10",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "all",
+        "arynews",
+        "craze",
+        "harry",
+        "hbo",
+        "into",
+        "max",
+        "movies",
+        "original",
+        "potter",
+        "reboot",
+        "sends",
+        "top"
+      ],
+      "source_excerpt": "Harry Potter reboot craze sends all 8 original movies into HBO Max top 10 ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLXUxeUtQclNzSlRWSXVVRHlaT2g2ZXJLNUN0WHdMNHJDV1huUlpMUHU1TFNXUk5CejU3Njg0OTF4WWNSZjEzdzJzTnE1ajNUbFRvemtSQWdGZGhvUUU1RlNvaUFvaDR6Q3JYdW9aSV9DOEJnUTJ1a2ZDUElFXzhrRWc2R3h4eE9famxwUURDdUlnNVVJQW9V?oc=5",
+          "published_at": "2026-12-31T09:09:56+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/harry-potter-reboot-craze-sends-all-8-original-movies-into-hbo-max-top-10",
+          "published_at": "2026-12-31T09:09:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLXUxeUtQclNzSlRWSXVVRHlaT2g2ZXJLNUN0WHdMNHJDV1huUlpMUHU1TFNXUk5CejU3Njg0OTF4WWNSZjEzdzJzTnE1ajNUbFRvemtSQWdGZGhvUUU1RlNvaUFvaDR6Q3JYdW9aSV9DOEJnUTJ1a2ZDUElFXzhrRWc2R3h4eE9famxwUURDdUlnNVVJQW9V?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e2cc18293d039d33026a57ad",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:31:22+00:00",
+      "last_update": "2026-12-31T09:31:22+00:00",
+      "event": "Punjab partners with Microsoft firms to promote AI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "firms",
+        "microsoft",
+        "partners",
+        "promote",
+        "punjab",
+        "samaa",
+        "with"
+      ],
+      "source_excerpt": "Punjab partners with Microsoft firms to promote AI samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVMwZ1B5RlcwZjU2YUl6OWYxdi1URzlRUEI5XzQ4Y3kxOXZpcGxyTmZiQzdxWUlHUFJieFNnVjhzWHUwbl9FMzhxMXpLSXFfVm9MZWxOU3VJUzcxaElrNkhkZ0hZcE1lTlNRRTduNDh3dWZPbndGUUZPWmVZMG1KVEpVal9VQTFwRDdfbTBEc1cxU2FmdEl5c3REWjU?oc=5",
+          "published_at": "2026-12-31T09:31:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVMwZ1B5RlcwZjU2YUl6OWYxdi1URzlRUEI5XzQ4Y3kxOXZpcGxyTmZiQzdxWUlHUFJieFNnVjhzWHUwbl9FMzhxMXpLSXFfVm9MZWxOU3VJUzcxaElrNkhkZ0hZcE1lTlNRRTduNDh3dWZPbndGUUZPWmVZMG1KVEpVal9VQTFwRDdfbTBEc1cxU2FmdEl5c3REWjU?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e18912d2c9e03067bb554e1e",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:37:53+00:00",
+      "last_update": "2026-12-31T10:37:53+00:00",
+      "event": "Pakistan bans conventional syringes from Jan 1",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bans",
+        "conventional",
+        "from",
+        "jan",
+        "pakistan",
+        "samaa",
+        "syringes"
+      ],
+      "source_excerpt": "Pakistan bans conventional syringes from Jan 1 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnJ3QTBmdU9URG5YTzFrOHlFZXVNVVVHdTQ0LXhHbXN1VmZiTTBUSDVTX2dfY2RpdDM0ZHhDdnd5bmR3WTg1ZVYyZ211M2doVXpZc1FmTE1MNDlmZkEzaUhYNDlGY3VmY180MHpTNEw2X2JRX19PYTN4QXFxcnYtSkVxMG0?oc=5",
+          "published_at": "2026-12-31T10:37:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnJ3QTBmdU9URG5YTzFrOHlFZXVNVVVHdTQ0LXhHbXN1VmZiTTBUSDVTX2dfY2RpdDM0ZHhDdnd5bmR3WTg1ZVYyZ211M2doVXpZc1FmTE1MNDlmZkEzaUhYNDlGY3VmY180MHpTNEw2X2JRX19PYTN4QXFxcnYtSkVxMG0?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ed56f32a6addc27ba84547ce",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:28:52+00:00",
+      "last_update": "2026-12-31T10:28:52+00:00",
+      "event": "Sindh Rangers, CTD arrest wanted TTP-linked terrorist with explosives in Karachi's Lyari",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrest",
+        "ctd",
+        "explosives",
+        "express",
+        "karachi",
+        "linked",
+        "lyari",
+        "rangers",
+        "sindh",
+        "terrorist",
+        "the",
+        "tribune",
+        "ttp",
+        "wanted",
+        "with"
+      ],
+      "source_excerpt": "Sindh Rangers, CTD arrest wanted TTP-linked terrorist with explosives in Karachi's Lyari The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE5NTXJ1U1JPTi1UdzhUbHBhRklPajFWZXNlV3pEUnVfSmNnMUV2cU5peDNReHYyb1Yzd1U0b21QV0NhaUo2R3h5SEx5V0h3c1pyTjRZbWlJOUM2UkwxdXR2V1gxa3M4ZndncUFMUEtrZnVvZ1pFREtONjRmUDRwQjVqd1FzR29fLWdnb1h5eWVjRi14UXZVVXh5cG5RZEJCQTNGSmt0YWY4V2c2OHZ2RHRiQUpwVE9VQUFESC1rcjbSAcgBQVVfeXFMTUdUNFpIdjhnZ3k3c2M0MVJsMVo1dXNzcEN0cDE3MjQzMEZxbHVYbXpraFVGN2duSGVrSHMwcnljREdDcURfck1LanRYakZWRGNYV0NlZWtxTTZ6TjRHUUMyc2tDVDFJMFg2Y0xQaG1ZeW1yaXh6enBWMEZjNlpTUWFKRFJ6MWthM29iZXN2WW5qMC1uRUFkeXhrZ2ZzeElzWElGNktraFVyM3pBTDZUclVvaEdTZG1sZE5xbDFpLWhVNVRsOVQ2TGE?oc=5",
+          "published_at": "2026-12-31T10:28:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE5NTXJ1U1JPTi1UdzhUbHBhRklPajFWZXNlV3pEUnVfSmNnMUV2cU5peDNReHYyb1Yzd1U0b21QV0NhaUo2R3h5SEx5V0h3c1pyTjRZbWlJOUM2UkwxdXR2V1gxa3M4ZndncUFMUEtrZnVvZ1pFREtONjRmUDRwQjVqd1FzR29fLWdnb1h5eWVjRi14UXZVVXh5cG5RZEJCQTNGSmt0YWY4V2c2OHZ2RHRiQUpwVE9VQUFESC1rcjbSAcgBQVVfeXFMTUdUNFpIdjhnZ3k3c2M0MVJsMVo1dXNzcEN0cDE3MjQzMEZxbHVYbXpraFVGN2duSGVrSHMwcnljREdDcURfck1LanRYakZWRGNYV0NlZWtxTTZ6TjRHUUMyc2tDVDFJMFg2Y0xQaG1ZeW1yaXh6enBWMEZjNlpTUWFKRFJ6MWthM29iZXN2WW5qMC1uRUFkeXhrZ2ZzeElzWElGNktraFVyM3pBTDZUclVvaEdTZG1sZE5xbDFpLWhVNVRsOVQ2TGE?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "117619ae47698e729fd86cd9",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:13:45+00:00",
+      "last_update": "2026-12-31T10:13:45+00:00",
+      "event": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "bring",
+        "brings",
+        "country",
+        "currently",
+        "department",
+        "enter",
+        "for",
+        "forecast",
+        "friday",
+        "grip",
+        "iran",
+        "jan",
+        "likely",
+        "located",
+        "meteorological",
+        "new",
+        "night",
+        "over",
+        "pakistan",
+        "parts",
+        "pmd",
+        "rain",
+        "said",
+        "snowfall",
+        "that",
+        "the",
+        "thursday",
+        "under",
+        "upper",
+        "wave",
+        "westerly",
+        "western",
+        "year"
+      ],
+      "source_excerpt": "The Pakistan Meteorological Department (PMD) said on Thursday that a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3. The wave, currently located over Iran, is likely to enter western parts of the country on Friday night, grip upper parts o",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+          "published_at": "2026-12-31T10:13:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+        "publisher_url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "41e9c66b6c6311ca0d009017",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:55:54+00:00",
+      "last_update": "2026-12-31T09:55:54+00:00",
+      "event": "Islamabad police issue strict warning against aerial firing ahead of New Year’s Eve",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aerial",
+        "against",
+        "ahead",
+        "eve",
+        "firing",
+        "islamabad",
+        "issue",
+        "new",
+        "police",
+        "strict",
+        "warning",
+        "year"
+      ],
+      "source_excerpt": "Islamabad police issue strict warning against aerial firing ahead of New Year’s Eve",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/islamabad-police-issue-strict-warning-against-aerial-firing-ahead-of-new-years-eve",
+          "published_at": "2026-12-31T09:55:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/islamabad-police-issue-strict-warning-against-aerial-firing-ahead-of-new-years-eve",
+        "publisher_url": "https://arynews.tv/islamabad-police-issue-strict-warning-against-aerial-firing-ahead-of-new-years-eve",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5af479d975aa715496beded8",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:58:36+00:00",
+      "last_update": "2026-12-31T09:58:36+00:00",
+      "event": "Liberty Chowk to host New Year celebrations as Punjab finalises arrangements",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arrangements",
+        "celebrations",
+        "chowk",
+        "dunya",
+        "finalises",
+        "host",
+        "liberty",
+        "new",
+        "news",
+        "punjab",
+        "year"
+      ],
+      "source_excerpt": "Liberty Chowk to host New Year celebrations as Punjab finalises arrangements Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkI5b1VseTJOdXZzV2FkbTJ6Yml3Vnl2SUhUeXhjZC1xb3NzN3RFZl9tS3RrengxUmxtN21SSVlJclY4aTFscUZyTlZid1B3SWhWNW9BV1M0TW1yWXRqcDljZEJSRW5xRWRic212T1I3QWhkcml1a2dxWVBNdERMMFNTX1dyWnUwUFFPMTJrNFQwWG5Temd0NWY1cXVicFdNSDZQUVdBMEo4Z3ZrejQ00gFWQVVfeXFMUDhPclJIUkVObHZCSzVxUXBEQ2dQRXNuWndTTkNfSHhfd2pkemFISXZRaEhfT1dyQ1daNm5Iem9ydXRkaDBQOHZuYVFMMnFfS0Rxel9zWkE?oc=5",
+          "published_at": "2026-12-31T09:58:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkI5b1VseTJOdXZzV2FkbTJ6Yml3Vnl2SUhUeXhjZC1xb3NzN3RFZl9tS3RrengxUmxtN21SSVlJclY4aTFscUZyTlZid1B3SWhWNW9BV1M0TW1yWXRqcDljZEJSRW5xRWRic212T1I3QWhkcml1a2dxWVBNdERMMFNTX1dyWnUwUFFPMTJrNFQwWG5Temd0NWY1cXVicFdNSDZQUVdBMEo4Z3ZrejQ00gFWQVVfeXFMUDhPclJIUkVObHZCSzVxUXBEQ2dQRXNuWndTTkNfSHhfd2pkemFISXZRaEhfT1dyQ1daNm5Iem9ydXRkaDBQOHZuYVFMMnFfS0Rxel9zWkE?oc=5",
+        "publisher_url": "https://dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "64b3f908cfa4ab3f1e191c9c",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T08:54:00+00:00",
+      "last_update": "2026-12-31T08:54:00+00:00",
+      "event": "Prince William looks back at 2026 highlights in new video",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "arynews",
+        "back",
+        "highlights",
+        "looks",
+        "new",
+        "prince",
+        "video",
+        "william"
+      ],
+      "source_excerpt": "Prince William looks back at 2026 highlights in new video ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYnBuVy1ub0l5QUl4cVBTQVVJX2JXTTVId2tQRzlwOU5NRkxsUEVoYXZlOWcyVXladkRGS2NvLWQ2OHV5Y1pfbkNrdWo3UkxGQVE1emVERng5WG5oOTF5UmhMLVBFOTFvSG1VV3BMWDVxYkpOLVpybkR3RUktbGkyNldR?oc=5",
+          "published_at": "2026-12-31T08:54:00+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/prince-william-looks-back-at-2026-highlights-in-new-video",
+          "published_at": "2026-12-31T08:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYnBuVy1ub0l5QUl4cVBTQVVJX2JXTTVId2tQRzlwOU5NRkxsUEVoYXZlOWcyVXladkRGS2NvLWQ2OHV5Y1pfbkNrdWo3UkxGQVE1emVERng5WG5oOTF5UmhMLVBFOTFvSG1VV3BMWDVxYkpOLVpybkR3RUktbGkyNldR?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b55c1eea0a973396c18bc152",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:16:54+00:00",
+      "last_update": "2026-12-31T09:16:54+00:00",
+      "event": "Major Humanitarian Assistance for Palestine | Pakistan Sends 100 Tons of Aid | Dunya News",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "aid",
+        "assistance",
+        "dunya",
+        "for",
+        "humanitarian",
+        "major",
+        "news",
+        "pakistan",
+        "palestine",
+        "sends",
+        "tons"
+      ],
+      "source_excerpt": "Major Humanitarian Assistance for Palestine | Pakistan Sends 100 Tons of Aid | Dunya News Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdU04RE1zVnZzM0FEN0lTb2RMRWw0MXB2T0F3YmVfZE1VczljalVHYjFVcnoxSzVITm5YWWRxTnFzZjFtXzNFc1BTaElDb2d0SWtSWm8zWjlhZjRwTWQ4STg0XzZ2Wk5kQmRya3ROQ3RNeTRzNmpibl95UV9fczlSZHllSEh3WVdmWW5NS0d1ZEUyN2tDdm44bzBxYUZXYTdsMGF1S0VfMTV3WEF5RmRUTjhyeHVWUnBpdlo0NzFNVnVIdFNteGpNVDhCcUV3T0hTZ21GZXJPMGhVdWphWDRZX010RVM?oc=5",
+          "published_at": "2026-12-31T09:16:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdU04RE1zVnZzM0FEN0lTb2RMRWw0MXB2T0F3YmVfZE1VczljalVHYjFVcnoxSzVITm5YWWRxTnFzZjFtXzNFc1BTaElDb2d0SWtSWm8zWjlhZjRwTWQ4STg0XzZ2Wk5kQmRya3ROQ3RNeTRzNmpibl95UV9fczlSZHllSEh3WVdmWW5NS0d1ZEUyN2tDdm44bzBxYUZXYTdsMGF1S0VfMTV3WEF5RmRUTjhyeHVWUnBpdlo0NzFNVnVIdFNteGpNVDhCcUV3T0hTZ21GZXJPMGhVdWphWDRZX010RVM?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8753b38d8fead324fd595fd2",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T09:08:36+00:00",
+      "last_update": "2026-12-31T09:08:36+00:00",
+      "event": "Kashmir avalanche: 60 feared dead amid heavy snowfall",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "avalanche",
+        "dead",
+        "feared",
+        "heavy",
+        "kashmir",
+        "samaa",
+        "snowfall"
+      ],
+      "source_excerpt": "Kashmir avalanche: 60 feared dead amid heavy snowfall samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckFaUV8yekw2dFVCRXIxLWVlVmdQenNrSmtQMmxRQjBLbVZnUm5pVW9vWFhsMkNBU3E3dm1CZGE4OHZNdGIwQ0haTVB0UWd6UEZLN3RWUmc5U0FYTHlRNDRQc1Vxak5ZT1Z1SmN0Y0tQaUthYlgzeFdWZndsZ2d1YUlUbFRPbFJJWlFBalVaR0E2c20wTXRSMzRiTENTeWtpRG5WNXBfOVVHakFT?oc=5",
+          "published_at": "2026-12-31T09:08:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckFaUV8yekw2dFVCRXIxLWVlVmdQenNrSmtQMmxRQjBLbVZnUm5pVW9vWFhsMkNBU3E3dm1CZGE4OHZNdGIwQ0haTVB0UWd6UEZLN3RWUmc5U0FYTHlRNDRQc1Vxak5ZT1Z1SmN0Y0tQaUthYlgzeFdWZndsZ2d1YUlUbFRPbFJJWlFBalVaR0E2c20wTXRSMzRiTENTeWtpRG5WNXBfOVVHakFT?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0915fdb3176ca0ffe6934b2a",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T08:51:46+00:00",
+      "last_update": "2026-12-31T08:51:46+00:00",
+      "event": "Lahore tops world's most polluted major cities again",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "10am",
+        "332",
+        "9am",
+        "according",
+        "again",
+        "air",
+        "also",
+        "aqi",
+        "cities",
+        "city",
+        "dec",
+        "for",
+        "global",
+        "hazardous",
+        "index",
+        "iqair",
+        "lahore",
+        "levels",
+        "live",
+        "major",
+        "morning",
+        "most",
+        "other",
+        "polluted",
+        "pollution",
+        "punjab",
+        "quality",
+        "ranked",
+        "ranking",
+        "recorded",
+        "several",
+        "stood",
+        "the",
+        "thursday",
+        "tops",
+        "while",
+        "with",
+        "world"
+      ],
+      "source_excerpt": "LAHORE: Lahore ranked as the world’s most polluted major city on Thursday morning, with an air quality index (AQI) of 332, while several other cities in Punjab also recorded hazardous levels of air pollution. According to IQAir’s live global major-city ranking for 9am to 10am on Dec 31, Lahore stood",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+          "published_at": "2026-12-31T08:51:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+        "publisher_url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aab9d13c81085d6af5e33eed",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T11:21:00+00:00",
+      "last_update": "2026-12-31T11:21:00+00:00",
+      "event": "New Year's Eve: Traffic curbs, security measures announced across major cities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "announced",
+        "cities",
+        "curbs",
+        "eve",
+        "geo",
+        "major",
+        "measures",
+        "new",
+        "news",
+        "security",
+        "traffic",
+        "year"
+      ],
+      "source_excerpt": "New Year's Eve: Traffic curbs, security measures announced across major cities Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakItTG5Pd0syWVlyMFN1RlJ4UTlSNTFWTGNuWEZ5UEhoU3ZBWHd2T0hiVGszX0lpZGNEZDhsUmJuVXdDUm9wVy04WVRfQXA0ZXhYV1R2dmpZdk1wTVAyWFh3OEpod2Y2RF9xc3JMQ1F6M0dPOGRZTUw2MnQ3T0NqZnFrcjYwdFZFMlpzY2xOMVQ4ZUlELTNRQWJPVXhXOWRfVzhyRlRIY0ViYjNC?oc=5",
+          "published_at": "2026-12-31T11:21:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakItTG5Pd0syWVlyMFN1RlJ4UTlSNTFWTGNuWEZ5UEhoU3ZBWHd2T0hiVGszX0lpZGNEZDhsUmJuVXdDUm9wVy04WVRfQXA0ZXhYV1R2dmpZdk1wTVAyWFh3OEpod2Y2RF9xc3JMQ1F6M0dPOGRZTUw2MnQ3T0NqZnFrcjYwdFZFMlpzY2xOMVQ4ZUlELTNRQWJPVXhXOWRfVzhyRlRIY0ViYjNC?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "26c439393494059a5fb9e8ce",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:58:00+00:00",
+      "last_update": "2026-12-31T10:58:00+00:00",
+      "event": "Timothee Chalamet's resurfaced clip reignites past ballet backlash",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backlash",
+        "ballet",
+        "chalamet",
+        "clip",
+        "geo",
+        "news",
+        "past",
+        "reignites",
+        "resurfaced",
+        "timothee"
+      ],
+      "source_excerpt": "Timothee Chalamet's resurfaced clip reignites past ballet backlash Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHVYdHo3MEltNnlzYlJqS1N0a1JnYVEwWVdwX3RUUDJreXZ6UV9qMjNudWI0bkN5UXBlNEZReFZpT2FkSGRHNnFuX3BZVm9kX0FtUVBYaXlMZW01djd5b2dlcjFjbWJsQ1FsaExZdzlpZnZFZEJFSFJ6YzZ4ZHFCNXZKNVJIb0VlSjVGeUk5MV9YTzNPMVVUMWJWbkRfeFk?oc=5",
+          "published_at": "2026-12-31T10:58:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697174-timothee-chalamets-resurfaced-clip-reignites-past-ballet-backlash",
+          "published_at": "2026-12-31T10:58:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHVYdHo3MEltNnlzYlJqS1N0a1JnYVEwWVdwX3RUUDJreXZ6UV9qMjNudWI0bkN5UXBlNEZReFZpT2FkSGRHNnFuX3BZVm9kX0FtUVBYaXlMZW01djd5b2dlcjFjbWJsQ1FsaExZdzlpZnZFZEJFSFJ6YzZ4ZHFCNXZKNVJIb0VlSjVGeUk5MV9YTzNPMVVUMWJWbkRfeFk?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "da85bf0ed34c9d2a1c5b954e",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T11:13:37+00:00",
+      "last_update": "2026-12-31T11:13:37+00:00",
+      "event": "New Zealand welcomes 2027 with spectacular fireworks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "fireworks",
+        "new",
+        "samaa",
+        "spectacular",
+        "welcomes",
+        "with",
+        "zealand"
+      ],
+      "source_excerpt": "New Zealand welcomes 2027 with spectacular fireworks samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkxUMk9QcjhBemtGNnIzQm9pS09NN1BXQlpwTGtJaXNNc0g3Y2c4MVUzRExvNWFwZjZ1dDExWFo1ZUZaMEswOExvbGNCVFl4M1FLXzJWZ3N4YkJNRnZDaVJHM3hfSUUwTERiUXlOR3ZMU3lKbkJvMkF3UzN1Ml8yekE1Q2J6Mmh1WWM3bA?oc=5",
+          "published_at": "2026-12-31T11:13:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkxUMk9QcjhBemtGNnIzQm9pS09NN1BXQlpwTGtJaXNNc0g3Y2c4MVUzRExvNWFwZjZ1dDExWFo1ZUZaMEswOExvbGNCVFl4M1FLXzJWZ3N4YkJNRnZDaVJHM3hfSUUwTERiUXlOR3ZMU3lKbkJvMkF3UzN1Ml8yekE1Q2J6Mmh1WWM3bA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6f41d15c0f6ead6b53417011",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:48:52+00:00",
+      "last_update": "2026-12-31T10:48:52+00:00",
+      "event": "Dutch bank halts new account openings over cyberattack fears",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "account",
+        "bank",
+        "cyberattack",
+        "dutch",
+        "fears",
+        "halts",
+        "new",
+        "openings",
+        "over",
+        "samaa"
+      ],
+      "source_excerpt": "Dutch bank halts new account openings over cyberattack fears samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkVpQ3NyTjd1UVNETEpVWlpTSVl4Y1BLNUpUb0ZKYzZ1NHJEWUF2UXNURzJ5VDcyenQ1SjFIdXRrMzFPZlc2VklBdlJCMjh2VG50dnNQWnhoc1J5aUZHVWI5TVdwVzZTeXJhVmV5MWx4LVA0dHpESmhqNE5TS2I4VjNoYjZXZ3B3SUFPX3NlRU94NW5pVGJR?oc=5",
+          "published_at": "2026-12-31T10:48:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkVpQ3NyTjd1UVNETEpVWlpTSVl4Y1BLNUpUb0ZKYzZ1NHJEWUF2UXNURzJ5VDcyenQ1SjFIdXRrMzFPZlc2VklBdlJCMjh2VG50dnNQWnhoc1J5aUZHVWI5TVdwVzZTeXJhVmV5MWx4LVA0dHpESmhqNE5TS2I4VjNoYjZXZ3B3SUFPX3NlRU94NW5pVGJR?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "82f31c925e1a53e55fbd826a",
+      "remembered_at": "2026-12-31T11:26:17.920620+00:00",
+      "event_date": "2026-12-31T10:19:31+00:00",
+      "last_update": "2026-12-31T10:19:31+00:00",
+      "event": "China’s chip ambitions hit by US export curbs",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "ambitions",
+        "china",
+        "chip",
+        "curbs",
+        "export",
+        "hit",
+        "samaa"
+      ],
+      "source_excerpt": "China’s chip ambitions hit by US export curbs samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVBJdDNhdzlNQk9yRm9QbVp5LWR5cFZOdUdsZm9vbEJQRDVXMXQ3b0ZSaXFMdFBPdXIxMWV0ekxJZXB4VTZZNEdNWGlHV1ZYVjU4a2FlSFYxVjh6TGtMc202UElBbXBwa1FEWjk1OXFLWHhsQzU3d1BUSDQtRHJ3bXpxOA?oc=5",
+          "published_at": "2026-12-31T10:19:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVBJdDNhdzlNQk9yRm9QbVp5LWR5cFZOdUdsZm9vbEJQRDVXMXQ3b0ZSaXFMdFBPdXIxMWV0ekxJZXB4VTZZNEdNWGlHV1ZYVjU4a2FlSFYxVjh6TGtMc202UElBbXBwa1FEWjk1OXFLWHhsQzU3d1BUSDQtRHJ3bXpxOA?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-31T03:28:41.281433+00:00"
+  "updated_at": "2026-12-31T11:26:17.920620+00:00"
 }

@@ -1,17 +1,16 @@
-# News Hub report - Thu 31 Dec, 08:28 AM PKT
+# News Hub report - Thu 31 Dec, 04:26 PM PKT
 
 ## Collection
-- New items this run: 141 | items in rolling pool: 241
-- Unique story clusters: 215 (duplicates merged: 26)
-- Clusters dropped as already published/queued: 11; unchanged since last analysis: 2
-- Items per outlet: Dawn 68, The Express Tribune 13, Al Jazeera 11, Dawn Pakistan 5, Profit by Pakistan Today 5, Investify 5, Dawn Latest 3, The News International 2, BBC 2, Dunya News 2, BBC Health 2, ProPakistani 2
+- New items this run: 223 | items in rolling pool: 223
+- Unique story clusters: 175 (duplicates merged: 48)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 1
+- Items per outlet: Geo News 22, ARY News 20, samaa tv 16, Al Jazeera 14, TechJuice 11, ProPakistani 10, The News International 7, Wired 7, Dawn 6, Reuters 6, The Current 6, Profit by Pakistan Today 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 2 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: MARYAM NAWAZ’S 30 CRORE G-WAGON GIFT! WHO PAID FOR IT? | https://www.youtube.com/watch?v=GDsABP4m6IQ
+- Adeel Raja Shorts: POLITICIANS 2, ESTABLISHMENT 0? BILAWAL’S POLITICAL GAME & IMRAN KHAN’S SILENCE | https://www.youtube.com/watch?v=XBVllxDlrIA
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -27,163 +26,166 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 113/120 | empty: 3 | failed: 4 | malformed/partial: 4
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PTI Opposition Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Petrol prices | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: BBC India politics | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PTI accuses ruling allies of engaging in shadow-boxing  [NORMAL]
-- Poster: تحریک انصاف کا حکومتی اتحاد پر شیڈو باکسنگ کا الزام / PTI accuses ruling allies of shadow-boxing | category politics
-- Alternative headline: PTI claims coalition partners playing political shadow-boxing
+### 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, Says ISPR  [NORMAL]
+- Poster: خیبرپختونخوا میں کارروائیاں: 22 دہشت گرد ہلاک، 5 فوجی جوان شہید / 22 Terrorists Killed, 5 Soldiers Martyred in KP Operations | category security
+- Alternative headline: ISPR Reports Wanted Terror Ringleader Among 22 Killed Across Khyber Pakhtunkhwa
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hfamlmWUVCT2gyX1VnVmUzTmVkU3Fzc3hxYndoWXY5WW1ZUEowdkNOTEkySmc1RHg5eWYxWHNOYW5NVTFpdFliZ3Vyd0oyVzIzajI2NUVja19qMm03czgta2dnZS1NMlhpX0pSUmltaXpSWV95am5ZU0w5UFlNZlJ3dlRfeTMt?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hfamlmWUVCT2gyX1VnVmUzTmVkU3Fzc3hxYndoWXY5WW1ZUEowdkNOTEkySmc1RHg5eWYxWHNOYW5NVTFpdFliZ3Vyd0oyVzIzajI2NUVja19qMm03czgta2dnZS1NMlhpX0pSUmltaXpSWV95am5ZU0w5UFlNZlJ3dlRfeTMt?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: PTI, ruling allies, shadow-boxing, politics, Pakistan | hashtags: #PTI #PakistanPolitics #DawnNews
-- Scheduled: Thu 31 Dec, 08:28 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr
+- Supporting coverage: Dawn Pakistan, The Express Tribune, ARY News, samaa tv, The Current
+- Keywords: KP military operations, ISPR, terrorists killed, soldiers martyred, Lal Muhammad Khan, Waziristan | hashtags: #KPOperations #ISPR #PakistanArmy #SecurityForces #Pakistan
+- Scheduled: Thu 31 Dec, 04:26 PM PKT
 - Caption:
 ```
-Pakistan Tehreek-e-Insaf has alleged that the ruling political allies are engaging in shadow-boxing amidst ongoing political tensions.
+Security forces killed 22 terrorists, including a wanted ringleader, while five soldiers embraced martyrdom during intense IBOs across KP.
 
-Pakistan Tehreek-e-Insaf (PTI) has stated that the ruling coalition partners are engaging in shadow-boxing, pointing to political posturing amidst the country's ongoing political developments. The remarks highlight the persistent friction between the government and the opposition.
+According to the ISPR, 22 terrorists were killed and five soldiers embraced martyrdom during intelligence-based operations conducted over 72 hours across North Waziristan, Bannu, Khyber, and South Waziristan. High-value terrorist ringleader Lal Muhammad Khan alias Jangi was among those killed.
 
-پاکستان تحریک انصاف (پی ٹی آئی) کا کہنا ہے کہ حکومتی اتحادی آپس میں شیڈو باکسنگ کر رہے ہیں۔ یہ بیان ملک کی موجودہ سیاسی صورتحال اور حکومت و اپوزیشن کے درمیان جاری کشیدگی کے پس منظر میں سامنے آیا ہے۔
+آئی ایس پی آر کے مطابق خیبرپختونخوا کے اضلاع شمالی وزیرستان، بنوں، خیبر اور جنوبی وزیرستان میں 72 گھنٹوں کے دوران انٹیلی جنس بیسڈ آپریشنز میں 22 دہشت گرد ہلاک اور 5 جوان شہید ہوگئے۔ ہلاک دہشت گردوں میں مطلوب سرغنہ لعل محمد عرف جنگی بھی شامل ہے۔
 
-First reported by Dawn
+According to an ISPR statement reported by Dawn Pakistan
 
-#PTI #PakistanPolitics #DawnNews
+#KPOperations #ISPR #PakistanArmy #SecurityForces #Pakistan
 ```
 
-### Russia and Ukraine exchange deadly strikes hours before truce  [NORMAL]
-- Poster: روس اور یوکرین کے درمیان جنگ بندی سے قبل حملے / Russia and Ukraine exchange strikes before truce | category war
-- Alternative headline: New Year ceasefire begins after heavy strikes between Russia and Ukraine
+### Online Passport, NADRA and Visa Services Launching on Pak ID from January 1  [NORMAL]
+- Poster: یکم جنوری سے پاسپورٹ، نادرا اور ویزا سروسز پاک آئی ڈی پر آن لائن / Passport, NADRA and Visa Services Go Online on Pak ID | category other
+- Alternative headline: Federal Government to Shift Passport and NADRA Services Online via Pak ID
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGItUHJBenB2UVJxbFFSS296ZlNFOXRIX0RjN0lwZFJYVzNIQ0xjODBId1dKNmY5SjZVcjcxa2Y2WHpRT3UtSmFCc0g2akNLR21OcFNJZnltNGdTNHN4QzJNOXA3MXRtT2t1VDdTMGhoYzNnbnJFUXJ3bWNwYjNwM3lyX2NpeGV6REFpdVlYeVB3MFVHZlE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGItUHJBenB2UVJxbFFSS296ZlNFOXRIX0RjN0lwZFJYVzNIQ0xjODBId1dKNmY5SjZVcjcxa2Y2WHpRT3UtSmFCc0g2akNLR21OcFNJZnltNGdTNHN4QzJNOXA3MXRtT2t1VDdTMGhoYzNnbnJFUXJ3bWNwYjNwM3lyX2NpeGV6REFpdVlYeVB3MFVHZlE?oc=5
-- Supporting coverage: DW.com, BBC World, BBC, Anadolu Ajansı, Around Prague, The Guardian
-- Keywords: Russia-Ukraine war, ceasefire, deadly strikes, truce, conflict | hashtags: #RussiaUkraineWar #Ceasefire #WorldNews
-- Scheduled: Thu 31 Dec, 08:38 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1
+- Supporting coverage: ARY News, Geo News, Geo News, PhoneWorld
+- Keywords: Pak ID online services, online passport, NADRA online, Mohsin Naqvi, visa services, PakID app | hashtags: #PakID #NADRA #OnlinePassport #MohsinNaqvi #Pakistan
+- Scheduled: Thu 31 Dec, 04:36 PM PKT
 - Caption:
 ```
-Russia and Ukraine exchanged deadly strikes just hours before a newly announced ceasefire went into effect.
+Starting January 1, citizens and overseas Pakistanis can access passport, NADRA, and visa facilities completely online through the Pak ID platform.
 
-Russia and Ukraine exchanged deadly military strikes hours before a scheduled ceasefire came into effect. The latest violence underscores the deep hostility and fragile nature of truce agreements between the warring nations as new diplomatic efforts unfold.
+The federal government will offer passport, NADRA, and visa facilities via the Pak ID app starting January 1. Interior Minister Mohsin Naqvi stated the paperless digital system would save people from queues, adding that online fees will be lower than in-person applications.
 
-روس اور یوکرین نے جنگ بندی کے نفاذ سے چند گھنٹے قبل ایک دوسرے پر شدید حملے کیے۔ اس تازہ تشدد سے دونوں ملکوں کے درمیان جاری تنازعہ اور جنگ بندی کے معاہدوں کی نزاکت کا اندازہ ہوتا ہے۔
+وفاقی حکومت یکم جنوری سے پاک آئی ڈی پلیٹ فارم کے ذریعے پاسپورٹ، نادرا اور ویزا سروسز آن لائن فراہم کرے گی۔ وزیر داخلہ محسن نقوی کے مطابق پیپر لیس نظام سے لمبی قطاروں سے نجات ملے گی اور آن لائن فیس بھی دفاتر جانے کی نسبت کم رکھی جائے گی۔
 
-First reported by Dawn; also reported by BBC and Al Jazeera
+First reported by ARY News
 
-#RussiaUkraineWar #Ceasefire #WorldNews
+#PakID #NADRA #OnlinePassport #MohsinNaqvi #Pakistan
 ```
 
-### US deported about 770 Pakistanis under Trump administration  [NORMAL]
-- Poster: امریکی دور حکومت میں تقریباً 770 پاکستانی ملک بدر / US deports around 770 Pakistanis | category world
-- Alternative headline: Reports indicate US deported 770 Pakistani nationals
+### US Intelligence Finds No Evidence of Cuban Missile Program Cited by Trump  [NORMAL]
+- Poster: امریکی انٹیلی جنس کو ٹرمپ کے دعوے کے برعکس کیوبا میں میزائل کا سراغ نہ ملا / US Intelligence Disputes Trump's Cuban Missile Claim | category world
+- Alternative headline: Trump's Cuba Strike Justification Contradicted by US Intelligence, Sources Say
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3F0QTkzZTFMTk5RQi1aam9OckFPWmVYdVdxMnRaUmlTX256Y3hYNV9uNFZjXzFXUWxKTjNsREJoRC1NaWlvRWU4WHZfeWZBOEVlbXpNMHFXX2lVNm1oaUxjVDJ5S0ozQU1OdTlJaS1sQ3hMNGVfaEY4YTBFTHJCamxZZU9xX1pXVURlVTc2NUhjcmRBQjdaSUxpTmNULXdYaDVRYmJ3bzN0NWdRQnZF?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3F0QTkzZTFMTk5RQi1aam9OckFPWmVYdVdxMnRaUmlTX256Y3hYNV9uNFZjXzFXUWxKTjNsREJoRC1NaWlvRWU4WHZfeWZBOEVlbXpNMHFXX2lVNm1oaUxjVDJ5S0ozQU1OdTlJaS1sQ3hMNGVfaEY4YTBFTHJCamxZZU9xX1pXVURlVTc2NUhjcmRBQjdaSUxpTmNULXdYaDVRYmJ3bzN0NWdRQnZF?oc=5
-- Supporting coverage: Dawn, Dawn Latest
-- Keywords: US deportations, Pakistani nationals, Trump administration, immigration, US | hashtags: #USDeportations #Pakistan #Immigration
-- Scheduled: Thu 31 Dec, 08:48 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say
+- Supporting coverage: Reuters, ARY News
+- Keywords: Cuba missile claims, Donald Trump, US intelligence, Havana strikes, Reuters, Cuba | hashtags: #Cuba #USNews #Trump #USIntelligence #WorldNews
+- Scheduled: Thu 31 Dec, 04:46 PM PKT
 - Caption:
 ```
-Sources indicate that the United States has deported approximately 770 Pakistani nationals under the Trump administration.
+US intelligence assessments have not found evidence supporting Donald Trump’s claim that Cuba was developing missiles threatening the US, sources told Reuters.
 
-According to reports citing sources, the United States has deported approximately 770 Pakistani nationals during the Trump administration. The figures highlight immigration enforcement actions affecting Pakistani citizens abroad.
+Sources told Reuters that US intelligence assessments do not substantiate President Donald Trump’s claim that Cuba was developing missiles capable of hitting the United States. Following strikes on Havana, Trump cited threats from covert aerial and missile programs, which intelligence findings have not determined to exist.
 
-ذرائع کے مطابق ٹرمپ انتظامیہ کے دور میں امریکہ سے تقریباً 770 پاکستانی شہریوں کو ملک بدر کیا گیا ہے۔ یہ اعداد و شمار تارکین وطن کے خلاف سخت امریکی امیگریشن پالیسیوں کی عکاسی کرتے ہیں۔
+خبر رساں ادارے روئٹرز کے مطابق امریکی انٹیلی جنس اداروں کو صدر ڈونلڈ ٹرمپ کے اس دعوے کے شواہد نہیں ملے کہ کیوبا امریکا کو نشانہ بنانے والے میزائل بنا رہا ہے۔ ہوانا پر حملوں کے بعد ٹرمپ نے خطرات کا دعویٰ کیا تھا، جس کی خفیہ رپورٹوں نے تصدیق نہیں کی۔
 
-First reported by Dawn
+First reported by Reuters; also reported by ARY News
 
-#USDeportations #Pakistan #Immigration
+#Cuba #USNews #Trump #USIntelligence #WorldNews
 ```
 
-### Sindh rebuilds one million homes amid new provinces debate  [NORMAL]
-- Poster: نئے صوبوں کی بحث کے دوران سندھ میں 1 ملین گھروں کی تعمیر / Sindh rebuilds 1m homes amid debate | category other
-- Alternative headline: Sindh progresses on 1 million homes amid political debate
+### Domestic Gold Rates Recorded for Pakistan on December 31, 2026  [NORMAL]
+- Poster: پاکستان میں سونے کی تازہ ترین قیمتیں جاری / Latest Gold Rates Recorded in Pakistan | category economy
+- Alternative headline: Daily Precious Metals Update: Gold Rates Announced Across Pakistan
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQY19PdFotOFpCNjBBZnF4ZFBGUjZXdFd2R0pwQzl3d2NMMEplU3E0eG9fT0ZYbjR0NmREREhFTzg0RXRCalZDV2dhNU81cDg2N05WQ21CRjNldXF6VmN4MGpUNVBwLU93RjBuWnRuSEU5S04tNzgyWVllOGk0U2VBMVlwclNSUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxQY19PdFotOFpCNjBBZnF4ZFBGUjZXdFd2R0pwQzl3d2NMMEplU3E0eG9fT0ZYbjR0NmREREhFTzg0RXRCalZDV2dhNU81cDg2N05WQ21CRjNldXF6VmN4MGpUNVBwLU93RjBuWnRuSEU5S04tNzgyWVllOGk0U2VBMVlwclNSUQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: Sindh housing, rebuilding homes, new provinces, political debate, Sindh | hashtags: #Sindh #HousingReconstruction #PakistanPolitics
-- Scheduled: Thu 31 Dec, 08:58 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVHUzWVJYdXJValdibGgzdFhiU2ZuUU5VbHR5aFgyOFFleTRZTzljcjRjRFhBM3lPTlJoRnVGcFVNRVo4bVQ2YkZxWWZJdGVxNkQyTjZvNGU2Q2c4TGZpbGkyUmlHVkRPaDZUdThoWGZjRVRoRVVjSTZudEt4UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVHUzWVJYdXJValdibGgzdFhiU2ZuUU5VbHR5aFgyOFFleTRZTzljcjRjRFhBM3lPTlJoRnVGcFVNRVo4bVQ2YkZxWWZJdGVxNkQyTjZvNGU2Q2c4TGZpbGkyUmlHVkRPaDZUdThoWGZjRVRoRVVjSTZudEt4UQ?oc=5
+- Supporting coverage: samaa tv, Geo News
+- Keywords: Gold price Pakistan, bullion rates, Sarafa market, gold rates today, gold update, economy | hashtags: #GoldPrice #GoldRatePakistan #SarafaMarket #PakistanEconomy #Gold
+- Scheduled: Thu 31 Dec, 04:56 PM PKT
 - Caption:
 ```
-Sindh is moving forward with rebuilding one million homes amid an ongoing political debate regarding the creation of new provinces.
+Local bullion markets issued updated precious metal rates across Pakistan for December 31, 2026.
 
-The Sindh government is actively rebuilding one million homes for affected populations while a broader political debate regarding the creation of new provinces continues across the political landscape.
+Domestic bullion markets issued updated gold prices in Pakistan for December 31, 2026. However, specific per-tola and per-gram trading rates were not specified in the initial publisher bulletin.
 
-نئے صوبوں کی تشکیل پر جاری سیاسی بحث کے درمیان سندھ میں ایک ملین گھروں کی تعمیر کا کام جاری ہے۔ یہ منصوبہ متاثرہ خاندانوں کی بحالی کے لیے انتہائی اہمیت کا حامل ہے۔
+مقامی صرافہ مارکیٹ میں 31 دسمبر 2026 کے لیے سونے کی تازہ ترین قیمتیں جاری کر دی گئیں۔ تاہم ابتدائی خبر میں فی تولہ اور فی دس گرام ریٹس کے حتمی اعداد و شمار واضح نہیں کیے گئے۔
 
-First reported by Dawn
+First reported by samaa tv
 
-#Sindh #HousingReconstruction #PakistanPolitics
+#GoldPrice #GoldRatePakistan #SarafaMarket #PakistanEconomy #Gold
 ```
 
-### ISPR reports record number of terrorists killed in 2026  [NORMAL]
-- Poster: 2026 میں سیکیورٹی آپریشنز کے دوران ریکارڈ دہشت گرد ہلاک: آئی ایس پی آر / Record terrorists killed in 2026: ISPR | category security
-- Alternative headline: Record number of terrorists neutralized in 2026 operations: ISPR
+### Rangers Arrest High-Value Terrorist During Targeted Operation in Lyari  [NORMAL]
+- Poster: کراچی: رینجرز نے لیاری میں کارروائی کر کے ہائی ویلیو دہشت گرد گرفتار کر لیا / Rangers Arrest High-Value Terrorist in Karachi's Lyari | category crime
+- Alternative headline: Karachi: Rangers Apprehend High-Value Terror Suspect in Lyari IBO
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQdk5sdVNPbjlxdjlsSTF1NDFoSXdkVVZGRjdWdEMyZ2htdktpbU02Q3hPaGpHNHZFZ3NjS3hWcHhGSTVTQ2g3NXVGaHBQbjd1SjhjcU5JVno4X3c3SktvS2hITC1DQ1hlT0dVWkRTdWViZ2Y5QjBjeGFoeGVtY3RNRU02alZPdzA1dTluTmNmV1ZxN0tObU9vWGxub1Z0UQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxQdk5sdVNPbjlxdjlsSTF1NDFoSXdkVVZGRjdWdEMyZ2htdktpbU02Q3hPaGpHNHZFZ3NjS3hWcHhGSTVTQ2g3NXVGaHBQbjd1SjhjcU5JVno4X3c3SktvS2hITC1DQ1hlT0dVWkRTdWViZ2Y5QjBjeGFoeGVtY3RNRU02alZPdzA1dTluTmNmV1ZxN0tObU9vWGxub1Z0UQ?oc=5
-- Supporting coverage: Dawn, Dawn Pakistan
-- Keywords: ISPR, terrorists killed, security operations, 2026, Pakistan military | hashtags: #ISPR #SecurityForces #PakistanArmy
-- Scheduled: Thu 31 Dec, 09:08 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMijwFBVV95cUxPMU9UcE9uOGNpQWlTN3dMeWpaam85NFRpVnVVNFNzLVVtTjNsUXVCQURDWk1vdk1MVE9ma040TTJyV2xhSjVULWJ1cThqUGNCR1RkT1c2Q0FTODhMLWU0aFlTc3B4TFdHamk4dUwtdk1RNDN6TVB4LXZMOXR4cE8wcm8zcnROd2VMSElSVGdjYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMijwFBVV95cUxPMU9UcE9uOGNpQWlTN3dMeWpaam85NFRpVnVVNFNzLVVtTjNsUXVCQURDWk1vdk1MVE9ma040TTJyV2xhSjVULWJ1cThqUGNCR1RkT1c2Q0FTODhMLWU0aFlTc3B4TFdHamk4dUwtdk1RNDN6TVB4LXZMOXR4cE8wcm8zcnROd2VMSElSVGdjYw?oc=5
+- Supporting coverage: samaa tv, Dawn Pakistan
+- Keywords: Lyari Rangers operation, high-value terrorist, Sindh Rangers, Karachi security, IBO, Lyari | hashtags: #Karachi #Rangers #Lyari #KarachiOperations #Security
+- Scheduled: Thu 31 Dec, 05:06 PM PKT
 - Caption:
 ```
-The military's media wing reports that a record number of terrorists were killed in security operations throughout 2026.
+Sindh Rangers apprehended a high-value terrorist during an intelligence-based operation carried out in Karachi’s Lyari area.
 
-According to the Inter-Services Public Relations (ISPR), security forces killed a record number of terrorists during operations conducted in 2026, marking a significant milestone in anti-militancy efforts across the country.
+Sindh Rangers arrested a suspected high-value terrorist during an intelligence-based operation conducted in Karachi's Lyari neighborhood. Authorities confirmed the arrest followed targeted intelligence tracking.
 
-پاک فوج کے شعبہ تعلقات عامہ (آئی ایس پی آر) کے مطابق سال 2026 کے دوران سیکیورٹی آپریشنز میں ریکارڈ تعداد میں دہشت گردوں کو ہلاک کیا گیا ہے، جو ملک میں انسداد دہشت گردی کی کوششوں میں ایک اہم پیش رفت ہے۔
+سندھ رینجرز نے کراچی کے علاقے لیاری میں خفیہ اطلاعات پر کارروائی کرتے ہوئے ایک انتہائی مطلوب دہشت گرد کو گرفتار کرنے کا دعویٰ کیا ہے۔
 
-First reported by Dawn
+First reported by samaa tv; also reported by Dawn Pakistan
 
-#ISPR #SecurityForces #PakistanArmy
+#Karachi #Rangers #Lyari #KarachiOperations #Security
 ```
 
-### Meta AI chief apologises after using offensive term for humans  [NORMAL]
-- Poster: میٹا کے اے آئی چیف نے انسانوں سے متعلق نازیبا الفاظ پر معذرت کر لی / Meta AI chief apologises for remarks | category tech_ai
-- Alternative headline: Meta AI executive issues apology for derogatory remarks about humans
+### Matthew Spoors Powers Melbourne Stars to Dominant 62-Run Win Over Hurricanes  [NORMAL]
+- Poster: میتھیو اسپورز کی شاندار آل راؤنڈ کارکردگی، میلبورن اسٹارز کی ہوریکینز کے خلاف فتح / Spoors Drives Melbourne Stars to Decisive 62-Run BBL Victory | category sports
+- Alternative headline: Spoors' All-Round Brilliance Sends Melbourne Stars to Top of BBL Table
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlZYc1pqOUY5VTVra3g2aGZFamZocEFDdVpuYjBxRENoTHZuZEJ0WXpoNUxOQS1yM3QwSzhEVnk4OEFLMGI0bmJhanVXczB1ekdvOVhHMjB4eGE5NmtyR0Z0bGRPZlppUjhueTFCUTBiYUNhNTNhRjBlQ01PYWVLa0ctWGhaZw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlZYc1pqOUY5VTVra3g2aGZFamZocEFDdVpuYjBxRENoTHZuZEJ0WXpoNUxOQS1yM3QwSzhEVnk4OEFLMGI0bmJhanVXczB1ekdvOVhHMjB4eGE5NmtyR0Z0bGRPZlppUjhueTFCUTBiYUNhNTNhRjBlQ01PYWVLa0ctWGhaZw?oc=5
-- Supporting coverage: Dawn
-- Keywords: Meta AI, AI chief, apology, offensive remarks, Meta | hashtags: #Meta #ArtificialIntelligence #TechNews
-- Scheduled: Thu 31 Dec, 09:18 AM PKT
+- Original source: published_report - ARY News https://arynews.tv/matthew-spoors-all-round-performance-helps-stars-thrash-hurricanes | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/matthew-spoors-all-round-performance-helps-stars-thrash-hurricanes
+- Supporting coverage: ARY News
+- Keywords: Melbourne Stars BBL win, Matthew Spoors, Hobart Hurricanes, Big Bash League, Bellerive Stadium, BBL match | hashtags: #BBL #BigBashLeague #MelbourneStars #Cricket #MatthewSpoors
+- Scheduled: Thu 31 Dec, 05:16 PM PKT
 - Caption:
 ```
-The chief of Meta AI has issued an apology after using an offensive term to describe humans.
+Matthew Spoors smashed 38 off 17 balls and took 3-19 to propel Melbourne Stars to the top of the BBL standings.
 
-Meta's artificial intelligence chief has issued a formal apology after referring to humans using an offensive slur, sparking widespread discussion regarding corporate conduct and AI leadership ethics.
+Matthew Spoors produced a player-of-the-match all-round display as the Melbourne Stars defeated the Hobart Hurricanes by 62 runs in the Big Bash League. Spoors scored 38 runs off 17 deliveries and claimed 3-19 to bowl out Hobart for 142.
 
-میٹا کے مصنوعی ذہانت کے سربراہ نے انسانوں کے لیے ایک نازیبا لفظ استعمال کرنے پر باضابطہ معذرت کر لی ہے، جس پر تکنیکی حلقوں میں کافی بحث چھڑ گئی ہے۔
+بگ بیش لیگ میں میتھیو اسپورز کی شاندار آل راؤنڈ کارکردگی کی بدولت میلبورن اسٹارز نے ہوبارٹ ہوریکینز کو 62 رنز سے شکست دے دی۔ اسپورز نے 17 گیندوں پر 38 رنز بنائے اور 19 رنز دے کر 3 وکٹیں حاصل کیں۔
 
-First reported by Dawn
+First reported by ARY News
 
-#Meta #ArtificialIntelligence #TechNews
+#BBL #BigBashLeague #MelbourneStars #Cricket #MatthewSpoors
 ```
 
-- Indian outlets blocked this run: 9 items
+- Indian outlets blocked this run: 13 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 11
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -366,30 +368,24 @@ First reported by Dawn
 - [published] normal | Trump warns Cuba of crippling attack amid escalating tensions | Tue 29 Dec, 06:30 AM PKT
 - [published] normal | Pakistan Urges Utmost Restraint at UN Security Council Over US Strikes | Wed 30 Dec, 03:27 AM PKT
 - [published] normal | PM Shehbaz Announces Uniform Rs25.20 per Unit Power Tariff for Industr | Wed 30 Dec, 03:37 AM PKT
-- [queued] promo | [YouTube] BUSHRA BIBI REFUSES MEDICAL EXAMINATION! MOHSIN NAQVI’S ANGR | Wed 30 Dec, 03:20 PM PKT
 - [published] normal | PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC f | Wed 30 Dec, 03:20 PM PKT
 - [queued] promo | [YouTube] PAKISTAN’S BANKING SYSTEM UNDER CYBER ATTACK! THIS IS OUR DI | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
 - [queued] promo | [YouTube] WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & P | Thu 31 Dec, 03:59 AM PKT
 - [published] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
-- [queued] normal | Pakistani banks strengthen cybersecurity following emerging hacking th | Thu 31 Dec, 04:09 AM PKT
-- [queued] normal | Daily editorial cartoon highlights key national issues on December 31 | Thu 31 Dec, 04:19 AM PKT
-- [queued] normal | Pakistan security forces eliminate 4,813 militants in over 77,000 oper | Thu 31 Dec, 04:29 AM PKT
-- [queued] normal | The Express Tribune explores diplomatic discourse surrounding Pakistan | Thu 31 Dec, 04:39 AM PKT
-- [queued] normal | Pakistan and Iran explore bilateral water resource collaboration oppor | Thu 31 Dec, 04:49 AM PKT
-- [queued] normal | PTI accuses ruling allies of engaging in shadow-boxing | Thu 31 Dec, 08:28 AM PKT
-- [queued] normal | Russia and Ukraine exchange deadly strikes hours before truce | Thu 31 Dec, 08:38 AM PKT
-- [queued] normal | US deported about 770 Pakistanis under Trump administration | Thu 31 Dec, 08:48 AM PKT
-- [queued] normal | Sindh rebuilds one million homes amid new provinces debate | Thu 31 Dec, 08:58 AM PKT
-- [queued] normal | ISPR reports record number of terrorists killed in 2026 | Thu 31 Dec, 09:08 AM PKT
-- [queued] normal | Meta AI chief apologises after using offensive term for humans | Thu 31 Dec, 09:18 AM PKT
+- [queued] promo | [YouTube] MARYAM NAWAZ’S 30 CRORE G-WAGON GIFT! WHO PAID FOR IT? | Thu 31 Dec, 04:26 PM PKT
+- [queued] promo | [YouTube] POLITICIANS 2, ESTABLISHMENT 0? BILAWAL’S POLITICAL GAME & I | Thu 31 Dec, 04:26 PM PKT
+- [published] normal | 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, | Thu 31 Dec, 04:26 PM PKT
+- [queued] normal | Online Passport, NADRA and Visa Services Launching on Pak ID from Janu | Thu 31 Dec, 04:36 PM PKT
+- [queued] normal | US Intelligence Finds No Evidence of Cuban Missile Program Cited by Tr | Thu 31 Dec, 04:46 PM PKT
+- [queued] normal | Domestic Gold Rates Recorded for Pakistan on December 31, 2026 | Thu 31 Dec, 04:56 PM PKT
+- [queued] normal | Rangers Arrest High-Value Terrorist During Targeted Operation in Lyari | Thu 31 Dec, 05:06 PM PKT
+- [queued] normal | Matthew Spoors Powers Melbourne Stars to Dominant 62-Run Win Over Hurr | Thu 31 Dec, 05:16 PM PKT
 
 ## Publishing this run
-- Published 'US intelligence sees no sign of Cuba's government collapsing under Trump's pressure'.
+- Published '22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, Says ISPR'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7360 | output tokens: 3085
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 2 | prompt tokens: 8759 | output tokens: 5647
+- Errors: 0
