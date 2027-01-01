@@ -353823,7 +353823,1462 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0254944d1ce2f2b2466bbdbb",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:00:26+00:00",
+      "last_update": "2027-01-01T13:49:04+00:00",
+      "event": "Pakistan's inflation rises to 9.99pc in December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "99pc",
+        "december",
+        "inflation",
+        "pakistan",
+        "rises",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan's inflation rises to 9.99pc in December 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
+          "published_at": "2027-01-01T12:00:26+00:00"
+        },
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/pakistans-inflation-rises-to-10-in-december-2026/",
+          "published_at": "2027-01-01T13:20:51+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekg3NTZGZUpZaUxUTl9jM05NYkpWZC1IX3lGYXZJN3oxQmU3Y1RTbGVFYk5GRl9JcHdWcGdXU05fcnBkSi04d0t2UVllNE5YbFhNWjEzbUZHODBodERCbWRReFBuc2ZuNVV5V0VCZ0s4YmdTbEs4SjhNVzBOcGF4WklkeGFXR1lMZzdxMnZXdXAxZkFpZ2c?oc=5",
+          "published_at": "2027-01-01T13:49:04+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+          "published_at": "2027-01-01T13:49:04+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "30a8b1e992e826142b8d9619",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:21:14+00:00",
+      "last_update": "2027-01-01T11:52:19+00:00",
+      "event": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghan",
+        "against",
+        "dawn",
+        "groups",
+        "harbouring",
+        "ispr",
+        "retribution",
+        "taliban",
+        "terrorist",
+        "there",
+        "warns",
+        "will"
+      ],
+      "source_excerpt": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5",
+          "published_at": "2027-01-01T11:21:14+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzBkZkpMdkd2WEE5cHhRMHZUeHBCWVUzNHU3Ny1DdHFGUXZWUkozZmQ2RDYwSmc0Vzd6UURkZGNhR2pKaUdaRkJvVHNFc1hWT3NKLWQ1SkRLYmdxclZ0NEZDS0pKbzFSLWZaQVpackJ4SmdWRFdvcTNObWFiN3VucG1IRnBfcVl3anc0V3BtVXdQeGwwSDY5d2JPckZ6aFBLTm1HSkZ30gGuAUFVX3lxTE9heVpTTUFPWG52bFpJMFhFcmxGR0xLQ3V1UlZKZGhyVmhOREZyWjNFQmc2STJJcGNMamdlOHZNcU5UTEhlaHU2cldyZmhPa3FzWDZmNEtkSHI3MGhhWHhmcVctZ2FEaEVJVDM5TTh5VnNLRkxMSFE4Xy1Fd0ZKU2IzakxyWmctMDB0MEp4c2hRVWQ2YWREV0lLRzNCRXdqS20zX25Eb3k2YkVmQUtVUQ?oc=5",
+          "published_at": "2027-01-01T11:31:23+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
+          "published_at": "2027-01-01T11:52:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7309a4398b457554ef9aa82",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:09:47+00:00",
+      "last_update": "2027-01-01T12:05:43+00:00",
+      "event": "Iran denies US claim it provided military aid to Cuba",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aid",
+        "claim",
+        "cuba",
+        "dawn",
+        "denies",
+        "iran",
+        "military",
+        "provided"
+      ],
+      "source_excerpt": "Iran denies US claim it provided military aid to Cuba Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5",
+          "published_at": "2027-01-01T11:09:47+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697311-iran-denies-sending-weapons-to-cuba-following-us-claim",
+          "published_at": "2027-01-01T11:59:09+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR1d5RkxYYUJiei10aDFBcklCRWtVd3k4dDJvcl9MWFJzMkVERXdFLW5nRVgyZENtd0IycUxfYm9XMkVrVmJfRkZMd3VTcVpxQWhEMW8zTzlDT0dZaVJYOWtIY0Fyb1k3N1JKZ3JKTmdXbHVvTXdEbDBIaGVTQWVZMkJUNms?oc=5",
+          "published_at": "2027-01-01T12:05:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d5f0c37b7a47a2320362a50a",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:32:09+00:00",
+      "last_update": "2027-01-01T13:57:00+00:00",
+      "event": "PM orders regular security audits to protect Pakistan's critical digital infrastructure",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "audits",
+        "critical",
+        "digital",
+        "express",
+        "infrastructure",
+        "orders",
+        "pakistan",
+        "protect",
+        "regular",
+        "security",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PM orders regular security audits to protect Pakistan's critical digital infrastructure The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5",
+          "published_at": "2027-01-01T13:32:09+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697325-pm-shehbaz-orders-stronger-cybersecurity-measures-to-protect-critical-digital-infrastructure",
+          "published_at": "2027-01-01T13:57:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "27c414c0f73246e629abf9f0",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:28:31+00:00",
+      "last_update": "2027-01-01T11:28:31+00:00",
+      "event": "Ben Stokes backs PSL spending",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backs",
+        "ben",
+        "express",
+        "psl",
+        "spending",
+        "stokes",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Ben Stokes backs PSL spending The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5",
+          "published_at": "2027-01-01T11:28:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "67f68e34f049bc09209d085b",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:40:00+00:00",
+      "last_update": "2027-01-01T12:40:00+00:00",
+      "event": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amount",
+        "arrangement",
+        "burden",
+        "chan",
+        "cut",
+        "development",
+        "due",
+        "emerged",
+        "extended",
+        "extends",
+        "friday",
+        "from",
+        "global",
+        "government",
+        "govt",
+        "has",
+        "islamabad",
+        "jan",
+        "last",
+        "levy",
+        "oct",
+        "oil",
+        "partial",
+        "pdl",
+        "petrol",
+        "petroleum",
+        "prices",
+        "pricing",
+        "recovered",
+        "refineries",
+        "renewed",
+        "rs10",
+        "special",
+        "spike",
+        "the",
+        "under",
+        "until",
+        "which",
+        "year"
+      ],
+      "source_excerpt": "ISLAMABAD: Due to a renewed spike in global oil prices , the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday. Last year on Oct 31, the government chan",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+          "published_at": "2027-01-01T12:40:00+00:00"
+        },
+        {
+          "name": "Investify",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDdQN281bVhRVDZQdEdtRE1NazBVbk5iU1BFQkZIMjNCandDWEdKTXNHNVR4ZTFITDA4dVFreHg2ZkFNRzlMdzRpcExkT3ZnOTJZSW5ZZTlra0VVUlFGMWJET1dPYWRLNWsxVU5VSjdGMjBsSUF4OTV5eHlXTXBtZF9xcGc2WXh5ZXVOMVdUSThNSnpod2p4RFhkUElMU29mVTh0VFJyN2FQMU1xQUJsLUlEanBKNS1yTVRyd2RLRUdTQQ?oc=5",
+          "published_at": "2027-01-01T12:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+        "publisher_url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aff3d87f8bc05ef83608e444",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:45:20+00:00",
+      "last_update": "2027-01-01T13:41:15+00:00",
+      "event": "PSX: Stock closes higher as KSE-100 gains over 500 points",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "500",
+        "closes",
+        "gains",
+        "higher",
+        "kse",
+        "over",
+        "points",
+        "psx",
+        "stock"
+      ],
+      "source_excerpt": "PSX: Stock closes higher as KSE-100 gains over 500 points",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-gains-over-500-points",
+          "published_at": "2027-01-01T12:45:20+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHQwUy1ldU0yM04tMS1qaVE1bEFfSEFkM00tNWRSMWxrY0x6cUdBUW01MV9zM0wwQ1UyeGJRdkpfREtGc1NyX0JQNU1wNjlwS2pEYldfV1lhSUdfdXB2R3ZMTWotNjl3YS1XNG9VUnZWUWdpMzZ3Y1R0a0ZuM1BtY2xJVXJGbXhEVlZVQkExdFJFVTdiUTdqRV94cHh4dzZjTUxVMXh6UmYyV0dCVGx4UEs3NDNQOEpFNUFIcnk4N0FLaGZZdWpxRlZOdTdZTTZUOVBVdFlvbXozUDJw?oc=5",
+          "published_at": "2027-01-01T13:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-gains-over-500-points",
+        "publisher_url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-gains-over-500-points",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e0c5249169042e60a4962320",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:41:00+00:00",
+      "last_update": "2027-01-01T11:41:00+00:00",
+      "event": "HEC makes aptitude test mandatory for admission to postgraduate, doctoral programmes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "according",
+        "admission",
+        "ahmad",
+        "announced",
+        "aptitude",
+        "candidates",
+        "chairman",
+        "choice",
+        "commission",
+        "comprises",
+        "doctoral",
+        "education",
+        "facebook",
+        "for",
+        "friday",
+        "from",
+        "hat",
+        "hec",
+        "higher",
+        "last",
+        "makes",
+        "mandatory",
+        "may",
+        "multiple",
+        "niaz",
+        "page",
+        "post",
+        "postgraduate",
+        "programmes",
+        "pursue",
+        "seeking",
+        "test",
+        "that",
+        "the",
+        "would"
+      ],
+      "source_excerpt": "Higher Education Commission (HEC) Chairman Dr Niaz Ahmad on Friday announced that the Higher Education Aptitude Test (HAT) would be mandatory for candidates seeking to pursue postgraduate programmes. According to a post on the HEC’s Facebook page from last May, the test comprises 100 multiple-choice",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+          "published_at": "2027-01-01T11:41:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1Y2dnBSTXZtLXNOYkxnRFlIdEpFQUhoMldDaGVQNDhwam1iamQ0MTg4c25HbkZ2SklFUWJXYkI4cldUeThCS0UxRHU4clNhM3A2bG1PS3BfUHcxVzd3XzEza1VqN3NmWG9uTVp3SGptOE9qaGx6ekJGS0ZqRzl2YU5xWWFaLWFUVlB1QVVsajNROEluX3RWdFk1Nk0zRjJUaVd0VWJLNWYwMnVQaktOV2NxSmFwQjUy?oc=5",
+          "published_at": "2027-01-01T11:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+        "publisher_url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0e8f6a36b84a1776f49641d6",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:35:23+00:00",
+      "last_update": "2027-01-01T11:36:18+00:00",
+      "event": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commitments",
+        "dar",
+        "dawn",
+        "directs",
+        "framework",
+        "fulfilment",
+        "gsp",
+        "sustain",
+        "timely"
+      ],
+      "source_excerpt": "Dar directs timely fulfilment of commitments to sustain GSP+ framework Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1R1ZEJuSDlZbl9pNl8zOW45c2wxNkhOTnpHNDNYRXFBSm1aalpPLWNjQ2l6WlVsX1FJX0pNR1YzeVF4VWhXYnN6WTFSMHpqU256TnhZMWtIZFYzNlpPZ2dzV19aOWJvUWxjU19sN1c3ek9IbEpLYS0zTDQ5cl9tNWd0ck1GZ092eGxnYXlqWUxZUzl2dGhXNDJKTG5JOG5XS1pEdUhR?oc=5",
+          "published_at": "2027-01-01T11:35:23+00:00"
+        },
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
+          "published_at": "2027-01-01T11:36:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1R1ZEJuSDlZbl9pNl8zOW45c2wxNkhOTnpHNDNYRXFBSm1aalpPLWNjQ2l6WlVsX1FJX0pNR1YzeVF4VWhXYnN6WTFSMHpqU256TnhZMWtIZFYzNlpPZ2dzV19aOWJvUWxjU19sN1c3ek9IbEpLYS0zTDQ5cl9tNWd0ck1GZ092eGxnYXlqWUxZUzl2dGhXNDJKTG5JOG5XS1pEdUhR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4507fddc731893c0d2063ca7",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:51:48+00:00",
+      "last_update": "2027-01-01T12:51:48+00:00",
+      "event": "Iran to host Pakistan, Saudi Arabia, 3 other countries for security talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "countries",
+        "for",
+        "host",
+        "iran",
+        "other",
+        "pakistan",
+        "samaa",
+        "saudi",
+        "security",
+        "talks"
+      ],
+      "source_excerpt": "Iran to host Pakistan, Saudi Arabia, 3 other countries for security talks samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFNka1luTTB1RGFEYXVpb2NEVzRjSHZCbm1uUmR2X1cyMFZlMWZpMXFQaGtLM0xTVm85N0x3bU45MkRVVDNDR0dLSlpZMnlnX2N2VXl6b0VpMEVIYkdweV9KZmJHM29nRUNwaXptVV9DLUk0VTI5aVo5RC1FNzQ3VFNuV2FKMDREUlNFOXlvYllPWVhDLVBxVzNZNG8yeGRLdXhENWlB?oc=5",
+          "published_at": "2027-01-01T12:51:48+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFNka1luTTB1RGFEYXVpb2NEVzRjSHZCbm1uUmR2X1cyMFZlMWZpMXFQaGtLM0xTVm85N0x3bU45MkRVVDNDR0dLSlpZMnlnX2N2VXl6b0VpMEVIYkdweV9KZmJHM29nRUNwaXptVV9DLUk0VTI5aVo5RC1FNzQ3VFNuV2FKMDREUlNFOXlvYllPWVhDLVBxVzNZNG8yeGRLdXhENWlB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d1d180a8fe0b85663e77bf63",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:13:57+00:00",
+      "last_update": "2027-01-01T13:13:57+00:00",
+      "event": "Pakistan’s total foreign exchange reserves cross $27.7 billion mark",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "billion",
+        "cross",
+        "exchange",
+        "foreign",
+        "mark",
+        "pakistan",
+        "reserves",
+        "samaa",
+        "total"
+      ],
+      "source_excerpt": "Pakistan’s total foreign exchange reserves cross $27.7 billion mark samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZJdjQ4ZXBwQVgwOXl2ZV8taDNGWWUzU3llVDF3c0dwek5MVjZUcmVfb0VKYmhpVHhPc0JGZlhvYk1OZW52enJ1eGFsWHFDQmIyamRTUUFPVUgtTG5tQndHb3I3czlVTVA5ZHdpaWVucmJqTi1QeVlneDd6U256YzM4MXRSdV9ZQUl3OW8zbzRvTUlYWkFHcTRabkNNVjg?oc=5",
+          "published_at": "2027-01-01T13:13:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZJdjQ4ZXBwQVgwOXl2ZV8taDNGWWUzU3llVDF3c0dwek5MVjZUcmVfb0VKYmhpVHhPc0JGZlhvYk1OZW52enJ1eGFsWHFDQmIyamRTUUFPVUgtTG5tQndHb3I3czlVTVA5ZHdpaWVucmJqTi1QeVlneDd6U256YzM4MXRSdV9ZQUl3OW8zbzRvTUlYWkFHcTRabkNNVjg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c892b8cf2a51cc0afc3fbc25",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:25:59+00:00",
+      "last_update": "2027-01-01T13:25:59+00:00",
+      "event": "Aaqib Javed stresses promotion of young talent for Pakistan cricket's future",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aaqib",
+        "cricket",
+        "for",
+        "future",
+        "javed",
+        "pakistan",
+        "promotion",
+        "samaa",
+        "stresses",
+        "talent",
+        "young"
+      ],
+      "source_excerpt": "Aaqib Javed stresses promotion of young talent for Pakistan cricket's future samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0Q3LUxYZEgtbTFIVklJQ1Noa0JkTDNyT3FoeXQwdWxfcmlLeHJhekhLNHpoOXRfamN5VFdTelBOZmkwUi1xNkZRcTFDQ2FhN0RpdFh1U055eE1MTG9idEhjWlJVV2JwcUJXcTFXSjAxT0VsLU90QkcydUZISlI0UWY0clBDdy1wUk9rOGViV0xEMnJKcVROQnJHOERxWkN4Ukl4RDRlcmZ6N21X?oc=5",
+          "published_at": "2027-01-01T13:25:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0Q3LUxYZEgtbTFIVklJQ1Noa0JkTDNyT3FoeXQwdWxfcmlLeHJhekhLNHpoOXRfamN5VFdTelBOZmkwUi1xNkZRcTFDQ2FhN0RpdFh1U055eE1MTG9idEhjWlJVV2JwcUJXcTFXSjAxT0VsLU90QkcydUZISlI0UWY0clBDdy1wUk9rOGViV0xEMnJKcVROQnJHOERxWkN4Ukl4RDRlcmZ6N21X?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "17a292df2f08aad9598b3f0b",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:49:06+00:00",
+      "last_update": "2027-01-01T12:49:06+00:00",
+      "event": "Pakistan-China financial ties to remain unchanged: Finance Ministry",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "china",
+        "finance",
+        "financial",
+        "ministry",
+        "pakistan",
+        "remain",
+        "samaa",
+        "ties",
+        "unchanged"
+      ],
+      "source_excerpt": "Pakistan-China financial ties to remain unchanged: Finance Ministry samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREo2bWk0OFM2RXJGRWV6bFhubFVQYVJKMFQ5Und6TG1PN2p0aWNCZFZYMC1rQXE5enFGWDkwQlYyNVVSeFpWVVlaLU51MGpsa0tkZG5mQUYxS2FUMm9iamNMLWJfMVVNdTFNOWg5YXJUa09xTVRCamc4dm56Z1BqSjJZY2hwempzNWpYZkFFTl9sbTFnME9fRFp2OGkxZE04UTNadm1raklQcHhCcUZHQlV3?oc=5",
+          "published_at": "2027-01-01T12:49:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREo2bWk0OFM2RXJGRWV6bFhubFVQYVJKMFQ5Und6TG1PN2p0aWNCZFZYMC1rQXE5enFGWDkwQlYyNVVSeFpWVVlaLU51MGpsa0tkZG5mQUYxS2FUMm9iamNMLWJfMVVNdTFNOWg5YXJUa09xTVRCamc4dm56Z1BqSjJZY2hwempzNWpYZkFFTl9sbTFnME9fRFp2OGkxZE04UTNadm1raklQcHhCcUZHQlV3?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b1f29230a33337cac8170c3c",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:14:29+00:00",
+      "last_update": "2027-01-01T12:14:29+00:00",
+      "event": "Hina Khan calls lack of support for Kashmiri artists the ‘Kashmiri curse’",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "artists",
+        "calls",
+        "curse",
+        "for",
+        "hina",
+        "kashmiri",
+        "khan",
+        "lack",
+        "samaa",
+        "support",
+        "the"
+      ],
+      "source_excerpt": "Hina Khan calls lack of support for Kashmiri artists the ‘Kashmiri curse’ samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaldBWER4b1hEcnFHSGlkNGthZGgxakpHckpHTU9UQ0t3YmVSbHVLVjZSTUgwQXZxWVZ6bkZRbjNMNlM2Wkw0UGloZ3EzVEJQbW5jTTN0SzBuV2pNblBQOXoxc3VHRTBmVkJranpDTmEwbk8xS21nSzk0OXlrV2hKX1hiUGJtV1V6VVZHazRuT2JYamJvUDd2ODUyRjVwbDhNalc2QWpn?oc=5",
+          "published_at": "2027-01-01T12:14:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaldBWER4b1hEcnFHSGlkNGthZGgxakpHckpHTU9UQ0t3YmVSbHVLVjZSTUgwQXZxWVZ6bkZRbjNMNlM2Wkw0UGloZ3EzVEJQbW5jTTN0SzBuV2pNblBQOXoxc3VHRTBmVkJranpDTmEwbk8xS21nSzk0OXlrV2hKX1hiUGJtV1V6VVZHazRuT2JYamJvUDd2ODUyRjVwbDhNalc2QWpn?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "605cd8e4840376ff8d967c02",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:18:45+00:00",
+      "last_update": "2027-01-01T13:18:45+00:00",
+      "event": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commitments",
+        "dar",
+        "directs",
+        "express",
+        "gsp",
+        "meet",
+        "ministries",
+        "pakistan",
+        "retain",
+        "status",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1KbGxGTnlDUjl6UzJSVm9EUGNzcnBIQzZIclZ4eEFTaUIzYjFMc3lKcjN1elZhV1NTMXRCNVpBcGF0cVRKUGs5blVNa01uYWJ1N1pOVmlJNmNfb3gwcEtwMjRkYTkxOE1qSTRVdUduS0h4aUpPRThjZ2Rsbk9JdWxDUVpOMkRtbzVSX2x5aHZJNzlseWdGRVBBQVh4aEhCb1VQVWZaRnlyOFNMM0tF?oc=5",
+          "published_at": "2027-01-01T13:18:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1KbGxGTnlDUjl6UzJSVm9EUGNzcnBIQzZIclZ4eEFTaUIzYjFMc3lKcjN1elZhV1NTMXRCNVpBcGF0cVRKUGs5blVNa01uYWJ1N1pOVmlJNmNfb3gwcEtwMjRkYTkxOE1qSTRVdUduS0h4aUpPRThjZ2Rsbk9JdWxDUVpOMkRtbzVSX2x5aHZJNzlseWdGRVBBQVh4aEhCb1VQVWZaRnlyOFNMM0tF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e17375bce714278399c89f6",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:43:00+00:00",
+      "last_update": "2027-01-01T13:43:00+00:00",
+      "event": "Islamabad MoU not dead, remains key to future Mideast peace talks, says FO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "addressing",
+        "affairs",
+        "briefing",
+        "dead",
+        "due",
+        "foreign",
+        "foreignofficepkfo",
+        "future",
+        "haider",
+        "his",
+        "important",
+        "islamabad",
+        "january",
+        "key",
+        "khan",
+        "media",
+        "meeting",
+        "mideast",
+        "ministry",
+        "mou",
+        "not",
+        "office",
+        "peace",
+        "press",
+        "remains",
+        "sajjad",
+        "says",
+        "screengrab",
+        "spokesperson",
+        "talks",
+        "tehran",
+        "the",
+        "via",
+        "weekly"
+      ],
+      "source_excerpt": "Foreign Office Spokesperson Sajjad Haider Khan is addressing the media at his weekly press briefing at the Ministry of Foreign Affairs in Islamabad, January 1, 2027. — Screengrab via X/@ForeignOfficePkFO spokesperson says important meeting due in Tehran. Sajjad Haider...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697317-islamabad-mou-not-dead-remains-key-to-future-mideast-peace-talks-pakistan",
+          "published_at": "2027-01-01T13:43:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTg0cEFCcF9VRFdKTGxmUXdGNFZSdGdZOVBmQkh5OXJRTUNoRlM4VFVPM29NVjdHQlpSaWxiZDgwZG1OaUxrVXYtbnVCTHFhc2VSeEtVaFdOUTd4Z24xNkNwQUxFUXg2dTlIWmJUNzN5U3Y1NDFnWUVlM0JGNEZFREVaU1p4WHJ4WGFla0Z5NzFwV2FvcGhaMjVVelByQjViWHROdkpLQm9oQQ?oc=5",
+          "published_at": "2027-01-01T13:43:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697317-islamabad-mou-not-dead-remains-key-to-future-mideast-peace-talks-pakistan",
+        "publisher_url": "https://www.geo.tv/latest/697317-islamabad-mou-not-dead-remains-key-to-future-mideast-peace-talks-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0c9ba9a43b628f0634018e88",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:41:40+00:00",
+      "last_update": "2027-01-01T13:41:40+00:00",
+      "event": "Flour bag price hits new peak across Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "bag",
+        "flour",
+        "hits",
+        "new",
+        "pakistan",
+        "peak",
+        "price"
+      ],
+      "source_excerpt": "Flour bag price hits new peak across Pakistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/flour-bag-price-hits-new-peak-across-pakistan",
+          "published_at": "2027-01-01T13:41:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/flour-bag-price-hits-new-peak-across-pakistan",
+        "publisher_url": "https://arynews.tv/flour-bag-price-hits-new-peak-across-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee49476e5febff6628e6841c",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:24:19+00:00",
+      "last_update": "2027-01-01T13:24:19+00:00",
+      "event": "No relief for founder PTI in 2027: Says Tariq Fazal",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "fazal",
+        "for",
+        "founder",
+        "pti",
+        "relief",
+        "says",
+        "tariq"
+      ],
+      "source_excerpt": "No relief for founder PTI in 2027: Says Tariq Fazal",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/no-relief-for-founder-pti-in-2027-says-tariq-fazal",
+          "published_at": "2027-01-01T13:24:19+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/no-relief-for-founder-pti-in-2027-says-tariq-fazal",
+        "publisher_url": "https://arynews.tv/no-relief-for-founder-pti-in-2027-says-tariq-fazal",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5fc46bfbc2af1235111cf988",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:19:03+00:00",
+      "last_update": "2027-01-01T13:19:03+00:00",
+      "event": "Pakistan developing local AI system to tackle cybersecurity threats, PM informed",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cybersecurity",
+        "developing",
+        "informed",
+        "local",
+        "pakistan",
+        "system",
+        "tackle",
+        "threats"
+      ],
+      "source_excerpt": "Pakistan developing local AI system to tackle cybersecurity threats, PM informed",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-developing-local-ai-system-to-tackle-cybersecurity-threats-pm-informed",
+          "published_at": "2027-01-01T13:19:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-developing-local-ai-system-to-tackle-cybersecurity-threats-pm-informed",
+        "publisher_url": "https://arynews.tv/pakistan-developing-local-ai-system-to-tackle-cybersecurity-threats-pm-informed",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61bb1fe74ef1e1d9a0b6b5f1",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:57:25+00:00",
+      "last_update": "2027-01-01T12:57:25+00:00",
+      "event": "Pakistan declares 2027 marine fisheries export year, sets $650m target",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "650m",
+        "declares",
+        "export",
+        "fisheries",
+        "marine",
+        "pakistan",
+        "sets",
+        "target",
+        "year"
+      ],
+      "source_excerpt": "Pakistan declares 2027 marine fisheries export year, sets $650m target",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-declares-2027-marine-fisheries-export-year-sets-650m-target",
+          "published_at": "2027-01-01T12:57:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-declares-2027-marine-fisheries-export-year-sets-650m-target",
+        "publisher_url": "https://arynews.tv/pakistan-declares-2027-marine-fisheries-export-year-sets-650m-target",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2022338c1eb46c3aea29a2ef",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:52:37+00:00",
+      "last_update": "2027-01-01T12:52:37+00:00",
+      "event": "Alex Ross confirms Pakistan fielding coach appointment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alex",
+        "appointment",
+        "coach",
+        "confirms",
+        "fielding",
+        "pakistan",
+        "ross"
+      ],
+      "source_excerpt": "Alex Ross confirms Pakistan fielding coach appointment",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/alex-ross-confirms-pakistan-fielding-coach-appointment",
+          "published_at": "2027-01-01T12:52:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/alex-ross-confirms-pakistan-fielding-coach-appointment",
+        "publisher_url": "https://arynews.tv/alex-ross-confirms-pakistan-fielding-coach-appointment",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c998b8c8c61cc7f18e435d53",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T11:23:40+00:00",
+      "last_update": "2027-01-01T11:31:14+00:00",
+      "event": "Pakistan stresses national security non-negotiable in Afghanistan policy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afghanistan",
+        "national",
+        "negotiable",
+        "non",
+        "pakistan",
+        "policy",
+        "samaa",
+        "security",
+        "stresses"
+      ],
+      "source_excerpt": "Pakistan stresses national security non-negotiable in Afghanistan policy samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG1wd0d3aXZaS3Z6RWZoendkcnBad29ndHQ2ejFUelE5UXFBcDdBTU9oS1lEaE83a2xjOGNILUdDaFNNZHJfM0haNmEzVmMydll3U2V6V3BEN0tvTE5IcnNmU0MxOEhvVVdJMTJSMmV6eWpKT3VsT1dtSi1OYmx4V0pCTmZLckFkX21hT3pRNGxqRWhhUkNKZERUZXpLaENxTUdnSnlhRQ?oc=5",
+          "published_at": "2027-01-01T11:23:40+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONE0yT0RfSS1lWTFRRkJnYm5EX2lNQmIzWnJ1WW9Sc25pcU1xS3pfRU1VT0RPM1oyRlNyTEhoQXlEYVV6cUJCaDU3cmxiZHdFZEVpV19MWjJKRmg0WkZUelplTXZicEZlZnB5MXFMcFpQR0lMdFJRNkVQWjYxZDRXVkNGcXd0ZnJ2ZENQZFYxblplWXVpYVBZZW9QU1lidVNGcjJFMEFKTQ?oc=5",
+          "published_at": "2027-01-01T11:31:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG1wd0d3aXZaS3Z6RWZoendkcnBad29ndHQ2ejFUelE5UXFBcDdBTU9oS1lEaE83a2xjOGNILUdDaFNNZHJfM0haNmEzVmMydll3U2V6V3BEN0tvTE5IcnNmU0MxOEhvVVdJMTJSMmV6eWpKT3VsT1dtSi1OYmx4V0pCTmZLckFkX21hT3pRNGxqRWhhUkNKZERUZXpLaENxTUdnSnlhRQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "20d27ab58a39ff219f1cb92c",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T10:49:00+00:00",
+      "last_update": "2027-01-01T10:49:00+00:00",
+      "event": "ISPR chief issues stern warning to Taliban regime over harbouring terrorist groups",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "ahmed",
+        "caitlin",
+        "chaudhry",
+        "chief",
+        "director",
+        "doornbos",
+        "general",
+        "groups",
+        "harbouring",
+        "have",
+        "inter",
+        "interview",
+        "ispr",
+        "issues",
+        "journalist",
+        "lieutenant",
+        "over",
+        "public",
+        "regime",
+        "relations",
+        "services",
+        "sharif",
+        "sheltering",
+        "stern",
+        "taliban",
+        "terrorist",
+        "terrorists",
+        "thecorrespondentwithcaitlin",
+        "warning",
+        "warns",
+        "with",
+        "youtube"
+      ],
+      "source_excerpt": "Inter-Services Public Relations Director General Lieutenant General Ahmed Sharif Chaudhry in an interview with journalist Caitlin Doornbos. — YouTube/TheCorrespondentwithCaitlin Doornbos Chaudhry warns Taliban regime against sheltering terrorist groups.Terrorists have...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697298-ispr-chief-issues-stern-warning-to-taliban-regime-over-harbouring-terrorist-groups",
+          "published_at": "2027-01-01T10:49:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnV1UkFuNHJmVndnN0NDZ0s2V05qOEpmNGljd08tcGlHRURSZVZwc0hoRk9KWUxYRFhkUURkSm5pdnZQbGlSdUcyTWw1eU9NMjlVVGN4VXRVY0taSEF0ZjhBM1RQSWpFWDRNQ0RKSFZIbHp5SDZ2cEpBZ2ZENUszcUZNME02SnlaUm1ETWZiSkdIT2lzbTZvUUM0bnplMVdVSHdocnRTRWZMSWdOdFRKWjI0ZG9qZw?oc=5",
+          "published_at": "2027-01-01T10:49:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697298-ispr-chief-issues-stern-warning-to-taliban-regime-over-harbouring-terrorist-groups",
+        "publisher_url": "https://www.geo.tv/latest/697298-ispr-chief-issues-stern-warning-to-taliban-regime-over-harbouring-terrorist-groups",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a85785af0c70e189be4fd1ed",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:20:00+00:00",
+      "last_update": "2027-01-01T13:20:00+00:00",
+      "event": "Zara Tindall new announcement sparks excitement: 'More power to her'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "announcement",
+        "excitement",
+        "geo",
+        "her",
+        "more",
+        "new",
+        "news",
+        "power",
+        "sparks",
+        "tindall",
+        "zara"
+      ],
+      "source_excerpt": "Zara Tindall new announcement sparks excitement: 'More power to her' Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1B6VmVKVVZGTkNBOUtvTjlnUDFXRVlWdW5YZDhZVW9UNlJJenVxQzBad0dTNWI4RVFCeDF6V3dnbW5qRHhMVkUyWHd1TnB3UGVwMWlvc2NaNl9kTExmUDVYVEthMjJia1pVSjRNMXRnVlhobFZUUE9wQWdZR0ltaGFiVXY4SUhKRXdjZEk3ZFpXeXctTS1xVXYtUFV3a00?oc=5",
+          "published_at": "2027-01-01T13:20:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697316-zara-tindall-new-announcement-sparks-excitement-more-power-to-her",
+          "published_at": "2027-01-01T13:20:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1B6VmVKVVZGTkNBOUtvTjlnUDFXRVlWdW5YZDhZVW9UNlJJenVxQzBad0dTNWI4RVFCeDF6V3dnbW5qRHhMVkUyWHd1TnB3UGVwMWlvc2NaNl9kTExmUDVYVEthMjJia1pVSjRNMXRnVlhobFZUUE9wQWdZR0ltaGFiVXY4SUhKRXdjZEk3ZFpXeXctTS1xVXYtUFV3a00?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b195e1f0fd8321acc85d0029",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:03:03+00:00",
+      "last_update": "2027-01-01T13:03:03+00:00",
+      "event": "PM orders strict protection of citizens' data, financial institutions",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "citizens",
+        "data",
+        "financial",
+        "institutions",
+        "orders",
+        "protection",
+        "samaa",
+        "strict"
+      ],
+      "source_excerpt": "PM orders strict protection of citizens' data, financial institutions samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHVqSVU1WFFiZWN0VmRHVjB3Nng2ajI1SWZWNk9Cd1pKY2lSWDNtWHQzNU10eWk5dk9rdm5WSXBGMWoxVlpibGRQRlZFbktVOGhTamZtalVRV2daRUl1UFh1aXNqbHBSS0l6WVpJRGxxLUVMdjRTR25UdXhMYTVlR0hjOVk5dGpYNTZqSXZ3cmxRazBHdk1Td2NSVG9NOWZv?oc=5",
+          "published_at": "2027-01-01T13:03:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHVqSVU1WFFiZWN0VmRHVjB3Nng2ajI1SWZWNk9Cd1pKY2lSWDNtWHQzNU10eWk5dk9rdm5WSXBGMWoxVlpibGRQRlZFbktVOGhTamZtalVRV2daRUl1UFh1aXNqbHBSS0l6WVpJRGxxLUVMdjRTR25UdXhMYTVlR0hjOVk5dGpYNTZqSXZ3cmxRazBHdk1Td2NSVG9NOWZv?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a706ed34865be9db586e93fa",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:51:55+00:00",
+      "last_update": "2027-01-01T13:51:55+00:00",
+      "event": "Consensus best way forward on creation of new provinces, says minister",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "best",
+        "consensus",
+        "creation",
+        "forward",
+        "minister",
+        "new",
+        "provinces",
+        "samaa",
+        "says",
+        "way"
+      ],
+      "source_excerpt": "Consensus best way forward on creation of new provinces, says minister samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON2ZDQnYyS1daX05DUEVrOURfMVFXcHdtODNfWnlVZE5CQ2VVTkxpLW5rWm8zUXM2bXZDWjdzMHlULTJ2WlE1Y0xySjlXTjFval9zblVXS0ZfcVFCQ1dWaWVlXzF2bU8zbVZPWVg4WHpGaGpHZFBDWGl2VHR6UFd1MmU5RTRyS1lOWVpMY0pHdmRzRWJXLWFra1k4MmJ4Y3BkbDNN?oc=5",
+          "published_at": "2027-01-01T13:51:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON2ZDQnYyS1daX05DUEVrOURfMVFXcHdtODNfWnlVZE5CQ2VVTkxpLW5rWm8zUXM2bXZDWjdzMHlULTJ2WlE1Y0xySjlXTjFval9zblVXS0ZfcVFCQ1dWaWVlXzF2bU8zbVZPWVg4WHpGaGpHZFBDWGl2VHR6UFd1MmU5RTRyS1lOWVpMY0pHdmRzRWJXLWFra1k4MmJ4Y3BkbDNN?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dc216a4b41aa06d265f9e8d7",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:39:11+00:00",
+      "last_update": "2027-01-01T12:39:11+00:00",
+      "event": "Mitchell Starc may retire after 2027 World Cup",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "after",
+        "cup",
+        "may",
+        "mitchell",
+        "retire",
+        "samaa",
+        "starc",
+        "world"
+      ],
+      "source_excerpt": "Mitchell Starc may retire after 2027 World Cup samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2xqQnhCcFE0Rnh4N1ZwS0hLZktaNHJ2QS10WXRtVUpCVTROOV83VHpBajhTWERKRWxHN3lVaVBpd1c4T2htVXZCQWFHcUI5Z3I3MTZEWXRsQVlKMVpsWVM0YU9DVTJHQk5qb2ZJV1JQTWZRX1B0ODFVR0U4S3drbmxxVGVpUTdDQk5IVmxHSXQ?oc=5",
+          "published_at": "2027-01-01T12:39:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2xqQnhCcFE0Rnh4N1ZwS0hLZktaNHJ2QS10WXRtVUpCVTROOV83VHpBajhTWERKRWxHN3lVaVBpd1c4T2htVXZCQWFHcUI5Z3I3MTZEWXRsQVlKMVpsWVM0YU9DVTJHQk5qb2ZJV1JQTWZRX1B0ODFVR0U4S3drbmxxVGVpUTdDQk5IVmxHSXQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fb6cb7b5e3a5dd2e882ff341",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:20:29+00:00",
+      "last_update": "2027-01-01T12:20:29+00:00",
+      "event": "Govt extends petrol levy relief until Jan 7",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "extends",
+        "govt",
+        "jan",
+        "levy",
+        "petrol",
+        "relief",
+        "samaa",
+        "until"
+      ],
+      "source_excerpt": "Govt extends petrol levy relief until Jan 7 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRGNHpRR1NoaVI5REk3bnVVTTNPZl9ma3JIWjBSZmJua0xaTWFqQTBfalJ0S01HS1hnZnVHSlQxRjNRTGE1c203SWZQaC1xQUtEVkZTbU91QkxOUkZCWGJHdUxNOGlIaDUtRVVtSWJBM0ViRUNfRElIU0FST041OV80dEpVQnl4eUlFMFJTYlFqcUE?oc=5",
+          "published_at": "2027-01-01T12:20:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRGNHpRR1NoaVI5REk3bnVVTTNPZl9ma3JIWjBSZmJua0xaTWFqQTBfalJ0S01HS1hnZnVHSlQxRjNRTGE1c203SWZQaC1xQUtEVkZTbU91QkxOUkZCWGJHdUxNOGlIaDUtRVVtSWJBM0ViRUNfRElIU0FST041OV80dEpVQnl4eUlFMFJTYlFqcUE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c3032a9e7860517cb78c87de",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T12:49:23+00:00",
+      "last_update": "2027-01-01T12:49:23+00:00",
+      "event": "UK bans cigarette sales to people born after 2008",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2008",
+        "after",
+        "bans",
+        "born",
+        "cigarette",
+        "people",
+        "sales",
+        "samaa"
+      ],
+      "source_excerpt": "UK bans cigarette sales to people born after 2008 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXZLY21LVHRZczJUNkFpZm1WRHRJamgtVEFRaVNsM0NPd3pPNmh3dENwZjBuZjBwYUlfckloeDB3eE9IMWEza2psZE1XbG1CekQ4LWU0UkhFUUFwc24xeXFTMUtqbkxTcUdBaWZHY0VPTFdwbVAxSmxNLUhxamlSX09fTQ?oc=5",
+          "published_at": "2027-01-01T12:49:23+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXZLY21LVHRZczJUNkFpZm1WRHRJamgtVEFRaVNsM0NPd3pPNmh3dENwZjBuZjBwYUlfckloeDB3eE9IMWEza2psZE1XbG1CekQ4LWU0UkhFUUFwc24xeXFTMUtqbkxTcUdBaWZHY0VPTFdwbVAxSmxNLUhxamlSX09fTQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2f8e20697fbe75fe83692b48",
+      "remembered_at": "2027-01-01T13:59:17.603728+00:00",
+      "event_date": "2027-01-01T13:39:44+00:00",
+      "last_update": "2027-01-01T13:39:44+00:00",
+      "event": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "gaza",
+        "israeli",
+        "kill",
+        "officials",
+        "palestinian",
+        "people",
+        "samaa",
+        "say",
+        "strikes"
+      ],
+      "source_excerpt": "Israeli strikes kill 12 people in Gaza, Palestinian officials say samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHFXOWFBMmxaTU01bTlrM09RNlZsYjY4OHJfZWtSQWNlSXdEZE5FU3ltSHdkQW1Oa0ktOVFqeG5oa1JPQ1k3VzBtb3JBWHdHR3NGa0VNLXZORll6UVJyQkIzclVpdTU3azZPeVZzM1BFZjlaa19pMVZyTW1pdXJPbnZhRVF3NE5CZWlYNWxEeHA4TVFHYml1OHU3cGo?oc=5",
+          "published_at": "2027-01-01T13:39:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHFXOWFBMmxaTU01bTlrM09RNlZsYjY4OHJfZWtSQWNlSXdEZE5FU3ltSHdkQW1Oa0ktOVFqeG5oa1JPQ1k3VzBtb3JBWHdHR3NGa0VNLXZORll6UVJyQkIzclVpdTU3azZPeVZzM1BFZjlaa19pMVZyTW1pdXJPbnZhRVF3NE5CZWlYNWxEeHA4TVFHYml1OHU3cGo?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2027-01-01T05:48:41.984337+00:00"
+  "updated_at": "2027-01-01T13:59:17.603728+00:00"
 }

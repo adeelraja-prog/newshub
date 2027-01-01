@@ -1,17 +1,15 @@
-# News Hub report - Fri 01 Jan, 10:48 AM PKT
+# News Hub report - Fri 01 Jan, 06:59 PM PKT
 
 ## Collection
-- New items this run: 128 | items in rolling pool: 157
-- Unique story clusters: 131 (duplicates merged: 26)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
-- Items per outlet: Dawn Pakistan 22, ARY News 13, Profit by Pakistan Today 13, Geo News 10, Dawn Latest 8, TechJuice 8, Investify 8, Dawn 6, Al Jazeera 6, The Express Tribune 4, ProPakistani 4, The News International 3
+- New items this run: 158 | items in rolling pool: 158
+- Unique story clusters: 132 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 2; unchanged since last analysis: 1
+- Items per outlet: Geo News 23, samaa tv 21, Al Jazeera 16, ARY News 13, ProPakistani 10, The Express Tribune 8, TechJuice 8, Jang Urdu 7, Dawn 5, Dawn Pakistan 4, The Current 4, Investify 4
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
-- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
-- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FREE IN 2027? | https://www.youtube.com/watch?v=bFfiuH4Lmyw
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -36,130 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Karachi faces major hurdle in vacating 17 heritage buildings for demolition  [NORMAL]
-- Poster: کراچی میں خطرناک تاریخی عمارتیں خالی کرانا حکام کے لیے بڑا چیلنج / Vacating Karachi Heritage Buildings Poses Major Challenge | category politics
-- Alternative headline: Sindh cabinet approves demolition of dangerous heritage buildings in Karachi
+### Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95  [NORMAL]
+- Poster: حکومت نے پیٹرول قیمتوں کے فارمولے میں توسیع کردی / Govt extends petrol pricing arrangement to Jan 7 | category economy
+- Alternative headline: Petrol pricing arrangement extended until January 7 amid rising global oil prices
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition
-- Supporting coverage: Dawn Pakistan
-- Keywords: heritage buildings, Karachi, Sindh cabinet, demolition, SBCA, colonial-era | hashtags: #Karachi #SindhCabinet #HeritageBuildings #SBCA #PakistanNews
-- Scheduled: Fri 01 Jan, 10:48 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095
+- Supporting coverage: Dawn Latest, Investify
+- Keywords: petrol prices, refineries, PDL, oil prices, government | hashtags: #PetrolPrices #PakistanEconomy #OilPrices #Islamabad
+- Scheduled: Fri 01 Jan, 06:59 PM PKT
 - Caption:
 ```
-Authorities in Karachi are facing severe challenges in vacating nearly three dozen dangerous heritage buildings approved for demolition.
+Amid a renewed spike in global oil prices, the government has extended its special petrol pricing arrangement.
 
-Following the Sindh cabinet's approval to demolish 14 vacant and 17 occupied colonial-era heritage buildings in Karachi, authorities are struggling to evacuate the occupied sites due to the absence of a clear relocation policy for affected residents.
+Due to a renewed spike in global oil prices, the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy from refineries. Refineries' burden has been cut to Rs10.95 per litre.
 
-سندھ کابینہ کی جانب سے کراچی میں 14 خالی اور 17 قابض نوآبادیاتی دور کی تاریخی عمارتوں کو مسمار کرنے کی منظوری کے بعد، حکام متاثرہ مکینوں کی منتقلی کی واضح پالیسی نہ ہونے کی وجہ سے ان مقامات کو خالی کرانے میں مشکلات کا شکار ہیں۔
+عالمی مارکیٹ میں تیل کی قیمتوں میں اضافے کے باعث حکومت نے پیٹرول کی قیمتوں سے متعلق خصوصی بندوبست میں 7 جنوری تک توسیع کر دی ہے، جس کے تحت ریفائنریز پر بوجھ کم کر کے 10.95 روپے فی لیٹر کر دیا گیا ہے۔
 
-First reported by Dawn Pakistan
+First reported by Dawn Latest; also reported by Investify.
 
-#Karachi #SindhCabinet #HeritageBuildings #SBCA #PakistanNews
+#PetrolPrices #PakistanEconomy #OilPrices #Islamabad
 ```
 
-### Daily Gold and Silver Price Updates in Pakistan  [NORMAL]
-- Poster: پاکستان میں سونے اور چاندی کی آج کی قیمتیں / Gold and Silver Prices in Pakistan Today | category other
-- Alternative headline: Check Latest Gold and Silver Rates Across Pakistan Today
+### Pakistan's inflation rises to 9.99pc in December 2026  [NORMAL]
+- Poster: دسمبر 2026 میں پاکستان کی مہنگائی بڑھ کر 9.99 فیصد ہو گئی / Pakistan inflation rises to 9.99pc in December | category economy
+- Alternative headline: Inflation rises to 10pc in December on costly food, energy
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5
-- Supporting coverage: The Express Tribune, Profit by Pakistan Today, Profit by Pakistan Today, TechJuice
-- Keywords: gold price, silver price, Pakistan, market rates, epaper, economy | hashtags: #GoldPrice #SilverPrice #Pakistan #MarketRates #Economy
-- Scheduled: Fri 01 Jan, 10:58 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5
+- Supporting coverage: samaa tv, TechJuice, Dawn, Dawn Latest
+- Keywords: inflation, December 2026, food prices, energy, Pakistan economy | hashtags: #Inflation #PakistanEconomy #FoodPrices #December2026
+- Scheduled: Fri 01 Jan, 07:09 PM PKT
 - Caption:
 ```
-Stay updated with the latest market rates for gold and silver across Pakistan today.
+Pakistan's inflation rate climbed to 9.99 percent in December 2026, driven by costly food and energy.
 
-A daily update on gold and silver prices across various markets in Pakistan, providing essential pricing information for investors and consumers.
+Pakistan's inflation rate rose to 9.99 percent in December 2026, according to reports from Samaa TV, TechJuice, and Dawn, driven higher by costly food and energy items during the month.
 
-پاکستان بھر کی مارکیٹوں میں سونے اور چاندی کی قیمتوں کی روزانہ کی تازہ ترین اپ ڈیٹ، جو سرمایہ کاروں اور صارفین کے لیے ضروری معلوماتی فراہم کرتی ہے۔
+سمار ٹی وی، ٹیک جوس اور ڈان کی رپورٹس کے مطابق دسمبر 2026 میں پاکستان میں مہنگائی کی شرح بڑھ کر 9.99 فیصد ہو گئی، جس کی بنیادی وجہ خوراک اور توانائی کی بڑھتی ہوئی قیمتیں ہیں۔
 
-First reported by The Express Tribune
+First reported by samaa tv; also reported by TechJuice and Dawn.
 
-#GoldPrice #SilverPrice #Pakistan #MarketRates #Economy
+#Inflation #PakistanEconomy #FoodPrices #December2026
 ```
 
-### Russia-Ukraine New Year truce holds despite reported violations  [NORMAL]
-- Poster: روس اور یوکرین کے درمیان نئے سال کی سیز فائر جاری / Russia-Ukraine New Year Truce Holds | category world
-- Alternative headline: Truce holds between Russia and Ukraine as new year begins
+### ‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups  [NORMAL]
+- Poster: دہشت گردوں کو پناہ دی تو انجام برا ہوگا: ڈی جی آئی ایس پی آر / DG ISPR warns Afghan Taliban of retribution | category security
+- Alternative headline: DG ISPR warns Afghanistan of 'retribution' for harbouring terrorists
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPRURLVDNzQVN6S1dGMHF4NlVxUmxYLXlUdGYwX1dDaUxUbm1EUU9TRWI4ZzJoWlNVUU0xZHNyUGN5REd1Q1ZRUW5JNV9sLXBNVmNoc2I4Q3RmZEx4elR0YW9tSWJXMks5LVBPYk4zSVVsdUlrNzBJTFZkclY2Z2xHOXJJQlphemxYR0HSAZIBQVVfeXFMT2RPRkpGQVJqSTJtWjNHdmFSUzR2cnlzQXlRVkVxMkk1RTd3V3FiR1FPNnZjWmpGaEQzdEdwSGd4OUpad2dnXy1ZdVRQRzFCejFUTmcyOGd3V0NRclktTFA4ajF1amtMSGFFM3FYTUFCenItb0UzcWUxLUVfWXdkeERTVTd3al93ekVGeG5WOEhfYnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPRURLVDNzQVN6S1dGMHF4NlVxUmxYLXlUdGYwX1dDaUxUbm1EUU9TRWI4ZzJoWlNVUU0xZHNyUGN5REd1Q1ZRUW5JNV9sLXBNVmNoc2I4Q3RmZEx4elR0YW9tSWJXMks5LVBPYk4zSVVsdUlrNzBJTFZkclY2Z2xHOXJJQlphemxYR0HSAZIBQVVfeXFMT2RPRkpGQVJqSTJtWjNHdmFSUzR2cnlzQXlRVkVxMkk1RTd3V3FiR1FPNnZjWmpGaEQzdEdwSGd4OUpad2dnXy1ZdVRQRzFCejFUTmcyOGd3V0NRclktTFA4ajF1amtMSGFFM3FYTUFCenItb0UzcWUxLUVfWXdkeERTVTd3al93ekVGeG5WOEhfYnc?oc=5
-- Supporting coverage: ABC News & Headlines – Australian Broadcasting Corporation, Radio Free Europe/Radio Liberty, The Express Tribune, Global News, ClashReport
-- Keywords: Russia-Ukraine truce, New Year truce, Ukraine war, Russia, prisoner swap | hashtags: #RussiaUkraineWar #Truce #WorldNews #NewYear #Ukraine
-- Scheduled: Fri 01 Jan, 11:08 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5
+- Supporting coverage: Dawn, The Express Tribune, Dawn Pakistan
+- Keywords: DG ISPR, Afghan Taliban, terrorism, Pakistan security, retribution | hashtags: #DGISPR #PakistanSecurity #AfghanTaliban #CounterTerrorism
+- Scheduled: Fri 01 Jan, 07:19 PM PKT
 - Caption:
 ```
-A fragile New Year truce between Russia and Ukraine appears to hold despite mutual allegations of violations.
+DG ISPR has issued a stern warning to the Afghan Taliban against harbouring terrorist groups.
 
-The New Year truce between Russian and Ukrainian forces appears to remain largely in place, even as both sides report minor violations and engage in ongoing regional tensions following a recent prisoner exchange.
+Director General Inter-Services Public Relations (DG ISPR) has issued a stern warning to the Afghan Taliban against harbouring terrorist groups, stating clearly that 'there will be retribution' if militant safe havens continue.
 
-روسی اور یوکرین فورسز کے درمیان نئے سال کی جنگ بندی بظاہر برقرار ہے، اگرچہ دونوں فریقین معمولی خلاف ورزیوں کی اطلاعات دے رہے ہیں اور حالیہ قیدیوں کے تبادلے کے بعد کشیدگی جاری ہے۔
+ترجمان پاک فوج (ڈی جی آئی ایس پی آر) نے افغان طالبان کو دہشت گرد گروہوں کو پناہ دینے کے خلاف سخت خبردار کرتے ہوئے کہا ہے کہ اگر دہشت گردوں کی پشت پناہی بند نہ کی گئی تو اس کا سخت جواب دیا جائے گا۔
 
-First reported by The Express Tribune
+First reported by Dawn; also reported by The Express Tribune.
 
-#RussiaUkraineWar #Truce #WorldNews #NewYear #Ukraine
+#DGISPR #PakistanSecurity #AfghanTaliban #CounterTerrorism
 ```
 
-### Trump says no new strikes imminent on Iran but accuses Tehran of misbehaving  [NORMAL]
-- Poster: ٹرامک کا کہنا ہے کہ ایران پر کوئی حملہ فی الحال زیر غور نہیں / No Imminent Strikes on Iran: Trump | category world
-- Alternative headline: US President Trump comments on Iran situation and regional tensions
+### Iran denies US claim it provided military aid to Cuba  [NORMAL]
+- Poster: ایران نے کیوبا کو فوجی امداد دینے کا امریکی دعویٰ مسترد کر دیا / Iran denies US claim of military aid to Cuba | category world
+- Alternative headline: Iran rejects US claims of military aid to Cuba
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlVd010U1pnOVByNl9YdnVkWGVGWGlXM0lRTEg3NUR5N1pzeEhidFgyZDdmTjd0eWxXakh5RjVEbUo2MUdlZ1pTQ2Nicmp3UmFlN1JmY2RWc2FNcXZ1VmFiTzBzc2k2RHF3dEdCR2kxR2UxMEhabFVwaWNFVnlfY0pUMGdYUE9Mb0hwTHhnVWxsTVdTWmtQZVQ5eXVveTc3cUR4dDNR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlVd010U1pnOVByNl9YdnVkWGVGWGlXM0lRTEg3NUR5N1pzeEhidFgyZDdmTjd0eWxXakh5RjVEbUo2MUdlZ1pTQ2Nicmp3UmFlN1JmY2RWc2FNcXZ1VmFiTzBzc2k2RHF3dEdCR2kxR2UxMEhabFVwaWNFVnlfY0pUMGdYUE9Mb0hwTHhnVWxsTVdTWmtQZVQ5eXVveTc3cUR4dDNR?oc=5
-- Supporting coverage: Dawn, Ynetnews, Al Jazeera
-- Keywords: Trump Iran, Iran misbehaving, US politics, Middle East, strikes | hashtags: #DonaldTrump #Iran #USPolitics #MiddleEast #WorldNews
-- Scheduled: Fri 01 Jan, 11:18 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5
+- Supporting coverage: Dawn, Geo News, samaa tv
+- Keywords: Iran, United States, Cuba, military aid, denial | hashtags: #Iran #USA #Cuba #Geopolitics
+- Scheduled: Fri 01 Jan, 07:29 PM PKT
 - Caption:
 ```
-US President Donald Trump stated that nothing is imminent regarding Iran while accusing Tehran of misbehaving.
+Tehran has strongly rejected allegations by the United States regarding military assistance sent to Cuba.
 
-US President Donald Trump stated that there are no imminent military actions planned against Iran, but strongly criticized Tehran for its regional actions and ongoing behavior.
+Iran has officially denied claims made by the United States alleging that Tehran provided military aid and weapons to Cuba, according to reports from Dawn, Geo News, and Samaa TV.
 
-امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ ایران کے خلاف فی الحال کسی قسم کی فوری فوجی کارروائی زیر غور نہیں ہے، تاہم انہوں نے تہران پر علاقائی سرگرمیوں اور رویے پر شدید تنقید کی۔
+ڈان، جیو نیوز اور سماء ٹی وی کی رپورٹس کے مطابق ایران نے ان امریکی دعوؤں کو سختی سے مسترد کر دیا ہے جن میں یہ الزام لگایا گیا تھا کہ تہران نے کیوبا کو کوئی فوجی امداد یا ہتھیار فراہم کیے ہیں۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Geo News and samaa tv.
 
-#DonaldTrump #Iran #USPolitics #MiddleEast #WorldNews
+#Iran #USA #Cuba #Geopolitics
 ```
 
-### Lana Del Rey surprises fans with double album announcement for 2027  [NORMAL]
-- Poster: لانا ڈیل رے نے مداحوں کے لیے دو نئے البمز کا اعلان کر دیا / Lana Del Rey Announces Double Album for 2027 | category lifestyle
-- Alternative headline: Singer Lana Del Rey announces two new albums dropping on the same day
+### PM orders regular security audits to protect Pakistan's critical digital infrastructure  [NORMAL]
+- Poster: وزیراعظم کا ڈیجیٹل انفراسٹرکچر کے تحفظ کیلئے باقاعدہ سیکیورٹی آڈٹ کا حکم / PM orders security audits for digital infrastructure | category tech
+- Alternative headline: PM Shehbaz orders stronger cybersecurity measures to protect critical digital infrastructure
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement
-- Supporting coverage: Geo News, ARY News
-- Keywords: Lana Del Rey, double album, music, Stove, album release | hashtags: #LanaDelRey #MusicNews #AlbumRelease #Entertainment #PopCulture
-- Scheduled: Fri 01 Jan, 11:28 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5
+- Supporting coverage: The Express Tribune, Geo News
+- Keywords: cybersecurity, Prime Minister, digital infrastructure, security audits, Pakistan | hashtags: #CyberSecurity #DigitalPakistan #PrimeMinister #TechNews
+- Scheduled: Fri 01 Jan, 07:39 PM PKT
 - Caption:
 ```
-Grammy-nominated singer Lana Del Rey surprised fans by announcing the simultaneous release of two albums in 2027.
+Prime Minister Shehbaz Sharif has ordered regular security audits to safeguard Pakistan's critical digital assets.
 
-Pop singer Lana Del Rey surprised her fanbase on December 31 by announcing that she will release two albums, titled Stove and You've Got a Friend, on April 16, 2027, featuring various covers and country-inspired tracks.
+Prime Minister Shehbaz Sharif has ordered regular security audits and stronger cybersecurity measures to protect Pakistan's critical digital infrastructure from potential threats, according to reports by The Express Tribune and Geo News.
 
-پاپ گلوکارہ لانا ڈیل رے نے 31 دسمبر کو مداحوں کو حیران کرتے ہوئے اعلان کیا کہ وہ 16 اپریل 2027 کو 'اسٹو' اور 'یو ہیو گاٹ اے فرینڈ' کے نام سے دو البمز ایک ساتھ ریلیز کریں گی۔
+ایکسپریس ٹریبیون اور جیو نیوز کی رپورٹس کے مطابق وزیراعظم شہباز شریف نے پاکستان کے اہم ڈیجیٹل انفراسٹرکچر کے تحفظ اور ممکنہ خطرات سے نمٹنے کے لیے باقاعدہ سیکیورٹی آڈٹ کرانے کا حکم دیا ہے۔
 
-First reported by Geo News
+First reported by The Express Tribune; also reported by Geo News.
 
-#LanaDelRey #MusicNews #AlbumRelease #Entertainment #PopCulture
+#CyberSecurity #DigitalPakistan #PrimeMinister #TechNews
 ```
 
-- Indian outlets blocked this run: 3 items
+### Ben Stokes backs PSL spending  [NORMAL]
+- Poster: بین اسٹوکس کی پی ایس ایل میں سرمائے کی حمایت / Ben Stokes backs PSL spending | category sports
+- Alternative headline: England Test captain Ben Stokes expresses support for PSL investments
+- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
+- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
+- Trend evidence (not_assessed): none
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Ben Stokes, PSL, Pakistan Super League, cricket, investment | hashtags: #BenStokes #PSL #PakistanCricket #CricketNews
+- Scheduled: Fri 01 Jan, 07:49 PM PKT
+- Caption:
+```
+England's Test captain Ben Stokes has voiced his backing for investments in the Pakistan Super League.
+
+English cricketer Ben Stokes has publicly backed the financial investments and spending associated with the Pakistan Super League (PSL), according to a report by The Express Tribune.
+
+ایکسپریس ٹریبیون کی رپورٹ کے مطابق انگلینڈ کے ٹیسٹ کپتان بین اسٹوکس نے پاکستان سپر لیگ (پی ایس ایل) میں مالی سرمائے اور اخراجات کی حمایت کی ہے۔
+
+First reported by The Express Tribune.
+
+#BenStokes #PSL #PakistanCricket #CricketNews
+```
+
+- Indian outlets blocked this run: 12 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -346,29 +368,36 @@ First reported by Geo News
 - [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
 - [published] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
-- [queued] promo | [YouTube] MARYAM NAWAZ’S 30 CRORE G-WAGON GIFT! WHO PAID FOR IT? | Thu 31 Dec, 04:26 PM PKT
-- [queued] promo | [YouTube] POLITICIANS 2, ESTABLISHMENT 0? BILAWAL’S POLITICAL GAME & I | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | PM Shehbaz has devised formula for new provinces debate, says Sanaulla | Thu 31 Dec, 11:56 PM PKT
 - [published] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
 - [queued] promo | [YouTube] 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNI | Fri 01 Jan, 04:59 AM PKT
 - [published] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
-- [queued] normal | How father of 12 Nick Cannon is celebrating New Year 2027. | Fri 01 Jan, 05:09 AM PKT
-- [queued] normal | PSX closes the year 2026 at 168,255 points, down 3.3%. | Fri 01 Jan, 05:19 AM PKT
-- [queued] normal | Managed rupee and rising reserves defined Pakistan's economy in 2026. | Fri 01 Jan, 05:29 AM PKT
-- [queued] normal | Could nine-cent tariffs help reignite Pakistan's industrial engine? | Fri 01 Jan, 05:39 AM PKT
-- [queued] normal | Exploring the expanding role and deep engagement of China in Pakistan. | Fri 01 Jan, 05:49 AM PKT
-- [queued] normal | Karachi faces major hurdle in vacating 17 heritage buildings for demol | Fri 01 Jan, 10:48 AM PKT
-- [queued] normal | Daily Gold and Silver Price Updates in Pakistan | Fri 01 Jan, 10:58 AM PKT
-- [queued] normal | Russia-Ukraine New Year truce holds despite reported violations | Fri 01 Jan, 11:08 AM PKT
-- [queued] normal | Trump says no new strikes imminent on Iran but accuses Tehran of misbe | Fri 01 Jan, 11:18 AM PKT
-- [queued] normal | Lana Del Rey surprises fans with double album announcement for 2027 | Fri 01 Jan, 11:28 AM PKT
+- [queued] promo | [YouTube] MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FR | Fri 01 Jan, 06:59 PM PKT
+- [published] normal | Govt extends petrol pricing arrangement to Jan 7, refineries' burden c | Fri 01 Jan, 06:59 PM PKT
+- [queued] normal | Pakistan's inflation rises to 9.99pc in December 2026 | Fri 01 Jan, 07:09 PM PKT
+- [queued] normal | ‘There will be retribution’: DG ISPR warns Afghan Taliban against harb | Fri 01 Jan, 07:19 PM PKT
+- [queued] normal | Iran denies US claim it provided military aid to Cuba | Fri 01 Jan, 07:29 PM PKT
+- [queued] normal | PM orders regular security audits to protect Pakistan's critical digit | Fri 01 Jan, 07:39 PM PKT
+- [queued] normal | Ben Stokes backs PSL spending | Fri 01 Jan, 07:49 PM PKT
 
 ## Publishing this run
-- Published 'Dawn releases its special cartoon for the start of 2026.'.
+- Published 'Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 9842 | output tokens: 3261
-- Errors: 2
+- Calls: 7 | prompt tokens: 16919 | output tokens: 6415
+- Errors: 5
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 115 column 7 (char 5313)
