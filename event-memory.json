@@ -351284,7 +351284,993 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94e7dea0592f8a4b33b434d1",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T23:19:45+00:00",
+      "last_update": "2026-12-31T23:19:45+00:00",
+      "event": "Cartoon: 1 January, 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "cartoon",
+        "dawn",
+        "january"
+      ],
+      "source_excerpt": "Cartoon: 1 January, 2026 Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5",
+          "published_at": "2026-12-31T23:19:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "79118b7c6a374ddcec7314f4",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:22:01+00:00",
+      "last_update": "2026-12-31T22:22:01+00:00",
+      "event": "How dad of 12 Nick Cannon is celebrating New Year 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "cannon",
+        "celebrating",
+        "dad",
+        "how",
+        "international",
+        "new",
+        "news",
+        "nick",
+        "the",
+        "year"
+      ],
+      "source_excerpt": "How dad of 12 Nick Cannon is celebrating New Year 2027 The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5",
+          "published_at": "2026-12-31T22:22:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "43844f6bfa7950ebdb732168",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:39:29+00:00",
+      "last_update": "2026-12-31T22:39:29+00:00",
+      "event": "PSX closes 2026 at 168,255, down 3.3%",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "168",
+        "2026",
+        "255",
+        "closes",
+        "down",
+        "express",
+        "psx",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "PSX closes 2026 at 168,255, down 3.3% The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5",
+          "published_at": "2026-12-31T22:39:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cddaabc3cc780c22eb6aa6c7",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T23:14:39+00:00",
+      "last_update": "2026-12-31T23:14:39+00:00",
+      "event": "Managed rupee, rising reserves define 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "define",
+        "express",
+        "managed",
+        "reserves",
+        "rising",
+        "rupee",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Managed rupee, rising reserves define 2026 The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5",
+          "published_at": "2026-12-31T23:14:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "780ffc135ddde60f4302fe56",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:39:29+00:00",
+      "last_update": "2026-12-31T22:39:29+00:00",
+      "event": "Nine cents: reigniting Pakistan's industrial engine",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cents",
+        "engine",
+        "express",
+        "industrial",
+        "nine",
+        "pakistan",
+        "reigniting",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Nine cents: reigniting Pakistan's industrial engine The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5",
+          "published_at": "2026-12-31T22:39:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6d2e16d652290e459a7a43fe",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T23:47:40+00:00",
+      "last_update": "2026-12-31T23:47:40+00:00",
+      "event": "The dragon awakens in Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "awakens",
+        "dragon",
+        "express",
+        "pakistan",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "The dragon awakens in Pakistan The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5",
+          "published_at": "2026-12-31T23:47:40+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fef8d148ef8a062984d16b08",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T18:37:27+00:00",
+      "last_update": "2026-12-31T18:37:27+00:00",
+      "event": "Petrol levy relief ends today amid fears of Rs80-per-litre charge",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "amid",
+        "charge",
+        "ends",
+        "fears",
+        "levy",
+        "litre",
+        "per",
+        "petrol",
+        "relief",
+        "rs80",
+        "samaa",
+        "today"
+      ],
+      "source_excerpt": "Petrol levy relief ends today amid fears of Rs80-per-litre charge samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGxzaWpPNnBTMFNuOHlDZ2R0Z2RQWHg2bURxZ2VFeEVxMVZFN185NmhvMEZ3QnJ0YlN6SGNseVRsS1hpZ0JlZ21iU3JDdk5UcVAtSEZlOFdaVUpfend4X2I2Rnp5aTJYLUpHZG04aTdmY3dnaF9KS09rSWpNQlllVW9DaGlYR091WHhxdU5KVmlRb29oZ3J6dEMxVHFHQQ?oc=5",
+          "published_at": "2026-12-31T18:37:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGxzaWpPNnBTMFNuOHlDZ2R0Z2RQWHg2bURxZ2VFeEVxMVZFN185NmhvMEZ3QnJ0YlN6SGNseVRsS1hpZ0JlZ21iU3JDdk5UcVAtSEZlOFdaVUpfend4X2I2Rnp5aTJYLUpHZG04aTdmY3dnaF9KS09rSWpNQlllVW9DaGlYR091WHhxdU5KVmlRb29oZ3J6dEMxVHFHQQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ba28dc155ee7866d57c0caf",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:35:00+00:00",
+      "last_update": "2026-12-31T22:35:00+00:00",
+      "event": "Prince Harry and Meghan’s latest Hollywood project off to a slow start",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "harry",
+        "hollywood",
+        "international",
+        "latest",
+        "meghan",
+        "news",
+        "off",
+        "prince",
+        "project",
+        "slow",
+        "start",
+        "the"
+      ],
+      "source_excerpt": "Prince Harry and Meghan’s latest Hollywood project off to a slow start The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkNUVTVkMFc1VnZDa0NQMWIxVk9BRkFOVlNuMVF4QXFPcFZKdUxNdUxKNlpCSl9vcE1PM2VhZDU5cDdhTEpDZHBsM2hjZU5UbFctSXVwSVhEU3ljRTFRWVFTeTdkSEJHY2FmQi1COUwyZ0d5ejJOamJ1S3AzQmVMakFtQXh4Y3N1Y1A2bXpta0pqanJoalRTN2tUcGVaSldoZUV2QUpMTkRMRFkx0gGsAUFVX3lxTFBKQ1RVNWQwVzVWdkNrQ1AxYjFWT0FGQU5WU24xUXhBcU9wVkp1TE11TEo2WkJKX29wTU8zZWFkNTlwN2FMSkNkcGwzaGNlTlRsVy1JdXBJWERTeWNFMVFZUVN5N2RIQkdjYWZCLUI5TDJnR3l6Mk5qYnVLcDNCZUxqQW1BeHhjc3VjUDZtem1rSmpqcmhqVFM3a1RwZVpKV2hlRXZBSkxORExEWTE?oc=5",
+          "published_at": "2026-12-31T22:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkNUVTVkMFc1VnZDa0NQMWIxVk9BRkFOVlNuMVF4QXFPcFZKdUxNdUxKNlpCSl9vcE1PM2VhZDU5cDdhTEpDZHBsM2hjZU5UbFctSXVwSVhEU3ljRTFRWVFTeTdkSEJHY2FmQi1COUwyZ0d5ejJOamJ1S3AzQmVMakFtQXh4Y3N1Y1A2bXpta0pqanJoalRTN2tUcGVaSldoZUV2QUpMTkRMRFkx0gGsAUFVX3lxTFBKQ1RVNWQwVzVWdkNrQ1AxYjFWT0FGQU5WU24xUXhBcU9wVkp1TE11TEo2WkJKX29wTU8zZWFkNTlwN2FMSkNkcGwzaGNlTlRsVy1JdXBJWERTeWNFMVFZUVN5N2RIQkdjYWZCLUI5TDJnR3l6Mk5qYnVLcDNCZUxqQW1BeHhjc3VjUDZtem1rSmpqcmhqVFM3a1RwZVpKV2hlRXZBSkxORExEWTE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "413e2a412522f44dd6ac0ba8",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:12:00+00:00",
+      "last_update": "2026-12-31T22:12:00+00:00",
+      "event": "Lana Del announces unusual double album release for 2027: Dates, tracklist, and more",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "album",
+        "and",
+        "announces",
+        "dates",
+        "del",
+        "double",
+        "for",
+        "international",
+        "lana",
+        "more",
+        "news",
+        "release",
+        "the",
+        "tracklist",
+        "unusual"
+      ],
+      "source_excerpt": "Lana Del announces unusual double album release for 2027: Dates, tracklist, and more The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ0JKdmFoZExGOFhXdnBCQ0IyOVhVYlZ2RGtJTkZWbV9zYzhSZUtFcmJncG01eC1jczR5WVkyY3J6NWZaZzdLcWRJNzZkcEY3bXVtN1ZvSjBKbTF3MmV6VEh6S1lnNHhidDZSZFA0ai1IZkVGSHlhSXBvYWd3TlFQNmFfWnc2cTc3b0xVNnhieWZvczBuQWYyZ2wyZ9IBmwFBVV95cUxOZ0JKdmFoZExGOFhXdnBCQ0IyOVhVYlZ2RGtJTkZWbV9zYzhSZUtFcmJncG01eC1jczR5WVkyY3J6NWZaZzdLcWRJNzZkcEY3bXVtN1ZvSjBKbTF3MmV6VEh6S1lnNHhidDZSZFA0ai1IZkVGSHlhSXBvYWd3TlFQNmFfWnc2cTc3b0xVNnhieWZvczBuQWYyZ2wyZw?oc=5",
+          "published_at": "2026-12-31T22:12:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ0JKdmFoZExGOFhXdnBCQ0IyOVhVYlZ2RGtJTkZWbV9zYzhSZUtFcmJncG01eC1jczR5WVkyY3J6NWZaZzdLcWRJNzZkcEY3bXVtN1ZvSjBKbTF3MmV6VEh6S1lnNHhidDZSZFA0ai1IZkVGSHlhSXBvYWd3TlFQNmFfWnc2cTc3b0xVNnhieWZvczBuQWYyZ2wyZ9IBmwFBVV95cUxOZ0JKdmFoZExGOFhXdnBCQ0IyOVhVYlZ2RGtJTkZWbV9zYzhSZUtFcmJncG01eC1jczR5WVkyY3J6NWZaZzdLcWRJNzZkcEY3bXVtN1ZvSjBKbTF3MmV6VEh6S1lnNHhidDZSZFA0ai1IZkVGSHlhSXBvYWd3TlFQNmFfWnc2cTc3b0xVNnhieWZvczBuQWYyZ2wyZw?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ce68bb2cd9553fe906ae0a85",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:58:57+00:00",
+      "last_update": "2026-12-31T22:58:57+00:00",
+      "event": "TODAY’S PAPER | January 01, 2027 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "epaper",
+        "express",
+        "january",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | January 01, 2027 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5",
+          "published_at": "2026-12-31T22:58:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "65e3c4b47d5f2a778dffd328",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:41:15+00:00",
+      "last_update": "2026-12-31T22:41:15+00:00",
+      "event": "Exports rise, SMEs under strain",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "exports",
+        "express",
+        "rise",
+        "smes",
+        "strain",
+        "the",
+        "tribune",
+        "under"
+      ],
+      "source_excerpt": "Exports rise, SMEs under strain The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3eWxSQ1FCSllZcVJkc3FxaHhuVUFSamw0SnB5RTFHT2ZNcU05M2FfODBEay1SMlh2a20tTVJTel9uRmc2ZlVSSnpJQVpkX3NsaVM2ZGltbXpuMDlpekpQQWlUbkN0R1FzTWRyU3ZYSzRPVWZmT1HSAX5BVV95cUxNbGxQbTNYTlktZGpRWmhqRXVoVzl5T3lJRVNiMEFMaTBiZ1pkV1R4dnlRZHA4QmpHdHRoYUFHdkZxa0M5QW9oUVNVMDFMWlpwQmNCTE5vSmRLU1ZQMXRVMUNMU2cyTEduMzRaWm5FSFZpVHFfWlFZeldwNVJhRmc?oc=5",
+          "published_at": "2026-12-31T22:41:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3eWxSQ1FCSllZcVJkc3FxaHhuVUFSamw0SnB5RTFHT2ZNcU05M2FfODBEay1SMlh2a20tTVJTel9uRmc2ZlVSSnpJQVpkX3NsaVM2ZGltbXpuMDlpekpQQWlUbkN0R1FzTWRyU3ZYSzRPVWZmT1HSAX5BVV95cUxNbGxQbTNYTlktZGpRWmhqRXVoVzl5T3lJRVNiMEFMaTBiZ1pkV1R4dnlRZHA4QmpHdHRoYUFHdkZxa0M5QW9oUVNVMDFMWlpwQmNCTE5vSmRLU1ZQMXRVMUNMU2cyTEduMzRaWm5FSFZpVHFfWlFZeldwNVJhRmc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9873eca82d9a53c70d394355",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:00:06+00:00",
+      "last_update": "2026-12-31T22:00:06+00:00",
+      "event": "Govt plans LPG producer price differential fund",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "differential",
+        "express",
+        "fund",
+        "govt",
+        "lpg",
+        "plans",
+        "price",
+        "producer",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Govt plans LPG producer price differential fund The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQl9WNWlUSnZUSVUwVzFvYUw1SnFMQXhzb3EwY09YZ1NZN0RDNzFuWmxaQTVvOGo4dDFLUEh0RjhhMXdfR3Jrc1QyMFZhSmhfRnBfZk5jdXdLYWVqeVUxMjFMaVRYWjVvMkxVYk5DQjZXVkdrWldKTjAycWJOUERyUWtWLXRrRmZiVXpaetIBlAFBVV95cUxOclpKeFkyZkJOTWJJRFFUekRsRUFidmpOYWgySml0YWFZYURmeDlPeGF2SVN2amhiUnRlRnFLT2dBanpEYnl3eFcyaXR4SXJuRWlpaEdYZmF0cEVDVTFxX0pBUllaZFVlcWNnNG5rSFVjR0pISkdrdDNlYlFVLXVIakNwcmZSSUJrQlBqR2pPZS1FZnlI?oc=5",
+          "published_at": "2026-12-31T22:00:06+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQl9WNWlUSnZUSVUwVzFvYUw1SnFMQXhzb3EwY09YZ1NZN0RDNzFuWmxaQTVvOGo4dDFLUEh0RjhhMXdfR3Jrc1QyMFZhSmhfRnBfZk5jdXdLYWVqeVUxMjFMaVRYWjVvMkxVYk5DQjZXVkdrWldKTjAycWJOUERyUWtWLXRrRmZiVXpaetIBlAFBVV95cUxOclpKeFkyZkJOTWJJRFFUekRsRUFidmpOYWgySml0YWFZYURmeDlPeGF2SVN2amhiUnRlRnFLT2dBanpEYnl3eFcyaXR4SXJuRWlpaEdYZmF0cEVDVTFxX0pBUllaZFVlcWNnNG5rSFVjR0pISkdrdDNlYlFVLXVIakNwcmZSSUJrQlBqR2pPZS1FZnlI?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f5d6d186a2fc3c012fb0bf06",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:02:15+00:00",
+      "last_update": "2026-12-31T22:02:15+00:00",
+      "event": "‘RHOC’ star Vicki Gunvalson welcomes 2027 with engagement news",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "engagement",
+        "express",
+        "gunvalson",
+        "news",
+        "rhoc",
+        "star",
+        "the",
+        "tribune",
+        "vicki",
+        "welcomes",
+        "with"
+      ],
+      "source_excerpt": "‘RHOC’ star Vicki Gunvalson welcomes 2027 with engagement news The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakxaYk9BaHV3dG43VUt0dV9xNjY3ZUlqVXdjZXZWOU9YRlVUZW5OSWNZMC1yeXhqMUFBN2dvRnpvOWU2bGNCRGhjN3BGSno5RktOOENUcmhlQXpESDBWS2FESERWbnNKZjg1ZzVoaExKTjZlT3RoMkw5MEloQllqQmxiOEpLUU5tQ0pqMFl1ckN2czB5aXFJQTVJRFNtZ9IBpgFBVV95cUxPNzRXVW1jQ09BaFJRRVFLaWNpVHotT3hlbGFrUlBWcF9uSjBZVzh0Q0tDWmpMemdPZTU4X3JoVDJTbjBpRTJ5VlpwSmVrLVNHcGVVODFCa3NEWjZKMk95bmt0T0FyVjgtM2oyZWl6aG50dks5TFl0MWg3VnpYNG1Ua3lnYVh0M1g2RTJhQU1jZ1ZobUtXbW53LW9yeGZuOWpEODFBelZ3?oc=5",
+          "published_at": "2026-12-31T22:02:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakxaYk9BaHV3dG43VUt0dV9xNjY3ZUlqVXdjZXZWOU9YRlVUZW5OSWNZMC1yeXhqMUFBN2dvRnpvOWU2bGNCRGhjN3BGSno5RktOOENUcmhlQXpESDBWS2FESERWbnNKZjg1ZzVoaExKTjZlT3RoMkw5MEloQllqQmxiOEpLUU5tQ0pqMFl1ckN2czB5aXFJQTVJRFNtZ9IBpgFBVV95cUxPNzRXVW1jQ09BaFJRRVFLaWNpVHotT3hlbGFrUlBWcF9uSjBZVzh0Q0tDWmpMemdPZTU4X3JoVDJTbjBpRTJ5VlpwSmVrLVNHcGVVODFCa3NEWjZKMk95bmt0T0FyVjgtM2oyZWl6aG50dks5TFl0MWg3VnpYNG1Ua3lnYVh0M1g2RTJhQU1jZ1ZobUtXbW53LW9yeGZuOWpEODFBelZ3?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "77dac49273e31baa364e770d",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T23:41:50+00:00",
+      "last_update": "2026-12-31T23:41:50+00:00",
+      "event": "'King' draws Hindu backlash over Durga fight scene",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "backlash",
+        "draws",
+        "durga",
+        "express",
+        "fight",
+        "hindu",
+        "king",
+        "over",
+        "scene",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "'King' draws Hindu backlash over Durga fight scene The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0RfeXVGdlhyVE5na0tZRkFwdFpNYXA2UG9jb0RqZmZscXR6TTdqZ21HWXFjNmRpcXJVN2F2VEc2V2hkeGdJY2JtQXQ4TzFSWXB6MXE4VnFJWHhSM2xxWTF3clg2M2lNSHZHQmI5eG5HX3daU1NHUUZRSU5wbGNlODZURWp3N0s4aWo5TzBPa2vSAZgBQVVfeXFMTTNBWEJVRlU4M3BlS2YtTG55aThvNnBKWWpqekxnRG44RGNhQTVLV0JRd0xPQ3hYZmpFaGN0NVlVMm5YSWQwREZOTlZ5bzRaSi1kQXFuVk4xMmJnYk1TbnhRR2dBQ3ltalRpU1NfSkpoM0pjNmQ1NXFqcEQ1UFc4clNRQlp5SlFpT0hwZktnT3R3RkNGZU10eHY?oc=5",
+          "published_at": "2026-12-31T23:41:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0RfeXVGdlhyVE5na0tZRkFwdFpNYXA2UG9jb0RqZmZscXR6TTdqZ21HWXFjNmRpcXJVN2F2VEc2V2hkeGdJY2JtQXQ4TzFSWXB6MXE4VnFJWHhSM2xxWTF3clg2M2lNSHZHQmI5eG5HX3daU1NHUUZRSU5wbGNlODZURWp3N0s4aWo5TzBPa2vSAZgBQVVfeXFMTTNBWEJVRlU4M3BlS2YtTG55aThvNnBKWWpqekxnRG44RGNhQTVLV0JRd0xPQ3hYZmpFaGN0NVlVMm5YSWQwREZOTlZ5bzRaSi1kQXFuVk4xMmJnYk1TbnhRR2dBQ3ltalRpU1NfSkpoM0pjNmQ1NXFqcEQ1UFc4clNRQlp5SlFpT0hwZktnT3R3RkNGZU10eHY?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7bb30d56d0b2c60736ab02e0",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:45:16+00:00",
+      "last_update": "2026-12-31T22:45:16+00:00",
+      "event": "Youth business gateway opens at ICCI",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "business",
+        "express",
+        "gateway",
+        "icci",
+        "opens",
+        "the",
+        "tribune",
+        "youth"
+      ],
+      "source_excerpt": "Youth business gateway opens at ICCI The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GckhOcUxCcGFsZ0o3TlkyUHRHbGxJNk1QUEQ2VGtRMHVYZzdHdnItNzB4T2dfWVk1T19OUFlVTXM3OEEtVTA1d3ZHbUwtQmN0ZXZTLWFrY3lqNXFvYkVtVWFPUDhPelo0N0ozSDVEQmd1NlVKajVyd2w4YzctZ9IBhgFBVV95cUxQNGxfUEVwbW9SbUlLcDhnSWZyWVBDSlJjNVYzamlmZHVfZEljMlFBeUVwUEFGTDVNd05xNERGbDA4OEw2VF9jdWRHamx6RHhYY0FWSTlxUk9YaTE3S1F1Qy03YVcwY2JRVnRZZWRrd1FBTmlONGU0UzRDQklROFJxeGVOZjE0Zw?oc=5",
+          "published_at": "2026-12-31T22:45:16+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GckhOcUxCcGFsZ0o3TlkyUHRHbGxJNk1QUEQ2VGtRMHVYZzdHdnItNzB4T2dfWVk1T19OUFlVTXM3OEEtVTA1d3ZHbUwtQmN0ZXZTLWFrY3lqNXFvYkVtVWFPUDhPelo0N0ozSDVEQmd1NlVKajVyd2w4YzctZ9IBhgFBVV95cUxQNGxfUEVwbW9SbUlLcDhnSWZyWVBDSlJjNVYzamlmZHVfZEljMlFBeUVwUEFGTDVNd05xNERGbDA4OEw2VF9jdWRHamx6RHhYY0FWSTlxUk9YaTE3S1F1Qy03YVcwY2JRVnRZZWRrd1FBTmlONGU0UzRDQklROFJxeGVOZjE0Zw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6564fb060c76ad600a8f1d1d",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:35:46+00:00",
+      "last_update": "2026-12-31T22:35:46+00:00",
+      "event": "Exporters flag Rs11 gap in dollar rates",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dollar",
+        "exporters",
+        "express",
+        "flag",
+        "gap",
+        "rates",
+        "rs11",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Exporters flag Rs11 gap in dollar rates The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGNIaURCN2xYd1JiNVlQQ1VxZXJHLVNlbVowTWhuS0Z1bzRINWh0V2k3dnFfbkZGZFo0LThITTlsSTVUNHFxc3JUbFBiN3BZZW5hRGVRUUlIblpOX1gzNFNTUEpxZFBrOU1QT1p3aVh2VnhkWFN3VTEtUmNGSWxlR1RR0gGKAUFVX3lxTE5kSUlIOFZXaV9iazBqajNNbTQxRVItbl8yVGVtU0hnalN6UnpsNTB6WTNVYlpVdkplWFJsSHNDMmhqVU9mWFhpWmtTVzROcHBCYmd2ejBpdlhlSFhMVU1KUU5FZU1pUHd0bjZpSUJQSVhqX0UwZVIyWHhFTEVaejJwZjY3aDRRMHRsQQ?oc=5",
+          "published_at": "2026-12-31T22:35:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGNIaURCN2xYd1JiNVlQQ1VxZXJHLVNlbVowTWhuS0Z1bzRINWh0V2k3dnFfbkZGZFo0LThITTlsSTVUNHFxc3JUbFBiN3BZZW5hRGVRUUlIblpOX1gzNFNTUEpxZFBrOU1QT1p3aVh2VnhkWFN3VTEtUmNGSWxlR1RR0gGKAUFVX3lxTE5kSUlIOFZXaV9iazBqajNNbTQxRVItbl8yVGVtU0hnalN6UnpsNTB6WTNVYlpVdkplWFJsSHNDMmhqVU9mWFhpWmtTVzROcHBCYmd2ejBpdlhlSFhMVU1KUU5FZU1pUHd0bjZpSUJQSVhqX0UwZVIyWHhFTEVaejJwZjY3aDRRMHRsQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "48e3ed05731f4e364cc03f58",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T22:32:00+00:00",
+      "last_update": "2026-12-31T22:32:00+00:00",
+      "event": "Lana Del Rey surprises fans with double album announcement",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "album",
+        "announcement",
+        "day",
+        "del",
+        "double",
+        "dropping",
+        "excited",
+        "fans",
+        "get",
+        "giving",
+        "grammy",
+        "isn",
+        "just",
+        "lana",
+        "musician",
+        "nominated",
+        "one",
+        "reason",
+        "returning",
+        "rey",
+        "same",
+        "she",
+        "singer",
+        "surprised",
+        "surprises",
+        "the",
+        "twice",
+        "two",
+        "very",
+        "with"
+      ],
+      "source_excerpt": "Lana Del Rey surprises fans with double album announcement Lana Del Rey is giving fans twice the reason to get excited in 2027. The singer isn't just returning with one album — she's dropping two on the very same day! The Grammy-nominated musician surprised fans on...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement",
+          "published_at": "2026-12-31T22:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement",
+        "publisher_url": "https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1045ed9ef37dd66bf6a09c97",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:38:07+00:00",
+      "last_update": "2026-12-31T21:38:07+00:00",
+      "event": "Nick Cannon’s former manager allegedly fled to Uganda amid $2m fraud case",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "allegedly",
+        "amid",
+        "cannon",
+        "case",
+        "express",
+        "fled",
+        "former",
+        "fraud",
+        "manager",
+        "nick",
+        "the",
+        "tribune",
+        "uganda"
+      ],
+      "source_excerpt": "Nick Cannon’s former manager allegedly fled to Uganda amid $2m fraud case The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnotZVVqczZEY0JkZGJkOVdJd0R1cExfZWRsQkRlT1Q5OTVyUV9KQ1J6LVZWUjVTVUF1Y3VLUGt3ZnIxd3d1UGl3ZDlPb3pDSmJOZV9oYThTZ2ZsbHg0dkg1eW9DbFV3Qkt4SnFTZHpKUVRORHNaWE0yNkxOZm1ZbVlaZjZzM2stZ0paVzhyMFYwdEJoX3hJVXhDNlZjT0lWSVNrcmNRNFdHNzdN0gG0AUFVX3lxTE9RQ0NtSFJzNFN3M2NHaGxaWV9zWmwyUnNLelBKRmdOMjlQbTY4QWxDaG83OEhKcnpRcWdmLS1QcXhVdUdMYlQyUVAxQzBBelRoT1hQWFBaZ3g3YlFMcURQVXRTeTJhNmxYS25PdkZGOVFjUW5qa0Rrd3ZOb24zZGlfTGpBMXQ2U0NER3JJYXVvN1kwN3Q2M19SdHFRREpKazB1UVdCTUNLRXhhZldIWFhmVEhzaw?oc=5",
+          "published_at": "2026-12-31T21:38:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnotZVVqczZEY0JkZGJkOVdJd0R1cExfZWRsQkRlT1Q5OTVyUV9KQ1J6LVZWUjVTVUF1Y3VLUGt3ZnIxd3d1UGl3ZDlPb3pDSmJOZV9oYThTZ2ZsbHg0dkg1eW9DbFV3Qkt4SnFTZHpKUVRORHNaWE0yNkxOZm1ZbVlaZjZzM2stZ0paVzhyMFYwdEJoX3hJVXhDNlZjT0lWSVNrcmNRNFdHNzdN0gG0AUFVX3lxTE9RQ0NtSFJzNFN3M2NHaGxaWV9zWmwyUnNLelBKRmdOMjlQbTY4QWxDaG83OEhKcnpRcWdmLS1QcXhVdUdMYlQyUVAxQzBBelRoT1hQWFBaZ3g3YlFMcURQVXRTeTJhNmxYS25PdkZGOVFjUW5qa0Rrd3ZOb24zZGlfTGpBMXQ2U0NER3JJYXVvN1kwN3Q2M19SdHFRREpKazB1UVdCTUNLRXhhZldIWFhmVEhzaw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ee1660d3a0b5e4b8ee5e557b",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:32:17+00:00",
+      "last_update": "2026-12-31T21:32:17+00:00",
+      "event": "Waste crisis",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crisis",
+        "express",
+        "the",
+        "tribune",
+        "waste"
+      ],
+      "source_excerpt": "Waste crisis The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhUUFteDB5NjZjRjVhTG9OcGo5aFIzdmJWMExPdTVOX3FQLUt0UG03czhKQjlKWTFNb0NWcy1tOGRKX0VidXdrU3p0OXM4R2pabEttM2I0cmpYOWFBRnVB?oc=5",
+          "published_at": "2026-12-31T21:32:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhUUFteDB5NjZjRjVhTG9OcGo5aFIzdmJWMExPdTVOX3FQLUt0UG03czhKQjlKWTFNb0NWcy1tOGRKX0VidXdrU3p0OXM4R2pabEttM2I0cmpYOWFBRnVB?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "86180e903de322cefdf5f7cf",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:28:55+00:00",
+      "last_update": "2026-12-31T21:28:55+00:00",
+      "event": "2027: cautious optimism",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "cautious",
+        "express",
+        "optimism",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "2027: cautious optimism The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcU1kRHBlRWJnbG56UldYWTA5NjBVd05RVTI0QXJDNi1xcGx0NzFsb0V2cHNpWFl3SFF2Ry1KNUoyaWdtcGcxWWhhcTc1bm1SOGFUb1ZKTGZ4bWFfRDRRS2xQZy1mTlBjQUhz0gFzQVVfeXFMTU8xME9vV3c5REo5elZPQVY1NGV4V0NFMlh2STBYSE1ySXhJeWx5bFZUY3pPMzhnOVNXN2lBZ3RzcUFhRFEzMGc3eWd0SExfbXA3cUk1WGhEMENjaHpqSFpSVlRXRWh2aWRtS2F1U1oyay1rQQ?oc=5",
+          "published_at": "2026-12-31T21:28:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcU1kRHBlRWJnbG56UldYWTA5NjBVd05RVTI0QXJDNi1xcGx0NzFsb0V2cHNpWFl3SFF2Ry1KNUoyaWdtcGcxWWhhcTc1bm1SOGFUb1ZKTGZ4bWFfRDRRS2xQZy1mTlBjQUhz0gFzQVVfeXFMTU8xME9vV3c5REo5elZPQVY1NGV4V0NFMlh2STBYSE1ySXhJeWx5bFZUY3pPMzhnOVNXN2lBZ3RzcUFhRFEzMGc3eWd0SExfbXA3cUk1WGhEMENjaHpqSFpSVlRXRWh2aWRtS2F1U1oyay1rQQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9612e58eb6590bda08f74d12",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:28:55+00:00",
+      "last_update": "2026-12-31T21:28:55+00:00",
+      "event": "From Caracas to Havana",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "caracas",
+        "express",
+        "from",
+        "havana",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "From Caracas to Havana The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ycDRScFZvdWhpaThwQ3VjMmpVNWtaTm1CUUdiYXE3dzk5TlJaMmFvZlpqNFdhVHR6Zm45c0pvRjVlRkJ2dUxzX0owNFhFMkl3cHpQc2VVOGZVcGp5YlF6dVRnR094MlBVa3l30gFzQVVfeXFMUDc5eFo2V05aTmpDQzlSRk1ZNXZTd3VuNFRZdHhHMHh2NHBfZXN1Qi00ekMzVEV1bFpvSlRIYWhHME1Vd1JyaTRtQ0FsZVBlVllOM19KZ0tScDV1al9DNlYtcXVZZWtqVmR1YWhOaXY5M3dJTQ?oc=5",
+          "published_at": "2026-12-31T21:28:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ycDRScFZvdWhpaThwQ3VjMmpVNWtaTm1CUUdiYXE3dzk5TlJaMmFvZlpqNFdhVHR6Zm45c0pvRjVlRkJ2dUxzX0owNFhFMkl3cHpQc2VVOGZVcGp5YlF6dVRnR094MlBVa3l30gFzQVVfeXFMUDc5eFo2V05aTmpDQzlSRk1ZNXZTd3VuNFRZdHhHMHh2NHBfZXN1Qi00ekMzVEV1bFpvSlRIYWhHME1Vd1JyaTRtQ0FsZVBlVllOM19KZ0tScDV1al9DNlYtcXVZZWtqVmR1YWhOaXY5M3dJTQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a80d0a0442940860e2c3b504",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:27:07+00:00",
+      "last_update": "2026-12-31T21:27:07+00:00",
+      "event": "Teachers’ welfare",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "teachers",
+        "the",
+        "tribune",
+        "welfare"
+      ],
+      "source_excerpt": "Teachers’ welfare The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRGYyWDZYUGFPbWthY2RxbUlMX2FkM1FaRmU5UmE2YzNkVlgtR2NtTndnSEhVbUkwUENjQW43TE8xTXN6ZVlJUlBBSUlJTVZmU1NKVElsZXVWWFhwX1AyMDJXT1Y?oc=5",
+          "published_at": "2026-12-31T21:27:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRGYyWDZYUGFPbWthY2RxbUlMX2FkM1FaRmU5UmE2YzNkVlgtR2NtTndnSEhVbUkwUENjQW43TE8xTXN6ZVlJUlBBSUlJTVZmU1NKVElsZXVWWFhwX1AyMDJXT1Y?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "959a46daba750eb43d4862f8",
+      "remembered_at": "2026-12-31T23:59:34.280912+00:00",
+      "event_date": "2026-12-31T21:27:07+00:00",
+      "last_update": "2026-12-31T21:27:07+00:00",
+      "event": "Need for laptops",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "for",
+        "laptops",
+        "need",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Need for laptops The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeTlscEg1czdZdHlmUTdyQkMxYkloQlE1aWZxR1BmMHY5NEpla0w4NFdGdFZaNFRYM2xEWXI1cVBUYVNtNjdjMHJTQmRrQ3R4WUx6UXhwMTk1YUpPalpkMno4bVU?oc=5",
+          "published_at": "2026-12-31T21:27:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeTlscEg1czdZdHlmUTdyQkMxYkloQlE1aWZxR1BmMHY5NEpla0w4NFdGdFZaNFRYM2xEWXI1cVBUYVNtNjdjMHJTQmRrQ3R4WUx6UXhwMTk1YUpPalpkMno4bVU?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2026-12-31T18:56:31.412000+00:00"
+  "updated_at": "2026-12-31T23:59:34.280912+00:00"
 }

@@ -1,14 +1,15 @@
-# News Hub report - Thu 31 Dec, 11:56 PM PKT
+# News Hub report - Fri 01 Jan, 04:59 AM PKT
 
 ## Collection
-- New items this run: 174 | items in rolling pool: 204
-- Unique story clusters: 175 (duplicates merged: 29)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 0
-- Items per outlet: Geo News 30, ARY News 16, Pakistan Today 14, Al Jazeera 13, ProPakistani 10, samaa tv 8, Jang Urdu 6, TechJuice 6, Dawn 5, The Express Tribune 5, Profit by Pakistan Today 5, Reuters 4
+- New items this run: 59 | items in rolling pool: 219
+- Unique story clusters: 198 (duplicates merged: 21)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 0
+- Items per outlet: The Express Tribune 20, BBC World 4, The News International 3, Jang Urdu 3, Al Jazeera 3, Pakistan Today 3, Dunya News 2, Dawn Latest 2, Geo News 2, Dawn 1, X 1, The Tribune-Democrat 1
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNING & MARYAM NAWAZ’S DEFENCE | https://www.youtube.com/watch?v=3eTnaS69BDw
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -33,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### PM Shehbaz has devised formula for new provinces debate, says Sanaullah  [NORMAL]
-- Poster: نئے صوبوں کے معاملے پر وزیراعظم کا فارمولا تیار ہے: رانا ثناءاللہ / PM has formula ready for new provinces debate: Sanaullah | category politics
-- Alternative headline: Sanaullah claims PM has middle solution for new administrative units issue
+### Dawn releases its special cartoon for the start of 2026.  [NORMAL]
+- Poster: نیا سال اور ڈان کا خصوصی کارٹون جاری / Dawn releases New Year cartoon | category other
+- Alternative headline: New year cartoon published by Dawn for January 1, 2026.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Pakistan https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all
-- Supporting coverage: Dawn Pakistan
-- Keywords: new provinces, Rana Sanaullah, Shehbaz Sharif, governance, PPP, administrative units | hashtags: #NewProvinces #RanaSanaullah #ShehbazSharif #PakistanPolitics #Governance
-- Scheduled: Thu 31 Dec, 11:56 PM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5
+- Supporting coverage: Dawn
+- Keywords: Dawn cartoon, January 1 2026, New Year cartoon, Dawn newspaper, editorial cartoon | hashtags: #Dawn #NewYear2026 #Cartoon #Pakistan
+- Scheduled: Fri 01 Jan, 04:59 AM PKT
 - Caption:
 ```
-Senator Rana Sanaullah says Prime Minister Shehbaz Sharif has devised a middle solution formula for restructuring governance that will satisfy all political stakeholders.
+Dawn has published a special cartoon to mark the arrival of January 1, 2026.
 
-Senator Rana Sanaullah stated that Prime Minister Shehbaz Sharif has formulated a middle solution to address the ongoing debate over creating new administrative units. Speaking on a TV show, he expressed confidence that all political parties, including the PPP, would agree to this 'Local Governments Plus' approach, aiming to build a consensus without imposing difficult choices on anyone.
+Dawn has released a special editorial cartoon to mark the beginning of the new year on January 1, 2026. The artwork captures the sentiment and political or social themes of the day through visual satire.
 
-سینیٹر رانا ثناءاللہ نے کہا ہے کہ وزیراعظم شہباز شریف نے نئے انتظامی یونٹس کے قیام کے تنازع کو حل کرنے کے لیے ایک درمیانی راستہ اور فارمولا تیار کر لیا ہے۔ ایک ٹی وی پروگرام میں گفتگو کرتے ہوئے انہوں نے امید ظاہر کی کہ پیپلز پارٹی سمیت تمام سیاسی جماعتیں اس فارمولے پر اتفاق کریں گی۔
+ڈان نے یکم جنوری 2026 کو نئے سال کی آمد کے موقع پر ایک خصوصی کارٹون جاری کیا ہے۔ یہ فن پارہ بصری طنز کے ذریعے دن کے سماجی اور سیاسی موضوعات کو اجاگر کرتا ہے۔
 
-First reported by Dawn Pakistan
+First reported by Dawn.
 
-#NewProvinces #RanaSanaullah #ShehbazSharif #PakistanPolitics #Governance
+#Dawn #NewYear2026 #Cartoon #Pakistan
 ```
 
-### New Zealand rings in 2027 with stunning fireworks display  [NORMAL]
-- Poster: نیوزی لینڈ میں شاندار آتشبازی کے ساتھ سال 2027 کا استقبال / New Zealand welcomes 2027 with spectacular fireworks | category world
-- Alternative headline: Spectacular fireworks light up New Zealand sky to welcome 2027
+### How father of 12 Nick Cannon is celebrating New Year 2027.  [NORMAL]
+- Poster: بارہ بچوں کے باپ نک کینن نیا سال کیسے منا رہے ہیں؟ / How Nick Cannon celebrates New Year | category lifestyle
+- Alternative headline: Nick Cannon rings in New Year 2027 with his large family.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMijAFBVV95cUxONkxUMk9QcjhBemtGNnIzQm9pS09NN1BXQlpwTGtJaXNNc0g3Y2c4MVUzRExvNWFwZjZ1dDExWFo1ZUZaMEswOExvbGNCVFl4M1FLXzJWZ3N4YkJNRnZDaVJHM3hfSUUwTERiUXlOR3ZMU3lKbkJvMkF3UzN1Ml8yekE1Q2J6Mmh1WWM3bA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMijAFBVV95cUxONkxUMk9QcjhBemtGNnIzQm9pS09NN1BXQlpwTGtJaXNNc0g3Y2c4MVUzRExvNWFwZjZ1dDExWFo1ZUZaMEswOExvbGNCVFl4M1FLXzJWZ3N4YkJNRnZDaVJHM3hfSUUwTERiUXlOR3ZMU3lKbkJvMkF3UzN1Ml8yekE1Q2J6Mmh1WWM3bA?oc=5
-- Supporting coverage: samaa tv, Reuters, Al Jazeera, Pakistan Today
-- Keywords: New Year 2027, New Zealand, fireworks, celebrations, world news | hashtags: #NewZealand #HappyNewYear2027 #Fireworks #GlobalCelebrations #World
-- Scheduled: Fri 01 Jan, 12:06 AM PKT
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5
+- Supporting coverage: The News International
+- Keywords: Nick Cannon, New Year 2027, father of 12, celebrations, The News | hashtags: #NickCannon #NewYear2027 #CelebrityNews
+- Scheduled: Fri 01 Jan, 05:09 AM PKT
 - Caption:
 ```
-New Zealand has officially welcomed the year 2027 with a vibrant and spectacular fireworks celebration.
+Find out how television host and father of 12 Nick Cannon is ringing in the New Year for 2027.
 
-New Zealand welcomed the arrival of 2027 with a spectacular fireworks display, joining other parts of the world in celebrating the New Year with lights, music, and festivities as communities looked forward to peace and new beginnings.
+Television host and media personality Nick Cannon, known as the father of 12 children, is celebrating the arrival of New Year 2027. Details cover his unique celebrations and reflections as he steps into the new year.
 
-نیوزی لینڈ نے شاندار آتشبازی کے مظاہرے کے ساتھ سال 2027 کو خوش آمدید کہ کہا، جہاں روایتی تقریبات اور روشنیوں کے ذریعے نئے سال کا جشن منایا گیا۔
+بارہ بچوں کے والد اور مشہور میڈیا شخصیت نک کینن سال 2027 کا استقبال کیسے کر رہے ہیں، اس حوالے سے تفصیلات سامنے آ گئی ہیں۔ ان کے چاہنے والے اس خبر میں ان کی روایات جان سکتے ہیں۔
 
-First reported by samaa tv
+First reported by The News International.
 
-#NewZealand #HappyNewYear2027 #Fireworks #GlobalCelebrations #World
+#NickCannon #NewYear2027 #CelebrityNews
 ```
 
-### 18 security personnel martyred and 23 militants killed in Noshki operation  [NORMAL]
-- Poster: نوشکی آپریشن میں 18 سکیورٹی اہلکار شہید، 23 دہشت گرد ہلاک / 18 security personnel martyred, 23 militants killed in Noshki | category security
-- Alternative headline: Noshki attack leaves 18 soldiers martyred as forces eliminate 23 terrorists
+### PSX closes the year 2026 at 168,255 points, down 3.3%.  [NORMAL]
+- Poster: پاکستان اسٹاک ایکسچینج 2026 کے اختتام پر 3.3 فیصد کم ہو گئی / PSX closes 2026 down 3.3% | category economy
+- Alternative headline: Pakistan Stock Exchange ends 2026 with a 3.3% decline.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h2OVp0dEozcDBpV2NEMU9jZEVpdnV3eVMzZThVZHpkSzlTSXJqLUNON3Bxbm52OFV5c21KOU9faGQwMmVzbkJhTW1MV2pQWTRIcGFISjR2eXdEUFJ6Szc1S2FzaGdGd2xIYmppaTJIRmVjZzFJRFRnY0tudzR5cGdoV2dKZW1aWHZHNFVHZ3E1elRuQUNYdEVLX3ZxRXUtSEtOOXJQRVlaMFdrSGp6cC1ramNwZnM?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3h2OVp0dEozcDBpV2NEMU9jZEVpdnV3eVMzZThVZHpkSzlTSXJqLUNON3Bxbm52OFV5c21KOU9faGQwMmVzbkJhTW1MV2pQWTRIcGFISjR2eXdEUFJ6Szc1S2FzaGdGd2xIYmppaTJIRmVjZzFJRFRnY0tudzR5cGdoV2dKZW1aWHZHNFVHZ3E1elRuQUNYdEVLX3ZxRXUtSEtOOXJQRVlaMFdrSGp6cC1ramNwZnM?oc=5
-- Supporting coverage: samaa tv, Geo News, Geo News, The Express Tribune, Dawn Pakistan
-- Keywords: Noshki operation, security forces, martyred, militants killed, Balochistan, ISPR | hashtags: #Noshki #SecurityForces #PakistanArmy #Balochistan #ISPR
-- Scheduled: Fri 01 Jan, 12:16 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: PSX 2026 close, Pakistan Stock Exchange, 168,255 points, stocks down 3.3%, Express Tribune | hashtags: #PSX #StockMarket #PakistanEconomy #Business
+- Scheduled: Fri 01 Jan, 05:19 AM PKT
 - Caption:
 ```
-At least 18 security personnel were martyred and 23 militants were killed during an operation in Balochistan's Noshki district.
+The Pakistan Stock Exchange concluded trading for 2026 at 168,255 points, registering a 3.3% decrease.
 
-Eighteen security personnel embraced martyrdom while 23 militants were killed during an operation following an attack on a security post in Balochistan's Noshki district. The operation forms part of broader security engagements reported by military authorities across the region.
+The Pakistan Stock Exchange (PSX) wrapped up the trading year 2026 by closing at 168,255 points. This marked a downward adjustment of 3.3% as market participants reviewed the financial performance and economic indicators over the past twelve months.
 
-بلوچستان کے ضلع نوشکی میں سکیورٹی پوسٹ پر حملے کے بعد ہونے والے آپریشن میں 18 سکیورٹی اہلکار شہید جبکہ 23 شدت پسند ہلاک ہو گئے۔
+پاکستان اسٹاک ایکسچینج نے سال 2026 کا آخری کاروباری سیشن 168,255 پوائنٹس پر ختم کیا۔ سال کے اختتام پر مارکیٹ میں 3.3 فیصد کی کمی ریکارڈ کی گئی جس کا سرمایہ کاروں نے جائزہ لیا۔
 
-First reported by samaa tv
+First reported by The Express Tribune.
 
-#Noshki #SecurityForces #PakistanArmy #Balochistan #ISPR
+#PSX #StockMarket #PakistanEconomy #Business
 ```
 
-### US military seizes nearly $475M in Iranian cryptocurrency assets  [NORMAL]
-- Poster: امریکی سینٹ کام نے 475 ملین ڈالر کی ایرانی کرپٹو کرنسی ضبط کرلی / US seizes $475m in Iranian cryptocurrency | category tech
-- Alternative headline: Centcom reports seizure of $475 million in Iranian crypto funds
+### Managed rupee and rising reserves defined Pakistan's economy in 2026.  [NORMAL]
+- Poster: مستحکم روپیہ اور بڑھتے ذخائر سال 2026 کی معیشت کی پہچان رہے / Managed rupee and rising reserves in 2026 | category economy
+- Alternative headline: How a managed exchange rate and higher reserves shaped 2026.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVBqWFVOVHNlZWppTFN2VTNsQmt4UHVQaF9CZEM3aGFuWVc2c2NneU5vV05LU3k2bElEQ0JuSkY4Qnd3c1FkN2k4aUZmQWFLaHNrTUpKcU5PUXM5RnYwQVNZLXBtcWM3UmxmWHpXbjJsWUZBSnBvNm9qTXBtYnpoQldRNWtFSlRMVnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVBqWFVOVHNlZWppTFN2VTNsQmt4UHVQaF9CZEM3aGFuWVc2c2NneU5vV05LU3k2bElEQ0JuSkY4Qnd3c1FkN2k4aUZmQWFLaHNrTUpKcU5PUXM5RnYwQVNZLXBtcWM3UmxmWHpXbjJsWUZBSnBvNm9qTXBtYnpoQldRNWtFSlRMVnc?oc=5
-- Supporting coverage: Anadolu Ajansı, Dawn
-- Keywords: Iranian cryptocurrency, Centcom, US seizes crypto, Iran sanctions, digital assets | hashtags: #Crypto #Centcom #US #Iran #Cryptocurrency
-- Scheduled: Fri 01 Jan, 12:26 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: Pakistan economy 2026, managed rupee, rising reserves, foreign exchange, Express Tribune | hashtags: #Economy #PakistanRupee #ForeignReserves #Business
+- Scheduled: Fri 01 Jan, 05:29 AM PKT
 - Caption:
 ```
-The US Central Command has announced the seizure of nearly $475 million in Iranian cryptocurrency assets.
+A managed rupee and strengthening foreign reserves remained key features of Pakistan's economic landscape throughout 2026.
 
-According to reports citing the US Central Command (Centcom), authorities seized nearly $475 million in Iranian cryptocurrency assets, marking a significant enforcement action targeting digital financial holdings.
+Throughout 2026, Pakistan's economic trajectory was largely defined by a managed rupee exchange rate and a notable increase in foreign exchange reserves. Analysts reviewed these developments as critical stabilizers for the country's macroeconomic framework during the year.
 
-امریکی سینٹرل کمانڈ (سینٹ کام) کے مطابق حکام نے لگ بھگ 475 ملین ڈالر مالیت کے ایرانی کرپٹو کرنسی اثاثے ضبط کر لیے ہیں۔
+پورے سال 2026 کے دوران پاکستان کی معیشت پر قابو پایا گیا روپیہ اور ز مبادلہ کے ذخائر میں نمایاں اضافہ چھایا رہا۔ ماہرین نے ان امور کو ملکی معیشت کے استحکام کے لیے اہم قرار دیا۔
 
-First reported by Dawn
+First reported by The Express Tribune.
 
-#Crypto #Centcom #US #Iran #Cryptocurrency
+#Economy #PakistanRupee #ForeignReserves #Business
 ```
 
-### Exhibition highlighting historic Pakistan-Iran ties opens in Kashan  [NORMAL]
-- Poster: تشیخِ تعلقات کے لیے ایران کے شہر کاشان میں پاکستانی نمائش کا افتتاح / Pakistan exhibition opens in Iran's Kashan | category other
-- Alternative headline: Pakistan cultural exhibition launched in Iran's Kashan city
+### Could nine-cent tariffs help reignite Pakistan's industrial engine?  [NORMAL]
+- Poster: نو سینٹ ٹیرف: کیا یہ صنعتی پہیہ دوبارہ چلا سکے گا؟ / Nine cents tariff for industry | category economy
+- Alternative headline: Examining the impact of nine-cent energy pricing on local industry.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVWbWpqTHhQX3ByX1BDOUxGMG9kaG5hdFNyaDlWcjVGMEc3NHhRMGlFektweWZ2SnNMZkhST2pzaDFKVkdYNWVKWEpMbmxBYld1aEVsMjlsd2hBSlJfVjdXZVk2eF9wbk1TdnB4NHZ2a1BTdmx0cTl2NnNBZElaYU9ST1dxelNfcWRYSmNRRG4xUW5NUndtQjhzMnVKYS1PaG9XYXRFQkZDQlNhdWh5eGlIcDdOQQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVWbWpqTHhQX3ByX1BDOUxGMG9kaG5hdFNyaDlWcjVGMEc3NHhRMGlFektweWZ2SnNMZkhST2pzaDFKVkdYNWVKWEpMbmxBYld1aEVsMjlsd2hBSlJfVjdXZVk2eF9wbk1TdnB4NHZ2a1BTdmx0cTl2NnNBZElaYU9ST1dxelNfcWRYSmNRRG4xUW5NUndtQjhzMnVKYS1PaG9XYXRFQkZDQlNhdWh5eGlIcDdOQQ?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Pakistan exhibition, Kashan, Iran, historic ties, cultural relations | hashtags: #PakistanIran #Kashan #CulturalExhibition #BilateralRelations #Diplomacy
-- Scheduled: Fri 01 Jan, 12:36 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: nine cent tariff, Pakistan industry, energy prices, manufacturing sector, Express Tribune | hashtags: #Industry #EnergyTariff #PakistanEconomy #Manufacturing
+- Scheduled: Fri 01 Jan, 05:39 AM PKT
 - Caption:
 ```
-A special exhibition celebrating historic ties between Pakistan and Iran has opened in the Iranian city of Kashan.
+A look at how a nine-cent energy tariff could play a pivotal role in reviving Pakistan's industrial sector.
 
-An exhibition highlighting deep historic and cultural ties between Pakistan and Iran has officially opened in Iran's Kashan city, aiming to further strengthen bilateral relations and mutual understanding.
+Industry stakeholders and experts are discussing the potential impact of a nine-cent energy tariff on Pakistan's manufacturing sector. Proponents argue that competitive utility pricing is essential to reduce production costs and reignite industrial growth.
 
-پاکستان اور ایران کے تاریخی تعلقات کو اجاگر کرنے کے لیے ایک نمائش ایران کے شہر کاشان میں شروع ہو گئی ہے جس کا مقصد دوطرفہ ثقافتی روابط کو فروغ دینا ہے۔
+صنعتی حلقے نو سینٹ کے توانائی ٹیرف کے پاکستانی صنعتوں پر پڑنے والے اثرات کا جائزہ لے رہے ہیں۔ ماہرین کا کہنا ہے کہ پیداواری لاگت کم کرنے کے لیے یہ قدم اہم ہو سکتا ہے۔
 
-First reported by samaa tv
+First reported by The Express Tribune.
 
-#PakistanIran #Kashan #CulturalExhibition #BilateralRelations #Diplomacy
+#Industry #EnergyTariff #PakistanEconomy #Manufacturing
 ```
 
-### Pakistan has sufficient fertilizer stocks for cropping season, says Rana Tanveer  [NORMAL]
-- Poster: ملک میں کھاد کا کوئی بحران نہیں، کافی ذخیرہ موجود ہے: رانا تنویر / Sufficient fertilizer stocks available in Pakistan: Rana Tanveer | category economy
-- Alternative headline: No fertilizer shortage in country, urges food security minister
+### Exploring the expanding role and deep engagement of China in Pakistan.  [NORMAL]
+- Poster: پاکستان میں چین کی بڑھتی ہوئی سرمایہ کاری اور اثرات کا جائزہ / China's growing engagement in Pakistan | category world
+- Alternative headline: How Chinese investment and influence are shaping modern Pakistan.
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/pakistan-has-sufficient-fertilizer-stocks-says-rana-tanveer-hussain | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/pakistan-has-sufficient-fertilizer-stocks-says-rana-tanveer-hussain
-- Supporting coverage: ARY News
-- Keywords: fertilizer stocks, Rana Tanveer Hussain, food security, agriculture, farmers, Pakistan | hashtags: #FertilizerStocks #RanaTanveer #FoodSecurity #Agriculture #PakistanEconomy
-- Scheduled: Fri 01 Jan, 12:46 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5
+- Supporting coverage: The Express Tribune
+- Keywords: China Pakistan relations, CPEC, Chinese investment, strategic ties, Express Tribune | hashtags: #PakChina #CPEC #ForeignPolicy #Economy
+- Scheduled: Fri 01 Jan, 05:49 AM PKT
 - Caption:
 ```
-Federal Minister Rana Tanveer Hussain has assured farmers that Pakistan has sufficient fertilizer stocks for the current cropping season.
+An in-depth look at China's expanding economic and strategic footprint within Pakistan.
 
-Federal Minister for National Food Security and Research Rana Tanveer Hussain stated that Pakistan possesses adequate fertilizer stocks for the ongoing cropping season. Chaired by the minister, a Fertilizer Review Committee meeting dismissed concerns over plant closures, warning against artificial price manipulation by dealers and advising farmers not to panic.
+Recent reports examine the multifaceted relationship between Pakistan and China, highlighting deepening economic cooperation, infrastructure projects, and strategic alignments that continue to shape regional dynamics.
 
-وفاقی وزیر برائے قومی غذائی تحفظ رانا تنویر حسین نے کہا ہے کہ ملک میں کسانوں کی ضرورت کے لیے کھاد کا کافی ذخیرہ موجود ہے۔ فرٹیلائزر ریویو کمیٹی کے اجلاس سے خطاب کرتے ہوئے انہوں نے کسانوں کو افواہوں پر کان نہ دھرنے اور غیر ضروری ذخیرہ اندوزی سے گریز کا مشورہ دیا۔
+رپورٹس میں پاکستان اور چین کے درمیان کثیر جہتی تعلقات کا جائزہ لیا گیا ہے، جس میں معاشی تعاون، انفراسٹرکچر کے منصوبوں اور تزویراتی تعلقات کو اجاگر کیا گیا ہے۔
 
-First reported by ARY News
+First reported by The Express Tribune.
 
-#FertilizerStocks #RanaTanveer #FoodSecurity #Agriculture #PakistanEconomy
+#PakChina #CPEC #ForeignPolicy #Economy
 ```
 
-- Indian outlets blocked this run: 12 items
+- Indian outlets blocked this run: 2 items
 
 ## Today
-- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -366,23 +367,43 @@ First reported by ARY News
 - [published] normal | PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC f | Wed 30 Dec, 03:20 PM PKT
 - [published] normal | Medical board declares Bushra Bibi fit, notes chronic eye complication | Wed 30 Dec, 10:48 PM PKT
 - [published] normal | Snapchat owner agrees to pay up to $500m in US child safety settlement | Wed 30 Dec, 10:58 PM PKT
-- [queued] promo | [YouTube] WHO REALLY GAVE IMRAN KHAN THE PLOT? BILAWAL’S BLACKMAIL & P | Thu 31 Dec, 03:59 AM PKT
 - [published] normal | US intelligence sees no sign of Cuba's government collapsing under Tru | Thu 31 Dec, 03:59 AM PKT
 - [queued] promo | [YouTube] MARYAM NAWAZ’S 30 CRORE G-WAGON GIFT! WHO PAID FOR IT? | Thu 31 Dec, 04:26 PM PKT
 - [queued] promo | [YouTube] POLITICIANS 2, ESTABLISHMENT 0? BILAWAL’S POLITICAL GAME & I | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | PM Shehbaz has devised formula for new provinces debate, says Sanaulla | Thu 31 Dec, 11:56 PM PKT
-- [queued] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
+- [published] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
 - [queued] normal | 18 security personnel martyred and 23 militants killed in Noshki opera | Fri 01 Jan, 12:16 AM PKT
 - [queued] normal | US military seizes nearly $475M in Iranian cryptocurrency assets | Fri 01 Jan, 12:26 AM PKT
 - [queued] normal | Exhibition highlighting historic Pakistan-Iran ties opens in Kashan | Fri 01 Jan, 12:36 AM PKT
 - [queued] normal | Pakistan has sufficient fertilizer stocks for cropping season, says Ra | Fri 01 Jan, 12:46 AM PKT
+- [queued] promo | [YouTube] 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNI | Fri 01 Jan, 04:59 AM PKT
+- [queued] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
+- [queued] normal | How father of 12 Nick Cannon is celebrating New Year 2027. | Fri 01 Jan, 05:09 AM PKT
+- [queued] normal | PSX closes the year 2026 at 168,255 points, down 3.3%. | Fri 01 Jan, 05:19 AM PKT
+- [queued] normal | Managed rupee and rising reserves defined Pakistan's economy in 2026. | Fri 01 Jan, 05:29 AM PKT
+- [queued] normal | Could nine-cent tariffs help reignite Pakistan's industrial engine? | Fri 01 Jan, 05:39 AM PKT
+- [queued] normal | Exploring the expanding role and deep engagement of China in Pakistan. | Fri 01 Jan, 05:49 AM PKT
 
 ## Publishing this run
-- Published 'PM Shehbaz has devised formula for new provinces debate, says Sanaullah'.
+- Published 'New Zealand rings in 2027 with stunning fireworks display'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 7947 | output tokens: 3468
-- Errors: 2
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
-  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+- Calls: 6 | prompt tokens: 4938 | output tokens: 3090
+- Errors: 4
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
