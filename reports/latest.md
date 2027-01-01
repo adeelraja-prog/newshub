@@ -1,15 +1,15 @@
-# News Hub report - Fri 01 Jan, 06:59 PM PKT
+# News Hub report - Sat 02 Jan, 02:11 AM PKT
 
 ## Collection
-- New items this run: 158 | items in rolling pool: 158
-- Unique story clusters: 132 (duplicates merged: 26)
-- Clusters dropped as already published/queued: 2; unchanged since last analysis: 1
-- Items per outlet: Geo News 23, samaa tv 21, Al Jazeera 16, ARY News 13, ProPakistani 10, The Express Tribune 8, TechJuice 8, Jang Urdu 7, Dawn 5, Dawn Pakistan 4, The Current 4, Investify 4
+- New items this run: 96 | items in rolling pool: 128
+- Unique story clusters: 116 (duplicates merged: 12)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
+- Items per outlet: Geo News 21, ARY News 10, Al Jazeera 9, Pakistan Today 7, The Express Tribune 6, BBC World 4, The Guardian 4, Anadolu Ajansı 4, samaa tv 3, The News International 3, The Verge 2, TechJuice 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
 - Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FREE IN 2027? | https://www.youtube.com/watch?v=bFfiuH4Lmyw
+- Adeel Raja: DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT”! | https://www.youtube.com/watch?v=f6qkoKNBJsg
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +34,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95  [NORMAL]
-- Poster: حکومت نے پیٹرول قیمتوں کے فارمولے میں توسیع کردی / Govt extends petrol pricing arrangement to Jan 7 | category economy
-- Alternative headline: Petrol pricing arrangement extended until January 7 amid rising global oil prices
+### US States Declare Cyber Emergencies as AI Attacks Surge  [NORMAL]
+- Poster: امریکہ میں مصنوعی ذہانت کے حملوں کے بعد کئی ریاستوں میں ایمرجنسی نافذ / US States Declare Emergencies Over AI Cyberattacks | category politics
+- Alternative headline: Virginia and Other US States Declare Emergencies Over AI Cyberattacks
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095
-- Supporting coverage: Dawn Latest, Investify
-- Keywords: petrol prices, refineries, PDL, oil prices, government | hashtags: #PetrolPrices #PakistanEconomy #OilPrices #Islamabad
-- Scheduled: Fri 01 Jan, 06:59 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge
+- Supporting coverage: Geo News
+- Keywords: cyber emergency, AI attacks, Virginia, Maryland, cybersecurity, US states | hashtags: #CyberSecurity #AIAttacks #Virginia #Emergency #USNews
+- Scheduled: Sat 02 Jan, 02:11 AM PKT
 - Caption:
 ```
-Amid a renewed spike in global oil prices, the government has extended its special petrol pricing arrangement.
+At least five US states have declared states of emergency following a surge in AI-powered cyberattacks disrupting essential public services.
 
-Due to a renewed spike in global oil prices, the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy from refineries. Refineries' burden has been cut to Rs10.95 per litre.
+A growing wave of AI-fuelled cyberattacks has pushed at least five US states, including Virginia and Maryland, to declare states of emergency. Governors warned of an escalating digital crisis after critical infrastructure and state portals were targeted, prompting rapid resource deployment and security measures.
 
-عالمی مارکیٹ میں تیل کی قیمتوں میں اضافے کے باعث حکومت نے پیٹرول کی قیمتوں سے متعلق خصوصی بندوبست میں 7 جنوری تک توسیع کر دی ہے، جس کے تحت ریفائنریز پر بوجھ کم کر کے 10.95 روپے فی لیٹر کر دیا گیا ہے۔
+مصنوعی ذہانت پر مبنی سائبر حملوں کی لہر کے بعد امریکہ کی کم از کم پانچ ریاستوں نے ایمرجنسی نافذ کر دی ہے۔ گورنرز نے اہم سرکاری پورٹلز اور خدمات کو نشانہ بنائے جانے کے بعد ڈیجیٹل بحران میں اضافے سے خبردار کیا ہے۔
 
-First reported by Dawn Latest; also reported by Investify.
+First reported by Geo News
 
-#PetrolPrices #PakistanEconomy #OilPrices #Islamabad
+#CyberSecurity #AIAttacks #Virginia #Emergency #USNews
 ```
 
-### Pakistan's inflation rises to 9.99pc in December 2026  [NORMAL]
-- Poster: دسمبر 2026 میں پاکستان کی مہنگائی بڑھ کر 9.99 فیصد ہو گئی / Pakistan inflation rises to 9.99pc in December | category economy
-- Alternative headline: Inflation rises to 10pc in December on costly food, energy
+### Pakistan Exports Surge 26pc to Reach $2.9bn in December  [NORMAL]
+- Poster: دسمبر میں پاکستان کی برآمدات 26 فیصد اضافے سے 2.9 ارب ڈالر ہو گئیں / Pakistan Exports Rise 26pc to $2.9bn in December | category economy
+- Alternative headline: December Exports Jump 26 Percent to Hit $2.9 Billion
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5
-- Supporting coverage: samaa tv, TechJuice, Dawn, Dawn Latest
-- Keywords: inflation, December 2026, food prices, energy, Pakistan economy | hashtags: #Inflation #PakistanEconomy #FoodPrices #December2026
-- Scheduled: Fri 01 Jan, 07:09 PM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5
+- Supporting coverage: samaa tv
+- Keywords: Pakistan exports, exports rise, December exports, economy, trade figures, Pakistan trade | hashtags: #PakistanExports #Economy #Trade #Business #Pakistan
+- Scheduled: Sat 02 Jan, 02:21 AM PKT
 - Caption:
 ```
-Pakistan's inflation rate climbed to 9.99 percent in December 2026, driven by costly food and energy.
+Pakistan's exports witnessed a significant 26 percent increase, reaching $2.9 billion in December.
 
-Pakistan's inflation rate rose to 9.99 percent in December 2026, according to reports from Samaa TV, TechJuice, and Dawn, driven higher by costly food and energy items during the month.
+Pakistan’s exports recorded a notable growth of 26 percent, touching $2.9 billion during the month of December. The latest trade figures highlight a positive trajectory for the country's export sector amidst ongoing economic adjustments.
 
-سمار ٹی وی، ٹیک جوس اور ڈان کی رپورٹس کے مطابق دسمبر 2026 میں پاکستان میں مہنگائی کی شرح بڑھ کر 9.99 فیصد ہو گئی، جس کی بنیادی وجہ خوراک اور توانائی کی بڑھتی ہوئی قیمتیں ہیں۔
+دسمبر کے مہینے میں پاکستان کی برآمدات میں 26 فیصد نمایاں اضافہ ریکارڈ کیا گیا، جو بڑھ کر 2.9 ارب ڈالر تک پہنچ گئیں۔ یہ اعداد و شمار ملکی برآمدی شعبے کے لیے مثبت رجحان کو ظاہر کرتے ہیں۔
 
-First reported by samaa tv; also reported by TechJuice and Dawn.
+First reported by samaa tv
 
-#Inflation #PakistanEconomy #FoodPrices #December2026
+#PakistanExports #Economy #Trade #Business #Pakistan
 ```
 
-### ‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups  [NORMAL]
-- Poster: دہشت گردوں کو پناہ دی تو انجام برا ہوگا: ڈی جی آئی ایس پی آر / DG ISPR warns Afghan Taliban of retribution | category security
-- Alternative headline: DG ISPR warns Afghanistan of 'retribution' for harbouring terrorists
+### Tom Holland and Zendaya Wedding Topped 2026, Says Dominic Holland  [NORMAL]
+- Poster: ٹام ہالینڈ اور زندایا کی شادی 2026 کا سب سے بڑا واقعہ رہی، ڈومینک ہالینڈ / Tom Holland and Zendaya Wedding Topped 2026 | category other
+- Alternative headline: Dominic Holland Reveals Tom and Zendaya's Wedding Was 2026's Top Event
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSWxsSFpkXzEtcjhKMHBBWVlYaTBHU19leG9HLTRmZ3ZrNllKZUdxQUJkcEV4Z2xXS01EWkdSX2lNdGFMSHBwcg?oc=5
-- Supporting coverage: Dawn, The Express Tribune, Dawn Pakistan
-- Keywords: DG ISPR, Afghan Taliban, terrorism, Pakistan security, retribution | hashtags: #DGISPR #PakistanSecurity #AfghanTaliban #CounterTerrorism
-- Scheduled: Fri 01 Jan, 07:19 PM PKT
+- Original source: published_report - The News International https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The News International https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5
+- Supporting coverage: The News International
+- Keywords: Tom Holland, Zendaya, wedding, Dominic Holland, 2026 highlights, celebrity news | hashtags: #TomHolland #Zendaya #CelebrityNews #Wedding #2026
+- Scheduled: Sat 02 Jan, 02:31 AM PKT
 - Caption:
 ```
-DG ISPR has issued a stern warning to the Afghan Taliban against harbouring terrorist groups.
+Dominic Holland has revealed that the wedding of Tom Holland and Zendaya was the standout highlight of 2026.
 
-Director General Inter-Services Public Relations (DG ISPR) has issued a stern warning to the Afghan Taliban against harbouring terrorist groups, stating clearly that 'there will be retribution' if militant safe havens continue.
+Dominic Holland has shared insights reflecting on the past year, stating that the wedding of Tom Holland and Zendaya surpassed everything else that took place throughout 2026, capturing massive public attention.
 
-ترجمان پاک فوج (ڈی جی آئی ایس پی آر) نے افغان طالبان کو دہشت گرد گروہوں کو پناہ دینے کے خلاف سخت خبردار کرتے ہوئے کہا ہے کہ اگر دہشت گردوں کی پشت پناہی بند نہ کی گئی تو اس کا سخت جواب دیا جائے گا۔
+ڈومینک ہالینڈ نے انکشاف کیا ہے کہ ٹام ہالینڈ اور زندایا کی شادی سال 2026 کا سب سے نمایاں اور اہم ترین واقعہ رہی جس نے سب کی توجہ حاصل کی۔
 
-First reported by Dawn; also reported by The Express Tribune.
+First reported by The News International
 
-#DGISPR #PakistanSecurity #AfghanTaliban #CounterTerrorism
+#TomHolland #Zendaya #CelebrityNews #Wedding #2026
 ```
 
-### Iran denies US claim it provided military aid to Cuba  [NORMAL]
-- Poster: ایران نے کیوبا کو فوجی امداد دینے کا امریکی دعویٰ مسترد کر دیا / Iran denies US claim of military aid to Cuba | category world
-- Alternative headline: Iran rejects US claims of military aid to Cuba
+### Declan Holmes Shares Emotional New Year Message After Father Eamonn's Death  [NORMAL]
+- Poster: والد کے انتقال کے بعد ڈیکلن ہالینڈ کا جذباتی نیا سال کا پیغام / Declan Holmes Shares Emotional New Year Message | category other
+- Alternative headline: Eamonn Holmes's Son Reflects on Toughest Year Following Father's Passing
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVV0aWpVUWlhUHg2RVhBaDZCNGhGY3daRUU5a1cxWFZmZmFFb1pHUHlUcEdKWjFkbGxSWDlrNVdnMlpzWl8xbG9xZjl1V3VuZkltUS1Ic3d5Z0xqNTRJcGpJRWY3M0k4dUZFclF1TTBpeDhtdGVoUzdLRGlxMXVkaXEzN2dsQk1nbGtzVjFmTDk?oc=5
-- Supporting coverage: Dawn, Geo News, samaa tv
-- Keywords: Iran, United States, Cuba, military aid, denial | hashtags: #Iran #USA #Cuba #Geopolitics
-- Scheduled: Fri 01 Jan, 07:29 PM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697354-eamonn-holmess-son-declan | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697354-eamonn-holmess-son-declan
+- Supporting coverage: Geo News
+- Keywords: Declan Holmes, Eamonn Holmes, New Year message, family loss, tribute, 2027 | hashtags: #EamonnHolmes #DeclanHolmes #NewYear #Family #Geonews
+- Scheduled: Sat 02 Jan, 02:41 AM PKT
 - Caption:
 ```
-Tehran has strongly rejected allegations by the United States regarding military assistance sent to Cuba.
+Declan Holmes has opened up in an emotional New Year reflection following the death of his veteran presenter father, Eamonn Holmes.
 
-Iran has officially denied claims made by the United States alleging that Tehran provided military aid and weapons to Cuba, according to reports from Dawn, Geo News, and Samaa TV.
+Declan Holmes reflected on 2026 as the toughest year of his life following the death of his father, veteran presenter Eamonn Holmes, who passed away in December. Despite the devastating loss, Declan shared moments of gratitude as he welcomed 2027.
 
-ڈان، جیو نیوز اور سماء ٹی وی کی رپورٹس کے مطابق ایران نے ان امریکی دعوؤں کو سختی سے مسترد کر دیا ہے جن میں یہ الزام لگایا گیا تھا کہ تہران نے کیوبا کو کوئی فوجی امداد یا ہتھیار فراہم کیے ہیں۔
+ڈیکلن ہالینڈ نے اپنے والد اور معروف پیش کار ایمون ہالینڈ کے دسمبر میں انتقال کے بعد سال 2026 کو اپنی زندگی کا سب سے مشکل ترین سال قرار دیا ہے۔
 
-First reported by Dawn; also reported by Geo News and samaa tv.
+First reported by Geo News
 
-#Iran #USA #Cuba #Geopolitics
+#EamonnHolmes #DeclanHolmes #NewYear #Family #Geonews
 ```
 
-### PM orders regular security audits to protect Pakistan's critical digital infrastructure  [NORMAL]
-- Poster: وزیراعظم کا ڈیجیٹل انفراسٹرکچر کے تحفظ کیلئے باقاعدہ سیکیورٹی آڈٹ کا حکم / PM orders security audits for digital infrastructure | category tech
-- Alternative headline: PM Shehbaz orders stronger cybersecurity measures to protect critical digital infrastructure
+### Millie Bobby Brown Welcomes 2027 With Rare Family Photo  [NORMAL]
+- Poster: ملی بوبی بران نے خاندان کی نایاب تصویر کے ساتھ نئے سال کا استقبال کیا / Millie Bobby Brown Welcomes 2027 With Family Photo | category other
+- Alternative headline: Millie Bobby Brown Shares Special Family Snapshot to Celebrate New Year
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDdMcmRudExRNzVlY1kyTXNHN1RxV21LcVFnaFd2Q0wtSTM1TVNUZUMxNjZGNURNTmwxb2I5VXZuNm5qQW5tWTQyeXphNjR4UHpsWGJQSkJjMy04cnItcnFHWWloUUtFUjRNNzNvQXJVWVYzT19aVTg3VThISFdKanA3MjZoWWY3b25OLTVTaWxOQUVlLW1QLXZPWi1Pc3VYYWxJU01hUHhVZFg2SE5nMlF4cTFpUVhRdWFsNV9JMHg?oc=5
-- Supporting coverage: The Express Tribune, Geo News
-- Keywords: cybersecurity, Prime Minister, digital infrastructure, security audits, Pakistan | hashtags: #CyberSecurity #DigitalPakistan #PrimeMinister #TechNews
-- Scheduled: Fri 01 Jan, 07:39 PM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5
+- Supporting coverage: ARYnews.tv, ARY News
+- Keywords: Millie Bobby Brown, family photo, 2027 celebration, actress, New Year, ARY News | hashtags: #MillieBobbyBrown #2027 #FamilyPhoto #Celebrity #ARYNews
+- Scheduled: Sat 02 Jan, 02:51 AM PKT
 - Caption:
 ```
-Prime Minister Shehbaz Sharif has ordered regular security audits to safeguard Pakistan's critical digital assets.
+Millie Bobby Brown marked the arrival of 2027 by sharing a rare and heartwarming photo featuring her family.
 
-Prime Minister Shehbaz Sharif has ordered regular security audits and stronger cybersecurity measures to protect Pakistan's critical digital infrastructure from potential threats, according to reports by The Express Tribune and Geo News.
+Actress Millie Bobby Brown celebrated the start of 2027 by posting a rare family photograph, offering fans a sweet glimpse into her personal life as she welcomed the New Year.
 
-ایکسپریس ٹریبیون اور جیو نیوز کی رپورٹس کے مطابق وزیراعظم شہباز شریف نے پاکستان کے اہم ڈیجیٹل انفراسٹرکچر کے تحفظ اور ممکنہ خطرات سے نمٹنے کے لیے باقاعدہ سیکیورٹی آڈٹ کرانے کا حکم دیا ہے۔
+اداکارہ ملی بوبی بران نے اپنے خاندان کی ایک نایاب تصویر شیئر کرتے ہوئے نئے سال 2027 کا استقبال کیا اور مداحوں کو اپنی ذاتی زندگی کی ایک جھلک دکھائی۔
 
-First reported by The Express Tribune; also reported by Geo News.
+First reported by ARYnews.tv
 
-#CyberSecurity #DigitalPakistan #PrimeMinister #TechNews
+#MillieBobbyBrown #2027 #FamilyPhoto #Celebrity #ARYNews
 ```
 
-### Ben Stokes backs PSL spending  [NORMAL]
-- Poster: بین اسٹوکس کی پی ایس ایل میں سرمائے کی حمایت / Ben Stokes backs PSL spending | category sports
-- Alternative headline: England Test captain Ben Stokes expresses support for PSL investments
+### Sweden Offers 'High Talent Visa' to Pakistani MPhil and PhD Holders  [NORMAL]
+- Poster: سویڈن کی پاکستانی پروفیشنلز کے لیے 'ہائی ٹیلنٹ ویزا' کی پیشکش / Sweden Offers High Talent Visa to Pakistanis | category other
+- Alternative headline: Pakistani Professionals Eligible for Sweden's New High Talent Visa
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUW43UVE2VDc1eDlhdko2OUkwaXJuSnNOOTY3WkFpdDBiektZVjdFZ1BxaFpyaFBnSFB5enBsaHhZSlB4U3lIRU5BdXFPWV9jbF9kYW9ENjM5NVZKdUZTSXJIRUF2b1o3RjJrNS1IeWNPYno50gF8QVVfeXFMUDV1WDU3S0pRQklEbkp2bzVNbTJUcWhDT2lobFlLVXFLQW8taUJyVjNMUGJHU1RpZkNyU2J3bnRyb2RTM0pVbFYwaEk5VWR3RDdSaW9jX2YwWHdFRm5YU3dXNWMwLUtuU3ZjbjU4c1phZzZ6S29fQXNKWHU0aQ?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Ben Stokes, PSL, Pakistan Super League, cricket, investment | hashtags: #BenStokes #PSL #PakistanCricket #CricketNews
-- Scheduled: Fri 01 Jan, 07:49 PM PKT
+- Original source: published_report - ARY News https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARY News https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals
+- Supporting coverage: ARY News
+- Keywords: High Talent Visa, Sweden visa, Pakistani professionals, MPhil PhD holders, employment, BEOE | hashtags: #SwedenVisa #PakistaniProfessionals #HighTalentVisa #Employment #ARYNews
+- Scheduled: Sat 02 Jan, 03:01 AM PKT
 - Caption:
 ```
-England's Test captain Ben Stokes has voiced his backing for investments in the Pakistan Super League.
+Sweden has introduced a 'High Talent Visa' allowing Pakistani MPhil and PhD holders to explore employment opportunities.
 
-English cricketer Ben Stokes has publicly backed the financial investments and spending associated with the Pakistan Super League (PSL), according to a report by The Express Tribune.
+Sweden is offering a residence permit through its 'High Talent Visa' to MPhil and PhD holders, including Pakistani nationals, to explore employment or business opportunities. Applicants do not necessarily need Swedish language proficiency and can apply online.
 
-ایکسپریس ٹریبیون کی رپورٹ کے مطابق انگلینڈ کے ٹیسٹ کپتان بین اسٹوکس نے پاکستان سپر لیگ (پی ایس ایل) میں مالی سرمائے اور اخراجات کی حمایت کی ہے۔
+سویڈن نے پاکستانی ایم فل اور پی ایچ ڈی ڈگری ہولڈرز کے لیے 'ہائی ٹیلنٹ ویزا' متعارف کرایا ہے جس کے ذریعے وہ روزگار یا کاروبار کے مواقع تلاش کرنے کے لیے سویڈن کا سفر کر سکتے ہیں۔
 
-First reported by The Express Tribune.
+First reported by ARY News
 
-#BenStokes #PSL #PakistanCricket #CricketNews
+#SwedenVisa #PakistaniProfessionals #HighTalentVisa #Employment #ARYNews
 ```
 
-- Indian outlets blocked this run: 12 items
+- Indian outlets blocked this run: 1 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -375,29 +375,22 @@ First reported by The Express Tribune.
 - [published] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
 - [queued] promo | [YouTube] MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FR | Fri 01 Jan, 06:59 PM PKT
 - [published] normal | Govt extends petrol pricing arrangement to Jan 7, refineries' burden c | Fri 01 Jan, 06:59 PM PKT
-- [queued] normal | Pakistan's inflation rises to 9.99pc in December 2026 | Fri 01 Jan, 07:09 PM PKT
-- [queued] normal | ‘There will be retribution’: DG ISPR warns Afghan Taliban against harb | Fri 01 Jan, 07:19 PM PKT
-- [queued] normal | Iran denies US claim it provided military aid to Cuba | Fri 01 Jan, 07:29 PM PKT
-- [queued] normal | PM orders regular security audits to protect Pakistan's critical digit | Fri 01 Jan, 07:39 PM PKT
-- [queued] normal | Ben Stokes backs PSL spending | Fri 01 Jan, 07:49 PM PKT
+- [queued] promo | [YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT | Sat 02 Jan, 02:11 AM PKT
+- [published] normal | US States Declare Cyber Emergencies as AI Attacks Surge | Sat 02 Jan, 02:11 AM PKT
+- [queued] normal | Pakistan Exports Surge 26pc to Reach $2.9bn in December | Sat 02 Jan, 02:21 AM PKT
+- [queued] normal | Tom Holland and Zendaya Wedding Topped 2026, Says Dominic Holland | Sat 02 Jan, 02:31 AM PKT
+- [queued] normal | Declan Holmes Shares Emotional New Year Message After Father Eamonn's  | Sat 02 Jan, 02:41 AM PKT
+- [queued] normal | Millie Bobby Brown Welcomes 2027 With Rare Family Photo | Sat 02 Jan, 02:51 AM PKT
+- [queued] normal | Sweden Offers 'High Talent Visa' to Pakistani MPhil and PhD Holders | Sat 02 Jan, 03:01 AM PKT
 
 ## Publishing this run
-- Published 'Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95'.
+- Published 'US States Declare Cyber Emergencies as AI Attacks Surge'.
 
 ## Gemini usage
-- Calls: 7 | prompt tokens: 16919 | output tokens: 6415
-- Errors: 5
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 4 | prompt tokens: 6269 | output tokens: 3949
+- Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.5-flash-lite: Expecting property name enclosed in double quotes: line 115 column 7 (char 5313)

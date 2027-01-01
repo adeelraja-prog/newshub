@@ -355278,7 +355278,1460 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d6002df79e7aabc0bac30580",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:07:38+00:00",
+      "last_update": "2027-01-01T19:07:38+00:00",
+      "event": "Pakistan’s exports rise 26pc to $2.9bn in December 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "26pc",
+        "9bn",
+        "december",
+        "exports",
+        "pakistan",
+        "rise",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan’s exports rise 26pc to $2.9bn in December 2026 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5",
+          "published_at": "2027-01-01T19:07:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "94d27601836f400039fcb91f",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:56:00+00:00",
+      "last_update": "2027-01-01T18:56:00+00:00",
+      "event": "Dominic Holland reveals Tom Holland, Zendaya wedding topped everything in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "dominic",
+        "everything",
+        "holland",
+        "international",
+        "news",
+        "reveals",
+        "the",
+        "tom",
+        "topped",
+        "wedding",
+        "zendaya"
+      ],
+      "source_excerpt": "Dominic Holland reveals Tom Holland, Zendaya wedding topped everything in 2026 The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5",
+          "published_at": "2027-01-01T18:56:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "405e65065f5c1878b6c57c03",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:54:00+00:00",
+      "last_update": "2027-01-01T18:54:00+00:00",
+      "event": "Declan Holmes shares emotional New Year message after losing father Eamonn in 2026",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "after",
+        "came",
+        "cherishing",
+        "declan",
+        "describing",
+        "eamonn",
+        "emotional",
+        "expressed",
+        "father",
+        "gratitude",
+        "has",
+        "his",
+        "holmes",
+        "lengthy",
+        "life",
+        "losing",
+        "message",
+        "moments",
+        "new",
+        "note",
+        "reflected",
+        "shares",
+        "some",
+        "son",
+        "special",
+        "the",
+        "toughest",
+        "while",
+        "year"
+      ],
+      "source_excerpt": "Declan Holmes shares emotional New Year message after losing father Eamonn in 2026 Eamonn Holmes's son Declan has reflected on 2026 in a lengthy note, describing it as the toughest year of his life while cherishing some special moments. Declan's expressed his gratitude as 2026 came...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697354-eamonn-holmess-son-declan",
+          "published_at": "2027-01-01T18:54:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697354-eamonn-holmess-son-declan",
+        "publisher_url": "https://www.geo.tv/latest/697354-eamonn-holmess-son-declan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1bbe2af445f6a64e50cfde93",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:25:09+00:00",
+      "last_update": "2027-01-01T19:25:09+00:00",
+      "event": "Millie Bobby Brown celebrates 2027 with a rare photo of her family",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "arynews",
+        "bobby",
+        "brown",
+        "celebrates",
+        "family",
+        "her",
+        "millie",
+        "photo",
+        "rare",
+        "with"
+      ],
+      "source_excerpt": "Millie Bobby Brown celebrates 2027 with a rare photo of her family ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5",
+          "published_at": "2027-01-01T19:25:09+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/millie-bobby-brown-celebrates-2027-with-a-rare-photo-of-her-family",
+          "published_at": "2027-01-01T19:25:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9699e474de41f8a48b6714f8",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:54:50+00:00",
+      "last_update": "2027-01-01T18:54:50+00:00",
+      "event": "Sweden offers ‘High Talent Visa’ to Pakistani professionals",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "high",
+        "offers",
+        "pakistani",
+        "professionals",
+        "sweden",
+        "talent",
+        "visa"
+      ],
+      "source_excerpt": "Sweden offers ‘High Talent Visa’ to Pakistani professionals",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals",
+          "published_at": "2027-01-01T18:54:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals",
+        "publisher_url": "https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "91f9998f6fba82d889351688",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:46:44+00:00",
+      "last_update": "2027-01-01T18:46:44+00:00",
+      "event": "Dar reaffirms Pakistan’s commitment to regional peace through dialogue",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "commitment",
+        "dar",
+        "dialogue",
+        "pakistan",
+        "peace",
+        "reaffirms",
+        "regional",
+        "samaa",
+        "through"
+      ],
+      "source_excerpt": "Dar reaffirms Pakistan’s commitment to regional peace through dialogue samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMndWRlJhUTFraTloeFFNODhxRXFzeFZtbHJKMXRidWZKTFlJYjhXYUNqUll3S1R6RklrU1BCelg4a191Y0Y4UGZ0ZzF5aDA3QXpDWWZqeUZyQkU2WEp2UVdtZ1dPSm0xMkRyNUdCMEF1aFNKb2hGVV91ZzZUd05keDNnXzJvWTdmaVg5NlhhY3BPVkg0aUs5bFA4bHJXUHVfamxDXzJiVmZoNktpUjZscGhqYjR0U0E?oc=5",
+          "published_at": "2027-01-01T18:46:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMndWRlJhUTFraTloeFFNODhxRXFzeFZtbHJKMXRidWZKTFlJYjhXYUNqUll3S1R6RklrU1BCelg4a191Y0Y4UGZ0ZzF5aDA3QXpDWWZqeUZyQkU2WEp2UVdtZ1dPSm0xMkRyNUdCMEF1aFNKb2hGVV91ZzZUd05keDNnXzJvWTdmaVg5NlhhY3BPVkg0aUs5bFA4bHJXUHVfamxDXzJiVmZoNktpUjZscGhqYjR0U0E?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c18063d8287d12a9208286f0",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:41:00+00:00",
+      "last_update": "2027-01-01T20:41:00+00:00",
+      "event": "Jamie Lee Curtis makes urgent plea she reflects on addiction battle",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "actress",
+        "addiction",
+        "alcoholism",
+        "and",
+        "battle",
+        "curtis",
+        "december",
+        "drawing",
+        "drink",
+        "drive",
+        "ending",
+        "from",
+        "her",
+        "instagram",
+        "jamie",
+        "lee",
+        "makes",
+        "not",
+        "past",
+        "people",
+        "plea",
+        "reflects",
+        "remind",
+        "she",
+        "the",
+        "thursday",
+        "took",
+        "urgent",
+        "with"
+      ],
+      "source_excerpt": "Jamie Lee Curtis makes urgent plea she reflects on addiction battle Jamie Lee Curtis is ending 2026 with an urgent plea. The actress took to Instagram on Thursday, December 31, to remind people not to drink and drive, drawing from her past battle with alcoholism. “On...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697379-jamie-lee-curtis-makes-urgent-plea-she-reflects-on-addiction-battle",
+          "published_at": "2027-01-01T20:41:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697379-jamie-lee-curtis-makes-urgent-plea-she-reflects-on-addiction-battle",
+        "publisher_url": "https://www.geo.tv/latest/697379-jamie-lee-curtis-makes-urgent-plea-she-reflects-on-addiction-battle",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ba19f7055fddde1cd69b8ad9",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:32:38+00:00",
+      "last_update": "2027-01-01T20:32:38+00:00",
+      "event": "Russell Brand's prison privileges under threat after latest incident",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "amused",
+        "and",
+        "anything",
+        "appears",
+        "brand",
+        "but",
+        "comedian",
+        "complicated",
+        "experience",
+        "getting",
+        "half",
+        "him",
+        "his",
+        "incident",
+        "latest",
+        "left",
+        "looking",
+        "more",
+        "officers",
+        "prison",
+        "privileges",
+        "reportedly",
+        "run",
+        "russell",
+        "serving",
+        "the",
+        "threat",
+        "under",
+        "who",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "Russell Brand's prison privileges under threat after latest incident Russell Brand's prison experience appears to be getting more complicated, and his latest run-in with officers reportedly left him looking anything but amused. The comedian, who is serving a 10-and-a-half-year...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697376-russell-brands-prison-privileges-under-threat-after-latest-incident",
+          "published_at": "2027-01-01T20:32:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697376-russell-brands-prison-privileges-under-threat-after-latest-incident",
+        "publisher_url": "https://www.geo.tv/latest/697376-russell-brands-prison-privileges-under-threat-after-latest-incident",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "69c925c49bad723ac3810f89",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:26:00+00:00",
+      "last_update": "2027-01-01T20:26:00+00:00",
+      "event": "TOWIE's Lauren Goodger showcases dramatic weight loss during Essex outing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "boyce",
+        "cosy",
+        "date",
+        "days",
+        "dramatic",
+        "during",
+        "enjoying",
+        "essex",
+        "figure",
+        "first",
+        "flaunted",
+        "goodger",
+        "groom",
+        "her",
+        "just",
+        "lauren",
+        "loss",
+        "married",
+        "off",
+        "outing",
+        "reiss",
+        "she",
+        "showcases",
+        "showed",
+        "sight",
+        "star",
+        "stone",
+        "the",
+        "three",
+        "towie",
+        "transformed",
+        "weight",
+        "with"
+      ],
+      "source_excerpt": "TOWIE'S Lauren Goodger showcases dramatic weight loss during Essex outing Lauren Goodger showed off her transformed figure as she flaunted her three stone weight loss, just days after enjoying a 'cosy date' with Married At First Sight groom Reiss Boyce. The TOWIE star, 40,...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697373-lauren-goodger",
+          "published_at": "2027-01-01T20:26:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697373-lauren-goodger",
+        "publisher_url": "https://www.geo.tv/latest/697373-lauren-goodger",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4c4e38c30a96fff4c5b546df",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:14:00+00:00",
+      "last_update": "2027-01-01T20:14:00+00:00",
+      "event": "Cuba drone letter: What intelligence community actually said",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2026",
+        "31st",
+        "actually",
+        "and",
+        "been",
+        "committees",
+        "community",
+        "congressional",
+        "cuba",
+        "december",
+        "developing",
+        "drone",
+        "early",
+        "for",
+        "had",
+        "intelligence",
+        "leadership",
+        "letter",
+        "many",
+        "officials",
+        "said",
+        "seemed",
+        "stating",
+        "system",
+        "that",
+        "the",
+        "top",
+        "what",
+        "wrote",
+        "years"
+      ],
+      "source_excerpt": "Cuba drone letter: What intelligence community actually said On December 31st, the top US intelligence officials wrote a letter to the leadership of the Congressional intelligence committees stating that Cuba had been developing a drone system for many years and in early 2026 seemed to be...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697374-cuba-drone-letter-what-intelligence-community-actually-said",
+          "published_at": "2027-01-01T20:14:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697374-cuba-drone-letter-what-intelligence-community-actually-said",
+        "publisher_url": "https://www.geo.tv/latest/697374-cuba-drone-letter-what-intelligence-community-actually-said",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a4400c2aafc75018212dfec6",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:39:46+00:00",
+      "last_update": "2027-01-01T19:39:46+00:00",
+      "event": "Tom Cruise reportedly 'uneasy' by Nicole Kidman's attendance at Golden Globes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "about",
+        "and",
+        "another",
+        "attendance",
+        "award",
+        "cruise",
+        "feel",
+        "globes",
+        "golden",
+        "has",
+        "have",
+        "impossible",
+        "kidman",
+        "losing",
+        "may",
+        "mission",
+        "nervous",
+        "nicole",
+        "nothing",
+        "possibility",
+        "reason",
+        "reportedly",
+        "star",
+        "the",
+        "tom",
+        "uneasy",
+        "with"
+      ],
+      "source_excerpt": "Tom Cruise reportedly 'uneasy' by Nicole Kidman's attendance at Golden Globes Tom Cruise may have another reason to feel nervous about the 2027 Golden Globes, and it has nothing to do with losing an award. The Mission: Impossible star is reportedly uneasy about the possibility of...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697372-tom-cruise-reportedly-uneasy-by-nicole-kidmans-attendance-at-golden-globes",
+          "published_at": "2027-01-01T19:39:46+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697372-tom-cruise-reportedly-uneasy-by-nicole-kidmans-attendance-at-golden-globes",
+        "publisher_url": "https://www.geo.tv/latest/697372-tom-cruise-reportedly-uneasy-by-nicole-kidmans-attendance-at-golden-globes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8722f132785f5c3b155008f2",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:37:00+00:00",
+      "last_update": "2027-01-01T19:37:00+00:00",
+      "event": "Five states declare cyber emergencies as AI-powered attacks surge",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "attacks",
+        "becoming",
+        "cyber",
+        "cyberattacks",
+        "december",
+        "declare",
+        "emergencies",
+        "emergency",
+        "five",
+        "fuelled",
+        "governors",
+        "growing",
+        "has",
+        "latest",
+        "least",
+        "political",
+        "powered",
+        "pushed",
+        "spectrum",
+        "states",
+        "surge",
+        "the",
+        "thursday",
+        "virginia",
+        "warn",
+        "wave",
+        "with"
+      ],
+      "source_excerpt": "Five states declare cyber emergencies as AI-powered attacks surge A growing wave of AI-fuelled cyberattacks has pushed at least five states to declare states of emergency in December, with Virginia becoming the latest on Thursday as governors across the political spectrum warn of an...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge",
+          "published_at": "2027-01-01T19:37:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge",
+        "publisher_url": "https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9916c5404732347603d7018a",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:38:29+00:00",
+      "last_update": "2027-01-01T20:38:29+00:00",
+      "event": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "house",
+        "incoming",
+        "jeffries",
+        "pause",
+        "reports",
+        "speaker",
+        "urges"
+      ],
+      "source_excerpt": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+          "published_at": "2027-01-01T20:38:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+        "publisher_url": "https://arynews.tv/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ca5bb768605707ee3871c612",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:36:58+00:00",
+      "last_update": "2027-01-01T20:36:58+00:00",
+      "event": "Sophie Cunningham questions WNBA workout intensity after grueling offseason session with Drew Hanlen",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cunningham",
+        "drew",
+        "grueling",
+        "hanlen",
+        "intensity",
+        "offseason",
+        "questions",
+        "session",
+        "sophie",
+        "with",
+        "wnba",
+        "workout"
+      ],
+      "source_excerpt": "Sophie Cunningham questions WNBA workout intensity after grueling offseason session with Drew Hanlen",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sophie-cunningham-questions-wnba-workout-intensity-after-grueling-offseason-session-with-drew-hanlen",
+          "published_at": "2027-01-01T20:36:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/sophie-cunningham-questions-wnba-workout-intensity-after-grueling-offseason-session-with-drew-hanlen",
+        "publisher_url": "https://arynews.tv/sophie-cunningham-questions-wnba-workout-intensity-after-grueling-offseason-session-with-drew-hanlen",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "97a7ac91e15183e6efa0b29c",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:41:26+00:00",
+      "last_update": "2027-01-01T19:41:26+00:00",
+      "event": "Avengers: Doomsday sparks surprise streaming surge for She-Hulk",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avengers",
+        "doomsday",
+        "for",
+        "hulk",
+        "she",
+        "sparks",
+        "streaming",
+        "surge",
+        "surprise"
+      ],
+      "source_excerpt": "Avengers: Doomsday sparks surprise streaming surge for She-Hulk",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/avengers-doomsday-sparks-surprise-streaming-surge-for-she-hulk-attorney-at-law-on-rotten-tomatoes",
+          "published_at": "2027-01-01T19:41:26+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/avengers-doomsday-sparks-surprise-streaming-surge-for-she-hulk-attorney-at-law-on-rotten-tomatoes",
+        "publisher_url": "https://arynews.tv/avengers-doomsday-sparks-surprise-streaming-surge-for-she-hulk-attorney-at-law-on-rotten-tomatoes",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "7c78c093a7ea0ddbb0ea22e9",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:37:59+00:00",
+      "last_update": "2027-01-01T19:37:59+00:00",
+      "event": "Kuwait Fund lends Bahrain $99.4 million loan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bahrain",
+        "fund",
+        "kuwait",
+        "lends",
+        "loan",
+        "million"
+      ],
+      "source_excerpt": "Kuwait Fund lends Bahrain $99.4 million loan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kuwait-fund-lends-bahrain-99-4-million-loan",
+          "published_at": "2027-01-01T19:37:59+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kuwait-fund-lends-bahrain-99-4-million-loan",
+        "publisher_url": "https://arynews.tv/kuwait-fund-lends-bahrain-99-4-million-loan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d38a7aa3f5ae7ea00b504402",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:33:34+00:00",
+      "last_update": "2027-01-01T19:33:34+00:00",
+      "event": "Minnesota Lottery sets single-day record with four New Year’s Day Millionaires",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "day",
+        "four",
+        "lottery",
+        "millionaires",
+        "minnesota",
+        "new",
+        "record",
+        "sets",
+        "single",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "Minnesota Lottery sets single-day record with four New Year’s Day Millionaires",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/minnesota-lottery-sets-single-day-record-with-four-new-years-day-millionaires",
+          "published_at": "2027-01-01T19:33:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/minnesota-lottery-sets-single-day-record-with-four-new-years-day-millionaires",
+        "publisher_url": "https://arynews.tv/minnesota-lottery-sets-single-day-record-with-four-new-years-day-millionaires",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0456ffaf9ef2ba4d6a17426b",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:31:58+00:00",
+      "last_update": "2027-01-01T19:31:58+00:00",
+      "event": "Gandapur lashes out at KP governor, announces political movement against governor’s rule",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "announces",
+        "gandapur",
+        "governor",
+        "lashes",
+        "movement",
+        "out",
+        "political",
+        "rule"
+      ],
+      "source_excerpt": "Gandapur lashes out at KP governor, announces political movement against governor’s rule",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/gandapur-lashes-out-at-kp-governor-announces-political-movement-against-governors-rule",
+          "published_at": "2027-01-01T19:31:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/gandapur-lashes-out-at-kp-governor-announces-political-movement-against-governors-rule",
+        "publisher_url": "https://arynews.tv/gandapur-lashes-out-at-kp-governor-announces-political-movement-against-governors-rule",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "55db49bbd840c02163fb36a9",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:01:09+00:00",
+      "last_update": "2027-01-01T20:01:09+00:00",
+      "event": "کراچی: ہچیسن پورٹس پاکستان میں نئے الیکٹرک ٹرکس کا افتتاح",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "افتتاح",
+        "الیکٹرک",
+        "مطابق",
+        "میں",
+        "نئے",
+        "ٹرکس",
+        "پاکستان",
+        "پورٹس",
+        "چیئرمین",
+        "کراچی",
+        "کردیا۔ترجمان",
+        "ہچیسن"
+      ],
+      "source_excerpt": "چیئرمین کے پی ٹی نے ہچیسن پورٹس پاکستان میں نئے الیکٹرک ٹرکس کا افتتاح کردیا۔ترجمان کے پی ٹی کے مطابق ہچیسن پورٹس پاکستان میں 20 نئے...",
+      "sources": [
+        {
+          "name": "Jang Urdu",
+          "url": "https://jang.com.pk/news/1646881",
+          "published_at": "2027-01-01T20:01:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Jang Urdu",
+        "url": "https://jang.com.pk/news/1646881",
+        "publisher_url": "https://jang.com.pk/news/1646881",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "afd74d2f9117e6ffe7f76472",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:15:34+00:00",
+      "last_update": "2027-01-01T20:15:34+00:00",
+      "event": "Contaminated water",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "contaminated",
+        "express",
+        "the",
+        "tribune",
+        "water"
+      ],
+      "source_excerpt": "Contaminated water The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNGtaUVZjUnhZdHpzZFlOYWEtQlZWYm1pY0lVdXpWdmRObHRjVGxHLTJNa0VLUWdwRDZQS1VxTFg0cVZ2UmYxYXBtS2F0TFlNYktkQWRYQ3N1bDl4OEpkTzIwTHdudkJzeHc?oc=5",
+          "published_at": "2027-01-01T20:15:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNGtaUVZjUnhZdHpzZFlOYWEtQlZWYm1pY0lVdXpWdmRObHRjVGxHLTJNa0VLUWdwRDZQS1VxTFg0cVZ2UmYxYXBtS2F0TFlNYktkQWRYQ3N1bDl4OEpkTzIwTHdudkJzeHc?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f3bf93e187c2a0ec3d4ed4da",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:15:34+00:00",
+      "last_update": "2027-01-01T20:15:34+00:00",
+      "event": "Protecting our heritage",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "express",
+        "heritage",
+        "our",
+        "protecting",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Protecting our heritage The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hWGlVWDJrcG5PODdLbkpfNkQ2NEdNblNkNG40Wnhwc1pJU0ZCRVQzU1htRGhHQnE4b05TRlhTV3ZiMk1FNGl4QkphY1VLXy1BNTVFMklSUHpiajV0RlBQdFU2UnBuN3doZ29wTlln?oc=5",
+          "published_at": "2027-01-01T20:15:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hWGlVWDJrcG5PODdLbkpfNkQ2NEdNblNkNG40Wnhwc1pJU0ZCRVQzU1htRGhHQnE4b05TRlhTV3ZiMk1FNGl4QkphY1VLXy1BNTVFMklSUHpiajV0RlBQdFU2UnBuN3doZ29wTlln?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71408abf4deb48b541622395",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:14:51+00:00",
+      "last_update": "2027-01-01T20:14:51+00:00",
+      "event": "Road accidents",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "accidents",
+        "express",
+        "road",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Road accidents The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EMW92NXYzZ2tMWkpqWUVuUl83MEFxYmJfcjh4ZGplYmZZMmtTSXF4OEItWkNpU2RXdlVVSDRUa2xJeHo0TkEtY20zVFdDeHgxT0pSNGM3RE12MFhRTTBoaWItdFBfUQ?oc=5",
+          "published_at": "2027-01-01T20:14:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EMW92NXYzZ2tMWkpqWUVuUl83MEFxYmJfcjh4ZGplYmZZMmtTSXF4OEItWkNpU2RXdlVVSDRUa2xJeHo0TkEtY20zVFdDeHgxT0pSNGM3RE12MFhRTTBoaWItdFBfUQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d3380a9a712f8080bfe4410b",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T20:55:43+00:00",
+      "last_update": "2027-01-01T20:55:43+00:00",
+      "event": "Organ dealers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dealers",
+        "express",
+        "organ",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Organ dealers The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ScFBGQ0s2UnNXbXgxSWYtMlcxNDlVaUdLT2RfMjdKWjRIVmh3T1RTUUF5bEE0VC1iRWJmSXlxd0thZ0RjeFFvV1RySkJTWXZ2aXlQTDVqR2JidW1hZWVn0gFnQVVfeXFMTTE5Q1RoNTd3S1dRMl8zdjhpRzhncEdIbnBiNG1sQWkzOE1EbWRDRDRYX3BnNUJoczZjZk5qNm0ySlFZZUc2WXk5SllWYU12RGNhc3JYRGhoWFFlN1ZxVEo2aVNfcXVGSQ?oc=5",
+          "published_at": "2027-01-01T20:55:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ScFBGQ0s2UnNXbXgxSWYtMlcxNDlVaUdLT2RfMjdKWjRIVmh3T1RTUUF5bEE0VC1iRWJmSXlxd0thZ0RjeFFvV1RySkJTWXZ2aXlQTDVqR2JidW1hZWVn0gFnQVVfeXFMTTE5Q1RoNTd3S1dRMl8zdjhpRzhncEdIbnBiNG1sQWkzOE1EbWRDRDRYX3BnNUJoczZjZk5qNm0ySlFZZUc2WXk5SllWYU12RGNhc3JYRGhoWFFlN1ZxVEo2aVNfcXVGSQ?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5491876b013ce1fb90941aaa",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:10:05+00:00",
+      "last_update": "2027-01-01T19:10:05+00:00",
+      "event": "Kuwait rolls out new work permit cancellation system for workers",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cancellation",
+        "for",
+        "kuwait",
+        "new",
+        "out",
+        "permit",
+        "rolls",
+        "system",
+        "work",
+        "workers"
+      ],
+      "source_excerpt": "Kuwait rolls out new work permit cancellation system for workers",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/kuwait-rolls-out-new-work-permit-cancellation-system-for-workers",
+          "published_at": "2027-01-01T19:10:05+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/kuwait-rolls-out-new-work-permit-cancellation-system-for-workers",
+        "publisher_url": "https://arynews.tv/kuwait-rolls-out-new-work-permit-cancellation-system-for-workers",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "aaa5e88d560e44e1e3323602",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:08:00+00:00",
+      "last_update": "2027-01-01T19:08:00+00:00",
+      "event": "Arthur sales dies at 24: Sundowns forward succumbs to training head injury",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "age",
+        "announced",
+        "arthur",
+        "brazilian",
+        "cape",
+        "collision",
+        "days",
+        "december",
+        "died",
+        "dies",
+        "during",
+        "forward",
+        "friday",
+        "has",
+        "head",
+        "injury",
+        "mamelodi",
+        "sales",
+        "serious",
+        "succumbs",
+        "sundowns",
+        "sustaining",
+        "town",
+        "training",
+        "was"
+      ],
+      "source_excerpt": "Arthur sales dies at 24: Sundowns forward succumbs to training head injury Brazilian forward Arthur Sales has died at age 24, Mamelodi Sundowns announced Friday, 13 days after sustaining a serious head injury in a collision during training in Cape Town on December 19. Sales was...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697363-arthur-sales-dies-at-24-sundowns-forward-succumbs-to-training-head-injury",
+          "published_at": "2027-01-01T19:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697363-arthur-sales-dies-at-24-sundowns-forward-succumbs-to-training-head-injury",
+        "publisher_url": "https://www.geo.tv/latest/697363-arthur-sales-dies-at-24-sundowns-forward-succumbs-to-training-head-injury",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "59bf8db4b48597411f12abe3",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:03:54+00:00",
+      "last_update": "2027-01-01T19:03:54+00:00",
+      "event": "The year in rewind: Six Life & Style stories that got everyone talking",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "everyone",
+        "express",
+        "got",
+        "life",
+        "rewind",
+        "six",
+        "stories",
+        "style",
+        "talking",
+        "that",
+        "the",
+        "tribune",
+        "year"
+      ],
+      "source_excerpt": "The year in rewind: Six Life & Style stories that got everyone talking The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelVQeVFWWHRKWi1weExmcTh0b0lZUkQxalY1a1VBNE84M00ySHJmRDJvbzJ3WVg1bjNDZUhpVUFCQmdoYS1YazNEeVZBXzNVUzJuQUJfUVJrbkc3NHpFWlhIQjY3Yl9LbjNoeFZ2NlB1akg2SWlSZFVOWXZKYjQ0TXM4dURFSUZ2Q1U1OHlzRWsxUHkzdElMdkRTZ0Z6a0Nta1ZLemtERdIBrwFBVV95cUxNZzJOblN2QmZuY2hMZEJONURiS0FPZ3dDVnhPeXN6WktZcFppUEhhRFRUSVVFTnlGaWV6a25PTWZCbllSLXJTR0dxeHJTUVhHTlNJQnFTcTV2UW1makhrNzRXamw5dzg2eEhLNVVybHFuMkVfNlk2NS1YOE5CNGYxUXczZWgyUzRobm1Ubk1UUElFeVdBWFAzYzJVOGZSXzBKZ010QUVwVG1CRUVPZEVn?oc=5",
+          "published_at": "2027-01-01T19:03:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelVQeVFWWHRKWi1weExmcTh0b0lZUkQxalY1a1VBNE84M00ySHJmRDJvbzJ3WVg1bjNDZUhpVUFCQmdoYS1YazNEeVZBXzNVUzJuQUJfUVJrbkc3NHpFWlhIQjY3Yl9LbjNoeFZ2NlB1akg2SWlSZFVOWXZKYjQ0TXM4dURFSUZ2Q1U1OHlzRWsxUHkzdElMdkRTZ0Z6a0Nta1ZLemtERdIBrwFBVV95cUxNZzJOblN2QmZuY2hMZEJONURiS0FPZ3dDVnhPeXN6WktZcFppUEhhRFRUSVVFTnlGaWV6a25PTWZCbllSLXJTR0dxeHJTUVhHTlNJQnFTcTV2UW1makhrNzRXamw5dzg2eEhLNVVybHFuMkVfNlk2NS1YOE5CNGYxUXczZWgyUzRobm1Ubk1UUElFeVdBWFAzYzJVOGZSXzBKZ010QUVwVG1CRUVPZEVn?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "204471d16a798c2c70f3f773",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T19:03:14+00:00",
+      "last_update": "2027-01-01T19:03:14+00:00",
+      "event": "A family of 100 in Bhakkar, where half cannot see the world",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "bhakkar",
+        "cannot",
+        "family",
+        "half",
+        "see",
+        "the",
+        "where",
+        "world"
+      ],
+      "source_excerpt": "A family of 100 in Bhakkar, where half cannot see the world",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/a-family-of-100-in-bhakkar-where-half-cannot-see-the-world",
+          "published_at": "2027-01-01T19:03:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/a-family-of-100-in-bhakkar-where-half-cannot-see-the-world",
+        "publisher_url": "https://arynews.tv/a-family-of-100-in-bhakkar-where-half-cannot-see-the-world",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "93e4184cc99c8fb149eb09f9",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:46:00+00:00",
+      "last_update": "2027-01-01T18:46:00+00:00",
+      "event": "Ariana Grande wants ‘fairytale ending’ with Ricky Alvarez",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alvarez",
+        "ariana",
+        "ending",
+        "fairytale",
+        "grande",
+        "international",
+        "news",
+        "ricky",
+        "the",
+        "wants",
+        "with"
+      ],
+      "source_excerpt": "Ariana Grande wants ‘fairytale ending’ with Ricky Alvarez The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTBvSVV6UVQwUExLWXNZRFdhbkJhUjVxZ2N6TVRoVmxxRmpnVFJOQ3U4cDhNZWZlUWx6V19iMDlFYTBSOUhxdVRpVWVHM01jMmM5UGxsS25aWlFHMkJEQTQ1Ujg1c2haSXNFVWhyLTIta1g0UEZNZzlYY0FpSy01TnVVeVRNcFE0VVFQSlNKR2txaXRLcFROTXBB0gGaAUFVX3lxTE5BMG9JVXpRVDBQTEtZc1lEV2FuQmFSNXFnY3pNVGhWbHFGamdUUk5DdThwOE1lZmVRbHpXX2IwOUVhMFI5SHF1VGlVZUczTWMyYzlQbGxLblpaUUcyQkRBNDVSODVzaFpJc0VVaHItMi1rWDRQRk1nOVhjQWlLLTVOdVV5VE1wUTRVUVBKU0pHa3FpdEtwVE5NcEE?oc=5",
+          "published_at": "2027-01-01T18:46:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTBvSVV6UVQwUExLWXNZRFdhbkJhUjVxZ2N6TVRoVmxxRmpnVFJOQ3U4cDhNZWZlUWx6V19iMDlFYTBSOUhxdVRpVWVHM01jMmM5UGxsS25aWlFHMkJEQTQ1Ujg1c2haSXNFVWhyLTIta1g0UEZNZzlYY0FpSy01TnVVeVRNcFE0VVFQSlNKR2txaXRLcFROTXBB0gGaAUFVX3lxTE5BMG9JVXpRVDBQTEtZc1lEV2FuQmFSNXFnY3pNVGhWbHFGamdUUk5DdThwOE1lZmVRbHpXX2IwOUVhMFI5SHF1VGlVZUczTWMyYzlQbGxLblpaUUcyQkRBNDVSODVzaFpJc0VVaHItMi1rWDRQRk1nOVhjQWlLLTVOdVV5VE1wUTRVUVBKU0pHa3FpdEtwVE5NcEE?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b7ef648c8b70a19c8c9f82a5",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:45:00+00:00",
+      "last_update": "2027-01-01T18:45:00+00:00",
+      "event": "Hobby lobby crash: Driver had to be pulled from trunk after shelving fell on SUV",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "afternoon",
+        "before",
+        "crash",
+        "crashed",
+        "december",
+        "denver",
+        "doors",
+        "driver",
+        "entire",
+        "fell",
+        "from",
+        "front",
+        "had",
+        "hobby",
+        "length",
+        "lobby",
+        "monday",
+        "nearly",
+        "old",
+        "pulled",
+        "shelving",
+        "store",
+        "suburb",
+        "suv",
+        "the",
+        "this",
+        "through",
+        "travelling",
+        "trunk",
+        "white",
+        "year"
+      ],
+      "source_excerpt": "Hobby lobby crash: Driver had to be pulled from trunk after shelving fell on SUV An 80-year-old driver’s white SUV crashed through the front doors of a Hobby Lobby in this Denver suburb on Monday afternoon, December 28, travelling nearly the entire length of the store before...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697362-hobby-lobby-crash-driver-had-to-be-pulled-from-trunk-after-shelving-fell-on-suv",
+          "published_at": "2027-01-01T18:45:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697362-hobby-lobby-crash-driver-had-to-be-pulled-from-trunk-after-shelving-fell-on-suv",
+        "publisher_url": "https://www.geo.tv/latest/697362-hobby-lobby-crash-driver-had-to-be-pulled-from-trunk-after-shelving-fell-on-suv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "634077188c7779ea620352ff",
+      "remembered_at": "2027-01-01T21:11:40.271150+00:00",
+      "event_date": "2027-01-01T18:41:37+00:00",
+      "last_update": "2027-01-01T18:41:37+00:00",
+      "event": "Projectile falls in water near tanker off Omani coast: UKMTO",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "coast",
+        "dawn",
+        "falls",
+        "near",
+        "off",
+        "omani",
+        "projectile",
+        "tanker",
+        "ukmto",
+        "water"
+      ],
+      "source_excerpt": "Projectile falls in water near tanker off Omani coast: UKMTO Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVF1MjdMQVdhd2JwQW1XT2czY0VoS3JZcE1Ua3FkNlFlYTVQRFpXZWhMejlnWlBkY3VOU2t2VDBYRTZFb05GX1g1eWd3S1ZoX21yZDZOVUNfUE1KLVQwckg3M0RLcUZWb0NIR3hqRnFjV0swYkIwdm13WWhtdW1ZRUVjRVQ4MUVNVjhMcE1MVkRpaTFadDliZA?oc=5",
+          "published_at": "2027-01-01T18:41:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVF1MjdMQVdhd2JwQW1XT2czY0VoS3JZcE1Ua3FkNlFlYTVQRFpXZWhMejlnWlBkY3VOU2t2VDBYRTZFb05GX1g1eWd3S1ZoX21yZDZOVUNfUE1KLVQwckg3M0RLcUZWb0NIR3hqRnFjV0swYkIwdm13WWhtdW1ZRUVjRVQ4MUVNVjhMcE1MVkRpaTFadDliZA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2027-01-01T13:59:17.603728+00:00"
+  "updated_at": "2027-01-01T21:11:40.271150+00:00"
 }
