@@ -1,15 +1,17 @@
-# News Hub report - Fri 01 Jan, 04:59 AM PKT
+# News Hub report - Fri 01 Jan, 10:48 AM PKT
 
 ## Collection
-- New items this run: 59 | items in rolling pool: 219
-- Unique story clusters: 198 (duplicates merged: 21)
-- Clusters dropped as already published/queued: 9; unchanged since last analysis: 0
-- Items per outlet: The Express Tribune 20, BBC World 4, The News International 3, Jang Urdu 3, Al Jazeera 3, Pakistan Today 3, Dunya News 2, Dawn Latest 2, Geo News 2, Dawn 1, X 1, The Tribune-Democrat 1
+- New items this run: 128 | items in rolling pool: 157
+- Unique story clusters: 131 (duplicates merged: 26)
+- Clusters dropped as already published/queued: 9; unchanged since last analysis: 1
+- Items per outlet: Dawn Pakistan 22, ARY News 13, Profit by Pakistan Today 13, Geo News 10, Dawn Latest 8, TechJuice 8, Investify 8, Dawn 6, Al Jazeera 6, The Express Tribune 4, ProPakistani 4, The News International 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNING & MARYAM NAWAZ’S DEFENCE | https://www.youtube.com/watch?v=3eTnaS69BDw
+- Feed entries checked: 0 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed warning: Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCS5Lljc_YNJU4aLXGMCYAOQ
+- Feed warning: Adeel Raja Shorts: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrCIWah6oQYS-safc4vkaeg
+- Feed warning: Pakistan Inside Adeel Raja: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8_ljr8-oZP2tj3fsTWVQ6g
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +36,130 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Dawn releases its special cartoon for the start of 2026.  [NORMAL]
-- Poster: نیا سال اور ڈان کا خصوصی کارٹون جاری / Dawn releases New Year cartoon | category other
-- Alternative headline: New year cartoon published by Dawn for January 1, 2026.
+### Karachi faces major hurdle in vacating 17 heritage buildings for demolition  [NORMAL]
+- Poster: کراچی میں خطرناک تاریخی عمارتیں خالی کرانا حکام کے لیے بڑا چیلنج / Vacating Karachi Heritage Buildings Poses Major Challenge | category politics
+- Alternative headline: Sindh cabinet approves demolition of dangerous heritage buildings in Karachi
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MHE3a3Q2a3RadVptU21hX3RMTkg0dTBsNmxFM181ZDZLb3pidXQ5MDJPQjVuUWZ0V2twY18tWmN0VW4wZjBSTUhPZ1JvVG16V040T3lLV3M3YlRXbk5QX1M3cEJtVVE?oc=5
-- Supporting coverage: Dawn
-- Keywords: Dawn cartoon, January 1 2026, New Year cartoon, Dawn newspaper, editorial cartoon | hashtags: #Dawn #NewYear2026 #Cartoon #Pakistan
-- Scheduled: Fri 01 Jan, 04:59 AM PKT
+- Original source: published_report - Dawn Pakistan https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Pakistan https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition
+- Supporting coverage: Dawn Pakistan
+- Keywords: heritage buildings, Karachi, Sindh cabinet, demolition, SBCA, colonial-era | hashtags: #Karachi #SindhCabinet #HeritageBuildings #SBCA #PakistanNews
+- Scheduled: Fri 01 Jan, 10:48 AM PKT
 - Caption:
 ```
-Dawn has published a special cartoon to mark the arrival of January 1, 2026.
+Authorities in Karachi are facing severe challenges in vacating nearly three dozen dangerous heritage buildings approved for demolition.
 
-Dawn has released a special editorial cartoon to mark the beginning of the new year on January 1, 2026. The artwork captures the sentiment and political or social themes of the day through visual satire.
+Following the Sindh cabinet's approval to demolish 14 vacant and 17 occupied colonial-era heritage buildings in Karachi, authorities are struggling to evacuate the occupied sites due to the absence of a clear relocation policy for affected residents.
 
-ڈان نے یکم جنوری 2026 کو نئے سال کی آمد کے موقع پر ایک خصوصی کارٹون جاری کیا ہے۔ یہ فن پارہ بصری طنز کے ذریعے دن کے سماجی اور سیاسی موضوعات کو اجاگر کرتا ہے۔
+سندھ کابینہ کی جانب سے کراچی میں 14 خالی اور 17 قابض نوآبادیاتی دور کی تاریخی عمارتوں کو مسمار کرنے کی منظوری کے بعد، حکام متاثرہ مکینوں کی منتقلی کی واضح پالیسی نہ ہونے کی وجہ سے ان مقامات کو خالی کرانے میں مشکلات کا شکار ہیں۔
 
-First reported by Dawn.
+First reported by Dawn Pakistan
 
-#Dawn #NewYear2026 #Cartoon #Pakistan
+#Karachi #SindhCabinet #HeritageBuildings #SBCA #PakistanNews
 ```
 
-### How father of 12 Nick Cannon is celebrating New Year 2027.  [NORMAL]
-- Poster: بارہ بچوں کے باپ نک کینن نیا سال کیسے منا رہے ہیں؟ / How Nick Cannon celebrates New Year | category lifestyle
-- Alternative headline: Nick Cannon rings in New Year 2027 with his large family.
+### Daily Gold and Silver Price Updates in Pakistan  [NORMAL]
+- Poster: پاکستان میں سونے اور چاندی کی آج کی قیمتیں / Gold and Silver Prices in Pakistan Today | category other
+- Alternative headline: Check Latest Gold and Silver Rates Across Pakistan Today
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJctIBmAFBVV95cUxNeDE4Z29RTk50N3VsM3Brencwc1FWLUVod2tWMHdvRVpjNWd3aWxnakJQNF9fOTVpcWl1SFQ2YWprcVlLWmxtLWZHak5KQlYyLUtVR0ZMOXFQLTd0THM0SkRhUHJOWWUtMHhUbklCcjBSZFpMNlVmdXVBN1lHdU5TS2lzNGxhRmJDT2F3V3FnNkpYSjVoUktJcg?oc=5
-- Supporting coverage: The News International
-- Keywords: Nick Cannon, New Year 2027, father of 12, celebrations, The News | hashtags: #NickCannon #NewYear2027 #CelebrityNews
-- Scheduled: Fri 01 Jan, 05:09 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUtmVXJJTlVzZV9NTVhRQ0xLYzVZcnh1LUdmS1NzLVVLRzhPQlBqdWV5VWJla093ZkYyVmRJdDEtS1c3WlFNVDQ4VTdsajFpRjFvdHkzOHBadG9yQVpucEtxV1Nqa1RRU1lLUDRLUnRxNHVRMHE1am9ZeDV5WVFqZ1FJQ2lXcmhQTmFxVl8tS3lfNXQ3UE1rZkF5SUlLWTRvLW1lTUJHTQ?oc=5
+- Supporting coverage: The Express Tribune, Profit by Pakistan Today, Profit by Pakistan Today, TechJuice
+- Keywords: gold price, silver price, Pakistan, market rates, epaper, economy | hashtags: #GoldPrice #SilverPrice #Pakistan #MarketRates #Economy
+- Scheduled: Fri 01 Jan, 10:58 AM PKT
 - Caption:
 ```
-Find out how television host and father of 12 Nick Cannon is ringing in the New Year for 2027.
+Stay updated with the latest market rates for gold and silver across Pakistan today.
 
-Television host and media personality Nick Cannon, known as the father of 12 children, is celebrating the arrival of New Year 2027. Details cover his unique celebrations and reflections as he steps into the new year.
+A daily update on gold and silver prices across various markets in Pakistan, providing essential pricing information for investors and consumers.
 
-بارہ بچوں کے والد اور مشہور میڈیا شخصیت نک کینن سال 2027 کا استقبال کیسے کر رہے ہیں، اس حوالے سے تفصیلات سامنے آ گئی ہیں۔ ان کے چاہنے والے اس خبر میں ان کی روایات جان سکتے ہیں۔
+پاکستان بھر کی مارکیٹوں میں سونے اور چاندی کی قیمتوں کی روزانہ کی تازہ ترین اپ ڈیٹ، جو سرمایہ کاروں اور صارفین کے لیے ضروری معلوماتی فراہم کرتی ہے۔
 
-First reported by The News International.
+First reported by The Express Tribune
 
-#NickCannon #NewYear2027 #CelebrityNews
+#GoldPrice #SilverPrice #Pakistan #MarketRates #Economy
 ```
 
-### PSX closes the year 2026 at 168,255 points, down 3.3%.  [NORMAL]
-- Poster: پاکستان اسٹاک ایکسچینج 2026 کے اختتام پر 3.3 فیصد کم ہو گئی / PSX closes 2026 down 3.3% | category economy
-- Alternative headline: Pakistan Stock Exchange ends 2026 with a 3.3% decline.
+### Russia-Ukraine New Year truce holds despite reported violations  [NORMAL]
+- Poster: روس اور یوکرین کے درمیان نئے سال کی سیز فائر جاری / Russia-Ukraine New Year Truce Holds | category world
+- Alternative headline: Truce holds between Russia and Ukraine as new year begins
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: PSX 2026 close, Pakistan Stock Exchange, 168,255 points, stocks down 3.3%, Express Tribune | hashtags: #PSX #StockMarket #PakistanEconomy #Business
-- Scheduled: Fri 01 Jan, 05:19 AM PKT
+- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPRURLVDNzQVN6S1dGMHF4NlVxUmxYLXlUdGYwX1dDaUxUbm1EUU9TRWI4ZzJoWlNVUU0xZHNyUGN5REd1Q1ZRUW5JNV9sLXBNVmNoc2I4Q3RmZEx4elR0YW9tSWJXMks5LVBPYk4zSVVsdUlrNzBJTFZkclY2Z2xHOXJJQlphemxYR0HSAZIBQVVfeXFMT2RPRkpGQVJqSTJtWjNHdmFSUzR2cnlzQXlRVkVxMkk1RTd3V3FiR1FPNnZjWmpGaEQzdEdwSGd4OUpad2dnXy1ZdVRQRzFCejFUTmcyOGd3V0NRclktTFA4ajF1amtMSGFFM3FYTUFCenItb0UzcWUxLUVfWXdkeERTVTd3al93ekVGeG5WOEhfYnc?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMiigFBVV95cUxPRURLVDNzQVN6S1dGMHF4NlVxUmxYLXlUdGYwX1dDaUxUbm1EUU9TRWI4ZzJoWlNVUU0xZHNyUGN5REd1Q1ZRUW5JNV9sLXBNVmNoc2I4Q3RmZEx4elR0YW9tSWJXMks5LVBPYk4zSVVsdUlrNzBJTFZkclY2Z2xHOXJJQlphemxYR0HSAZIBQVVfeXFMT2RPRkpGQVJqSTJtWjNHdmFSUzR2cnlzQXlRVkVxMkk1RTd3V3FiR1FPNnZjWmpGaEQzdEdwSGd4OUpad2dnXy1ZdVRQRzFCejFUTmcyOGd3V0NRclktTFA4ajF1amtMSGFFM3FYTUFCenItb0UzcWUxLUVfWXdkeERTVTd3al93ekVGeG5WOEhfYnc?oc=5
+- Supporting coverage: ABC News & Headlines – Australian Broadcasting Corporation, Radio Free Europe/Radio Liberty, The Express Tribune, Global News, ClashReport
+- Keywords: Russia-Ukraine truce, New Year truce, Ukraine war, Russia, prisoner swap | hashtags: #RussiaUkraineWar #Truce #WorldNews #NewYear #Ukraine
+- Scheduled: Fri 01 Jan, 11:08 AM PKT
 - Caption:
 ```
-The Pakistan Stock Exchange concluded trading for 2026 at 168,255 points, registering a 3.3% decrease.
+A fragile New Year truce between Russia and Ukraine appears to hold despite mutual allegations of violations.
 
-The Pakistan Stock Exchange (PSX) wrapped up the trading year 2026 by closing at 168,255 points. This marked a downward adjustment of 3.3% as market participants reviewed the financial performance and economic indicators over the past twelve months.
+The New Year truce between Russian and Ukrainian forces appears to remain largely in place, even as both sides report minor violations and engage in ongoing regional tensions following a recent prisoner exchange.
 
-پاکستان اسٹاک ایکسچینج نے سال 2026 کا آخری کاروباری سیشن 168,255 پوائنٹس پر ختم کیا۔ سال کے اختتام پر مارکیٹ میں 3.3 فیصد کی کمی ریکارڈ کی گئی جس کا سرمایہ کاروں نے جائزہ لیا۔
+روسی اور یوکرین فورسز کے درمیان نئے سال کی جنگ بندی بظاہر برقرار ہے، اگرچہ دونوں فریقین معمولی خلاف ورزیوں کی اطلاعات دے رہے ہیں اور حالیہ قیدیوں کے تبادلے کے بعد کشیدگی جاری ہے۔
 
-First reported by The Express Tribune.
+First reported by The Express Tribune
 
-#PSX #StockMarket #PakistanEconomy #Business
+#RussiaUkraineWar #Truce #WorldNews #NewYear #Ukraine
 ```
 
-### Managed rupee and rising reserves defined Pakistan's economy in 2026.  [NORMAL]
-- Poster: مستحکم روپیہ اور بڑھتے ذخائر سال 2026 کی معیشت کی پہچان رہے / Managed rupee and rising reserves in 2026 | category economy
-- Alternative headline: How a managed exchange rate and higher reserves shaped 2026.
+### Trump says no new strikes imminent on Iran but accuses Tehran of misbehaving  [NORMAL]
+- Poster: ٹرامک کا کہنا ہے کہ ایران پر کوئی حملہ فی الحال زیر غور نہیں / No Imminent Strikes on Iran: Trump | category world
+- Alternative headline: US President Trump comments on Iran situation and regional tensions
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: Pakistan economy 2026, managed rupee, rising reserves, foreign exchange, Express Tribune | hashtags: #Economy #PakistanRupee #ForeignReserves #Business
-- Scheduled: Fri 01 Jan, 05:29 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlVd010U1pnOVByNl9YdnVkWGVGWGlXM0lRTEg3NUR5N1pzeEhidFgyZDdmTjd0eWxXakh5RjVEbUo2MUdlZ1pTQ2Nicmp3UmFlN1JmY2RWc2FNcXZ1VmFiTzBzc2k2RHF3dEdCR2kxR2UxMEhabFVwaWNFVnlfY0pUMGdYUE9Mb0hwTHhnVWxsTVdTWmtQZVQ5eXVveTc3cUR4dDNR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlVd010U1pnOVByNl9YdnVkWGVGWGlXM0lRTEg3NUR5N1pzeEhidFgyZDdmTjd0eWxXakh5RjVEbUo2MUdlZ1pTQ2Nicmp3UmFlN1JmY2RWc2FNcXZ1VmFiTzBzc2k2RHF3dEdCR2kxR2UxMEhabFVwaWNFVnlfY0pUMGdYUE9Mb0hwTHhnVWxsTVdTWmtQZVQ5eXVveTc3cUR4dDNR?oc=5
+- Supporting coverage: Dawn, Ynetnews, Al Jazeera
+- Keywords: Trump Iran, Iran misbehaving, US politics, Middle East, strikes | hashtags: #DonaldTrump #Iran #USPolitics #MiddleEast #WorldNews
+- Scheduled: Fri 01 Jan, 11:18 AM PKT
 - Caption:
 ```
-A managed rupee and strengthening foreign reserves remained key features of Pakistan's economic landscape throughout 2026.
+US President Donald Trump stated that nothing is imminent regarding Iran while accusing Tehran of misbehaving.
 
-Throughout 2026, Pakistan's economic trajectory was largely defined by a managed rupee exchange rate and a notable increase in foreign exchange reserves. Analysts reviewed these developments as critical stabilizers for the country's macroeconomic framework during the year.
+US President Donald Trump stated that there are no imminent military actions planned against Iran, but strongly criticized Tehran for its regional actions and ongoing behavior.
 
-پورے سال 2026 کے دوران پاکستان کی معیشت پر قابو پایا گیا روپیہ اور ز مبادلہ کے ذخائر میں نمایاں اضافہ چھایا رہا۔ ماہرین نے ان امور کو ملکی معیشت کے استحکام کے لیے اہم قرار دیا۔
+امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ ایران کے خلاف فی الحال کسی قسم کی فوری فوجی کارروائی زیر غور نہیں ہے، تاہم انہوں نے تہران پر علاقائی سرگرمیوں اور رویے پر شدید تنقید کی۔
 
-First reported by The Express Tribune.
+First reported by Dawn
 
-#Economy #PakistanRupee #ForeignReserves #Business
+#DonaldTrump #Iran #USPolitics #MiddleEast #WorldNews
 ```
 
-### Could nine-cent tariffs help reignite Pakistan's industrial engine?  [NORMAL]
-- Poster: نو سینٹ ٹیرف: کیا یہ صنعتی پہیہ دوبارہ چلا سکے گا؟ / Nine cents tariff for industry | category economy
-- Alternative headline: Examining the impact of nine-cent energy pricing on local industry.
+### Lana Del Rey surprises fans with double album announcement for 2027  [NORMAL]
+- Poster: لانا ڈیل رے نے مداحوں کے لیے دو نئے البمز کا اعلان کر دیا / Lana Del Rey Announces Double Album for 2027 | category lifestyle
+- Alternative headline: Singer Lana Del Rey announces two new albums dropping on the same day
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhZS1pSRldfLVpyaFdGdlQ5N19OSnZNVFhqUTQ4cEZSYm5yT2hKYVB3dkNUcC01RldaeHlEV0dWaTZPSnJiWmgtRUZuc0EwSndzQ2M5ZTNjaW4wakxiWGpZUVVVckVvUnhWalUxVEgzVFN2VndtVS1CRnk4a0dCRzQ5T0twYU9VaEE0ZTdYY9IBlwFBVV95cUxNeWJtX2tqaHhIOXdpc0YwUWR6Z3N3QS1ESHB4UDhWblU5c3E1bGVsVDJnUk1yQzNkTHdpZ1U2Y2MxT0Vzb19fbVFjVVZsLVhnOGpkWmJGVE5QWTIzZml3cEk3M3I0X19nT1BqdFl3OE5kVkIwcVpHVndEVExkTElRVVg3WkxMenBKZjBLT1NPTnFGYlhvMS1n?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: nine cent tariff, Pakistan industry, energy prices, manufacturing sector, Express Tribune | hashtags: #Industry #EnergyTariff #PakistanEconomy #Manufacturing
-- Scheduled: Fri 01 Jan, 05:39 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697260-lana-del-rey-surprises-fans-with-double-album-announcement
+- Supporting coverage: Geo News, ARY News
+- Keywords: Lana Del Rey, double album, music, Stove, album release | hashtags: #LanaDelRey #MusicNews #AlbumRelease #Entertainment #PopCulture
+- Scheduled: Fri 01 Jan, 11:28 AM PKT
 - Caption:
 ```
-A look at how a nine-cent energy tariff could play a pivotal role in reviving Pakistan's industrial sector.
+Grammy-nominated singer Lana Del Rey surprised fans by announcing the simultaneous release of two albums in 2027.
 
-Industry stakeholders and experts are discussing the potential impact of a nine-cent energy tariff on Pakistan's manufacturing sector. Proponents argue that competitive utility pricing is essential to reduce production costs and reignite industrial growth.
+Pop singer Lana Del Rey surprised her fanbase on December 31 by announcing that she will release two albums, titled Stove and You've Got a Friend, on April 16, 2027, featuring various covers and country-inspired tracks.
 
-صنعتی حلقے نو سینٹ کے توانائی ٹیرف کے پاکستانی صنعتوں پر پڑنے والے اثرات کا جائزہ لے رہے ہیں۔ ماہرین کا کہنا ہے کہ پیداواری لاگت کم کرنے کے لیے یہ قدم اہم ہو سکتا ہے۔
+پاپ گلوکارہ لانا ڈیل رے نے 31 دسمبر کو مداحوں کو حیران کرتے ہوئے اعلان کیا کہ وہ 16 اپریل 2027 کو 'اسٹو' اور 'یو ہیو گاٹ اے فرینڈ' کے نام سے دو البمز ایک ساتھ ریلیز کریں گی۔
 
-First reported by The Express Tribune.
+First reported by Geo News
 
-#Industry #EnergyTariff #PakistanEconomy #Manufacturing
+#LanaDelRey #MusicNews #AlbumRelease #Entertainment #PopCulture
 ```
 
-### Exploring the expanding role and deep engagement of China in Pakistan.  [NORMAL]
-- Poster: پاکستان میں چین کی بڑھتی ہوئی سرمایہ کاری اور اثرات کا جائزہ / China's growing engagement in Pakistan | category world
-- Alternative headline: How Chinese investment and influence are shaping modern Pakistan.
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The Express Tribune https://news.google.com/rss/articles/CBMieEFVX3lxTE03NDQ5U0ZsTzM2bjU4Mm1reXpHWlJQRkZDOUt1M0hCZnlOeGN6WE5vLU9MeEM1TnhTc0xpVnI1RzFLT0dtVnBmY3dDblpvYk5FckVNaHRnVEFmb0Q1b3Fsb056T0Riai14N1J5S0E2QVI2bVBudDNlNdIBgAFBVV95cUxQekN6a3kzSDBLWGp6Q19aTU9vZHVzcVdjQ2kxMC00dU5SU1lWdDZnQjNuQTltS01WM1R1RWJTTDRBdXV6UDcxOWRsUVNUXzlKWlAydl9YQWVEVFF4Wlpxc3gySWhuQXk2blRVZXZTa1p3blJiYTZPWDFnWENxQkVhag?oc=5
-- Supporting coverage: The Express Tribune
-- Keywords: China Pakistan relations, CPEC, Chinese investment, strategic ties, Express Tribune | hashtags: #PakChina #CPEC #ForeignPolicy #Economy
-- Scheduled: Fri 01 Jan, 05:49 AM PKT
-- Caption:
-```
-An in-depth look at China's expanding economic and strategic footprint within Pakistan.
-
-Recent reports examine the multifaceted relationship between Pakistan and China, highlighting deepening economic cooperation, infrastructure projects, and strategic alignments that continue to shape regional dynamics.
-
-رپورٹس میں پاکستان اور چین کے درمیان کثیر جہتی تعلقات کا جائزہ لیا گیا ہے، جس میں معاشی تعاون، انفراسٹرکچر کے منصوبوں اور تزویراتی تعلقات کو اجاگر کیا گیا ہے۔
-
-First reported by The Express Tribune.
-
-#PakChina #CPEC #ForeignPolicy #Economy
-```
-
-- Indian outlets blocked this run: 2 items
+- Indian outlets blocked this run: 3 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -373,37 +351,24 @@ First reported by The Express Tribune.
 - [published] normal | 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | PM Shehbaz has devised formula for new provinces debate, says Sanaulla | Thu 31 Dec, 11:56 PM PKT
 - [published] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
-- [queued] normal | 18 security personnel martyred and 23 militants killed in Noshki opera | Fri 01 Jan, 12:16 AM PKT
-- [queued] normal | US military seizes nearly $475M in Iranian cryptocurrency assets | Fri 01 Jan, 12:26 AM PKT
-- [queued] normal | Exhibition highlighting historic Pakistan-Iran ties opens in Kashan | Fri 01 Jan, 12:36 AM PKT
-- [queued] normal | Pakistan has sufficient fertilizer stocks for cropping season, says Ra | Fri 01 Jan, 12:46 AM PKT
 - [queued] promo | [YouTube] 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNI | Fri 01 Jan, 04:59 AM PKT
-- [queued] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
+- [published] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
 - [queued] normal | How father of 12 Nick Cannon is celebrating New Year 2027. | Fri 01 Jan, 05:09 AM PKT
 - [queued] normal | PSX closes the year 2026 at 168,255 points, down 3.3%. | Fri 01 Jan, 05:19 AM PKT
 - [queued] normal | Managed rupee and rising reserves defined Pakistan's economy in 2026. | Fri 01 Jan, 05:29 AM PKT
 - [queued] normal | Could nine-cent tariffs help reignite Pakistan's industrial engine? | Fri 01 Jan, 05:39 AM PKT
 - [queued] normal | Exploring the expanding role and deep engagement of China in Pakistan. | Fri 01 Jan, 05:49 AM PKT
+- [queued] normal | Karachi faces major hurdle in vacating 17 heritage buildings for demol | Fri 01 Jan, 10:48 AM PKT
+- [queued] normal | Daily Gold and Silver Price Updates in Pakistan | Fri 01 Jan, 10:58 AM PKT
+- [queued] normal | Russia-Ukraine New Year truce holds despite reported violations | Fri 01 Jan, 11:08 AM PKT
+- [queued] normal | Trump says no new strikes imminent on Iran but accuses Tehran of misbe | Fri 01 Jan, 11:18 AM PKT
+- [queued] normal | Lana Del Rey surprises fans with double album announcement for 2027 | Fri 01 Jan, 11:28 AM PKT
 
 ## Publishing this run
-- Published 'New Zealand rings in 2027 with stunning fireworks display'.
+- Published 'Dawn releases its special cartoon for the start of 2026.'.
 
 ## Gemini usage
-- Calls: 6 | prompt tokens: 4938 | output tokens: 3090
-- Errors: 4
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
-  - Gemini gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes i
+- Calls: 3 | prompt tokens: 9842 | output tokens: 3261
+- Errors: 2
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
