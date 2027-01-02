@@ -356731,7 +356731,1198 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1b3af0b010cbb0651158d913",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T19:31:37+00:00",
+      "last_update": "2027-01-02T01:44:00+00:00",
+      "event": "Iran's leadership under fire as US, Israel launch sweeping strikes, target Khamenei",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "afp",
+        "aggression",
+        "area",
+        "decided",
+        "erupt",
+        "evening",
+        "explosions",
+        "fighting",
+        "fileus",
+        "fire",
+        "following",
+        "greater",
+        "iran",
+        "israel",
+        "khamenei",
+        "launch",
+        "leadership",
+        "mashhad",
+        "met",
+        "official",
+        "oil",
+        "refinery",
+        "renewed",
+        "reports",
+        "residential",
+        "resume",
+        "rezaei",
+        "says",
+        "state",
+        "strikes",
+        "sweeping",
+        "target",
+        "tehran",
+        "the",
+        "thursday",
+        "trump",
+        "under",
+        "warns",
+        "will",
+        "with"
+      ],
+      "source_excerpt": "Explosions erupt following strikes on the Tehran Oil Refinery in Tehran. —AFP/FileUS official says Trump decided to resume fighting on Thursday evening.State TV reports explosions in Tehran, Mashhad's residential area.Rezaei warns renewed aggression will be met with greater...",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlFfTDRqams4Z1EtNUlqaVpoaVlfTWNfSUFodkV4Z3pDc3ZyMTB6dkswc0cybkF0ZjFmTnptSkFQbmdnZ0lBUTgzZDJCdE1XU2FieU9XRVVzelRCMDlRVTdnM2JfcjJYY0hTc1RNU0VKdW1xOGI1WkEzQ3JDalJQWlhaUk9lZnVlYmJtRDM1VGhqc0ZYdDJKazdhaUdIUVptVXB3VGhoTXNwaW51?oc=5",
+          "published_at": "2027-01-01T19:31:37+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFREQkk5aGRzSUFjU3Y2b1kyYVhrVy05QTMwTDFhYVFBUDZZYzU2TlNwd0RfaGJJY3QwQWNZZVM1TXRORjhOdnBRcDVRSXByS21PRXhabzV5OVlrTU56WjdUajREQjRNWGVtRGF6bnRWWDNaLTlVd0stNl8wNHFpajZJOG56Rkk5RmM3RjBvVGx0Xy1mN0xDYS1NVUozNEVnSWFCLXd4c1pOYndYNTJOT0FRX09EZ1NXdWo5dWo1SURtVHhhMnBXaw?oc=5",
+          "published_at": "2027-01-01T19:49:00+00:00"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
+          "published_at": "2027-01-01T20:58:33+00:00"
+        },
+        {
+          "name": "CNA",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEJNTDRpejE5OEdlV25hX3VnQXJoYXphRkxPTXRucnhFcG9ESll0TGp0LXV5TWk2MWFvcW05Zkx3dHBscGJCZDFzZWo2TEVkVUpySDdFRE8tUk9uUlVvU1NUMGhyR2NvRS12bkpIWG5SRnZtVTd4dUZTTWZUWnhfQmlPWDE3dzBmeThwQmdMdGJzRzFuM0N5WHVzZDJ1TDdpWDdTYkJnZGM5Zw?oc=5",
+          "published_at": "2027-01-01T22:48:00+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+          "published_at": "2027-01-01T22:48:41+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad",
+          "published_at": "2027-01-01T22:54:56+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYk4xU0hqRUloNnhvcW5VSjhfYzFmcGlsZ2pKUVFuYXJUbXNqTjBwTS1jbExwbXVWa0VXTzdFS09VdWNGNkc5bU54eVY4U0JKT2VfMG1XeWhWNlBMNXVMUE8taWt2bHFtdG81b0dIclM0bE5hbDNITjRocWZWQlVrWGZlNXIzVlA4eDJnbjR0WElLTm9ueGtMaG9TSEdFalF0VDVSYVNuRXg?oc=5",
+          "published_at": "2027-01-01T22:54:56+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
+          "published_at": "2027-01-01T22:58:00+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "published_at": "2027-01-01T23:14:56+00:00"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2VCSUtXQ2ZuTHRZV2tCWDB1N0NyRHR4d29qSzZYTV9RdUcxY0F6RkY2YW16T0R3YzlXT1FXVXF0VXY2c21DaXZyMGp3Z1l3YjQ5dldYdVNPaEtVMThUYUZERnRhR3dXS3RhLXJPaWo5emtBdW1xckJ3SDR0eU9PSzlQNzl6V05XRWtXWE9BeEFnVXZKLUN1amJnbVdnaEk2ams3dml1ZFVhd2JWWV9aTkt2QzlvZWlVMy1rVWpjaHI2eVdLRF9Uc1V1WEbSAdIBQVVfeXFMUHgtQlhjU2RZc2xlTGNCLXNRRFg5Um94Y1ZOYm1KckxpTFZNT2dxWU1QbU40TV9kZVNPUXFveXpqNUw5RWJDNnNUcGthNk54S1FXZUV4cEVuMS1TUjJPalJwSWxRbXp5bFprVVhzLTBSaVpLckZLTHcydWZSQkwwQ09IcHd0WEVFS1A4MWZmeFotbnlZWVJfMnM4YXotMkRhR0V5dmd5M1IzODFvNmUzNXU4eXpwQ09MX3ZUXzJJTFVKS3Rfcm5rdVl1dEJqbnFQT2xn?oc=5",
+          "published_at": "2027-01-01T23:16:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad",
+        "publisher_url": "https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "99ad250884d29b744d089e76",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:07:56+00:00",
+      "last_update": "2027-01-02T00:31:35+00:00",
+      "event": "New US Senator El-Sayed says Iran war must end",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "end",
+        "iran",
+        "must",
+        "new",
+        "sayed",
+        "says",
+        "senator",
+        "war"
+      ],
+      "source_excerpt": "New US Senator El-Sayed says Iran war must end Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5",
+          "published_at": "2027-01-02T00:07:56+00:00"
+        },
+        {
+          "name": "ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnpfZUxPX01VZmd5THAycHJabmo4dEFCaVVRcVctM2dyOVJsT1lPZlgxT3dDTE50RXFfcGFCOS1uamZ0ck5QR0s1UmJlbFBfNjRYOG1DVzd0anY4NDNyV2x5ckxDR2YxbkRZcXB4MEJJYXBYUldEZXZwbWNKUTRfMW1oX2RuVXV0Tm8tR250QXBTQzlUc29jNnZTb2JmZFNBYVlPXzQyaGJRNEJlWk1B?oc=5",
+          "published_at": "2027-01-02T00:09:00+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeERXOE5ueGFyT3U4RDhIeERhVW1HS2NrQTZzMDRxdzBDS0tYUXEzVVhvTHNtRF95Y2xSbzBFTFpPczZ3QThJbmdnRktjanpTOF9CNFl0bndtdHM4eXhza1prUGYwTk5nVHoyckFsZXlBcXJfS0RDa2lFcVlsdDFrZk9kMS1DQi1uWmU5XzN5ODdyUXpyRjlqU3RlRk14YXpGTW5MVjFnUQ?oc=5",
+          "published_at": "2027-01-02T00:31:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "47426143508dcb18f1908fbf",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:41:00+00:00",
+      "last_update": "2027-01-02T01:01:27+00:00",
+      "event": "Explosions heard in Tel Aviv, sirens activated in Jerusalem",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "activated",
+        "aviv",
+        "dawn",
+        "explosions",
+        "heard",
+        "jerusalem",
+        "sirens",
+        "tel"
+      ],
+      "source_excerpt": "Explosions heard in Tel Aviv, sirens activated in Jerusalem Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5",
+          "published_at": "2027-01-01T23:41:00+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "published_at": "2027-01-02T00:24:43+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGgxblVHWko3NXducEJEbFRwcjluMk1scFREVXp1bER6c2Jfa1cycGUtOGVFRVRVNS1GUlBiOFRWUUdiR09LdmZUSGZVbmtjOVNkSVFrR3phNmctMklrLUsyRjRTdjFBMWhKaXE5QnU3M1RnX05DcmppZlNsaEpGQlY1RkRZM2lGZEFnQ2JBZU8ydmNoYldoTDVWWdIBoAFBVV95cUxQYl9iZGVRWEFQWkp0S1JKVjBVT0h4NDBDSnFqeGNRVU0xQTE1Q1U5Rmt1azBITmg1Mm04MEJMTlVQdlkwSm9OOHdkTUw5bTV2SVI3bFZvaVF3RG5UZjlzc0VnS3NsS0JPLVY0bHNyZnNEdXgzMkNpdTI1eUFwa3JGRnhBOWVpbWw3anhQWmJxd2xvRktEMFRnSm1HZ05oVkVk?oc=5",
+          "published_at": "2027-01-02T01:01:27+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1fb4b76353a6b8b7593a758c",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T01:30:01+00:00",
+      "last_update": "2027-01-02T01:30:01+00:00",
+      "event": "Explosions heard in Dubai as residents receive missile alerts",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alerts",
+        "dawn",
+        "dubai",
+        "explosions",
+        "heard",
+        "missile",
+        "receive",
+        "residents"
+      ],
+      "source_excerpt": "Explosions heard in Dubai as residents receive missile alerts Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5",
+          "published_at": "2027-01-02T01:30:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5909398c3d97f6948e5488a8",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T01:20:01+00:00",
+      "last_update": "2027-01-02T01:20:01+00:00",
+      "event": "Iran vows 'swift, resolute and decisive' response to US-Israeli strikes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dawn",
+        "decisive",
+        "iran",
+        "israeli",
+        "resolute",
+        "response",
+        "strikes",
+        "swift",
+        "vows"
+      ],
+      "source_excerpt": "Iran vows 'swift, resolute and decisive' response to US-Israeli strikes Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5",
+          "published_at": "2027-01-02T01:20:01+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b3bdc878964e809db2093e3e",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:49:22+00:00",
+      "last_update": "2027-01-02T00:49:22+00:00",
+      "event": "Israel PM says US concluded Iran diplomacy had 'run its course'",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "concluded",
+        "course",
+        "dawn",
+        "diplomacy",
+        "had",
+        "iran",
+        "israel",
+        "its",
+        "run",
+        "says"
+      ],
+      "source_excerpt": "Israel PM says US concluded Iran diplomacy had 'run its course' Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVdlM0JPQThBRzVTdkl1UEw5RWFtbERDdHczTUE0QzJiVzNNTzhtUFhLRGp3TEpscXRkdTh2UFg0SkZSaHNVc2Fzb0NLdHhoWDVDTG12cm43cE1ZZk9HNWdDTHQ2c3JLWmxpLU5oU1VqbGpFSW1uZG0zdFpYdjRxMFJMRHJPbUZpS0R2LTFfeVhUWG9waEdfRHlVQQ?oc=5",
+          "published_at": "2027-01-02T00:49:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVdlM0JPQThBRzVTdkl1UEw5RWFtbERDdHczTUE0QzJiVzNNTzhtUFhLRGp3TEpscXRkdTh2UFg0SkZSaHNVc2Fzb0NLdHhoWDVDTG12cm43cE1ZZk9HNWdDTHQ2c3JLWmxpLU5oU1VqbGpFSW1uZG0zdFpYdjRxMFJMRHJPbUZpS0R2LTFfeVhUWG9waEdfRHlVQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "61df01ba4fcf3102c8c74381",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:12:31+00:00",
+      "last_update": "2027-01-02T00:12:31+00:00",
+      "event": "Iran facing 'near-total' internet blackout, monitor says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "blackout",
+        "dawn",
+        "facing",
+        "internet",
+        "iran",
+        "monitor",
+        "near",
+        "says",
+        "total"
+      ],
+      "source_excerpt": "Iran facing 'near-total' internet blackout, monitor says Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcThacDBlM2RlakJMNmh4NExPeFdCdGJ5eDZBdEFMUUZJMHBGc1c0bjNMVTh3N1M0MEJCcl9SUkx0SWtvZ0IxRGMyN1NGLVdEMm1WZmZpVzRsQ1hqSUx0YWZ1UGFrdTItU05TX3BHaXNSNW9pdDB2Ukx5MVRGdFVsNXRTZVBpRXNCeVlOMFp4QVk?oc=5",
+          "published_at": "2027-01-02T00:12:31+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcThacDBlM2RlakJMNmh4NExPeFdCdGJ5eDZBdEFMUUZJMHBGc1c0bjNMVTh3N1M0MEJCcl9SUkx0SWtvZ0IxRGMyN1NGLVdEMm1WZmZpVzRsQ1hqSUx0YWZ1UGFrdTItU05TX3BHaXNSNW9pdDB2Ukx5MVRGdFVsNXRTZVBpRXNCeVlOMFp4QVk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "328634e9bef0dec76ce7608d",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:44:29+00:00",
+      "last_update": "2027-01-01T23:44:29+00:00",
+      "event": "Strikes hit area where Iran's supreme leader was believed to be sheltering: officials",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "area",
+        "believed",
+        "dawn",
+        "hit",
+        "iran",
+        "leader",
+        "officials",
+        "sheltering",
+        "strikes",
+        "supreme",
+        "was",
+        "where"
+      ],
+      "source_excerpt": "Strikes hit area where Iran's supreme leader was believed to be sheltering: officials Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajJ1UTl1SXgtMEdkN1lfTVh3T1hHcGdYSTljR3pLZUxTUEhROHp1Zy1aeWQzSHhZNnhDckFGX0lEb3Vzc01oVFNFRWswS3FmcHFVOEFDZUZXTVlWWmdHbmhEN1dBbGhmSkVfUjZRdXhXQ2ZnbE1ReWI5NTRweWQyZnk3bjdSb0o3bk81eUgzTVhkdHNWWGV6MTdZVk4xNFYxWmxiMk5nVjUzWlJhcDY1clFOM0NSVXFV?oc=5",
+          "published_at": "2027-01-01T23:44:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajJ1UTl1SXgtMEdkN1lfTVh3T1hHcGdYSTljR3pLZUxTUEhROHp1Zy1aeWQzSHhZNnhDckFGX0lEb3Vzc01oVFNFRWswS3FmcHFVOEFDZUZXTVlWWmdHbmhEN1dBbGhmSkVfUjZRdXhXQ2ZnbE1ReWI5NTRweWQyZnk3bjdSb0o3bk81eUgzTVhkdHNWWGV6MTdZVk4xNFYxWmxiMk5nVjUzWlJhcDY1clFOM0NSVXFV?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1e78a31692e4020e92b453de",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:38:29+00:00",
+      "last_update": "2027-01-01T23:38:29+00:00",
+      "event": "Israel targeted senior Iranian leadership as part of the operation against Iran: source",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "dawn",
+        "iran",
+        "iranian",
+        "israel",
+        "leadership",
+        "operation",
+        "part",
+        "senior",
+        "source",
+        "targeted",
+        "the"
+      ],
+      "source_excerpt": "Israel targeted senior Iranian leadership as part of the operation against Iran: source Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmJlRXVUWHpFbmV4cEswQlVwOUExMzR0N1R1YVI3a2J3aGFUZGZUSzJCYWZJWm5HSkNvWUJ5ZVdiaFpPRWlYdFp1bFRfUURvbDZuYU9lRGRkSzROdlk5dmJmRl9feGo3aWN4emJQUXRKMmJyS2s4Wk5kbWpPNEhsSGRVMWhjVW9FZl9WLUxRbDA3Z3ppU3lGUXdUekdUMFZYdXJNVjJ4b215b3RZSmhQSjNibmxYTVlaTFhtcQ?oc=5",
+          "published_at": "2027-01-01T23:38:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmJlRXVUWHpFbmV4cEswQlVwOUExMzR0N1R1YVI3a2J3aGFUZGZUSzJCYWZJWm5HSkNvWUJ5ZVdiaFpPRWlYdFp1bFRfUURvbDZuYU9lRGRkSzROdlk5dmJmRl9feGo3aWN4emJQUXRKMmJyS2s4Wk5kbWpPNEhsSGRVMWhjVW9FZl9WLUxRbDA3Z3ppU3lGUXdUekdUMFZYdXJNVjJ4b215b3RZSmhQSjNibmxYTVlaTFhtcQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a5bd0ffb7102a425883c3db",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:37:08+00:00",
+      "last_update": "2027-01-01T23:37:08+00:00",
+      "event": "SEE: Iran targets Israel with wave of missiles",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "iran",
+        "israel",
+        "missiles",
+        "see",
+        "targets",
+        "wave",
+        "with"
+      ],
+      "source_excerpt": "SEE: Iran targets Israel with wave of missiles Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTU1PTF9VUnpQb2JwUjNDeHRqcDREOGZkcURkaF8wZXFyZ3JyRDMzOGdhT0dTV3hjZDdSQndnc1g1Qk5yRTNWV2t5d0RxYUJmUWZnMHA1SS1hSlRIbE83OXBrVWk5WHMyMnF0R0NLTHl0QWVDSUpSR25yOG1VVk5uMG9uYWkyQQ?oc=5",
+          "published_at": "2027-01-01T23:37:08+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTU1PTF9VUnpQb2JwUjNDeHRqcDREOGZkcURkaF8wZXFyZ3JyRDMzOGdhT0dTV3hjZDdSQndnc1g1Qk5yRTNWV2t5d0RxYUJmUWZnMHA1SS1hSlRIbE83OXBrVWk5WHMyMnF0R0NLTHl0QWVDSUpSR25yOG1VVk5uMG9uYWkyQQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5d4f10aafbaba56f68925164",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T20:21:49+00:00",
+      "last_update": "2027-01-02T01:51:13+00:00",
+      "event": "TODAY’S PAPER | January 02, 2027 | EPAPER",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "epaper",
+        "express",
+        "january",
+        "paper",
+        "the",
+        "today",
+        "tribune"
+      ],
+      "source_excerpt": "TODAY’S PAPER | January 02, 2027 | EPAPER The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm9VY29Vc1VFUS1fb04wRzdCNkw1RXVfdWZKYUh2aVI4WklIbzBuenVGdG5IaXExamduTU5hQW5Lb3VncXNvM2RVVDFDQ3hiWE5GMFV4UkY4eXRGVGlCWnZMTlJBclZ1TkI2cm5iX3FTWWJTWGVrdW5nUEZXMDJVdUl1UG95VnUxdnd2WUQ0VlRZOGNEcHJzQ2VRQVFXV1FJLWExWWRqdw?oc=5",
+          "published_at": "2027-01-01T20:21:49+00:00"
+        },
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aencycFZxU0JmUEVMVEJZMWZjUmVWVkRkUmYwTGlEaGJhUUNJbjZYN2JXUzEteXdmcVZVb2RjODZrSkhmUWNTb1ByQXg4V0VFX0pCRmtCZUdRZU1iZlczdQ?oc=5",
+          "published_at": "2027-01-02T01:51:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm9VY29Vc1VFUS1fb04wRzdCNkw1RXVfdWZKYUh2aVI4WklIbzBuenVGdG5IaXExamduTU5hQW5Lb3VncXNvM2RVVDFDQ3hiWE5GMFV4UkY4eXRGVGlCWnZMTlJBclZ1TkI2cm5iX3FTWWJTWGVrdW5nUEZXMDJVdUl1UG95VnUxdnd2WUQ0VlRZOGNEcHJzQ2VRQVFXV1FJLWExWWRqdw?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0ab1c94279718d270ef01964",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:51:55+00:00",
+      "last_update": "2027-01-02T00:51:55+00:00",
+      "event": "Jordan says armed forces are responding to missiles in its airspace",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airspace",
+        "are",
+        "armed",
+        "dawn",
+        "forces",
+        "its",
+        "jordan",
+        "missiles",
+        "responding",
+        "says"
+      ],
+      "source_excerpt": "Jordan says armed forces are responding to missiles in its airspace Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnh5NlZ1UTF4YTJDdzJQajdldGw1SE5MQnVRSWxHdzNMZmxyRm1GMV9ad0liU01kM010dDBLMjNvMG1ybUhiOTNXY3NIZklyVkJJSlB5bVE5SS1yX2ZwejM5d1ZkQmlGeERjdE56czcwZnRfc1lSeXkwTVZQYUduRE1mU1VQZ0tRbTM5Q2x5VTE4ckQwbnRfeUZqdXFlVDdjVG0w?oc=5",
+          "published_at": "2027-01-02T00:51:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnh5NlZ1UTF4YTJDdzJQajdldGw1SE5MQnVRSWxHdzNMZmxyRm1GMV9ad0liU01kM010dDBLMjNvMG1ybUhiOTNXY3NIZklyVkJJSlB5bVE5SS1yX2ZwejM5d1ZkQmlGeERjdE56czcwZnRfc1lSeXkwTVZQYUduRE1mU1VQZ0tRbTM5Q2x5VTE4ckQwbnRfeUZqdXFlVDdjVG0w?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b49562c29a3a953a41798925",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:39:13+00:00",
+      "last_update": "2027-01-02T00:39:13+00:00",
+      "event": "Explosions heard in Baghdad: correspondents",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "baghdad",
+        "correspondents",
+        "dawn",
+        "explosions",
+        "heard"
+      ],
+      "source_excerpt": "Explosions heard in Baghdad: correspondents Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEUxOFJIQkQtck1ua0p1LXVfb01tektQU2gwaE53SmFhU3RlTXg0QS14QkgwclRwaU9YS0F3bjZNT1JEdVRoa2NtZjBGdVBNakpfNFExUUZ1VUY2TXhMM2RmdmZfemNGd05yVkEzY19SVVVMb2JCeTVQZnlPZURYUmVR?oc=5",
+          "published_at": "2027-01-02T00:39:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEUxOFJIQkQtck1ua0p1LXVfb01tektQU2gwaE53SmFhU3RlTXg0QS14QkgwclRwaU9YS0F3bjZNT1JEdVRoa2NtZjBGdVBNakpfNFExUUZ1VUY2TXhMM2RmdmZfemNGd05yVkEzY19SVVVMb2JCeTVQZnlPZURYUmVR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4e0a78d5f045b896e70b2c5f",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:20:18+00:00",
+      "last_update": "2027-01-02T00:20:18+00:00",
+      "event": "Missile interceptors launched over Jerusalem: journalists",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "interceptors",
+        "jerusalem",
+        "journalists",
+        "launched",
+        "missile",
+        "over"
+      ],
+      "source_excerpt": "Missile interceptors launched over Jerusalem: journalists Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGxJSlJTRmoyNDhRSDMxeVFjMXh6TFhDckpGQ1UtQ3BrN25sTS1EVVhTQk5FTGJsbzFNWUJYX0lkVmExVk5mNjBIU1hSWEpLcHV2STB4UzhrU1NKcVdhU2xrWW1SYk5XbkFXUUpCemhiSk5DNFlacTJlcUhyMGpySWw2WFZoMVZuY0NPdkQ2SWJjejJ5?oc=5",
+          "published_at": "2027-01-02T00:20:18+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGxJSlJTRmoyNDhRSDMxeVFjMXh6TFhDckpGQ1UtQ3BrN25sTS1EVVhTQk5FTGJsbzFNWUJYX0lkVmExVk5mNjBIU1hSWEpLcHV2STB4UzhrU1NKcVdhU2xrWW1SYk5XbkFXUUpCemhiSk5DNFlacTJlcUhyMGpySWw2WFZoMVZuY0NPdkQ2SWJjejJ5?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e4b865cef814676373950ba6",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:32:52+00:00",
+      "last_update": "2027-01-02T00:32:52+00:00",
+      "event": "UAE says detected a missile threat",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "detected",
+        "missile",
+        "says",
+        "threat",
+        "uae"
+      ],
+      "source_excerpt": "UAE says detected a missile threat Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VQjRVYTNzUU9SNlJzTU5LS0lDdW9hVGwzNW5TMi1BTDJWVG5JbnhoZWdNUGVOb1hiQkd6bUJYYkJTejJqOUNCMFBMd1BHcW81S0hMbkw5bElOcmdFY3JVMjgzM2tvYVNVQVpKY2pfcFRIMEJraDYw?oc=5",
+          "published_at": "2027-01-02T00:32:52+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VQjRVYTNzUU9SNlJzTU5LS0lDdW9hVGwzNW5TMi1BTDJWVG5JbnhoZWdNUGVOb1hiQkd6bUJYYkJTejJqOUNCMFBMd1BHcW81S0hMbkw5bElOcmdFY3JVMjgzM2tvYVNVQVpKY2pfcFRIMEJraDYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3435d48e9a32017af82fd085",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:08:58+00:00",
+      "last_update": "2027-01-02T00:08:58+00:00",
+      "event": "Early warning alert issued in Saudi Arabia's Al-Kharj",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alert",
+        "arabia",
+        "dawn",
+        "early",
+        "issued",
+        "kharj",
+        "saudi",
+        "warning"
+      ],
+      "source_excerpt": "Early warning alert issued in Saudi Arabia's Al-Kharj Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjMyUks1b0FldU9VX3lsdE84T3dqUnRsXzZDLS1sLUk2c1lrQ3JRX2xiVXFrT3ZKaTA4b1VBNFpFWDdJaVl4WVZaTU1qWlkwaFJTRUw3TTVYenpoNUNscWdadS1KTUQzdnhWLTRfR0xCT0R3a0ZMSHlJVktkb2cxQzFOSlB3cy1mbFhpeHl1RQ?oc=5",
+          "published_at": "2027-01-02T00:08:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjMyUks1b0FldU9VX3lsdE84T3dqUnRsXzZDLS1sLUk2c1lrQ3JRX2xiVXFrT3ZKaTA4b1VBNFpFWDdJaVl4WVZaTU1qWlkwaFJTRUw3TTVYenpoNUNscWdadS1KTUQzdnhWLTRfR0xCT0R3a0ZMSHlJVktkb2cxQzFOSlB3cy1mbFhpeHl1RQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56f0016e6d9fda21d7dd5714",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:00:38+00:00",
+      "last_update": "2027-01-02T00:00:38+00:00",
+      "event": "PHOTOS: Iranian missiles target Israel in response to fresh strikes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fresh",
+        "iranian",
+        "israel",
+        "missiles",
+        "photos",
+        "response",
+        "strikes",
+        "target"
+      ],
+      "source_excerpt": "PHOTOS: Iranian missiles target Israel in response to fresh strikes Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcnlhenp3akpZV3JzaGpzSFZBMkNITWJDMmEzdTBHTl9HV2NtaGkxZ3N2cTlqWWo5ZnRva0g4NE5YTzBSWTR3MXNCbzJ3SDVtMUhMemJhdlZMbVZOdXVZOEo3OFQtdTViRkdJcU9ocUFQVmJETmhqWDVxV3dDZmtrM0Y0YjNERFUtNGRiV1NZQ0Y0LVhLNms5VHFSMDJQZ3liMVE?oc=5",
+          "published_at": "2027-01-02T00:00:38+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcnlhenp3akpZV3JzaGpzSFZBMkNITWJDMmEzdTBHTl9HV2NtaGkxZ3N2cTlqWWo5ZnRva0g4NE5YTzBSWTR3MXNCbzJ3SDVtMUhMemJhdlZMbVZOdXVZOEo3OFQtdTViRkdJcU9ocUFQVmJETmhqWDVxV3dDZmtrM0Y0YjNERFUtNGRiV1NZQ0Y0LVhLNms5VHFSMDJQZ3liMVE?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5a8740607e7ba1afdc1e3a40",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:24:24+00:00",
+      "last_update": "2027-01-02T00:24:24+00:00",
+      "event": "US nationals told not to travel to the UAE",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "nationals",
+        "not",
+        "the",
+        "told",
+        "travel",
+        "uae"
+      ],
+      "source_excerpt": "US nationals told not to travel to the UAE Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkczUHpaeE9iQWZGempDei1LY2IwbWNQZE5Bb0JzUTA0YjR0V2xHbWtFMEltcVZxN0pVSnpQLW1oMDVpS2Z6SHRBZGZJdC1TdjZaQ0Y4cGl5MldXbHFHeWFnd2hiZDU4LUpvWkthX3pJbUlOMnRNX1ZPUzRGTDhBRVlR?oc=5",
+          "published_at": "2027-01-02T00:24:24+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkczUHpaeE9iQWZGempDei1LY2IwbWNQZE5Bb0JzUTA0YjR0V2xHbWtFMEltcVZxN0pVSnpQLW1oMDVpS2Z6SHRBZGZJdC1TdjZaQ0Y4cGl5MldXbHFHeWFnd2hiZDU4LUpvWkthX3pJbUlOMnRNX1ZPUzRGTDhBRVlR?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f832aae200c6d893f7a7eefd",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:15:15+00:00",
+      "last_update": "2027-01-02T00:15:15+00:00",
+      "event": "Saudi Arabia calls for end to escalation, return to mediation process",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "calls",
+        "dawn",
+        "end",
+        "escalation",
+        "for",
+        "mediation",
+        "process",
+        "return",
+        "saudi"
+      ],
+      "source_excerpt": "Saudi Arabia calls for end to escalation, return to mediation process Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVldNX3p3bjJlRjFkVEdDMkRvYTJIc2VmMzVaQ1ZlWmFXMG90M1BQSjdvc2xFcHR6ZXAyWldmaENGeTdZdzRKVXFUNHkyU3ZLUjloVEJoRmxnaUxieTVwc3NKQ0JUNi1IMGkxMjdFWHJKWW5jZm81YTdHN3ZCc0dKUEhVTUw4MkVTd2tkZUc1SklqRXc1NEVvdF9KZDZPamxnbEhsMg?oc=5",
+          "published_at": "2027-01-02T00:15:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVldNX3p3bjJlRjFkVEdDMkRvYTJIc2VmMzVaQ1ZlWmFXMG90M1BQSjdvc2xFcHR6ZXAyWldmaENGeTdZdzRKVXFUNHkyU3ZLUjloVEJoRmxnaUxieTVwc3NKQ0JUNi1IMGkxMjdFWHJKWW5jZm81YTdHN3ZCc0dKUEhVTUw4MkVTd2tkZUc1SklqRXc1NEVvdF9KZDZPamxnbEhsMg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9d21d257270965f647aab687",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:05:22+00:00",
+      "last_update": "2027-01-02T00:05:22+00:00",
+      "event": "Iranian military says 'forceful response' to US-Israeli strikes under way",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "forceful",
+        "iranian",
+        "israeli",
+        "military",
+        "response",
+        "says",
+        "strikes",
+        "under",
+        "way"
+      ],
+      "source_excerpt": "Iranian military says 'forceful response' to US-Israeli strikes under way Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnE4OUw4XzlOWkJnaU5NdC1OLTNVMUJCUkxHcnN3OHFxWi1vN1BKQVUwT2hlRGNQR0NwMktCbEswMlhtRVk0VWVxRUl5RkJNakVLZkk1WkhrMTZJSVRoR29VS0lNOU5ZNXZCNEYzUUxnX3hsSmJxS0NsaEZOa29YaHA1ajctVnBXa1dKeHg5MnRlQnBLVnFJU0tWWm1kcUczT0ZaRGxUWDk?oc=5",
+          "published_at": "2027-01-02T00:05:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnE4OUw4XzlOWkJnaU5NdC1OLTNVMUJCUkxHcnN3OHFxWi1vN1BKQVUwT2hlRGNQR0NwMktCbEswMlhtRVk0VWVxRUl5RkJNakVLZkk1WkhrMTZJSVRoR29VS0lNOU5ZNXZCNEYzUUxnX3hsSmJxS0NsaEZOa29YaHA1ajctVnBXa1dKeHg5MnRlQnBLVnFJU0tWWm1kcUczT0ZaRGxUWDk?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a9dd6c213fc9fa1ac576e993",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:18:51+00:00",
+      "last_update": "2027-01-02T00:18:51+00:00",
+      "event": "White House official reveals alleged Iranian plot to assassinate US officials",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "alleged",
+        "assassinate",
+        "dawn",
+        "house",
+        "iranian",
+        "official",
+        "officials",
+        "plot",
+        "reveals",
+        "white"
+      ],
+      "source_excerpt": "White House official reveals alleged Iranian plot to assassinate US officials Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5",
+          "published_at": "2027-01-02T00:18:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "99b3f3bf11157682d02ec2a9",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-02T00:37:11+00:00",
+      "last_update": "2027-01-02T00:37:11+00:00",
+      "event": "UK advises against travel to Middle Eastern countries",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advises",
+        "against",
+        "countries",
+        "dawn",
+        "eastern",
+        "middle",
+        "travel"
+      ],
+      "source_excerpt": "UK advises against travel to Middle Eastern countries Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFRmQ0NJa0tZU1VNNUJxcEhMOFM2Vi1KOTJoUU1sNFFxcFNjZnFsQWdIX0o4MHltQTJ1N1FJUUJvdVhqSEhDdVoxMDIzb1pOdENqaEtlSjJIUHd3V0RkU2EyNE9LZHdVVk01SEVxemozMnpkMmFOc0tWSVNRdjlITFdYMXUzSlJ1OGdiTUZBSG8?oc=5",
+          "published_at": "2027-01-02T00:37:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFRmQ0NJa0tZU1VNNUJxcEhMOFM2Vi1KOTJoUU1sNFFxcFNjZnFsQWdIX0o4MHltQTJ1N1FJUUJvdVhqSEhDdVoxMDIzb1pOdENqaEtlSjJIUHd3V0RkU2EyNE9LZHdVVk01SEVxemozMnpkMmFOc0tWSVNRdjlITFdYMXUzSlJ1OGdiTUZBSG8?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ebf467e2125d66f7ecbc4aa6",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:35:07+00:00",
+      "last_update": "2027-01-01T23:35:07+00:00",
+      "event": "Chase Chrisley shares strange details about night spent partying with Diddy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "chase",
+        "chrisley",
+        "details",
+        "diddy",
+        "international",
+        "news",
+        "night",
+        "partying",
+        "shares",
+        "spent",
+        "strange",
+        "the",
+        "with"
+      ],
+      "source_excerpt": "Chase Chrisley shares strange details about night spent partying with Diddy The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXhGNW9UWlR1T1ltX2tTRGpKSDJNQUNVRHhCeUEtMkp6WEp0VkFEbHhHMDZMeUVWcTlLM1hKd1pvLUEtYmswbkkxNFdqT3lpaEx3SlVrZnl2S0M5S1JSSkZkR3pyYThfWXNHdE9Ndy0zSnAzSjF5Wm5IM1RUcUE0Z2NTMWhRa1p5a09maW5yX0JEaUtzcFNyZHdCN0dFNTgxSFpQR1VZQU9SQlJHMDdlTFZkbXjSAbQBQVVfeXFMTTF4RjVvVFpUdU9ZbV9rU0RqSkgyTUFDVUR4QnlBLTJKelhKdFZBRGx4RzA2THlFVnE5SzNYSndaby1BLWJrMG5JMTRXak95aWhMd0pVa2Z5dktDOUtSUkpGZEd6cmE4X1lzR3RPTXctM0pwM0oxeVpuSDNUVHFBNGdjUzFoUWtaeWtPZmlucl9CRGlLc3BTcmR3QjdHRTU4MUhaUEdVWUFPUkJSRzA3ZUxWZG14?oc=5",
+          "published_at": "2027-01-01T23:35:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXhGNW9UWlR1T1ltX2tTRGpKSDJNQUNVRHhCeUEtMkp6WEp0VkFEbHhHMDZMeUVWcTlLM1hKd1pvLUEtYmswbkkxNFdqT3lpaEx3SlVrZnl2S0M5S1JSSkZkR3pyYThfWXNHdE9Ndy0zSnAzSjF5Wm5IM1RUcUE0Z2NTMWhRa1p5a09maW5yX0JEaUtzcFNyZHdCN0dFNTgxSFpQR1VZQU9SQlJHMDdlTFZkbXjSAbQBQVVfeXFMTTF4RjVvVFpUdU9ZbV9rU0RqSkgyTUFDVUR4QnlBLTJKelhKdFZBRGx4RzA2THlFVnE5SzNYSndaby1BLWJrMG5JMTRXak95aWhMd0pVa2Z5dktDOUtSUkpGZEd6cmE4X1lzR3RPTXctM0pwM0oxeVpuSDNUVHFBNGdjUzFoUWtaeWtPZmlucl9CRGlLc3BTcmR3QjdHRTU4MUhaUEdVWUFPUkJSRzA3ZUxWZG14?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "145f5c13478848543aa529a2",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:28:55+00:00",
+      "last_update": "2027-01-01T23:28:55+00:00",
+      "event": "Trump confirms US strikes on Iranian energy infrastructure",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "confirms",
+        "dawn",
+        "energy",
+        "infrastructure",
+        "iranian",
+        "strikes",
+        "trump"
+      ],
+      "source_excerpt": "Trump confirms US strikes on Iranian energy infrastructure Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2N6bWw5Z2RRU0prbUc3dTZaTXExZVk0aGJ2ckVPbUpiY0RqUFNJZVJRaUxxSnlOaXhEWjVTQWZ1UW5HME1xMndraVJlRkRLYUQxaW5vbExxenZtZTJldVU2QVBhTEZQRnh5YmJBalU0dDJKTXZadHZGZ2pvaEEwalkzTjJ5UDljYnpxNWsyVzQ1SGZaRUdv?oc=5",
+          "published_at": "2027-01-01T23:28:55+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2N6bWw5Z2RRU0prbUc3dTZaTXExZVk0aGJ2ckVPbUpiY0RqUFNJZVJRaUxxSnlOaXhEWjVTQWZ1UW5HME1xMndraVJlRkRLYUQxaW5vbExxenZtZTJldVU2QVBhTEZQRnh5YmJBalU0dDJKTXZadHZGZ2pvaEEwalkzTjJ5UDljYnpxNWsyVzQ1SGZaRUdv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "dada93b8864cb747097d5c68",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:23:56+00:00",
+      "last_update": "2027-01-01T23:23:56+00:00",
+      "event": "Zendaya explains why she wants to go into hiding after busy year",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "busy",
+        "explains",
+        "hiding",
+        "international",
+        "into",
+        "news",
+        "she",
+        "the",
+        "wants",
+        "why",
+        "year",
+        "zendaya"
+      ],
+      "source_excerpt": "Zendaya explains why she wants to go into hiding after busy year The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckwyUHJuNkQzVjE5a3VjN20yZEpoaDRhZ0M2Y3JmTVQxVlZHZVQteF9ZcFNnbUtrRVZDa09vLXI0YlRITktsMHpVdHdzX0Vkc2ZUVXM4QzlFaDFtVVl5Nkl2VGVxZlh1bnl6cXRRbTdZaXA0MWxSYTV2c2t0WXhTWDIwOFUzRTcwQ0QwMUU5LUp5TUhiQ2pGbnZ1RndDRW5SOGxzVm530gGmAUFVX3lxTFByTDJQcm42RDNWMTlrdWM3bTJkSmhoNGFnQzZjcmZNVDFWVkdlVC14X1lwU2dtS2tFVkNrT28tcjRiVEhOS2wwelV0d3NfRWRzZlRVczhDOUVoMW1VWXk2SXZUZXFmWHVueXpxdFFtN1lpcDQxbFJhNXZza3RZeFNYMjA4VTNFNzBDRDAxRTktSnlNSGJDakZudnVGd0NFblI4bHNWbnc?oc=5",
+          "published_at": "2027-01-01T23:23:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The News International",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckwyUHJuNkQzVjE5a3VjN20yZEpoaDRhZ0M2Y3JmTVQxVlZHZVQteF9ZcFNnbUtrRVZDa09vLXI0YlRITktsMHpVdHdzX0Vkc2ZUVXM4QzlFaDFtVVl5Nkl2VGVxZlh1bnl6cXRRbTdZaXA0MWxSYTV2c2t0WXhTWDIwOFUzRTcwQ0QwMUU5LUp5TUhiQ2pGbnZ1RndDRW5SOGxzVm530gGmAUFVX3lxTFByTDJQcm42RDNWMTlrdWM3bTJkSmhoNGFnQzZjcmZNVDFWVkdlVC14X1lwU2dtS2tFVkNrT28tcjRiVEhOS2wwelV0d3NfRWRzZlRVczhDOUVoMW1VWXk2SXZUZXFmWHVueXpxdFFtN1lpcDQxbFJhNXZza3RZeFNYMjA4VTNFNzBDRDAxRTktSnlNSGJDakZudnVGd0NFblI4bHNWbnc?oc=5",
+        "publisher_url": "https://www.thenews.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "518912f663bbd50201ed7704",
+      "remembered_at": "2027-01-02T01:58:42.683940+00:00",
+      "event_date": "2027-01-01T23:23:32+00:00",
+      "last_update": "2027-01-01T23:23:32+00:00",
+      "event": "Explosions reported in multiple Iranian cities",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cities",
+        "dawn",
+        "explosions",
+        "iranian",
+        "multiple",
+        "reported"
+      ],
+      "source_excerpt": "Explosions reported in multiple Iranian cities Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUdodE04cTVIeEFfaTVweGp1V1J6Z1JlUUxaOGMtMUlGWnY1R0lPZWplRi1fZGZnM3BNcE53NnZqeFZQWjBBbEw0djVEcHp5c1hJOXFtTGw2dkIxYzhYaFdQZ0lfLXhHZHNCUjc4clZIbVdOcWJUQVRVMC1fQlZIRGQ2R3R3eHM?oc=5",
+          "published_at": "2027-01-01T23:23:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUdodE04cTVIeEFfaTVweGp1V1J6Z1JlUUxaOGMtMUlGWnY1R0lPZWplRi1fZGZnM3BNcE53NnZqeFZQWjBBbEw0djVEcHp5c1hJOXFtTGw2dkIxYzhYaFdQZ0lfLXhHZHNCUjc4clZIbVdOcWJUQVRVMC1fQlZIRGQ2R3R3eHM?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2027-01-01T21:11:40.271150+00:00"
+  "updated_at": "2027-01-02T01:58:42.683940+00:00"
 }

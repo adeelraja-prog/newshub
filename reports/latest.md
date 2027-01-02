@@ -1,15 +1,14 @@
-# News Hub report - Sat 02 Jan, 02:11 AM PKT
+# News Hub report - Sat 02 Jan, 06:58 AM PKT
 
 ## Collection
-- New items this run: 96 | items in rolling pool: 128
-- Unique story clusters: 116 (duplicates merged: 12)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
-- Items per outlet: Geo News 21, ARY News 10, Al Jazeera 9, Pakistan Today 7, The Express Tribune 6, BBC World 4, The Guardian 4, Anadolu Ajansı 4, samaa tv 3, The News International 3, The Verge 2, TechJuice 2
+- New items this run: 115 | items in rolling pool: 211
+- Unique story clusters: 152 (duplicates merged: 59)
+- Clusters dropped as already published/queued: 6; unchanged since last analysis: 1
+- Items per outlet: Dawn 27, Al Jazeera 14, Reuters 6, The Guardian 4, ClashReport 4, ProPakistani 3, The Times of Israel 3, The News International 2, Geo News 2, DW.com 2, Ynetnews 2, AP News 2
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
-- Adeel Raja: DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT”! | https://www.youtube.com/watch?v=f6qkoKNBJsg
+- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -34,154 +33,154 @@
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### US States Declare Cyber Emergencies as AI Attacks Surge  [NORMAL]
-- Poster: امریکہ میں مصنوعی ذہانت کے حملوں کے بعد کئی ریاستوں میں ایمرجنسی نافذ / US States Declare Emergencies Over AI Cyberattacks | category politics
-- Alternative headline: Virginia and Other US States Declare Emergencies Over AI Cyberattacks
+### White House official reveals alleged Iranian plot to assassinate US officials  [NORMAL]
+- Poster: وائٹ ہاؤس نے امریکی حکام کے خلاف ایرانی سازش کا پردہ فاش کردیا / White House reveals alleged Iranian plot | category us_politics
+- Alternative headline: US reveals alleged Iranian assassination plot targeting American officials
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge
-- Supporting coverage: Geo News
-- Keywords: cyber emergency, AI attacks, Virginia, Maryland, cybersecurity, US states | hashtags: #CyberSecurity #AIAttacks #Virginia #Emergency #USNews
-- Scheduled: Sat 02 Jan, 02:11 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5
+- Supporting coverage: Dawn
+- Keywords: Iranian plot, White House, assassination plot, US officials, Dawn news | hashtags: #WhiteHouse #Iran #US #DawnNews
+- Scheduled: Sat 02 Jan, 06:58 AM PKT
 - Caption:
 ```
-At least five US states have declared states of emergency following a surge in AI-powered cyberattacks disrupting essential public services.
+A White House official has revealed details regarding an alleged Iranian plot targeting US officials, according to Dawn.
 
-A growing wave of AI-fuelled cyberattacks has pushed at least five US states, including Virginia and Maryland, to declare states of emergency. Governors warned of an escalating digital crisis after critical infrastructure and state portals were targeted, prompting rapid resource deployment and security measures.
+A White House official has revealed an alleged Iranian plot aimed at assassinating US officials. The report, first published by Dawn, highlights growing tensions and security concerns surrounding threats directed at American leadership.
 
-مصنوعی ذہانت پر مبنی سائبر حملوں کی لہر کے بعد امریکہ کی کم از کم پانچ ریاستوں نے ایمرجنسی نافذ کر دی ہے۔ گورنرز نے اہم سرکاری پورٹلز اور خدمات کو نشانہ بنائے جانے کے بعد ڈیجیٹل بحران میں اضافے سے خبردار کیا ہے۔
+وائٹ ہاؤس کے ایک عہدیدار نے امریکی حکام کو نشانہ بنانے کی مبینہ ایرانی سازش کا انکشاف کیا ہے۔ ڈان کی طرف سے شائع ہونے والی اس رپورٹ میں امریکی قیادت کو درپیش خطرات اور بڑھتے ہوئے سکیورٹی خدشات کو اجاگر کیا گیا ہے۔
 
-First reported by Geo News
+First reported by Dawn
 
-#CyberSecurity #AIAttacks #Virginia #Emergency #USNews
+#WhiteHouse #Iran #US #DawnNews
 ```
 
-### Pakistan Exports Surge 26pc to Reach $2.9bn in December  [NORMAL]
-- Poster: دسمبر میں پاکستان کی برآمدات 26 فیصد اضافے سے 2.9 ارب ڈالر ہو گئیں / Pakistan Exports Rise 26pc to $2.9bn in December | category economy
-- Alternative headline: December Exports Jump 26 Percent to Hit $2.9 Billion
+### US and Israel launch fresh military strikes against Iran, explosions rock cities  [NORMAL]
+- Poster: امریکہ اور اسرائیل کے ایران پر نئے حملے، مختلف شہروں میں دھماکے / US and Israel launch fresh strikes on Iran | category other
+- Alternative headline: Fresh US and Israeli strikes hit Iran as regional tensions escalate sharply
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGFaOWFHdGpEMkhQSFdnVW5Hb09Eam81QlBpMk1FZlFMdUpWdWdYSzdsbm1UTGFKZVhCbVR4TmxtRk9Tbm03X3BIV0N1NWpNZVlaazdpMWl0NkRGVUM4dVpJMFpxRURRSG5DUlUzVS00WmlfZ1lkUGZBLTF3NnpDb1pTaTQ0SHFWWEJ3SUtYaGdJaE5rQTItVy1XeWFqeVZvOEE?oc=5
-- Supporting coverage: samaa tv
-- Keywords: Pakistan exports, exports rise, December exports, economy, trade figures, Pakistan trade | hashtags: #PakistanExports #Economy #Trade #Business #Pakistan
-- Scheduled: Sat 02 Jan, 02:21 AM PKT
+- Original source: published_report - Geo News https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Geo News https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad
+- Supporting coverage: Anadolu Ajansı, Anadolu Ajansı, CNBC, CNA, Reuters, Geo News
+- Keywords: US-Israel strikes, Iran, Donald Trump, Mojtaba Khamenei, military assault, Tehran | hashtags: #US #Israel #Iran #MiddleEast #BreakingNews
+- Scheduled: Sat 02 Jan, 07:08 AM PKT
 - Caption:
 ```
-Pakistan's exports witnessed a significant 26 percent increase, reaching $2.9 billion in December.
+US President Donald Trump confirmed American forces launched fresh attacks on Iran alongside Israel as explosions rocked several Iranian cities.
 
-Pakistan’s exports recorded a notable growth of 26 percent, touching $2.9 billion during the month of December. The latest trade figures highlight a positive trajectory for the country's export sector amidst ongoing economic adjustments.
+US President Donald Trump confirmed that American forces, alongside Israel, launched fresh attacks on Iran using missiles, aircraft, and drones. Explosions rocked several Iranian cities, including Mashhad where an alleged strike targeted Supreme Leader Mojtaba Khamenei, triggering widespread regional security concerns and flight suspensions.
 
-دسمبر کے مہینے میں پاکستان کی برآمدات میں 26 فیصد نمایاں اضافہ ریکارڈ کیا گیا، جو بڑھ کر 2.9 ارب ڈالر تک پہنچ گئیں۔ یہ اعداد و شمار ملکی برآمدی شعبے کے لیے مثبت رجحان کو ظاہر کرتے ہیں۔
+امریکی صدر ڈونلڈ ٹرمپ نے تصدیق کی ہے کہ امریکی افواج نے اسرائیل کے ساتھ مل کر ایران پر نئے حملے کیے ہیں۔ میزائلوں اور طیاروں کے ذریعے کیے گئے ان حملوں سے ایرانی شہر لرز اٹھے، اور تفتان و مشہد میں دھماکوں کی آوازیں سنی گئیں جبکہ سکیورٹی کے پیش نظر پروازیں معطل کر دی گئی ہیں۔
 
-First reported by samaa tv
+First reported by Geo News; also reported by Anadolu Ajansı, CNBC, CNA, Reuters, and The Guardian
 
-#PakistanExports #Economy #Trade #Business #Pakistan
+#US #Israel #Iran #MiddleEast #BreakingNews
 ```
 
-### Tom Holland and Zendaya Wedding Topped 2026, Says Dominic Holland  [NORMAL]
-- Poster: ٹام ہالینڈ اور زندایا کی شادی 2026 کا سب سے بڑا واقعہ رہی، ڈومینک ہالینڈ / Tom Holland and Zendaya Wedding Topped 2026 | category other
-- Alternative headline: Dominic Holland Reveals Tom and Zendaya's Wedding Was 2026's Top Event
+### New US Senator El-Sayed says the ongoing Iran war must end immediately  [NORMAL]
+- Poster: نئے امریکی سینیٹر السید نے ایران کے ساتھ جنگ فوری ختم کرنے کا مطالبہ کر دیا / New US Senator says Iran war must end | category other
+- Alternative headline: US Senate leaders demand immediate end to the disastrous war with Iran
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - The News International https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: The News International https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFlUVmI5aEMxdHVwMVR3QmdodXFhQUZUcXNxWmhNc2J0aElRWldEeWc4d19yRG91eVFRZ2xTS0pfVXc4TFFWVU1EWWtYMXN1RDNyal9ySEZjUnVWOTltTTlHYVplR1dQVXJCY2VFd1VTZnBLMFhiVTViQ250VG9yZnlWa1ZUM0pvcTRwRVJwVlU2QVgwTkpNWWVHRURYeXp0UW5EYXNOc0U1SXE2VVJ2RUxCZ1FCMU3SAbcBQVVfeXFMUDRZVFZiOWhDMXR1cDFUd0JnaHVxYUFGVHFzcVpoTXNidGhJUVpXRHlnOHdfckRvdXlRUWdsU0tKX1V3OExRVlVNRFlrWDFzdUQzcmpfckhGY1J1Vjk5bU05R2FaZUdXUFVyQmNlRXdVU2ZwSzBYYlU1YkNudFRvcmZ5VmtWVDNKb3E0cEVScFZVNkFYME5KTVllR0VEWHl6dFFuRGFzTnNFNUlxNlVSdkVMQmdRQjFN?oc=5
-- Supporting coverage: The News International
-- Keywords: Tom Holland, Zendaya, wedding, Dominic Holland, 2026 highlights, celebrity news | hashtags: #TomHolland #Zendaya #CelebrityNews #Wedding #2026
-- Scheduled: Sat 02 Jan, 02:31 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5
+- Supporting coverage: Dawn, ClashReport, Dawn
+- Keywords: Iran war, Senator El-Sayed, US Senate, Dawn, end war | hashtags: #US #IranWar #Senate #DawnNews
+- Scheduled: Sat 02 Jan, 07:18 AM PKT
 - Caption:
 ```
-Dominic Holland has revealed that the wedding of Tom Holland and Zendaya was the standout highlight of 2026.
+New US Senator El-Sayed has joined calls stating that the ongoing war with Iran must end immediately, according to Dawn.
 
-Dominic Holland has shared insights reflecting on the past year, stating that the wedding of Tom Holland and Zendaya surpassed everything else that took place throughout 2026, capturing massive public attention.
+New US Senator El-Sayed has stated that the ongoing war with Iran must end immediately. First reported by Dawn, the statement aligns with growing domestic political pressure in the United States from lawmakers demanding a halt to the military conflict.
 
-ڈومینک ہالینڈ نے انکشاف کیا ہے کہ ٹام ہالینڈ اور زندایا کی شادی سال 2026 کا سب سے نمایاں اور اہم ترین واقعہ رہی جس نے سب کی توجہ حاصل کی۔
+نئے امریکی سینیٹر السید نے کہا ہے کہ ایران کے ساتھ جاری جنگ کو فوری طور پر ختم ہونا چاہیے۔ ڈان کی رپورٹ کے مطابق یہ بیان امریکی سیاست میں بڑھتے ہوئے اس دباؤ کا حصہ ہے جس میں قانون ساز فوجی تنازعے کے خاتمے کا مطالبہ کر رہے ہیں۔
 
-First reported by The News International
+First reported by Dawn
 
-#TomHolland #Zendaya #CelebrityNews #Wedding #2026
+#US #IranWar #Senate #DawnNews
 ```
 
-### Declan Holmes Shares Emotional New Year Message After Father Eamonn's Death  [NORMAL]
-- Poster: والد کے انتقال کے بعد ڈیکلن ہالینڈ کا جذباتی نیا سال کا پیغام / Declan Holmes Shares Emotional New Year Message | category other
-- Alternative headline: Eamonn Holmes's Son Reflects on Toughest Year Following Father's Passing
+### Explosions heard in Tel Aviv and air raid sirens activated in Jerusalem  [NORMAL]
+- Poster: تل ابیب میں دھماکے، یروشلم میں ائیر ریڈ سائرن بج اٹھے / Explosions in Tel Aviv, sirens in Jerusalem | category other
+- Alternative headline: Sirens sound in Jerusalem as explosions ring out across Tel Aviv
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697354-eamonn-holmess-son-declan | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697354-eamonn-holmess-son-declan
-- Supporting coverage: Geo News
-- Keywords: Declan Holmes, Eamonn Holmes, New Year message, family loss, tribute, 2027 | hashtags: #EamonnHolmes #DeclanHolmes #NewYear #Family #Geonews
-- Scheduled: Sat 02 Jan, 02:41 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5
+- Supporting coverage: Dawn, Al Jazeera, Al Jazeera
+- Keywords: Tel Aviv explosions, Jerusalem, sirens, Al Jazeera, Dawn | hashtags: #TelAviv #Jerusalem #Israel #BreakingNews
+- Scheduled: Sat 02 Jan, 07:28 AM PKT
 - Caption:
 ```
-Declan Holmes has opened up in an emotional New Year reflection following the death of his veteran presenter father, Eamonn Holmes.
+Explosions have been heard in Tel Aviv while emergency sirens were activated in Jerusalem amid escalating regional conflict.
 
-Declan Holmes reflected on 2026 as the toughest year of his life following the death of his father, veteran presenter Eamonn Holmes, who passed away in December. Despite the devastating loss, Declan shared moments of gratitude as he welcomed 2027.
+Explosions were reported in Tel Aviv and emergency sirens were activated in Jerusalem. First reported by Dawn and Al Jazeera, the incident unfolds as regional tensions spike following renewed military exchanges between Israel and Iran.
 
-ڈیکلن ہالینڈ نے اپنے والد اور معروف پیش کار ایمون ہالینڈ کے دسمبر میں انتقال کے بعد سال 2026 کو اپنی زندگی کا سب سے مشکل ترین سال قرار دیا ہے۔
+تل ابیب میں دھماکوں کی آوازیں سنی گئی ہیں جبکہ کشیدہ صورتحال کے دوران یروشلم میں ہنگامی سائرن بجا دیے گئے۔ ڈان اور الجزیرہ کی رپورٹ کے مطابق یہ واقعات اسرائیل اور ایران کے درمیان بڑھتی ہوئی کشیدگی کا حصہ ہیں۔
 
-First reported by Geo News
+First reported by Dawn; also reported by Al Jazeera
 
-#EamonnHolmes #DeclanHolmes #NewYear #Family #Geonews
+#TelAviv #Jerusalem #Israel #BreakingNews
 ```
 
-### Millie Bobby Brown Welcomes 2027 With Rare Family Photo  [NORMAL]
-- Poster: ملی بوبی بران نے خاندان کی نایاب تصویر کے ساتھ نئے سال کا استقبال کیا / Millie Bobby Brown Welcomes 2027 With Family Photo | category other
-- Alternative headline: Millie Bobby Brown Shares Special Family Snapshot to Celebrate New Year
+### Explosions heard in Dubai as residents receive urgent missile alerts  [NORMAL]
+- Poster: دبئی میں دھماکوں کی آوازیں، شہریوں کو میزائل الرٹس موصول / Explosions in Dubai, missile alerts issued | category other
+- Alternative headline: Residents receive missile alerts as explosions echo across Dubai
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JaNlRFQU9veHQ5SEpYMElRNHFwZ2RzMnFPWEVIa25DTnJZT3ByMlVQaTFrUjA4Um1FaFNRd0Z5VHRHVko4bnE3Qnh1U2hSZGxPWWF2X1RxZTMtT01RZGxLQm9ITi02TWVPb0g4eWpxVjltaVBGamZhTjJYY3Vxd05rLU9DaHc3U0h1cXZR?oc=5
-- Supporting coverage: ARYnews.tv, ARY News
-- Keywords: Millie Bobby Brown, family photo, 2027 celebration, actress, New Year, ARY News | hashtags: #MillieBobbyBrown #2027 #FamilyPhoto #Celebrity #ARYNews
-- Scheduled: Sat 02 Jan, 02:51 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5
+- Supporting coverage: Dawn
+- Keywords: Dubai explosions, missile alerts, Dawn, Dubai residents, Gulf security | hashtags: #Dubai #MissileAlert #UAE #DawnNews
+- Scheduled: Sat 02 Jan, 07:38 AM PKT
 - Caption:
 ```
-Millie Bobby Brown marked the arrival of 2027 by sharing a rare and heartwarming photo featuring her family.
+Explosions were heard in Dubai while residents received urgent missile alerts, according to a report by Dawn.
 
-Actress Millie Bobby Brown celebrated the start of 2027 by posting a rare family photograph, offering fans a sweet glimpse into her personal life as she welcomed the New Year.
+Explosions were reported in Dubai as local residents received urgent missile alerts on their devices. First reported by Dawn, the development highlights the widening spillover of regional security threats across the Gulf.
 
-اداکارہ ملی بوبی بران نے اپنے خاندان کی ایک نایاب تصویر شیئر کرتے ہوئے نئے سال 2027 کا استقبال کیا اور مداحوں کو اپنی ذاتی زندگی کی ایک جھلک دکھائی۔
+ڈان کی رپورٹ کے مطابق دبئی میں دھماکوں کی آوازیں سنی گئی ہیں جبکہ رہائشیوں کو ہنگامی میزائل الرٹس موصول ہوئے ہیں۔ اس صورتحال سے خلیجی خطے میں سکیورٹی خدشات کے مزید پھیلنے کا عندیہ ملتا ہے۔
 
-First reported by ARYnews.tv
+First reported by Dawn
 
-#MillieBobbyBrown #2027 #FamilyPhoto #Celebrity #ARYNews
+#Dubai #MissileAlert #UAE #DawnNews
 ```
 
-### Sweden Offers 'High Talent Visa' to Pakistani MPhil and PhD Holders  [NORMAL]
-- Poster: سویڈن کی پاکستانی پروفیشنلز کے لیے 'ہائی ٹیلنٹ ویزا' کی پیشکش / Sweden Offers High Talent Visa to Pakistanis | category other
-- Alternative headline: Pakistani Professionals Eligible for Sweden's New High Talent Visa
+### Iran vows 'swift, resolute and decisive' response to US-Israeli strikes  [NORMAL]
+- Poster: امریکہ اور اسرائیل کے حملوں پر فوری اور فیصلہ کن جواب دیں گے: ایران / Iran vows decisive response to strikes | category other
+- Alternative headline: Tehran promises fierce and decisive retaliation against joint US-Israeli attacks
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - ARY News https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARY News https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals
-- Supporting coverage: ARY News
-- Keywords: High Talent Visa, Sweden visa, Pakistani professionals, MPhil PhD holders, employment, BEOE | hashtags: #SwedenVisa #PakistaniProfessionals #HighTalentVisa #Employment #ARYNews
-- Scheduled: Sat 02 Jan, 03:01 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5
+- Supporting coverage: Dawn
+- Keywords: Iran response, US-Israeli strikes, Tehran, Dawn, military retaliation | hashtags: #Iran #US #Israel #DawnNews
+- Scheduled: Sat 02 Jan, 07:48 AM PKT
 - Caption:
 ```
-Sweden has introduced a 'High Talent Visa' allowing Pakistani MPhil and PhD holders to explore employment opportunities.
+Iran has vowed a swift, resolute, and decisive response following the recent military strikes launched by the US and Israel.
 
-Sweden is offering a residence permit through its 'High Talent Visa' to MPhil and PhD holders, including Pakistani nationals, to explore employment or business opportunities. Applicants do not necessarily need Swedish language proficiency and can apply online.
+Iran has officially vowed a 'swift, resolute and decisive' response to the latest military strikes conducted by US and Israeli forces. Reported by Dawn, the warning signals further escalation and potential retaliation in the unfolding conflict.
 
-سویڈن نے پاکستانی ایم فل اور پی ایچ ڈی ڈگری ہولڈرز کے لیے 'ہائی ٹیلنٹ ویزا' متعارف کرایا ہے جس کے ذریعے وہ روزگار یا کاروبار کے مواقع تلاش کرنے کے لیے سویڈن کا سفر کر سکتے ہیں۔
+امریکہ اور اسرائیل کی طرف سے کیے گئے حالیہ فوجی حملوں کے بعد ایران نے 'فوری، مضبوط اور فیصلہ کن' جواب دینے کا عزم ظاہر کیا ہے۔ ڈان کی رپورٹ کے مطابق اس انتباہ سے تنازع کے مزید پھیلنے اور ممکنہ جوابی کارروائی کے خدشات بڑھ گئے ہیں۔
 
-First reported by ARY News
+First reported by Dawn
 
-#SwedenVisa #PakistaniProfessionals #HighTalentVisa #Employment #ARYNews
+#Iran #US #Israel #DawnNews
 ```
 
-- Indian outlets blocked this run: 1 items
+- Indian outlets blocked this run: 5 items
 
 ## Today
-- News posts published today: 1 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -371,23 +370,28 @@ First reported by ARY News
 - [published] normal | 22 Terrorists Killed and 5 Soldiers Martyred in Massive KP Operations, | Thu 31 Dec, 04:26 PM PKT
 - [published] normal | PM Shehbaz has devised formula for new provinces debate, says Sanaulla | Thu 31 Dec, 11:56 PM PKT
 - [published] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
-- [queued] promo | [YouTube] 2026: THE YEAR I SAW DEATH UP CLOSE | SHEHBAZ SHARIF’S WARNI | Fri 01 Jan, 04:59 AM PKT
 - [published] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
 - [queued] promo | [YouTube] MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FR | Fri 01 Jan, 06:59 PM PKT
 - [published] normal | Govt extends petrol pricing arrangement to Jan 7, refineries' burden c | Fri 01 Jan, 06:59 PM PKT
 - [queued] promo | [YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT | Sat 02 Jan, 02:11 AM PKT
 - [published] normal | US States Declare Cyber Emergencies as AI Attacks Surge | Sat 02 Jan, 02:11 AM PKT
-- [queued] normal | Pakistan Exports Surge 26pc to Reach $2.9bn in December | Sat 02 Jan, 02:21 AM PKT
+- [published] normal | Pakistan Exports Surge 26pc to Reach $2.9bn in December | Sat 02 Jan, 02:21 AM PKT
 - [queued] normal | Tom Holland and Zendaya Wedding Topped 2026, Says Dominic Holland | Sat 02 Jan, 02:31 AM PKT
 - [queued] normal | Declan Holmes Shares Emotional New Year Message After Father Eamonn's  | Sat 02 Jan, 02:41 AM PKT
 - [queued] normal | Millie Bobby Brown Welcomes 2027 With Rare Family Photo | Sat 02 Jan, 02:51 AM PKT
 - [queued] normal | Sweden Offers 'High Talent Visa' to Pakistani MPhil and PhD Holders | Sat 02 Jan, 03:01 AM PKT
+- [queued] normal | White House official reveals alleged Iranian plot to assassinate US of | Sat 02 Jan, 06:58 AM PKT
+- [queued] normal | US and Israel launch fresh military strikes against Iran, explosions r | Sat 02 Jan, 07:08 AM PKT
+- [queued] normal | New US Senator El-Sayed says the ongoing Iran war must end immediately | Sat 02 Jan, 07:18 AM PKT
+- [queued] normal | Explosions heard in Tel Aviv and air raid sirens activated in Jerusale | Sat 02 Jan, 07:28 AM PKT
+- [queued] normal | Explosions heard in Dubai as residents receive urgent missile alerts | Sat 02 Jan, 07:38 AM PKT
+- [queued] normal | Iran vows 'swift, resolute and decisive' response to US-Israeli strike | Sat 02 Jan, 07:48 AM PKT
 
 ## Publishing this run
-- Published 'US States Declare Cyber Emergencies as AI Attacks Surge'.
+- Published 'Pakistan Exports Surge 26pc to Reach $2.9bn in December'.
 
 ## Gemini usage
-- Calls: 4 | prompt tokens: 6269 | output tokens: 3949
+- Calls: 3 | prompt tokens: 8777 | output tokens: 3382
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
