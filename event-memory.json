@@ -357922,7 +357922,1629 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d3ef3c1b2ba9f3a2d1d9abd5",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T00:54:10+00:00",
+      "last_update": "2027-01-02T08:42:48+00:00",
+      "event": "US-Israel strikes on Iran expected to last several days: CNN",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "cnn",
+        "dawn",
+        "days",
+        "expected",
+        "iran",
+        "israel",
+        "last",
+        "several",
+        "strikes"
+      ],
+      "source_excerpt": "US-Israel strikes on Iran expected to last several days: CNN Dawn",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDZQTG1mVDI2QkllY2JTNG4wakVuMl9XM04tZjU3dGtZNDNjNElydkdQNE5PNU9UMGZTUUpUVlhPaXZMUm1saXVBb28wVFBDYkpmWk5YdHFoRkNRVmo4QXJ3TGN1NkZCTjZManp4TFVLcEt6aEl5a0ZXNnNLUFZGQ0MtYm1tYWtIeFZnQW05T0JMeEY4Tjh0M3BwZER5Y18weUJwcmR3QjZrck9sc1NRRHNR?oc=5",
+          "published_at": "2027-01-02T00:54:10+00:00"
+        },
+        {
+          "name": "Aviation Week",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVdwYXJjcjA2Uzlia29qLUV6Nk1CX0g2VGhfd0c0TDFCOXJjRnJCRmdObmRXelo2TVRyNjVnUlZtYVlYN1pBYmpuOHMyclg4Mk5JbDdVamlISTBxaUhRVmplWGlYSnNSZ2ZHdmZsNjdmVzVEbjBMa3Fub1hkVWpFU2tuZHFCbDAx?oc=5",
+          "published_at": "2027-01-02T01:00:04+00:00"
+        },
+        {
+          "name": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnRrT2txQnV0dUJPUW5Mb1d6eUhPNWk0b1ZUc2FONEJmTE9nVWNNbEJpeHBIWVRlekdiZTNaLUV4MjlpMVl6dUxzbmdDVHR1QjdrS042QkZtMUcxUEpNdkpGZWVvbVdMa3FnZlFuU2NQUDR6VlZBamhuUDNpRG1velZWcGlPbThtd3lacXNQUXk5Y3NKdFFjc25LaE1qMmszeVNJQmJCb0U3WmsxbGFScG5BNWFCcVRONnB3S3EyenE?oc=5",
+          "published_at": "2027-01-02T01:03:24+00:00"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLThsaTNLd0R5d1dUTXVMeUktZVlSZzJPOUFhaWFjMVNnOXJXVDh4eHJsZmJ4RDhEcWhaMFVHbXJJY19BXzFFcm9uUTF5eW1WaWY2c1o5VUhsaGQwRTlWbG5semhsSEVVeFNiQjZKSmVJcW93NEJxMHRTX3ZmUUlFdldqV1dvY25sWE9zY0RMb3d5RW1ET0paN9IBngFBVV95cUxNeVJ2YWFLYUJfWGpSX3Zyc250VGlsQzdjU251bmJKcDBZQ1pLTjZONFJWOWNjTG96ZWtCdHUyTW92OFZPemo5dWJ1VWxqYm8wamQzc2VoOWVuVFpuNTlvRmh5NVdlVHlNdzdoc1UxbUZLbndrYWZoeS0tNC1WbkQ0cmpFSmZ5bXFiYndxZE1FdkpRTTJSWDhKNXMyNXd3Zw?oc=5",
+          "published_at": "2027-01-02T01:04:28+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5",
+          "published_at": "2027-01-02T01:10:01+00:00"
+        },
+        {
+          "name": "CNA",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFlRaVBhNkNyOTVpRTJldEhwRk8ycF9vbWlvRldlYmNaUFNCREhISXVORlBnUC1fTENIaVFJbGozUWl6akJvN2FfYm1lMnUzazNBQi1xNzFVOE1iYVZ4bkZVNkk4ek9pS0pEUU5qanJRaGtwcmZuaEphV1huTnNNZ2trdWR3Rk42Zmp3Um90MTRrWGM?oc=5",
+          "published_at": "2027-01-02T01:12:48+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5",
+          "published_at": "2027-01-02T01:20:01+00:00"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
+          "published_at": "2027-01-02T01:23:34+00:00"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQVZBYnM3TWk4VHJFb3JvLVQzc2loNWNpUUFHRm9xMTlOb3RGdjhES29tcUxCeklHa0ZBVXp2eG1Qcnhod0lCcE1lRmNHVVljSE43OWNzTVFnZ0dsS3VqMmYwQU9pMjloZHptOElCRFNzVUJ3ZE9sYjRHMGtsVW9RVnRGUWtiNnVReVVnLTBqMUZub21JNlo1UjFDbEttaUlMU3A2NWZRczMxTmhfOHpSNkZmMW5zWFZzOFBDbFZ1dnRQWVdjZmZuMmU3THdRNlpX?oc=5",
+          "published_at": "2027-01-02T01:23:49+00:00"
+        },
+        {
+          "name": "thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlZ2bUF0M2xDYmJGRFNPcktzR3ZRQ09fQ3B5Y3BKRE5pN2hQM2s2VGNMOW1DMVFDMmpCSHZCb2cyY3dUMVYyMXgwZ0FTcmtCa2gtQjZ6YzRldUlHem9mUk8wd1FzUEJzaEpDNWswZ2pzU3I5ZTdmR0k2YU9kbkpHZ2tJMTZYSkJJQUFyc0M3cE5sN2ZOZzhYM3d5NnFTczdzalE?oc=5",
+          "published_at": "2027-01-02T01:32:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1ebef160824cdf70cd71908a",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:36:31+00:00",
+      "last_update": "2027-01-02T08:03:20+00:00",
+      "event": "Sabalenka aims for 'more control' after employing Federer's old coach",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "aims",
+        "arynews",
+        "coach",
+        "control",
+        "employing",
+        "federer",
+        "for",
+        "more",
+        "old",
+        "sabalenka"
+      ],
+      "source_excerpt": "Sabalenka aims for 'more control' after employing Federer's old coach ARYnews.tv",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5",
+          "published_at": "2027-01-02T07:36:31+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/sabalenka-aims-for-more-control-after-employing-federers-old-coach",
+          "published_at": "2027-01-02T07:36:31+00:00"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+          "published_at": "2027-01-02T08:03:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARYnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5",
+        "publisher_url": "https://arynews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "fea9e4114e44d8d3f3284c9f",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:16:43+00:00",
+      "last_update": "2027-01-02T07:29:36+00:00",
+      "event": "Saudi Arabia says seven missiles launched from Iran intercepted",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "from",
+        "intercepted",
+        "iran",
+        "launched",
+        "missiles",
+        "samaa",
+        "saudi",
+        "says",
+        "seven"
+      ],
+      "source_excerpt": "Saudi Arabia says seven missiles launched from Iran intercepted samaa tv",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+          "published_at": "2027-01-02T06:16:43+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5",
+          "published_at": "2027-01-02T07:29:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "34c84ea512941e52310e813f",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:19:11+00:00",
+      "last_update": "2027-01-02T07:20:29+00:00",
+      "event": "South Korea expects limited immediate energy supply impact from Iran war",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "energy",
+        "expects",
+        "from",
+        "immediate",
+        "impact",
+        "iran",
+        "korea",
+        "limited",
+        "south",
+        "supply",
+        "war"
+      ],
+      "source_excerpt": "South Korea expects limited immediate energy supply impact from Iran war Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5",
+          "published_at": "2027-01-02T07:19:11+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDhfMjllR1hkRFZBcjY0cS1lM0JfVDhaXzMxYklNeTdiQXp1VXFSb0R0RkpVSjNrMUFPcUpjdXF4a2dnU21obExxWjBaVkhZSkJ2RDdoVFlvYV9UOEVJdzVfZGRWSW1DWlM4OG1kLXQ3OUlFSDMxcTBsLWtvTkxRa1c5TElvc25lcExPcnJzY1VkV3NQcXU0Ujc4LThGZVN6U01xUFpzUXpaRklZWWN1N2Rmb3RWQnE1QllMczlXS1Q?oc=5",
+          "published_at": "2027-01-02T07:20:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "347ee2744478b98ed278b488",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:50:45+00:00",
+      "last_update": "2027-01-02T07:51:58+00:00",
+      "event": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "dawn",
+        "fresh",
+        "iran",
+        "oil",
+        "pressure",
+        "prices",
+        "put",
+        "renewed",
+        "upward"
+      ],
+      "source_excerpt": "Renewed attacks on Iran put fresh upward pressure on oil prices Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5",
+          "published_at": "2027-01-02T06:50:45+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+          "published_at": "2027-01-02T07:51:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "9fbca221832b03082bd84c92",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:07:42+00:00",
+      "last_update": "2027-01-02T07:47:03+00:00",
+      "event": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
+      "category": "us_politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "american",
+        "and",
+        "being",
+        "carries",
+        "clear",
+        "congress",
+        "cuba",
+        "disruption",
+        "donald",
+        "duck",
+        "east",
+        "energy",
+        "foreign",
+        "fresh",
+        "gamble",
+        "global",
+        "has",
+        "his",
+        "including",
+        "intention",
+        "iran",
+        "lame",
+        "legacy",
+        "looks",
+        "middle",
+        "military",
+        "past",
+        "policy",
+        "president",
+        "risks",
+        "sent",
+        "signal",
+        "steep",
+        "strikes",
+        "the",
+        "this",
+        "trump",
+        "voters",
+        "war",
+        "week",
+        "wider",
+        "with"
+      ],
+      "source_excerpt": "With military strikes this week on Iran and Cuba , US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck. The gamble carries steep risks, including a wider Middle East war, a fresh disruption to global energy su",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+          "published_at": "2027-01-02T07:07:42+00:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+          "published_at": "2027-01-02T07:47:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+        "publisher_url": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5cbe44b89e18c08585da0cae",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:14:12+00:00",
+      "last_update": "2027-01-02T07:22:37+00:00",
+      "event": "Pakistani nationals in UAE urged to follow advisory",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advisory",
+        "dawn",
+        "follow",
+        "nationals",
+        "pakistani",
+        "uae",
+        "urged"
+      ],
+      "source_excerpt": "Pakistani nationals in UAE urged to follow advisory Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjhsTUotblFWNEw3QkNxNGI1NFJrX3ZiSjNOaGtvczBkWVJBYjE4Y2hWdERYRGI1YWNTYkszSUtWZnVzZ2hmdDhudHJFTS05Qk1HOV9Pekl5b2puWWRyS1I0YnhpMmQzcE8tYm54TVRoemV2THktQTh6MDNMeEZIRWVWN3dqeFZCMk15RndB?oc=5",
+          "published_at": "2027-01-02T07:14:12+00:00"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHlZVXJGRjh3SWlNdFRYQUNjRktQZ3J3OGNqckUxcDZzcXZPdXFrNWhVZEVHSkVUOHplQnZ1X1MxNmRBaHRHdU52Q3dWUnJsU1pZOUNXNVprZ04yWGlkVDkzUUpieEYxUko0amM4TmZqZWdrQnI3N2J1SUVLenU0N1JVeDRHV3RmTHZDYTd6ZXBIOW9lUjVsR3dRbzNYRUtYNEhlamF1VktCNzRTdDZibkpxTHp2bmxyM0ZxQ0Rn0gHGAUFVX3lxTFBXaHpNN0FHODgtb2lUOWc5aGJKQUJfVmVTeXFnVmdVLTVJNEdEM29QRkFmVHZ0ZlQzdEMzdll3MG1faVZrcmxlejRIdzN1ZlI4bjA5czBOa0dPMmdNOEE5aUp6d05Ea1JnS2xfUEF6MGRYQWRQaEtxemoya0Rfak1UY1lhakdhckhCVEZjMG1mNnFYRTNvczBidl8zM1BqMmdodmRMZGRmc2t1M3prWXZfUnZMN0FkR0E3clRJZXd6b0hyaGNxdw?oc=5",
+          "published_at": "2027-01-02T07:22:37+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjhsTUotblFWNEw3QkNxNGI1NFJrX3ZiSjNOaGtvczBkWVJBYjE4Y2hWdERYRGI1YWNTYkszSUtWZnVzZ2hmdDhudHJFTS05Qk1HOV9Pekl5b2puWWRyS1I0YnhpMmQzcE8tYm54TVRoemV2THktQTh6MDNMeEZIRWVWN3dqeFZCMk15RndB?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6edcda1e001180ce100170d1",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T08:35:15+00:00",
+      "last_update": "2027-01-02T08:35:15+00:00",
+      "event": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "126th",
+        "34th",
+        "academy",
+        "admiral",
+        "and",
+        "any",
+        "ashraf",
+        "chief",
+        "commission",
+        "commissioning",
+        "country",
+        "course",
+        "for",
+        "made",
+        "midshipmen",
+        "misadventure",
+        "naval",
+        "naveed",
+        "pakistan",
+        "parade",
+        "ready",
+        "remarks",
+        "said",
+        "saturday",
+        "says",
+        "service",
+        "short",
+        "staff",
+        "that",
+        "the",
+        "threatened",
+        "threatening",
+        "thwart",
+        "was"
+      ],
+      "source_excerpt": "Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country. The naval chief made the remarks at a commissioning parade for the 126th Midshipmen and 34th Short Service Commission Course at the Pakistan Naval Academy in",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+          "published_at": "2027-01-02T08:35:15+00:00"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2d4WHNxVml4N2o1eFhid3Vpam53OW5jZURDQVJOeGgtNVhiSGJEWFhjSGpOZzNvMVFOQnR3OXhReEp3bGJTT1M2ZUl5eTNyVklReGVJb21LUDBpVndHQ2YweWIySjNPdkVzVENNc21ZM255cWVLYmx1SE9FeVM2N2s1VGZmSEFmN1J6eDBIMXg3dWdpeDh0YzFxR0lQbnpTVHpLWldlRXNlbHhfN3JIa0Z3R1NBRUE?oc=5",
+          "published_at": "2027-01-02T08:35:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+        "publisher_url": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "a650b88bdf73dc0592470dc1",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:45:25+00:00",
+      "last_update": "2027-01-02T07:28:10+00:00",
+      "event": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "aud",
+        "australian",
+        "but",
+        "calls",
+        "commitments",
+        "cricket",
+        "described",
+        "exciting",
+        "family",
+        "franchise",
+        "from",
+        "has",
+        "head",
+        "his",
+        "hugely",
+        "immediate",
+        "insists",
+        "league",
+        "million",
+        "multan",
+        "offer",
+        "opener",
+        "opportunity",
+        "pakistan",
+        "priorities",
+        "prioritises",
+        "psl",
+        "remain",
+        "reported",
+        "reporters",
+        "speaking",
+        "sultans",
+        "super",
+        "test",
+        "the",
+        "three",
+        "travis",
+        "year"
+      ],
+      "source_excerpt": "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments. Head, speaking to reporters at the",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+          "published_at": "2027-01-02T06:45:25+00:00"
+        },
+        {
+          "name": "ProPakistani",
+          "url": "https://propakistani.pk/2027/01/02/travis-head-calls-multan-sultans-record-breaking-offer-a-hugely-exciting-opportunity/",
+          "published_at": "2027-01-02T07:28:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+        "publisher_url": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c0ea1f14f8726dde80b107a1",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:59:36+00:00",
+      "last_update": "2027-01-02T07:59:36+00:00",
+      "event": "Occupied Kashmir avalanche toll rises to 72; 10 missing",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "avalanche",
+        "kashmir",
+        "missing",
+        "occupied",
+        "rises",
+        "samaa",
+        "toll"
+      ],
+      "source_excerpt": "Occupied Kashmir avalanche toll rises to 72; 10 missing samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT08tejAtbmliQUNJOUFBaC1GMXZlQ1VXYmtPU04ybGNXczBSUTdsRUJpT0VXV0ZfdlNfNFFscGJyUzNrZTM1RTdncEFPTzcxV3I3SFRPM2htbXpYcmloRy1CMFRZbkRGaXRMcS16OWhPeXQ1TGFKUmI4czBqOUF4QlhWbTJFZXp1MXFZaUNvRkI2QVdvOUxjbzR0N1NfNy1rTFo0aw?oc=5",
+          "published_at": "2027-01-02T07:59:36+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT08tejAtbmliQUNJOUFBaC1GMXZlQ1VXYmtPU04ybGNXczBSUTdsRUJpT0VXV0ZfdlNfNFFscGJyUzNrZTM1RTdncEFPTzcxV3I3SFRPM2htbXpYcmloRy1CMFRZbkRGaXRMcS16OWhPeXQ1TGFKUmI4czBqOUF4QlhWbTJFZXp1MXFZaUNvRkI2QVdvOUxjbzR0N1NfNy1rTFo0aw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "729cec163992d8fcbed15935",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:59:11+00:00",
+      "last_update": "2027-01-02T07:59:11+00:00",
+      "event": "Qatar says ready to continue mediation efforts in coordination with Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "continue",
+        "coordination",
+        "dawn",
+        "efforts",
+        "mediation",
+        "pakistan",
+        "qatar",
+        "ready",
+        "says",
+        "with"
+      ],
+      "source_excerpt": "Qatar says ready to continue mediation efforts in coordination with Pakistan Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUE1XSGxsSGhFWmJKUmw2ekdIMkU3NF9PTzlHaWNHY21iTFIxaHZ3TU9FalNmd29GZlJVSVZLQm5JU05lS0pFbU9PemJ3YjhFRUp0QVhqNnhiT3poQ3dySGU1dnlUTGxZaEN6UkVhdGwtNzdWX29Ma0JhZUZ3cHBqeU1jR1BnUU1JTmt6T1FzSWhUY1k0TnEtNE1LWlUyWXBhRm1QSkZUcW0xaEJwVUtv?oc=5",
+          "published_at": "2027-01-02T07:59:11+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUE1XSGxsSGhFWmJKUmw2ekdIMkU3NF9PTzlHaWNHY21iTFIxaHZ3TU9FalNmd29GZlJVSVZLQm5JU05lS0pFbU9PemJ3YjhFRUp0QVhqNnhiT3poQ3dySGU1dnlUTGxZaEN6UkVhdGwtNzdWX29Ma0JhZUZ3cHBqeU1jR1BnUU1JTmt6T1FzSWhUY1k0TnEtNE1LWlUyWXBhRm1QSkZUcW0xaEJwVUtv?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5f1b42bb4129851fd8c89d73",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:44:22+00:00",
+      "last_update": "2027-01-02T07:44:22+00:00",
+      "event": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "ispr",
+        "khyber",
+        "killed",
+        "operations",
+        "pakhtunkhwa",
+        "terrorists"
+      ],
+      "source_excerpt": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHhsTDZxSzlEMEltek5DcHMxdXZOcC1Ra3otblMwR01jY3JZelQ0NVpHdWlOYVpyV1VkTW9kbHlOdmhRbFBpRUo5d0xNZlJSa0kzNDViV2lVcURfZFhKY3NmTDVsQl9oTHJpbkVHNE9iQTNWU21HdFd2alRyaktic1g0XzRMaWVlRk56UTZKdHFNWDBxVTJmYy0tTQ?oc=5",
+          "published_at": "2027-01-02T07:44:22+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHhsTDZxSzlEMEltek5DcHMxdXZOcC1Ra3otblMwR01jY3JZelQ0NVpHdWlOYVpyV1VkTW9kbHlOdmhRbFBpRUo5d0xNZlJSa0kzNDViV2lVcURfZFhKY3NmTDVsQl9oTHJpbkVHNE9iQTNWU21HdFd2alRyaktic1g0XzRMaWVlRk56UTZKdHFNWDBxVTJmYy0tTQ?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "379329f3af1d8c293d8a7e43",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:26:07+00:00",
+      "last_update": "2027-01-02T07:26:07+00:00",
+      "event": "Pakistan ready to host US-Iran talks again, says Navy Chief Admiral Naveed Ashraf",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "admiral",
+        "again",
+        "ashraf",
+        "chief",
+        "host",
+        "iran",
+        "naveed",
+        "navy",
+        "pakistan",
+        "ready",
+        "says",
+        "talks"
+      ],
+      "source_excerpt": "Pakistan ready to host US-Iran talks again, says Navy Chief Admiral Naveed Ashraf",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-ready-to-host-us-iran-talks-again-says-navy-chief-admiral-naveed-ashraf",
+          "published_at": "2027-01-02T07:26:07+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-ready-to-host-us-iran-talks-again-says-navy-chief-admiral-naveed-ashraf",
+        "publisher_url": "https://arynews.tv/pakistan-ready-to-host-us-iran-talks-again-says-navy-chief-admiral-naveed-ashraf",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6dc2988630025c80639cca2b",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:25:35+00:00",
+      "last_update": "2027-01-02T06:25:35+00:00",
+      "event": "CDA moves to begin work on Safari park near Malpur in Islamabad Capital Territory",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "begin",
+        "being",
+        "capital",
+        "cda",
+        "contractor",
+        "dawn",
+        "develop",
+        "developed",
+        "expected",
+        "has",
+        "heavy",
+        "islamabad",
+        "kingdom",
+        "machinery",
+        "malpur",
+        "mobilised",
+        "moves",
+        "national",
+        "nature",
+        "near",
+        "nwpnk",
+        "park",
+        "project",
+        "safari",
+        "site",
+        "soon",
+        "territory",
+        "the",
+        "track",
+        "used",
+        "wildlife",
+        "will",
+        "work"
+      ],
+      "source_excerpt": "Heavy machinery being used to develop track at the site of the project. — Dawn ISLAMABAD: Work on the National Wildlife Park-Nature Kingdom near Malpur is expected to begin soon as the contractor has mobilised machinery at the site. The National Wildlife Park-Nature Kingdom (NWPNK) will be developed",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055291/cda-moves-to-begin-work-on-safari-park-near-malpur-in-islamabad-capital-territory",
+          "published_at": "2027-01-02T06:25:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055291/cda-moves-to-begin-work-on-safari-park-near-malpur-in-islamabad-capital-territory",
+        "publisher_url": "https://www.dawn.com/news/2055291/cda-moves-to-begin-work-on-safari-park-near-malpur-in-islamabad-capital-territory",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "664689477cfa76e6fe7aac6d",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:21:30+00:00",
+      "last_update": "2027-01-02T06:21:30+00:00",
+      "event": "29 held for violating ban on aerial firing, wheeling in Rawalpindi",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aerial",
+        "and",
+        "arrangements",
+        "arrested",
+        "ban",
+        "city",
+        "crackdown",
+        "deployment",
+        "firing",
+        "foolproof",
+        "for",
+        "government",
+        "held",
+        "instructions",
+        "involved",
+        "launched",
+        "made",
+        "new",
+        "night",
+        "one",
+        "people",
+        "pickets",
+        "police",
+        "rawalpindi",
+        "security",
+        "setting",
+        "the",
+        "violating",
+        "were",
+        "wheeling",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "RAWALPINDI: Foolproof security arrangements were made for New Year’s night with the setting up of police pickets and deployment of police in the city. Police launched a crackdown and arrested 29 people involved in violating a government ban on aerial firing and one-wheeling. On the instructions of C",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055292/29-held-for-violating-ban-on-aerial-firing-wheeling-in-rawalpindi",
+          "published_at": "2027-01-02T06:21:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055292/29-held-for-violating-ban-on-aerial-firing-wheeling-in-rawalpindi",
+        "publisher_url": "https://www.dawn.com/news/2055292/29-held-for-violating-ban-on-aerial-firing-wheeling-in-rawalpindi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "71bc36e37728dfb941760045",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:18:44+00:00",
+      "last_update": "2027-01-02T06:18:44+00:00",
+      "event": "‘Dar-e-Nijaat: The Movie’ opens to sold-out shows across Pakistan",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "dar",
+        "movie",
+        "nijaat",
+        "opens",
+        "out",
+        "pakistan",
+        "shows",
+        "sold",
+        "the"
+      ],
+      "source_excerpt": "‘Dar-e-Nijaat: The Movie’ opens to sold-out shows across Pakistan",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/dar-e-nijaat-the-movie-opens-to-sold-out-shows-across-pakistan",
+          "published_at": "2027-01-02T06:18:44+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/dar-e-nijaat-the-movie-opens-to-sold-out-shows-across-pakistan",
+        "publisher_url": "https://arynews.tv/dar-e-nijaat-the-movie-opens-to-sold-out-shows-across-pakistan",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "4bd8ce90aa1bcb478e5062a5",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:18:35+00:00",
+      "last_update": "2027-01-02T06:18:35+00:00",
+      "event": "Nadra asked to set up centre for verification of Afghans in Rawalpindi",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "administration",
+        "afghan",
+        "afghans",
+        "and",
+        "asked",
+        "authority",
+        "capt",
+        "cases",
+        "centre",
+        "chai",
+        "commissioner",
+        "database",
+        "deputy",
+        "desk",
+        "district",
+        "establish",
+        "expedite",
+        "for",
+        "has",
+        "meeting",
+        "nadeem",
+        "nadra",
+        "nasir",
+        "national",
+        "nationals",
+        "pending",
+        "rawalpindi",
+        "registration",
+        "resolution",
+        "retired",
+        "set",
+        "special",
+        "the",
+        "their",
+        "verification",
+        "with"
+      ],
+      "source_excerpt": "RAWALPINDI: The district administration has asked the National Database and Registration Authority (Nadra) to establish a special desk for verification of Afghan nationals to expedite the resolution of their pending cases. A meeting with Deputy Commissioner (DC) retired Capt Nadeem Nasir in the chai",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055281/nadra-asked-to-set-up-centre-for-verification-of-afghans-in-rawalpindi",
+          "published_at": "2027-01-02T06:18:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055281/nadra-asked-to-set-up-centre-for-verification-of-afghans-in-rawalpindi",
+        "publisher_url": "https://www.dawn.com/news/2055281/nadra-asked-to-set-up-centre-for-verification-of-afghans-in-rawalpindi",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "cd74abb63078ad0b179d7aff",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:12:39+00:00",
+      "last_update": "2027-01-02T06:12:39+00:00",
+      "event": "Special polio campaign to cover children missed out during last drive begins in Islamabad today",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "152",
+        "anti",
+        "begin",
+        "begins",
+        "campaign",
+        "children",
+        "cover",
+        "day",
+        "directives",
+        "drive",
+        "during",
+        "federal",
+        "five",
+        "following",
+        "for",
+        "from",
+        "health",
+        "islamabad",
+        "last",
+        "less",
+        "minister",
+        "ministry",
+        "missed",
+        "mustafa",
+        "out",
+        "polio",
+        "previous",
+        "saturday",
+        "services",
+        "special",
+        "spokesperson",
+        "stated",
+        "than",
+        "that",
+        "the",
+        "today",
+        "two",
+        "vaccinate",
+        "who",
+        "will",
+        "years"
+      ],
+      "source_excerpt": "ISLAMABAD: A special two-day anti-polio campaign will begin in Islamabad today (Saturday) to vaccinate 6,152 children of less than five years who missed out during the previous drive. Ministry of Health spokesperson stated that following directives from Federal Minister for Health Services Mustafa K",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055287/special-polio-campaign-to-cover-children-missed-out-during-last-drive-begins-in-islamabad-today",
+          "published_at": "2027-01-02T06:12:39+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055287/special-polio-campaign-to-cover-children-missed-out-during-last-drive-begins-in-islamabad-today",
+        "publisher_url": "https://www.dawn.com/news/2055287/special-polio-campaign-to-cover-children-missed-out-during-last-drive-begins-in-islamabad-today",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b980bce3f4c0f33982760422",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T06:08:56+00:00",
+      "last_update": "2027-01-02T06:08:56+00:00",
+      "event": "Food department foils bid to smuggle 36 tonnes of flour from Punjab to KP",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "action",
+        "against",
+        "and",
+        "attock",
+        "bid",
+        "carrying",
+        "crackdown",
+        "department",
+        "flour",
+        "foils",
+        "food",
+        "from",
+        "illegal",
+        "initiating",
+        "intensified",
+        "intercepting",
+        "involved",
+        "its",
+        "khyber",
+        "laden",
+        "metric",
+        "mills",
+        "pakhtunkhwa",
+        "punitive",
+        "punjab",
+        "smuggle",
+        "strict",
+        "subsidised",
+        "taxila",
+        "the",
+        "tonnes",
+        "transportation",
+        "two",
+        "vehicles",
+        "wheat"
+      ],
+      "source_excerpt": "TAXILA: The food department in Attock intensified its crackdown on the illegal transportation of subsidised flour from Punjab to Khyber Pakhtunkhwa (KP), intercepting two flour-laden vehicles carrying 36 metric tonnes of wheat flour and initiating strict punitive action against the mills involved. D",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055284/food-department-foils-bid-to-smuggle-36-tonnes-of-flour-from-punjab-to-kp",
+          "published_at": "2027-01-02T06:08:56+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055284/food-department-foils-bid-to-smuggle-36-tonnes-of-flour-from-punjab-to-kp",
+        "publisher_url": "https://www.dawn.com/news/2055284/food-department-foils-bid-to-smuggle-36-tonnes-of-flour-from-punjab-to-kp",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "26343a0b9be0dca222f523a9",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T05:56:32+00:00",
+      "last_update": "2027-01-02T05:56:32+00:00",
+      "event": "Stampede at New Year event in Peshawar kills 1, injures 9",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "added",
+        "and",
+        "arbab",
+        "celebrations",
+        "connection",
+        "cricket",
+        "died",
+        "during",
+        "event",
+        "following",
+        "for",
+        "gathered",
+        "held",
+        "here",
+        "injures",
+        "injuries",
+        "kills",
+        "musical",
+        "new",
+        "niaz",
+        "nine",
+        "one",
+        "others",
+        "outside",
+        "people",
+        "person",
+        "peshawar",
+        "said",
+        "sources",
+        "stadium",
+        "stamp",
+        "stampede",
+        "sustained",
+        "that",
+        "the",
+        "they",
+        "with",
+        "year"
+      ],
+      "source_excerpt": "PESHAWAR: One person died, and nine others sustained injuries following a stampede during the New Year celebrations outside Arbab Niaz Cricket Stadium here. Sources said that people gathered at the stadium for a musical event held in connection with the New Year celebrations. They added that a stamp",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055280/stampede-at-new-year-event-in-peshawar-kills-1-injures-9",
+          "published_at": "2027-01-02T05:56:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055280/stampede-at-new-year-event-in-peshawar-kills-1-injures-9",
+        "publisher_url": "https://www.dawn.com/news/2055280/stampede-at-new-year-event-in-peshawar-kills-1-injures-9",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8dc52cf8b4213bf3b931b836",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T05:49:34+00:00",
+      "last_update": "2027-01-02T05:49:34+00:00",
+      "event": "Khyber jirga opposes formation of tribal lashkars",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aftermath",
+        "agreed",
+        "all",
+        "and",
+        "area",
+        "attack",
+        "bara",
+        "called",
+        "committees",
+        "dec",
+        "efforts",
+        "for",
+        "formation",
+        "friday",
+        "held",
+        "here",
+        "jirga",
+        "joint",
+        "khyber",
+        "lashkars",
+        "major",
+        "make",
+        "opposes",
+        "opposition",
+        "peace",
+        "qambarabad",
+        "reiterated",
+        "representative",
+        "restoration",
+        "suicide",
+        "the",
+        "tribal",
+        "tribes"
+      ],
+      "source_excerpt": "KHYBER: A representative jirga of all major tribes here on Friday agreed to make joint efforts for the restoration of peace and reiterated opposition to the formation of so-called peace committees or tribal lashkars. Held in Qambarabad area of Bara in the aftermath of the Dec 24 suicide attack on a",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055295/khyber-jirga-opposes-formation-of-tribal-lashkars",
+          "published_at": "2027-01-02T05:49:34+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055295/khyber-jirga-opposes-formation-of-tribal-lashkars",
+        "publisher_url": "https://www.dawn.com/news/2055295/khyber-jirga-opposes-formation-of-tribal-lashkars",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8810b94d62388aad61c2b0d2",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T05:45:51+00:00",
+      "last_update": "2027-01-02T05:45:51+00:00",
+      "event": "Amid rising flour prices, KP, Punjab to reactivate digital permit tracking system",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "according",
+        "across",
+        "agreed",
+        "amid",
+        "and",
+        "based",
+        "code",
+        "decision",
+        "departments",
+        "digital",
+        "flour",
+        "food",
+        "give",
+        "have",
+        "khyber",
+        "made",
+        "meeting",
+        "movement",
+        "official",
+        "pakhtunkhwa",
+        "permit",
+        "peshawar",
+        "prices",
+        "province",
+        "punjab",
+        "reactivate",
+        "real",
+        "rising",
+        "skyrocketing",
+        "sources",
+        "system",
+        "the",
+        "time",
+        "tracking",
+        "visibility",
+        "was",
+        "zoom"
+      ],
+      "source_excerpt": "PESHAWAR: The Khyber Pakhtunkhwa and Punjab food departments have agreed to reactivate a QR code-based permit tracking system to give KP real-time visibility of flour movement amid skyrocketing flour prices across the province. The decision, according to official sources, was made at a Zoom meeting",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055293/amid-rising-flour-prices-kp-punjab-to-reactivate-digital-permit-tracking-system",
+          "published_at": "2027-01-02T05:45:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055293/amid-rising-flour-prices-kp-punjab-to-reactivate-digital-permit-tracking-system",
+        "publisher_url": "https://www.dawn.com/news/2055293/amid-rising-flour-prices-kp-punjab-to-reactivate-digital-permit-tracking-system",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e8cc2da96b00dfc12ef7f0a0",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:08:00+00:00",
+      "last_update": "2027-01-02T07:08:00+00:00",
+      "event": "Queen Camilla's team shares message after royal's health setback",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "camilla",
+        "geo",
+        "health",
+        "message",
+        "news",
+        "queen",
+        "royal",
+        "setback",
+        "shares",
+        "team"
+      ],
+      "source_excerpt": "Queen Camilla's team shares message after royal's health setback Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWdfR0FlQlhaVXlBZENMUFMzNGROcjA2dnJTSV9RakJiT0FEbHV5dHdQNVBjUF9IT1JXWnlQcXVzQWZ6TXgtMTlkaTd0UVZXekN4d0xReE4zR1B5LWIybE5oN1RIVDgtd093bHJUbUEzWXZlaE9uNEtfRzItR1RaYkkwME1CQ1VTQzd6M28ybDY3TjhoWWhYY0JTWQ?oc=5",
+          "published_at": "2027-01-02T07:08:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697394-queen-camillas-team-shares-message-after-royals-health-setback",
+          "published_at": "2027-01-02T07:08:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWdfR0FlQlhaVXlBZENMUFMzNGROcjA2dnJTSV9RakJiT0FEbHV5dHdQNVBjUF9IT1JXWnlQcXVzQWZ6TXgtMTlkaTd0UVZXekN4d0xReE4zR1B5LWIybE5oN1RIVDgtd093bHJUbUEzWXZlaE9uNEtfRzItR1RaYkkwME1CQ1VTQzd6M28ybDY3TjhoWWhYY0JTWQ?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "83185c6950b060c3b540fcab",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:47:00+00:00",
+      "last_update": "2027-01-02T07:47:00+00:00",
+      "event": "Evangeline Lilly reveals emotional toll of split as she opens up about loneliness",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "about",
+        "emotional",
+        "evangeline",
+        "geo",
+        "lilly",
+        "loneliness",
+        "news",
+        "opens",
+        "reveals",
+        "she",
+        "split",
+        "toll"
+      ],
+      "source_excerpt": "Evangeline Lilly reveals emotional toll of split as she opens up about loneliness Geo News",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96dlZYaW9ZUS00UHZmRWN4RGd0MHpWMXF0eUpNSTRucl9tSzQwNndpc0Zpbzg2alVsdzhYaWJ5NVZzM1FNdTZZT2RB?oc=5",
+          "published_at": "2027-01-02T07:47:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697395-e",
+          "published_at": "2027-01-02T07:47:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96dlZYaW9ZUS00UHZmRWN4RGd0MHpWMXF0eUpNSTRucl9tSzQwNndpc0Zpbzg2alVsdzhYaWJ5NVZzM1FNdTZZT2RB?oc=5",
+        "publisher_url": "https://www.geo.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ef0d464ac64fae1a8e593500",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T07:54:35+00:00",
+      "last_update": "2027-01-02T07:54:35+00:00",
+      "event": "Dubai airport says some flights are delayed or cancelled",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airport",
+        "are",
+        "cancelled",
+        "delayed",
+        "dubai",
+        "flights",
+        "samaa",
+        "says",
+        "some"
+      ],
+      "source_excerpt": "Dubai airport says some flights are delayed or cancelled samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFRvSGFoYVRrYmppa2VjVEprMzhhd3FXejJ3ZVV6UlRIeWF6dXMwUXByZDduQnR5UnBKVEotWmttb2R1NF9LeHJBNy1SZnhNVnVXY1hkcEszakRQT3Fha1JMbzFXWXhkN2RIblA4Z3ljMXJrcUprWW5SUGcwT2NiUTl0UHFxZDRYVHN3WldVRG1EUQ?oc=5",
+          "published_at": "2027-01-02T07:54:35+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFRvSGFoYVRrYmppa2VjVEprMzhhd3FXejJ3ZVV6UlRIeWF6dXMwUXByZDduQnR5UnBKVEotWmttb2R1NF9LeHJBNy1SZnhNVnVXY1hkcEszakRQT3Fha1JMbzFXWXhkN2RIblA4Z3ljMXJrcUprWW5SUGcwT2NiUTl0UHFxZDRYVHN3WldVRG1EUQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2ac021e357058b1b43ea7863",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T08:29:03+00:00",
+      "last_update": "2027-01-02T08:29:03+00:00",
+      "event": "Iran claims further strikes on US bases in Bahrain, Oman",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "bahrain",
+        "bases",
+        "claims",
+        "further",
+        "iran",
+        "oman",
+        "samaa",
+        "strikes"
+      ],
+      "source_excerpt": "Iran claims further strikes on US bases in Bahrain, Oman samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3FRZUhmRmtQemtpN0l0MkdYRU9GUGN3QnBZeFBjbFotcHBnSzdoWi1fOG13UXR2cWZJTmkwQU5uZnVqemhVT0I0RGNZcV91VFV0eHJzWmhTSjM2dWdWcnd5ZXlCbnhVSFNGWW9wY04zZHR1S1RiT0toeDJaVG16LXRvdlhJcWVVNGVsX21lVERSMzNNRjFNanBB?oc=5",
+          "published_at": "2027-01-02T08:29:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3FRZUhmRmtQemtpN0l0MkdYRU9GUGN3QnBZeFBjbFotcHBnSzdoWi1fOG13UXR2cWZJTmkwQU5uZnVqemhVT0I0RGNZcV91VFV0eHJzWmhTSjM2dWdWcnd5ZXlCbnhVSFNGWW9wY04zZHR1S1RiT0toeDJaVG16LXRvdlhJcWVVNGVsX21lVERSMzNNRjFNanBB?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b057df5c5ccfeaaacadd3d01",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T08:10:03+00:00",
+      "last_update": "2027-01-02T08:10:03+00:00",
+      "event": "Colombia airstrike kills 31 members of armed group",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "airstrike",
+        "armed",
+        "colombia",
+        "group",
+        "kills",
+        "members",
+        "samaa"
+      ],
+      "source_excerpt": "Colombia airstrike kills 31 members of armed group samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3pOb3NRN25VSXNvZW1WQmwwc0tFeXhKT205RFlrRGJIdWpRUnc3ZlZtcUV0S2prdXU5NjN5NTNPVXNMS3hXODQ1cjlQSTNVQnRQaXBLc2JjT0F6anJfNURkOWJ0SE1XbkdIRkhaSzN4ZUhRSG9ySzZQbmlCQVpsazg5dUJWSzVDNHc?oc=5",
+          "published_at": "2027-01-02T08:10:03+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3pOb3NRN25VSXNvZW1WQmwwc0tFeXhKT205RFlrRGJIdWpRUnc3ZlZtcUV0S2prdXU5NjN5NTNPVXNMS3hXODQ1cjlQSTNVQnRQaXBLc2JjT0F6anJfNURkOWJ0SE1XbkdIRkhaSzN4ZUhRSG9ySzZQbmlCQVpsazg5dUJWSzVDNHc?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b300f058184763ccc6abe3da",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T08:17:17+00:00",
+      "last_update": "2027-01-02T08:17:17+00:00",
+      "event": "US embassy in Riyadh hit by drones: sources",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "drones",
+        "embassy",
+        "hit",
+        "riyadh",
+        "sources"
+      ],
+      "source_excerpt": "US embassy in Riyadh hit by drones: sources Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWZXQTQ3ZEV1dTVUMmx1X0VqalZvbk9GZGtkZTRUUnYweWhYWlE2bTVQcTZPVFRoUjd1THpzMW9hSzRVT0JJWmZkSTRzeVNRU2VQbjc4a2lJRGphWXN2NFFBYXAzRFFMVkJ1eGVfWVI3RTNXV2dnbFB4Q2VHSkl6c29R?oc=5",
+          "published_at": "2027-01-02T08:17:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWZXQTQ3ZEV1dTVUMmx1X0VqalZvbk9GZGtkZTRUUnYweWhYWlE2bTVQcTZPVFRoUjd1THpzMW9hSzRVT0JJWmZkSTRzeVNRU2VQbjc4a2lJRGphWXN2NFFBYXAzRFFMVkJ1eGVfWVI3RTNXV2dnbFB4Q2VHSkl6c29R?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ff605e0ea8a189d35ba82ab6",
+      "remembered_at": "2027-01-02T08:48:56.510894+00:00",
+      "event_date": "2027-01-02T08:37:25+00:00",
+      "last_update": "2027-01-02T08:37:25+00:00",
+      "event": "Renewed strikes kill at least 8 in Iran's Mashhad",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "iran",
+        "kill",
+        "least",
+        "mashhad",
+        "renewed",
+        "strikes"
+      ],
+      "source_excerpt": "Renewed strikes kill at least 8 in Iran's Mashhad Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbElfUjdFRnBRaDZGX0laYlF6SDd6N1lraGptSm1RZ2FBWGpxd0VPRWF4UnZ3Q21neHpJdUxJZllMeUpYSEpkdHdyeXhqVVljcWF2QnBqeTVpeFBpT2hiNzFhSEhWRDJIa3BlMHBlOHFfNF9nM0JxMlBMT1ZtSWs1ZVRkUzE3Y0htVmc?oc=5",
+          "published_at": "2027-01-02T08:37:25+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbElfUjdFRnBRaDZGX0laYlF6SDd6N1lraGptSm1RZ2FBWGpxd0VPRWF4UnZ3Q21neHpJdUxJZllMeUpYSEpkdHdyeXhqVVljcWF2QnBqeTVpeFBpT2hiNzFhSEhWRDJIa3BlMHBlOHFfNF9nM0JxMlBMT1ZtSWs1ZVRkUzE3Y0htVmc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2027-01-02T01:58:42.683940+00:00"
+  "updated_at": "2027-01-02T08:48:56.510894+00:00"
 }

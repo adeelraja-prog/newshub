@@ -1,10 +1,10 @@
-# News Hub report - Sat 02 Jan, 06:58 AM PKT
+# News Hub report - Sat 02 Jan, 01:48 PM PKT
 
 ## Collection
-- New items this run: 115 | items in rolling pool: 211
-- Unique story clusters: 152 (duplicates merged: 59)
-- Clusters dropped as already published/queued: 6; unchanged since last analysis: 1
-- Items per outlet: Dawn 27, Al Jazeera 14, Reuters 6, The Guardian 4, ClashReport 4, ProPakistani 3, The Times of Israel 3, The News International 2, Geo News 2, DW.com 2, Ynetnews 2, AP News 2
+- New items this run: 206 | items in rolling pool: 239
+- Unique story clusters: 173 (duplicates merged: 66)
+- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
+- Items per outlet: Dawn 24, Al Jazeera 23, Wired 15, Geo News 13, ARY News 12, Dawn Pakistan 11, samaa tv 9, ProPakistani 8, Dawn Latest 7, Profit by Pakistan Today 7, Dunya News 6, TechJuice 6
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
@@ -24,163 +24,167 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 116/120 | empty: 3 | failed: 1 | malformed/partial: 1
+- Overall feeds with entries: 112/120 | empty: 3 | failed: 5 | malformed/partial: 5
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Express Tribune Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
+- ATTENTION: PTI and Judiciary Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: BBC India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### White House official reveals alleged Iranian plot to assassinate US officials  [NORMAL]
-- Poster: وائٹ ہاؤس نے امریکی حکام کے خلاف ایرانی سازش کا پردہ فاش کردیا / White House reveals alleged Iranian plot | category us_politics
-- Alternative headline: US reveals alleged Iranian assassination plot targeting American officials
+### Trump Targets Iran and Cuba in Bold New Year Military Strikes  [NORMAL]
+- Poster: ٹرمپ کے ایران اور کیوبا پر فضائی حملے / Trump Launches Strikes on Iran and Cuba | category us_politics
+- Alternative headline: US President Trump Launches Fresh Airstrikes on Iran and Cuba
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGY5ZUxFanVZZ3hIQmptNGhRWW15MFJWcHJXM3JvMXpTWnQwNDR0VzVzVmM0a1dZZmZ4QVBkbV9PM2x4SlNzTjBncERndHU1S0dKUU05MnBhZVV6TFRSVXZ4TExBR0lZeUNXV3ZqWWFxOHE3NVFGb19mN3VDUFdzR2JOQ05KQ3M5TjNKQ2ZHQjVqMjBvSlZ0OGtlUTdTcm5zUE5CdHA3dUJ5bTcxcHNweg?oc=5
-- Supporting coverage: Dawn
-- Keywords: Iranian plot, White House, assassination plot, US officials, Dawn news | hashtags: #WhiteHouse #Iran #US #DawnNews
-- Scheduled: Sat 02 Jan, 06:58 AM PKT
+- Original source: published_report - Dawn Latest https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn Latest https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy
+- Supporting coverage: Dawn Latest, Reuters
+- Keywords: Trump airstrikes, Iran strikes, Cuba military action, US foreign policy, Donald Trump, Middle East tension | hashtags: #Trump #Iran #Cuba #USPolitics #Airstrikes
+- Scheduled: Sat 02 Jan, 01:48 PM PKT
 - Caption:
 ```
-A White House official has revealed details regarding an alleged Iranian plot targeting US officials, according to Dawn.
+US President Donald Trump has launched military strikes on Iran and Cuba, signaling a major foreign policy gamble as his term enters its final stretch.
 
-A White House official has revealed an alleged Iranian plot aimed at assassinating US officials. The report, first published by Dawn, highlights growing tensions and security concerns surrounding threats directed at American leadership.
+US President Donald Trump has ordered military strikes on Iran and Cuba, sending a strong signal that he intends to remain active in foreign policy despite impending changes in Congress. The strikes risk wider conflict, energy disruptions, and heightened tensions with adversaries.
 
-وائٹ ہاؤس کے ایک عہدیدار نے امریکی حکام کو نشانہ بنانے کی مبینہ ایرانی سازش کا انکشاف کیا ہے۔ ڈان کی طرف سے شائع ہونے والی اس رپورٹ میں امریکی قیادت کو درپیش خطرات اور بڑھتے ہوئے سکیورٹی خدشات کو اجاگر کیا گیا ہے۔
+امریکی صدر ڈونلڈ ٹرمپ نے ایران اور کیوبا پر فوجی حملوں کا حکم دیا ہے، جو کہ کانگریس میں تبدیلیوں کے باوجود خارجہ پالیسی میں سرگرم رہنے کا اشارہ ہے۔ ان حملوں سے وسیع تر تنازع، توانائی کی ترسیل میں خلط اور کشیدگی بڑھنے کا خطرہ ہے۔
 
-First reported by Dawn
+First reported by Dawn Latest; also reported by Reuters.
 
-#WhiteHouse #Iran #US #DawnNews
+#Trump #Iran #Cuba #USPolitics #Airstrikes
 ```
 
-### US and Israel launch fresh military strikes against Iran, explosions rock cities  [NORMAL]
-- Poster: امریکہ اور اسرائیل کے ایران پر نئے حملے، مختلف شہروں میں دھماکے / US and Israel launch fresh strikes on Iran | category other
-- Alternative headline: Fresh US and Israeli strikes hit Iran as regional tensions escalate sharply
+### US and Israel Launch Multi-Day Air and Missile Campaign on Iran  [NORMAL]
+- Poster: امریکہ اور اسرائیل کے ایران پر حملے جاری رہنے کا امکان / US-Israel Strikes on Iran to Last Days | category security
+- Alternative headline: US-Israel Strikes on Iran Expected to Last Several Days
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Geo News https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Geo News https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad
-- Supporting coverage: Anadolu Ajansı, Anadolu Ajansı, CNBC, CNA, Reuters, Geo News
-- Keywords: US-Israel strikes, Iran, Donald Trump, Mojtaba Khamenei, military assault, Tehran | hashtags: #US #Israel #Iran #MiddleEast #BreakingNews
-- Scheduled: Sat 02 Jan, 07:08 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5
+- Supporting coverage: Breaking Defense, Aviation Week, Euronews.com, ABC News - Breaking News, Latest News and Videos, Dawn, CNA
+- Keywords: US Israel strikes Iran, Iran conflict, Middle East war, joint military operation, missile attacks | hashtags: #Iran #US #Israel #MiddleEast #BreakingNews
+- Scheduled: Sat 02 Jan, 01:58 PM PKT
 - Caption:
 ```
-US President Donald Trump confirmed American forces launched fresh attacks on Iran alongside Israel as explosions rocked several Iranian cities.
+A new wave of joint US-Israeli air and missile strikes on Iran has triggered immediate regional retaliation and is expected to continue for several days.
 
-US President Donald Trump confirmed that American forces, alongside Israel, launched fresh attacks on Iran using missiles, aircraft, and drones. Explosions rocked several Iranian cities, including Mashhad where an alleged strike targeted Supreme Leader Mojtaba Khamenei, triggering widespread regional security concerns and flight suspensions.
+The United States and Israel have initiated a major joint military operation against Iran, launching airstrips and missile attacks that triggered immediate military retaliation across the region. Reports indicate the campaign is expected to last for several days.
 
-امریکی صدر ڈونلڈ ٹرمپ نے تصدیق کی ہے کہ امریکی افواج نے اسرائیل کے ساتھ مل کر ایران پر نئے حملے کیے ہیں۔ میزائلوں اور طیاروں کے ذریعے کیے گئے ان حملوں سے ایرانی شہر لرز اٹھے، اور تفتان و مشہد میں دھماکوں کی آوازیں سنی گئیں جبکہ سکیورٹی کے پیش نظر پروازیں معطل کر دی گئی ہیں۔
+امریکہ اور اسرائیل نے ایران کے خلاف ایک بڑا مشترکہ فوجی آپریشن شروع کیا ہے، جس کے تحت میزائل اور ہوائی حملے کیے گئے ہیں جس کے جواب میں فوری جوابی کارروائی بھی کی گئی۔ اطلاعات کے مطابق یہ مہم کئی روز تک جاری رہنے کی توقع ہے۔
 
-First reported by Geo News; also reported by Anadolu Ajansı, CNBC, CNA, Reuters, and The Guardian
+First reported by Dawn.
 
-#US #Israel #Iran #MiddleEast #BreakingNews
+#Iran #US #Israel #MiddleEast #BreakingNews
 ```
 
-### New US Senator El-Sayed says the ongoing Iran war must end immediately  [NORMAL]
-- Poster: نئے امریکی سینیٹر السید نے ایران کے ساتھ جنگ فوری ختم کرنے کا مطالبہ کر دیا / New US Senator says Iran war must end | category other
-- Alternative headline: US Senate leaders demand immediate end to the disastrous war with Iran
+### Aryna Sabalenka Hires Roger Federer's Former Coach for Greater Control  [NORMAL]
+- Poster: اریینا سبالینکا نے فیڈرر کے سابق کوچ کو رکھ لیا / Sabalenka Appoints Federer's Ex-Coach | category sports
+- Alternative headline: Sabalenka Aims for Better Emotional Control With Federer's Ex-Coach
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUt4N0VCWTh0RGpYaW55WkRhcEYtTlhuZXl5RHIwR1NJQktLWWZRcUxUR0ZaYzBycHRJeHBBQzlhRGUxRV9LNXNMM291VVNpRy1OX3JybElKM0V6ZDJLWjVrbE00WmVtbnVPNG0wdEpQY0luUExOblJaWG4xQjNtMnhyVUhUZEk?oc=5
-- Supporting coverage: Dawn, ClashReport, Dawn
-- Keywords: Iran war, Senator El-Sayed, US Senate, Dawn, end war | hashtags: #US #IranWar #Senate #DawnNews
-- Scheduled: Sat 02 Jan, 07:18 AM PKT
+- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5
+- Supporting coverage: ARYnews.tv, ARY News, Al Jazeera
+- Keywords: Aryna Sabalenka coach, Roger Federer, tennis news, Sabalenka Brisbane, sports update | hashtags: #Sabalenka #Tennis #RogerFederer #Sports #BrisbaneInternational
+- Scheduled: Sat 02 Jan, 02:08 PM PKT
 - Caption:
 ```
-New US Senator El-Sayed has joined calls stating that the ongoing war with Iran must end immediately, according to Dawn.
+Tennis star Aryna Sabalenka has brought on board Roger Federer's former coach in a bid to gain better control over her game and emotions.
 
-New US Senator El-Sayed has stated that the ongoing war with Iran must end immediately. First reported by Dawn, the statement aligns with growing domestic political pressure in the United States from lawmakers demanding a halt to the military conflict.
+Aryna Sabalenka has appointed Roger Federer's former coach ahead of the new tennis season, aiming to secure more control over her matches and emotional regulation on the court.
 
-نئے امریکی سینیٹر السید نے کہا ہے کہ ایران کے ساتھ جاری جنگ کو فوری طور پر ختم ہونا چاہیے۔ ڈان کی رپورٹ کے مطابق یہ بیان امریکی سیاست میں بڑھتے ہوئے اس دباؤ کا حصہ ہے جس میں قانون ساز فوجی تنازعے کے خاتمے کا مطالبہ کر رہے ہیں۔
+اریینا سبالینکا نے نئے ٹینس سیزن سے قبل راجر فیڈرر کے سابق کوچ کو اپنے ساتھ جوڑ لیا ہے، جس کا مقصد اپنے میچوں اور کورٹ پر جذباتی کنٹرول کو بہتر بنانا ہے۔
 
-First reported by Dawn
+First reported by ARYnews.tv; also reported by Al Jazeera.
 
-#US #IranWar #Senate #DawnNews
+#Sabalenka #Tennis #RogerFederer #Sports #BrisbaneInternational
 ```
 
-### Explosions heard in Tel Aviv and air raid sirens activated in Jerusalem  [NORMAL]
-- Poster: تل ابیب میں دھماکے، یروشلم میں ائیر ریڈ سائرن بج اٹھے / Explosions in Tel Aviv, sirens in Jerusalem | category other
-- Alternative headline: Sirens sound in Jerusalem as explosions ring out across Tel Aviv
+### Saudi Arabia Intercepts Seven Missiles Launched From Iran  [NORMAL]
+- Poster: سعودی عرب نے ایران سے آنے والے سات میزائل مار گرائے / Saudi Arabia Intercepts Seven Missiles | category security
+- Alternative headline: Saudi Arabia Says Seven Iran-Launched Missiles Intercepted
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFlxaE5ha09MXzhyZ2JwZ01IMWdKQzBBVURLT3hkN19mMXZIaVZVc0lpSUJETXg3dWJqa0Ezek9KTFB3MURLcGdZWFJtSWlfbXRZVzRUU1F0a1FNZFdBNkR4Nl96QVd5dHBLYzJNeldvMDFTNTY2ampnTC1kYnpEbF9YNDRaUVFYOTZSTjU1NElsbDFzbmRZ?oc=5
-- Supporting coverage: Dawn, Al Jazeera, Al Jazeera
-- Keywords: Tel Aviv explosions, Jerusalem, sirens, Al Jazeera, Dawn | hashtags: #TelAviv #Jerusalem #Israel #BreakingNews
-- Scheduled: Sat 02 Jan, 07:28 AM PKT
+- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: samaa tv https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5
+- Supporting coverage: Reuters, samaa tv
+- Keywords: Saudi Arabia missiles, Iran missiles intercepted, Saudi defense, regional escalation | hashtags: #SaudiArabia #Iran #MissileInterception #Security #MiddleEast
+- Scheduled: Sat 02 Jan, 02:18 PM PKT
 - Caption:
 ```
-Explosions have been heard in Tel Aviv while emergency sirens were activated in Jerusalem amid escalating regional conflict.
+Saudi authorities have confirmed the successful interception of seven missiles launched from Iran, reserving the right to respond.
 
-Explosions were reported in Tel Aviv and emergency sirens were activated in Jerusalem. First reported by Dawn and Al Jazeera, the incident unfolds as regional tensions spike following renewed military exchanges between Israel and Iran.
+Saudi Arabia announced that its air defense systems successfully intercepted seven missiles launched from Iran amid escalating regional hostilities, while reserving the right to respond to the attacks.
 
-تل ابیب میں دھماکوں کی آوازیں سنی گئی ہیں جبکہ کشیدہ صورتحال کے دوران یروشلم میں ہنگامی سائرن بجا دیے گئے۔ ڈان اور الجزیرہ کی رپورٹ کے مطابق یہ واقعات اسرائیل اور ایران کے درمیان بڑھتی ہوئی کشیدگی کا حصہ ہیں۔
+سعودی عرب نے اعلان کیا ہے کہ اس کے فضائی دفاعی نظام نے ایران سے داغے جانے والے سات میزائلوں کو کامیابی سے رووک دیا ہے، جبکہ ملک نے جوابی کارروائی کا حق محفوظ رکھا ہے۔
 
-First reported by Dawn; also reported by Al Jazeera
+First reported by samaa tv; also reported by Reuters.
 
-#TelAviv #Jerusalem #Israel #BreakingNews
+#SaudiArabia #Iran #MissileInterception #Security #MiddleEast
 ```
 
-### Explosions heard in Dubai as residents receive urgent missile alerts  [NORMAL]
-- Poster: دبئی میں دھماکوں کی آوازیں، شہریوں کو میزائل الرٹس موصول / Explosions in Dubai, missile alerts issued | category other
-- Alternative headline: Residents receive missile alerts as explosions echo across Dubai
+### South Korea Foresees Limited Immediate Energy Impact From Iran War  [NORMAL]
+- Poster: جنوبی کوریا کا ایران جنگ سے توانائی پر فوری اثر نہ پڑنے کا تخمینہ / South Korea: Limited Energy Impact | category economy
+- Alternative headline: South Korea Expects Minimal Short-Term Energy Disruptions From Iran Conflict
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFRUTlB5a3JISDdPRDJzYW5TdGM5bjhqbWNDMG9QY01YdlR1YmFxLXVLVlVCTFpWajBDcFFzLUtnUkRrM1dqUVBfRU5qZU9UUUhaZ21OaE43QWM4aEZYdkZTdjhvSXNTYUZIZGFSbi11dGpkcjE4UVJ5S05IbzA0TkZCRXFmdWRFNm85emNGdlZlYWY2Z2ZSd05BOA?oc=5
-- Supporting coverage: Dawn
-- Keywords: Dubai explosions, missile alerts, Dawn, Dubai residents, Gulf security | hashtags: #Dubai #MissileAlert #UAE #DawnNews
-- Scheduled: Sat 02 Jan, 07:38 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5
+- Supporting coverage: Dawn, Reuters
+- Keywords: South Korea energy impact, Iran war energy, South Korea economy, oil supply | hashtags: #SouthKorea #Energy #IranWar #Economy #Oil
+- Scheduled: Sat 02 Jan, 02:28 PM PKT
 - Caption:
 ```
-Explosions were heard in Dubai while residents received urgent missile alerts, according to a report by Dawn.
+South Korean officials have stated they expect limited immediate impact on national energy supplies despite the ongoing conflict involving Iran.
 
-Explosions were reported in Dubai as local residents received urgent missile alerts on their devices. First reported by Dawn, the development highlights the widening spillover of regional security threats across the Gulf.
+South Korea has assessed that the ongoing military conflict involving Iran will have a limited immediate impact on its domestic energy supplies, though authorities continue to monitor global market developments closely.
 
-ڈان کی رپورٹ کے مطابق دبئی میں دھماکوں کی آوازیں سنی گئی ہیں جبکہ رہائشیوں کو ہنگامی میزائل الرٹس موصول ہوئے ہیں۔ اس صورتحال سے خلیجی خطے میں سکیورٹی خدشات کے مزید پھیلنے کا عندیہ ملتا ہے۔
+جنوبی کوریا نے اندازہ لگایا ہے کہ ایران سے متعلق جاری فوجی تنازع کا اس کی گھریلو توانائی کی فراہمی پر فوری طور پر محدود اثر پڑے گا، اگرچہ حکام عالمی منڈی کی صورتحال پر کڑی نظر رکھے ہوئے ہیں۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Reuters.
 
-#Dubai #MissileAlert #UAE #DawnNews
+#SouthKorea #Energy #IranWar #Economy #Oil
 ```
 
-### Iran vows 'swift, resolute and decisive' response to US-Israeli strikes  [NORMAL]
-- Poster: امریکہ اور اسرائیل کے حملوں پر فوری اور فیصلہ کن جواب دیں گے: ایران / Iran vows decisive response to strikes | category other
-- Alternative headline: Tehran promises fierce and decisive retaliation against joint US-Israeli attacks
+### Renewed Attacks on Iran Drive Fresh Upward Pressure on Oil Prices  [NORMAL]
+- Poster: ایران پر حملوں کے بعد تیل کی قیمتوں میں مزید اضافہ / Renewed Attacks Push Oil Prices Up | category economy
+- Alternative headline: Oil Prices Rise Further Amid Renewed Military Attacks on Iran
 - Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
 - Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
 - Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkhCTHU0NU02NC1adUtNT2JyakhTSHo4aDZRMFpXaUEwQkhNTUZuVUt4d25jNGNRc1htT1JmQk8xd2xzN2hjd1BUMWQ1ZFRDTW0xOFF1bndYVlVxd2xTNW42VjZod0dnN2tCYkM4SUZiSXVDM19yUjBlTVFpYnFFdG5RUEpiUFpZdUQxZTc1MGV2ZkFGUlgtVnJTY0hwamdaeVpoRQ?oc=5
-- Supporting coverage: Dawn
-- Keywords: Iran response, US-Israeli strikes, Tehran, Dawn, military retaliation | hashtags: #Iran #US #Israel #DawnNews
-- Scheduled: Sat 02 Jan, 07:48 AM PKT
+- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
+- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5
+- Supporting coverage: Dawn, Reuters
+- Keywords: oil prices Iran, oil market, Iran attacks, energy prices, crude oil | hashtags: #OilPrices #Iran #Energy #Economy #Market
+- Scheduled: Sat 02 Jan, 02:38 PM PKT
 - Caption:
 ```
-Iran has vowed a swift, resolute, and decisive response following the recent military strikes launched by the US and Israel.
+Fresh military attacks targeting Iran have triggered new upward pressure on global oil prices as market anxieties mount.
 
-Iran has officially vowed a 'swift, resolute and decisive' response to the latest military strikes conducted by US and Israeli forces. Reported by Dawn, the warning signals further escalation and potential retaliation in the unfolding conflict.
+Recent military strikes and renewed tensions involving Iran have exerted fresh upward pressure on international oil prices, as traders weigh potential disruptions to global energy shipments.
 
-امریکہ اور اسرائیل کی طرف سے کیے گئے حالیہ فوجی حملوں کے بعد ایران نے 'فوری، مضبوط اور فیصلہ کن' جواب دینے کا عزم ظاہر کیا ہے۔ ڈان کی رپورٹ کے مطابق اس انتباہ سے تنازع کے مزید پھیلنے اور ممکنہ جوابی کارروائی کے خدشات بڑھ گئے ہیں۔
+ایران پر حالیہ فوجی حملوں اور بڑھتی ہوئی کشیدگی نے بین الاقوامی سطح پر تیل کی قیمتوں میں مزید اضافے کا دباؤ پیدا کر دیا ہے، کیونکہ تاجر عالمی توانائی کی ترسیل میں ممکنہ خلل کا جائزہ لے رہے ہیں۔
 
-First reported by Dawn
+First reported by Dawn; also reported by Reuters.
 
-#Iran #US #Israel #DawnNews
+#OilPrices #Iran #Energy #Economy #Market
 ```
 
-- Indian outlets blocked this run: 5 items
+- Indian outlets blocked this run: 10 items
 
 ## Today
-- News posts published today: 2 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 10
+- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -376,22 +380,18 @@ First reported by Dawn
 - [queued] promo | [YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT | Sat 02 Jan, 02:11 AM PKT
 - [published] normal | US States Declare Cyber Emergencies as AI Attacks Surge | Sat 02 Jan, 02:11 AM PKT
 - [published] normal | Pakistan Exports Surge 26pc to Reach $2.9bn in December | Sat 02 Jan, 02:21 AM PKT
-- [queued] normal | Tom Holland and Zendaya Wedding Topped 2026, Says Dominic Holland | Sat 02 Jan, 02:31 AM PKT
-- [queued] normal | Declan Holmes Shares Emotional New Year Message After Father Eamonn's  | Sat 02 Jan, 02:41 AM PKT
-- [queued] normal | Millie Bobby Brown Welcomes 2027 With Rare Family Photo | Sat 02 Jan, 02:51 AM PKT
-- [queued] normal | Sweden Offers 'High Talent Visa' to Pakistani MPhil and PhD Holders | Sat 02 Jan, 03:01 AM PKT
-- [queued] normal | White House official reveals alleged Iranian plot to assassinate US of | Sat 02 Jan, 06:58 AM PKT
-- [queued] normal | US and Israel launch fresh military strikes against Iran, explosions r | Sat 02 Jan, 07:08 AM PKT
-- [queued] normal | New US Senator El-Sayed says the ongoing Iran war must end immediately | Sat 02 Jan, 07:18 AM PKT
-- [queued] normal | Explosions heard in Tel Aviv and air raid sirens activated in Jerusale | Sat 02 Jan, 07:28 AM PKT
-- [queued] normal | Explosions heard in Dubai as residents receive urgent missile alerts | Sat 02 Jan, 07:38 AM PKT
-- [queued] normal | Iran vows 'swift, resolute and decisive' response to US-Israeli strike | Sat 02 Jan, 07:48 AM PKT
+- [published] normal | Trump Targets Iran and Cuba in Bold New Year Military Strikes | Sat 02 Jan, 01:48 PM PKT
+- [queued] normal | US and Israel Launch Multi-Day Air and Missile Campaign on Iran | Sat 02 Jan, 01:58 PM PKT
+- [queued] normal | Aryna Sabalenka Hires Roger Federer's Former Coach for Greater Control | Sat 02 Jan, 02:08 PM PKT
+- [queued] normal | Saudi Arabia Intercepts Seven Missiles Launched From Iran | Sat 02 Jan, 02:18 PM PKT
+- [queued] normal | South Korea Foresees Limited Immediate Energy Impact From Iran War | Sat 02 Jan, 02:28 PM PKT
+- [queued] normal | Renewed Attacks on Iran Drive Fresh Upward Pressure on Oil Prices | Sat 02 Jan, 02:38 PM PKT
 
 ## Publishing this run
-- Published 'Pakistan Exports Surge 26pc to Reach $2.9bn in December'.
+- Published 'Trump Targets Iran and Cuba in Bold New Year Military Strikes'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 8777 | output tokens: 3382
+- Calls: 3 | prompt tokens: 11101 | output tokens: 3002
 - Errors: 2
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
