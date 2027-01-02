@@ -1,14 +1,15 @@
-# News Hub report - Sat 02 Jan, 01:48 PM PKT
+# News Hub report - Sat 02 Jan, 08:54 PM PKT
 
 ## Collection
-- New items this run: 206 | items in rolling pool: 239
-- Unique story clusters: 173 (duplicates merged: 66)
-- Clusters dropped as already published/queued: 1; unchanged since last analysis: 4
-- Items per outlet: Dawn 24, Al Jazeera 23, Wired 15, Geo News 13, ARY News 12, Dawn Pakistan 11, samaa tv 9, ProPakistani 8, Dawn Latest 7, Profit by Pakistan Today 7, Dunya News 6, TechJuice 6
+- New items this run: 201 | items in rolling pool: 259
+- Unique story clusters: 195 (duplicates merged: 64)
+- Clusters dropped as already published/queued: 4; unchanged since last analysis: 1
+- Items per outlet: Dawn 24, samaa tv 22, Al Jazeera 20, Geo News 15, ARY News 13, Engadget 12, ProPakistani 10, Pakistan Today 8, The Express Tribune 7, Jang Urdu 6, TechJuice 6, Dunya News 3
 - Trend data: Google Trends Pakistan (10 trending queries); discovery signals only, never verification
 
 ## YouTube channel promotions
-- Feed entries checked: 45 | new uploads queued: 0 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Feed entries checked: 45 | new uploads queued: 1 | first-run seeded: 0 | skipped by 8-hour interval: False
+- Adeel Raja: SHEHBAZ SHARIF, NOMINATE TRUMP AGAIN! IRAN WAR & PAKISTAN’S NEW CRISIS | https://www.youtube.com/watch?v=y7i_nG8vjk4
 
 ## Social profile link monitoring (not posters)
 - New links queued: 0 | checked: {} | first-run seeded: {}
@@ -24,167 +25,21 @@
 - No assessed stories available for this ranking in this run.
 
 ## Source health
-- Overall feeds with entries: 112/120 | empty: 3 | failed: 5 | malformed/partial: 5
+- Overall feeds with entries: 114/120 | empty: 3 | failed: 3 | malformed/partial: 3
 - Trusted publisher desks with at least one healthy source: 9/10
 - ATTENTION: Express News Fast Lane | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: UrduPoint | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: Express Tribune Search | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: Dawn Search | HTTP/status=ERROR | entries=0 | malformed=True
 - ATTENTION: Express News TV Search | HTTP/status=200 | entries=0 | malformed=False
 - ATTENTION: Express News TV | HTTP/status=200 | entries=0 | malformed=False
-- ATTENTION: PTI and Judiciary Breaking Desk | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: War | HTTP/status=ERROR | entries=0 | malformed=True
-- ATTENTION: BBC India General Desk | HTTP/status=ERROR | entries=0 | malformed=True
+- ATTENTION: AP World | HTTP/status=ERROR | entries=0 | malformed=True
 - Trusted publisher desks with no healthy source: Express News
 
 ## Selected for the queue
-### Trump Targets Iran and Cuba in Bold New Year Military Strikes  [NORMAL]
-- Poster: ٹرمپ کے ایران اور کیوبا پر فضائی حملے / Trump Launches Strikes on Iran and Cuba | category us_politics
-- Alternative headline: US President Trump Launches Fresh Airstrikes on Iran and Cuba
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn Latest https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn Latest https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy
-- Supporting coverage: Dawn Latest, Reuters
-- Keywords: Trump airstrikes, Iran strikes, Cuba military action, US foreign policy, Donald Trump, Middle East tension | hashtags: #Trump #Iran #Cuba #USPolitics #Airstrikes
-- Scheduled: Sat 02 Jan, 01:48 PM PKT
-- Caption:
-```
-US President Donald Trump has launched military strikes on Iran and Cuba, signaling a major foreign policy gamble as his term enters its final stretch.
-
-US President Donald Trump has ordered military strikes on Iran and Cuba, sending a strong signal that he intends to remain active in foreign policy despite impending changes in Congress. The strikes risk wider conflict, energy disruptions, and heightened tensions with adversaries.
-
-امریکی صدر ڈونلڈ ٹرمپ نے ایران اور کیوبا پر فوجی حملوں کا حکم دیا ہے، جو کہ کانگریس میں تبدیلیوں کے باوجود خارجہ پالیسی میں سرگرم رہنے کا اشارہ ہے۔ ان حملوں سے وسیع تر تنازع، توانائی کی ترسیل میں خلط اور کشیدگی بڑھنے کا خطرہ ہے۔
-
-First reported by Dawn Latest; also reported by Reuters.
-
-#Trump #Iran #Cuba #USPolitics #Airstrikes
-```
-
-### US and Israel Launch Multi-Day Air and Missile Campaign on Iran  [NORMAL]
-- Poster: امریکہ اور اسرائیل کے ایران پر حملے جاری رہنے کا امکان / US-Israel Strikes on Iran to Last Days | category security
-- Alternative headline: US-Israel Strikes on Iran Expected to Last Several Days
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFp6ME1udlAyMDhpYzJDbkVyX0F3eXFpQlNNVFZiV3RnMnlOSUJVMEQyMm5Cdl81N3VIZ2xIanlJZUpGYjdVRWdUSURtdmhtSUVvMUMzNlIwVUJGTjhfV2xmTlRFbEgwWFU0czNsVnZmNXA2YzljWkhZMFpkN2VBNDBySUhnVmFOdTZXRzMteUZzMVpJUzRjYw?oc=5
-- Supporting coverage: Breaking Defense, Aviation Week, Euronews.com, ABC News - Breaking News, Latest News and Videos, Dawn, CNA
-- Keywords: US Israel strikes Iran, Iran conflict, Middle East war, joint military operation, missile attacks | hashtags: #Iran #US #Israel #MiddleEast #BreakingNews
-- Scheduled: Sat 02 Jan, 01:58 PM PKT
-- Caption:
-```
-A new wave of joint US-Israeli air and missile strikes on Iran has triggered immediate regional retaliation and is expected to continue for several days.
-
-The United States and Israel have initiated a major joint military operation against Iran, launching airstrips and missile attacks that triggered immediate military retaliation across the region. Reports indicate the campaign is expected to last for several days.
-
-امریکہ اور اسرائیل نے ایران کے خلاف ایک بڑا مشترکہ فوجی آپریشن شروع کیا ہے، جس کے تحت میزائل اور ہوائی حملے کیے گئے ہیں جس کے جواب میں فوری جوابی کارروائی بھی کی گئی۔ اطلاعات کے مطابق یہ مہم کئی روز تک جاری رہنے کی توقع ہے۔
-
-First reported by Dawn.
-
-#Iran #US #Israel #MiddleEast #BreakingNews
-```
-
-### Aryna Sabalenka Hires Roger Federer's Former Coach for Greater Control  [NORMAL]
-- Poster: اریینا سبالینکا نے فیڈرر کے سابق کوچ کو رکھ لیا / Sabalenka Appoints Federer's Ex-Coach | category sports
-- Alternative headline: Sabalenka Aims for Better Emotional Control With Federer's Ex-Coach
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: ARYnews.tv https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFR5VWFvbHktWGZZWVE2Y1BsdmcyZkhiaUNoMF9Bdk5YV1pqRmJhN3J0YjEwUmJyRjZtSDZLQXVwSDJvZzhyNVp2bk5ROFMxLXZXTWZ5dVk5S1ViYklNLU1nYXRUbThGV09faXNOUlRmMHpBVGNndExDSkl2S094TEZ0RzlBcl9DQmc3cEVB?oc=5
-- Supporting coverage: ARYnews.tv, ARY News, Al Jazeera
-- Keywords: Aryna Sabalenka coach, Roger Federer, tennis news, Sabalenka Brisbane, sports update | hashtags: #Sabalenka #Tennis #RogerFederer #Sports #BrisbaneInternational
-- Scheduled: Sat 02 Jan, 02:08 PM PKT
-- Caption:
-```
-Tennis star Aryna Sabalenka has brought on board Roger Federer's former coach in a bid to gain better control over her game and emotions.
-
-Aryna Sabalenka has appointed Roger Federer's former coach ahead of the new tennis season, aiming to secure more control over her matches and emotional regulation on the court.
-
-اریینا سبالینکا نے نئے ٹینس سیزن سے قبل راجر فیڈرر کے سابق کوچ کو اپنے ساتھ جوڑ لیا ہے، جس کا مقصد اپنے میچوں اور کورٹ پر جذباتی کنٹرول کو بہتر بنانا ہے۔
-
-First reported by ARYnews.tv; also reported by Al Jazeera.
-
-#Sabalenka #Tennis #RogerFederer #Sports #BrisbaneInternational
-```
-
-### Saudi Arabia Intercepts Seven Missiles Launched From Iran  [NORMAL]
-- Poster: سعودی عرب نے ایران سے آنے والے سات میزائل مار گرائے / Saudi Arabia Intercepts Seven Missiles | category security
-- Alternative headline: Saudi Arabia Says Seven Iran-Launched Missiles Intercepted
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - samaa tv https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: samaa tv https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1M1QWpULTdZTF90bUpiRHdYTjN0NVhRMVFkNy1QQkQ5ZF9MZjd4QkFTdjEzZmEyMG14NW0tZ3RvbFJRZjVwRGtyX1I2TFY2aVV3ZS0xYlFIRDRJZUJPWkRPQUNKcGVWdTNINmpnbDhsczYxclotdmNQOXlZZUxsX0dvNEx3QnFPRHhfMHlqazBOVWk3d1JCdFloWQ?oc=5
-- Supporting coverage: Reuters, samaa tv
-- Keywords: Saudi Arabia missiles, Iran missiles intercepted, Saudi defense, regional escalation | hashtags: #SaudiArabia #Iran #MissileInterception #Security #MiddleEast
-- Scheduled: Sat 02 Jan, 02:18 PM PKT
-- Caption:
-```
-Saudi authorities have confirmed the successful interception of seven missiles launched from Iran, reserving the right to respond.
-
-Saudi Arabia announced that its air defense systems successfully intercepted seven missiles launched from Iran amid escalating regional hostilities, while reserving the right to respond to the attacks.
-
-سعودی عرب نے اعلان کیا ہے کہ اس کے فضائی دفاعی نظام نے ایران سے داغے جانے والے سات میزائلوں کو کامیابی سے رووک دیا ہے، جبکہ ملک نے جوابی کارروائی کا حق محفوظ رکھا ہے۔
-
-First reported by samaa tv; also reported by Reuters.
-
-#SaudiArabia #Iran #MissileInterception #Security #MiddleEast
-```
-
-### South Korea Foresees Limited Immediate Energy Impact From Iran War  [NORMAL]
-- Poster: جنوبی کوریا کا ایران جنگ سے توانائی پر فوری اثر نہ پڑنے کا تخمینہ / South Korea: Limited Energy Impact | category economy
-- Alternative headline: South Korea Expects Minimal Short-Term Energy Disruptions From Iran Conflict
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHlDS1J0N1RyQWNQMTNmWXZRZGphcXQxeWZDbHM5ekxFa1BwX2NsWm9JMXdkLVZIRnlhOGFUaFpXZnVQUzZSUzB2RGRfNjloNHV0SFAtYlVMSGVqN3gwcnFlT2lvWGZMRzdNbVNDT1VkLVc2THJBRWtOZTNYelV3MjY0Q0pfQnJYMTRIWkY5TmhxZC1lNGpLQlN2S0ROZFdxT0xXMUNYZEcwUQ?oc=5
-- Supporting coverage: Dawn, Reuters
-- Keywords: South Korea energy impact, Iran war energy, South Korea economy, oil supply | hashtags: #SouthKorea #Energy #IranWar #Economy #Oil
-- Scheduled: Sat 02 Jan, 02:28 PM PKT
-- Caption:
-```
-South Korean officials have stated they expect limited immediate impact on national energy supplies despite the ongoing conflict involving Iran.
-
-South Korea has assessed that the ongoing military conflict involving Iran will have a limited immediate impact on its domestic energy supplies, though authorities continue to monitor global market developments closely.
-
-جنوبی کوریا نے اندازہ لگایا ہے کہ ایران سے متعلق جاری فوجی تنازع کا اس کی گھریلو توانائی کی فراہمی پر فوری طور پر محدود اثر پڑے گا، اگرچہ حکام عالمی منڈی کی صورتحال پر کڑی نظر رکھے ہوئے ہیں۔
-
-First reported by Dawn; also reported by Reuters.
-
-#SouthKorea #Energy #IranWar #Economy #Oil
-```
-
-### Renewed Attacks on Iran Drive Fresh Upward Pressure on Oil Prices  [NORMAL]
-- Poster: ایران پر حملوں کے بعد تیل کی قیمتوں میں مزید اضافہ / Renewed Attacks Push Oil Prices Up | category economy
-- Alternative headline: Oil Prices Rise Further Amid Renewed Military Attacks on Iran
-- Scores: {'importance': 0, 'trend_score': 0, 'viral_potential': 0, 'pakistan_relevance': 0, 'public_interest': 0, 'urgency': 0, 'confidence': 0, 'composite': 0} | lifecycle emerging | claim status publisher_report
-- Why ranked: Direct publisher lane; no AI assessment or second-source check. | Why Pakistan cares: Published by an established Pakistani newsroom.
-- Trend evidence (not_assessed): none
-- Original source: published_report - Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5 | basis: Original publisher feed/search item; direct publishing lane.
-- Discovery source: Dawn https://news.google.com/rss/articles/CBMingFBVV95cUxNR2NJTVByVExWR2ROWW8yaWhfVjZFUmFPOTd0Y2xNRXMwVVVyd2I2bjZQY2dzc0s2Nks1YXltNEU4VFE2VV9FWG1vWHBkc2NWSXhPZkkzTTlvNVZKZEJwWmtFem1hdEJmX1VWNDVZdWxRaG1rVTV0TmVwVE1aV1p1VkN6V1R0Q0VJNmdhNWV6UDItUmhyaDM3OXBSM3ZLUQ?oc=5
-- Supporting coverage: Dawn, Reuters
-- Keywords: oil prices Iran, oil market, Iran attacks, energy prices, crude oil | hashtags: #OilPrices #Iran #Energy #Economy #Market
-- Scheduled: Sat 02 Jan, 02:38 PM PKT
-- Caption:
-```
-Fresh military attacks targeting Iran have triggered new upward pressure on global oil prices as market anxieties mount.
-
-Recent military strikes and renewed tensions involving Iran have exerted fresh upward pressure on international oil prices, as traders weigh potential disruptions to global energy shipments.
-
-ایران پر حالیہ فوجی حملوں اور بڑھتی ہوئی کشیدگی نے بین الاقوامی سطح پر تیل کی قیمتوں میں مزید اضافے کا دباؤ پیدا کر دیا ہے، کیونکہ تاجر عالمی توانائی کی ترسیل میں ممکنہ خلل کا جائزہ لے رہے ہیں۔
-
-First reported by Dawn; also reported by Reuters.
-
-#OilPrices #Iran #Energy #Economy #Market
-```
-
-- Indian outlets blocked this run: 10 items
+- Indian outlets blocked this run: 7 items
 
 ## Today
-- News posts published today: 3 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 5
+- News posts published today: 4 (maximum 144; no daily volume target) | current spacing: 10 min | normal stories waiting: 0
 
 ## Queue status
 - [published] normal | Rawalpindi ATC defers verdict in Aleema Khan protest case until Dec 16 | Thu 26 Nov, 03:57 PM PKT
@@ -375,26 +230,34 @@ First reported by Dawn; also reported by Reuters.
 - [published] normal | PM Shehbaz has devised formula for new provinces debate, says Sanaulla | Thu 31 Dec, 11:56 PM PKT
 - [published] normal | New Zealand rings in 2027 with stunning fireworks display | Fri 01 Jan, 12:06 AM PKT
 - [published] normal | Dawn releases its special cartoon for the start of 2026. | Fri 01 Jan, 04:59 AM PKT
-- [queued] promo | [YouTube] MARYAM NAWAZ’S DRONE SHOW GOES VIRAL | WILL IMRAN KHAN BE FR | Fri 01 Jan, 06:59 PM PKT
 - [published] normal | Govt extends petrol pricing arrangement to Jan 7, refineries' burden c | Fri 01 Jan, 06:59 PM PKT
-- [queued] promo | [YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT | Sat 02 Jan, 02:11 AM PKT
+- [published] promo | [YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT | Sat 02 Jan, 02:11 AM PKT
 - [published] normal | US States Declare Cyber Emergencies as AI Attacks Surge | Sat 02 Jan, 02:11 AM PKT
 - [published] normal | Pakistan Exports Surge 26pc to Reach $2.9bn in December | Sat 02 Jan, 02:21 AM PKT
 - [published] normal | Trump Targets Iran and Cuba in Bold New Year Military Strikes | Sat 02 Jan, 01:48 PM PKT
-- [queued] normal | US and Israel Launch Multi-Day Air and Missile Campaign on Iran | Sat 02 Jan, 01:58 PM PKT
-- [queued] normal | Aryna Sabalenka Hires Roger Federer's Former Coach for Greater Control | Sat 02 Jan, 02:08 PM PKT
-- [queued] normal | Saudi Arabia Intercepts Seven Missiles Launched From Iran | Sat 02 Jan, 02:18 PM PKT
-- [queued] normal | South Korea Foresees Limited Immediate Energy Impact From Iran War | Sat 02 Jan, 02:28 PM PKT
-- [queued] normal | Renewed Attacks on Iran Drive Fresh Upward Pressure on Oil Prices | Sat 02 Jan, 02:38 PM PKT
+- [queued] promo | [YouTube] SHEHBAZ SHARIF, NOMINATE TRUMP AGAIN! IRAN WAR & PAKISTAN’S  | Sat 02 Jan, 08:54 PM PKT
 
 ## Publishing this run
-- Published 'Trump Targets Iran and Cuba in Bold New Year Military Strikes'.
+- Published '[YouTube] DG ISPR’S MEDIA FREEDOM CLAIM | UMAR CHEEMA’S LATEST “WARDAT”!'.
 
 ## Gemini usage
-- Calls: 3 | prompt tokens: 11101 | output tokens: 3002
-- Errors: 2
+- Calls: 7 | prompt tokens: 208 | output tokens: 87
+- Errors: 7
+  - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
   - Gemini gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes i
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi
+  - Gemini gemini-3.5-flash-lite: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spi

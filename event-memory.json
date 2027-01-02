@@ -359544,7 +359544,1405 @@
         "basis": "Original publisher feed/search item; direct publishing lane."
       },
       "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "db51bd42abbae4ac88c039bf",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:55:37+00:00",
+      "last_update": "2027-01-02T15:48:57+00:00",
+      "event": "PIA suspends flights to UAE, Dammam and Riyadh",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "dammam",
+        "flights",
+        "pia",
+        "riyadh",
+        "suspends",
+        "uae"
+      ],
+      "source_excerpt": "PIA suspends flights to UAE, Dammam and Riyadh",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://www.techjuice.pk/pia-temporarily-suspends-flights-to-uae-and-two-major-saudi-cities/",
+          "published_at": "2027-01-02T13:55:37+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pia-suspends-flights-to-uae-dammam-and-riyadh",
+          "published_at": "2027-01-02T14:27:26+00:00"
+        },
+        {
+          "name": "Profit by Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObVFaWmdrR0tKRWZLeU9KVlJaR2NrMEZRbzlnNml5MGtqZFRSWlJLbmlhUGhuSXhYSlRtRmh1U0J2SmNBVTNIWU9KeGxadGVoWl9FZENSV2xJRTk1NzJNQTFuX1NDM1F3MERTeUE5M3RuZVJuWFl0ZGh5T2lOcGQ3cjNOcTlYWTNVLVlXc05XMFBrZDFZLXQ4anNGOGN0Z3c5M250TmVkcDlIZDNTemRqSTUwc3lmdUt6ZXF5NG1SM2puejJBNktha2V1Sk1BZ2hJWTdVb1ZSM1dYcjA?oc=5",
+          "published_at": "2027-01-02T14:40:18+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697433-pia-temporarily-suspends-flights-to-uae-dammam-and-riyadh-amid-mideast-tensions",
+          "published_at": "2027-01-02T14:42:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWZBVFBYVlZSS1VESzM5X2VpaEg1SWJoWm9qZTlSdjR4M2tqNHZiWDBLRjExVGxWLUV6Mmd1SWJkMmhxUGJORVJheTRMV0Y1S2RRTk9Ub196MHItZFdva3VtUUs4U05LcE8wbUxJN3BYVzJzVndSZGtGc2JuTnh3Rk1HUWxGdy1jcDFoRm85YkhnY0lJOVBoX05LTTVsdVNsWGhLZHpNYV9ORy1Fdy1DTmFn?oc=5",
+          "published_at": "2027-01-02T14:42:00+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZWJIeEhHek5KbkxxMmFmdGI4QzB3UWRiVFZXd29qYTlpOXFlNnJVYndvbkJfYnV2a2FMY29iTFZxdWx3bnJZNTZDSGlWdVprSllFMjI2STlGYWFzMFh2TWoxeUxnQ3dNQjdIZl90MEpaQ3JLelJ2VmFPQjZoNlBNOGtrdE5aTnpqM2R1T0lhVC1SR0IxdFNwTi11bnFCazdXMlR4S0F0R21OSHhpakVSRDl1MnFFQ3NaZGgzRzZ4Vm5PNVNZVV9N?oc=5",
+          "published_at": "2027-01-02T15:48:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pia-suspends-flights-to-uae-dammam-and-riyadh",
+        "publisher_url": "https://arynews.tv/pia-suspends-flights-to-uae-dammam-and-riyadh",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e27b4dcf8f6ce193bc974cd6",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:26:00+00:00",
+      "last_update": "2027-01-02T15:20:32+00:00",
+      "event": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "against",
+        "air",
+        "all",
+        "and",
+        "biggest",
+        "blast",
+        "bomb",
+        "bombs",
+        "east",
+        "file",
+        "gbu",
+        "handout",
+        "has",
+        "iran",
+        "israel",
+        "its",
+        "massive",
+        "middle",
+        "mother",
+        "nicknamed",
+        "non",
+        "nuclear",
+        "ordnance",
+        "paris",
+        "photo",
+        "pictured",
+        "resume",
+        "reuters",
+        "says",
+        "states",
+        "strikes",
+        "the",
+        "this",
+        "undated",
+        "united",
+        "used",
+        "weapon",
+        "what"
+      ],
+      "source_excerpt": "The GBU-43/B Massive Ordnance Air Blast bomb is pictured in this undated handout photo. — Reuters/File PARIS: The United States says it has used its biggest non-nuclear weapon, nicknamed the \"Mother of All Bombs\", against Iran as it and Israel resume strikes against the Middle East...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697425-us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+          "published_at": "2027-01-02T13:26:00+00:00"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T15:20:32+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697425-us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+        "publisher_url": "https://www.geo.tv/latest/697425-us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "6ecc13ce9282d7d8a7e7217f",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:00:25+00:00",
+      "last_update": "2027-01-02T14:44:50+00:00",
+      "event": "Oil price seen surging towards $100 after US attacks on Iran",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "100",
+        "after",
+        "again",
+        "airstrikes",
+        "and",
+        "any",
+        "attack",
+        "attacks",
+        "back",
+        "barrel",
+        "expected",
+        "first",
+        "for",
+        "from",
+        "gulf",
+        "iran",
+        "israeli",
+        "jump",
+        "markets",
+        "monday",
+        "november",
+        "oil",
+        "price",
+        "prompted",
+        "renewed",
+        "reopen",
+        "said",
+        "saturday",
+        "seen",
+        "ship",
+        "shipping",
+        "since",
+        "strangle",
+        "surging",
+        "the",
+        "threats",
+        "time",
+        "towards",
+        "when",
+        "would"
+      ],
+      "source_excerpt": "The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf. Iran said on Saturday it would attack any ship in the",
+      "sources": [
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+          "published_at": "2027-01-02T13:00:25+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlg1TGpVSmlOVTdpamUtU01HMENpSXVzWFAwVVRXRDhHX0otN0dObkhHbjc4Y25NSHNoTWpuM3JxcjNRR2JSZ0ZWcGlKN3UwVUI3Z2NtYVpjcnFoXzFDeHNaZ0ZIMExLUUJiZHdDZE1MNFlJRmlmUy1IVlMtTWtObndEQWphaVU4OVU1V0gzWV95VWlQdlE?oc=5",
+          "published_at": "2027-01-02T14:41:48+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+          "published_at": "2027-01-02T14:44:50+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Latest",
+        "url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+        "publisher_url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b3b973cab4b38065ff97d141",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:05:51+00:00",
+      "last_update": "2027-01-02T14:05:51+00:00",
+      "event": "Embassy advises Pakistanis in Saudi Arabia to stay alert, avoid sharing unverified reports",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advises",
+        "alert",
+        "arabia",
+        "avoid",
+        "dawn",
+        "embassy",
+        "pakistanis",
+        "reports",
+        "saudi",
+        "sharing",
+        "stay",
+        "unverified"
+      ],
+      "source_excerpt": "Embassy advises Pakistanis in Saudi Arabia to stay alert, avoid sharing unverified reports Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMzczdHZ6UFFEVElMM28zZnM2MnU1ZUZiSHZyTWF4YXlxb3A2QjN3c1JQbEdlNUxfdUF4bzBCTF81bHlZTzNBT3ZLQnFKaDFVQ3NrblJfWVlPQzA2RkMwUjJnZFpUaE0tUDc0N1o1eWpiWUt5UFptTkFkLVJ2d2xTd0lzRklzYlB4eUJRektQUHJITkRTWk40Z0w4OUd1Q01WaC04WlNWQlhDOGlPZHp1R0I5QXM3X1Atd2lLa2pYTTc?oc=5",
+          "published_at": "2027-01-02T14:05:51+00:00"
+        },
+        {
+          "name": "Dawn Latest",
+          "url": "https://www.dawn.com/news/2055576/embassy-advises-pakistanis-in-saudi-arabia-to-stay-alert-avoid-sharing-unverified-reports",
+          "published_at": "2027-01-02T14:05:51+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMzczdHZ6UFFEVElMM28zZnM2MnU1ZUZiSHZyTWF4YXlxb3A2QjN3c1JQbEdlNUxfdUF4bzBCTF81bHlZTzNBT3ZLQnFKaDFVQ3NrblJfWVlPQzA2RkMwUjJnZFpUaE0tUDc0N1o1eWpiWUt5UFptTkFkLVJ2d2xTd0lzRklzYlB4eUJRektQUHJITkRTWk40Z0w4OUd1Q01WaC04WlNWQlhDOGlPZHp1R0I5QXM3X1Atd2lLa2pYTTc?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "574df772b1e0325a66747de1",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T12:52:51+00:00",
+      "last_update": "2027-01-02T15:28:53+00:00",
+      "event": "PPP lawmakers, Sindh ministers placed on no-fly list",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "fly",
+        "lawmakers",
+        "list",
+        "ministers",
+        "placed",
+        "ppp",
+        "sindh"
+      ],
+      "source_excerpt": "PPP lawmakers, Sindh ministers placed on no-fly list",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/ppp-lawmakers-sindh-ministers-placed-on-no-fly-list",
+          "published_at": "2027-01-02T12:52:51+00:00"
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclY5dk51UzVIcDJrUzlrajV4bnZ5OXI2VE83MFBHUnc3YlcyN1Y1NlFOd1BITnF2Ym5wWEM5RXFfQ210YVlIZncyYlBNUl90dlhsOU5ieHl5V1R3dXpYY0xEOWt6clRRUG4zMDBueGViWHFpX3N0UTlKUzA3TEZwSk81OGtUU3JNc3ljWHQwR21mSE1FWXFndkIzOW94Qnp1OFRxc0oyWW1EQQ?oc=5",
+          "published_at": "2027-01-02T15:28:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/ppp-lawmakers-sindh-ministers-placed-on-no-fly-list",
+        "publisher_url": "https://arynews.tv/ppp-lawmakers-sindh-ministers-placed-on-no-fly-list",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5e27f2c15818a09aa1bbab39",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:27:33+00:00",
+      "last_update": "2027-01-02T14:27:33+00:00",
+      "event": "Zardari approves eight reform ordinances for KP",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "approves",
+        "eight",
+        "for",
+        "ordinances",
+        "reform",
+        "samaa",
+        "zardari"
+      ],
+      "source_excerpt": "Zardari approves eight reform ordinances for KP samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0ZNYTNUQXhfVEV0MlZ4SUttNHpUNHRabzVPSThUblNtVmdBQkpfRTBZLWZEWkxaMUFUWnhBTnBQdEJxZjBlbmZFV3BIbGoyZ1hvajN6MU5OU0NVR2hFbHQ2ZUJrRWtWM2tyQ3ZOaTVqOVdUUkxsM2RiVV9GNTZPVDRKT3hMdTg?oc=5",
+          "published_at": "2027-01-02T14:27:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0ZNYTNUQXhfVEV0MlZ4SUttNHpUNHRabzVPSThUblNtVmdBQkpfRTBZLWZEWkxaMUFUWnhBTnBQdEJxZjBlbmZFV3BIbGoyZ1hvajN6MU5OU0NVR2hFbHQ2ZUJrRWtWM2tyQ3ZOaTVqOVdUUkxsM2RiVV9GNTZPVDRKT3hMdTg?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b5d5a9dbedaa581e0ed191a3",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:41:13+00:00",
+      "last_update": "2027-01-02T14:41:13+00:00",
+      "event": "Dar-e-Nijaat: Lessons from the Last Episode",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dar",
+        "episode",
+        "from",
+        "last",
+        "lessons",
+        "nijaat",
+        "the"
+      ],
+      "source_excerpt": "Dar-e-Nijaat: Lessons from the Last Episode",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/dar-e-nijaat-lessons-from-the-last-episode",
+          "published_at": "2027-01-02T14:41:13+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/dar-e-nijaat-lessons-from-the-last-episode",
+        "publisher_url": "https://arynews.tv/dar-e-nijaat-lessons-from-the-last-episode",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "ffceea59a2d7a6833b65ed2b",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:25:22+00:00",
+      "last_update": "2027-01-02T14:30:17+00:00",
+      "event": "‘Dar-e-Nijaat’ draws strong response as cast thinks viewers after finale",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "cast",
+        "dar",
+        "draws",
+        "finale",
+        "nijaat",
+        "response",
+        "samaa",
+        "strong",
+        "thinks",
+        "viewers"
+      ],
+      "source_excerpt": "‘Dar-e-Nijaat’ draws strong response as cast thinks viewers after finale samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb2M4U1pHeGdUWGV6RHVlaGhSeFdEdnFNdEZKUnRsX1VoQkJNcG94aFhJdDdWcnp3UUdvRV9HVUs3Q1lIajBFczJTY2ZyZzdrLWxtVUVCLW5DdWQzNk9rYzdiWmdoYTRRUWxTZVJGQmZ5eFNjU196TkFGOFdPR0pYQnJDalI1c3VLMkROY2ZkQXBaMTliT3ZxcExLdUZYNnRQQUFLVzJ2V3FScldFQWIzWWlzc19fdFk?oc=5",
+          "published_at": "2027-01-02T14:25:22+00:00"
+        },
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDBaTDJ3b2ZpR3laVnIybEtRSlJ3SUlEQlRoWlZCeWVIektNR1h0TWZySGdLYUJyS2I4X2JwcXBLZElNRGp2YVp4UEVTUDYxQnJmWW1nX19IelVJXy1FNTRLQjNzR25SeGNsRFdNR0w4Mk5uV1REZHc1cmQ4Znk5SnpqY2hOMWRzU3NDdTdqdTdmaGxsVWtHRkpOcEtqT0hzSEdDOA?oc=5",
+          "published_at": "2027-01-02T14:30:17+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb2M4U1pHeGdUWGV6RHVlaGhSeFdEdnFNdEZKUnRsX1VoQkJNcG94aFhJdDdWcnp3UUdvRV9HVUs3Q1lIajBFczJTY2ZyZzdrLWxtVUVCLW5DdWQzNk9rYzdiWmdoYTRRUWxTZVJGQmZ5eFNjU196TkFGOFdPR0pYQnJDalI1c3VLMkROY2ZkQXBaMTliT3ZxcExLdUZYNnRQQUFLVzJ2V3FScldFQWIzWWlzc19fdFk?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "653411fb3258788a06892c97",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:21:58+00:00",
+      "last_update": "2027-01-02T13:21:58+00:00",
+      "event": "FATA/PATA Chambers core committee welcomes industrial power tariff cut",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "chambers",
+        "committee",
+        "core",
+        "cut",
+        "fata",
+        "industrial",
+        "pata",
+        "power",
+        "tariff",
+        "welcomes"
+      ],
+      "source_excerpt": "FATA/PATA Chambers core committee welcomes industrial power tariff cut",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/fata-pata-chambers-core-committee-welcomes-industrial-power-tariff-cut",
+          "published_at": "2027-01-02T13:21:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/fata-pata-chambers-core-committee-welcomes-industrial-power-tariff-cut",
+        "publisher_url": "https://arynews.tv/fata-pata-chambers-core-committee-welcomes-industrial-power-tariff-cut",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "813a8dfa022860dd442c1e8f",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:47:02+00:00",
+      "last_update": "2027-01-02T15:23:15+00:00",
+      "event": "Brighton halt Manchester United revival in six-goal thriller",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "brighton",
+        "express",
+        "goal",
+        "halt",
+        "manchester",
+        "revival",
+        "six",
+        "the",
+        "thriller",
+        "tribune",
+        "united"
+      ],
+      "source_excerpt": "Brighton halt Manchester United revival in six-goal thriller The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNVBtejBSWXJxSFoxY1BLWElQWFdiVF84WXFUakw3NUMtREkzeHZIUTJSM2xDcVlfU0J0N2ljanRaTWhQdnYtNUxzWk1oaUlLQlVYcFN4ZGw3NWxqTXdlak1pbS1OTjNTbWU0Yjc0cjYzWFdi0gF8QVVfeXFMTUxlOTVhdnRPSVUxU1hmVFB4SGxXdDJPbVhDSER4Z3l4M3B1ellKVTZuSHZhZEpFY3dUTDhnbGpKcG9TeUFWQ2VyOXQzVGZYMFUtaXpWc21aRm1adGpscS1OanJQMEhQY2dydlA5Vmowa01OVzkybHNuRXV1ag?oc=5",
+          "published_at": "2027-01-02T14:47:02+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/brighton-halt-man-utd-revival-in-six-goal-thriller",
+          "published_at": "2027-01-02T15:23:15+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNVBtejBSWXJxSFoxY1BLWElQWFdiVF84WXFUakw3NUMtREkzeHZIUTJSM2xDcVlfU0J0N2ljanRaTWhQdnYtNUxzWk1oaUlLQlVYcFN4ZGw3NWxqTXdlak1pbS1OTjNTbWU0Yjc0cjYzWFdi0gF8QVVfeXFMTUxlOTVhdnRPSVUxU1hmVFB4SGxXdDJPbVhDSER4Z3l4M3B1ellKVTZuSHZhZEpFY3dUTDhnbGpKcG9TeUFWQ2VyOXQzVGZYMFUtaXpWc21aRm1adGpscS1OanJQMEhQY2dydlA5Vmowa01OVzkybHNuRXV1ag?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "01ce1151a0700b5da6311196",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:35:00+00:00",
+      "last_update": "2027-01-02T15:35:00+00:00",
+      "event": "Gold price in Pakistan latest - January 2, 2027",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "2027",
+        "gold",
+        "january",
+        "latest",
+        "pakistan",
+        "price",
+        "samaa"
+      ],
+      "source_excerpt": "Gold price in Pakistan latest - January 2, 2027 samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1FOTnJUMTgzQlY4bGdORDAyS0xtUmZmNE1zT0Y2NUpZZXdhcV8yUkJfVlpyUjF6VjVNZ3EzcW1HRUg1cVpjeV8wRjVVcmRnS09VOWx5RWtfRVhVZVRRXzZkR1hzcjdRWkQtWWQxWW8tMkFrOFZ3ekt1OXpTMGRnVHdHTzJQQ1k?oc=5",
+          "published_at": "2027-01-02T15:35:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1FOTnJUMTgzQlY4bGdORDAyS0xtUmZmNE1zT0Y2NUpZZXdhcV8yUkJfVlpyUjF6VjVNZ3EzcW1HRUg1cVpjeV8wRjVVcmRnS09VOWx5RWtfRVhVZVRRXzZkR1hzcjdRWkQtWWQxWW8tMkFrOFZ3ekt1OXpTMGRnVHdHTzJQQ1k?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "d861d0916e535f9b8d465c7f",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:11:10+00:00",
+      "last_update": "2027-01-02T14:11:10+00:00",
+      "event": "Pakistan condemns Iran, Gulf attacks, offers mediation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "condemns",
+        "gulf",
+        "iran",
+        "mediation",
+        "offers",
+        "pakistan",
+        "samaa"
+      ],
+      "source_excerpt": "Pakistan condemns Iran, Gulf attacks, offers mediation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG9ncFN5N3VscGZ1MEhsR3ZGX2xHcHFmWDZNUnBROGdrellzbE5ubHBIQmlYVy1KeEJGSnZZVkZvVzV1eFljLTVnUEo3YmZEUE94Ylktclg0SjVIM1JhV0V3eHJsZ1lTM01BTHI3ZFNyRmQyT0xFdnhYWG1kc2E5RWdQZzJic203bzFCMw?oc=5",
+          "published_at": "2027-01-02T14:11:10+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG9ncFN5N3VscGZ1MEhsR3ZGX2xHcHFmWDZNUnBROGdrellzbE5ubHBIQmlYVy1KeEJGSnZZVkZvVzV1eFljLTVnUEo3YmZEUE94Ylktclg0SjVIM1JhV0V3eHJsZ1lTM01BTHI3ZFNyRmQyT0xFdnhYWG1kc2E5RWdQZzJic203bzFCMw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "1c92143360a9e190395f8459",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:51:09+00:00",
+      "last_update": "2027-01-02T14:51:09+00:00",
+      "event": "Islamabad MoU was 'fine', Trump says",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "dawn",
+        "fine",
+        "islamabad",
+        "mou",
+        "says",
+        "trump",
+        "was"
+      ],
+      "source_excerpt": "Islamabad MoU was 'fine', Trump says Dawn",
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZVWcydUQzeTVQNmlUYVhMejNIemRmOC1UaG9RTkM2Rm93dmNWc3FfMUtocFB6dFlKdnlJYXE0RjRJSUU2NkJfbVFwNVVmT1JrcmVrUXJ3ekZaZTZTT2E4ZjV3ek1xWFc5MXZDMXNwcmdoZl9tb1E?oc=5",
+          "published_at": "2027-01-02T14:51:09+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZVWcydUQzeTVQNmlUYVhMejNIemRmOC1UaG9RTkM2Rm93dmNWc3FfMUtocFB6dFlKdnlJYXE0RjRJSUU2NkJfbVFwNVVmT1JrcmVrUXJ3ekZaZTZTT2E4ZjV3ek1xWFc5MXZDMXNwcmdoZl9tb1E?oc=5",
+        "publisher_url": "https://www.dawn.com",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "0d1599bcaa0c1389c4ee2b7c",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:19:33+00:00",
+      "last_update": "2027-01-02T14:19:33+00:00",
+      "event": "Pakistan condemns attacks on Iran, urges restraint and return to diplomacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "attacks",
+        "condemns",
+        "diplomacy",
+        "express",
+        "iran",
+        "pakistan",
+        "restraint",
+        "return",
+        "the",
+        "tribune",
+        "urges"
+      ],
+      "source_excerpt": "Pakistan condemns attacks on Iran, urges restraint and return to diplomacy The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGt1RGpBekZBUlc1Q1ItRzg2ZTZvN0RIZy1SRERpMWZXQUVLRmVyeElibDcxaGtkSFJCX2k2WTItQ1VfOG96VGVlRG1BUFdaVG8wTFREeU9vRGp3UEdtazYzOUl4VGhvUVh0QlUwUDUzQVBCQzB3S0p2TEE2S1cxanZBU19wekZ4d0VoaHdIa2dZUVFxcjhMZm5iQl9ZeFZ4akwtME9Db2lObXZrUEtQaERwLUpMZHJfdWtF?oc=5",
+          "published_at": "2027-01-02T14:19:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGt1RGpBekZBUlc1Q1ItRzg2ZTZvN0RIZy1SRERpMWZXQUVLRmVyeElibDcxaGtkSFJCX2k2WTItQ1VfOG96VGVlRG1BUFdaVG8wTFREeU9vRGp3UEdtazYzOUl4VGhvUVh0QlUwUDUzQVBCQzB3S0p2TEE2S1cxanZBU19wekZ4d0VoaHdIa2dZUVFxcjhMZm5iQl9ZeFZ4akwtME9Db2lObXZrUEtQaERwLUpMZHJfdWtF?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "553b62406b0dc6238dc55848",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:53:12+00:00",
+      "last_update": "2027-01-02T14:53:12+00:00",
+      "event": "Karachi retain Sindh Games crown",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "crown",
+        "express",
+        "games",
+        "karachi",
+        "retain",
+        "sindh",
+        "the",
+        "tribune"
+      ],
+      "source_excerpt": "Karachi retain Sindh Games crown The Express Tribune",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPLWVlc2RSZF85RjdTVm80akkybDNzVFAzeVRaVHNvNTV3b0tfWHRScFp3VVM3TjZwaDFVRDJXYVB6WHJtR1JUNnhnczhZV1JOTTFnQzVIQkNTdmdiRWlZSUFWRksxTWtWd1ZJSElpbDZpUmtlVTA1TdIBgAFBVV95cUxPbXZweFhvX1JnQWg5eHZnZXBjU1FTa1FlanZYMmY3a2Z5OTZHYjdLa21OcGVMR1R2cFk5dTRCWk5Oem1zc1BsRVNEelFmTU9Ndl8zd1BONXF5d094amxrcFk4Rnl4Z3g1dU9iUXN4ckJVbFVpUzJxc2tsbjFoTm9ISg?oc=5",
+          "published_at": "2027-01-02T14:53:12+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPLWVlc2RSZF85RjdTVm80akkybDNzVFAzeVRaVHNvNTV3b0tfWHRScFp3VVM3TjZwaDFVRDJXYVB6WHJtR1JUNnhnczhZV1JOTTFnQzVIQkNTdmdiRWlZSUFWRksxTWtWd1ZJSElpbDZpUmtlVTA1TdIBgAFBVV95cUxPbXZweFhvX1JnQWg5eHZnZXBjU1FTa1FlanZYMmY3a2Z5OTZHYjdLa21OcGVMR1R2cFk5dTRCWk5Oem1zc1BsRVNEelFmTU9Ndl8zd1BONXF5d094amxrcFk4Rnl4Z3g1dU9iUXN4ckJVbFVpUzJxc2tsbjFoTm9ISg?oc=5",
+        "publisher_url": "https://tribune.com.pk",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3f147569409edfb96d5783b7",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:41:33+00:00",
+      "last_update": "2027-01-02T15:41:33+00:00",
+      "event": "PM Shehbaz Sharif Meets National Assembly Speaker Sardar Ayaz Sadiq | Dunya News.",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "assembly",
+        "ayaz",
+        "dunya",
+        "meets",
+        "national",
+        "news",
+        "sadiq",
+        "sardar",
+        "sharif",
+        "shehbaz",
+        "speaker"
+      ],
+      "source_excerpt": "PM Shehbaz Sharif Meets National Assembly Speaker Sardar Ayaz Sadiq | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMkl6UHlrSWZ1RTJ0aDE5SU1KbWZfQlBsb1I3UUJMU2NPYlYwalpHRVdfR3FWWXdyN3ZzX2s2Q0dmdWJBdWw3MEUtR3hRY0RSVEYzQjhMY0tSMHB1S19aRGhDc2hiNGtMMVp2VFZreVlES2lhQm83Nm9RVTNsZFBtRmJtU09xejVZRjZTMDcxV2gtMWNsRGpZN1VrZUdmcnVCZDIzeUppZktwMnBRdEJCS1RINW5XOGhzTHpIYWphZ2UwRERqUWQ3TXFOY1AxaU5GWUE?oc=5",
+          "published_at": "2027-01-02T15:41:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMkl6UHlrSWZ1RTJ0aDE5SU1KbWZfQlBsb1I3UUJMU2NPYlYwalpHRVdfR3FWWXdyN3ZzX2s2Q0dmdWJBdWw3MEUtR3hRY0RSVEYzQjhMY0tSMHB1S19aRGhDc2hiNGtMMVp2VFZreVlES2lhQm83Nm9RVTNsZFBtRmJtU09xejVZRjZTMDcxV2gtMWNsRGpZN1VrZUdmcnVCZDIzeUppZktwMnBRdEJCS1RINW5XOGhzTHpIYWphZ2UwRERqUWQ3TXFOY1AxaU5GWUE?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "b0bb1cc3a381ef5e375ce47c",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:42:30+00:00",
+      "last_update": "2027-01-02T15:42:30+00:00",
+      "event": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "all",
+        "and",
+        "attacks",
+        "back",
+        "condemned",
+        "condemns",
+        "countries",
+        "diplomacy",
+        "east",
+        "escalation",
+        "following",
+        "fresh",
+        "gulf",
+        "iran",
+        "israel",
+        "israeli",
+        "launched",
+        "life",
+        "middle",
+        "pakistan",
+        "resume",
+        "retaliatory",
+        "roared",
+        "saturday",
+        "sides",
+        "states",
+        "strikes",
+        "targeted",
+        "targeting",
+        "tehran",
+        "that",
+        "the",
+        "united",
+        "urged",
+        "urges",
+        "war",
+        "wave",
+        "well"
+      ],
+      "source_excerpt": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. The Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted",
+      "sources": [
+        {
+          "name": "Dawn Pakistan",
+          "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+          "published_at": "2027-01-02T15:42:30+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dawn Pakistan",
+        "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+        "publisher_url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "2271880bf687bedb9a8177c7",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:40:00+00:00",
+      "last_update": "2027-01-02T15:40:00+00:00",
+      "event": "Pakistan T20I captain Sahibzada Farhan blessed with baby girl",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "and",
+        "arrival",
+        "baby",
+        "blessed",
+        "blessing",
+        "captain",
+        "daughter",
+        "describing",
+        "farhan",
+        "girl",
+        "greatest",
+        "hand",
+        "her",
+        "his",
+        "instagram",
+        "life",
+        "pakistan",
+        "pcb",
+        "sahibzada",
+        "sahibzadafarhanofficial",
+        "saturday",
+        "shared",
+        "t20i",
+        "the",
+        "tiny",
+        "welcomed",
+        "with"
+      ],
+      "source_excerpt": "Pakistan's T20I captain Sahibzada Farhan and a tiny hand of his daughter . — PCB/ Instagram @sahibzadafarhanofficial Pakistan’s T20I captain Sahibzada Farhan welcomed a baby girl on Saturday, describing her arrival as the \"greatest blessing\" of his life. Farhan shared a...",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697429-pakistan-t20i-captain-sahibzada-farhan-blessed-with-baby-girl",
+          "published_at": "2027-01-02T15:40:00+00:00"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFd5eV9JcXZmbklVR2tqd29LbjRBMGI2U0lOTjlBcjFxbkJxY0YyamR6VldiWWVWa0xldkVYTzhuXzJ6ZFZ3cEM3UmMxVHVGa0xXaHpyMlotOVFRVFB0RUMzNjB1dC04UTRaejNhLWtxU0lBRFRKcC1PcFoxTHpwZ3ktTHliV2x1cGN0UktrZDBNLVZsZExieVlB?oc=5",
+          "published_at": "2027-01-02T15:40:00+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Geo News",
+        "url": "https://www.geo.tv/latest/697429-pakistan-t20i-captain-sahibzada-farhan-blessed-with-baby-girl",
+        "publisher_url": "https://www.geo.tv/latest/697429-pakistan-t20i-captain-sahibzada-farhan-blessed-with-baby-girl",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "3a76d76ac5dcc0609d183b14",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:59:23+00:00",
+      "last_update": "2027-01-02T15:32:14+00:00",
+      "event": "Pakistan embassy issues security advisory for citizens in Saudi Arabia",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "advisory",
+        "arabia",
+        "citizens",
+        "embassy",
+        "for",
+        "issues",
+        "pakistan",
+        "saudi",
+        "security"
+      ],
+      "source_excerpt": "Pakistan embassy issues security advisory for citizens in Saudi Arabia",
+      "sources": [
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-embassy-issues-security-advisory-for-citizens-in-saudi-arabia",
+          "published_at": "2027-01-02T14:59:23+00:00"
+        },
+        {
+          "name": "ARY News",
+          "url": "https://arynews.tv/pakistan-issues-safety-advisory-for-citizens-in-iran",
+          "published_at": "2027-01-02T15:32:14+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "ARY News",
+        "url": "https://arynews.tv/pakistan-embassy-issues-security-advisory-for-citizens-in-saudi-arabia",
+        "publisher_url": "https://arynews.tv/pakistan-embassy-issues-security-advisory-for-citizens-in-saudi-arabia",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "56a948ce2c480c3f7a33d58c",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:20:58+00:00",
+      "last_update": "2027-01-02T14:20:58+00:00",
+      "event": "Pakistan Navy chief warns of possible enemy aggression",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "aggression",
+        "chief",
+        "enemy",
+        "navy",
+        "pakistan",
+        "possible",
+        "samaa",
+        "warns"
+      ],
+      "source_excerpt": "Pakistan Navy chief warns of possible enemy aggression samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjVuZTgxdkJ4ak1hVXVibzM5WHBBVHgxSVB0RXNRblhtc3pvUGk0Rm80cnFuV3VxVnh5b0luQnRBRmdxbklYV1VJX1A2WXFvRUlfZ0VjNE9MdkhaY0Q0MkVWcHBUaUVia2g5WTUwMktfSjdSd1RpLWZqSTYwRzN6aEJvWGJGN0xLeUVvQjVJa1phSEp6b2NiV0MxUmlHa0ZjQmVxdzln?oc=5",
+          "published_at": "2027-01-02T14:20:58+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjVuZTgxdkJ4ak1hVXVibzM5WHBBVHgxSVB0RXNRblhtc3pvUGk0Rm80cnFuV3VxVnh5b0luQnRBRmdxbklYV1VJX1A2WXFvRUlfZ0VjNE9MdkhaY0Q0MkVWcHBUaUVia2g5WTUwMktfSjdSd1RpLWZqSTYwRzN6aEJvWGJGN0xLeUVvQjVJa1phSEp6b2NiV0MxUmlHa0ZjQmVxdzln?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e220b1f506dc5617fdc9d3d4",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:54:53+00:00",
+      "last_update": "2027-01-02T14:54:53+00:00",
+      "event": "Security forces kill 39 high-value terrorists under Azm-e-Istehkam: ISPR",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "azm",
+        "forces",
+        "high",
+        "ispr",
+        "istehkam",
+        "kill",
+        "samaa",
+        "security",
+        "terrorists",
+        "under",
+        "value"
+      ],
+      "source_excerpt": "Security forces kill 39 high-value terrorists under Azm-e-Istehkam: ISPR samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVU05SGhBeGZ2SXpBcVRReHpoVkdKLVViX3otLWZ2MGVEak5abndsWGM0QkxvNm9sM1ZQMGU5ekRVX19HOFhNOEJPSVhTdmJhVFVISVBuX0JLeXRrNnlJNjBjRzFsbFgtMFVyRURqaGg3UU5xMjBkbGZRUlFkTXhBdGJqSlcxMkJVMXNNQlJnQXhLNDFUWko0bXpkcFR1S0lha0ZMSkZCVGlDOUpWeWM0Wlg0eERISEl2?oc=5",
+          "published_at": "2027-01-02T14:54:53+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVU05SGhBeGZ2SXpBcVRReHpoVkdKLVViX3otLWZ2MGVEak5abndsWGM0QkxvNm9sM1ZQMGU5ekRVX19HOFhNOEJPSVhTdmJhVFVISVBuX0JLeXRrNnlJNjBjRzFsbFgtMFVyRURqaGg3UU5xMjBkbGZRUlFkTXhBdGJqSlcxMkJVMXNNQlJnQXhLNDFUWko0bXpkcFR1S0lha0ZMSkZCVGlDOUpWeWM0Wlg0eERISEl2?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f169ec2100cc67b29ce888b0",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:41:33+00:00",
+      "last_update": "2027-01-02T15:41:33+00:00",
+      "event": "Iranian Foreign Minister Abbas Araghchi Calls Pakistan�s Ishaq Dar | Dunya News.",
+      "category": "politics",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "abbas",
+        "araghchi",
+        "calls",
+        "dar",
+        "dunya",
+        "foreign",
+        "iranian",
+        "ishaq",
+        "minister",
+        "news",
+        "pakistan"
+      ],
+      "source_excerpt": "Iranian Foreign Minister Abbas Araghchi Calls Pakistan�s Ishaq Dar | Dunya News. Dunya News",
+      "sources": [
+        {
+          "name": "Dunya News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbkRKbk9fZlpyR082NnZKa3lheU10MHoyWUx4UTV1NlJSY3Nsc0ZTeHQ3a3d4U3hIZm03M0pudkY5SGJhN2YxQnh3NVRudHlGY0NJZnQwam5falZOZW9BTGdhclVFenpaUFZ6RGhwWTJ6VXZ2Q3RaQmZqaUl3UUNWdGJOT3N3Wk12cFJDZjRrOUxwV01xcnB2WmV3dDRhaTVDNnRJdmdDMmxUek9xYVhKUHljY204cVJpWi1hTnZTclc5NHNnNUJzOHZlNjVWdDQ?oc=5",
+          "published_at": "2027-01-02T15:41:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "Dunya News",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbkRKbk9fZlpyR082NnZKa3lheU10MHoyWUx4UTV1NlJSY3Nsc0ZTeHQ3a3d4U3hIZm03M0pudkY5SGJhN2YxQnh3NVRudHlGY0NJZnQwam5falZOZW9BTGdhclVFenpaUFZ6RGhwWTJ6VXZ2Q3RaQmZqaUl3UUNWdGJOT3N3Wk12cFJDZjRrOUxwV01xcnB2WmV3dDRhaTVDNnRJdmdDMmxUek9xYVhKUHljY204cVJpWi1hTnZTclc5NHNnNUJzOHZlNjVWdDQ?oc=5",
+        "publisher_url": "https://video.dunyanews.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "f2de32e611079bbc68c7dee4",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:43:33+00:00",
+      "last_update": "2027-01-02T13:43:33+00:00",
+      "event": "Rain, snowfall forecast across Pakistan; cold weather intensifies",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "across",
+        "cold",
+        "forecast",
+        "intensifies",
+        "pakistan",
+        "rain",
+        "samaa",
+        "snowfall",
+        "weather"
+      ],
+      "source_excerpt": "Rain, snowfall forecast across Pakistan; cold weather intensifies samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC16d3FadXkwM2pneGU5UEdKQzlhTVI1OHJsVmlxTEZvY2o4ZDRYR19aNTI2SlR0ZGFlazlLVFkwTlF1ektZMmRGdnBvenllR3VBRThJbE1ISExwUndDX2F6YVlsSlRPaGZOWjZQc29uWkVRQS04ZExzbENrRkpaUHZiRVdfTWs4Vy1Pdkx2bTBET1FQREpCSUUtSQ?oc=5",
+          "published_at": "2027-01-02T13:43:33+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC16d3FadXkwM2pneGU5UEdKQzlhTVI1OHJsVmlxTEZvY2o4ZDRYR19aNTI2SlR0ZGFlazlLVFkwTlF1ektZMmRGdnBvenllR3VBRThJbE1ISExwUndDX2F6YVlsSlRPaGZOWjZQc29uWkVRQS04ZExzbENrRkpaUHZiRVdfTWs4Vy1Pdkx2bTBET1FQREpCSUUtSQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c43f168fdfb0d8bebfca6618",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T13:29:29+00:00",
+      "last_update": "2027-01-02T13:29:29+00:00",
+      "event": "Dar urges Pakistani envoys to step up efforts to attract investment",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attract",
+        "dar",
+        "efforts",
+        "envoys",
+        "investment",
+        "pakistani",
+        "samaa",
+        "step",
+        "urges"
+      ],
+      "source_excerpt": "Dar urges Pakistani envoys to step up efforts to attract investment samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb09lQzBXR2hqT0d4a2tDUlRlbFJjQ1VLWE9TVHhnanRqMTNyQ2RoSUdVX3lGUDZUSi1tWmdlT19wWDBqeFJXRFlMdno4TjVLeXRZNjVhUEpDbXYyVVRRSU8waVUzM19vSnR1WFItNVNUODlhOGNkRFVyWHg3NWw5eVhJeVN6cHdwSGZtYVFScUM3SkNGN3VELXcxcV9Vb0Ft?oc=5",
+          "published_at": "2027-01-02T13:29:29+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb09lQzBXR2hqT0d4a2tDUlRlbFJjQ1VLWE9TVHhnanRqMTNyQ2RoSUdVX3lGUDZUSi1tWmdlT19wWDBqeFJXRFlMdno4TjVLeXRZNjVhUEpDbXYyVVRRSU8waVUzM19vSnR1WFItNVNUODlhOGNkRFVyWHg3NWw5eVhJeVN6cHdwSGZtYVFScUM3SkNGN3VELXcxcV9Vb0Ft?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "8e82cc9a192a198d2e05ff18",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:58:45+00:00",
+      "last_update": "2027-01-02T14:58:45+00:00",
+      "event": "Iraq attack death toll rises to 42; 165 injured across provinces",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "165",
+        "across",
+        "attack",
+        "death",
+        "injured",
+        "iraq",
+        "provinces",
+        "rises",
+        "samaa",
+        "toll"
+      ],
+      "source_excerpt": "Iraq attack death toll rises to 42; 165 injured across provinces samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2plcURpcHJ2c2FaZ3BlNlVIWmRHM1pEV0UzRFFTR2F0d3ZndG11eWlyY1dfaTZPQUZuS25nZm8zUnBSWjRnVkk3QWphSkpsZE5MdVVWZW1lQ2FtbTV3OTFNV3J2cEJSTzlWZ2pjOHBLQUVONmlidkNnOWhEWDJCR2VDTlRvTVg3TG9icWt3dUZDbDZOcFptS1RzTQ?oc=5",
+          "published_at": "2027-01-02T14:58:45+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2plcURpcHJ2c2FaZ3BlNlVIWmRHM1pEV0UzRFFTR2F0d3ZndG11eWlyY1dfaTZPQUZuS25nZm8zUnBSWjRnVkk3QWphSkpsZE5MdVVWZW1lQ2FtbTV3OTFNV3J2cEJSTzlWZ2pjOHBLQUVONmlidkNnOWhEWDJCR2VDTlRvTVg3TG9icWt3dUZDbDZOcFptS1RzTQ?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c988837e15b2c5c668782ef9",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:29:54+00:00",
+      "last_update": "2027-01-02T15:29:54+00:00",
+      "event": "R4 countries call for regional de-escalation",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "call",
+        "countries",
+        "escalation",
+        "for",
+        "regional",
+        "samaa"
+      ],
+      "source_excerpt": "R4 countries call for regional de-escalation samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3hlVU1PbkxyMjFlanRTVE5uOU5KbzRXRmJjRUNScjB5NjJYbWE4anVRT1FrY0FrMm96RUtjZ0x6clJBUTZFLTlWbHQzRTNUOFhrdzB5a1RuVXQyRkFpRWxjcVE1YWxJaUdrQTQxQW9Xd290NV9kdC1BcjYwVndlQmdCRDlNRHJaUF82cFhNRWFGUnB1?oc=5",
+          "published_at": "2027-01-02T15:29:54+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3hlVU1PbkxyMjFlanRTVE5uOU5KbzRXRmJjRUNScjB5NjJYbWE4anVRT1FrY0FrMm96RUtjZ0x6clJBUTZFLTlWbHQzRTNUOFhrdzB5a1RuVXQyRkFpRWxjcVE1YWxJaUdrQTQxQW9Xd290NV9kdC1BcjYwVndlQmdCRDlNRHJaUF82cFhNRWFGUnB1?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "e3a1ed522f92c9c7a20e89b0",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:01:43+00:00",
+      "last_update": "2027-01-02T14:01:43+00:00",
+      "event": "Saudi Arabia, Qatar urge US, Iran to resume talks",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "arabia",
+        "iran",
+        "qatar",
+        "resume",
+        "samaa",
+        "saudi",
+        "talks",
+        "urge"
+      ],
+      "source_excerpt": "Saudi Arabia, Qatar urge US, Iran to resume talks samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0lUYkMtUTU5TnZRYXk5d0xEVmlxQ09DVEVZN0JVTXlrcDRpRnpsR3VUc09GSkw3Y0ZaYWFXVmFpQ09rb1pLSkNRYjBnaUhQNHNoeXZ2VzZGY1ZiRXM1Y1VZWGI5Z21xV3BOemVIc3Y2U2oxMEZFeTIzMEdWZW1jU2hvSHF0Zw?oc=5",
+          "published_at": "2027-01-02T14:01:43+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0lUYkMtUTU5TnZRYXk5d0xEVmlxQ09DVEVZN0JVTXlrcDRpRnpsR3VUc09GSkw3Y0ZaYWFXVmFpQ09rb1pLSkNRYjBnaUhQNHNoeXZ2VzZGY1ZiRXM1Y1VZWGI5Z21xV3BOemVIc3Y2U2oxMEZFeTIzMEdWZW1jU2hvSHF0Zw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "c602d518446a38145e3c8477",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T14:37:57+00:00",
+      "last_update": "2027-01-02T14:37:57+00:00",
+      "event": "12 killed, 13 injured in Iranian attacks on Riyadh, says Saudi civil defence",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "attacks",
+        "civil",
+        "defence",
+        "injured",
+        "iranian",
+        "killed",
+        "riyadh",
+        "samaa",
+        "saudi",
+        "says"
+      ],
+      "source_excerpt": "12 killed, 13 injured in Iranian attacks on Riyadh, says Saudi civil defence samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG9MdlBDTVk5LUEzb05Fdld4c3dWT0NlY1FwMXktdUdkOVpud3FNMFJwV2tCUW0yZmdIMFE0QVVDRHhhUmlCUEhiZ181cktqZWJjZU5pX08xX3laOXhIOE9uSDI2UUV2UVV3Zm11c3V3SjBWeVZaZ0cyTXl5dWoxQTFmMHhsZUkw?oc=5",
+          "published_at": "2027-01-02T14:37:57+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG9MdlBDTVk5LUEzb05Fdld4c3dWT0NlY1FwMXktdUdkOVpud3FNMFJwV2tCUW0yZmdIMFE0QVVDRHhhUmlCUEhiZ181cktqZWJjZU5pX08xX3laOXhIOE9uSDI2UUV2UVV3Zm11c3V3SjBWeVZaZ0cyTXl5dWoxQTFmMHhsZUkw?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
+    },
+    {
+      "id": "5bee8938884e4d1573383900",
+      "remembered_at": "2027-01-02T15:54:21.399698+00:00",
+      "event_date": "2027-01-02T15:10:20+00:00",
+      "last_update": "2027-01-02T15:10:20+00:00",
+      "event": "All major airlines cancelling Middle East flights after Iran strikes",
+      "category": "other",
+      "scope": "national",
+      "importance": 0,
+      "public_interest": 0,
+      "claim_status": "publisher_report",
+      "people": [],
+      "organisations": [],
+      "locations": [],
+      "keywords": [
+        "after",
+        "airlines",
+        "all",
+        "cancelling",
+        "east",
+        "flights",
+        "iran",
+        "major",
+        "middle",
+        "samaa",
+        "strikes"
+      ],
+      "source_excerpt": "All major airlines cancelling Middle East flights after Iran strikes samaa tv",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmJPZHBPdTN5S3ZpSGlZblh5M2JoX2tDYUM2RWpvU2Y2MFRfQWdEdS1nb2xWTnlZS080anpHNVo1eHpHTjJjSHMydmU3UFUyYWxnQWJPTjQ1aExqN1dYckE2bHE1SjVDNlFfZzAzN0paOEhyd09XaXd0cXlJYjZkUWp0R01SOXdsQm9MWk56N3FfSlZaN2UxUF92dTJtZXlYc2c?oc=5",
+          "published_at": "2027-01-02T15:10:20+00:00"
+        }
+      ],
+      "original_source": {
+        "type": "published_report",
+        "name": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmJPZHBPdTN5S3ZpSGlZblh5M2JoX2tDYUM2RWpvU2Y2MFRfQWdEdS1nb2xWTnlZS080anpHNVo1eHpHTjJjSHMydmU3UFUyYWxnQWJPTjQ1aExqN1dYckE2bHE1SjVDNlFfZzAzN0paOEhyd09XaXd0cXlJYjZkUWp0R01SOXdsQm9MWk56N3FfSlZaN2UxUF92dTJtZXlYc2c?oc=5",
+        "publisher_url": "https://www.samaa.tv",
+        "basis": "Original publisher feed/search item; direct publishing lane."
+      },
+      "editorial_status": "archived_not_independently_reverified"
     }
   ],
-  "updated_at": "2027-01-02T08:48:56.510894+00:00"
+  "updated_at": "2027-01-02T15:54:21.399698+00:00"
 }
